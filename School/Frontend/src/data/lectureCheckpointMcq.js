@@ -360,6 +360,19 @@ const EXACT_LESSON_MCQS = {
     explanation: "A negative exponent means the reciprocal of the positive power: 3⁻² = 1/3² = 1/9. A negative exponent makes a fraction, not a negative number, so 3⁻² is not −9.",
   },
 
+  "c8-mathematics-ch02-t04": {
+    stem: "Write 7,20,000 in scientific notation.",
+    options: ["72 × 10⁴", "7.2 × 10⁶", "0.72 × 10⁶", "7.2 × 10⁵"],
+    correctIndex: 3,
+    explanation: "Scientific notation needs the first number at least 1 and less than 10. Moving the decimal point 5 places left in 720000 gives 7.2, so 7,20,000 = 7.2 × 10⁵. 72 × 10⁴ and 0.72 × 10⁶ equal the same value but are not in standard form, and 7.2 × 10⁶ is ten times too large.",
+  },
+  "c8-mathematics-ch02-t05": {
+    stem: "Plan A adds ₹100 every day. Plan B starts at ₹1 and doubles every day. How much does the exponential plan hold after 10 steps?",
+    options: ["₹20", "₹1000", "₹1024", "₹512"],
+    correctIndex: 2,
+    explanation: "Doubling ten times gives 2¹⁰ = ₹1024. Plan A adds the same ₹100 each day, so it is linear growth. ₹20 multiplies 2 by 10 instead of doubling, ₹1000 applies Plan A's additive logic (100 × 10), and ₹512 = 2⁹ is one doubling short.",
+  },
+
   // Class 8 Science (Exploring the Investigative World of Science)
   "c8-science-ch01-t01": {
     stem: "What turns everyday curiosity ('wonder') into a genuine scientific investigation?",

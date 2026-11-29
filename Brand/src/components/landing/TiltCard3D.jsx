@@ -39,7 +39,7 @@ export default function TiltCard3D({ as = "div", className = "", spotlightColor 
   const Component = as === "a" ? motion.a : motion.div;
 
   return (
-    <div style={{ perspective: "1200px" }}>
+    <div className="min-w-0 w-full" style={{ perspective: "1200px" }}>
       <Component
         ref={ref}
         onMouseEnter={() => !reduce && setHovered(true)}

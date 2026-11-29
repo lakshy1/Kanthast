@@ -208,7 +208,7 @@ export default function Profile() {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.06, duration: 0.45, ease: "easeOut" }}
-            className="mt-6 grid lg:grid-cols-[1.2fr_0.8fr] gap-6 lg:items-start"
+            className="mt-6 grid grid-cols-1 lg:grid-cols-[minmax(0,1.2fr)_minmax(0,0.8fr)] gap-6 lg:items-start"
           >
             {/* ── PERSONAL INFORMATION ── */}
             <section className="rounded-3xl border border-slate-200 bg-white p-6 shadow-e4">

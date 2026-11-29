@@ -94,7 +94,7 @@ export default function SummaryPage() {
         {loading ? (
           <SummaryPageSkeleton />
         ) : (
-          <div className="mt-6 grid lg:grid-cols-[1.4fr_1fr] gap-6">
+          <div className="mt-6 grid grid-cols-1 lg:grid-cols-[minmax(0,1.4fr)_minmax(0,1fr)] gap-6">
             <motion.article
               initial={{ opacity: 0, y: 18 }}
               animate={{ opacity: 1, y: 0 }}

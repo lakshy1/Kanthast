@@ -140,7 +140,7 @@ export default function SchoolTeaser() {
 
         <h3 className="title-card mt-5 text-ink">{item.question}</h3>
 
-        <div className="mt-4 grid gap-3 sm:grid-cols-3">
+        <div className="mt-4 grid grid-cols-1 gap-3 sm:grid-cols-3">
           {item.options.map((opt, idx) => {
             const picked = selected === idx;
             const right = idx === item.correct;

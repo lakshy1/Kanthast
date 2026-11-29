@@ -70,10 +70,10 @@ export default function SubscriptionPage() {
             </div>
           </div>
 
-          <div className="mt-8 grid gap-6 lg:grid-cols-[1fr_360px]">
+          <div className="mt-8 grid grid-cols-1 gap-6 lg:grid-cols-[1fr_360px]">
             <div>
               <p className="text-sm font-bold uppercase tracking-[0.16em] text-ink-subtle">Select class</p>
-              <div className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-5">
+              <div className="mt-4 grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-5">
                 {schoolClassOptions.map((option) => {
                   const active = selectedClass === option.value;
                   return (

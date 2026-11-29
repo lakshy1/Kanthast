@@ -151,7 +151,7 @@ export default function InteractiveTeaser() {
 
         <h3 className="mt-4 text-lg font-semibold text-ink">{demo.question}</h3>
 
-        <div className="mt-4 grid gap-2.5 sm:grid-cols-3">
+        <div className="mt-4 grid grid-cols-1 gap-2.5 sm:grid-cols-3">
           {demo.options.map((opt, idx) => {
             const picked = selected === idx;
             const right = idx === demo.correct;

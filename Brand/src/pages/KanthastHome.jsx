@@ -163,7 +163,7 @@ export default function KanthastHome() {
           accent="Kanthast"
           note="Medical exams and school are live to join today. Corporate is planned. Each has its own account."
         />
-        <div className="mt-8 grid gap-6 lg:grid-cols-2">
+        <div className="mt-8 grid grid-cols-1 gap-6 lg:grid-cols-2">
           {[
             {
               id: "school",
@@ -229,7 +229,7 @@ export default function KanthastHome() {
                 <div className="kx-product-copy">
                   <div className="kx-product-head">
                     <span className="kx-badge" aria-hidden="true"><Icon /></span>
-                    <div>
+                    <div className="min-w-0 flex-1">
                       <h3 id={`sc-${card.id}`} className="kx-product-name">{card.name}</h3>
                       <p className="kx-product-purpose">{card.purpose}</p>
                     </div>
@@ -244,11 +244,11 @@ export default function KanthastHome() {
                   </ul>
                 </div>
 
-                <div className={`kx-stage showcase-stage showcase-stage-${card.id} min-h-[230px]`}>
+                <div className={`kx-stage showcase-stage showcase-stage-${card.id} overflow-hidden min-h-[230px]`}>
                   {card.stage}
                 </div>
 
-                <div className="kx-product-foot !mt-0 !flex-row !items-center !justify-between">
+                <div className="kx-product-foot !mt-0 flex-col items-start gap-3 sm:!flex-row sm:!items-center sm:!justify-between">
                   <span className="text-sm font-medium text-ink/70">{card.stat}</span>
                   <span className="bh-btn bh-btn-primary kx-product-cta shrink-0">
                     {card.cta}
@@ -267,9 +267,9 @@ export default function KanthastHome() {
               role="group"
               aria-labelledby="sc-corporate"
             >
-              <div className="flex items-center gap-4">
+              <div className="flex items-center gap-4 min-w-0">
                 <span className="kx-badge shrink-0" aria-hidden="true"><FaBuilding /></span>
-                <div>
+                <div className="min-w-0 flex-1">
                   <div className="flex flex-wrap items-center gap-2.5">
                     <h3 id="sc-corporate" className="kx-product-name !text-xl">Kanthast Corporate</h3>
                     <span className="kx-soon-pill">Coming soon</span>

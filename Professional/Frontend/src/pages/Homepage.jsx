@@ -234,7 +234,7 @@ function ProofSections() {
     <section aria-label="Kanthast in numbers and people" className="bg-surface py-20 text-ink md:py-28">
       <div className="site-container space-y-20">
         {stats.length > 0 && (
-          <dl className="grid gap-8 sm:grid-cols-3">
+          <dl className="grid grid-cols-1 gap-8 sm:grid-cols-3">
             {stats.map((stat) => (
               <div key={stat.label}>
                 <dd className="text-4xl font-black tabular-nums tracking-tight">{stat.value}</dd>
@@ -247,7 +247,7 @@ function ProofSections() {
         {faculty.length > 0 && (
           <div>
             <h2 className="text-3xl font-bold tracking-tight md:text-4xl">The people teaching you</h2>
-            <ul className="mt-10 grid gap-10 sm:grid-cols-2 lg:grid-cols-4">
+            <ul className="mt-10 grid grid-cols-1 gap-10 sm:grid-cols-2 lg:grid-cols-4">
               {faculty.map((person) => (
                 <li key={person.name}>
                   <img
@@ -266,7 +266,7 @@ function ProofSections() {
         )}
 
         {testimonials.length > 0 && (
-          <ul className="grid gap-10 md:grid-cols-2">
+          <ul className="grid grid-cols-1 gap-10 md:grid-cols-2">
             {testimonials.map((item) => (
               <li key={item.name}>
                 <blockquote className="text-xl leading-relaxed">“{item.quote}”</blockquote>
@@ -505,7 +505,7 @@ const Homepage = () => {
                 The same Medicine library serves NEET PG, INI CET and USMLE. Start with a free account.
               </p>
             </Reveal>
-            <ul className="mt-10 grid gap-6 md:grid-cols-2 lg:max-w-4xl">
+            <ul className="mt-10 grid grid-cols-1 gap-6 md:grid-cols-2 lg:max-w-4xl">
               {MEDICAL_PLANS.map((plan, planIndex) => (
                 <Reveal as="li" delay={planIndex * 120} key={plan.id} className={`pro-plan flex flex-col p-8 ${plan.highlight ? "pro-plan-best" : ""}`}>
                   <p className="flex items-center gap-3 text-xl font-bold text-ink">

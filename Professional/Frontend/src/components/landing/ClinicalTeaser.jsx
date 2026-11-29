@@ -153,7 +153,7 @@ export default function ClinicalTeaser() {
 
           <h3 className="mt-5 text-lg font-semibold text-ink md:text-xl">{item.question}</h3>
 
-          <div className="mt-4 grid gap-3 sm:grid-cols-3">
+          <div className="mt-4 grid grid-cols-1 gap-3 sm:grid-cols-3">
             {item.options.map((opt, idx) => {
               const picked = selected === idx;
               const right = idx === item.correct;

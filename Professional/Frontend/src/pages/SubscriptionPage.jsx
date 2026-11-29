@@ -62,7 +62,7 @@ export default function SubscriptionPage() {
             {subscriptionSummary}
           </div>
 
-          <div className="mt-8 grid md:grid-cols-2 gap-5">
+          <div className="mt-8 grid grid-cols-1 md:grid-cols-2 gap-5">
             {plans.map((plan) => (
               <motion.article
                 key={plan.id}

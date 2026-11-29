@@ -292,7 +292,7 @@ function LessonScrolly() {
   }, []);
 
   return (
-    <div className="mt-10 grid gap-8 lg:grid-cols-2 lg:gap-16">
+    <div className="mt-10 grid grid-cols-1 gap-8 lg:grid-cols-2 lg:gap-16">
       <div className="min-w-0 lg:sticky lg:top-28 lg:self-start">
         <div className="sh-card p-2">
           <LessonStage step={step} />
@@ -354,7 +354,7 @@ function ClassPicker() {
         ))}
       </div>
 
-      <div id="class-panel" role="tabpanel" aria-labelledby={`tab-${cls.id}`} className="sh-card mt-6 grid gap-8 p-6 md:grid-cols-2 md:p-10">
+      <div id="class-panel" role="tabpanel" aria-labelledby={`tab-${cls.id}`} className="sh-card mt-6 grid grid-cols-1 gap-8 p-6 md:grid-cols-2 md:p-10">
         <div>
           <h3 className="heading-3 text-ink">{cls.name}</h3>
           <p className="body-1 mt-1 text-[var(--school-ink)]">
@@ -413,7 +413,7 @@ export default function SchoolHomepage() {
 
       {/* 1. Hero: one offer, one action, and the product shown working */}
       <div className="band-sky band-hero">
-        <section className="site-container grid items-center gap-10 pb-12 pt-12 md:pb-20 md:pt-16 lg:grid-cols-2 lg:gap-12">
+        <section className="site-container grid grid-cols-1 items-center gap-10 pb-12 pt-12 md:pb-20 md:pt-16 lg:grid-cols-2 lg:gap-12">
           <div>
             <p className="caption-3 inline-flex rounded-full bg-[var(--school-soft)] px-3 py-1 text-[var(--school-ink)]">
               Kanthast School · Classes VIII to X
@@ -566,7 +566,7 @@ export default function SchoolHomepage() {
           <p className="title-1 mt-4 text-ink-muted">Plainly, what Kanthast asks for and who can see what.</p>
         </Reveal>
         <Reveal className="mt-8" delay={80}>
-          <ul className="grid gap-4 md:grid-cols-3">
+          <ul className="grid grid-cols-1 gap-4 md:grid-cols-3">
             {DATA_POINTS.map((item) => (
               <li key={item.title} className="sh-card p-6">
                 <h3 className="title-card text-ink">{item.title}</h3>
@@ -583,7 +583,7 @@ export default function SchoolHomepage() {
       {/* 9. Launch plan and price */}
       <section id="pricing" aria-labelledby="pricing-heading" className="site-container scroll-mt-28 py-12 md:py-16">
         <Reveal className="sh-card p-6 md:p-10">
-          <div className="grid gap-10 lg:grid-cols-2 lg:gap-16">
+          <div className="grid grid-cols-1 gap-10 lg:grid-cols-2 lg:gap-16">
             <div>
               <p className="caption-3 text-[var(--school-ink)]">Price</p>
               <h2 id="pricing-heading" className="heading-2 mt-1">{SCHOOL_CATALOG.price}</h2>
@@ -618,7 +618,7 @@ export default function SchoolHomepage() {
       </section>
 
       {/* 10. FAQ */}
-      <section aria-labelledby="school-faq" className="site-container grid gap-10 py-12 md:py-16 lg:grid-cols-[minmax(0,0.8fr)_minmax(0,1.2fr)] lg:gap-16">
+      <section aria-labelledby="school-faq" className="site-container grid grid-cols-1 gap-10 py-12 md:py-16 lg:grid-cols-[minmax(0,0.8fr)_minmax(0,1.2fr)] lg:gap-16">
         <div className="lg:sticky lg:top-28 lg:self-start">
           <Reveal>
             <h2 id="school-faq" className="heading-2">Questions parents ask</h2>

@@ -93,7 +93,7 @@ export function TiltFrame({ children, max = 6, className = "" }) {
   }, [fine, reduce, max, rx, ry]);
 
   return (
-    <div className={className} style={{ perspective: 1400 }}>
+    <div className={`min-w-0 w-full ${className}`} style={{ perspective: 1400 }}>
       <Motion.div ref={ref} style={{ rotateX, rotateY, transformStyle: "preserve-3d" }}>
         {children}
       </Motion.div>

@@ -288,7 +288,7 @@ export default function Dashboard() {
           </dl>
 
           <section className="db-section" aria-label="Quick study tools">
-            <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+            <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-4">
               {[
                 { label: "Practice Studio", sub: "MCQs & flashcards", href: "/practice", icon: FaGraduationCap },
                 { label: "Voice Viva", sub: "Explain concepts aloud", href: "/practice/viva", icon: FaMicrophoneLines },

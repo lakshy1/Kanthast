@@ -1845,12 +1845,14 @@
 /* ── Retuned lower sections: products, script → scene, AI, FAQ, footer ─────
    Same language as the top three: eyebrow pill, left heading with an accented
    underlined word, white cards, round soft badges, pill buttons, 95% width. */
-.brand-page { background: #eef3fd; }
+.brand-page { background: #eef3fd; overflow-x: clip; }
 .kx-section {
   --bh-ink: #0b1530; --bh-muted: #3c4a63; --bh-blue: #1d4ed8; --bh-blue-soft: #e3ecfd; --bh-line: #dfe6f3;
   --kx-amber: #f2a007; --kx-amber-ink: #8a5a00; --kx-amber-soft: #fff4db;
   color: var(--bh-ink); background: #eef3fd;
   padding: clamp(2rem, 4vw, 3.5rem) var(--kb-edge) 0;
+  overflow-x: clip;
+  min-width: 0;
 }
 .kx-section-last { padding-bottom: clamp(2.5rem, 4vw, 4rem); }
 .kx-head { display: grid; gap: 1rem 3rem; align-items: end; margin-bottom: clamp(1.25rem, 2.4vw, 2rem); }
@@ -1870,7 +1872,7 @@
 /* Products */
 .kx-products { display: grid; gap: 1.25rem; }
 .kx-product {
-  position: relative; display: flex; flex-direction: column; gap: 1.1rem; overflow: hidden;
+  position: relative; display: flex; flex-direction: column; gap: 1.1rem; overflow: hidden; min-width: 0; width: 100%;
   padding: clamp(1.25rem, 2.2vw, 2rem); border-radius: 28px; background: #fff; color: var(--bh-ink);
   border: 1px solid #edf1fa; box-shadow: 0 24px 50px -32px rgba(30, 58, 138, 0.45);
   transition: transform 200ms ease, box-shadow 200ms ease;
@@ -1882,10 +1884,10 @@
 .kx-product-school::before { background: radial-gradient(70% 60% at 100% 0%, rgba(242, 160, 7, 0.14), transparent 70%); }
 .kx-product:hover { transform: translateY(-3px); box-shadow: 0 34px 60px -32px rgba(30, 58, 138, 0.5); }
 .kx-product:focus-visible { outline: 3px solid rgba(29, 78, 216, 0.4); outline-offset: 4px; }
-.kx-product-head { position: relative; display: flex; align-items: center; gap: 1rem; }
+.kx-product-head { position: relative; display: flex; align-items: center; gap: 1rem; min-width: 0; }
 .kx-product-school .kx-badge { background: radial-gradient(circle at 35% 30%, #fffaf0, #fde9bf); color: #b45309; box-shadow: inset 0 0 0 1px rgba(242, 160, 7, 0.3); }
-.kx-product-name { font-family: "Plus Jakarta Sans", Inter, sans-serif; font-weight: 800; font-size: clamp(1.5rem, 2.2vw, 2rem); letter-spacing: -0.025em; line-height: 1.1; }
-.kx-product-purpose { margin-top: 0.3rem; color: var(--bh-muted); }
+.kx-product-name { font-family: "Plus Jakarta Sans", Inter, sans-serif; font-weight: 800; font-size: clamp(1.35rem, 2.2vw, 2rem); letter-spacing: -0.025em; line-height: 1.1; overflow-wrap: break-word; }
+.kx-product-purpose { margin-top: 0.3rem; color: var(--bh-muted); overflow-wrap: break-word; }
 .kx-chips { position: relative; display: flex; flex-wrap: wrap; gap: 0.5rem; }
 .kx-chip {
   display: inline-flex; align-items: center; gap: 0.4rem; padding: 0.4rem 0.95rem; border-radius: 999px;

@@ -143,7 +143,7 @@ export default function HowItWorks() {
       />
 
       <div
-        className="mt-8 grid gap-6 lg:grid-cols-[1.1fr_0.9fr] lg:items-center"
+        className="mt-8 grid grid-cols-1 gap-6 lg:grid-cols-[minmax(0,1.1fr)_minmax(0,0.9fr)] lg:items-center"
         onMouseEnter={() => setPaused(true)}
         onMouseLeave={() => setPaused(false)}
         onFocus={() => setPaused(true)}

@@ -90,7 +90,7 @@ export default function DeviceShowcase({ desktopSrc, mobileSrc, desktopAlt, mobi
         inset={MACBOOK_SCREEN}
         radius={MACBOOK_RADIUS}
       />
-      <div className="absolute" style={{ left: "78.3%", top: "32.3%", width: "26.3%" }}>
+      <div className="absolute right-0" style={{ top: "32.3%", width: "25%" }}>
         <Device
           frameSrc="/Iphone transparent.png"
           frameAlt={mobileAlt}

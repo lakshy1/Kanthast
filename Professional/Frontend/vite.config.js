@@ -33,13 +33,15 @@ const nonBlockingCss = {
   },
 };
 
+const isCapacitor = process.env.CAPACITOR === 'true';
+
 export default defineConfig({
   plugins: [
     react(),
     nonBlockingCss,
     redirectToBase,
   ],
-  base: '/professional/',
+  base: isCapacitor ? './' : '/professional/',
   // Dev: this app runs on :5173 under /professional/. Its API calls go to
   // /professional/api/... (same paths as production) and are forwarded to the local
   // Professional backend on :4010 with the /professional prefix removed.
@@ -55,7 +57,7 @@ export default defineConfig({
     },
   },
   build: {
-    outDir: 'dist/professional',
+    outDir: isCapacitor ? 'dist' : 'dist/professional',
     rollupOptions: {
       output: {
         manualChunks: {

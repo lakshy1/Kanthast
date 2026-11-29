@@ -428,7 +428,7 @@ export default function Dashboard() {
       </dl>
 
       <section className="db-section" aria-label="Quick study tools">
-        <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-4">
           {[
             { label: "Lecture Library", sub: "Browse all subjects", href: "/library", icon: FaBookOpen },
             { label: "Ask AI", sub: "Kanthast Assistant", href: "/chat", icon: FaRobot },
