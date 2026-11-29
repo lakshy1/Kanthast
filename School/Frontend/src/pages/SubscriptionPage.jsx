@@ -1,6 +1,8 @@
 import { useState } from "react";
 import { Helmet } from "react-helmet-async";
 import { Link } from "react-router-dom";
+// eslint-disable-next-line no-unused-vars
+import { motion, useReducedMotion } from "framer-motion";
 import {
   getSchoolClassLabel,
   getSelectedSchoolClass,
@@ -8,6 +10,8 @@ import {
   setSelectedSchoolClass,
 } from "../utils/schoolCatalogData";
 import { Eyebrow, Accent } from "../components/ui/Brandmarks";
+import TiltCard3D from "../components/home/TiltCard3D";
+import SCHOOL_CATALOG from "../data/schoolCatalog";
 
 export default function SubscriptionPage() {
   const [user] = useState(() => {
@@ -19,7 +23,9 @@ export default function SubscriptionPage() {
   });
 
   const [selectedClass, setSelectedClass] = useState(getSelectedSchoolClass());
+  const reduce = useReducedMotion();
   const classLabel = getSchoolClassLabel(selectedClass);
+  const catalogClass = SCHOOL_CATALOG.classes.find((c) => c.name === classLabel);
   const activeClass = user?.schoolClass || "";
   const hasClassSubscription = Boolean(
     user?.subscriptionPurchased && activeClass
@@ -68,9 +74,10 @@ export default function SubscriptionPage() {
                 {schoolClassOptions.map((option) => {
                   const active = selectedClass === option.value;
                   return (
-                    <button
+                    <motion.button
                       key={option.value}
                       type="button"
+                      whileTap={reduce ? undefined : { scale: 0.97 }}
                       onClick={() => selectClass(option.value)}
                       className={`rounded-control border px-4 py-3 text-left transition ${
                         active
@@ -80,15 +87,20 @@ export default function SubscriptionPage() {
                     >
                       <span className="text-xs font-bold uppercase tracking-[0.14em] text-ink-subtle">Class</span>
                       <p className="mt-1 text-lg font-black">{option.label}</p>
-                    </button>
+                    </motion.button>
                   );
                 })}
               </div>
             </div>
 
-            <aside className="rounded-card border border-[#edf1fa] bg-surface p-6 text-ink shadow-e3">
+            <TiltCard3D as="aside" className="rounded-card border border-[#edf1fa] bg-surface p-6 text-ink shadow-e3">
               <p className="inline-flex rounded-full bg-[#fff4db] px-3 py-1 text-sm font-bold text-[#8a5a00]">Annual access</p>
               <h2 className="kx-title mt-3 text-2xl">{classLabel}</h2>
+              {catalogClass && (
+                <p className="mt-1 text-xs font-semibold text-ink-muted">
+                  {catalogClass.lessons} scripted lessons · {catalogClass.chapters} chapters
+                </p>
+              )}
               <p className="kx-title mt-4 text-5xl">Rs 5,000</p>
               <p className="mt-3 text-sm leading-6 text-ink-muted">
                 Unlocks all subjects and class-specific chapters for one academic year.
@@ -102,7 +114,7 @@ export default function SubscriptionPage() {
               <Link to="/courses" className="mt-3 block text-center text-sm font-semibold text-brand hover:text-brand-hover">
                 Review all classes
               </Link>
-            </aside>
+            </TiltCard3D>
           </div>
 
         </section>

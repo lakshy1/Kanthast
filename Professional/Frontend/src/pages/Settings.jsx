@@ -1,4 +1,6 @@
 import { useEffect, useMemo, useState } from "react";
+import { useQuery } from "@tanstack/react-query";
+import useDelayedLoading from "../hooks/useDelayedLoading";
 import {
   FaBell,
   FaBookOpen,
@@ -268,7 +270,6 @@ export default function Settings() {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
-  const [loading, setLoading] = useState(true);
   const [savingAccount, setSavingAccount] = useState(false);
   const [savingPreferences, setSavingPreferences] = useState(false);
   const [changingPassword, setChangingPassword] = useState(false);
@@ -291,53 +292,54 @@ export default function Settings() {
   const [deleteModalOpen, setDeleteModalOpen] = useState(false);
   const [statusMessage, setStatusMessage] = useState("");
 
+  const { data: settingsBundle, isLoading: rawLoading, error: loadError } = useQuery({
+    queryKey: ["proSettingsBundle", token],
+    queryFn: async () => {
+      const [profileData, settingsData, sessionsData] = await Promise.all([
+        getProfile(token),
+        getSettingsApi(token).catch(() => null),
+        getActiveSessionsApi(token).catch(() => null),
+      ]);
+      return { profileData, settingsData, sessionsData };
+    },
+    enabled: Boolean(token),
+    staleTime: 2 * 60 * 1000,
+  });
+
+  const loading = useDelayedLoading(Boolean(token) && rawLoading, 200);
+
   useEffect(() => {
-    let mounted = true;
+    if (!token) {
+      navigate("/login", { replace: true });
+    }
+  }, [token, navigate]);
 
-    const load = async () => {
-      if (!token) {
-        navigate("/login", { replace: true });
-        return;
-      }
+  useEffect(() => {
+    if (loadError) {
+      toast.error(loadError.message || "Failed to load settings");
+    }
+  }, [loadError]);
 
-      try {
-        const [profileData, settingsData, sessionsData] = await Promise.all([
-          getProfile(token),
-          getSettingsApi(token).catch(() => null),
-          getActiveSessionsApi(token).catch(() => null),
-        ]);
+  useEffect(() => {
+    if (!settingsBundle) return;
+    const { profileData, settingsData, sessionsData } = settingsBundle;
+    const nextUser = profileData?.user || localUser;
+    const nextProfile = profileData?.profile || null;
+    const nextSettings = settingsData?.settings || nextUser?.settings || readStoredSettings();
 
-        if (!mounted) return;
-
-        const nextUser = profileData.user || localUser;
-        const nextProfile = profileData.profile || null;
-        const nextSettings = settingsData?.settings || nextUser?.settings || readStoredSettings();
-
-        setUser(nextUser);
-        setProfile(nextProfile);
-        setPreferences(nextSettings);
-        setSavedPreferences(nextSettings);
-        writeStoredSettings(nextSettings);
-        setSessions(sessionsData?.sessions || []);
-        setAccountForm({
-          firstName: nextUser?.firstName || "",
-          lastName: nextUser?.lastName || "",
-          email: nextUser?.email || "",
-          contactNumber: nextUser?.contactNumber || nextProfile?.contactNumber || "",
-        });
-      } catch (error) {
-        if (!mounted) return;
-        toast.error(error.message || "Failed to load settings");
-      } finally {
-        if (mounted) setLoading(false);
-      }
-    };
-
-    load();
-    return () => {
-      mounted = false;
-    };
-  }, [token, navigate, localUser]);
+    setUser(nextUser);
+    setProfile(nextProfile);
+    setPreferences(nextSettings);
+    setSavedPreferences(nextSettings);
+    writeStoredSettings(nextSettings);
+    setSessions(sessionsData?.sessions || []);
+    setAccountForm({
+      firstName: nextUser?.firstName || "",
+      lastName: nextUser?.lastName || "",
+      email: nextUser?.email || "",
+      contactNumber: nextUser?.contactNumber || nextProfile?.contactNumber || "",
+    });
+  }, [settingsBundle, localUser]);
 
   const hasAccountChanges = useMemo(() => {
     const nextFirst = user?.firstName || "";

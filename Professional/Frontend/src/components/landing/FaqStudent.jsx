@@ -16,15 +16,7 @@ import {
 
 const MINT = "#6BECC9";
 
-// The answer's lead: its first sentence, extended by the next when the first
-// is only a short "Yes." or "Not yet.".
-const firstSentence = (text) => {
-  const sentences = text.match(/[^.!?]+[.!?]+(\s|$)/g) || [text];
-  const lead = sentences[0].trim();
-  return lead.length < 20 && sentences[1] ? `${lead} ${sentences[1].trim()}` : lead;
-};
-
-export default function FaqStudent({ questions, openIndex }) {
+export default function FaqStudent({ openIndex }) {
   const ref = useRef(null);
   const inView = useInView(ref, { amount: 0.3 });
   const reduce = useReducedMotion();
@@ -74,7 +66,6 @@ export default function FaqStudent({ questions, openIndex }) {
   const neckY = useTransform(sy, (v) => v * 1.5);
 
   const idle = !answered && inView && !reduce;
-  const swap = { initial: { opacity: 0, y: 6 }, animate: { opacity: 1, y: 0 }, exit: { opacity: 0, y: -6 }, transition: { duration: 0.25 } };
 
   return (
     <div ref={ref} aria-hidden="true" className="faq-student overflow-hidden rounded-card border border-line bg-surface-raised">
@@ -341,17 +332,6 @@ export default function FaqStudent({ questions, openIndex }) {
             )}
           </AnimatePresence>
         </svg>
-      </div>
-
-      <div className="border-t border-line px-6 py-5">
-        <AnimatePresence mode="wait" initial={false}>
-          {answered ? (
-            <Motion.div key={`a${openIndex}`} {...swap}>
-              <p className="text-[11px] font-semibold uppercase tracking-[0.16em] text-brand">In short</p>
-              <p className="mt-1 leading-relaxed text-ink">{firstSentence(questions[openIndex].a)}</p>
-            </Motion.div>
-          ) : null}
-        </AnimatePresence>
       </div>
     </div>
   );

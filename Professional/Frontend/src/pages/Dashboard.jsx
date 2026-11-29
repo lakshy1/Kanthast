@@ -1,9 +1,13 @@
 import { createElement, useEffect, useMemo, useState } from "react";
 import { useNavigate } from "react-router-dom";
-import { FaPlay, FaArrowRight, FaFire, FaCircleCheck, FaLayerGroup, FaLightbulb, FaClock, FaFlask, FaShieldVirus, FaPills, FaBacterium, FaBrain, FaBookMedical, FaCirclePlay } from "react-icons/fa6";
+import { useQuery } from "@tanstack/react-query";
+import { FaPlay, FaArrowRight, FaFire, FaCircleCheck, FaLayerGroup, FaLightbulb, FaClock, FaFlask, FaShieldVirus, FaPills, FaBacterium, FaBrain, FaBookMedical, FaCirclePlay, FaRobot, FaImages, FaBookOpen } from "react-icons/fa6";
 import { getMedicineUsmleContent, getProfile } from "../utils/authApi";
 import { useAppSettings } from "../utils/settings";
 import { getLastWatched, formatRemaining } from "../utils/progress";
+import useDelayedLoading from "../hooks/useDelayedLoading";
+import { TiltFrame } from "../components/landing/CursorEffects";
+import CountUpNumber from "../components/landing/CountUpNumber";
 // Subject cards are typographic on purpose. They previously carried crops of
 // an AI illustration (Card-Thumb-1..5.png) that contained "[cite: 1]" text
 // artifacts, and the cards used per-subject hex gradients that ignored the
@@ -242,55 +246,45 @@ function Accent({ children }) {
 export default function Dashboard() {
   const navigate = useNavigate();
   const settings = useAppSettings();
-  const [subjects, setSubjects] = useState([]);
-  const [contentLoading, setContentLoading] = useState(true);
-  const [contentError, setContentError] = useState(false);
-  const [reloadKey, setReloadKey] = useState(0);
-  const [profileVersion, setProfileVersion] = useState(0);
+  const token = localStorage.getItem("kanthastToken") || "";
   const [resumeTarget] = useState(() => getLastWatched());
   const resume = useMemo(() => resumeProgress(resumeTarget), [resumeTarget]);
-  const watched = useMemo(readWatched, []);
+  const watched = useMemo(() => readWatched(), []);
+
+  const { data: profileRes } = useQuery({
+    queryKey: ["proProfile", token],
+    queryFn: () => getProfile(token),
+    enabled: Boolean(token),
+    staleTime: 2 * 60 * 1000,
+  });
+
+  useEffect(() => {
+    if (profileRes?.user) {
+      localStorage.setItem("kanthastUser", JSON.stringify(profileRes.user));
+    }
+  }, [profileRes]);
 
   const user = useMemo(() => {
+    if (profileRes?.user) return profileRes.user;
     try { return JSON.parse(localStorage.getItem("kanthastUser") || "null"); }
     catch { return null; }
-  }, [profileVersion]); // eslint-disable-line react-hooks/exhaustive-deps
+  }, [profileRes]);
   const firstName = user?.firstName || user?.name?.trim().split(/\s+/)[0] || "";
-  const dailyQuote = QUOTES[useMemo(getDailyIndex, [])];
+  const dailyQuote = QUOTES[useMemo(() => getDailyIndex(), [])];
 
-  useEffect(() => {
-    const token = localStorage.getItem("kanthastToken");
-    if (!token) return;
-    let mounted = true;
-    getProfile(token)
-      .then((data) => {
-        if (!mounted || !data.user) return;
-        localStorage.setItem("kanthastUser", JSON.stringify(data.user));
-        setProfileVersion((v) => v + 1);
-      })
-      .catch(() => {});
-    return () => { mounted = false; };
-  }, []);
+  const {
+    data: catalogRes,
+    isLoading: rawContentLoading,
+    isError: contentError,
+    refetch: retry,
+  } = useQuery({
+    queryKey: ["proCatalog"],
+    queryFn: () => getMedicineUsmleContent(),
+    staleTime: 5 * 60 * 1000,
+  });
 
-  useEffect(() => {
-    let mounted = true;
-    (async () => {
-      setContentError(false);
-      try {
-        const data = await getMedicineUsmleContent();
-        if (mounted) setSubjects(buildSubjects(data.content));
-      } catch {
-        if (!mounted) return;
-        setSubjects([]);
-        setContentError(true);
-      } finally {
-        if (mounted) setContentLoading(false);
-      }
-    })();
-    return () => { mounted = false; };
-  }, [profileVersion, reloadKey]);
-
-  const retry = () => { setContentLoading(true); setReloadKey((k) => k + 1); };
+  const contentLoading = useDelayedLoading(rawContentLoading, 200);
+  const subjects = useMemo(() => buildSubjects(catalogRes?.content), [catalogRes]);
 
   const stats = useMemo(() => {
     const published = subjects.flatMap((s) => s.published);
@@ -373,25 +367,27 @@ export default function Dashboard() {
               <span className="db-skel w-24" /><span className="db-skel h-7 w-4/5 mt-4" /><span className="db-skel w-1/2 mt-3" /><span className="db-skel h-12 w-40 mt-8 rounded-full" />
             </div>
           ) : upNext ? (
-            <div className={`db-next-card is-${upNext.kind}`}>
-              <span className="db-next-glow" aria-hidden="true" />
-              <span className="db-pill">{upNext.kind === "done" ? <FaCircleCheck aria-hidden="true" /> : <FaPlay aria-hidden="true" />}{upNext.label}</span>
-              <h2 className="db-next-title">{upNext.title}</h2>
-              <p className="db-next-meta">
-                {upNext.meta}
-                {upNext.extra ? <span className="db-next-extra"><FaClock aria-hidden="true" />{upNext.extra}</span> : null}
-              </p>
-              {upNext.percent != null ? (
-                <div className="db-bar" role="progressbar" aria-valuenow={upNext.percent} aria-valuemin={0} aria-valuemax={100} aria-label="Lecture progress">
-                  <span style={{ width: `${upNext.percent}%` }} />
-                </div>
-              ) : null}
-              <button type="button" className="db-btn" onClick={() => navigate(upNext.href)}>
-                {upNext.kind === "done" ? null : <FaPlay aria-hidden="true" className="text-[0.75em]" />}
-                {upNext.cta}
-                <FaArrowRight aria-hidden="true" className="text-[0.8em]" />
-              </button>
-            </div>
+            <TiltFrame>
+              <div className={`db-next-card is-${upNext.kind}`}>
+                <span className="db-next-glow" aria-hidden="true" />
+                <span className="db-pill">{upNext.kind === "done" ? <FaCircleCheck aria-hidden="true" /> : <FaPlay aria-hidden="true" />}{upNext.label}</span>
+                <h2 className="db-next-title">{upNext.title}</h2>
+                <p className="db-next-meta">
+                  {upNext.meta}
+                  {upNext.extra ? <span className="db-next-extra"><FaClock aria-hidden="true" />{upNext.extra}</span> : null}
+                </p>
+                {upNext.percent != null ? (
+                  <div className="db-bar" role="progressbar" aria-valuenow={upNext.percent} aria-valuemin={0} aria-valuemax={100} aria-label="Lecture progress">
+                    <span style={{ width: `${upNext.percent}%` }} />
+                  </div>
+                ) : null}
+                <button type="button" className="db-btn" onClick={() => navigate(upNext.href)}>
+                  {upNext.kind === "done" ? null : <FaPlay aria-hidden="true" className="text-[0.75em]" />}
+                  {upNext.cta}
+                  <FaArrowRight aria-hidden="true" className="text-[0.8em]" />
+                </button>
+              </div>
+            </TiltFrame>
           ) : contentError ? (
             <div className="db-next-card">
               <span className="db-pill">Offline?</span>
@@ -430,6 +426,36 @@ export default function Dashboard() {
           progress={stats.planned ? stats.published.length / stats.planned : 0}
         />
       </dl>
+
+      <section className="db-section" aria-label="Quick study tools">
+        <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+          {[
+            { label: "Lecture Library", sub: "Browse all subjects", href: "/library", icon: FaBookOpen },
+            { label: "Ask AI", sub: "Kanthast Assistant", href: "/chat", icon: FaRobot },
+            { label: "Medical Images", sub: "Visual flashcards", href: "/images", icon: FaImages },
+            { label: "Plans & Access", sub: "Manage subscription", href: "/pricing", icon: FaLayerGroup },
+          ].map((tool) => {
+            const ToolIcon = tool.icon;
+            return (
+              <button
+                key={tool.href}
+                type="button"
+                onClick={() => navigate(tool.href)}
+                className="group flex items-center gap-3.5 rounded-2xl border border-line bg-surface p-4 text-left transition-all hover:-translate-y-0.5 hover:border-brand/50 hover:shadow-md"
+              >
+                <span className="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-brand-soft text-brand transition-transform group-hover:scale-105" aria-hidden="true">
+                  <ToolIcon />
+                </span>
+                <span className="min-w-0 flex-1">
+                  <span className="block text-sm font-semibold text-ink">{tool.label}</span>
+                  <span className="block text-xs text-ink-muted">{tool.sub}</span>
+                </span>
+                <FaArrowRight className="text-xs text-ink-subtle transition-transform group-hover:translate-x-0.5 group-hover:text-ink" aria-hidden="true" />
+              </button>
+            );
+          })}
+        </div>
+      </section>
 
       {/* ── Ready to watch ── */}
       {stats.published.length > 0 ? (
@@ -529,7 +555,7 @@ function Stat({ icon, tone, label, value, suffix, note, progress }) {
       <div className="db-stat-body">
         <dt className="db-stat-label">{label}</dt>
         <dd className="db-stat-value">
-          <span className="tabular-nums">{value}</span>
+          <span className="tabular-nums">{typeof value === "number" ? <CountUpNumber value={value} /> : value}</span>
           {suffix ? <span className="db-stat-suffix">{suffix}</span> : null}
         </dd>
         {progress != null ? (

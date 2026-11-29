@@ -4,7 +4,8 @@ import { ORGANIZATION_ID, SITE_URL, faqSchema } from "../utils/seo";
 import { FaArrowRight, FaChevronDown } from "react-icons/fa6";
 import { Link } from "react-router-dom";
 import { LuLaptop, LuSmartphone } from "react-icons/lu";
-import { useScroll, useTransform } from "framer-motion";
+// eslint-disable-next-line no-unused-vars
+import { motion, AnimatePresence, useScroll, useTransform, useReducedMotion } from "framer-motion";
 import TourScreen from "../components/landing/TourScreen";
 import TypedAccent from "../components/landing/TypedAccent";
 import FaqStudent from "../components/landing/FaqStudent";
@@ -21,6 +22,7 @@ import { PILOT_TESTERS } from "../data/pilotTesters";
 import SyllabusSection from "../components/landing/SyllabusSection";
 import WaitlistSection from "../components/landing/WaitlistSection";
 import PilotSection from "../components/landing/PilotSection";
+import ClinicalTeaser from "../components/landing/ClinicalTeaser";
 import { LESSONS_OPEN, PAYMENTS_OPEN } from "../config/launch";
 import { getMedicineUsmleContent } from "../utils/authApi";
 
@@ -280,63 +282,87 @@ function ProofSections() {
 }
 
 function FaqSection() {
-  const [openIndex, setOpenIndex] = useState(null);
+  const [openIndex, setOpenIndex] = useState(0);
+  const reduce = useReducedMotion();
 
   return (
     <section aria-labelledby="faq-heading" className="border-t border-line bg-surface-sunken py-20 md:py-28">
-      <div className="site-container grid gap-10 lg:grid-cols-[minmax(0,1fr)_minmax(0,0.92fr)] lg:gap-x-20">
+      <div className="site-container grid gap-10 lg:grid-cols-[minmax(0,1.45fr)_minmax(0,0.65fr)] lg:gap-x-14">
         <div className="lg:col-start-1">
           <h2 id="faq-heading" className="text-4xl text-ink md:text-6xl">
             FAQ
           </h2>
-          <p className="mt-4 max-w-xl text-lg leading-relaxed text-ink-muted">
+          <p className="mt-4 max-w-2xl text-lg leading-relaxed text-ink-muted">
             The questions students ask first, before they open a single lecture. More on the <Link to="/help" className="font-semibold text-brand underline-offset-4 hover:underline">Help page</Link>.
           </p>
         </div>
 
         <div className="lg:col-start-2 lg:row-span-2 lg:row-start-1">
-          <div className="lg:sticky lg:top-28">
+          <div className="mx-auto max-w-xs lg:sticky lg:top-28 lg:max-w-none">
             <FaqStudent questions={FAQS} openIndex={openIndex} />
           </div>
         </div>
 
-        <div className="divide-y divide-line border-y border-line lg:col-start-1">
+        <div className="space-y-3 lg:col-start-1">
           {FAQS.map((item, index) => {
             const open = openIndex === index;
+            const panelId = `pro-faq-panel-${index}`;
             return (
-              <details
+              <div
                 key={item.q}
-                open={open}
-                onToggle={(event) => {
-                  if (event.currentTarget.open) setOpenIndex(index);
-                  else if (open) setOpenIndex(null);
-                }}
-                className="group"
+                className={`rounded-2xl border px-5 transition-all duration-200 ${
+                  open
+                    ? "border-brand/35 bg-surface shadow-[0_14px_34px_-16px_rgba(37,99,235,0.22)]"
+                    : "border-line/80 bg-surface/35 hover:border-brand/30 hover:bg-surface/70"
+                }`}
               >
-                <summary className="flex min-h-touch cursor-pointer list-none items-center gap-5 py-5 [&::-webkit-details-marker]:hidden">
-                  <span className="w-7 shrink-0 font-sans text-sm font-bold tabular-nums text-brand">
+                <button
+                  type="button"
+                  aria-expanded={open}
+                  aria-controls={panelId}
+                  onClick={() => setOpenIndex(open ? null : index)}
+                  className="group flex min-h-touch w-full cursor-pointer items-center gap-4 py-4 text-left"
+                >
+                  <span
+                    className={`grid h-7 w-7 shrink-0 place-items-center rounded-lg font-sans text-xs font-bold tabular-nums transition-colors duration-200 ${
+                      open ? "bg-brand text-white" : "bg-brand-soft text-brand"
+                    }`}
+                  >
                     0{index + 1}
                   </span>
                   <span
-                    className={`flex-1 text-lg font-semibold transition-colors duration-200 ${
+                    className={`flex-1 text-base font-semibold transition-colors duration-200 md:text-lg ${
                       open ? "text-brand" : "text-ink group-hover:text-brand"
                     }`}
                   >
                     {item.q}
                   </span>
-                  <span
-                    className={`grid h-9 w-9 shrink-0 place-items-center rounded-full border transition-colors duration-200 ${
+                  <motion.span
+                    animate={{ rotate: open ? 180 : 0 }}
+                    transition={reduce ? { duration: 0 } : { type: "spring", stiffness: 320, damping: 24 }}
+                    className={`grid h-8 w-8 shrink-0 place-items-center rounded-full border transition-colors duration-200 ${
                       open ? "border-brand bg-brand-soft text-brand" : "border-line text-ink-subtle"
                     }`}
                   >
-                    <FaChevronDown
-                      aria-hidden="true"
-                      className="text-xs transition-transform duration-base ease-brand group-open:rotate-180"
-                    />
-                  </span>
-                </summary>
-                <p className="pb-6 pl-12 pr-14 leading-relaxed text-ink-muted">{item.a}</p>
-              </details>
+                    <FaChevronDown aria-hidden="true" className="text-xs" />
+                  </motion.span>
+                </button>
+                <AnimatePresence initial={false}>
+                  {open && (
+                    <motion.div
+                      id={panelId}
+                      role="region"
+                      initial={reduce ? false : { height: 0, opacity: 0 }}
+                      animate={{ height: "auto", opacity: 1 }}
+                      exit={reduce ? undefined : { height: 0, opacity: 0 }}
+                      transition={{ duration: 0.26, ease: [0.22, 1, 0.36, 1] }}
+                      className="overflow-hidden"
+                    >
+                      <p className="pb-5 pl-11 pr-6 text-sm leading-relaxed text-ink-muted md:text-base">{item.a}</p>
+                    </motion.div>
+                  )}
+                </AnimatePresence>
+              </div>
             );
           })}
         </div>
@@ -416,12 +442,14 @@ const Homepage = () => {
 
             <div className="hero-devices">
               <HeroGlow className="hero-glow" />
-              <DeviceShowcase
-                desktopSrc={`${import.meta.env.BASE_URL}device-macbook-screen.webp`}
-                mobileSrc={`${import.meta.env.BASE_URL}device-iphone-screen.webp`}
-                desktopAlt="The Kanthast lecture player on a laptop, with the chapter's lectures listed beside the video."
-                mobileAlt="The Kanthast home screen on a phone, with the lecture to resume and progress by subject."
-              />
+              <TiltFrame>
+                <DeviceShowcase
+                  desktopSrc={`${import.meta.env.BASE_URL}device-macbook-screen.webp`}
+                  mobileSrc={`${import.meta.env.BASE_URL}device-iphone-screen.webp`}
+                  desktopAlt="The Kanthast lecture player on a laptop, with the chapter's lectures listed beside the video."
+                  mobileAlt="The Kanthast home screen on a phone, with the lecture to resume and progress by subject."
+                />
+              </TiltFrame>
               <p className="hero-caption">
                 <span aria-hidden="true" className="hero-caption-icons">
                   <LuLaptop />
@@ -455,6 +483,8 @@ const Homepage = () => {
         </div>
 
         <ProductTour />
+
+        <ClinicalTeaser />
 
         <SyllabusSection subjects={subjects} totals={totals} />
 

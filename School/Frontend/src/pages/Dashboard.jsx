@@ -3,8 +3,10 @@ import useLiveVideos from "../utils/useLiveVideos";
 import { createElement, useEffect, useMemo, useState } from "react";
 import { useNavigate } from "react-router-dom";
 import { useQuery } from "@tanstack/react-query";
-import { FaPlay, FaArrowRight, FaFire, FaCircleCheck, FaLayerGroup, FaLightbulb, FaClock, FaFlask, FaSquareRootVariable, FaEarthAsia, FaBookOpen, FaLanguage, FaScroll, FaLaptopCode, FaGraduationCap, FaPenNib, FaCirclePlay } from "react-icons/fa6";
+import { FaPlay, FaArrowRight, FaFire, FaCircleCheck, FaLayerGroup, FaLightbulb, FaClock, FaFlask, FaSquareRootVariable, FaEarthAsia, FaBookOpen, FaLanguage, FaScroll, FaLaptopCode, FaGraduationCap, FaPenNib, FaCirclePlay, FaMicrophoneLines, FaRobot, FaComments } from "react-icons/fa6";
 import { Eyebrow, Accent } from "../components/ui/Brandmarks";
+import TiltCard3D from "../components/home/TiltCard3D";
+import CountUpNumber from "../components/home/CountUpNumber";
 import { SCRIPT_COUNTS } from "../data/schoolCatalog";
 import { getProfile } from "../utils/authApi";
 import { useAppSettings } from "../utils/settings";
@@ -245,42 +247,76 @@ export default function Dashboard() {
 
         <div className="db-next">
           {upNext ? (
-            <div className={`db-next-card is-${upNext.kind}`}>
-              <span className="db-next-glow" aria-hidden="true" />
-              <span className="db-pill">{upNext.play ? <FaPlay aria-hidden="true" /> : <FaPenNib aria-hidden="true" />}{upNext.label}</span>
-              <h2 className="db-next-title">{upNext.title}</h2>
-              <p className="db-next-meta">
-                {upNext.meta}
-                {upNext.extra ? <span className="db-next-extra"><FaClock aria-hidden="true" />{upNext.extra}</span> : null}
-              </p>
-              {upNext.percent != null ? (
-                <div className="db-bar" role="progressbar" aria-valuenow={upNext.percent} aria-valuemin={0} aria-valuemax={100} aria-label="Lesson progress">
-                  <span style={{ width: `${upNext.percent}%` }} />
-                </div>
-              ) : null}
-              <button type="button" className="db-btn" onClick={() => navigate(upNext.href)}>
-                {upNext.play ? <FaPlay aria-hidden="true" className="text-[0.75em]" /> : null}
-                {upNext.cta}
-                <FaArrowRight aria-hidden="true" className="text-[0.8em]" />
-              </button>
-            </div>
+            <TiltCard3D as="div" className="rounded-3xl">
+              <div className={`db-next-card is-${upNext.kind}`}>
+                <span className="db-next-glow" aria-hidden="true" />
+                <span className="db-pill">{upNext.play ? <FaPlay aria-hidden="true" /> : <FaPenNib aria-hidden="true" />}{upNext.label}</span>
+                <h2 className="db-next-title">{upNext.title}</h2>
+                <p className="db-next-meta">
+                  {upNext.meta}
+                  {upNext.extra ? <span className="db-next-extra"><FaClock aria-hidden="true" />{upNext.extra}</span> : null}
+                </p>
+                {upNext.percent != null ? (
+                  <div className="db-bar" role="progressbar" aria-valuenow={upNext.percent} aria-valuemin={0} aria-valuemax={100} aria-label="Lesson progress">
+                    <span style={{ width: `${upNext.percent}%` }} />
+                  </div>
+                ) : null}
+                <button type="button" className="db-btn" onClick={() => navigate(upNext.href)}>
+                  {upNext.play ? <FaPlay aria-hidden="true" className="text-[0.75em]" /> : null}
+                  {upNext.cta}
+                  <FaArrowRight aria-hidden="true" className="text-[0.8em]" />
+                </button>
+              </div>
+            </TiltCard3D>
           ) : null}
         </div>
       </section>
 
       {paid ? (
-        <dl className="db-stats">
-          <Stat icon={FaLayerGroup} label="Lessons scripted" value={stats.lessons} suffix={`in ${stats.chapters} chapters`} note={`Every chapter of ${classLabel}, written scene by scene.`} />
-          <Stat
-            icon={FaCirclePlay}
-            label="Videos released"
-            value={stats.videos.length}
-            suffix={`of ${stats.lessons}`}
-            note={stats.videos.length ? `${stats.watchedCount} watched so far.` : "Animation is in production."}
-            progress={stats.lessons ? stats.videos.length / stats.lessons : 0}
-          />
-          <Stat icon={FaFire} tone="warm" label="Day streak" value={streak} suffix={streak === 1 ? "day" : "days"} note={streak ? "Come back tomorrow to keep it going." : "Watch a lesson to start one."} />
-        </dl>
+        <>
+          <dl className="db-stats">
+            <Stat icon={FaLayerGroup} label="Lessons scripted" value={stats.lessons} suffix={`in ${stats.chapters} chapters`} note={`Every chapter of ${classLabel}, written scene by scene.`} />
+            <Stat
+              icon={FaCirclePlay}
+              label="Videos released"
+              value={stats.videos.length}
+              suffix={`of ${stats.lessons}`}
+              note={stats.videos.length ? `${stats.watchedCount} watched so far.` : "Animation is in production."}
+              progress={stats.lessons ? stats.videos.length / stats.lessons : 0}
+            />
+            <Stat icon={FaFire} tone="warm" label="Day streak" value={streak} suffix={streak === 1 ? "day" : "days"} note={streak ? "Come back tomorrow to keep it going." : "Watch a lesson to start one."} />
+          </dl>
+
+          <section className="db-section" aria-label="Quick study tools">
+            <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+              {[
+                { label: "Practice Studio", sub: "MCQs & flashcards", href: "/practice", icon: FaGraduationCap },
+                { label: "Voice Viva", sub: "Explain concepts aloud", href: "/practice/viva", icon: FaMicrophoneLines },
+                { label: "Ask AI", sub: "Kanthast Assistant", href: "/chat", icon: FaRobot },
+                { label: "Class Doubts", sub: "Peer & AI answers", href: "/doubts", icon: FaComments },
+              ].map((tool) => {
+                const ToolIcon = tool.icon;
+                return (
+                  <button
+                    key={tool.href}
+                    type="button"
+                    onClick={() => navigate(tool.href)}
+                    className="group flex items-center gap-3.5 rounded-2xl border border-line bg-surface p-4 text-left transition-all hover:-translate-y-0.5 hover:border-[var(--school)]/50 hover:shadow-md"
+                  >
+                    <span className="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-[var(--school-soft)] text-[var(--school-ink)] transition-transform group-hover:scale-105" aria-hidden="true">
+                      <ToolIcon />
+                    </span>
+                    <span className="min-w-0 flex-1">
+                      <span className="block text-sm font-semibold text-ink">{tool.label}</span>
+                      <span className="block text-xs text-ink-muted">{tool.sub}</span>
+                    </span>
+                    <FaArrowRight className="text-xs text-ink-subtle transition-transform group-hover:translate-x-0.5 group-hover:text-ink" aria-hidden="true" />
+                  </button>
+                );
+              })}
+            </div>
+          </section>
+        </>
       ) : null}
 
       {stats.videos.length > 0 ? (
@@ -353,7 +389,7 @@ function Stat({ icon, tone, label, value, suffix, note, progress }) {
       <div className="db-stat-body">
         <dt className="db-stat-label">{label}</dt>
         <dd className="db-stat-value">
-          <span className="tabular-nums">{value}</span>
+          <CountUpNumber value={value} />
           {suffix ? <span className="db-stat-suffix">{suffix}</span> : null}
         </dd>
         {progress != null ? <div className="db-bar db-bar-thin" aria-hidden="true"><span style={{ width: `${Math.max(Math.round(progress * 100), progress ? 2 : 0)}%` }} /></div> : null}

@@ -1,5 +1,7 @@
 import { useEffect, useMemo, useState } from "react";
+import { useQuery, useQueryClient } from "@tanstack/react-query";
 import { motion, AnimatePresence } from "framer-motion";
+import useDelayedLoading from "../hooks/useDelayedLoading";
 import {
   FaEnvelope,
   FaIdBadge,
@@ -55,46 +57,36 @@ export default function Profile() {
     }
   }, []);
 
-  const [user, setUser] = useState(localUser);
-  const [profile, setProfile] = useState(null);
+  const queryClient = useQueryClient();
   const [form, setForm] = useState({ about: "", gender: "", dateOfBirth: "" });
-  const [status, setStatus] = useState("loading");
-  const [error, setError] = useState("");
   const [isEditing, setIsEditing] = useState(false);
   const [isSaving, setIsSaving] = useState(false);
   const [toast, setToast] = useState(null);
 
+  const { data: profileRes, isLoading, isError, error: queryError } = useQuery({
+    queryKey: ["profile", token],
+    queryFn: () => getProfile(token),
+    enabled: Boolean(token),
+    staleTime: 2 * 60 * 1000,
+  });
+
+  const user = profileRes?.user || localUser;
+  const profile = profileRes?.profile || null;
+  const delayedLoading = useDelayedLoading(Boolean(token) && isLoading, 200);
+  const status = !token || isError ? "error" : delayedLoading ? "loading" : "ready";
+  const error = !token ? "Login required to view profile." : queryError?.message || "Unable to load profile.";
+
   useEffect(() => {
-    let mounted = true;
-    const load = async () => {
-      if (!token) {
-        setStatus("error");
-        setError("Login required to view profile.");
-        return;
-      }
-      try {
-        const data = await getProfile(token);
-        if (!mounted) return;
-        const userData = data.user || localUser;
-        const profileData = data.profile || null;
-        setUser(userData);
-        localStorage.setItem("kanthastSchoolUser", JSON.stringify(userData));
-        setProfile(profileData);
-        setForm({
-          about: profileData?.about || "",
-          gender: profileData?.gender || "",
-          dateOfBirth: toInputDate(profileData?.dateOfBirth),
-        });
-        setStatus("ready");
-      } catch (err) {
-        if (!mounted) return;
-        setStatus("error");
-        setError(err.message || "Unable to load profile.");
-      }
-    };
-    load();
-    return () => { mounted = false; };
-  }, [token, localUser]);
+    if (!profileRes) return;
+    if (profileRes.user) {
+      localStorage.setItem("kanthastSchoolUser", JSON.stringify(profileRes.user));
+    }
+    setForm({
+      about: profileRes.profile?.about || "",
+      gender: profileRes.profile?.gender || "",
+      dateOfBirth: toInputDate(profileRes.profile?.dateOfBirth),
+    });
+  }, [profileRes]);
 
   const initials = (`${user?.firstName?.[0] || ""}${user?.lastName?.[0] || ""}`).toUpperCase()
     || user?.firstName?.[0]?.toUpperCase() || "U";
@@ -121,7 +113,6 @@ export default function Profile() {
   const onSave = async () => {
     if (!token || !hasChanges) return;
     setIsSaving(true);
-    setError("");
     try {
       const payload = {
         about: form.about,
@@ -132,15 +123,19 @@ export default function Profile() {
       const data = await updateProfile(token, payload);
       const updatedProfile = data.profile || profile;
       const updatedUser = data.user || user;
-      setProfile(updatedProfile);
-      setUser(updatedUser);
+      queryClient.setQueryData(["profile", token], (prev) => ({
+        ...(prev || {}),
+        user: updatedUser,
+        profile: updatedProfile,
+      }));
       localStorage.setItem("kanthastSchoolUser", JSON.stringify(updatedUser));
       trackAnalyticsEvent("profile_updated", { userId: updatedUser?._id });
       setToast("Profile updated successfully.");
       setTimeout(() => setToast(null), 2500);
       setIsEditing(false);
     } catch (err) {
-      setError(err.message || "Failed to update profile.");
+      setToast(err.message || "Failed to update profile.");
+      setTimeout(() => setToast(null), 3000);
     } finally {
       setIsSaving(false);
     }

@@ -1,6 +1,8 @@
 import { useEffect, useRef, useState } from "react";
 import { Link } from "react-router-dom";
-import { ArrowRight, BookOpenText, CaretDown, DeviceMobile, Pause, PencilSimpleLine, Play, Prohibit, Quotes, Timer } from "@phosphor-icons/react";
+// eslint-disable-next-line no-unused-vars
+import { motion, AnimatePresence } from "framer-motion";
+import { ArrowRight, BookOpenText, CaretDown, DeviceMobile, Pause, PencilSimpleLine, Play, Prohibit, Timer } from "@phosphor-icons/react";
 import Seo from "../components/Seo";
 import { ORGANIZATION_ID, SITE_URL, breadcrumbSchema, faqSchema } from "../utils/seo";
 import Reveal from "../components/home/Reveal";
@@ -9,6 +11,10 @@ import FocusCarousel from "../components/home/FocusCarousel";
 import FaqChild from "../components/home/FaqChild";
 import ScrollTagline from "../components/home/ScrollTagline";
 import LessonStage from "../components/home/LessonStage";
+import TiltCard3D from "../components/home/TiltCard3D";
+import CountUpNumber from "../components/home/CountUpNumber";
+import PilotSection from "../components/home/PilotSection";
+import SchoolTeaser from "../components/home/SchoolTeaser";
 import usePrefersReducedMotion from "../components/home/usePrefersReducedMotion";
 import { NeoSolo, ZippySolo } from "../components/home/Characters";
 import SCHOOL_CATALOG from "../data/schoolCatalog";
@@ -136,25 +142,62 @@ const FAQS = [
 ];
 
 function FaqList({ open, setOpen }) {
+  const reduce = usePrefersReducedMotion();
   return (
-    <div className="divide-y divide-line border-y border-line">
-      {FAQS.map((item, index) => (
-        <details
-          key={item.q}
-          open={open === index}
-          onToggle={(event) => {
-            if (event.currentTarget.open) setOpen(index);
-            else if (open === index) setOpen(null);
-          }}
-          className="group"
-        >
-          <summary className="flex min-h-touch cursor-pointer list-none items-center gap-4 rounded-lg py-4 [&::-webkit-details-marker]:hidden focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--school-ink)]">
-            <span className="title-2 flex-1 text-ink">{item.q}</span>
-            <CaretDown aria-hidden="true" weight="bold" className="shrink-0 text-ink-subtle transition-transform duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] group-open:rotate-180" />
-          </summary>
-          <p className="body-3 max-w-[65ch] pb-6 text-ink-muted">{item.a}</p>
-        </details>
-      ))}
+    <div className="space-y-3">
+      {FAQS.map((item, index) => {
+        const isOpen = open === index;
+        const panelId = `school-faq-panel-${index}`;
+        return (
+          <div
+            key={item.q}
+            className={`rounded-2xl border px-5 transition-all duration-200 ${
+              isOpen
+                ? "border-[var(--school)]/45 bg-white shadow-[0_14px_34px_-16px_rgba(180,83,9,0.2)]"
+                : "border-line bg-white/55 hover:border-[var(--school)]/35 hover:bg-white/85"
+            }`}
+          >
+            <button
+              type="button"
+              aria-expanded={isOpen}
+              aria-controls={panelId}
+              onClick={() => setOpen(isOpen ? null : index)}
+              className="group flex min-h-touch w-full cursor-pointer items-center gap-4 py-4 text-left focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--school-ink)]"
+            >
+              <span
+                className={`grid h-7 w-7 shrink-0 place-items-center rounded-lg font-sans text-xs font-bold tabular-nums transition-colors duration-200 ${
+                  isOpen ? "bg-[var(--school)] text-[#2b1600]" : "bg-[var(--school-soft)] text-[var(--school-ink)]"
+                }`}
+              >
+                0{index + 1}
+              </span>
+              <span className="title-2 flex-1 text-ink">{item.q}</span>
+              <motion.span
+                animate={{ rotate: isOpen ? 180 : 0 }}
+                transition={reduce ? { duration: 0 } : { type: "spring", stiffness: 320, damping: 24 }}
+                className="shrink-0 text-ink-subtle"
+              >
+                <CaretDown aria-hidden="true" weight="bold" />
+              </motion.span>
+            </button>
+            <AnimatePresence initial={false}>
+              {isOpen && (
+                <motion.div
+                  id={panelId}
+                  role="region"
+                  initial={reduce ? false : { height: 0, opacity: 0 }}
+                  animate={{ height: "auto", opacity: 1 }}
+                  exit={reduce ? undefined : { height: 0, opacity: 0 }}
+                  transition={{ duration: 0.26, ease: [0.22, 1, 0.36, 1] }}
+                  className="overflow-hidden"
+                >
+                  <p className="body-3 max-w-[65ch] pb-5 pl-11 text-ink-muted">{item.a}</p>
+                </motion.div>
+              )}
+            </AnimatePresence>
+          </div>
+        );
+      })}
     </div>
   );
 }
@@ -198,28 +241,38 @@ function HeroClip() {
   }, [playing]);
 
   return (
-    <figure className="sh-clip sh-card p-2">
-      {/* No visible controls: the clip is a short silent loop. Clicking or pressing Enter pauses or resumes it. */}
-      <button
-        type="button"
-        onClick={() => setChoice(!wantsPlay)}
-        aria-label={playing ? "Pause the clip" : "Play the clip"}
-        aria-pressed={!playing}
-        className="sh-clip-frame relative block aspect-video w-full overflow-hidden rounded-lg bg-black"
-      >
-        <video
-          ref={videoRef}
-          muted
-          loop
-          playsInline
-          preload="metadata"
-          poster={`${base}hero-lesson.webp`}
-          src={`${base}hero-lesson.mp4`}
-          aria-label="A short clip from the Class VIII Science lesson From Wonder to Investigation, with Neo the owl and Zippy the spark."
-          className="h-full w-full object-cover"
-        />
-      </button>
-    </figure>
+    <TiltCard3D as="div" className="sh-clip sh-card p-2">
+      <figure onContextMenu={(e) => e.preventDefault()} className="select-none">
+        <button
+          type="button"
+          onClick={() => setChoice(!wantsPlay)}
+          onContextMenu={(e) => e.preventDefault()}
+          aria-label={playing ? "Pause the clip" : "Play the clip"}
+          aria-pressed={!playing}
+          className="sh-clip-frame group relative block aspect-video w-full overflow-hidden rounded-lg bg-black"
+        >
+          <video
+            ref={videoRef}
+            muted
+            loop
+            playsInline
+            preload="metadata"
+            controlsList="nodownload noplaybackrate"
+            disablePictureInPicture
+            disableRemotePlayback
+            onContextMenu={(e) => e.preventDefault()}
+            poster={`${base}hero-lesson.webp`}
+            src={`${base}hero-lesson.mp4`}
+            aria-label="A short clip from the Class VIII Science lesson From Wonder to Investigation, with Neo the owl and Zippy the spark."
+            className="h-full w-full object-cover pointer-events-none"
+          />
+          <span className="pointer-events-none absolute bottom-3 right-3 inline-flex items-center gap-1.5 rounded-full bg-black/60 px-3 py-1.5 text-xs font-semibold text-white backdrop-blur-md transition group-hover:bg-black/75">
+            {playing ? <Pause weight="fill" aria-hidden="true" /> : <Play weight="fill" aria-hidden="true" />}
+            {playing ? "Pause" : "Play"}
+          </span>
+        </button>
+      </figure>
+    </TiltCard3D>
   );
 }
 
@@ -334,7 +387,7 @@ function ClassPicker() {
 }
 
 export default function SchoolHomepage() {
-  const [faqOpen, setFaqOpen] = useState(null);
+  const [faqOpen, setFaqOpen] = useState(0);
   return (
     <div className="school-home school-page overflow-x-clip text-ink">
       <Seo
@@ -373,7 +426,7 @@ export default function SchoolHomepage() {
               <CtaBlock />
             </div>
             <p className="body-2 mt-8 max-w-[56ch] text-ink">
-              {TOTALS.lessons} lessons scripted and checked against the textbooks.{" "}
+              <CountUpNumber value={TOTALS.lessons} /> lessons scripted and checked against the textbooks.{" "}
               {LESSONS_OPEN ? "Lessons open as each animation is finished." : `First lessons open on ${FIRST_LESSONS}.`}
             </p>
           </div>
@@ -388,6 +441,7 @@ export default function SchoolHomepage() {
         </Reveal>
         <Reveal className="mt-10" delay={80}>
           <SnapRow label="Benefits">
+            {/* eslint-disable-next-line no-unused-vars */}
             {BENEFITS.map(({ icon: Icon, title, body }) => (
               <article key={title} className="sh-card h-full p-6">
                 <span className="grid h-12 w-12 place-items-center rounded-full bg-[var(--school-soft)] text-2xl text-[var(--school-ink)]">
@@ -432,6 +486,8 @@ export default function SchoolHomepage() {
         <LessonScrolly />
       </section>
 
+      <SchoolTeaser />
+
       {/* 5. The two guides */}
       <div className="band-sun">
         <section aria-labelledby="guides-heading" className="site-container py-12 md:py-16">
@@ -440,6 +496,7 @@ export default function SchoolHomepage() {
           </Reveal>
           <Reveal className="mt-10" delay={80}>
             <SnapRow label="Guides" columns="md:grid-cols-2">
+              {/* eslint-disable-next-line no-unused-vars */}
               {GUIDES.map(({ name, role, Art, tone, body }) => (
                 <article key={name} className="sh-card flex h-full flex-col gap-4 p-6 md:flex-row md:items-center">
                   <Art className="h-40 w-40 shrink-0 self-center" />
@@ -460,7 +517,7 @@ export default function SchoolHomepage() {
         <Reveal>
           <h2 id="classes-heading" className="heading-2 max-w-[680px]">What is covered</h2>
           <p className="title-1 mt-4 max-w-[680px] text-ink-muted">
-            {TOTALS.lessons} lessons across {TOTALS.chapters} chapters of the new NCERT books for the 2025 to 2026 session. Classes I to VII will follow.
+            <CountUpNumber value={TOTALS.lessons} /> lessons across <CountUpNumber value={TOTALS.chapters} /> chapters of the new NCERT books for the 2025 to 2026 session. Classes I to VII will follow.
           </p>
         </Reveal>
         <Reveal delay={80}>
@@ -468,36 +525,8 @@ export default function SchoolHomepage() {
         </Reveal>
       </section>
 
-      {/* 7. Pilot testers: appears only once real, consented names are added to data/pilotTesters.js */}
-      {PILOT_TESTERS.length > 0 && (
-        <div className="band-sky">
-          <section aria-labelledby="pilot-heading" className="site-container py-12 md:py-16">
-            <Reveal>
-              <h2 id="pilot-heading" className="heading-2 max-w-[680px]">Tried by our pilot testers</h2>
-              <p className="title-1 mt-4 max-w-[680px] text-ink-muted">Reviews from people who tried Kanthast during our pilot, shown with their permission.</p>
-            </Reveal>
-            <Reveal className="mt-8" delay={80}>
-              <FocusCarousel label="Pilot tester reviews" autoplayMs={7000} slideWidth="min(80vw, 460px)">
-                {PILOT_TESTERS.map((person) => (
-                  <figure key={person.name} className="sh-card flex h-full flex-col gap-6 p-6 md:p-8">
-                    <Quotes aria-hidden="true" weight="fill" className="text-4xl text-[var(--school)]" />
-                    <blockquote className="title-1 text-ink">{person.quote}</blockquote>
-                    <figcaption className="mt-auto flex items-center gap-3">
-                      <span aria-hidden="true" className="grid h-11 w-11 place-items-center rounded-full bg-[var(--school-soft)] text-lg font-semibold text-[var(--school-ink)]" style={{ fontFamily: "var(--font-heading)" }}>
-                        {person.name[0]}
-                      </span>
-                      <span>
-                        <span className="body-1 block text-ink">{person.name}</span>
-                        <span className="caption-1 block text-ink-muted">{person.role}</span>
-                      </span>
-                    </figcaption>
-                  </figure>
-                ))}
-              </FocusCarousel>
-            </Reveal>
-          </section>
-        </div>
-      )}
+      {/* 7. Pilot testers: centered 3D perspective carousel */}
+      <PilotSection people={PILOT_TESTERS} />
 
       {/* 8. For parents: three benefits, then what is coming next, as one carousel */}
       <div className="band-mint">
@@ -507,6 +536,7 @@ export default function SchoolHomepage() {
           </Reveal>
           <Reveal className="mt-8" delay={80}>
             <FocusCarousel label="What parents get" slideWidth="min(78vw, 380px)">
+              {/* eslint-disable-next-line no-unused-vars */}
               {FOR_PARENTS.map(({ icon: Icon, title, body }) => (
                 <article key={title} className="sh-card h-full p-6 md:p-8">
                   <span className="grid h-12 w-12 place-items-center rounded-full bg-[#e3f6ee] text-2xl text-[#0b6b4a]">

@@ -1,9 +1,12 @@
 import { Helmet } from "react-helmet-async";
+// eslint-disable-next-line no-unused-vars
 import { motion } from "framer-motion";
 import { useNavigate } from "react-router-dom";
 import { SITE_URL } from "../utils/seo";
 import { Eyebrow, Accent } from "../components/ui/Brandmarks";
 import { FaArrowRight, FaGraduationCap } from "react-icons/fa6";
+import TiltCard3D from "../components/home/TiltCard3D";
+import SCHOOL_CATALOG from "../data/schoolCatalog";
 
 const fadeUp = {
   hidden: { opacity: 0, y: 24 },
@@ -66,29 +69,42 @@ export default function Courses() {
             </motion.div>
           </motion.div>
 
-          <motion.div
-            variants={fadeUp}
-            initial="hidden"
-            animate="show"
-            className="rounded-sheet border border-[#edf1fa] bg-surface p-7 text-ink shadow-e5"
-          >
-            <p className="inline-flex rounded-full bg-[#fff4db] px-3 py-1 text-sm font-bold text-[#8a5a00]">Annual access</p>
-            <div className="mt-4 flex items-end gap-3">
-              <span className="kx-title text-5xl">Rs 5,000</span>
-              <span className="pb-2 text-ink-muted">per class</span>
-            </div>
-            <p className="mt-4 text-ink-muted">
-              Use the class selector in the Library to switch the school catalogue. A subscription unlocks the chosen class in the Library and Dashboard.
-            </p>
-            <button
-              type="button"
-              onClick={() => navigate("/library")}
-              className="bh-btn bh-btn-primary mt-6 w-full"
+          <motion.div variants={fadeUp} initial="hidden" animate="show">
+            <TiltCard3D
+              as="div"
+              className="rounded-sheet border border-[#edf1fa] bg-surface p-7 text-ink shadow-e5"
             >
-              Open the School Library
-              <FaArrowRight aria-hidden="true" className="text-[0.8em]" />
-            </button>
+              <p className="inline-flex rounded-full bg-[#fff4db] px-3 py-1 text-sm font-bold text-[#8a5a00]">Annual access</p>
+              <div className="mt-4 flex items-end gap-3">
+                <span className="kx-title text-5xl">Rs 5,000</span>
+                <span className="pb-2 text-ink-muted">per class</span>
+              </div>
+              <p className="mt-4 text-ink-muted">
+                Use the class selector in the Library to switch the school catalogue. A subscription unlocks the chosen class in the Library and Dashboard.
+              </p>
+              <button
+                type="button"
+                onClick={() => navigate("/library")}
+                className="bh-btn bh-btn-primary mt-6 w-full"
+              >
+                Open the School Library
+                <FaArrowRight aria-hidden="true" className="text-[0.8em]" />
+              </button>
+            </TiltCard3D>
           </motion.div>
+        </div>
+
+        <div className="site-container pb-16">
+          <div className="grid gap-4 md:grid-cols-3">
+            {SCHOOL_CATALOG.classes.map((cls) => (
+              <div key={cls.id} className="rounded-card border border-line bg-surface p-6 shadow-sm">
+                <p className="text-xs font-bold uppercase tracking-wider text-[var(--school-ink)]">{cls.name}</p>
+                <p className="mt-2 text-2xl font-bold tabular-nums text-ink">{cls.lessons} lessons</p>
+                <p className="text-sm text-ink-muted">{cls.chapters} NCERT chapters</p>
+                <p className="mt-3 text-xs leading-relaxed text-ink-muted">{cls.subjects.join(" · ")}</p>
+              </div>
+            ))}
+          </div>
         </div>
       </section>
     </div>

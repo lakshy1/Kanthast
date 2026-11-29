@@ -1,10 +1,13 @@
+// eslint-disable-next-line no-unused-vars
 import { motion } from "framer-motion";
 import { Eyebrow } from "../components/ui/Brandmarks";
 import { useLocation, Link } from "react-router-dom";
-import { useEffect, useMemo, useState } from "react";
-import { FaArrowLeft, FaBookOpen, FaClock, FaLayerGroup, FaRegCheckCircle } from "react-icons/fa";
+import { useMemo, useState } from "react";
+import { useQuery } from "@tanstack/react-query";
+import { FaArrowLeft, FaBookOpen, FaClock, FaLayerGroup, FaRegCheckCircle, FaPlay, FaMicrophone, FaRobot } from "react-icons/fa";
 import { getSchoolLectureDetails } from "../utils/schoolCatalogData";
 import { SummaryPageSkeleton } from "../components/DataLoaderSkeletons";
+import useDelayedLoading from "../hooks/useDelayedLoading";
 
 function useLectureQuery() {
   const { search } = useLocation();
@@ -22,44 +25,32 @@ function useLectureQuery() {
 
 export default function SummaryPage() {
   const data = useLectureQuery();
-  const [summary, setSummary] = useState("");
-  const [loadError, setLoadError] = useState("");
-  const [loading, setLoading] = useState(Boolean(data.subjectId && data.chapterId && data.videoId));
+  const [checkedSteps, setCheckedSteps] = useState([false, false, false]);
+  const hasParams = Boolean(data.subjectId && data.chapterId && data.videoId);
 
-  useEffect(() => {
-    let mounted = true;
-    if (!data.subjectId || !data.chapterId || !data.videoId) {
-      setLoading(false);
-      return undefined;
-    }
+  const {
+    data: lectureData,
+    isLoading,
+    isError,
+    refetch,
+  } = useQuery({
+    queryKey: ["schoolSummary", data.subjectId, data.chapterId, data.videoId],
+    queryFn: () =>
+      getSchoolLectureDetails({
+        subjectId: data.subjectId,
+        chapterId: data.chapterId,
+        videoId: data.videoId,
+      }),
+    enabled: hasParams,
+    staleTime: 5 * 60 * 1000,
+  });
 
-    (async () => {
-      try {
-        setLoading(true);
-        const response = await getSchoolLectureDetails({
-          subjectId: data.subjectId,
-          chapterId: data.chapterId,
-          videoId: data.videoId,
-        });
-        if (!mounted) return;
-        setSummary(response.video?.summary || "");
-        setLoadError("");
-      } catch {
-        if (!mounted) return;
-        setSummary("");
-        // Distinguish "request failed" from "nothing written yet" — the catch
-        // block previously fell through to the same empty state, so a server
-        // outage was indistinguishable from unpublished notes.
-        setLoadError("We couldn't load this summary. Check your connection and try again.");
-      } finally {
-        if (mounted) setLoading(false);
-      }
-    })();
+  const loading = useDelayedLoading(hasParams && isLoading, 200);
+  const summary = lectureData?.video?.summary || "";
+  const loadError = isError ? "We couldn't load this summary. Check your connection and try again." : "";
 
-    return () => {
-      mounted = false;
-    };
-  }, [data.subjectId, data.chapterId, data.videoId]);
+  const toggleStep = (idx) =>
+    setCheckedSteps((prev) => prev.map((v, i) => (i === idx ? !v : v)));
 
   const isFallback = !summary.trim();
 
@@ -128,7 +119,7 @@ export default function SummaryPage() {
                   </p>
                   <button
                     type="button"
-                    onClick={() => window.location.reload()}
+                    onClick={() => refetch()}
                     className="btn-secondary mt-4"
                   >
                     Try again
@@ -168,13 +159,51 @@ export default function SummaryPage() {
             >
               <h3 className="text-xl font-bold text-ink">Quick Revision Sprint</h3>
               <p className="mt-3 text-ink-muted">
-                Use this mini plan right after watching to lock in retention.
+                Use this interactive checklist right after watching to lock in retention.
               </p>
-              <ol className="mt-5 space-y-3 text-ink-muted">
-                <li className="rounded-control bg-surface/80 border border-blue-100 px-4 py-3">1. Read summary once.</li>
-                <li className="rounded-control bg-surface/80 border border-blue-100 px-4 py-3">2. Say key points out loud.</li>
-                <li className="rounded-control bg-surface/80 border border-blue-100 px-4 py-3">3. Test yourself in 2 minutes.</li>
+              <ol className="mt-5 space-y-2.5">
+                {["1. Read summary once.", "2. Say key points out loud.", "3. Test yourself in 2 minutes."].map((stepLabel, idx) => (
+                  <li key={stepLabel}>
+                    <button
+                      type="button"
+                      onClick={() => toggleStep(idx)}
+                      className={`flex w-full items-center gap-3 rounded-control border px-4 py-3 text-left text-sm transition ${
+                        checkedSteps[idx]
+                          ? "border-emerald-300 bg-emerald-50/80 text-emerald-900 line-through"
+                          : "border-blue-100 bg-surface/85 text-ink-muted hover:border-blue-300"
+                      }`}
+                    >
+                      <FaRegCheckCircle className={checkedSteps[idx] ? "text-emerald-600" : "text-blue-400"} />
+                      <span>{stepLabel}</span>
+                    </button>
+                  </li>
+                ))}
               </ol>
+
+              <div className="mt-6 grid gap-2.5">
+                {hasParams && (
+                  <Link
+                    to={`/video?module=${encodeURIComponent(data.module)}&section=${encodeURIComponent(data.section)}&title=${encodeURIComponent(data.title)}&duration=${encodeURIComponent(data.duration)}&subjectId=${encodeURIComponent(data.subjectId)}&chapterId=${encodeURIComponent(data.chapterId)}&videoId=${encodeURIComponent(data.videoId)}`}
+                    className="btn-primary inline-flex w-full items-center justify-center gap-2 text-sm"
+                  >
+                    <FaPlay className="text-xs" /> Watch Lecture
+                  </Link>
+                )}
+                <div className="grid grid-cols-2 gap-2">
+                  <Link
+                    to="/practice/viva"
+                    className="btn-secondary inline-flex items-center justify-center gap-1.5 text-xs"
+                  >
+                    <FaMicrophone /> Voice Viva
+                  </Link>
+                  <Link
+                    to="/chat"
+                    className="btn-secondary inline-flex items-center justify-center gap-1.5 text-xs"
+                  >
+                    <FaRobot /> Ask AI
+                  </Link>
+                </div>
+              </div>
             </motion.aside>
           </div>
         )}
