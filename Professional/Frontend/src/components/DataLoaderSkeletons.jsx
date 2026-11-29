@@ -1,5 +1,20 @@
+// eslint-disable-next-line no-unused-vars
+import { motion, useReducedMotion } from "framer-motion";
+
 function SkeletonBlock({ className = "" }) {
-  return <div className={`animate-pulse rounded-xl bg-line ${className}`} />;
+  const reduce = useReducedMotion();
+  return (
+    <div className={`relative overflow-hidden rounded-xl bg-line/70 ${className}`}>
+      {!reduce && (
+        <motion.div
+          aria-hidden="true"
+          animate={{ x: ["-100%", "100%"] }}
+          transition={{ repeat: Infinity, duration: 1.4, ease: "linear" }}
+          className="absolute inset-0 bg-gradient-to-r from-transparent via-white/30 to-transparent"
+        />
+      )}
+    </div>
+  );
 }
 
 export function ProfileSkeleton() {

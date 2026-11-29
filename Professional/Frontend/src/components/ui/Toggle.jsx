@@ -1,4 +1,6 @@
 import { useId } from "react";
+// eslint-disable-next-line no-unused-vars
+import { motion, useReducedMotion } from "framer-motion";
 
 /**
  * Accessible switch.
@@ -20,6 +22,7 @@ export default function Toggle({
   id,
 }) {
   const autoId = useId();
+  const reduce = useReducedMotion();
   const switchId = id || `toggle-${autoId}`;
   const descId = description ? `${switchId}-desc` : undefined;
 
@@ -52,15 +55,21 @@ export default function Toggle({
                     disabled:cursor-not-allowed disabled:opacity-60
                     ${checked ? "bg-brand" : "bg-line-strong"}`}
       >
-        <span
-          className={`flex h-5 w-5 items-center justify-center rounded-full bg-white
-                      text-micro font-bold text-ink shadow-e1
-                      transition-transform duration-fast ease-brand
-                      ${checked ? "translate-x-6" : "translate-x-1"}`}
+        <motion.span
+          layout
+          animate={{ x: checked ? 24 : 4 }}
+          whileTap={reduce || disabled ? undefined : { scaleX: 1.25 }}
+          transition={
+            reduce
+              ? { duration: 0 }
+              : { type: "spring", stiffness: 520, damping: 32 }
+          }
+          className="flex h-5 w-5 items-center justify-center rounded-full bg-white
+                      text-micro font-bold text-ink shadow-e1"
           aria-hidden="true"
         >
           {checked ? "✓" : ""}
-        </span>
+        </motion.span>
       </button>
     </div>
   );
