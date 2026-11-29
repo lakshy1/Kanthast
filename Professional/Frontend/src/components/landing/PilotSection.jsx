@@ -52,10 +52,10 @@ export default function PilotSection({ people }) {
       <div className="site-container">
         <Reveal>
           <p className="kx-eyebrow">Pilot testers</p>
-          <h2 id="pilot-heading" className="mt-4 max-w-[680px] text-3xl font-bold tracking-tight [text-wrap:balance] md:text-5xl">
+          <h2 id="pilot-heading" className="mt-4 text-3xl font-bold tracking-tight [text-wrap:balance] md:text-5xl">
             What our pilot testers say.
           </h2>
-          <p className="mt-4 max-w-xl text-lg leading-7 text-ink-muted [text-wrap:pretty]">
+          <p className="mt-4 max-w-4xl text-lg leading-7 text-ink-muted [text-wrap:pretty]">
             Words from people who tried Kanthast during our pilot, shown with their permission.
           </p>
         </Reveal>

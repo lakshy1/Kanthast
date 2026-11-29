@@ -47,7 +47,7 @@ export default function SchoolTeaser() {
         <div className="flex flex-wrap items-end justify-between gap-4">
           <div>
             <p className="caption-3 text-[var(--school-ink)]">Try an NCERT idea</p>
-            <h2 id="school-teaser-heading" className="heading-2 mt-1 max-w-[680px]">
+            <h2 id="school-teaser-heading" className="heading-2 mt-1">
               Play with it, then check yourself
             </h2>
           </div>

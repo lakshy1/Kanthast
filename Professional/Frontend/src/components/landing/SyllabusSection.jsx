@@ -12,7 +12,7 @@ export default function SyllabusSection({ subjects, totals }) {
         <div className="grid gap-10 lg:grid-cols-12 lg:gap-16">
           <div className="lg:col-span-5 lg:sticky lg:top-28 lg:self-start">
             <p className="kx-eyebrow">Syllabus</p>
-            <h2 id="syllabus-heading" className="mt-4 max-w-[680px] text-3xl font-bold tracking-tight text-ink [text-wrap:balance] md:text-5xl">
+            <h2 id="syllabus-heading" className="mt-4 text-3xl font-bold tracking-tight text-ink [text-wrap:balance] md:text-5xl">
               {totals.chapters} chapters across {totals.subjects} subjects, mapped.
             </h2>
             <p className="mt-4 max-w-md text-lg leading-7 text-ink-muted [text-wrap:pretty]">

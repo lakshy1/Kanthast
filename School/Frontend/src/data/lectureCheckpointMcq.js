@@ -341,6 +341,18 @@ const EXACT_LESSON_MCQS = {
     correctIndex: 1,
     explanation: "1729 = 1³ + 12³ = 9³ + 10³, the smallest number representable as a sum of two positive cubes in two distinct ways.",
   },
+  "c8-mathematics-ch02-t01": {
+    stem: "A sheet is 0.5 mm thick and every fold doubles the thickness. How thick is it after 6 folds?",
+    options: ["3 mm", "6 mm", "18 mm", "32 mm"],
+    correctIndex: 3,
+    explanation: "Each fold doubles, so 6 folds give 2⁶ × 0.5 = 64 × 0.5 = 32 mm. It is not 6 × 0.5, because doubling is repeated multiplication, not repeated addition.",
+  },
+  "c8-mathematics-ch02-t02": {
+    stem: "What is 5² × 5³?",
+    options: ["5⁵ = 3125", "5⁶ = 15625", "10⁵ = 100000", "25⁵ = 9765625"],
+    correctIndex: 0,
+    explanation: "For the same base, add the exponents: 5² × 5³ = 5²⁺³ = 5⁵ = 3125. The base stays 5, and the exponents are added, not multiplied.",
+  },
 
   // Class 8 Science (Exploring the Investigative World of Science)
   "c8-science-ch01-t01": {

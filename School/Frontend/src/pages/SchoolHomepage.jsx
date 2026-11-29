@@ -418,14 +418,14 @@ export default function SchoolHomepage() {
             <p className="caption-3 inline-flex rounded-full bg-[var(--school-soft)] px-3 py-1 text-[var(--school-ink)]">
               Kanthast School · Classes VIII to X
             </p>
-            <h1 className="heading-1 mt-4 max-w-[680px] text-ink">NCERT chapters for Classes VIII to X, explained in short animated&nbsp;lessons</h1>
-            <p className="title-1 mt-6 max-w-[680px] text-ink-muted">
+            <h1 className="heading-1 mt-4 text-ink">NCERT chapters for Classes VIII to X, explained in short animated&nbsp;lessons</h1>
+            <p className="title-1 mt-6 max-w-4xl text-ink-muted">
               Neo the owl and Zippy the spark walk your child through each chapter of the new NCERT books, one lesson of {SCHOOL_CATALOG.lessonLength} at a time.
             </p>
             <div className="mt-8">
               <CtaBlock />
             </div>
-            <p className="body-2 mt-8 max-w-[56ch] text-ink">
+            <p className="body-2 mt-8 max-w-3xl text-ink">
               <CountUpNumber value={TOTALS.lessons} /> lessons scripted and checked against the textbooks.{" "}
               {LESSONS_OPEN ? "Lessons open as each animation is finished." : `First lessons open on ${FIRST_LESSONS}.`}
             </p>
@@ -437,7 +437,7 @@ export default function SchoolHomepage() {
       {/* 2. Why it works */}
       <section aria-labelledby="why-heading" className="site-container py-12 md:py-16">
         <Reveal>
-          <h2 id="why-heading" className="heading-2 max-w-[680px]">A chapter is long. A lesson should be short.</h2>
+          <h2 id="why-heading" className="heading-2 text-ink">A chapter is long. A lesson should be short.</h2>
         </Reveal>
         <Reveal className="mt-10" delay={80}>
           <SnapRow label="Benefits">
@@ -480,8 +480,8 @@ export default function SchoolHomepage() {
       {/* 4. How a lesson runs: scroll-driven, with a real script as proof */}
       <section aria-labelledby="shape-heading" className="site-container py-12 md:py-16">
         <Reveal>
-          <h2 id="shape-heading" className="heading-2 max-w-[680px]">How every lesson runs</h2>
-          <p className="title-1 mt-4 max-w-[680px] text-ink-muted">Scroll through the four moments of a lesson. This circuit comes from a real Class X Science script.</p>
+          <h2 id="shape-heading" className="heading-2 text-ink">How every lesson runs</h2>
+          <p className="title-1 mt-4 max-w-4xl text-ink-muted">Scroll through the four moments of a lesson. This circuit comes from a real Class X Science script.</p>
         </Reveal>
         <LessonScrolly />
       </section>
@@ -492,7 +492,7 @@ export default function SchoolHomepage() {
       <div className="band-sun">
         <section aria-labelledby="guides-heading" className="site-container py-12 md:py-16">
           <Reveal>
-            <h2 id="guides-heading" className="heading-2 max-w-[680px]">Two guides, in every lesson</h2>
+            <h2 id="guides-heading" className="heading-2 text-ink">Two guides, in every lesson</h2>
           </Reveal>
           <Reveal className="mt-10" delay={80}>
             <SnapRow label="Guides" columns="md:grid-cols-2">
@@ -515,8 +515,8 @@ export default function SchoolHomepage() {
       {/* 6. Coverage: pick a class */}
       <section id="classes" aria-labelledby="classes-heading" className="site-container scroll-mt-28 py-12 md:py-16">
         <Reveal>
-          <h2 id="classes-heading" className="heading-2 max-w-[680px]">What is covered</h2>
-          <p className="title-1 mt-4 max-w-[680px] text-ink-muted">
+          <h2 id="classes-heading" className="heading-2 text-ink">What is covered</h2>
+          <p className="title-1 mt-4 max-w-4xl text-ink-muted">
             <CountUpNumber value={TOTALS.lessons} /> lessons across <CountUpNumber value={TOTALS.chapters} /> chapters of the new NCERT books for the 2025 to 2026 session. Classes I to VII will follow.
           </p>
         </Reveal>
@@ -532,7 +532,7 @@ export default function SchoolHomepage() {
       <div className="band-mint">
         <section id="parents" aria-labelledby="parents-heading" className="site-container scroll-mt-28 py-12 md:py-16">
           <Reveal>
-            <h2 id="parents-heading" className="heading-2 max-w-[680px]">For parents</h2>
+            <h2 id="parents-heading" className="heading-2 text-ink">For parents</h2>
           </Reveal>
           <Reveal className="mt-8" delay={80}>
             <FocusCarousel label="What parents get" slideWidth="min(78vw, 380px)">
@@ -562,8 +562,8 @@ export default function SchoolHomepage() {
           LEGAL REVIEW NEEDED before launch: DPDP Act consent wording and the Privacy Policy link. */}
       <section id="privacy" aria-labelledby="privacy-heading" className="site-container scroll-mt-28 py-12 md:py-16">
         <Reveal>
-          <h2 id="privacy-heading" className="heading-2 max-w-[680px]">Your child's data</h2>
-          <p className="title-1 mt-4 max-w-[680px] text-ink-muted">Plainly, what Kanthast asks for and who can see what.</p>
+          <h2 id="privacy-heading" className="heading-2 text-ink">Your child's data</h2>
+          <p className="title-1 mt-4 max-w-4xl text-ink-muted">Plainly, what Kanthast asks for and who can see what.</p>
         </Reveal>
         <Reveal className="mt-8" delay={80}>
           <ul className="grid gap-4 md:grid-cols-3">
@@ -636,8 +636,8 @@ export default function SchoolHomepage() {
       <div className="band-night">
         <section aria-labelledby="final-heading" className="site-container py-16 text-center md:py-24">
           <Reveal>
-            <h2 id="final-heading" className="heading-2 mx-auto max-w-[680px] text-white">{LESSONS_OPEN ? "Start your first lesson" : `Be ready for ${FIRST_LESSONS}`}</h2>
-            <p className="title-1 mx-auto mt-4 max-w-[680px] text-white/75">
+            <h2 id="final-heading" className="heading-2 mx-auto text-white">{LESSONS_OPEN ? "Start your first lesson" : `Be ready for ${FIRST_LESSONS}`}</h2>
+            <p className="title-1 mx-auto mt-4 max-w-4xl text-white/75">
               {LESSONS_OPEN ? "Create your account and choose your child's class to start watching." : "Set up your account and your child's class today, so the first lesson is one tap away."}
             </p>
             <div className="mt-8">

@@ -51,8 +51,8 @@ export default function PilotSection({ people }) {
     <div className="band-sky">
       <section aria-labelledby="pilot-heading" className="site-container py-14 md:py-20 overflow-x-clip">
         <Reveal>
-          <h2 id="pilot-heading" className="heading-2 max-w-[680px]">Tried by our pilot testers</h2>
-          <p className="title-1 mt-4 max-w-[680px] text-ink-muted">
+          <h2 id="pilot-heading" className="heading-2">Tried by our pilot testers</h2>
+          <p className="title-1 mt-4 max-w-4xl text-ink-muted">
             Reviews from people who tried Kanthast during our pilot, shown with their permission.
           </p>
         </Reveal>

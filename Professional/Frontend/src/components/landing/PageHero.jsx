@@ -24,7 +24,7 @@ export default function PageHero({ kicker, title, accent, lead, children, aside 
             ) : null}
           </h1>
           {lead ? (
-            <p className="mt-6 max-w-2xl text-lg leading-relaxed text-ink-muted md:text-xl">{lead}</p>
+            <p className="mt-6 max-w-4xl text-lg leading-relaxed text-ink-muted md:text-xl">{lead}</p>
           ) : null}
           {children}
         </div>
