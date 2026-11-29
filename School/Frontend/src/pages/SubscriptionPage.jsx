@@ -1,8 +1,10 @@
 import { useState } from "react";
 import { Helmet } from "react-helmet-async";
 import { Link } from "react-router-dom";
+import { FaTimes } from "react-icons/fa";
 // eslint-disable-next-line no-unused-vars
-import { motion, useReducedMotion } from "framer-motion";
+import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
+import PaymentReceiptPrinter from "../components/ui/PaymentReceiptPrinter";
 import {
   getSchoolClassLabel,
   getSelectedSchoolClass,
@@ -23,6 +25,7 @@ export default function SubscriptionPage() {
   });
 
   const [selectedClass, setSelectedClass] = useState(getSelectedSchoolClass());
+  const [receiptOpen, setReceiptOpen] = useState(false);
   const reduce = useReducedMotion();
   const classLabel = getSchoolClassLabel(selectedClass);
   const catalogClass = SCHOOL_CATALOG.classes.find((c) => c.name === classLabel);
@@ -111,6 +114,22 @@ export default function SubscriptionPage() {
               <p className="mt-3 text-center text-xs text-ink-subtle">
                 Online payments open soon. Nothing is charged today.
               </p>
+              <button
+                type="button"
+                onClick={() => setReceiptOpen(true)}
+                className="mt-3 inline-flex w-full items-center justify-center gap-1.5 rounded-control border border-line bg-surface-sunken px-3 py-2 text-xs font-semibold text-ink hover:bg-surface transition"
+              >
+                <FaReceipt className="h-3.5 w-3.5 text-brand" />
+                Preview Sample Receipt
+              </button>
+              <button
+                type="button"
+                onClick={() => setReceiptOpen(true)}
+                className="mt-3 inline-flex w-full items-center justify-center gap-1.5 rounded-control border border-line bg-surface-sunken px-3 py-2 text-xs font-semibold text-ink hover:bg-surface transition"
+              >
+                <FaReceipt className="h-3.5 w-3.5 text-brand" />
+                Preview Sample Receipt
+              </button>
               <Link to="/courses" className="mt-3 block text-center text-sm font-semibold text-brand hover:text-brand-hover">
                 Review all classes
               </Link>
@@ -118,7 +137,106 @@ export default function SubscriptionPage() {
           </div>
 
         </section>
+
+      <AnimatePresence>
+        {receiptOpen && (
+          <motion.div
+            initial={{ opacity: 0 }}
+            animate={{ opacity: 1 }}
+            exit={{ opacity: 0 }}
+            className="fixed inset-0 z-50 flex items-center justify-center bg-black/60 p-4 backdrop-blur-sm"
+            onClick={() => setReceiptOpen(false)}
+          >
+            <motion.div
+              initial={{ scale: 0.96, opacity: 0 }}
+              animate={{ scale: 1, opacity: 1 }}
+              exit={{ scale: 0.96, opacity: 0 }}
+              onClick={(e) => e.stopPropagation()}
+              className="relative w-full max-w-md rounded-sheet border border-line bg-surface p-6 shadow-e5"
+            >
+              <button
+                type="button"
+                aria-label="Close receipt preview"
+                onClick={() => setReceiptOpen(false)}
+                className="absolute right-4 top-4 rounded-full p-2 text-ink-muted hover:bg-surface-sunken hover:text-ink"
+              >
+                <FaTimes className="h-4 w-4" />
+              </button>
+              <PaymentReceiptPrinter
+                merchant="Kanthast School"
+                merchantSubtext="CBSE / ICSE Learning Platform"
+                orderNumber="#KS-4821"
+                paperTheme="cream"
+                items={[
+                  {
+                    name: `${classLabel} Annual Pass`,
+                    description: "All subjects • 1 academic year",
+                    price: catalogClass?.price || "₹1,499",
+                    quantity: 1,
+                  },
+                ]}
+                subtotal={catalogClass?.price || "₹1,499"}
+                total={catalogClass?.price || "₹1,499"}
+                currency="₹"
+                paymentMethod="UPI / Razorpay (Sample)"
+                statusTitle="Sample Receipt"
+                statusSubtitle="Preview of post-payment receipt"
+                message="Thank you for learning with Kanthast School!"
+              />
+            </motion.div>
+          </motion.div>
+        )}
+      </AnimatePresence>
       </div>
+
+      <AnimatePresence>
+        {receiptOpen && (
+          <motion.div
+            initial={{ opacity: 0 }}
+            animate={{ opacity: 1 }}
+            exit={{ opacity: 0 }}
+            className="fixed inset-0 z-50 flex items-center justify-center bg-black/60 p-4 backdrop-blur-sm"
+            onClick={() => setReceiptOpen(false)}
+          >
+            <motion.div
+              initial={{ scale: 0.96, opacity: 0 }}
+              animate={{ scale: 1, opacity: 1 }}
+              exit={{ scale: 0.96, opacity: 0 }}
+              onClick={(e) => e.stopPropagation()}
+              className="relative w-full max-w-md rounded-sheet border border-line bg-surface p-6 shadow-e5"
+            >
+              <button
+                type="button"
+                aria-label="Close receipt preview"
+                onClick={() => setReceiptOpen(false)}
+                className="absolute right-4 top-4 rounded-full p-2 text-ink-muted hover:bg-surface-sunken hover:text-ink"
+              >
+                <FaTimes className="h-4 w-4" />
+              </button>
+              <PaymentReceiptPrinter
+                merchant="Kanthast School"
+                merchantSubtext="CBSE / NCERT Learning Platform"
+                orderNumber="#KS-4821"
+                items={[
+                  {
+                    name: `${classLabel} Annual Pass`,
+                    description: `${catalogClass?.lessonCount || "All"} lessons & Practice Studio`,
+                    price: "₹1,499",
+                    quantity: 1,
+                  },
+                ]}
+                subtotal="₹1,499"
+                total="₹1,499"
+                currency="₹"
+                paymentMethod="UPI / Razorpay (Sample)"
+                statusTitle="Sample Receipt"
+                statusSubtitle="Preview of post-payment receipt"
+                message="Happy learning with Kanthast School!"
+              />
+            </motion.div>
+          </motion.div>
+        )}
+      </AnimatePresence>
     </div>
   );
 }

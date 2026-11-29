@@ -1,8 +1,10 @@
 import { useMemo, useState } from "react";
-import { motion } from "framer-motion";
-import { FaLockOpen, FaRegCalendarAlt, FaStethoscope } from "react-icons/fa";
+// eslint-disable-next-line no-unused-vars
+import { motion, AnimatePresence } from "framer-motion";
+import { FaLockOpen, FaRegCalendarAlt, FaStethoscope, FaReceipt, FaTimes } from "react-icons/fa";
 import { Link } from "react-router-dom";
 import MEDICAL_PLANS from "../data/medicalPlans";
+import PaymentReceiptPrinter from "../components/ui/PaymentReceiptPrinter";
 
 const plans = MEDICAL_PLANS;
 
@@ -23,6 +25,7 @@ export default function SubscriptionPage() {
   });
 
   const hasSubscription = Boolean(user?.subscriptionPurchased);
+  const [receiptPlan, setReceiptPlan] = useState(null);
 
   const subscriptionSummary = useMemo(() => {
     if (!hasSubscription) return "No active subscription";
@@ -93,6 +96,14 @@ export default function SubscriptionPage() {
                     Online payments open soon. Nothing is charged today.
                   </p>
                 )}
+                <button
+                  type="button"
+                  onClick={() => setReceiptPlan(plan)}
+                  className="mt-3 inline-flex w-full items-center justify-center gap-1.5 rounded-control border border-line bg-surface-sunken px-3 py-2 text-xs font-semibold text-ink hover:bg-surface transition"
+                >
+                  <FaReceipt className="h-3.5 w-3.5 text-brand" />
+                  Preview Sample Receipt
+                </button>
               </motion.article>
             ))}
           </div>
@@ -109,6 +120,56 @@ export default function SubscriptionPage() {
           </div>
 
         </motion.div>
-      </div>    </div>
+      </div>
+
+      <AnimatePresence>
+        {receiptPlan && (
+          <motion.div
+            initial={{ opacity: 0 }}
+            animate={{ opacity: 1 }}
+            exit={{ opacity: 0 }}
+            className="fixed inset-0 z-50 flex items-center justify-center bg-black/60 p-4 backdrop-blur-sm"
+            onClick={() => setReceiptPlan(null)}
+          >
+            <motion.div
+              initial={{ scale: 0.96, opacity: 0 }}
+              animate={{ scale: 1, opacity: 1 }}
+              exit={{ scale: 0.96, opacity: 0 }}
+              onClick={(e) => e.stopPropagation()}
+              className="relative w-full max-w-md rounded-sheet border border-line bg-surface p-6 shadow-e5"
+            >
+              <button
+                type="button"
+                aria-label="Close receipt preview"
+                onClick={() => setReceiptPlan(null)}
+                className="absolute right-4 top-4 rounded-full p-2 text-ink-muted hover:bg-surface-sunken hover:text-ink"
+              >
+                <FaTimes className="h-4 w-4" />
+              </button>
+              <PaymentReceiptPrinter
+                merchant="Kanthast Professional"
+                merchantSubtext="Medical Learning Platform"
+                orderNumber="#KP-4821"
+                items={[
+                  {
+                    name: receiptPlan.name || "Pro Medical Plan",
+                    description: receiptPlan.durationLabel || "Full Access",
+                    price: receiptPlan.price || "₹2,999",
+                    quantity: 1,
+                  },
+                ]}
+                subtotal={receiptPlan.price || "₹2,999"}
+                total={receiptPlan.price || "₹2,999"}
+                currency="₹"
+                paymentMethod="UPI / Razorpay (Sample)"
+                statusTitle="Sample Receipt"
+                statusSubtitle="Preview of post-payment receipt"
+                message="Thank you for learning with Kanthast!"
+              />
+            </motion.div>
+          </motion.div>
+        )}
+      </AnimatePresence>
+    </div>
   );
 }
