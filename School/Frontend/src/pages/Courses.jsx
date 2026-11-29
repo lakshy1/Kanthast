@@ -56,7 +56,7 @@ export default function Courses() {
             <motion.h1 variants={fadeUp} className="kx-title kx-page-title mt-5">
               One visual learning plan for Classes <Accent>VIII to X</Accent>
             </motion.h1>
-            <motion.p variants={fadeUp} className="mt-5 max-w-2xl text-lg leading-8 text-ink-muted">
+            <motion.p variants={fadeUp} className="mt-5 text-lg leading-8 text-ink-muted">
               Choose the student's class, unlock the annual course, and let them learn with visual chapters,
               checkpoints and a dashboard that keeps progress visible.
             </motion.p>

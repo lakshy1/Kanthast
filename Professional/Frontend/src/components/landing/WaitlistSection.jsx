@@ -18,11 +18,11 @@ export default function WaitlistSection({ plansLine, startHref, startLabel }) {
           <h2 id="home-waitlist-heading" className="mt-4 text-3xl font-bold tracking-tight [text-wrap:balance] md:text-5xl">
             Be first when lectures open.
           </h2>
-          <p className="mt-4 max-w-4xl text-lg leading-7 text-ink-muted [text-wrap:pretty]">
+          <p className="mt-4 text-lg leading-7 text-ink-muted [text-wrap:pretty]">
             Medical lectures for NEET PG, INI CET and USMLE, laid out subject by subject. Leave your email and we will tell you the day the first ones publish.
           </p>
           <ProWaitlist />
-          <p className="mt-8 max-w-3xl text-sm leading-5 text-ink-muted">
+          <p className="mt-8 text-sm leading-5 text-ink-muted">
             Planned plans, in rupees: {plansLine}.{" "}
             <Link to="/pricing" className="font-semibold text-brand underline-offset-4 hover:underline">What every plan includes</Link>
           </p>

@@ -57,7 +57,7 @@ export default function SubscriptionPage() {
               <h1 className="kx-title mt-4 text-3xl md:text-5xl">
                 Choose class. Pay once. Learn all <Accent>year</Accent>
               </h1>
-              <p className="mt-3 max-w-2xl text-ink-muted">
+              <p className="mt-3 text-ink-muted">
                 Annual access unlocks the selected class content in the Library and Dashboard. Each student gets one
                 focused class plan for clean progress tracking.
               </p>

@@ -43,7 +43,7 @@ export default function WaitlistSection() {
     <section id="waitlist" aria-labelledby="waitlist-heading" className="kx-section">
       <div className="kx-panel mx-auto max-w-[720px] text-center">
         <h2 id="waitlist-heading" className="text-3xl font-bold text-[var(--bh-ink)] md:text-4xl">Join the waitlist</h2>
-        <p className="mx-auto mt-3 max-w-[48ch] text-[var(--bh-muted,#4b5a75)]">
+        <p className="mx-auto mt-3 text-[var(--bh-muted,#4b5a75)]">
           First lessons open on 1 December 2026. Leave your email and we will tell you when your lessons are ready.
         </p>
 

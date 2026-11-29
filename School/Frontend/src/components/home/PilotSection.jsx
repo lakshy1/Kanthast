@@ -52,7 +52,7 @@ export default function PilotSection({ people }) {
       <section aria-labelledby="pilot-heading" className="site-container py-14 md:py-20 overflow-x-clip">
         <Reveal>
           <h2 id="pilot-heading" className="heading-2">Tried by our pilot testers</h2>
-          <p className="title-1 mt-4 max-w-4xl text-ink-muted">
+          <p className="title-1 mt-4 text-ink-muted">
             Reviews from people who tried Kanthast during our pilot, shown with their permission.
           </p>
         </Reveal>

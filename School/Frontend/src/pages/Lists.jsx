@@ -396,7 +396,7 @@ export default function Lists() {
               <div>
                 <Eyebrow>Kanthast School Library</Eyebrow>
                 <h1 className="kx-title mt-3 text-2xl md:text-3xl">Select a class and explore <Accent>topics</Accent></h1>
-                <p className="mt-2 max-w-2xl text-sm leading-6 text-ink-muted">
+                <p className="mt-2 text-sm leading-6 text-ink-muted">
                   Each subject opens chapter-wise topics with Notes and Video for every lesson.
                   Free accounts can open the first 10 topics — full access unlocks after subscription.
                 </p>

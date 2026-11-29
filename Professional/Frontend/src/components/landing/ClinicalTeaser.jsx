@@ -57,7 +57,7 @@ export default function ClinicalTeaser() {
             <h2 id="clinical-teaser-heading" className="mt-2 text-3xl font-bold tracking-tight text-ink md:text-4xl">
               Test one high-yield concept.
             </h2>
-            <p className="mt-2 max-w-4xl text-base text-ink-muted">
+            <p className="mt-2 text-base text-ink-muted">
               Explore the interactive model, then answer one NEET-PG / USMLE style question.
             </p>
           </div>

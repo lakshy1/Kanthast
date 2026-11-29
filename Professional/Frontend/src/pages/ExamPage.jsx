@@ -54,8 +54,8 @@ export default function ExamPage({ slug }) {
 
       <section className="site-container pb-12 pt-16 md:pb-16 md:pt-24">
         <p className="kx-eyebrow">Kanthast Professional</p>
-        <h1 className="mt-4 max-w-3xl text-4xl font-extrabold tracking-tight md:text-6xl">Animated medical lectures for {exam.name}</h1>
-        <p className="mt-5 max-w-2xl text-lg leading-relaxed text-ink-muted">
+        <h1 className="mt-4 text-4xl font-extrabold tracking-tight md:text-6xl">Animated medical lectures for {exam.name}</h1>
+        <p className="mt-5 text-lg leading-relaxed text-ink-muted">
           Short lectures laid out by subject and chapter, with your place saved.{" "}
           {LESSONS_OPEN ? "Lectures open as each video is published." : "Lectures are coming soon and open as each video is published."}
         </p>
@@ -126,8 +126,8 @@ export default function ExamPage({ slug }) {
       {!LESSONS_OPEN && (
       <section id="waitlist" aria-labelledby="exam-waitlist" className="border-t border-line bg-surface py-14 md:py-20">
         <div className="site-container">
-          <h2 id="exam-waitlist" className="max-w-2xl text-3xl font-bold md:text-5xl">Be first when lectures open.</h2>
-          <p className="mt-4 max-w-xl text-lg leading-relaxed text-ink-muted">
+          <h2 id="exam-waitlist" className="text-3xl font-bold md:text-5xl">Be first when lectures open.</h2>
+          <p className="mt-4 text-lg leading-relaxed text-ink-muted">
             Payments are not open, and we will tell you before anything is charged.
           </p>
           <ProWaitlist />

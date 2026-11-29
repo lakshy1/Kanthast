@@ -119,7 +119,7 @@ export default function Courses() {
                 Program 0{index + 1}
               </p>
               <h2 className="mt-3 text-4xl text-ink md:text-5xl">{program.title}</h2>
-              <p className="mt-5 max-w-xl text-lg leading-relaxed text-ink-muted">{program.body}</p>
+              <p className="mt-5 text-lg leading-relaxed text-ink-muted">{program.body}</p>
               <button type="button" onClick={() => navigate("/library")} className="btn-primary mt-8 px-7 text-base">
                 {program.cta}
                 <FaArrowRight aria-hidden="true" />
@@ -134,7 +134,7 @@ export default function Courses() {
       <section className="relative overflow-hidden bg-surface">
         <div aria-hidden="true" className="home-glow home-glow-close" />
         <div className="site-container relative flex flex-col items-start justify-between gap-8 py-20 md:flex-row md:items-center">
-          <h2 className="max-w-2xl text-3xl md:text-5xl">See every planned lecture in the library.</h2>
+          <h2 className="text-3xl md:text-5xl">See every planned lecture in the library.</h2>
           <Link to="/library" className="btn-primary shrink-0 px-7 text-base">
             Browse the library
             <FaArrowRight aria-hidden="true" />

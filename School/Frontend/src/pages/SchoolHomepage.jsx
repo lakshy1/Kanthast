@@ -419,13 +419,13 @@ export default function SchoolHomepage() {
               Kanthast School · Classes VIII to X
             </p>
             <h1 className="heading-1 mt-4 text-ink">NCERT chapters for Classes VIII to X, explained in short animated&nbsp;lessons</h1>
-            <p className="title-1 mt-6 max-w-4xl text-ink-muted">
+            <p className="title-1 mt-6 text-ink-muted">
               Neo the owl and Zippy the spark walk your child through each chapter of the new NCERT books, one lesson of {SCHOOL_CATALOG.lessonLength} at a time.
             </p>
             <div className="mt-8">
               <CtaBlock />
             </div>
-            <p className="body-2 mt-8 max-w-3xl text-ink">
+            <p className="body-2 mt-8 text-ink">
               <CountUpNumber value={TOTALS.lessons} /> lessons scripted and checked against the textbooks.{" "}
               {LESSONS_OPEN ? "Lessons open as each animation is finished." : `First lessons open on ${FIRST_LESSONS}.`}
             </p>
@@ -481,7 +481,7 @@ export default function SchoolHomepage() {
       <section aria-labelledby="shape-heading" className="site-container py-12 md:py-16">
         <Reveal>
           <h2 id="shape-heading" className="heading-2 text-ink">How every lesson runs</h2>
-          <p className="title-1 mt-4 max-w-4xl text-ink-muted">Scroll through the four moments of a lesson. This circuit comes from a real Class X Science script.</p>
+          <p className="title-1 mt-4 text-ink-muted">Scroll through the four moments of a lesson. This circuit comes from a real Class X Science script.</p>
         </Reveal>
         <LessonScrolly />
       </section>
@@ -516,7 +516,7 @@ export default function SchoolHomepage() {
       <section id="classes" aria-labelledby="classes-heading" className="site-container scroll-mt-28 py-12 md:py-16">
         <Reveal>
           <h2 id="classes-heading" className="heading-2 text-ink">What is covered</h2>
-          <p className="title-1 mt-4 max-w-4xl text-ink-muted">
+          <p className="title-1 mt-4 text-ink-muted">
             <CountUpNumber value={TOTALS.lessons} /> lessons across <CountUpNumber value={TOTALS.chapters} /> chapters of the new NCERT books for the 2025 to 2026 session. Classes I to VII will follow.
           </p>
         </Reveal>
@@ -563,7 +563,7 @@ export default function SchoolHomepage() {
       <section id="privacy" aria-labelledby="privacy-heading" className="site-container scroll-mt-28 py-12 md:py-16">
         <Reveal>
           <h2 id="privacy-heading" className="heading-2 text-ink">Your child's data</h2>
-          <p className="title-1 mt-4 max-w-4xl text-ink-muted">Plainly, what Kanthast asks for and who can see what.</p>
+          <p className="title-1 mt-4 text-ink-muted">Plainly, what Kanthast asks for and who can see what.</p>
         </Reveal>
         <Reveal className="mt-8" delay={80}>
           <ul className="grid gap-4 md:grid-cols-3">
@@ -637,7 +637,7 @@ export default function SchoolHomepage() {
         <section aria-labelledby="final-heading" className="site-container py-16 text-center md:py-24">
           <Reveal>
             <h2 id="final-heading" className="heading-2 mx-auto text-white">{LESSONS_OPEN ? "Start your first lesson" : `Be ready for ${FIRST_LESSONS}`}</h2>
-            <p className="title-1 mx-auto mt-4 max-w-4xl text-white/75">
+            <p className="title-1 mx-auto mt-4 text-white/75">
               {LESSONS_OPEN ? "Create your account and choose your child's class to start watching." : "Set up your account and your child's class today, so the first lesson is one tap away."}
             </p>
             <div className="mt-8">

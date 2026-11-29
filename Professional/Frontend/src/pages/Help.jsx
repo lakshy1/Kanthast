@@ -16,7 +16,7 @@ export default function Help() {
       <section className="site-container pb-16 pt-16 md:pt-24">
         <p className="kx-eyebrow">Kanthast Professional</p>
         <h1 className="mt-4 text-4xl font-extrabold tracking-tight md:text-6xl">Help</h1>
-        <p className="mt-4 max-w-xl text-lg text-ink-muted">Every question students ask us. Cannot find yours? <Link to="/contact" className="font-semibold text-brand underline-offset-4 hover:underline">Write to us</Link>.</p>
+        <p className="mt-4 text-lg text-ink-muted">Every question students ask us. Cannot find yours? <Link to="/contact" className="font-semibold text-brand underline-offset-4 hover:underline">Write to us</Link>.</p>
         <div className="mt-10 max-w-3xl divide-y divide-line border-y border-line">
           {FAQS.map((item) => (
             <details key={item.q} className="group">

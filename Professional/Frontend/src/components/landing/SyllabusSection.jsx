@@ -15,7 +15,7 @@ export default function SyllabusSection({ subjects, totals }) {
             <h2 id="syllabus-heading" className="mt-4 text-3xl font-bold tracking-tight text-ink [text-wrap:balance] md:text-5xl">
               {totals.chapters} chapters across {totals.subjects} subjects, mapped.
             </h2>
-            <p className="mt-4 max-w-md text-lg leading-7 text-ink-muted [text-wrap:pretty]">
+            <p className="mt-4 text-lg leading-7 text-ink-muted [text-wrap:pretty]">
               {LESSONS_OPEN
                 ? "Lectures open as each video is published."
                 : "Every chapter is laid out and named. Lectures are coming soon and open as each video is published."}

@@ -292,7 +292,7 @@ function FaqSection() {
           <h2 id="faq-heading" className="text-4xl text-ink md:text-6xl">
             FAQ
           </h2>
-          <p className="mt-4 max-w-4xl text-lg leading-relaxed text-ink-muted">
+          <p className="mt-4 text-lg leading-relaxed text-ink-muted">
             The questions students ask first, before they open a single lecture. More on the <Link to="/help" className="font-semibold text-brand underline-offset-4 hover:underline">Help page</Link>.
           </p>
         </div>
@@ -501,7 +501,7 @@ const Homepage = () => {
           <div className="site-container">
             <Reveal>
               <h2 id="home-pricing-heading" className="text-3xl md:text-5xl">One library. Two plans, in rupees.</h2>
-              <p className="mt-4 max-w-4xl text-lg leading-relaxed text-ink-muted">
+              <p className="mt-4 text-lg leading-relaxed text-ink-muted">
                 The same Medicine library serves NEET PG, INI CET and USMLE. Start with a free account.
               </p>
             </Reveal>

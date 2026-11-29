@@ -130,7 +130,7 @@ export default function About() {
           <motion.h2 variants={fadeUp} className="text-4xl text-ink md:text-5xl">
             Our learning philosophy
           </motion.h2>
-          <motion.p variants={fadeUp} className="mt-5 max-w-3xl text-lg leading-relaxed text-ink-muted">
+          <motion.p variants={fadeUp} className="mt-5 text-lg leading-relaxed text-ink-muted">
             Build mental models first. Facts stick better when learners understand patterns, mechanisms, and context
             before they try to memorise details.
           </motion.p>
@@ -154,7 +154,7 @@ export default function About() {
       <section className="relative overflow-hidden bg-surface">
         <div aria-hidden="true" className="home-glow home-glow-close" />
         <div className="site-container relative flex flex-col items-start justify-between gap-8 py-20 md:flex-row md:items-center">
-          <h2 className="max-w-2xl text-3xl md:text-5xl">Ready to learn with more clarity?</h2>
+          <h2 className="text-3xl md:text-5xl">Ready to learn with more clarity?</h2>
           <Link to="/signup" className="btn-primary shrink-0 px-7 text-base">
             Start learning
             <FaArrowRight aria-hidden="true" />
