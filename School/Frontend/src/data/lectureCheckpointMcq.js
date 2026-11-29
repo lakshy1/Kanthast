@@ -353,6 +353,12 @@ const EXACT_LESSON_MCQS = {
     correctIndex: 0,
     explanation: "For the same base, add the exponents: 5² × 5³ = 5²⁺³ = 5⁵ = 3125. The base stays 5, and the exponents are added, not multiplied.",
   },
+  "c8-mathematics-ch02-t03": {
+    stem: "What is the value of 3⁻²?",
+    options: ["−9", "1/6", "1/9", "9"],
+    correctIndex: 2,
+    explanation: "A negative exponent means the reciprocal of the positive power: 3⁻² = 1/3² = 1/9. A negative exponent makes a fraction, not a negative number, so 3⁻² is not −9.",
+  },
 
   // Class 8 Science (Exploring the Investigative World of Science)
   "c8-science-ch01-t01": {
