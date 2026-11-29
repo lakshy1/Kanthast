@@ -266,7 +266,7 @@ function App() {
     // overrode a user's OS-level accessibility preference.
     <PersistQueryClientProvider client={queryClient} persistOptions={{ persister: idbPersister }}>
     <MotionConfig reducedMotion={settings.reduceMotion ? "always" : "user"}>
-      <div className={`min-h-screen w-screen bg-surface-sunken text-ink${isSkyTheme ? " kb-sky" : ""}`}>
+      <div className={`min-h-[100dvh] w-full bg-surface-sunken text-ink${isSkyTheme ? " kb-sky" : ""}`}>
         {isSkyTheme && <div aria-hidden="true" className="kb-sky-bg" />}
         {/* Keyboard users reach content without tabbing the whole navbar. */}
         <a

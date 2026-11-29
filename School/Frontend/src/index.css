@@ -134,8 +134,27 @@
 
   /* clip, not hidden: `hidden` turns <body> into a scroll container that never
      scrolls, which silently breaks every position: sticky element on the site. */
+  html {
+    -webkit-tap-highlight-color: transparent;
+  }
+
   html, body {
     overflow-x: clip;
+    overscroll-behavior: none;
+  }
+
+  button, a, [role="button"], input, select, textarea {
+    touch-action: manipulation;
+  }
+
+  button, [role="button"] {
+    user-select: none;
+  }
+
+  @media (pointer: coarse) {
+    input, textarea, select {
+      font-size: 16px;
+    }
   }
 
   body {

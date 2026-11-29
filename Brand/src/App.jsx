@@ -75,7 +75,7 @@ export default function App() {
 
   return (
     <MotionConfig reducedMotion={settings.reduceMotion ? "always" : "user"}>
-      <div className="min-h-screen w-full text-ink" style={{ background: "#eef3fd" }}>
+      <div className="min-h-[100svh] w-full text-ink" style={{ background: "#eef3fd" }}>
         <a
           href="#main-content"
           className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[10001]
