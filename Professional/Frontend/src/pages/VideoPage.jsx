@@ -18,6 +18,8 @@ import { VideoMetaSkeleton, VideoPageSkeleton } from "../components/DataLoaderSk
 import { getPlaybackRate, trackAnalyticsEvent, useAppSettings } from "../utils/settings";
 import { API_BASE_URL } from "../utils/apiBase";
 import SecurePlayer from "../components/player/SecurePlayer";
+import VideoMcqCheckpoint from "../components/player/VideoMcqCheckpoint";
+import { getCheckpointMcq } from "../data/lectureCheckpointMcq";
 import {
   getResumeSeconds,
   saveProgress,
@@ -640,6 +642,55 @@ function LecturePage() {
   const catalogVideo = located.index >= 0 ? located.videos[located.index] : null;
   const displayTitle = dbTitle || catalogVideo?.name || data.title;
   const displayDuration = catalogVideo?.duration || data.duration;
+
+  const [mcqOpenVideoId, setMcqOpenVideoId] = useState(null);
+  const mcqOpen = mcqOpenVideoId === (data.videoId || "__active__");
+  const mcqTriggeredRef = useRef(false);
+
+  useEffect(() => {
+    mcqTriggeredRef.current = false;
+  }, [data.videoId]);
+
+  const checkpointMcq = getCheckpointMcq({
+    videoId: data.videoId,
+    title: displayTitle,
+    section: chapterName,
+    module: subjectName,
+  });
+
+  const maybeTriggerMcq = useCallback((el) => {
+    if (!el || !el.duration || mcqTriggeredRef.current) return;
+    const remaining = el.duration - el.currentTime;
+    if (el.duration > 12 && remaining <= 10 && remaining > 0) {
+      mcqTriggeredRef.current = true;
+      el.pause?.();
+      setMcqOpenVideoId(data.videoId || "__active__");
+    }
+  }, [data.videoId]);
+
+  const handleCloseMcq = useCallback(() => {
+    setMcqOpenVideoId(null);
+    videoRef.current?.play?.().catch(() => {});
+  }, []);
+
+  const handleRewatchFromStart = useCallback(() => {
+    setMcqOpenVideoId(null);
+    mcqTriggeredRef.current = false;
+    const el = videoRef.current;
+    if (el) {
+      el.currentTime = 0;
+      el.play?.().catch(() => {});
+    }
+  }, []);
+
+  const mcqOverlay = (
+    <VideoMcqCheckpoint
+      open={mcqOpen}
+      mcq={checkpointMcq}
+      onClose={handleCloseMcq}
+      onRewatch={handleRewatchFromStart}
+    />
+  );
   const otherLecturesReady = located.videos.some(
     (video, index) => index !== located.index && hasPlayableLink(video)
   );
@@ -873,6 +924,7 @@ function LecturePage() {
           setMediaError("");
         }}
         onProgress={(el) => {
+          maybeTriggerMcq(el);
           if (!el.duration || !shouldPersist(el.currentTime)) return;
           saveProgress(data.videoId, el.currentTime, el.duration, {
             title: displayTitle,
@@ -884,6 +936,7 @@ function LecturePage() {
           });
         }}
         onEnded={handleEnded}
+        overlay={mcqOverlay}
       />
     );
   } else if (parsed.type === "file") {
@@ -912,6 +965,7 @@ function LecturePage() {
           onTimeUpdate={() => {
             const el = videoRef.current;
             if (!el || !el.duration) return;
+            maybeTriggerMcq(el);
             if (shouldPersist(el.currentTime)) {
               saveProgress(data.videoId, el.currentTime, el.duration, {
                 title: displayTitle,
@@ -985,6 +1039,7 @@ function LecturePage() {
             </div>
           </div>
         )}
+        {mcqOverlay}
       </div>
     );
   } else if (parsed.type === "youtube") {

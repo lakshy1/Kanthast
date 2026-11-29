@@ -39,6 +39,7 @@ export default function SecurePlayer({
   onLoaded,
   onProgress,
   onEnded,
+  overlay = null,
 }) {
   const ownRef = useRef(null);
   const videoRef = externalRef || ownRef;
@@ -475,6 +476,7 @@ export default function SecurePlayer({
           ))}
         </div>
       )}
+      {overlay}
     </div>
   );
 }
