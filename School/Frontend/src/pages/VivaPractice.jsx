@@ -180,7 +180,7 @@ function VivaReviewModal({ isOpen, onClose, items, conversationLog = [], initial
         <div className="px-6 py-3 border-b border-line bg-surface-sunken flex items-center gap-2 overflow-x-auto">
           <button
             onClick={() => setFilterTab("needs_polish")}
-            className={`px-3.5 py-1.5 rounded-full text-xs font-bold transition-all flex items-center gap-1.5 whitespace-nowrap ${
+            className={`px-3.5 py-1.5 max-md:min-h-touch rounded-full text-xs font-bold transition-all flex items-center gap-1.5 whitespace-nowrap ${
               filterTab === "needs_polish"
                 ? "bg-critical text-white shadow-sm"
                 : "bg-surface text-ink-muted border border-line hover:border-line-strong"
@@ -191,7 +191,7 @@ function VivaReviewModal({ isOpen, onClose, items, conversationLog = [], initial
           </button>
           <button
             onClick={() => setFilterTab("strong")}
-            className={`px-3.5 py-1.5 rounded-full text-xs font-bold transition-all flex items-center gap-1.5 whitespace-nowrap ${
+            className={`px-3.5 py-1.5 max-md:min-h-touch rounded-full text-xs font-bold transition-all flex items-center gap-1.5 whitespace-nowrap ${
               filterTab === "strong"
                 ? "bg-positive text-white shadow-sm"
                 : "bg-surface text-ink-muted border border-line hover:border-line-strong"
@@ -202,7 +202,7 @@ function VivaReviewModal({ isOpen, onClose, items, conversationLog = [], initial
           </button>
           <button
             onClick={() => setFilterTab("all")}
-            className={`px-3.5 py-1.5 rounded-full text-xs font-bold transition-all flex items-center gap-1.5 whitespace-nowrap ${
+            className={`px-3.5 py-1.5 max-md:min-h-touch rounded-full text-xs font-bold transition-all flex items-center gap-1.5 whitespace-nowrap ${
               filterTab === "all"
                 ? "bg-brand text-brand-fg shadow-sm"
                 : "bg-surface text-ink-muted border border-line hover:border-line-strong"
@@ -214,7 +214,7 @@ function VivaReviewModal({ isOpen, onClose, items, conversationLog = [], initial
           {conversationLog.length > 0 && (
             <button
               onClick={() => setFilterTab("transcript")}
-              className={`px-3.5 py-1.5 rounded-full text-xs font-bold transition-all flex items-center gap-1.5 whitespace-nowrap ${
+              className={`px-3.5 py-1.5 max-md:min-h-touch rounded-full text-xs font-bold transition-all flex items-center gap-1.5 whitespace-nowrap ${
                 filterTab === "transcript"
                   ? "bg-violet-600 text-white shadow-sm"
                   : "bg-surface text-ink-muted border border-line hover:border-line-strong"

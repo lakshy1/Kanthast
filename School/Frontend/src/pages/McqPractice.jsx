@@ -959,7 +959,7 @@ function SessionPicker({ onStart, loading: starting }) {
                     type="button"
                     onClick={() => handleOpenPastReview(session._id)}
                     disabled={loadingReviewId === session._id}
-                    className="btn-secondary text-xs py-1.5 px-3 flex items-center gap-1.5 flex-shrink-0"
+                    className="btn-secondary text-xs py-1.5 px-3 max-md:min-h-touch flex items-center gap-1.5 flex-shrink-0"
                   >
                     {loadingReviewId === session._id ? (
                       <span className="w-3.5 h-3.5 border-2 border-current border-t-transparent rounded-full animate-spin" />

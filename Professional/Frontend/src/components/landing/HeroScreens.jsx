@@ -75,7 +75,7 @@ export function DesktopPlayerScreen({ frameSrc }) {
       </div>
 
       <div className="flex min-h-0 flex-1 gap-[17px] px-[17px] pt-[14px]">
-        <div className="w-[370px] shrink-0">
+        <div className="w-full max-w-[370px] shrink-0">
           <p className="flex items-center gap-[5px] text-[8.5px] text-[#586A86]">
             {HERO_CHAPTER.subject} <FaChevronRight className="text-[5px]" /> {HERO_CHAPTER.chapter}
             <FaChevronRight className="text-[5px]" /> {active.name}

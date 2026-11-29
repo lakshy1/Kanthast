@@ -1005,7 +1005,7 @@ function DoubtList({ tab, reloadKey, classLabel, onAsk, askDisabled, countText, 
             <button
               type="button"
               onClick={() => setDrawerOpen(true)}
-              className="inline-flex h-8 items-center gap-1.5 rounded-lg px-2 text-xs font-semibold text-ink-muted transition-colors duration-fast hover:bg-surface-sunken hover:text-ink lg:hidden"
+              className="inline-flex h-8 max-md:min-h-touch items-center gap-1.5 rounded-lg px-2 text-xs font-semibold text-ink-muted transition-colors duration-fast hover:bg-surface-sunken hover:text-ink lg:hidden"
               aria-label="Open filters"
             >
               <FaSlidersH size={12} aria-hidden="true" />
@@ -1068,7 +1068,7 @@ function DoubtList({ tab, reloadKey, classLabel, onAsk, askDisabled, countText, 
               type="button"
               onClick={onAsk}
               disabled={askDisabled}
-              className="inline-flex h-8 items-center gap-1.5 rounded-full bg-brand px-3 text-xs font-bold text-brand-fg shadow-e1 transition-colors hover:bg-brand-hover disabled:cursor-not-allowed disabled:opacity-55 md:hidden"
+              className="inline-flex h-8 max-md:min-h-touch items-center gap-1.5 rounded-full bg-brand px-3 text-xs font-bold text-brand-fg shadow-e1 transition-colors hover:bg-brand-hover disabled:cursor-not-allowed disabled:opacity-55 md:hidden"
             >
               <FaPlus size={9} aria-hidden="true" />
               Ask

@@ -1032,7 +1032,7 @@ export default function Chatbot({ onDraftReady }) {
             <button
               type="button"
               onClick={() => setSidebarOpen(true)}
-              className="inline-flex h-8 w-8 items-center justify-center rounded-lg text-ink-muted transition-colors duration-fast hover:bg-surface-sunken hover:text-ink lg:hidden"
+              className="inline-flex h-8 w-8 max-md:min-h-touch max-md:min-w-touch items-center justify-center rounded-lg text-ink-muted transition-colors duration-fast hover:bg-surface-sunken hover:text-ink lg:hidden"
               aria-label="Open your chats"
               title="Open chats"
             >

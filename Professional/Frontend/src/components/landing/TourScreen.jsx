@@ -433,7 +433,7 @@ function DashboardScene({ p }) {
           <span className="block text-[14px]" style={{ color: C.muted }}>
             {tourPreview.subject} — {tourPreview.chapter} · 1:12 remaining
           </span>
-          <span className="mt-[10px] block h-[6px] w-[520px] rounded-full" style={{ background: C.track }}>
+          <span className="mt-[10px] block h-[6px] w-full max-w-[520px] rounded-full" style={{ background: C.track }}>
             <span className="block h-full w-[88%] rounded-full" style={{ background: C.mint }} />
           </span>
         </span>

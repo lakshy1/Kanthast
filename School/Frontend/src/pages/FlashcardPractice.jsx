@@ -218,7 +218,7 @@ function FlashcardReviewModal({ isOpen, onClose, cardsReviewed = [], initialTab 
         <div className="px-6 py-3 border-b border-line bg-surface-sunken flex items-center gap-2 overflow-x-auto">
           <button
             onClick={() => setFilterTab("mistakes")}
-            className={`px-3.5 py-1.5 rounded-full text-xs font-bold transition-all flex items-center gap-1.5 ${
+            className={`px-3.5 py-1.5 max-md:min-h-touch rounded-full text-xs font-bold transition-all flex items-center gap-1.5 ${
               filterTab === "mistakes"
                 ? "bg-critical text-white shadow-sm"
                 : "bg-surface text-ink-muted border border-line hover:border-line-strong"
@@ -229,7 +229,7 @@ function FlashcardReviewModal({ isOpen, onClose, cardsReviewed = [], initialTab 
           </button>
           <button
             onClick={() => setFilterTab("mastered")}
-            className={`px-3.5 py-1.5 rounded-full text-xs font-bold transition-all flex items-center gap-1.5 ${
+            className={`px-3.5 py-1.5 max-md:min-h-touch rounded-full text-xs font-bold transition-all flex items-center gap-1.5 ${
               filterTab === "mastered"
                 ? "bg-positive text-white shadow-sm"
                 : "bg-surface text-ink-muted border border-line hover:border-line-strong"
@@ -240,7 +240,7 @@ function FlashcardReviewModal({ isOpen, onClose, cardsReviewed = [], initialTab 
           </button>
           <button
             onClick={() => setFilterTab("all")}
-            className={`px-3.5 py-1.5 rounded-full text-xs font-bold transition-all flex items-center gap-1.5 ${
+            className={`px-3.5 py-1.5 max-md:min-h-touch rounded-full text-xs font-bold transition-all flex items-center gap-1.5 ${
               filterTab === "all"
                 ? "bg-brand text-brand-fg shadow-sm"
                 : "bg-surface text-ink-muted border border-line hover:border-line-strong"

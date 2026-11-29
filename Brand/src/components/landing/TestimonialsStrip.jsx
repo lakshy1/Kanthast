@@ -22,6 +22,7 @@ export default function TestimonialsStrip() {
   const reduce = useReducedMotion();
   const remainingMsRef = useRef(AUTOPLAY_MS);
   const startedAtRef = useRef(0);
+  const touchStartXRef = useRef(null);
 
   useEffect(() => {
     remainingMsRef.current = AUTOPLAY_MS;
@@ -60,11 +61,26 @@ export default function TestimonialsStrip() {
       />
 
       <div
-        className="mt-10 select-none"
+        className="mt-10 select-none touch-pan-y"
         onMouseEnter={() => setPaused(true)}
         onMouseLeave={() => setPaused(false)}
         onFocus={() => setPaused(true)}
         onBlur={(e) => !e.currentTarget.contains(e.relatedTarget) && setPaused(false)}
+        onTouchStart={(e) => {
+          touchStartXRef.current = e.touches[0]?.clientX ?? null;
+        }}
+        onTouchEnd={(e) => {
+          if (touchStartXRef.current === null || items.length <= 1) return;
+          const endX = e.changedTouches[0]?.clientX ?? touchStartXRef.current;
+          const delta = endX - touchStartXRef.current;
+          touchStartXRef.current = null;
+          if (Math.abs(delta) < 40) return;
+          setActive((prev) =>
+            delta < 0
+              ? (prev + 1) % items.length
+              : (prev - 1 + items.length) % items.length
+          );
+        }}
       >
         <div
           className="relative mx-auto h-[270px] sm:h-[250px] max-w-4xl"
