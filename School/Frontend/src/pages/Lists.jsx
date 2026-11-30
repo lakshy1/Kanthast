@@ -17,6 +17,7 @@ import {
   schoolClassOptions,
 } from "../utils/schoolCatalogData";
 import { Eyebrow, Accent } from "../components/ui/Brandmarks";
+import LessonNotesModal from "../components/ui/LessonNotesModal";
 
 // Auto-generated school lecture titles all end in "... {chapter name}" (see
 // SUBJECT_TOPIC_PATTERNS in schoolCatalogData.js), which is redundant once the
@@ -42,6 +43,7 @@ export default function Lists() {
   const [colHeight, setColHeight] = useState(null);
   const [isSectionsOpen, setIsSectionsOpen] = useState(false);
   const [isSubjectsOpen, setIsSubjectsOpen] = useState(false);
+  const [activeNotesContext, setActiveNotesContext] = useState(null);
   const token = localStorage.getItem("kanthastSchoolToken") || "";
   const { data: profileData } = useQuery({
     queryKey: ["profile", token],
@@ -357,7 +359,13 @@ export default function Lists() {
               icon={<FaRegFileAlt />}
               locked={access.notesLocked}
               lockedMessage={access.lockedMessage}
-              onClick={() => openLectureResource("summary", moduleName, sec.title, lecture)}
+              onClick={() =>
+                setActiveNotesContext({
+                  lecture,
+                  moduleName,
+                  sectionName: sec.title,
+                })
+              }
               onLockedClick={() => navigate(access.lockedTarget)}
             />
             <ActionButton
@@ -788,6 +796,20 @@ export default function Lists() {
           </AnimatePresence>
         </>
       )}
+
+      <LessonNotesModal
+        open={Boolean(activeNotesContext)}
+        lecture={activeNotesContext?.lecture}
+        moduleName={activeNotesContext?.moduleName}
+        sectionName={activeNotesContext?.sectionName}
+        onWatchVideo={() => {
+          if (!activeNotesContext) return;
+          const { moduleName, sectionName, lecture } = activeNotesContext;
+          setActiveNotesContext(null);
+          openLectureResource("video", moduleName, sectionName, lecture);
+        }}
+        onClose={() => setActiveNotesContext(null)}
+      />
     </div>
   );
 }

@@ -8,6 +8,7 @@ import { FaArrowLeft, FaBookOpen, FaClock, FaLayerGroup, FaRegCheckCircle, FaPla
 import { getSchoolLectureDetails } from "../utils/schoolCatalogData";
 import { SummaryPageSkeleton } from "../components/DataLoaderSkeletons";
 import useDelayedLoading from "../hooks/useDelayedLoading";
+import { getLessonNotesAndMcqs } from "../data/lessonNotesAndMcqs";
 
 function useLectureQuery() {
   const { search } = useLocation();
@@ -26,6 +27,7 @@ function useLectureQuery() {
 export default function SummaryPage() {
   const data = useLectureQuery();
   const [checkedSteps, setCheckedSteps] = useState([false, false, false]);
+  const [selectedAnswers, setSelectedAnswers] = useState({});
   const hasParams = Boolean(data.subjectId && data.chapterId && data.videoId);
 
   const {
@@ -52,10 +54,18 @@ export default function SummaryPage() {
   const toggleStep = (idx) =>
     setCheckedSteps((prev) => prev.map((v, i) => (i === idx ? !v : v)));
 
-  const isFallback = !summary.trim();
+  const notesData = useMemo(
+    () =>
+      getLessonNotesAndMcqs({
+        videoId: data.videoId,
+        title: data.title,
+        section: data.section,
+        module: data.module,
+      }),
+    [data.videoId, data.title, data.section, data.module]
+  );
 
-  // Real summary lines only — the empty case renders a plain "no summary yet"
-  // state rather than invented placeholder notes.
+  // Real summary lines first; fall back to script-extracted key points.
   const bullets = useMemo(
     () =>
       summary
@@ -64,6 +74,9 @@ export default function SummaryPage() {
         .filter(Boolean),
     [summary]
   );
+
+  const displayBullets = bullets.length > 0 ? bullets : notesData.keyPoints;
+  const isFallback = displayBullets.length === 0;
 
   return (
     <div className="min-h-screen bg-[radial-gradient(circle_at_8%_12%,_#e0f2fe,_#f8fafc_40%,_#eef2ff_90%)] px-4 md:px-8 py-8">
@@ -141,12 +154,81 @@ export default function SummaryPage() {
                 </div>
               ) : (
                 <div className="mt-4 space-y-3">
-                  {bullets.map((item, idx) => (
+                  {displayBullets.map((item, idx) => (
                     <div key={idx} className="flex items-start gap-3 rounded-control border border-line bg-surface-sunken p-4">
                       <FaRegCheckCircle className="mt-1 shrink-0 text-brand" />
                       <p className="text-ink-muted">{item}</p>
                     </div>
                   ))}
+                  {notesData.boardTip && (
+                    <div className="mt-4 rounded-control border border-amber-200 bg-amber-50/70 p-4">
+                      <p className="text-xs font-bold uppercase tracking-wider text-amber-800">
+                        Board Tip
+                      </p>
+                      <p className="mt-1 text-sm leading-relaxed text-amber-950">
+                        {notesData.boardTip}
+                      </p>
+                    </div>
+                  )}
+                </div>
+              )}
+
+              {notesData.mcqs.length > 0 && (
+                <div className="mt-7 border-t border-line pt-6">
+                  <div className="flex items-center justify-between gap-3">
+                    <h3 className="text-lg font-bold text-ink">
+                      Quick Topic Practice ({notesData.mcqs.length} {notesData.mcqs.length === 1 ? "Question" : "Questions"})
+                    </h3>
+                    {Object.keys(selectedAnswers).length > 0 && (
+                      <button
+                        type="button"
+                        onClick={() => setSelectedAnswers({})}
+                        className="text-xs font-semibold text-brand hover:underline"
+                      >
+                        Reset
+                      </button>
+                    )}
+                  </div>
+                  <div className="mt-4 space-y-4">
+                    {notesData.mcqs.map((q, qIdx) => {
+                      const chosen = selectedAnswers[qIdx];
+                      const answered = chosen !== undefined;
+                      return (
+                        <div key={qIdx} className="rounded-control border border-line bg-surface-sunken p-4">
+                          <p className="text-sm font-semibold text-ink">
+                            Q{qIdx + 1}. {q.stem}
+                          </p>
+                          <div className="mt-3 grid gap-2">
+                            {q.options.map((opt, oIdx) => {
+                              const isCorrect = oIdx === q.correctIndex;
+                              const isChosen = chosen === oIdx;
+                              let cls = "border-line bg-surface text-ink-muted hover:border-brand/50";
+                              if (answered) {
+                                if (isCorrect) cls = "border-emerald-400 bg-emerald-50 text-emerald-950 font-medium";
+                                else if (isChosen) cls = "border-rose-400 bg-rose-50 text-rose-950";
+                              }
+                              return (
+                                <button
+                                  key={oIdx}
+                                  type="button"
+                                  disabled={answered}
+                                  onClick={() => setSelectedAnswers((prev) => ({ ...prev, [qIdx]: oIdx }))}
+                                  className={`rounded-control border px-3.5 py-2.5 text-left text-sm transition ${cls}`}
+                                >
+                                  {opt}
+                                </button>
+                              );
+                            })}
+                          </div>
+                          {answered && q.explanation && (
+                            <p className="mt-3 text-xs leading-relaxed text-ink-muted">
+                              <span className="font-semibold text-ink">Explanation:</span> {q.explanation}
+                            </p>
+                          )}
+                        </div>
+                      );
+                    })}
+                  </div>
                 </div>
               )}
             </motion.article>

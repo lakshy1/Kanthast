@@ -6,6 +6,7 @@ import { useNavigate, useSearchParams } from "react-router-dom";
 import { getMedicineUsmleContent, getProfile } from "../utils/authApi";
 import { ListsPageSkeleton } from "../components/DataLoaderSkeletons";
 import { useAppSettings } from "../utils/settings";
+import LessonNotesModal from "../components/ui/LessonNotesModal";
 // Lecture titles may end in "... {chapter name}", which is redundant once the
 // chapter is already the section heading directly above each lecture list —
 // every row repeated the full chapter name back at the reader. Trims that
@@ -63,6 +64,7 @@ export default function Lists() {
   const [colHeight, setColHeight] = useState(null);
   const [isSectionsOpen, setIsSectionsOpen] = useState(false);
   const [isSubjectsOpen, setIsSubjectsOpen] = useState(false);
+  const [activeNotesContext, setActiveNotesContext] = useState(null);
   const [profileVersion, setProfileVersion] = useState(0);
   const [watched, setWatched] = useState(() => {
     try { return JSON.parse(localStorage.getItem("kanthastWatched") || "{}"); }
@@ -335,7 +337,13 @@ export default function Lists() {
               icon={<FaRegFileAlt />}
               locked={access.notesLocked}
               lockedMessage={access.lockedMessage}
-              onClick={() => openLectureResource("summary", moduleName, sec.title, lecture)}
+              onClick={() =>
+                setActiveNotesContext({
+                  lecture,
+                  moduleName,
+                  sectionName: sec.title,
+                })
+              }
               onLockedClick={() => navigate(access.lockedTarget)}
             />
             <ActionButton
@@ -799,6 +807,20 @@ export default function Lists() {
           </AnimatePresence>
         </>
       )}
+
+      <LessonNotesModal
+        open={Boolean(activeNotesContext)}
+        lecture={activeNotesContext?.lecture}
+        moduleName={activeNotesContext?.moduleName}
+        sectionName={activeNotesContext?.sectionName}
+        onWatchVideo={() => {
+          if (!activeNotesContext) return;
+          const { moduleName, sectionName, lecture } = activeNotesContext;
+          setActiveNotesContext(null);
+          openLectureResource("video", moduleName, sectionName, lecture);
+        }}
+        onClose={() => setActiveNotesContext(null)}
+      />
     </div>
   );
 }
