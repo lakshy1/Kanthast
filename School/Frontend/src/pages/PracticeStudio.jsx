@@ -8,34 +8,15 @@ import { useReducedMotion } from "framer-motion";
 import { Helmet } from "react-helmet-async";
 import {
   FiZap, FiLayers, FiMic, FiArrowRight,
-  FiClock, FiPlay, FiHome, FiChevronLeft, FiChevronRight
+  FiActivity, FiChevronLeft, FiChevronRight
 } from "react-icons/fi";
-import { FaFire } from "react-icons/fa6";
 import { Accent } from "../components/ui/Brandmarks";
 import { BarChart } from "../components/ui/BarChart";
 import { SegmentedControl } from "../lib/chart-primitives";
-import useDelayedLoading from "../hooks/useDelayedLoading";
 import "../styles/practice-studio.css";
 
 const hasAuth = () =>
   Boolean(localStorage.getItem("kanthastSchoolToken") && localStorage.getItem("kanthastSchoolUser"));
-
-const getUser = () => {
-  try { return JSON.parse(localStorage.getItem("kanthastSchoolUser") || "null"); }
-  catch { return null; }
-};
-
-function getStreak() {
-  try {
-    const streak = JSON.parse(localStorage.getItem("kanthastSchoolStreak") || "{}");
-    const today = new Date().toISOString().slice(0, 10);
-    const yesterday = new Date(Date.now() - 86400000).toISOString().slice(0, 10);
-    if (streak.lastDate !== today && streak.lastDate !== yesterday) return 0;
-    return streak.count || 0;
-  } catch {
-    return 0;
-  }
-}
 
 const MODULE_META = {
   mcq: {
@@ -60,24 +41,6 @@ const MODULE_META = {
     to: "/practice/voice",
   },
 };
-
-function formatShortDate(iso) {
-  if (!iso) return "—";
-  return new Date(iso).toLocaleDateString("en-IN", { day: "numeric", month: "short" });
-}
-
-function formatRelative(iso) {
-  if (!iso) return "";
-  const diffMs = Date.now() - new Date(iso).getTime();
-  const mins = Math.floor(diffMs / 60000);
-  if (mins < 2) return "Just now";
-  if (mins < 60) return `${mins}m ago`;
-  const hrs = Math.floor(mins / 60);
-  if (hrs < 24) return `${hrs}h ago`;
-  const days = Math.floor(hrs / 24);
-  if (days === 1) return "Yesterday";
-  return `${days}d ago`;
-}
 
 // ── Reusable 3-Card Frosted-Glass Carousel (matches Dashboard) ────────────────
 function StudioCarousel({ headingId, heading, items, renderItem, rightSlot = null, label }) {
@@ -221,11 +184,8 @@ function StudioCarousel({ headingId, heading, items, renderItem, rightSlot = nul
 
 // ── Main Page ─────────────────────────────────────────────────────────────────
 export default function PracticeStudio() {
-  const user = getUser();
   const navigate = useNavigate();
-  const firstName = user?.firstName || user?.name?.trim().split(/\s+/)[0] || "";
   const token = localStorage.getItem("kanthastSchoolToken") || "";
-  const [streak] = useState(getStreak);
   const [historyFilter, setHistoryFilter] = useState("all");
   const [chartPage, setChartPage] = useState(0);
   const [chartVariant, setChartVariant] = useState("grouped");
@@ -234,13 +194,12 @@ export default function PracticeStudio() {
     if (!hasAuth()) navigate("/login", { replace: true });
   }, [navigate]);
 
-  const { data: studioData, isLoading: rawLoading } = useQuery({
+  const { data: studioData } = useQuery({
     queryKey: ["practiceStudio", token],
     queryFn: fetchPracticeStudioData,
     enabled: hasAuth(),
     staleTime: 60 * 1000,
   });
-  const loading = useDelayedLoading(rawLoading, 200);
 
   const mcqHistory = useMemo(() => studioData?.mcqHistory || [], [studioData]);
   const mcqStats = useMemo(() => studioData?.mcqStats || [], [studioData]);
@@ -302,8 +261,6 @@ export default function PracticeStudio() {
     if (historyFilter === "all") return unifiedHistory;
     return unifiedHistory.filter((item) => item.module === historyFilter);
   }, [unifiedHistory, historyFilter]);
-
-  const mostRecent = unifiedHistory[0] || null;
 
   const subjectChartData = useMemo(() => {
     const bySubject = new Map();
@@ -410,130 +367,85 @@ export default function PracticeStudio() {
         <meta name="robots" content="noindex, follow" />
       </Helmet>
 
-      <div className="db is-school overflow-x-hidden pb-24 lg:pb-14">
-        {/* ── Minimal Hero (aligned with Dashboard) ───────────────────────── */}
-        <section className={`db-hero ${!mostRecent ? "!grid-cols-1" : ""}`} aria-labelledby="ps-title">
+      <div className="db is-school overflow-x-hidden pb-10">
+        {/* ── Minimal Hero + Compact Bento Widgets Directly Below ────────── */}
+        <section className="db-hero !grid-cols-1 !gap-3" aria-labelledby="ps-title">
           <div className="db-hello">
-            <div className="flex flex-wrap items-center gap-3">
-              <h1 id="ps-title" className="db-title">
-                {firstName ? (
-                  <>
-                    Ready to practise, <Accent>{firstName}</Accent>
-                  </>
-                ) : (
-                  <>
-                    Sharpen your <Accent>recall</Accent>
-                  </>
-                )}
-              </h1>
-              <div className="group relative inline-flex items-center">
-                <button
-                  type="button"
-                  aria-label={streak ? `${streak}-day streak` : "0-day streak. Watch a lesson to start one."}
-                  className="inline-flex items-center gap-1.5 rounded-full border border-white/60 bg-white/75 px-3 py-1 text-xs font-semibold text-ink-muted shadow-e1 backdrop-blur-md transition-colors hover:border-amber-300/80 hover:text-ink"
-                >
-                  <FaFire className={streak ? "text-amber-500" : "text-ink-subtle"} aria-hidden="true" />
-                  <span className="tabular-nums">{streak}</span>
-                </button>
-                <div
-                  role="tooltip"
-                  className="pointer-events-none absolute left-1/2 top-full z-20 mt-2 w-max max-w-[220px] -translate-x-1/2 rounded-control border border-white/60 bg-white/95 px-3 py-2 text-xs font-medium text-ink shadow-e3 backdrop-blur-xl opacity-0 transition-opacity duration-150 group-hover:opacity-100 group-focus-within:opacity-100"
-                >
-                  {streak
-                    ? `${streak}-day streak — come back tomorrow to keep it going.`
-                    : "0-day streak — complete a lesson or session to start one."}
+            <h1 id="ps-title" className="db-title">
+              Ready to <Accent after="">Practice</Accent>?
+            </h1>
+          </div>
+
+          <div className="w-full space-y-2.5">
+            {flashcardStats && flashcardStats.dueCount > 0 ? (
+              <Link
+                to="/practice/flashcards"
+                className="group flex items-center justify-between gap-3 rounded-sheet border border-white/60 bg-emerald-50/70 px-3.5 py-2 shadow-e1 backdrop-blur-xl backdrop-saturate-150 transition-colors hover:border-emerald-300/80"
+              >
+                <div className="flex items-center gap-2 min-w-0">
+                  <span className="ps-icon-well is-positive !w-7 !h-7 shrink-0" aria-hidden="true">
+                    <FiLayers size={13} />
+                  </span>
+                  <p className="text-xs font-bold text-ink truncate">
+                    <span className="text-positive uppercase tracking-wider text-[10px] mr-1.5">Recommended ·</span>
+                    {flashcardStats.dueCount} Flashcard{flashcardStats.dueCount > 1 ? "s" : ""} due
+                  </p>
                 </div>
-              </div>
-            </div>
-            {!loading && totalSessionsAll > 0 ? (
-              <p className="mt-2 text-xs font-medium text-ink-muted tabular-nums">
-                {totalSessionsAll} {totalSessionsAll === 1 ? "session" : "sessions"}
-                {totalAttemptedMcqs > 0 ? ` · ${avgMcqMastery}% MCQ` : ""}
-                {flashcardStats?.totalCardsReviewed ? ` · ${flashcardStats.totalCardsReviewed} cards` : ""}
-                {vivaStats?.totalSessions > 0 ? ` · ${vivaStats.avgScore}% voice` : ""}
-              </p>
+                <span className="inline-flex shrink-0 items-center gap-1 rounded-full bg-positive px-2.5 py-0.5 text-[11px] font-bold text-white transition-colors group-hover:bg-emerald-700">
+                  <span>Review</span>
+                  <FiArrowRight size={10} aria-hidden="true" />
+                </span>
+              </Link>
             ) : null}
-          </div>
 
-          {mostRecent ? (
-            <div className="db-next w-full">
-              <div className="w-full rounded-card border border-white/60 bg-white/70 p-4 sm:p-5 shadow-e2 backdrop-blur-xl backdrop-saturate-150">
-                <div className="flex items-center justify-between gap-3">
-                  <span className="inline-flex items-center gap-1.5 rounded-full bg-[var(--school-soft)] px-2.5 py-1 text-xs font-semibold text-[var(--school-ink)]">
-                    <FiPlay className="h-2.5 w-2.5" aria-hidden="true" />
-                    Last Practiced
-                  </span>
-                  <span className="inline-flex items-center gap-1 text-xs font-medium text-ink-muted tabular-nums">
-                    <FiClock className="h-3 w-3" aria-hidden="true" />
-                    {formatRelative(mostRecent.date) || formatShortDate(mostRecent.date)}
-                  </span>
-                </div>
-
-                <div className="mt-3 flex items-center justify-between gap-4">
-                  <div className="min-w-0 flex-1">
-                    <h2 className="font-display text-base sm:text-lg font-bold leading-snug text-ink truncate">
-                      {mostRecent.title}
-                    </h2>
-                    <p className="mt-0.5 text-xs sm:text-sm text-ink-muted truncate">
-                      {MODULE_META[mostRecent.module].label} · {mostRecent.subtitle}
-                    </p>
-                  </div>
-                  <Link
-                    to={MODULE_META[mostRecent.module].to}
-                    aria-label={`Practice again: ${mostRecent.title}`}
-                    className="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-brand text-brand-fg shadow-e1 transition-colors hover:bg-brand-hover"
-                  >
-                    <FiPlay className="h-3.5 w-3.5 translate-x-0.5" aria-hidden="true" />
-                  </Link>
-                </div>
-
-                <div className="mt-3.5 flex items-center gap-2.5">
+            <dl className="grid grid-cols-2 lg:grid-cols-4 gap-2.5">
+              {[
+                {
+                  label: "Sessions",
+                  value: totalSessionsAll,
+                  icon: FiActivity,
+                  tone: "bg-indigo-50/90 text-indigo-700",
+                },
+                {
+                  label: "MCQ Avg",
+                  value: totalAttemptedMcqs > 0 ? `${avgMcqMastery}%` : "—",
+                  icon: FiZap,
+                  tone: "bg-blue-50/90 text-blue-700",
+                },
+                {
+                  label: "Cards",
+                  value: flashcardStats?.totalCardsReviewed || 0,
+                  icon: FiLayers,
+                  tone: "bg-emerald-50/90 text-emerald-700",
+                },
+                {
+                  label: "Voice Avg",
+                  value: vivaStats?.totalSessions > 0 ? `${vivaStats.avgScore}%` : "—",
+                  icon: FiMic,
+                  tone: "bg-amber-50/90 text-amber-800",
+                },
+              ].map((stat) => {
+                const StatIcon = stat.icon;
+                return (
                   <div
-                    className="h-1.5 flex-1 overflow-hidden rounded-full bg-surface-sunken"
-                    role="progressbar"
-                    aria-valuenow={mostRecent.score}
-                    aria-valuemin={0}
-                    aria-valuemax={100}
-                    aria-label="Last practice score"
+                    key={stat.label}
+                    className="flex items-center justify-between gap-2 rounded-sheet border border-white/60 bg-white/70 px-3.5 py-2.5 shadow-e1 backdrop-blur-xl backdrop-saturate-150"
                   >
-                    <span
-                      className="block h-full rounded-full bg-brand transition-[width] duration-300"
-                      style={{ width: `${Math.max(mostRecent.score, 4)}%` }}
-                    />
+                    <div className="flex items-center gap-2 min-w-0">
+                      <span className={`grid h-6 w-6 shrink-0 place-items-center rounded-control ${stat.tone}`} aria-hidden="true">
+                        <StatIcon size={12} />
+                      </span>
+                      <dt className="text-[11px] font-semibold text-ink-muted truncate">{stat.label}</dt>
+                    </div>
+                    <dd className="font-display text-base sm:text-lg font-extrabold leading-none text-ink tabular-nums shrink-0">
+                      {stat.value}
+                    </dd>
                   </div>
-                  <span className="text-[11px] font-semibold text-ink-muted tabular-nums">
-                    {mostRecent.score}%
-                  </span>
-                </div>
-              </div>
-            </div>
-          ) : null}
-        </section>
-
-        {/* ── Due SM-2 Review Bar ─────────────────────────────────────────── */}
-        {flashcardStats && flashcardStats.dueCount > 0 ? (
-          <div className="mt-6 flex flex-wrap items-center justify-between gap-3 rounded-sheet border border-white/60 bg-emerald-50/65 p-4 shadow-e2 backdrop-blur-xl backdrop-saturate-150">
-            <div className="flex items-center gap-3">
-              <div className="ps-icon-well is-positive !w-10 !h-10">
-                <FiLayers size={17} />
-              </div>
-              <div>
-                <p className="text-sm font-bold text-ink">
-                  {flashcardStats.dueCount} Flashcard{flashcardStats.dueCount > 1 ? "s" : ""} due for review
-                </p>
-                <p className="text-xs text-ink-muted">
-                  Spaced recall keeps concepts fresh.
-                </p>
-              </div>
-            </div>
-            <Link
-              to="/practice/flashcards"
-              className="inline-flex min-h-touch items-center justify-center rounded-control bg-positive px-4 text-xs font-bold text-white"
-            >
-              Review Due Cards
-            </Link>
+                );
+              })}
+            </dl>
           </div>
-        ) : null}
+        </section>
 
         {/* ── Study Modes (3-Card Frosted-Glass Carousel) ────────────────── */}
         <section className="db-section" aria-labelledby="ps-modes-heading">
@@ -677,36 +589,6 @@ export default function PracticeStudio() {
           </section>
         ) : null}
       </div>
-
-      {/* Floating Frosted Glass Study Dock */}
-      <nav
-        aria-label="Practice shortcuts"
-        className="pointer-events-none fixed inset-x-0 bottom-[calc(3.75rem+env(safe-area-inset-bottom))] lg:bottom-2.5 z-30 flex justify-center px-3 sm:px-6"
-      >
-        <div className="pointer-events-auto grid w-full max-w-2xl grid-cols-4 gap-1 rounded-sheet border border-white/60 bg-white/75 p-1.5 shadow-e4 backdrop-blur-xl backdrop-saturate-150">
-          {[
-            { label: "MCQ Practice", shortLabel: "MCQs", to: "/practice/mcq", icon: FiZap, tone: "bg-blue-50 text-blue-700" },
-            { label: "Flashcards", shortLabel: "Cards", to: "/practice/flashcards", icon: FiLayers, tone: "bg-emerald-50 text-emerald-700" },
-            { label: "Voice Practice", shortLabel: "Voice", to: "/practice/voice", icon: FiMic, tone: "bg-amber-50 text-amber-800" },
-            { label: "Dashboard", shortLabel: "Home", to: "/dashboard", icon: FiHome, tone: "bg-indigo-50 text-indigo-700" },
-          ].map((item) => {
-            const ItemIcon = item.icon;
-            return (
-              <Link
-                key={item.to}
-                to={item.to}
-                className="flex min-h-touch flex-col sm:flex-row items-center justify-center gap-1 sm:gap-2 rounded-card px-2 py-1.5 text-[11px] sm:text-xs font-semibold text-ink-muted transition-colors hover:bg-surface-sunken hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand"
-              >
-                <span className={`grid h-7 w-7 shrink-0 place-items-center rounded-control ${item.tone}`} aria-hidden="true">
-                  <ItemIcon size={14} />
-                </span>
-                <span className="sm:hidden truncate">{item.shortLabel}</span>
-                <span className="hidden sm:inline truncate">{item.label}</span>
-              </Link>
-            );
-          })}
-        </div>
-      </nav>
     </>
   );
 }
