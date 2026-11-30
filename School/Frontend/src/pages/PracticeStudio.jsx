@@ -343,37 +343,40 @@ export default function PracticeStudio() {
       </Helmet>
 
       <div className="db is-school overflow-x-clip pb-10">
-        {/* ── Minimal Hero + Compact Bento Widgets Directly Below ────────── */}
-        <section className="db-hero !grid-cols-1 !gap-3" aria-labelledby="ps-title">
-          <div className="db-hello">
-            <h1 id="ps-title" className="db-title">
+        {/* ── Minimal Hero: Heading + Recommended Beside It, KPI Row Below ─ */}
+        <section className="db-hero !grid-cols-1 !gap-4" aria-labelledby="ps-title">
+          <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
+            <h1 id="ps-title" className="db-title !mt-0">
               Ready to <Accent after="">Practice</Accent>?
             </h1>
-          </div>
 
-          <div className="w-full space-y-2.5">
             {flashcardStats && flashcardStats.dueCount > 0 ? (
               <Link
                 to="/practice/flashcards"
-                className="group flex items-center justify-between gap-3 rounded-sheet border border-white/60 dark:border-white/10 bg-emerald-50/70 dark:bg-emerald-950/45 px-3.5 py-2 shadow-e1 backdrop-blur-xl backdrop-saturate-150 transition-colors hover:border-emerald-300/80 dark:hover:border-emerald-400/40"
+                className="group inline-flex items-center justify-between sm:justify-start gap-3 rounded-sheet border border-emerald-200/80 dark:border-emerald-400/25 bg-emerald-50/75 dark:bg-emerald-950/50 px-3.5 py-2 shadow-e2 backdrop-blur-xl backdrop-saturate-150 transition-colors hover:border-emerald-400/80 dark:hover:border-emerald-400/50 shrink-0"
               >
-                <div className="flex items-center gap-2 min-w-0">
-                  <span className="ps-icon-well is-positive !w-7 !h-7 shrink-0" aria-hidden="true">
-                    <FiLayers size={13} />
+                <div className="flex items-center gap-2.5 min-w-0">
+                  <span className="ps-icon-well is-positive !w-8 !h-8 shrink-0" aria-hidden="true">
+                    <FiLayers size={14} />
                   </span>
-                  <p className="text-xs font-bold text-ink truncate">
-                    <span className="text-positive uppercase tracking-wider text-[10px] mr-1.5">Recommended ·</span>
-                    {flashcardStats.dueCount} Flashcard{flashcardStats.dueCount > 1 ? "s" : ""} due
-                  </p>
+                  <div className="min-w-0">
+                    <span className="block text-[10px] font-bold uppercase tracking-wider text-positive leading-none">
+                      Recommended
+                    </span>
+                    <p className="mt-0.5 text-xs sm:text-sm font-bold text-ink truncate">
+                      {flashcardStats.dueCount} Flashcard{flashcardStats.dueCount > 1 ? "s" : ""} due
+                    </p>
+                  </div>
                 </div>
-                <span className="inline-flex shrink-0 items-center gap-1 rounded-full bg-positive px-2.5 py-0.5 text-[11px] font-bold text-white transition-colors group-hover:bg-emerald-700">
+                <span className="inline-flex shrink-0 items-center gap-1 rounded-full bg-positive px-3 py-1 text-[11px] font-bold text-white transition-colors group-hover:bg-emerald-700">
                   <span>Review</span>
-                  <FiArrowRight size={10} aria-hidden="true" />
+                  <FiArrowRight size={11} aria-hidden="true" />
                 </span>
               </Link>
             ) : null}
+          </div>
 
-            <dl className="grid grid-cols-2 lg:grid-cols-4 gap-2.5">
+          <dl className="grid grid-cols-2 lg:grid-cols-4 gap-2.5">
               {[
                 {
                   label: "Sessions",
@@ -419,7 +422,6 @@ export default function PracticeStudio() {
                 );
               })}
             </dl>
-          </div>
         </section>
 
         {/* ── Study Modes (3-Card Frosted-Glass Carousel) ────────────────── */}
