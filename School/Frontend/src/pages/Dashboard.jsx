@@ -4,7 +4,7 @@ import { createElement, useCallback, useEffect, useMemo, useRef, useState } from
 import { useNavigate } from "react-router-dom";
 import { useQuery } from "@tanstack/react-query";
 import { useReducedMotion } from "framer-motion";
-import { FaPlay, FaArrowRight, FaFire, FaCircleCheck, FaLayerGroup, FaClock, FaFlask, FaSquareRootVariable, FaEarthAsia, FaBookOpen, FaLanguage, FaScroll, FaLaptopCode, FaGraduationCap, FaPenNib, FaMicrophoneLines, FaRobot, FaComments, FaRegFileLines, FaChevronLeft, FaChevronRight } from "react-icons/fa6";
+import { FaPlay, FaArrowRight, FaFire, FaCircleCheck, FaLayerGroup, FaClock, FaFlask, FaSquareRootVariable, FaEarthAsia, FaBookOpen, FaLanguage, FaScroll, FaLaptopCode, FaGraduationCap, FaPenNib, FaRegFileLines, FaChevronLeft, FaChevronRight } from "react-icons/fa6";
 import { Accent } from "../components/ui/Brandmarks";
 import LessonNotesModal from "../components/ui/LessonNotesModal";
 import { SCRIPT_COUNTS } from "../data/schoolCatalog";
@@ -293,38 +293,6 @@ export default function Dashboard() {
           </div>
         ) : null}
       </section>
-
-      {paid ? (
-        <nav
-          aria-label="Quick study tools"
-          className="pointer-events-none fixed inset-x-0 bottom-[calc(3.75rem+env(safe-area-inset-bottom))] lg:bottom-2.5 z-30 flex justify-center px-3 sm:px-6"
-        >
-          <div className="pointer-events-auto grid w-full max-w-2xl grid-cols-4 gap-1 rounded-sheet border border-white/60 dark:border-white/10 bg-white/75 dark:bg-slate-900/75 p-1.5 shadow-e4 backdrop-blur-xl backdrop-saturate-150">
-            {[
-              { label: "Practice Studio", shortLabel: "Practice", href: "/practice", icon: FaGraduationCap, tone: "bg-blue-50 text-blue-700 dark:bg-blue-950/70 dark:text-blue-300" },
-              { label: "Voice Viva", shortLabel: "Viva", href: "/practice/viva", icon: FaMicrophoneLines, tone: "bg-emerald-50 text-emerald-700 dark:bg-emerald-950/70 dark:text-emerald-300" },
-              { label: "Ask AI", shortLabel: "Ask AI", href: "/chat", icon: FaRobot, tone: "bg-indigo-50 text-indigo-700 dark:bg-indigo-950/70 dark:text-indigo-300" },
-              { label: "Class Doubts", shortLabel: "Doubts", href: "/doubts", icon: FaComments, tone: "bg-amber-50 text-amber-800 dark:bg-amber-950/70 dark:text-amber-300" },
-            ].map((tool) => {
-              const ToolIcon = tool.icon;
-              return (
-                <button
-                  key={tool.href}
-                  type="button"
-                  onClick={() => navigate(tool.href)}
-                  className="group flex min-h-touch flex-col sm:flex-row items-center justify-center gap-1 sm:gap-2 rounded-card px-2 py-1.5 text-[11px] sm:text-xs font-semibold text-ink-muted transition-colors hover:bg-surface-sunken hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand"
-                >
-                  <span className={`grid h-7 w-7 shrink-0 place-items-center rounded-control ${tool.tone}`} aria-hidden="true">
-                    <ToolIcon className="h-3.5 w-3.5" />
-                  </span>
-                  <span className="sm:hidden truncate">{tool.shortLabel}</span>
-                  <span className="hidden sm:inline truncate">{tool.label}</span>
-                </button>
-              );
-            })}
-          </div>
-        </nav>
-      ) : null}
 
       <section className="db-section" aria-labelledby="db-subjects">
         {!paid ? (
