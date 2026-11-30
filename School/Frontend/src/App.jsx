@@ -251,9 +251,16 @@ function App() {
     root.dataset.theme = theme;
     root.dataset.compact = settings.compactLayout ? "true" : "false";
     root.dataset.reduceMotion = settings.reduceMotion ? "true" : "false";
-    // "system" defers to the OS so the browser paints native UI to match.
-    root.style.colorScheme =
-      theme === "system" ? "light dark" : theme;
+    root.style.colorScheme = theme === "system" ? "light dark" : theme;
+
+    const mq = window.matchMedia("(prefers-color-scheme: dark)");
+    const syncDarkClass = () => {
+      const isDark = theme === "dark" || (theme === "system" && mq.matches);
+      root.classList.toggle("dark", isDark);
+    };
+    syncDarkClass();
+    mq.addEventListener("change", syncDarkClass);
+    return () => mq.removeEventListener("change", syncDarkClass);
   }, [settings.appearance, settings.compactLayout, settings.reduceMotion]);
 
   return (

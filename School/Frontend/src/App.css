@@ -23,8 +23,8 @@ html[data-theme="dark"] {
 }
 
 html[data-theme="dark"] body {
-  background: #050816;
-  color: #e5e7eb;
+  background: #0b1120;
+  color: #f1f5f9;
 }
 
 html[data-theme="light"] {

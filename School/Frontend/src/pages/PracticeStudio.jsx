@@ -21,21 +21,21 @@ const MODULE_META = {
     label: "MCQ Practice",
     icon: FiZap,
     wellTone: "",
-    cardTint: "bg-blue-50/65 border-blue-200/70",
+    cardTint: "bg-blue-50/65 border-blue-200/70 dark:bg-blue-950/45 dark:border-blue-400/20",
     to: "/practice/mcq",
   },
   flashcards: {
     label: "Flashcards",
     icon: FiLayers,
     wellTone: "is-positive",
-    cardTint: "bg-emerald-50/65 border-emerald-200/70",
+    cardTint: "bg-emerald-50/65 border-emerald-200/70 dark:bg-emerald-950/45 dark:border-emerald-400/20",
     to: "/practice/flashcards",
   },
   viva: {
     label: "Voice Practice",
     icon: FiMic,
     wellTone: "is-caution",
-    cardTint: "bg-amber-50/65 border-amber-200/70",
+    cardTint: "bg-amber-50/65 border-amber-200/70 dark:bg-amber-950/40 dark:border-amber-400/20",
     to: "/practice/voice",
   },
 };
@@ -355,7 +355,7 @@ export default function PracticeStudio() {
             {flashcardStats && flashcardStats.dueCount > 0 ? (
               <Link
                 to="/practice/flashcards"
-                className="group flex items-center justify-between gap-3 rounded-sheet border border-white/60 bg-emerald-50/70 px-3.5 py-2 shadow-e1 backdrop-blur-xl backdrop-saturate-150 transition-colors hover:border-emerald-300/80"
+                className="group flex items-center justify-between gap-3 rounded-sheet border border-white/60 dark:border-white/10 bg-emerald-50/70 dark:bg-emerald-950/45 px-3.5 py-2 shadow-e1 backdrop-blur-xl backdrop-saturate-150 transition-colors hover:border-emerald-300/80 dark:hover:border-emerald-400/40"
               >
                 <div className="flex items-center gap-2 min-w-0">
                   <span className="ps-icon-well is-positive !w-7 !h-7 shrink-0" aria-hidden="true">
@@ -379,32 +379,32 @@ export default function PracticeStudio() {
                   label: "Sessions",
                   value: totalSessionsAll,
                   icon: FiActivity,
-                  tone: "bg-indigo-50/90 text-indigo-700",
+                  tone: "bg-indigo-50/90 text-indigo-700 dark:bg-indigo-950/70 dark:text-indigo-300",
                 },
                 {
                   label: "MCQ Avg",
                   value: totalAttemptedMcqs > 0 ? `${avgMcqMastery}%` : "—",
                   icon: FiZap,
-                  tone: "bg-blue-50/90 text-blue-700",
+                  tone: "bg-blue-50/90 text-blue-700 dark:bg-blue-950/70 dark:text-blue-300",
                 },
                 {
                   label: "Cards",
                   value: flashcardStats?.totalCardsReviewed || 0,
                   icon: FiLayers,
-                  tone: "bg-emerald-50/90 text-emerald-700",
+                  tone: "bg-emerald-50/90 text-emerald-700 dark:bg-emerald-950/70 dark:text-emerald-300",
                 },
                 {
                   label: "Voice Avg",
                   value: vivaStats?.totalSessions > 0 ? `${vivaStats.avgScore}%` : "—",
                   icon: FiMic,
-                  tone: "bg-amber-50/90 text-amber-800",
+                  tone: "bg-amber-50/90 text-amber-800 dark:bg-amber-950/70 dark:text-amber-300",
                 },
               ].map((stat) => {
                 const StatIcon = stat.icon;
                 return (
                   <div
                     key={stat.label}
-                    className="flex items-center justify-between gap-2 rounded-sheet border border-white/60 bg-white/70 px-3.5 py-2.5 shadow-e1 backdrop-blur-xl backdrop-saturate-150"
+                    className="flex items-center justify-between gap-2 rounded-sheet border border-white/60 dark:border-white/10 bg-white/70 dark:bg-slate-900/70 px-3.5 py-2.5 shadow-e1 backdrop-blur-xl backdrop-saturate-150"
                   >
                     <div className="flex items-center gap-2 min-w-0">
                       <span className={`grid h-6 w-6 shrink-0 place-items-center rounded-control ${stat.tone}`} aria-hidden="true">
@@ -491,7 +491,7 @@ export default function PracticeStudio() {
                       className={`px-3 py-1 rounded-full text-[11px] font-bold border whitespace-nowrap transition-colors ${
                         historyFilter === tab.id
                           ? "bg-brand text-brand-fg border-brand"
-                          : "border-white/60 bg-white/75 text-ink-muted backdrop-blur-md hover:bg-white hover:text-ink"
+                          : "border-white/60 dark:border-white/10 bg-white/75 dark:bg-slate-900/75 text-ink-muted backdrop-blur-md hover:bg-white dark:hover:bg-slate-800 hover:text-ink"
                       }`}
                     >
                       {tab.label}
@@ -506,7 +506,7 @@ export default function PracticeStudio() {
                   <button
                     type="button"
                     onClick={() => setSelectedSession(item)}
-                    className="group flex h-full w-full flex-col justify-between rounded-sheet border border-white/60 bg-white/70 p-4 text-left shadow-e2 backdrop-blur-xl backdrop-saturate-150 transition-colors hover:border-brand/40"
+                    className="group flex h-full w-full flex-col justify-between rounded-sheet border border-white/60 dark:border-white/10 bg-white/70 dark:bg-slate-900/70 p-4 text-left shadow-e2 backdrop-blur-xl backdrop-saturate-150 transition-colors hover:border-brand/40"
                   >
                     <div className="flex w-full items-start justify-between gap-2.5">
                       <h3 className="font-display text-sm sm:text-base font-bold leading-snug text-ink line-clamp-2">
@@ -546,7 +546,7 @@ export default function PracticeStudio() {
         >
           <div
             onClick={(e) => e.stopPropagation()}
-            className="w-full max-w-md rounded-t-sheet sm:rounded-sheet border border-white/60 bg-white/95 p-5 shadow-e5 backdrop-blur-xl"
+            className="w-full max-w-md rounded-t-sheet sm:rounded-sheet border border-white/60 dark:border-white/10 bg-white/95 dark:bg-slate-900/95 p-5 shadow-e5 backdrop-blur-xl"
           >
             <div className="flex items-start justify-between gap-3">
               <div>

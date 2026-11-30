@@ -3,11 +3,12 @@ import { NavLink, Link, useLocation, useNavigate } from "react-router-dom";
 import { HashLink } from "react-router-hash-link";
 import { motion as Motion } from "framer-motion";
 import { FaTachometerAlt, FaList, FaHome, FaBookOpen, FaStar, FaComments } from "react-icons/fa";
-import { FiZap } from "react-icons/fi";
+import { FiZap, FiSun, FiMoon } from "react-icons/fi";
 import AccountMenu from "./AccountMenu";
 import { logout as logoutApi } from "../utils/authApi";
 import { SITE } from "../utils/siteContext";
 import { prefetchRouteData } from "../utils/queryClient";
+import { useAppSettings, writeStoredSettings } from "../utils/settings";
 
 const TOKEN_KEY = "kanthastSchoolToken";
 const USER_KEY = "kanthastSchoolUser";
@@ -63,6 +64,15 @@ const Navbar = () => {
   const [navVisible, setNavVisible] = useState(true);
   const location = useLocation();
   const navigate = useNavigate();
+  const settings = useAppSettings();
+  const isDark =
+    settings.appearance === "Dark" ||
+    (settings.appearance === "System" &&
+      typeof window !== "undefined" &&
+      window.matchMedia("(prefers-color-scheme: dark)").matches);
+  const toggleTheme = () => {
+    writeStoredSettings({ ...settings, appearance: isDark ? "Light" : "Dark" });
+  };
 
   const { token, user, isLoggedIn } = useSession();
   const hasSubscription = Boolean(user?.subscriptionPurchased);
@@ -122,7 +132,7 @@ const Navbar = () => {
     <>
       <nav
         aria-label="Main"
-        className={`fixed left-0 right-0 top-0 z-50 w-full border-b border-white/40 bg-white/75 backdrop-blur-xl backdrop-saturate-150 kb-bar will-change-transform${isAuroraRoute ? " nav-aurora" : ""}`}
+        className={`fixed left-0 right-0 top-0 z-50 w-full border-b border-white/40 dark:border-white/10 bg-white/75 dark:bg-slate-900/75 backdrop-blur-xl backdrop-saturate-150 kb-bar will-change-transform${isAuroraRoute ? " nav-aurora" : ""}`}
         style={{
           paddingTop: "env(safe-area-inset-top, 0px)",
           transform: navVisible ? "translateY(0)" : "translateY(-100%)",
@@ -212,7 +222,16 @@ const Navbar = () => {
             )}
           </div>
 
-          <div className="nav-actions hidden lg:flex items-center">
+          <div className="nav-actions hidden lg:flex items-center gap-2">
+            <button
+              type="button"
+              onClick={toggleTheme}
+              aria-label={isDark ? "Switch to light mode" : "Switch to dark mode"}
+              title={isDark ? "Light mode" : "Dark mode"}
+              className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-line/70 bg-surface/80 text-ink-muted backdrop-blur-md transition-colors hover:bg-surface hover:text-ink"
+            >
+              {isDark ? <FiSun size={16} aria-hidden="true" /> : <FiMoon size={16} aria-hidden="true" />}
+            </button>
             {!isLoggedIn ? (
               <>
                 <Link
@@ -233,7 +252,15 @@ const Navbar = () => {
             )}
           </div>
 
-          <div className="lg:hidden">
+          <div className="lg:hidden flex items-center gap-2">
+            <button
+              type="button"
+              onClick={toggleTheme}
+              aria-label={isDark ? "Switch to light mode" : "Switch to dark mode"}
+              className="inline-flex h-9 w-9 items-center justify-center rounded-full border border-line/70 bg-surface/80 text-ink-muted backdrop-blur-md transition-colors hover:bg-surface hover:text-ink"
+            >
+              {isDark ? <FiSun size={15} aria-hidden="true" /> : <FiMoon size={15} aria-hidden="true" />}
+            </button>
             {isLoggedIn ? (
               <AccountMenu user={user} hasSubscription={hasSubscription} onLogout={handleLogout} wide={false} />
             ) : (
@@ -266,7 +293,7 @@ const Navbar = () => {
           aria-hidden="true"
           className="nav-dock-fade pointer-events-none absolute inset-x-0 bottom-full h-6 bg-gradient-to-t from-[#0b1220]/70 to-transparent"
         />
-        <div className="nav-dock-bar border-t border-white/40 bg-white/75 backdrop-blur-xl backdrop-saturate-150">
+        <div className="nav-dock-bar border-t border-white/40 dark:border-white/10 bg-white/75 dark:bg-slate-900/80 backdrop-blur-xl backdrop-saturate-150">
           <div className="grid h-16 grid-cols-4">
             {/* eslint-disable-next-line no-unused-vars */}
             {(isLoggedIn ? dockHomeItems : dockPublicItems).map(({ to, label, icon: DockIcon, exact }) => {

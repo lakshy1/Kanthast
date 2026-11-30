@@ -48,36 +48,43 @@
     --glow-brand: 0 10px 24px -10px rgba(29, 78, 216, .55);
     --glow-positive: 0 14px 34px -10px rgba(5, 150, 105, .40);
     --glow-caution: 0 14px 34px -10px rgba(180, 83, 9, .38);
+
+    --glass-bg: rgba(255, 255, 255, 0.74);
+    --glass-border: rgba(255, 255, 255, 0.65);
   }
 
-  /* Dark is opt-in via the Appearance setting (data-theme="dark"). */
-  :root[data-theme="dark"] {
-    --surface: 20 25 34;
-    --surface-sunken: 13 16 23;
-    --surface-raised: 26 32 43;
+  /* Dark is opt-in via the Appearance setting (data-theme="dark") or html.dark. */
+  :root[data-theme="dark"],
+  html.dark {
+    --surface: 17 24 39;          /* #111827 — elevated slate card */
+    --surface-sunken: 11 17 32;   /* #0B1120 — deep slate canvas (no #000 halation) */
+    --surface-raised: 30 41 59;   /* #1E293B — popovers, modals, raised panels */
 
-    --ink: 238 241 246;
-    --ink-muted: 185 193 207;
-    --ink-subtle: 148 163 184;   /* 7.2:1 on dark surface */
+    --ink: 241 245 249;           /* #F1F5F9 — crisp off-white */
+    --ink-muted: 203 213 225;     /* #CBD5E1 */
+    --ink-subtle: 148 163 184;    /* #94A3B8 — 7.2:1 on dark surface */
     --ink-inverse: 15 23 42;
 
-    --line: 41 49 63;
-    --line-strong: 60 70 88;
+    --line: 51 65 85;             /* #334155 */
+    --line-strong: 71 85 105;     /* #475569 */
 
-    --brand: 147 197 253;        /* blue-300, lifted for dark grounds — 10.1:1 */
-    --brand-hover: 191 219 254;
-    --brand-soft: 23 37 84;
-    --brand-fg: 2 6 23;          /* 8.0:1 on brand fill */
+    --brand: 96 165 250;          /* #60A5FA — luminous desaturated blue for dark */
+    --brand-hover: 147 197 253;   /* #93C5FD */
+    --brand-soft: 23 37 84;       /* #172554 */
+    --brand-fg: 9 13 22;          /* #090D16 — high-contrast dark ink on lifted blue */
 
-    --positive: 71 205 137;
+    --positive: 52 211 153;       /* #34D399 */
     --positive-soft: 12 43 30;
-    --critical: 253 138 138;
-    --critical-soft: 51 21 15;
-    --caution: 243 135 68;
-    --caution-soft: 46 26 12;
+    --critical: 251 113 133;      /* #FB7185 */
+    --critical-soft: 51 21 28;
+    --caution: 251 191 36;        /* #FBBF24 */
+    --caution-soft: 46 28 12;
 
-    --disabled-bg: 41 49 63;
-    --disabled-fg: 148 163 184;   /* 7.2:1 on --disabled-bg */
+    --disabled-bg: 51 65 85;
+    --disabled-fg: 148 163 184;
+
+    --glass-bg: rgba(17, 24, 39, 0.72);
+    --glass-border: rgba(255, 255, 255, 0.10);
 
     --e1: 0 1px 2px rgba(0, 0, 0, .40);
     --e2: 0 4px 12px -2px rgba(0, 0, 0, .50);
@@ -1610,7 +1617,7 @@
 .db-empty .db-btn { background: var(--db-blue); color: #fff; margin-top: 1.25rem; }
 
 .db-stats { margin-top: clamp(1.5rem, 2.6vw, 2.25rem); display: grid; gap: 1rem; }
-.db-stat { display: flex; align-items: flex-start; gap: 1rem; padding: 1.35rem 1.4rem; border-radius: 22px; background: rgba(255, 255, 255, 0.72); backdrop-filter: blur(18px) saturate(1.5); -webkit-backdrop-filter: blur(18px) saturate(1.5); border: 1px solid rgba(255, 255, 255, 0.65); box-shadow: 0 18px 40px -28px rgba(30, 58, 138, 0.4); }
+.db-stat { display: flex; align-items: flex-start; gap: 1rem; padding: 1.35rem 1.4rem; border-radius: 22px; background: var(--glass-bg); backdrop-filter: blur(18px) saturate(1.5); -webkit-backdrop-filter: blur(18px) saturate(1.5); border: 1px solid var(--glass-border); box-shadow: var(--e3); }
 .db-stat-icon { flex: none; display: grid; place-items: center; width: 52px; height: 52px; border-radius: 999px; background: radial-gradient(circle at 35% 30%, #f3f7ff, #dce7fb); color: var(--db-blue); font-size: 1.3rem; }
 .db-stat.is-warm .db-stat-icon { background: radial-gradient(circle at 35% 30%, #fffaf0, #fde4b8); color: #ea580c; }
 .db-stat-body { flex: 1; min-width: 0; }
@@ -1631,7 +1638,7 @@
 .db-link svg { font-size: 0.8em; color: var(--db-blue); }
 
 .db-lectures { display: grid; gap: 0.75rem; }
-.db-lecture { width: 100%; display: flex; align-items: center; gap: 1rem; padding: 0.95rem 1.2rem; border-radius: 20px; background: rgba(255, 255, 255, 0.72); backdrop-filter: blur(18px) saturate(1.5); -webkit-backdrop-filter: blur(18px) saturate(1.5); border: 1px solid rgba(255, 255, 255, 0.65);
+.db-lecture { width: 100%; display: flex; align-items: center; gap: 1rem; padding: 0.95rem 1.2rem; border-radius: 20px; background: var(--glass-bg); backdrop-filter: blur(18px) saturate(1.5); -webkit-backdrop-filter: blur(18px) saturate(1.5); border: 1px solid var(--glass-border);
   box-shadow: 0 14px 34px -28px rgba(30, 58, 138, 0.45); text-align: left; transition: border-color 150ms ease, transform 150ms ease; }
 .db-lecture:hover { border-color: #c9d8fb; transform: translateY(-1px); }
 .db-lecture:focus-visible, .db-subject:focus-visible { outline: 3px solid rgba(29, 78, 216, 0.4); outline-offset: 3px; }
@@ -1649,7 +1656,7 @@
 .db-tag.is-soon { background: #fff4db; color: #8a5a00; }
 
 .db-subjects { display: grid; gap: 1rem; }
-.db-subject { position: relative; width: 100%; display: flex; flex-direction: column; text-align: left; padding: 1.4rem 1.4rem 1.25rem; border-radius: 24px; background: rgba(255, 255, 255, 0.72); backdrop-filter: blur(18px) saturate(1.5); -webkit-backdrop-filter: blur(18px) saturate(1.5);
+.db-subject { position: relative; width: 100%; display: flex; flex-direction: column; text-align: left; padding: 1.4rem 1.4rem 1.25rem; border-radius: 24px; background: var(--glass-bg); backdrop-filter: blur(18px) saturate(1.5); -webkit-backdrop-filter: blur(18px) saturate(1.5);
   border: 1px solid #edf1fa; box-shadow: 0 18px 40px -28px rgba(30, 58, 138, 0.4); transition: transform 180ms ease, box-shadow 180ms ease, border-color 180ms ease; }
 .db-subject:hover { transform: translateY(-3px); border-color: #c9d8fb; box-shadow: 0 28px 50px -30px rgba(30, 58, 138, 0.5); }
 .db-subject.is-soon { background: rgba(255, 255, 255, 0.72); }
@@ -1665,7 +1672,7 @@
 .db-subject-go { grid-column: 2; grid-row: 1 / span 2; align-self: end; display: grid; place-items: center; width: 40px; height: 40px; border-radius: 999px; background: var(--db-soft); color: var(--db-blue); font-size: 0.85rem; transition: background-color 150ms ease, color 150ms ease; }
 .db-subject:hover .db-subject-go { background: var(--db-blue); color: #fff; }
 
-.db-empty { padding: 2.5rem 1.5rem; text-align: center; border-radius: 24px; background: rgba(255, 255, 255, 0.72); backdrop-filter: blur(18px) saturate(1.5); -webkit-backdrop-filter: blur(18px) saturate(1.5); border: 1px solid rgba(255, 255, 255, 0.65); }
+.db-empty { padding: 2.5rem 1.5rem; text-align: center; border-radius: 24px; background: var(--glass-bg); backdrop-filter: blur(18px) saturate(1.5); -webkit-backdrop-filter: blur(18px) saturate(1.5); border: 1px solid var(--glass-border); }
 .db-empty h3 { font-family: "Plus Jakarta Sans", Inter, sans-serif; font-weight: 800; font-size: 1.3rem; }
 .db-empty p { margin: 0.5rem auto 0; max-width: 28rem; color: var(--db-muted); }
 .db-skel { display: block; height: 0.85rem; border-radius: 8px; background: #edf2fb; animation: db-pulse 1.4s ease-in-out infinite; }
@@ -1956,3 +1963,92 @@ nav.kb-bar.fixed .nav-medical, nav.kb-bar.fixed .nav-track-label { font-size: 0.
 
 /* Brighter glass: stays light and clean over dark sections */
 nav.kb-bar.fixed.nav-aurora { background: rgb(255 255 255 / 0.82); -webkit-backdrop-filter: saturate(200%) blur(28px); backdrop-filter: saturate(200%) blur(28px); }
+
+/* ── System-Wide Dark Mode ("Moonlit Study Desk") ─────────────────────────────────────────────── */
+html.dark .kb-sky,
+html.dark .kb-sky main {
+  background-color: #0b1120;
+}
+html.dark .kb-sky-bg {
+  background-color: #0b1120;
+}
+html.dark .kb-sky-bg::before {
+  background-image:
+    radial-gradient(55% 50% at 100% 0%, rgba(59, 130, 246, 0.22), transparent 72%),
+    radial-gradient(45% 45% at 0% 100%, rgba(16, 185, 129, 0.08), transparent 70%),
+    linear-gradient(135deg, #0b1120 0%, #0f172a 55%, #111c33 100%);
+}
+html.dark .kb-sky .footer-wrap,
+html.dark .kx-footer {
+  background: #0b1120;
+  color: #f1f5f9;
+}
+html.dark .kx-footer-panel {
+  background: var(--glass-bg);
+  border-color: var(--glass-border);
+  backdrop-filter: blur(18px) saturate(1.5);
+  -webkit-backdrop-filter: blur(18px) saturate(1.5);
+  box-shadow: var(--e4);
+}
+html.dark .kx-footer-logo,
+html.dark .kx-footer-col a {
+  color: #f1f5f9;
+}
+html.dark .kx-footer-brand p,
+html.dark .kx-footer-col p {
+  color: #94a3b8;
+}
+html.dark .kx-footer-track {
+  color: #fbbf24;
+}
+html.dark .kx-footer-social {
+  background: rgba(96, 165, 250, 0.14);
+  color: #93c5fd;
+}
+html.dark .db {
+  --db-ink: #f1f5f9;
+  --db-muted: #cbd5e1;
+  --db-subtle: #94a3b8;
+  --db-blue: #60a5fa;
+  --db-soft: rgba(59, 130, 246, 0.18);
+  --db-line: rgba(255, 255, 255, 0.10);
+  --school-soft: rgba(251, 191, 36, 0.16);
+  --school-ink: #fcd34d;
+  color: var(--db-ink);
+}
+html.dark .bh-accent {
+  color: #60a5fa;
+}
+html.dark .bh-eyebrow {
+  background: rgba(59, 130, 246, 0.16);
+  color: #93c5fd;
+}
+html.dark nav.kb-bar.fixed.nav-aurora {
+  background: rgba(15, 23, 42, 0.76);
+  border-color: rgba(255, 255, 255, 0.08);
+  -webkit-backdrop-filter: saturate(180%) blur(24px);
+  backdrop-filter: saturate(180%) blur(24px);
+}
+html.dark .kb-bar.nav-aurora .nav-logo,
+html.dark .kb-bar.nav-aurora .nav-link {
+  color: #e2e8f0;
+}
+html.dark .kb-bar.nav-aurora .nav-link:hover,
+html.dark .kb-bar.nav-aurora .nav-link-active {
+  color: #93c5fd;
+}
+html.dark .kb-bar.nav-aurora .nav-track-label {
+  color: #94a3b8;
+}
+html.dark .nav-dock.nav-aurora .nav-dock-bar {
+  background-color: rgba(15, 23, 42, 0.80);
+  border-color: rgba(255, 255, 255, 0.10);
+}
+html.dark .nav-dock.nav-aurora .nav-dock-bar a,
+html.dark .nav-dock.nav-aurora .nav-dock-bar a span {
+  color: #94a3b8;
+}
+html.dark .nav-dock.nav-aurora .nav-dock-bar a.text-mint,
+html.dark .nav-dock.nav-aurora .nav-dock-bar a.text-mint span {
+  color: #60a5fa;
+}

@@ -217,14 +217,14 @@ export default function Dashboard() {
               <button
                 type="button"
                 aria-label={streak ? `${streak}-day streak` : "0-day streak. Watch a lesson to start one."}
-                className="inline-flex items-center gap-1.5 rounded-full border border-white/60 bg-white/75 px-3 py-1 text-xs font-semibold text-ink-muted shadow-e1 backdrop-blur-md transition-colors hover:border-amber-300/80 hover:text-ink"
+                className="inline-flex items-center gap-1.5 rounded-full border border-white/60 dark:border-white/10 bg-white/75 dark:bg-slate-900/75 px-3 py-1 text-xs font-semibold text-ink-muted shadow-e1 backdrop-blur-md transition-colors hover:border-amber-300/80 hover:text-ink"
               >
                 <FaFire className={streak ? "text-amber-500" : "text-ink-subtle"} aria-hidden="true" />
                 <span className="tabular-nums">{streak}</span>
               </button>
               <div
                 role="tooltip"
-                className="pointer-events-none absolute left-1/2 top-full z-20 mt-2 w-max max-w-[220px] -translate-x-1/2 rounded-control border border-white/60 bg-white/95 px-3 py-2 text-xs font-medium text-ink shadow-e3 backdrop-blur-xl opacity-0 transition-opacity duration-150 group-hover:opacity-100 group-focus-within:opacity-100"
+                className="pointer-events-none absolute left-1/2 top-full z-20 mt-2 w-max max-w-[220px] -translate-x-1/2 rounded-control border border-white/60 dark:border-white/10 bg-white/95 dark:bg-slate-800/95 px-3 py-2 text-xs font-medium text-ink shadow-e3 backdrop-blur-xl opacity-0 transition-opacity duration-150 group-hover:opacity-100 group-focus-within:opacity-100"
               >
                 {streak
                   ? `${streak}-day streak — come back tomorrow to keep it going.`
@@ -236,7 +236,7 @@ export default function Dashboard() {
 
         {upNext ? (
           <div className="db-next w-full">
-            <div className="w-full rounded-card border border-white/60 bg-white/70 p-4 sm:p-5 shadow-e2 backdrop-blur-xl backdrop-saturate-150">
+            <div className="w-full rounded-card border border-white/60 dark:border-white/10 bg-white/70 dark:bg-slate-900/70 p-4 sm:p-5 shadow-e2 backdrop-blur-xl backdrop-saturate-150">
               <div className="flex items-center justify-between gap-3">
                 <span className="inline-flex items-center gap-1.5 rounded-full bg-[var(--school-soft)] px-2.5 py-1 text-xs font-semibold text-[var(--school-ink)]">
                   {upNext.play ? <FaPlay className="h-2.5 w-2.5" aria-hidden="true" /> : <FaPenNib className="h-2.5 w-2.5" aria-hidden="true" />}
@@ -299,12 +299,12 @@ export default function Dashboard() {
           aria-label="Quick study tools"
           className="pointer-events-none fixed inset-x-0 bottom-[calc(3.75rem+env(safe-area-inset-bottom))] lg:bottom-2.5 z-30 flex justify-center px-3 sm:px-6"
         >
-          <div className="pointer-events-auto grid w-full max-w-2xl grid-cols-4 gap-1 rounded-sheet border border-white/60 bg-white/75 p-1.5 shadow-e4 backdrop-blur-xl backdrop-saturate-150">
+          <div className="pointer-events-auto grid w-full max-w-2xl grid-cols-4 gap-1 rounded-sheet border border-white/60 dark:border-white/10 bg-white/75 dark:bg-slate-900/75 p-1.5 shadow-e4 backdrop-blur-xl backdrop-saturate-150">
             {[
-              { label: "Practice Studio", shortLabel: "Practice", href: "/practice", icon: FaGraduationCap, tone: "bg-blue-50 text-blue-700" },
-              { label: "Voice Viva", shortLabel: "Viva", href: "/practice/viva", icon: FaMicrophoneLines, tone: "bg-emerald-50 text-emerald-700" },
-              { label: "Ask AI", shortLabel: "Ask AI", href: "/chat", icon: FaRobot, tone: "bg-indigo-50 text-indigo-700" },
-              { label: "Class Doubts", shortLabel: "Doubts", href: "/doubts", icon: FaComments, tone: "bg-amber-50 text-amber-800" },
+              { label: "Practice Studio", shortLabel: "Practice", href: "/practice", icon: FaGraduationCap, tone: "bg-blue-50 text-blue-700 dark:bg-blue-950/70 dark:text-blue-300" },
+              { label: "Voice Viva", shortLabel: "Viva", href: "/practice/viva", icon: FaMicrophoneLines, tone: "bg-emerald-50 text-emerald-700 dark:bg-emerald-950/70 dark:text-emerald-300" },
+              { label: "Ask AI", shortLabel: "Ask AI", href: "/chat", icon: FaRobot, tone: "bg-indigo-50 text-indigo-700 dark:bg-indigo-950/70 dark:text-indigo-300" },
+              { label: "Class Doubts", shortLabel: "Doubts", href: "/doubts", icon: FaComments, tone: "bg-amber-50 text-amber-800 dark:bg-amber-950/70 dark:text-amber-300" },
             ].map((tool) => {
               const ToolIcon = tool.icon;
               return (
@@ -497,7 +497,7 @@ function RecommendedCarousel({ videos, watched, onWatch, onNotes, onOpenLibrary 
               ref={(node) => { cardRefs.current[idx] = node; }}
               className="w-[82%] sm:w-[calc((100%-1rem)/2)] lg:w-[calc((100%-2rem)/3)] shrink-0 snap-start"
             >
-              <article className="flex h-full flex-col justify-between rounded-sheet border border-white/60 bg-white/70 p-4 shadow-e2 backdrop-blur-xl backdrop-saturate-150">
+              <article className="flex h-full flex-col justify-between rounded-sheet border border-white/60 dark:border-white/10 bg-white/70 dark:bg-slate-900/70 p-4 shadow-e2 backdrop-blur-xl backdrop-saturate-150">
                 <div>
                   <div className="flex items-start justify-between gap-2.5">
                     <h3 className="font-display text-sm sm:text-base font-bold leading-snug text-ink line-clamp-2">
@@ -564,14 +564,14 @@ function RecommendedCarousel({ videos, watched, onWatch, onNotes, onOpenLibrary 
 // ─── Pieces ────────────────────────────────────────────────────────────────
 
 const SUBJECT_TONES = [
-  [/math/i, { tint: "bg-blue-50/65 border-blue-200/70", icon: "bg-blue-600 text-white", bar: "bg-blue-600", tag: "bg-blue-100/90 text-blue-800" }],
-  [/science/i, { tint: "bg-emerald-50/65 border-emerald-200/70", icon: "bg-emerald-600 text-white", bar: "bg-emerald-600", tag: "bg-emerald-100/90 text-emerald-800" }],
-  [/social/i, { tint: "bg-amber-50/65 border-amber-200/70", icon: "bg-amber-600 text-white", bar: "bg-amber-600", tag: "bg-amber-100/90 text-amber-900" }],
-  [/english/i, { tint: "bg-indigo-50/65 border-indigo-200/70", icon: "bg-indigo-600 text-white", bar: "bg-indigo-600", tag: "bg-indigo-100/90 text-indigo-800" }],
-  [/hindi|sanskrit/i, { tint: "bg-rose-50/65 border-rose-200/70", icon: "bg-rose-600 text-white", bar: "bg-rose-600", tag: "bg-rose-100/90 text-rose-800" }],
-  [/information|computer|\bit\b/i, { tint: "bg-cyan-50/65 border-cyan-200/70", icon: "bg-cyan-600 text-white", bar: "bg-cyan-600", tag: "bg-cyan-100/90 text-cyan-800" }],
+  [/math/i, { tint: "bg-blue-50/65 border-blue-200/70 dark:bg-blue-950/45 dark:border-blue-400/20", icon: "bg-blue-600 text-white dark:bg-blue-500", bar: "bg-blue-600 dark:bg-blue-400", tag: "bg-blue-100/90 text-blue-800 dark:bg-blue-900/60 dark:text-blue-200" }],
+  [/science/i, { tint: "bg-emerald-50/65 border-emerald-200/70 dark:bg-emerald-950/45 dark:border-emerald-400/20", icon: "bg-emerald-600 text-white dark:bg-emerald-500", bar: "bg-emerald-600 dark:bg-emerald-400", tag: "bg-emerald-100/90 text-emerald-800 dark:bg-emerald-900/60 dark:text-emerald-200" }],
+  [/social/i, { tint: "bg-amber-50/65 border-amber-200/70 dark:bg-amber-950/40 dark:border-amber-400/20", icon: "bg-amber-600 text-white dark:bg-amber-500", bar: "bg-amber-600 dark:bg-amber-400", tag: "bg-amber-100/90 text-amber-900 dark:bg-amber-900/60 dark:text-amber-200" }],
+  [/english/i, { tint: "bg-indigo-50/65 border-indigo-200/70 dark:bg-indigo-950/45 dark:border-indigo-400/20", icon: "bg-indigo-600 text-white dark:bg-indigo-500", bar: "bg-indigo-600 dark:bg-indigo-400", tag: "bg-indigo-100/90 text-indigo-800 dark:bg-indigo-900/60 dark:text-indigo-200" }],
+  [/hindi|sanskrit/i, { tint: "bg-rose-50/65 border-rose-200/70 dark:bg-rose-950/45 dark:border-rose-400/20", icon: "bg-rose-600 text-white dark:bg-rose-500", bar: "bg-rose-600 dark:bg-rose-400", tag: "bg-rose-100/90 text-rose-800 dark:bg-rose-900/60 dark:text-rose-200" }],
+  [/information|computer|\bit\b/i, { tint: "bg-cyan-50/65 border-cyan-200/70 dark:bg-cyan-950/45 dark:border-cyan-400/20", icon: "bg-cyan-600 text-white dark:bg-cyan-500", bar: "bg-cyan-600 dark:bg-cyan-400", tag: "bg-cyan-100/90 text-cyan-800 dark:bg-cyan-900/60 dark:text-cyan-200" }],
 ];
-const DEFAULT_TONE = { tint: "bg-white/70 border-white/60", icon: "bg-brand text-brand-fg", bar: "bg-brand", tag: "bg-brand-soft text-brand" };
+const DEFAULT_TONE = { tint: "bg-white/70 border-white/60 dark:bg-slate-900/70 dark:border-white/10", icon: "bg-brand text-brand-fg", bar: "bg-brand", tag: "bg-brand-soft text-brand" };
 const toneFor = (name) => SUBJECT_TONES.find(([re]) => re.test(name))?.[1] || DEFAULT_TONE;
 
 function SubjectsCarousel({ subjects, watched, showPercent, onSelect }) {
@@ -780,7 +780,7 @@ function SubjectCard({ subject, watched, showPercent, onClick }) {
         </p>
       </div>
 
-      <div className="mt-5 pt-3 border-t border-black/5">
+      <div className="mt-5 pt-3 border-t border-black/5 dark:border-white/10">
         {ready ? (
           <>
             <div className="flex items-center justify-between text-xs font-medium text-ink-muted tabular-nums">
@@ -788,7 +788,7 @@ function SubjectCard({ subject, watched, showPercent, onClick }) {
               {showPercent ? <span className="font-bold text-ink">{percent}%</span> : null}
             </div>
             <div
-              className="mt-2 h-1.5 w-full overflow-hidden rounded-full bg-white/80"
+              className="mt-2 h-1.5 w-full overflow-hidden rounded-full bg-white/80 dark:bg-slate-800/80"
               role="progressbar"
               aria-valuenow={percent}
               aria-valuemin={0}
