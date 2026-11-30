@@ -138,7 +138,7 @@ function StudioCarousel({ headingId, heading, items, renderItem, rightSlot = nul
                 aria-label={`Scroll ${label} to start`}
                 onClick={() => scrollToEnd("left")}
                 disabled={atStart}
-                className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-white/60 dark:border-white/10 bg-white/75 dark:bg-slate-900/75 text-ink backdrop-blur-md transition-colors hover:bg-white dark:hover:bg-slate-800 disabled:opacity-40"
+                className="hidden sm:inline-flex h-10 w-10 items-center justify-center rounded-full border border-white/60 dark:border-white/10 bg-white/75 dark:bg-slate-900/75 text-ink backdrop-blur-md transition-colors hover:bg-white dark:hover:bg-slate-800 disabled:opacity-40"
               >
                 <FiChevronLeft size={16} aria-hidden="true" />
               </button>
@@ -147,7 +147,7 @@ function StudioCarousel({ headingId, heading, items, renderItem, rightSlot = nul
                 aria-label={`Scroll ${label} to end`}
                 onClick={() => scrollToEnd("right")}
                 disabled={atEnd}
-                className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-white/60 dark:border-white/10 bg-white/75 dark:bg-slate-900/75 text-ink backdrop-blur-md transition-colors hover:bg-white dark:hover:bg-slate-800 disabled:opacity-40"
+                className="hidden sm:inline-flex h-10 w-10 items-center justify-center rounded-full border border-white/60 dark:border-white/10 bg-white/75 dark:bg-slate-900/75 text-ink backdrop-blur-md transition-colors hover:bg-white dark:hover:bg-slate-800 disabled:opacity-40"
               >
                 <FiChevronRight size={16} aria-hidden="true" />
               </button>
@@ -174,19 +174,39 @@ function StudioCarousel({ headingId, heading, items, renderItem, rightSlot = nul
       </div>
 
       {canScroll && items.length > 1 ? (
-        <div className="mt-1 flex items-center justify-center gap-1.5" aria-label={`${label} slide indicators`}>
-          {items.map((item, idx) => (
-            <button
-              key={item.key}
-              type="button"
-              aria-label={`Go to ${item.label || idx + 1}`}
-              aria-current={idx === activeIndex ? "true" : undefined}
-              onClick={() => scrollToIndex(idx)}
-              className={`h-1.5 rounded-full transition-[width,background-color] duration-200 ${
-                idx === activeIndex ? "w-6 bg-brand" : "w-1.5 bg-line hover:bg-ink-subtle"
-              }`}
-            />
-          ))}
+        <div className="mt-1 flex items-center justify-center gap-2.5 sm:gap-1.5" aria-label={`${label} slide indicators`}>
+          <button
+            type="button"
+            aria-label={`Scroll ${label} to start`}
+            onClick={() => scrollToEnd("left")}
+            disabled={atStart}
+            className="inline-flex sm:hidden h-7 w-7 items-center justify-center rounded-full border border-white/60 dark:border-white/10 bg-white/70 dark:bg-slate-900/70 text-ink-muted backdrop-blur-md transition-colors hover:bg-white hover:text-ink dark:hover:bg-slate-800 disabled:opacity-30"
+          >
+            <FiChevronLeft size={13} aria-hidden="true" />
+          </button>
+          <div className="flex items-center gap-1.5">
+            {items.map((item, idx) => (
+              <button
+                key={item.key}
+                type="button"
+                aria-label={`Go to ${item.label || idx + 1}`}
+                aria-current={idx === activeIndex ? "true" : undefined}
+                onClick={() => scrollToIndex(idx)}
+                className={`h-1.5 rounded-full transition-[width,background-color] duration-200 ${
+                  idx === activeIndex ? "w-6 bg-brand" : "w-1.5 bg-line hover:bg-ink-subtle"
+                }`}
+              />
+            ))}
+          </div>
+          <button
+            type="button"
+            aria-label={`Scroll ${label} to end`}
+            onClick={() => scrollToEnd("right")}
+            disabled={atEnd}
+            className="inline-flex sm:hidden h-7 w-7 items-center justify-center rounded-full border border-white/60 dark:border-white/10 bg-white/70 dark:bg-slate-900/70 text-ink-muted backdrop-blur-md transition-colors hover:bg-white hover:text-ink dark:hover:bg-slate-800 disabled:opacity-30"
+          >
+            <FiChevronRight size={13} aria-hidden="true" />
+          </button>
         </div>
       ) : null}
     </>

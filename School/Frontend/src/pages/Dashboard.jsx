@@ -465,7 +465,7 @@ function RecommendedCarousel({ videos, watched, onWatch, onNotes, onOpenLibrary 
                 aria-label="Scroll recommended lessons to start"
                 onClick={() => scrollToEnd("left")}
                 disabled={atStart}
-                className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-white/60 dark:border-white/10 bg-white/75 dark:bg-slate-900/75 text-ink backdrop-blur-md transition-colors hover:bg-white dark:hover:bg-slate-800 disabled:opacity-40"
+                className="hidden sm:inline-flex h-10 w-10 items-center justify-center rounded-full border border-white/60 dark:border-white/10 bg-white/75 dark:bg-slate-900/75 text-ink backdrop-blur-md transition-colors hover:bg-white dark:hover:bg-slate-800 disabled:opacity-40"
               >
                 <FaChevronLeft className="h-3.5 w-3.5" aria-hidden="true" />
               </button>
@@ -474,7 +474,7 @@ function RecommendedCarousel({ videos, watched, onWatch, onNotes, onOpenLibrary 
                 aria-label="Scroll recommended lessons to end"
                 onClick={() => scrollToEnd("right")}
                 disabled={atEnd}
-                className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-white/60 dark:border-white/10 bg-white/75 dark:bg-slate-900/75 text-ink backdrop-blur-md transition-colors hover:bg-white dark:hover:bg-slate-800 disabled:opacity-40"
+                className="hidden sm:inline-flex h-10 w-10 items-center justify-center rounded-full border border-white/60 dark:border-white/10 bg-white/75 dark:bg-slate-900/75 text-ink backdrop-blur-md transition-colors hover:bg-white dark:hover:bg-slate-800 disabled:opacity-40"
               >
                 <FaChevronRight className="h-3.5 w-3.5" aria-hidden="true" />
               </button>
@@ -542,19 +542,39 @@ function RecommendedCarousel({ videos, watched, onWatch, onNotes, onOpenLibrary 
       </div>
 
       {canScroll && videos.length > 1 ? (
-        <div className="mt-1 flex items-center justify-center gap-1.5" aria-label="Recommended slide indicators">
-          {videos.map((v, idx) => (
-            <button
-              key={v.videoId}
-              type="button"
-              aria-label={`Go to ${v.title}`}
-              aria-current={idx === activeIndex ? "true" : undefined}
-              onClick={() => scrollToIndex(idx)}
-              className={`h-1.5 rounded-full transition-[width,background-color] duration-200 ${
-                idx === activeIndex ? "w-6 bg-brand" : "w-1.5 bg-line hover:bg-ink-subtle"
-              }`}
-            />
-          ))}
+        <div className="mt-1 flex items-center justify-center gap-2.5 sm:gap-1.5" aria-label="Recommended slide indicators">
+          <button
+            type="button"
+            aria-label="Scroll recommended lessons to start"
+            onClick={() => scrollToEnd("left")}
+            disabled={atStart}
+            className="inline-flex sm:hidden h-7 w-7 items-center justify-center rounded-full border border-white/60 dark:border-white/10 bg-white/70 dark:bg-slate-900/70 text-ink-muted backdrop-blur-md transition-colors hover:bg-white hover:text-ink dark:hover:bg-slate-800 disabled:opacity-30"
+          >
+            <FaChevronLeft className="h-2.5 w-2.5" aria-hidden="true" />
+          </button>
+          <div className="flex items-center gap-1.5">
+            {videos.map((v, idx) => (
+              <button
+                key={v.videoId}
+                type="button"
+                aria-label={`Go to ${v.title}`}
+                aria-current={idx === activeIndex ? "true" : undefined}
+                onClick={() => scrollToIndex(idx)}
+                className={`h-1.5 rounded-full transition-[width,background-color] duration-200 ${
+                  idx === activeIndex ? "w-6 bg-brand" : "w-1.5 bg-line hover:bg-ink-subtle"
+                }`}
+              />
+            ))}
+          </div>
+          <button
+            type="button"
+            aria-label="Scroll recommended lessons to end"
+            onClick={() => scrollToEnd("right")}
+            disabled={atEnd}
+            className="inline-flex sm:hidden h-7 w-7 items-center justify-center rounded-full border border-white/60 dark:border-white/10 bg-white/70 dark:bg-slate-900/70 text-ink-muted backdrop-blur-md transition-colors hover:bg-white hover:text-ink dark:hover:bg-slate-800 disabled:opacity-30"
+          >
+            <FaChevronRight className="h-2.5 w-2.5" aria-hidden="true" />
+          </button>
         </div>
       ) : null}
     </>
@@ -675,13 +695,13 @@ function SubjectsCarousel({ subjects, watched, showPercent, onSelect }) {
           <h2 id="db-subjects" className="db-h2">Your <Accent>Subjects</Accent></h2>
         </div>
         {canScroll && orderedSubjects.length > 1 ? (
-          <div className="flex items-center gap-2">
+          <div className="hidden sm:flex items-center gap-2">
             <button
               type="button"
               aria-label="Scroll subjects to start"
               onClick={() => scrollToEnd("left")}
               disabled={atStart}
-              className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-line bg-surface text-ink transition-colors hover:bg-surface-sunken disabled:opacity-40"
+              className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-white/60 dark:border-white/10 bg-white/75 dark:bg-slate-900/75 text-ink backdrop-blur-md transition-colors hover:bg-white dark:hover:bg-slate-800 disabled:opacity-40"
             >
               <FaChevronLeft className="h-3.5 w-3.5" aria-hidden="true" />
             </button>
@@ -690,7 +710,7 @@ function SubjectsCarousel({ subjects, watched, showPercent, onSelect }) {
               aria-label="Scroll subjects to end"
               onClick={() => scrollToEnd("right")}
               disabled={atEnd}
-              className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-line bg-surface text-ink transition-colors hover:bg-surface-sunken disabled:opacity-40"
+              className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-white/60 dark:border-white/10 bg-white/75 dark:bg-slate-900/75 text-ink backdrop-blur-md transition-colors hover:bg-white dark:hover:bg-slate-800 disabled:opacity-40"
             >
               <FaChevronRight className="h-3.5 w-3.5" aria-hidden="true" />
             </button>
@@ -723,19 +743,39 @@ function SubjectsCarousel({ subjects, watched, showPercent, onSelect }) {
       </div>
 
       {canScroll && orderedSubjects.length > 1 ? (
-        <div className="mt-1 flex items-center justify-center gap-1.5" aria-label="Subject slide indicators">
-          {orderedSubjects.map((s, idx) => (
-            <button
-              key={s.subjectId}
-              type="button"
-              aria-label={`Go to ${s.name}`}
-              aria-current={idx === activeIndex ? "true" : undefined}
-              onClick={() => scrollToIndex(idx)}
-              className={`h-1.5 rounded-full transition-[width,background-color] duration-200 ${
-                idx === activeIndex ? "w-6 bg-brand" : "w-1.5 bg-line hover:bg-ink-subtle"
-              }`}
-            />
-          ))}
+        <div className="mt-1 flex items-center justify-center gap-2.5 sm:gap-1.5" aria-label="Subject slide indicators">
+          <button
+            type="button"
+            aria-label="Scroll subjects to start"
+            onClick={() => scrollToEnd("left")}
+            disabled={atStart}
+            className="inline-flex sm:hidden h-7 w-7 items-center justify-center rounded-full border border-white/60 dark:border-white/10 bg-white/70 dark:bg-slate-900/70 text-ink-muted backdrop-blur-md transition-colors hover:bg-white hover:text-ink dark:hover:bg-slate-800 disabled:opacity-30"
+          >
+            <FaChevronLeft className="h-2.5 w-2.5" aria-hidden="true" />
+          </button>
+          <div className="flex items-center gap-1.5">
+            {orderedSubjects.map((s, idx) => (
+              <button
+                key={s.subjectId}
+                type="button"
+                aria-label={`Go to ${s.name}`}
+                aria-current={idx === activeIndex ? "true" : undefined}
+                onClick={() => scrollToIndex(idx)}
+                className={`h-1.5 rounded-full transition-[width,background-color] duration-200 ${
+                  idx === activeIndex ? "w-6 bg-brand" : "w-1.5 bg-line hover:bg-ink-subtle"
+                }`}
+              />
+            ))}
+          </div>
+          <button
+            type="button"
+            aria-label="Scroll subjects to end"
+            onClick={() => scrollToEnd("right")}
+            disabled={atEnd}
+            className="inline-flex sm:hidden h-7 w-7 items-center justify-center rounded-full border border-white/60 dark:border-white/10 bg-white/70 dark:bg-slate-900/70 text-ink-muted backdrop-blur-md transition-colors hover:bg-white hover:text-ink dark:hover:bg-slate-800 disabled:opacity-30"
+          >
+            <FaChevronRight className="h-2.5 w-2.5" aria-hidden="true" />
+          </button>
         </div>
       ) : null}
     </>
