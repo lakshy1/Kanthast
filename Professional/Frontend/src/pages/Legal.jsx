@@ -6,6 +6,7 @@ import { Link } from "react-router-dom";
 // does today (see PRODUCT.md and the backend models); nothing here invents a
 // commercial term. Have them reviewed before relying on them legally.
 const UPDATED = "29 September 2026";
+const PRIVACY_UPDATED = "1 December 2026";
 
 const DOCS = {
   terms: {
@@ -53,6 +54,7 @@ const DOCS = {
   },
   privacy: {
     title: "Privacy Policy",
+    updated: PRIVACY_UPDATED,
     intro: "This page lists the information Kanthast stores, why, and who else processes it.",
     sections: [
       {
@@ -72,6 +74,12 @@ const DOCS = {
         ],
       },
       {
+        heading: "Viewing records",
+        body: [
+          "Each time you start a lecture we record your account, the lecture, when and for how long it played, your IP address and your browser. We use this to limit bulk downloading and to trace leaked recordings. Each record is deleted after one year.",
+        ],
+      },
+      {
         heading: "Information kept on your device",
         body: [
           "Your sign-in token, settings, watch progress and resume positions are stored in your browser. Watch progress is not currently synced between devices.",
@@ -80,7 +88,7 @@ const DOCS = {
       {
         heading: "Who processes it",
         body: [
-          "The website is hosted on Vercel and the server on Render. Data is stored in MongoDB Atlas.",
+          "The website and server are hosted on Vercel. Data is stored in MongoDB Atlas.",
           "Emails (one-time codes, password resets and contact replies) are sent through Brevo.",
           "Assistant messages are processed by Google Gemini, with OpenAI as a fallback. Uploaded files are stored on Cloudinary.",
         ],
@@ -88,7 +96,7 @@ const DOCS = {
       {
         heading: "Your choices",
         body: [
-          "You can edit your profile, sign out other sessions, and delete your account from Settings. Deleting your account removes your account, profile, sign-in sessions and assistant history from our database.",
+          "You can edit your profile, sign out other sessions, and delete your account from Settings. Deleting your account removes your account, profile, sign-in sessions and assistant history from our database. Viewing records are kept until they are one year old.",
           "For any other request about your data, use the Contact page.",
         ],
       },
@@ -127,7 +135,7 @@ export default function Legal({ doc }) {
       <article className="mx-auto my-10 max-w-3xl rounded-sheet border border-[#edf1fa] bg-surface px-6 py-10 shadow-e5 md:my-16 md:px-12 md:py-14">
         <p className="kx-eyebrow">Legal</p>
         <h1 className="mt-4 text-4xl font-extrabold md:text-5xl">{page.title}</h1>
-        <p className="mt-3 text-sm text-ink-subtle">Last updated {UPDATED}</p>
+        <p className="mt-3 text-sm text-ink-subtle">Last updated {page.updated || UPDATED}</p>
         <p className="mt-6 text-lg leading-relaxed text-ink-muted">{page.intro}</p>
 
         {page.sections.map((section) => (

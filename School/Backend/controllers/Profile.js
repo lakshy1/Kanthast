@@ -1,9 +1,9 @@
 import Profile from "../models/Profile.js";
 import bcrypt from "bcrypt";
 import OTP from "../models/OTP.js";
-import SupportQuery from "../models/SupportQuery.js";
-import VideoGeneration from "../models/VideoGeneration.js";
-import { isValidName, NAME_MESSAGE } from "../services/doubtModeration.js";
+import { deleteAccountData } from "../services/accountDeletion.js";
+import { isValidName, NAME_MESSAGE, NAME_REFUSED_MESSAGE } from "../services/doubtModeration.js";
+import { nameAllowed } from "../services/nameCheck.js";
 import { textField } from "../utils/textInput.js";
 import User from "../models/User.js";
 import UserSession from "../models/UserSession.js";
@@ -118,8 +118,11 @@ export const updateProfile = async (req, res) => {
 
     // Only a new name is checked, so older accounts can still save their other details.
     const nextFirst = textField(firstName);
-    if (nextFirst && nextFirst !== userDetails.firstName && !isValidName(nextFirst)) {
-      return res.status(400).json({ success: false, message: NAME_MESSAGE });
+    if (nextFirst && nextFirst !== userDetails.firstName) {
+      if (!isValidName(nextFirst)) return res.status(400).json({ success: false, message: NAME_MESSAGE });
+      if (!(await nameAllowed(nextFirst))) {
+        return res.status(400).json({ success: false, message: NAME_REFUSED_MESSAGE });
+      }
     }
 
     const profileId = userDetails.additionalDetails?._id || userDetails.additionalDetails;
@@ -282,16 +285,7 @@ export const deleteAccount = async (req, res) => {
       return res.status(404).json({ success: false, message: "User not found" });
     }
 
-    const profileId = userDetails.additionalDetails;
-
-    await Promise.all([
-      Profile.findByIdAndDelete(profileId),
-      User.findByIdAndDelete(userId),
-      UserSession.deleteMany({ user: userId }),
-      // Copies of assistant chats: the privacy page promises these go with the account.
-      SupportQuery.deleteMany({ user: userId }),
-      VideoGeneration.deleteMany({ user: userId }),
-    ]);
+    await deleteAccountData(userDetails);
 
     return res.status(200).json({
       success: true,

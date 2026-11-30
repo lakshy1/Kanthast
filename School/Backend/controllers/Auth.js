@@ -5,7 +5,9 @@ import { JWT_OPTIONS } from "../config/app.js";
 import OTP from "../models/OTP.js";
 import Profile from "../models/Profile.js";
 import User from "../models/User.js";
-import { isValidName, NAME_MESSAGE } from "../services/doubtModeration.js";
+import { deleteAccountData } from "../services/accountDeletion.js";
+import { isValidName, NAME_MESSAGE, NAME_REFUSED_MESSAGE } from "../services/doubtModeration.js";
+import { nameAllowed } from "../services/nameCheck.js";
 import {
   buildSessionPayload,
   createSession,
@@ -120,6 +122,11 @@ export const signUp = async (req, res) => {
     const recentOTP = await OTP.findOne({ email: normalizedEmail }).sort({ createdAt: -1 });
     if (!recentOTP || recentOTP.otp !== normalizedOtp) {
       return res.status(400).json({ success: false, message: "Invalid or expired OTP" });
+    }
+
+    // After the code check, so only someone with a real inbox can use the AI call.
+    if (!(await nameAllowed(firstName))) {
+      return res.status(400).json({ success: false, message: NAME_REFUSED_MESSAGE });
     }
 
     const hashedPassword = await bcrypt.hash(password, 10);
@@ -523,11 +530,7 @@ export const deleteUserByAdmin = async (req, res) => {
       return res.status(404).json({ success: false, message: "User not found" });
     }
 
-    await User.findByIdAndDelete(userId);
-
-    if (user.additionalDetails) {
-      await Profile.findByIdAndDelete(user.additionalDetails);
-    }
+    await deleteAccountData(user);
 
     return res.status(200).json({
       success: true,

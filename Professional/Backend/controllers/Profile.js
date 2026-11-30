@@ -1,7 +1,7 @@
 import Profile from "../models/Profile.js";
 import bcrypt from "bcrypt";
 import OTP from "../models/OTP.js";
-import SupportQuery from "../models/SupportQuery.js";
+import { deleteAccountData } from "../services/accountDeletion.js";
 import { textField } from "../utils/textInput.js";
 import User from "../models/User.js";
 import UserSession from "../models/UserSession.js";
@@ -259,15 +259,7 @@ export const deleteAccount = async (req, res) => {
       return res.status(404).json({ success: false, message: "User not found" });
     }
 
-    const profileId = userDetails.additionalDetails;
-
-    await Promise.all([
-      Profile.findByIdAndDelete(profileId),
-      User.findByIdAndDelete(userId),
-      UserSession.deleteMany({ user: userId }),
-      // Copies of assistant chats: the privacy page promises these go with the account.
-      SupportQuery.deleteMany({ user: userId }),
-    ]);
+    await deleteAccountData(userDetails);
 
     return res.status(200).json({
       success: true,

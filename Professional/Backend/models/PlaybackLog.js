@@ -16,4 +16,7 @@ const playbackLogSchema = new mongoose.Schema(
   { timestamps: true }
 );
 
+// The privacy page promises this: a viewing record is deleted a year after it was made.
+playbackLogSchema.index({ createdAt: 1 }, { expireAfterSeconds: 365 * 24 * 60 * 60 });
+
 export default mongoose.model("PlaybackLog", playbackLogSchema);

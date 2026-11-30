@@ -5,6 +5,7 @@ import { JWT_OPTIONS } from "../config/app.js";
 import OTP from "../models/OTP.js";
 import Profile from "../models/Profile.js";
 import User from "../models/User.js";
+import { deleteAccountData } from "../services/accountDeletion.js";
 import {
   buildSessionPayload,
   createSession,
@@ -499,11 +500,7 @@ export const deleteUserByAdmin = async (req, res) => {
       return res.status(404).json({ success: false, message: "User not found" });
     }
 
-    await User.findByIdAndDelete(userId);
-
-    if (user.additionalDetails) {
-      await Profile.findByIdAndDelete(user.additionalDetails);
-    }
+    await deleteAccountData(user);
 
     return res.status(200).json({
       success: true,

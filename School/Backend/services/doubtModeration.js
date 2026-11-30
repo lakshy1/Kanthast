@@ -32,6 +32,7 @@ export function findContactInfo(text = "") {
 const NAME = /^\p{L}[\p{L}\p{M}\u200c\u200d .'’-]{0,39}$/u;
 export const isValidName = (value) => typeof value === "string" && NAME.test(value.trim()) && !findContactInfo(value);
 export const NAME_MESSAGE = "Use letters only for your first name (up to 40).";
+export const NAME_REFUSED_MESSAGE = "That first name can't be used. Please enter your real first name.";
 
 const HINGLISH_WORDS = new Set(
   ("kya kaise kyu kyun kyon nahi nahin nhi mujhe mera meri hai hain hota hoti karna karo karte batao bata samajh sawal " +
