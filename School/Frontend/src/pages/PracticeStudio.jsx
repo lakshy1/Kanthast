@@ -8,11 +8,9 @@ import { useReducedMotion } from "framer-motion";
 import { Helmet } from "react-helmet-async";
 import {
   FiZap, FiLayers, FiMic, FiArrowRight,
-  FiActivity, FiChevronLeft, FiChevronRight
+  FiActivity, FiChevronLeft, FiChevronRight, FiX, FiPlay
 } from "react-icons/fi";
 import { Accent } from "../components/ui/Brandmarks";
-import { BarChart } from "../components/ui/BarChart";
-import { SegmentedControl } from "../lib/chart-primitives";
 import "../styles/practice-studio.css";
 
 const hasAuth = () =>
@@ -41,6 +39,19 @@ const MODULE_META = {
     to: "/practice/voice",
   },
 };
+
+function formatRelative(iso) {
+  if (!iso) return "";
+  const diffMs = Date.now() - new Date(iso).getTime();
+  const mins = Math.floor(diffMs / 60000);
+  if (mins < 2) return "Just now";
+  if (mins < 60) return `${mins}m ago`;
+  const hrs = Math.floor(mins / 60);
+  if (hrs < 24) return `${hrs}h ago`;
+  const days = Math.floor(hrs / 24);
+  if (days === 1) return "Yesterday";
+  return `${days}d ago`;
+}
 
 // ── Reusable 3-Card Frosted-Glass Carousel (matches Dashboard) ────────────────
 function StudioCarousel({ headingId, heading, items, renderItem, rightSlot = null, label }) {
@@ -187,8 +198,19 @@ export default function PracticeStudio() {
   const navigate = useNavigate();
   const token = localStorage.getItem("kanthastSchoolToken") || "";
   const [historyFilter, setHistoryFilter] = useState("all");
-  const [chartPage, setChartPage] = useState(0);
-  const [chartVariant, setChartVariant] = useState("grouped");
+  const [selectedSession, setSelectedSession] = useState(null);
+
+  useEffect(() => {
+    if (!selectedSession) return undefined;
+    const prevBody = document.body.style.overflow;
+    const prevHtml = document.documentElement.style.overflow;
+    document.body.style.overflow = "hidden";
+    document.documentElement.style.overflow = "hidden";
+    return () => {
+      document.body.style.overflow = prevBody;
+      document.documentElement.style.overflow = prevHtml;
+    };
+  }, [selectedSession]);
 
   useEffect(() => {
     if (!hasAuth()) navigate("/login", { replace: true });
@@ -262,53 +284,6 @@ export default function PracticeStudio() {
     return unifiedHistory.filter((item) => item.module === historyFilter);
   }, [unifiedHistory, historyFilter]);
 
-  const subjectChartData = useMemo(() => {
-    const bySubject = new Map();
-    for (const item of filteredHistory) {
-      const subj = item.subject || "General";
-      const bucket = bySubject.get(subj) || {
-        label: subj,
-        mcqSum: 0, mcqCount: 0,
-        fcSum: 0, fcCount: 0,
-        vivaSum: 0, vivaCount: 0,
-      };
-      if (item.module === "mcq") {
-        bucket.mcqSum += item.score;
-        bucket.mcqCount += 1;
-      } else if (item.module === "flashcards") {
-        bucket.fcSum += item.score;
-        bucket.fcCount += 1;
-      } else if (item.module === "viva") {
-        bucket.vivaSum += item.score;
-        bucket.vivaCount += 1;
-      }
-      bySubject.set(subj, bucket);
-    }
-    return Array.from(bySubject.values()).map((b) => ({
-      label: b.label,
-      mcq: b.mcqCount ? Math.round(b.mcqSum / b.mcqCount) : 0,
-      flashcards: b.fcCount ? Math.round(b.fcSum / b.fcCount) : 0,
-      viva: b.vivaCount ? Math.round(b.vivaSum / b.vivaCount) : 0,
-    }));
-  }, [filteredHistory]);
-
-  const chartPageSize = 6;
-  const totalChartPages = Math.max(1, Math.ceil(subjectChartData.length / chartPageSize));
-  const safeChartPage = Math.min(chartPage, totalChartPages - 1);
-  const chartWindow = useMemo(() => {
-    const start = safeChartPage * chartPageSize;
-    return subjectChartData.slice(start, start + chartPageSize);
-  }, [subjectChartData, safeChartPage]);
-
-  const activeSeries = useMemo(() => {
-    const all = [
-      { key: "mcq", label: "MCQ Practice", color: "#2563eb" },
-      { key: "flashcards", label: "Flashcards", color: "#059669" },
-      { key: "viva", label: "Voice Practice", color: "#d97706" },
-    ];
-    if (historyFilter === "all") return all;
-    return all.filter((s) => s.key === historyFilter);
-  }, [historyFilter]);
   const latestMcq = mcqHistory[0];
   const latestFlashcard = flashcardHistory.find((f) => !f.status || f.status === "completed");
   const latestViva = vivaHistory[0];
@@ -367,7 +342,7 @@ export default function PracticeStudio() {
         <meta name="robots" content="noindex, follow" />
       </Helmet>
 
-      <div className="db is-school overflow-x-hidden pb-10">
+      <div className="db is-school overflow-x-clip pb-10">
         {/* ── Minimal Hero + Compact Bento Widgets Directly Below ────────── */}
         <section className="db-hero !grid-cols-1 !gap-3" aria-labelledby="ps-title">
           <div className="db-hello">
@@ -490,14 +465,15 @@ export default function PracticeStudio() {
           />
         </section>
 
-        {/* ── Subject-by-Subject Average Progress (EasyUI BarChart) ──────── */}
+        {/* ── Recent Sessions (3-Card Frosted-Glass Carousel + Tabs) ────── */}
         {unifiedHistory.length > 0 ? (
           <section className="db-section" aria-labelledby="ps-recent-heading">
-            <div className="db-head items-center flex-wrap gap-3">
-              <div>
-                <h2 id="ps-recent-heading" className="db-h2">Subject <Accent>Progress</Accent></h2>
-              </div>
-              <div className="flex flex-wrap items-center gap-2">
+            <StudioCarousel
+              headingId="ps-recent-heading"
+              heading={<>Recent <Accent>Sessions</Accent></>}
+              items={filteredHistory.slice(0, 9)}
+              label="Recent practice sessions"
+              rightSlot={
                 <div className="flex items-center gap-1.5 overflow-x-auto" role="group" aria-label="Filter recent sessions">
                   {[
                     { id: "all", label: `All (${unifiedHistory.length})` },
@@ -511,10 +487,7 @@ export default function PracticeStudio() {
                     <button
                       key={tab.id}
                       type="button"
-                      onClick={() => {
-                        setHistoryFilter(tab.id);
-                        setChartPage(0);
-                      }}
+                      onClick={() => setHistoryFilter(tab.id)}
                       className={`px-3 py-1 rounded-full text-[11px] font-bold border whitespace-nowrap transition-colors ${
                         historyFilter === tab.id
                           ? "bg-brand text-brand-fg border-brand"
@@ -525,70 +498,109 @@ export default function PracticeStudio() {
                     </button>
                   ))}
                 </div>
-                {historyFilter === "all" ? (
-                  <SegmentedControl
-                    value={chartVariant}
-                    onChange={setChartVariant}
-                    label="Chart layout"
-                    options={[
-                      { value: "grouped", label: "Grouped" },
-                      { value: "stacked", label: "Stacked" },
-                    ]}
-                  />
-                ) : null}
-                <div className="flex items-center gap-1.5">
+              }
+              renderItem={(item) => {
+                const meta = MODULE_META[item.module];
+                const isGood = item.score >= 70;
+                return (
                   <button
                     type="button"
-                    aria-label="Older test history"
-                    onClick={() => setChartPage((p) => Math.min(totalChartPages - 1, p + 1))}
-                    disabled={safeChartPage >= totalChartPages - 1}
-                    className="inline-flex h-9 w-9 items-center justify-center rounded-full border border-white/60 bg-white/75 text-ink backdrop-blur-md transition-colors hover:bg-white disabled:opacity-40"
+                    onClick={() => setSelectedSession(item)}
+                    className="group flex h-full w-full flex-col justify-between rounded-sheet border border-white/60 bg-white/70 p-4 text-left shadow-e2 backdrop-blur-xl backdrop-saturate-150 transition-colors hover:border-brand/40"
                   >
-                    <FiChevronLeft size={15} aria-hidden="true" />
-                  </button>
-                  <button
-                    type="button"
-                    aria-label="More recent tests"
-                    onClick={() => setChartPage((p) => Math.max(0, p - 1))}
-                    disabled={safeChartPage === 0}
-                    className="inline-flex h-9 w-9 items-center justify-center rounded-full border border-white/60 bg-white/75 text-ink backdrop-blur-md transition-colors hover:bg-white disabled:opacity-40"
-                  >
-                    <FiChevronRight size={15} aria-hidden="true" />
-                  </button>
-                  {safeChartPage > 0 ? (
-                    <button
-                      type="button"
-                      onClick={() => setChartPage(0)}
-                      className="rounded-full bg-brand-soft px-3 py-1.5 text-[11px] font-bold text-brand hover:bg-brand hover:text-brand-fg transition-colors"
-                    >
-                      Current
-                    </button>
-                  ) : null}
-                </div>
-              </div>
-            </div>
+                    <div className="flex w-full items-start justify-between gap-2.5">
+                      <h3 className="font-display text-sm sm:text-base font-bold leading-snug text-ink line-clamp-2">
+                        {item.title}
+                      </h3>
+                      <span
+                        className={`inline-flex shrink-0 items-center rounded-full px-2 py-0.5 text-[11px] font-bold tabular-nums ${
+                          isGood ? "bg-positive-soft text-positive" : "bg-caution-soft text-caution"
+                        }`}
+                      >
+                        {item.score}%
+                      </span>
+                    </div>
 
-            <div className="mt-3 rounded-sheet border border-white/60 bg-white/70 p-4 sm:p-6 shadow-e2 backdrop-blur-xl backdrop-saturate-150">
-              {chartWindow.length === 0 ? (
-                <div className="py-10 text-center text-xs font-medium text-ink-muted">
-                  No sessions recorded in this mode yet.
-                </div>
-              ) : (
-                <BarChart
-                  data={chartWindow}
-                  series={activeSeries}
-                  variant={historyFilter === "all" ? chartVariant : "grouped"}
-                  height={240}
-                  showLegend={historyFilter === "all"}
-                  formatValue={(v) => `${Math.round(v)}%`}
-                  formatTick={(v) => `${Math.round(v)}%`}
-                  ariaLabel="Recent practice sessions score chart"
-                />
-              )}
-            </div>
+                    <div className="mt-3 flex w-full items-center justify-between gap-2 text-xs font-medium text-ink-muted">
+                      <span className="truncate">{meta.label}</span>
+                      <span className="shrink-0 text-[11px] text-ink-subtle tabular-nums">
+                        {formatRelative(item.date) || "Recent"}
+                      </span>
+                    </div>
+                  </button>
+                );
+              }}
+            />
           </section>
         ) : null}
       </div>
+
+      {/* Tap-to-view Session Detail Modal */}
+      {selectedSession ? (
+        <div
+          className="fixed inset-0 z-50 flex items-end sm:items-center justify-center bg-ink/40 p-0 sm:p-4 backdrop-blur-sm"
+          role="dialog"
+          aria-modal="true"
+          aria-labelledby="ps-session-modal-title"
+          onClick={() => setSelectedSession(null)}
+        >
+          <div
+            onClick={(e) => e.stopPropagation()}
+            className="w-full max-w-md rounded-t-sheet sm:rounded-sheet border border-white/60 bg-white/95 p-5 shadow-e5 backdrop-blur-xl"
+          >
+            <div className="flex items-start justify-between gap-3">
+              <div>
+                <span className="text-[11px] font-bold uppercase tracking-wider text-brand">
+                  {MODULE_META[selectedSession.module].label}
+                </span>
+                <h3 id="ps-session-modal-title" className="mt-1 font-display text-lg font-bold text-ink">
+                  {selectedSession.title}
+                </h3>
+              </div>
+              <button
+                type="button"
+                aria-label="Close session details"
+                onClick={() => setSelectedSession(null)}
+                className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-full text-ink-muted hover:bg-surface-sunken hover:text-ink"
+              >
+                <FiX size={16} />
+              </button>
+            </div>
+
+            <div className="mt-4 space-y-3 rounded-card border border-line bg-surface-sunken/70 p-4">
+              <div className="flex items-center justify-between text-xs">
+                <span className="font-medium text-ink-muted">Score</span>
+                <span className={`font-extrabold tabular-nums ${selectedSession.score >= 70 ? "text-positive" : "text-caution"}`}>
+                  {selectedSession.score}%
+                </span>
+              </div>
+              <div className="practice-progress-bar">
+                <div className="practice-progress-fill" style={{ width: `${Math.max(selectedSession.score, 4)}%` }} />
+              </div>
+              <div className="flex items-center justify-between text-xs text-ink-muted">
+                <span>Breakdown</span>
+                <span className="font-semibold text-ink">{selectedSession.subtitle}</span>
+              </div>
+              <div className="flex items-center justify-between text-xs text-ink-muted">
+                <span>Completed</span>
+                <span className="font-semibold text-ink tabular-nums">
+                  {formatRelative(selectedSession.date) || "Recently"}
+                </span>
+              </div>
+            </div>
+
+            <div className="mt-4 flex items-center gap-2.5">
+              <Link
+                to={selectedSession.linkTo || MODULE_META[selectedSession.module].to}
+                className="inline-flex min-h-touch flex-1 items-center justify-center gap-2 rounded-control bg-brand px-4 text-xs font-bold text-brand-fg transition-colors hover:bg-brand-hover"
+              >
+                <FiPlay size={12} aria-hidden="true" />
+                <span>{selectedSession.module === "viva" ? "Review Session" : "Practice Again"}</span>
+              </Link>
+            </div>
+          </div>
+        </div>
+      ) : null}
     </>
   );
 }

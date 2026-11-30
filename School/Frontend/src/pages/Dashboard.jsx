@@ -205,7 +205,7 @@ export default function Dashboard() {
   }
 
   return (
-    <div className={`db is-school overflow-x-hidden ${compact ? "db-compact" : ""} ${paid ? "pb-24 lg:pb-14" : ""}`}>
+    <div className={`db is-school overflow-x-clip ${compact ? "db-compact" : ""} ${paid ? "pb-24 lg:pb-14" : ""}`}>
       <section className={`db-hero ${!upNext ? "!grid-cols-1" : ""}`} aria-labelledby="db-title">
         <div className="db-hello">
           <div className="flex flex-wrap items-center gap-3">
