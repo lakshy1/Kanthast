@@ -1,4 +1,8 @@
 import Profile from "../models/Profile.js";
+import bcrypt from "bcrypt";
+import OTP from "../models/OTP.js";
+import SupportQuery from "../models/SupportQuery.js";
+import { textField } from "../utils/textInput.js";
 import User from "../models/User.js";
 import UserSession from "../models/UserSession.js";
 import { createSession, getRequestIp } from "../utils/sessionManager.js";
@@ -84,8 +88,18 @@ export const updateProfile = async (req, res) => {
       return res.status(404).json({ success: false, message: "User not found" });
     }
 
-    const nextEmail = email?.trim().toLowerCase();
-    if (nextEmail && nextEmail !== userDetails.email) {
+    const nextEmail = textField(email).toLowerCase();
+    const emailChanges = Boolean(nextEmail) && nextEmail !== userDetails.email;
+    if (emailChanges) {
+      // A signed-in token alone must not move the account to another inbox.
+      const { currentPassword, otp } = req.body;
+      if (typeof currentPassword !== "string" || !(await bcrypt.compare(currentPassword, userDetails.password))) {
+        return res.status(400).json({ success: false, message: "Enter your current password to change your email." });
+      }
+      const sent = await OTP.findOne({ email: nextEmail }).sort({ createdAt: -1 });
+      if (!sent || sent.otp !== textField(otp)) {
+        return res.status(400).json({ success: false, message: "Enter the code we sent to your new email." });
+      }
       const existingUser = await User.findOne({ email: nextEmail, _id: { $ne: userId } });
       if (existingUser) {
         return res.status(409).json({ success: false, message: "Email already in use" });
@@ -120,6 +134,7 @@ export const updateProfile = async (req, res) => {
     if (contactNumber !== undefined) userDetails.contactNumber = String(contactNumber).trim();
     if (nextEmail) userDetails.email = nextEmail;
     await userDetails.save();
+    if (emailChanges) await OTP.deleteMany({ email: nextEmail }); // a code works once
 
     return res.status(200).json({
       success: true,
@@ -250,6 +265,8 @@ export const deleteAccount = async (req, res) => {
       Profile.findByIdAndDelete(profileId),
       User.findByIdAndDelete(userId),
       UserSession.deleteMany({ user: userId }),
+      // Copies of assistant chats: the privacy page promises these go with the account.
+      SupportQuery.deleteMany({ user: userId }),
     ]);
 
     return res.status(200).json({

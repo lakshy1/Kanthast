@@ -5,6 +5,7 @@ import { JWT_OPTIONS } from "../config/app.js";
 import OTP from "../models/OTP.js";
 import Profile from "../models/Profile.js";
 import User from "../models/User.js";
+import { isValidName, NAME_MESSAGE } from "../services/doubtModeration.js";
 import {
   buildSessionPayload,
   createSession,
@@ -105,6 +106,10 @@ export const signUp = async (req, res) => {
 
     if (!normalizedSchoolClass) {
       return res.status(400).json({ success: false, message: "Please select a valid class from I-X" });
+    }
+
+    if (!isValidName(firstName)) {
+      return res.status(400).json({ success: false, message: NAME_MESSAGE });
     }
 
     const existingUser = await User.findOne({ email: normalizedEmail });

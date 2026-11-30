@@ -26,6 +26,7 @@ import {
   getSettings as getSettingsApi,
   logoutOtherSessions as logoutOtherSessionsApi,
   logoutSession as logoutSessionApi,
+  sendOtp,
   updateProfile,
   updateSettings as updateSettingsApi,
 } from "../utils/authApi";
@@ -374,6 +375,17 @@ export default function Settings() {
         ? "Enrolled learners only"
         : "Private";
 
+  const emailChanged = Boolean(user?.email) && accountForm.email.trim().toLowerCase() !== user.email;
+
+  const sendEmailCode = async () => {
+    try {
+      await sendOtp(accountForm.email);
+      toast.success("Code sent to your new email");
+    } catch (error) {
+      toast.error(error.message || "Failed to send the code");
+    }
+  };
+
   const saveAccount = async (e) => {
     e.preventDefault();
     if (!token) return;
@@ -385,12 +397,14 @@ export default function Settings() {
         lastName: accountForm.lastName,
         email: accountForm.email,
         contactNumber: accountForm.contactNumber,
+        ...(emailChanged && { currentPassword: accountForm.currentPassword, otp: accountForm.otp }),
       });
 
       const nextUser = data.user || user;
       const nextProfile = data.profile || profile;
       setUser(nextUser);
       setProfile(nextProfile);
+      setAccountForm((prev) => ({ ...prev, currentPassword: "", otp: "" }));
       localStorage.setItem("kanthastUser", JSON.stringify(nextUser));
       trackAnalyticsEvent("account_profile_updated", { userId: nextUser?._id });
       toast.success("Account details updated");
@@ -702,6 +716,29 @@ export default function Settings() {
                     placeholder="Contact number"
                     autoComplete="tel"
                   />
+                  {emailChanged && (
+                    <>
+                      <Field
+                        label="Current password"
+                        type="password"
+                        value={accountForm.currentPassword || ""}
+                        onChange={(e) => setAccountForm((prev) => ({ ...prev, currentPassword: e.target.value }))}
+                        autoComplete="current-password"
+                      />
+                      <div className="grid gap-2">
+                        <Field
+                          label="Code sent to your new email"
+                          inputMode="numeric"
+                          value={accountForm.otp || ""}
+                          onChange={(e) => setAccountForm((prev) => ({ ...prev, otp: e.target.value }))}
+                          autoComplete="one-time-code"
+                        />
+                        <Button type="button" onClick={sendEmailCode}>
+                          Send code
+                        </Button>
+                      </div>
+                    </>
+                  )}
                 </form>
                 <p className="mt-4 text-sm text-ink-subtle">
                   Bio, gender, and date of birth are still available on your profile page.

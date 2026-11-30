@@ -23,11 +23,11 @@ export async function aiLimitReached(res, user) {
  *   failing cannot call Gemini again and again for free.
  * Kept outside the chat controller so its logic stays as it was.
  */
-export const aiAllowance = async (req, res, next) => {
+export const aiAllowanceFor = (field) => async (req, res, next) => {
   try {
-    const message = req.body?.message;
+    const message = req.body?.[field];
     if (typeof message !== "string" || !message.trim()) {
-      return res.status(400).json({ success: false, message: "Message is required" });
+      return res.status(400).json({ success: false, message: field === "message" ? "Message is required" : "Topic is required" });
     }
     await awaitDoubtIndexes(); // the reservation relies on the unique (user, day) index
     const reserved = await reserveAi(req.user);
@@ -45,3 +45,5 @@ export const aiAllowance = async (req, res, next) => {
     return res.status(500).json({ success: false, message: error.message });
   }
 };
+
+export const aiAllowance = aiAllowanceFor("message");

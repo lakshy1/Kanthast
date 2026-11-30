@@ -1,12 +1,23 @@
 import mailSender from "../utils/mailSender.js";
+import { textField } from "../utils/textInput.js";
 import { contactMessageTemplate, contactAutoReplyTemplate } from "../mail/templates/contactMessage.js";
 
 export const submitContact = async (req, res) => {
   try {
-    const { name, email, subject, message } = req.body;
+    const name = textField(req.body?.name);
+    const email = textField(req.body?.email);
+    const subject = textField(req.body?.subject);
+    const message = textField(req.body?.message);
 
-    if (!name?.trim() || !email?.trim() || !message?.trim()) {
+    if (!name || !email || !message) {
       return res.status(400).json({ success: false, message: "Name, email and message are required." });
+    }
+    // One plain address only: this address receives an automatic reply.
+    if (email.length > 254 || !/^[^\s@<>(),;:"]+@[^\s@<>(),;:"]+\.[^\s@<>(),;:"]+$/.test(email)) {
+      return res.status(400).json({ success: false, message: "Please enter a valid email address." });
+    }
+    if (name.length > 100 || subject.length > 200 || message.length > 5000) {
+      return res.status(400).json({ success: false, message: "Please shorten your message (up to 5,000 characters)." });
     }
 
     const supportEmail = process.env.MAIL_FROM || process.env.MAIL_USER;
@@ -17,13 +28,13 @@ export const submitContact = async (req, res) => {
     // Send message to support inbox
     await mailSender(
       supportEmail,
-      `Contact Form: ${subject?.trim() || "New message"} — from ${name}`,
-      contactMessageTemplate(name.trim(), email.trim(), subject?.trim(), message.trim())
+      `Contact Form: ${subject || "New message"} — from ${name}`,
+      contactMessageTemplate(name, email, subject, message)
     );
 
     // Send auto-reply to sender (best-effort — don't fail the request if it errors)
     try {
-      await mailSender(email.trim(), "We received your message — Kanthast", contactAutoReplyTemplate(name.trim()));
+      await mailSender(email, "We received your message — Kanthast", contactAutoReplyTemplate());
     } catch {
       // ignore auto-reply failure
     }

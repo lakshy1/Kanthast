@@ -28,6 +28,11 @@ export function findContactInfo(text = "") {
   return "";
 }
 
+// A first name as classmates see it: letters in any script, spaces, dots, apostrophes and hyphens.
+const NAME = /^\p{L}[\p{L}\p{M}\u200c\u200d .'’-]{0,39}$/u;
+export const isValidName = (value) => typeof value === "string" && NAME.test(value.trim()) && !findContactInfo(value);
+export const NAME_MESSAGE = "Use letters only for your first name (up to 40).";
+
 const HINGLISH_WORDS = new Set(
   ("kya kaise kyu kyun kyon nahi nahin nhi mujhe mera meri hai hain hota hoti karna karo karte batao bata samajh sawal " +
     "aur yeh woh tha thi hoga chahiye bhai kab kahan kaun isko usko iska uska matlab kuch bhi lekin agar toh koi abhi " +

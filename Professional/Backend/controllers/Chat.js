@@ -1,16 +1,12 @@
 import mongoose from "mongoose";
 import User from "../models/User.js";
 import SupportQuery from "../models/SupportQuery.js";
+import { lecturesLive, paymentsOpen } from "../services/lectureAccess.js";
+import { isInterfaceIssueMessage, isLockedVideoQuestion, isSubscriptionQuestion } from "../services/chatIntent.js";
 import { uploadImageToCloudinary } from "../utils/imageUploader.js";
 
 const CHAT_HISTORY_LIMIT = 300;
 const SUPPORT_SNAPSHOT_LIMIT = 20;
-const interfaceIssuePattern =
-  /(interface|video|layout|not\s*working|broken|error|bug|can't)/i;
-const subscriptionQueryPattern =
-  /(subscription|pricing|price|plan|plans|cost|fees?|upgrade|premium|basic\s+plan)/i;
-const lockedVideoPattern =
-  /(videos?\s+(are|is)\s+locked|all\s+videos?\s+(are|is)\s+not\s+unlocked|video\s+locked|content\s+locked)/i;
 const supportAcknowledgement =
   "I will notify the support team to resolve your issue within 24-48 hours. Thank you for for reporting this.";
 const subscriptionPagePath = "/subscription";
@@ -21,7 +17,14 @@ const lockedVideoReply =
 const subscriptionReplyWithLink = `${subscriptionReply}\n\nPurchase page: ${subscriptionPagePath}`;
 const lockedVideoReplyWithLink = `${lockedVideoReply}\nPurchase page: ${subscriptionPagePath}`;
 
-const supportSystemPrompt = `You are Kanthast Support Assistant.
+const noPaymentReply = () => {
+  if (!lecturesLive()) return "Lectures are coming soon. There is nothing to buy right now.";
+  return paymentsOpen()
+    ? ""
+    : "Payments are not open yet, so there is nothing to buy. Every lecture that has a video is free for signed-in users. If a video will not open, refresh the page or log in again.";
+};
+
+const supportSystemPrompt = () => `You are Kanthast Support Assistant.
 Primary goal: help users resolve platform issues quickly and clearly.
 Secondary goal: answer learning-related questions in concise, practical terms.
 Communication style: professional, polite, concise, and accurate.
@@ -32,14 +35,17 @@ Rules:
 3) Keep answers direct and easy to follow.
 4) Never claim actions you did not perform.
 5) If unsure, state uncertainty and suggest the safest next step.
-6) If user asks about subscription, pricing, plans, or cost, always use this exact policy:
+${noPaymentReply()
+  ? `6) If asked about price, plans or locked videos, say exactly this: ${noPaymentReply()}
+`
+  : `6) If user asks about subscription, pricing, plans, or cost, always use this exact policy:
    - Basic subscription is 110 USD for 1 year.
    - Basic subscription is 200 USD for 2 year plan.
    - Taking a subscription unlocks all content on the platform.
    - Also share this purchase link: /subscription
 7) If user says videos are locked or not unlocked, tell them subscription is required and mention only 2 videos are free.
    - Also share this purchase link: /subscription
-8) Return plain text only. Keep bullet readability by using "-" for list items. Do not use markdown emphasis symbols like * or **.
+`}8) Return plain text only. Keep bullet readability by using "-" for list items. Do not use markdown emphasis symbols like * or **.
 `;
 
 const stripMarkdownFormatting = (text = "") =>
@@ -54,9 +60,6 @@ const stripMarkdownFormatting = (text = "") =>
     .replace(/\n{3,}/g, "\n\n")
     .trim();
 
-const normalizeChatText = (text = "") =>
-  String(text).toLowerCase().replace(/[^a-z0-9]/g, "");
-
 const getRecentContext = (history = [], count = 12) =>
   history.slice(-count).map((item) => ({
     role: item.role,
@@ -64,50 +67,6 @@ const getRecentContext = (history = [], count = 12) =>
       ? `${item.content}\n[Attached file: ${item.fileName || "file"} - ${item.fileUrl}]`
       : item.content,
   }));
-
-const isInterfaceIssueMessage = (text = "") => interfaceIssuePattern.test(text);
-
-const subscriptionKeywordTokens = [
-  "subscription",
-  "subscriptionprice",
-  "pricing",
-  "price",
-  "plans",
-  "plan",
-  "cost",
-  "fees",
-  "premium",
-  "upgrade",
-];
-
-const lockedVideoKeywordTokens = [
-  "videolocked",
-  "videoslocked",
-  "allvideosnotunlocked",
-  "videosnotunlocked",
-  "contentlocked",
-  "unlockvideos",
-  "lockedvideos",
-];
-
-const includesAnyToken = (normalizedText = "", tokens = []) =>
-  tokens.some((token) => normalizedText.includes(token));
-
-const isSubscriptionQuestion = (text = "") => {
-  const normalizedText = normalizeChatText(text);
-  return (
-    subscriptionQueryPattern.test(text) ||
-    includesAnyToken(normalizedText, subscriptionKeywordTokens)
-  );
-};
-
-const isLockedVideoQuestion = (text = "") => {
-  const normalizedText = normalizeChatText(text);
-  return (
-    lockedVideoPattern.test(text) ||
-    includesAnyToken(normalizedText, lockedVideoKeywordTokens)
-  );
-};
 
 const formatShortDate = (value) => {
   if (!value) return "";
@@ -231,7 +190,7 @@ const callGeminiModel = async ({ apiKey, model, prompt, context, apiVersion }) =
       contents: [
         {
           role: "user",
-          parts: [{ text: `System instructions:\n${supportSystemPrompt}` }],
+          parts: [{ text: `System instructions:\n${supportSystemPrompt()}` }],
         },
         ...context.map((item) => ({
           role: item.role === "assistant" ? "model" : "user",
@@ -305,7 +264,7 @@ const generateWithOpenAI = async ({ apiKey, prompt, context }) => {
       model: "gpt-4o-mini",
       temperature: 0.4,
       messages: [
-        { role: "system", content: supportSystemPrompt },
+        { role: "system", content: supportSystemPrompt() },
         ...context.map((item) => ({ role: item.role, content: item.content })),
         { role: "user", content: prompt },
       ],
@@ -573,13 +532,24 @@ export const sendChatMessage = async (req, res) => {
       activeSession.title = buildSessionTitle(cleanMessage);
     }
 
+    if (cleanMessage.length > 8000) {
+      return res.status(400).json({ success: false, message: "Please shorten your message (up to 8,000 characters)." });
+    }
+    // Chats live inside the user record, which MongoDB limits to 16 MB. Stop well before the account breaks.
+    // shortcut: size cap only; move chats to their own collection if students reach it.
+    if (JSON.stringify(user.chatSessions).length > 8_000_000) {
+      return res.status(413).json({ success: false, message: "Your chat history is full. Delete an old chat to continue." });
+    }
+
     const interfaceIssueReported = isInterfaceIssueMessage(cleanMessage);
     const subscriptionQuestion = isSubscriptionQuestion(cleanMessage);
     const lockedVideoQuestion = isLockedVideoQuestion(cleanMessage);
     const subscriptionStatus = getSubscriptionStatusForUser(user);
     let assistantReply = supportAcknowledgement;
 
-    if (lockedVideoQuestion) {
+    if ((lockedVideoQuestion || subscriptionQuestion) && noPaymentReply()) {
+      assistantReply = noPaymentReply();
+    } else if (lockedVideoQuestion) {
       if (subscriptionStatus.status === "active" || subscriptionStatus.status === "active_no_date") {
         assistantReply = `${subscriptionStatus.line}\n\nIf content is still locked, please refresh the page or log out and log in again.`;
       } else if (subscriptionStatus.status === "expired") {

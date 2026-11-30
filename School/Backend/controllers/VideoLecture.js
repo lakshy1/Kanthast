@@ -270,7 +270,8 @@ export const createAiVideoLecture = async (req, res) => {
       accessKey,
     });
 
-    const publicBaseUrl = `${req.protocol}://${req.get("host")}`;
+    // On Vercel this API is reached under /school (see vercel.json).
+    const publicBaseUrl = `${req.protocol}://${req.get("host")}${process.env.VERCEL ? "/school" : ""}`;
     // Keep the job alive after the response on serverless hosts.
     waitUntil(processVideoJob(job._id, publicBaseUrl).catch(() => {}));
 

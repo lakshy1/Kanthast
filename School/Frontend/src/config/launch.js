@@ -5,4 +5,4 @@ export const PAYMENTS_OPEN = false;
 
 // Lessons are not playable for everyone yet. While false, the homepage counts down to the first lessons.
 // Set to true once lessons play for signed-in students (check with: node scripts/readiness.mjs).
-export const LESSONS_OPEN = false;
+export const LESSONS_OPEN = true;

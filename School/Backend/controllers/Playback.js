@@ -24,11 +24,16 @@ const refuse = (res, decision) => {
 };
 
 // Runs on every request: the playlists and the key are never served without this check.
-const authorise = (req, res) => {
+const authorise = async (req, res) => {
   const lesson = parseLessonId(req.params.lessonId);
   const decision = playbackDecision(req.user, lesson);
   if (!decision.allowed) {
     refuse(res, decision);
+    return null;
+  }
+  // A hidden or unpublished lesson plays only for admins, who check it before publishing.
+  if (req.user.accountType !== "Admin" && !(await LessonVideo.exists({ lessonId: lesson.id, status: "live" }))) {
+    res.status(404).json({ success: false, message: "This lesson's video is not available yet." });
     return null;
   }
   return lesson;
@@ -39,9 +44,9 @@ const authorise = (req, res) => {
 const anotherDevice = (res) =>
   res.status(409).json({ success: false, code: "another_device", message: "This account is watching on another device." });
 
-async function requireCurrentStream(req, res) {
+async function requireCurrentStream(req, res, lessonId) {
   const streamId = streamIdFrom(req.header("X-Stream-Id"));
-  const current = streamId ? await PlaybackStream.findOne({ user: req.user._id }).lean() : null;
+  const current = streamId ? await PlaybackStream.findOne({ user: req.user._id, lessonId }).lean() : null;
   if (!isCurrentStream(current, streamId)) {
     anotherDevice(res);
     return false;
@@ -63,7 +68,7 @@ const notFoundOr = (res, error) =>
 const noStore = (res) => res.set("Cache-Control", "private, no-store");
 
 export const getMasterPlaylist = async (req, res) => {
-  const lesson = authorise(req, res);
+  const lesson = await authorise(req, res);
   if (!lesson) return undefined;
   const streamId = streamIdFrom(req.header("X-Stream-Id"));
   if (!streamId) return res.status(400).json({ success: false, message: "Missing stream id." });
@@ -101,12 +106,12 @@ export const getMasterPlaylist = async (req, res) => {
 };
 
 export const getMediaPlaylist = async (req, res) => {
-  const lesson = authorise(req, res);
+  const lesson = await authorise(req, res);
   if (!lesson) return undefined;
   const { variant } = req.params;
   if (!VARIANT.test(variant)) return res.status(404).json({ success: false, message: "Not found." });
   try {
-    if (!(await requireCurrentStream(req, res))) return undefined;
+    if (!(await requireCurrentStream(req, res, lesson.id))) return undefined;
     const { bucket } = r2Config();
     const text = await readText(`lessons/${lesson.id}/${variant}/index.m3u8`);
     // Signing is local work (no network), so doing it for every segment on each request is cheap.
@@ -128,12 +133,12 @@ export const getMediaPlaylist = async (req, res) => {
 };
 
 export const getLessonKey = async (req, res) => {
-  const lesson = authorise(req, res);
+  const lesson = await authorise(req, res);
   if (!lesson) return undefined;
   try {
     const streamId = streamIdFrom(req.header("X-Stream-Id"));
     const current = streamId
-      ? await PlaybackStream.findOneAndUpdate({ user: req.user._id, streamId }, { $inc: { keyFetches: 1 } }, { new: true }).lean()
+      ? await PlaybackStream.findOneAndUpdate({ user: req.user._id, streamId, lessonId: lesson.id }, { $inc: { keyFetches: 1 } }, { new: true }).lean()
       : null;
     if (!isCurrentStream(current, streamId)) return anotherDevice(res);
     if (askedForKeyTooOften(current.keyFetches)) {

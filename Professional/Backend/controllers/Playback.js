@@ -33,6 +33,11 @@ async function authorise(req, res) {
     refuse(res, decision);
     return null;
   }
+  // A hidden or unpublished lecture plays only for admins, who check it before publishing.
+  if (req.user.accountType !== "Admin" && !(await LectureVideo.exists({ lectureId: lecture.id, status: "live" }))) {
+    res.status(404).json({ success: false, message: "This lecture's video is not available yet." });
+    return null;
+  }
   return lecture;
 }
 
@@ -41,9 +46,9 @@ async function authorise(req, res) {
 const anotherDevice = (res) =>
   res.status(409).json({ success: false, code: "another_device", message: "This account is watching on another device." });
 
-async function requireCurrentStream(req, res) {
+async function requireCurrentStream(req, res, lectureId) {
   const streamId = streamIdFrom(req.header("X-Stream-Id"));
-  const current = streamId ? await PlaybackStream.findOne({ user: req.user._id }).lean() : null;
+  const current = streamId ? await PlaybackStream.findOne({ user: req.user._id, lectureId }).lean() : null;
   if (!isCurrentStream(current, streamId)) {
     anotherDevice(res);
     return false;
@@ -108,7 +113,7 @@ export const getMediaPlaylist = async (req, res) => {
   const { variant } = req.params;
   if (!VARIANT.test(variant)) return res.status(404).json({ success: false, message: "Not found." });
   try {
-    if (!(await requireCurrentStream(req, res))) return undefined;
+    if (!(await requireCurrentStream(req, res, lecture.id))) return undefined;
     const { bucket } = r2Config();
     const text = await readText(`lectures/${lecture.id}/${variant}/index.m3u8`);
     // Signing is local work (no network), so doing it for every segment on each request is cheap.
@@ -135,7 +140,7 @@ export const getLectureKey = async (req, res) => {
   try {
     const streamId = streamIdFrom(req.header("X-Stream-Id"));
     const current = streamId
-      ? await PlaybackStream.findOneAndUpdate({ user: req.user._id, streamId }, { $inc: { keyFetches: 1 } }, { new: true }).lean()
+      ? await PlaybackStream.findOneAndUpdate({ user: req.user._id, streamId, lectureId: lecture.id }, { $inc: { keyFetches: 1 } }, { new: true }).lean()
       : null;
     if (!isCurrentStream(current, streamId)) return anotherDevice(res);
     if (askedForKeyTooOften(current.keyFetches)) {

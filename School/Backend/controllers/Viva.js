@@ -1,4 +1,6 @@
 // controllers/Viva.js — Viva Coach Oral Exam Simulator & Rubric/AI Evaluator
+import { refundFailedAi, reserveAi } from "../services/doubtQuota.js";
+import { awaitDoubtIndexes } from "../services/doubtIndexes.js";
 import VivaQuestion from "../models/VivaQuestion.js";
 import VivaSession from "../models/VivaSession.js";
 import { CLASS_10_VIVA_QUESTIONS } from "../data/class10VivaSeed.js";
@@ -383,7 +385,16 @@ export const submitAnswer = async (req, res) => {
     if (!question) return fail(res, 404, "Viva question not found");
 
     const rubricResult = evaluateRubric(transcript, question, session.mode);
-    const feedback = await maybeEnhanceFeedbackWithAI(question, transcript, rubricResult);
+    // AI feedback uses one of today's AI messages. With none left, the rubric feedback is shown.
+    let feedback = rubricResult.feedback;
+    if (process.env.GEMINI_API_KEY || process.env.OPENAI_API_KEY) {
+      await awaitDoubtIndexes();
+      const ai = await reserveAi(req.user);
+      if (ai.ok) {
+        feedback = await maybeEnhanceFeedbackWithAI(question, transcript, rubricResult);
+        if (feedback === rubricResult.feedback) await refundFailedAi(req.user, ai.day);
+      }
+    }
 
     const evalEntry = {
       questionId: question._id,
