@@ -122,7 +122,7 @@ const Navbar = () => {
     <>
       <nav
         aria-label="Main"
-        className={`fixed left-0 right-0 top-0 z-50 w-full border-b border-hairline/70 kb-bar will-change-transform${isAuroraRoute ? " nav-aurora" : ""}`}
+        className={`fixed left-0 right-0 top-0 z-50 w-full border-b border-white/40 bg-white/75 backdrop-blur-xl backdrop-saturate-150 kb-bar will-change-transform${isAuroraRoute ? " nav-aurora" : ""}`}
         style={{
           paddingTop: "env(safe-area-inset-top, 0px)",
           transform: navVisible ? "translateY(0)" : "translateY(-100%)",
@@ -131,7 +131,7 @@ const Navbar = () => {
       >
         <div className="nav-shell mx-auto flex w-full items-center justify-between px-5 md:px-16 lg:w-[calc(var(--u)*85)] lg:max-w-none lg:px-0">
           <div className="nav-brand relative flex min-w-0 items-end gap-1.5">
-            <a href="/" aria-label="Kanthast home" className="flex items-center gap-2.5 focus-visible:outline-none">
+            <a href="/" aria-label="Kanthast home" className="flex items-center gap-2.5 rounded-control focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand">
               <svg className="nav-k" viewBox="0 0 40 40" aria-hidden="true">
                 <defs>
                   <linearGradient id="nav-k-a" x1="0" y1="0" x2="1" y2="1">
@@ -266,8 +266,9 @@ const Navbar = () => {
           aria-hidden="true"
           className="nav-dock-fade pointer-events-none absolute inset-x-0 bottom-full h-6 bg-gradient-to-t from-[#0b1220]/70 to-transparent"
         />
-        <div className="nav-dock-bar border-t border-hairline/70 bg-[#0b1220]/95 backdrop-blur-xl">
+        <div className="nav-dock-bar border-t border-white/40 bg-white/75 backdrop-blur-xl backdrop-saturate-150">
           <div className="grid h-16 grid-cols-4">
+            {/* eslint-disable-next-line no-unused-vars */}
             {(isLoggedIn ? dockHomeItems : dockPublicItems).map(({ to, label, icon: DockIcon, exact }) => {
               const isActive = exact ? location.pathname === to : location.pathname.startsWith(to);
               return (

@@ -77,11 +77,11 @@ export async function fetchPracticeStudioData() {
     getVivaStats().catch(() => null),
   ]);
   return {
-    mcqHistory: mh.sessions || [],
-    mcqStats: ms.stats || [],
-    flashcardHistory: fh.history || [],
+    mcqHistory: mh?.sessions || [],
+    mcqStats: ms?.stats || [],
+    flashcardHistory: fh?.history || [],
     flashcardStats: fs && fs.success ? fs : null,
-    vivaHistory: vh.sessions || [],
+    vivaHistory: vh?.sessions || [],
     vivaStats: vs && vs.success ? vs : null,
   };
 }

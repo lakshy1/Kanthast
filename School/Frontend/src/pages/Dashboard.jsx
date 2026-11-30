@@ -1,19 +1,18 @@
 import { PAYMENTS_OPEN } from "../config/launch";
 import useLiveVideos from "../utils/useLiveVideos";
-import { createElement, useEffect, useMemo, useState } from "react";
+import { createElement, useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { useNavigate } from "react-router-dom";
 import { useQuery } from "@tanstack/react-query";
-import { FaPlay, FaArrowRight, FaFire, FaCircleCheck, FaLayerGroup, FaLightbulb, FaClock, FaFlask, FaSquareRootVariable, FaEarthAsia, FaBookOpen, FaLanguage, FaScroll, FaLaptopCode, FaGraduationCap, FaPenNib, FaCirclePlay, FaMicrophoneLines, FaRobot, FaComments } from "react-icons/fa6";
-import { Eyebrow, Accent } from "../components/ui/Brandmarks";
-import TiltCard3D from "../components/home/TiltCard3D";
-import CountUpNumber from "../components/home/CountUpNumber";
+import { useReducedMotion } from "framer-motion";
+import { FaPlay, FaArrowRight, FaFire, FaCircleCheck, FaLayerGroup, FaClock, FaFlask, FaSquareRootVariable, FaEarthAsia, FaBookOpen, FaLanguage, FaScroll, FaLaptopCode, FaGraduationCap, FaPenNib, FaMicrophoneLines, FaRobot, FaComments, FaRegFileLines, FaChevronLeft, FaChevronRight } from "react-icons/fa6";
+import { Accent } from "../components/ui/Brandmarks";
+import LessonNotesModal from "../components/ui/LessonNotesModal";
 import { SCRIPT_COUNTS } from "../data/schoolCatalog";
 import { getProfile } from "../utils/authApi";
 import { useAppSettings } from "../utils/settings";
 import { getLastWatched, formatRemaining } from "../utils/progress";
 import {
   getSchoolCourseContent,
-  getSchoolClassLabel,
   getSelectedSchoolClass,
   hasPaidForSchoolClass,
 } from "../utils/schoolCatalogData";
@@ -142,7 +141,6 @@ export default function Dashboard() {
   const navigate = useNavigate();
   const settings = useAppSettings();
   const classValue = getSelectedSchoolClass();
-  const classLabel = getSchoolClassLabel(classValue);
   const token = localStorage.getItem("kanthastSchoolToken") || "";
   const [resumeTarget] = useState(() => getLastWatched());
   const resume = useMemo(() => resumeProgress(resumeTarget), [resumeTarget]);
@@ -166,6 +164,7 @@ export default function Dashboard() {
     catch { return null; }
   }, [profileData]);
   const firstName = user?.firstName || user?.name?.trim().split(/\s+/)[0] || "";
+  const [activeNotesLesson, setActiveNotesLesson] = useState(null);
 
   // Until payments open every signed in student sees the full dashboard, as there is nothing to pay for.
   const paid = hasPaidForSchoolClass() || !PAYMENTS_OPEN;
@@ -193,7 +192,7 @@ export default function Dashboard() {
   const compact = settings.compactLayout;
   const showPercent = settings.showProgressPercent;
 
-  let upNext;
+  let upNext = null;
   if (!paid) {
     upNext = { kind: "plan", label: "Get started", title: "Choose your class plan", meta: "Pick Class VIII, IX or X to unlock its subjects, chapters and lessons.", cta: "Choose a class", href: "/subscription" };
   } else if (resumeTarget) {
@@ -203,199 +202,543 @@ export default function Dashboard() {
       extra: resume?.remaining ? formatRemaining(resume.remaining) : "", percent: resume?.percent ?? null,
       cta: "Resume", href: buildResumeHref(resumeTarget), play: true,
     };
-  } else if (stats.nextVideo) {
-    upNext = {
-      kind: "start", label: stats.watchedCount ? "Up next" : "Start here", title: stats.nextVideo.title,
-      meta: [stats.nextVideo.subject, stats.nextVideo.chapter].filter(Boolean).join(" · "),
-      extra: stats.nextVideo.duration ? `${stats.nextVideo.duration} min` : "",
-      cta: stats.watchedCount ? "Play next" : "Start lesson", href: lessonHref(stats.nextVideo), play: true,
-    };
-  } else if (stats.firstLesson) {
-    upNext = {
-      kind: "explore", label: `${classLabel} syllabus`, title: `${stats.firstLesson.subject}: ${stats.firstLesson.chapter}`,
-      meta: `All ${stats.lessons} lessons for ${classLabel} are scripted. The animated videos are being made now.`,
-      cta: "Explore chapters", href: `/library?subject=${encodeURIComponent(stats.firstLesson.subject)}`,
-    };
   }
 
-  const subline = !paid
-    ? "Pick your class to set up your dashboard."
-    : resumeTarget
-      ? "Pick up right where you stopped."
-      : stats.videos.length
-        ? `${stats.videos.length} lessons are ready to watch in ${classLabel}.`
-        : `Your ${classLabel} dashboard. Lessons appear here as their videos are released.`;
-
   return (
-    <div className={`db is-school ${compact ? "db-compact" : ""}`}>
-      <section className="db-hero" aria-labelledby="db-title">
+    <div className={`db is-school overflow-x-hidden ${compact ? "db-compact" : ""} ${paid ? "pb-24 lg:pb-14" : ""}`}>
+      <section className={`db-hero ${!upNext ? "!grid-cols-1" : ""}`} aria-labelledby="db-title">
         <div className="db-hello">
-          <div className="db-eyebrows">
-            <Eyebrow icon={FaCirclePlay}>Your Dashboard</Eyebrow>
-            {paid && classLabel ? <span className="db-class-pill">{classLabel}</span> : null}
+          <div className="flex flex-wrap items-center gap-3">
+            <h1 id="db-title" className="db-title">
+              {greeting()}
+              {firstName ? <>, <Accent>{firstName}</Accent></> : <span className="bh-accent">.</span>}
+            </h1>
+            <div className="group relative inline-flex items-center">
+              <button
+                type="button"
+                aria-label={streak ? `${streak}-day streak` : "0-day streak. Watch a lesson to start one."}
+                className="inline-flex items-center gap-1.5 rounded-full border border-white/60 bg-white/75 px-3 py-1 text-xs font-semibold text-ink-muted shadow-e1 backdrop-blur-md transition-colors hover:border-amber-300/80 hover:text-ink"
+              >
+                <FaFire className={streak ? "text-amber-500" : "text-ink-subtle"} aria-hidden="true" />
+                <span className="tabular-nums">{streak}</span>
+              </button>
+              <div
+                role="tooltip"
+                className="pointer-events-none absolute left-1/2 top-full z-20 mt-2 w-max max-w-[220px] -translate-x-1/2 rounded-control border border-white/60 bg-white/95 px-3 py-2 text-xs font-medium text-ink shadow-e3 backdrop-blur-xl opacity-0 transition-opacity duration-150 group-hover:opacity-100 group-focus-within:opacity-100"
+              >
+                {streak
+                  ? `${streak}-day streak — come back tomorrow to keep it going.`
+                  : "0-day streak — watch a lesson today to start one."}
+              </div>
+            </div>
           </div>
-          <h1 id="db-title" className="db-title">
-            {greeting()}
-            {firstName ? <>, <Accent>{firstName}</Accent></> : <span className="bh-accent">.</span>}
-          </h1>
-          <p className="db-sub">{subline}</p>
-          <p className="db-quote">
-            <span className="db-quote-icon" aria-hidden="true"><FaLightbulb /></span>
-            <span>Small visual wins every day turn hard chapters into confident answers.</span>
-          </p>
         </div>
 
-        <div className="db-next">
-          {upNext ? (
-            <TiltCard3D as="div" className="rounded-3xl">
-              <div className={`db-next-card is-${upNext.kind}`}>
-                <span className="db-next-glow" aria-hidden="true" />
-                <span className="db-pill">{upNext.play ? <FaPlay aria-hidden="true" /> : <FaPenNib aria-hidden="true" />}{upNext.label}</span>
-                <h2 className="db-next-title">{upNext.title}</h2>
-                <p className="db-next-meta">
-                  {upNext.meta}
-                  {upNext.extra ? <span className="db-next-extra"><FaClock aria-hidden="true" />{upNext.extra}</span> : null}
-                </p>
-                {upNext.percent != null ? (
-                  <div className="db-bar" role="progressbar" aria-valuenow={upNext.percent} aria-valuemin={0} aria-valuemax={100} aria-label="Lesson progress">
-                    <span style={{ width: `${upNext.percent}%` }} />
-                  </div>
+        {upNext ? (
+          <div className="db-next w-full">
+            <div className="w-full rounded-card border border-white/60 bg-white/70 p-4 sm:p-5 shadow-e2 backdrop-blur-xl backdrop-saturate-150">
+              <div className="flex items-center justify-between gap-3">
+                <span className="inline-flex items-center gap-1.5 rounded-full bg-[var(--school-soft)] px-2.5 py-1 text-xs font-semibold text-[var(--school-ink)]">
+                  {upNext.play ? <FaPlay className="h-2.5 w-2.5" aria-hidden="true" /> : <FaPenNib className="h-2.5 w-2.5" aria-hidden="true" />}
+                  {upNext.label}
+                </span>
+                {upNext.extra ? (
+                  <span className="inline-flex items-center gap-1 text-xs font-medium text-ink-muted tabular-nums">
+                    <FaClock className="h-3 w-3" aria-hidden="true" />
+                    {upNext.extra}
+                  </span>
                 ) : null}
-                <button type="button" className="db-btn" onClick={() => navigate(upNext.href)}>
-                  {upNext.play ? <FaPlay aria-hidden="true" className="text-[0.75em]" /> : null}
-                  {upNext.cta}
-                  <FaArrowRight aria-hidden="true" className="text-[0.8em]" />
+              </div>
+
+              <div className="mt-3 flex items-center justify-between gap-4">
+                <div className="min-w-0 flex-1">
+                  <h2 className="font-display text-base sm:text-lg font-bold leading-snug text-ink truncate">
+                    {upNext.title}
+                  </h2>
+                  <p className="mt-0.5 text-xs sm:text-sm text-ink-muted truncate">
+                    {upNext.meta}
+                  </p>
+                </div>
+                <button
+                  type="button"
+                  aria-label={`${upNext.cta}: ${upNext.title}`}
+                  onClick={() => navigate(upNext.href)}
+                  className="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-brand text-brand-fg shadow-e1 transition-colors hover:bg-brand-hover"
+                >
+                  {upNext.play ? <FaPlay className="h-3.5 w-3.5 translate-x-0.5" aria-hidden="true" /> : <FaArrowRight className="h-3.5 w-3.5" aria-hidden="true" />}
                 </button>
               </div>
-            </TiltCard3D>
-          ) : null}
-        </div>
+
+              {upNext.percent != null ? (
+                <div className="mt-3.5 flex items-center gap-2.5">
+                  <div
+                    className="h-1.5 flex-1 overflow-hidden rounded-full bg-surface-sunken"
+                    role="progressbar"
+                    aria-valuenow={upNext.percent}
+                    aria-valuemin={0}
+                    aria-valuemax={100}
+                    aria-label="Lesson progress"
+                  >
+                    <span
+                      className="block h-full rounded-full bg-brand transition-[width] duration-300"
+                      style={{ width: `${upNext.percent}%` }}
+                    />
+                  </div>
+                  <span className="text-[11px] font-semibold text-ink-muted tabular-nums">
+                    {upNext.percent}%
+                  </span>
+                </div>
+              ) : null}
+            </div>
+          </div>
+        ) : null}
       </section>
 
       {paid ? (
-        <>
-          <dl className="db-stats">
-            <Stat icon={FaLayerGroup} label="Lessons scripted" value={stats.lessons} suffix={`in ${stats.chapters} chapters`} note={`Every chapter of ${classLabel}, written scene by scene.`} />
-            <Stat
-              icon={FaCirclePlay}
-              label="Videos released"
-              value={stats.videos.length}
-              suffix={`of ${stats.lessons}`}
-              note={stats.videos.length ? `${stats.watchedCount} watched so far.` : "Animation is in production."}
-              progress={stats.lessons ? stats.videos.length / stats.lessons : 0}
-            />
-            <Stat icon={FaFire} tone="warm" label="Day streak" value={streak} suffix={streak === 1 ? "day" : "days"} note={streak ? "Come back tomorrow to keep it going." : "Watch a lesson to start one."} />
-          </dl>
-
-          <section className="db-section" aria-label="Quick study tools">
-            <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-4">
-              {[
-                { label: "Practice Studio", sub: "MCQs & flashcards", href: "/practice", icon: FaGraduationCap },
-                { label: "Voice Viva", sub: "Explain concepts aloud", href: "/practice/viva", icon: FaMicrophoneLines },
-                { label: "Ask AI", sub: "Kanthast Assistant", href: "/chat", icon: FaRobot },
-                { label: "Class Doubts", sub: "Peer & AI answers", href: "/doubts", icon: FaComments },
-              ].map((tool) => {
-                const ToolIcon = tool.icon;
-                return (
-                  <button
-                    key={tool.href}
-                    type="button"
-                    onClick={() => navigate(tool.href)}
-                    className="group flex items-center gap-3.5 rounded-2xl border border-line bg-surface p-4 text-left transition-all hover:-translate-y-0.5 hover:border-[var(--school)]/50 hover:shadow-md"
-                  >
-                    <span className="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-[var(--school-soft)] text-[var(--school-ink)] transition-transform group-hover:scale-105" aria-hidden="true">
-                      <ToolIcon />
-                    </span>
-                    <span className="min-w-0 flex-1">
-                      <span className="block text-sm font-semibold text-ink">{tool.label}</span>
-                      <span className="block text-xs text-ink-muted">{tool.sub}</span>
-                    </span>
-                    <FaArrowRight className="text-xs text-ink-subtle transition-transform group-hover:translate-x-0.5 group-hover:text-ink" aria-hidden="true" />
-                  </button>
-                );
-              })}
-            </div>
-          </section>
-        </>
-      ) : null}
-
-      {stats.videos.length > 0 ? (
-        <section className="db-section" aria-labelledby="db-ready">
-          <div className="db-head">
-            <div>
-              <Eyebrow>Ready Now</Eyebrow>
-              <h2 id="db-ready" className="db-h2">Ready to <Accent>Watch</Accent></h2>
-            </div>
-            <button type="button" className="db-link" onClick={() => navigate("/library")}>Open library <FaArrowRight aria-hidden="true" /></button>
-          </div>
-          <ul className="db-lectures">
-            {stats.videos.slice(0, 6).map((l) => {
-              const done = Boolean(watched[l.videoId]);
+        <nav
+          aria-label="Quick study tools"
+          className="pointer-events-none fixed inset-x-0 bottom-[calc(3.75rem+env(safe-area-inset-bottom))] lg:bottom-2.5 z-30 flex justify-center px-3 sm:px-6"
+        >
+          <div className="pointer-events-auto grid w-full max-w-2xl grid-cols-4 gap-1 rounded-sheet border border-white/60 bg-white/75 p-1.5 shadow-e4 backdrop-blur-xl backdrop-saturate-150">
+            {[
+              { label: "Practice Studio", shortLabel: "Practice", href: "/practice", icon: FaGraduationCap, tone: "bg-blue-50 text-blue-700" },
+              { label: "Voice Viva", shortLabel: "Viva", href: "/practice/viva", icon: FaMicrophoneLines, tone: "bg-emerald-50 text-emerald-700" },
+              { label: "Ask AI", shortLabel: "Ask AI", href: "/chat", icon: FaRobot, tone: "bg-indigo-50 text-indigo-700" },
+              { label: "Class Doubts", shortLabel: "Doubts", href: "/doubts", icon: FaComments, tone: "bg-amber-50 text-amber-800" },
+            ].map((tool) => {
+              const ToolIcon = tool.icon;
               return (
-                <li key={l.videoId}>
-                  <button type="button" className="db-lecture" onClick={() => navigate(lessonHref(l))}>
-                    <span className={`db-lecture-play ${done ? "is-done" : ""}`} aria-hidden="true">{done ? <FaCircleCheck /> : <FaPlay />}</span>
-                    <span className="db-lecture-text">
-                      <span className="db-lecture-title">{l.title}</span>
-                      <span className="db-lecture-meta">{l.subject} · {l.chapter}</span>
-                    </span>
-                    <span className="db-lecture-side">
-                      {l.duration ? <span className="db-lecture-time"><FaClock aria-hidden="true" />{l.duration}</span> : null}
-                      <span className={`db-tag ${done ? "is-done" : ""}`}>{done ? "Watched" : "New"}</span>
-                    </span>
-                  </button>
-                </li>
+                <button
+                  key={tool.href}
+                  type="button"
+                  onClick={() => navigate(tool.href)}
+                  className="group flex min-h-touch flex-col sm:flex-row items-center justify-center gap-1 sm:gap-2 rounded-card px-2 py-1.5 text-[11px] sm:text-xs font-semibold text-ink-muted transition-colors hover:bg-surface-sunken hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand"
+                >
+                  <span className={`grid h-7 w-7 shrink-0 place-items-center rounded-control ${tool.tone}`} aria-hidden="true">
+                    <ToolIcon className="h-3.5 w-3.5" />
+                  </span>
+                  <span className="sm:hidden truncate">{tool.shortLabel}</span>
+                  <span className="hidden sm:inline truncate">{tool.label}</span>
+                </button>
               );
             })}
-          </ul>
-        </section>
+          </div>
+        </nav>
       ) : null}
 
       <section className="db-section" aria-labelledby="db-subjects">
-        <div className="db-head">
-          <div>
-            <Eyebrow icon={FaLayerGroup}>{paid ? `${classLabel} Syllabus` : "Syllabus"}</Eyebrow>
-            <h2 id="db-subjects" className="db-h2">Your <Accent>Subjects</Accent></h2>
-          </div>
-          {paid ? <p className="db-head-note">Open a subject to see its chapters and lessons. Videos are released chapter by chapter.</p> : null}
-        </div>
-
         {!paid ? (
-          <div className="db-empty">
-            <h3>Activate a class to see your subjects</h3>
-            <p>Your dashboard shows the class you have chosen. Pick Class VIII, IX or X to unlock its subjects, chapters and progress.</p>
-            <button type="button" className="db-btn" onClick={() => navigate("/subscription")}>Choose a class</button>
-          </div>
+          <>
+            <div className="db-head">
+              <div>
+                <h2 id="db-subjects" className="db-h2">Your <Accent>Subjects</Accent></h2>
+              </div>
+            </div>
+            <div className="db-empty">
+              <h3>Activate a class to see your subjects</h3>
+              <p>Your dashboard shows the class you have chosen. Pick Class VIII, IX or X to unlock its subjects, chapters and progress.</p>
+              <button type="button" className="db-btn" onClick={() => navigate("/subscription")}>Choose a class</button>
+            </div>
+          </>
         ) : (
-          <ul className="db-subjects">
-            {subjects.map((subject) => (
-              <li key={subject.subjectId} className="flex">
-                <SubjectCard subject={subject} watched={watched} showPercent={showPercent} onClick={() => navigate(`/library?subject=${encodeURIComponent(subject.name)}`)} />
-              </li>
-            ))}
-          </ul>
+          <SubjectsCarousel
+            subjects={subjects}
+            watched={watched}
+            showPercent={showPercent}
+            onSelect={(name) => navigate(`/library?subject=${encodeURIComponent(name)}`)}
+          />
         )}
       </section>
+
+      {stats.videos.length > 0 ? (
+        <section className="db-section" aria-labelledby="db-recommended">
+          <RecommendedCarousel
+            videos={stats.videos.slice(0, 9)}
+            watched={watched}
+            onWatch={(l) => navigate(lessonHref(l))}
+            onNotes={(l) => setActiveNotesLesson(l)}
+            onOpenLibrary={() => navigate("/library")}
+          />
+        </section>
+      ) : null}
+
+      <LessonNotesModal
+        open={Boolean(activeNotesLesson)}
+        lecture={activeNotesLesson}
+        moduleName={activeNotesLesson?.subject || ""}
+        sectionName={activeNotesLesson?.chapter || ""}
+        onWatchVideo={() => {
+          if (!activeNotesLesson) return;
+          const target = lessonHref(activeNotesLesson);
+          setActiveNotesLesson(null);
+          navigate(target);
+        }}
+        onClose={() => setActiveNotesLesson(null)}
+      />
     </div>
+  );
+}
+
+function RecommendedCarousel({ videos, watched, onWatch, onNotes, onOpenLibrary }) {
+  const trackRef = useRef(null);
+  const cardRefs = useRef([]);
+  const reduce = useReducedMotion();
+  const [activeIndex, setActiveIndex] = useState(0);
+  const [canScroll, setCanScroll] = useState(false);
+  const [atStart, setAtStart] = useState(true);
+  const [atEnd, setAtEnd] = useState(false);
+
+  const updateScrollState = useCallback(() => {
+    const track = trackRef.current;
+    if (!track) return;
+    const overflows = track.scrollWidth > track.clientWidth + 4;
+    setCanScroll(overflows);
+    setAtStart(track.scrollLeft <= 4);
+    setAtEnd(!overflows || track.scrollLeft + track.clientWidth >= track.scrollWidth - 4);
+
+    const trackRect = track.getBoundingClientRect();
+    let leadingIdx = 0;
+    let leadingDist = Infinity;
+    cardRefs.current.forEach((el, idx) => {
+      if (!el) return;
+      const distFromStart = Math.abs(el.getBoundingClientRect().left - trackRect.left);
+      if (distFromStart < leadingDist) {
+        leadingDist = distFromStart;
+        leadingIdx = idx;
+      }
+    });
+
+    if (track.scrollLeft <= 4) {
+      setActiveIndex(0);
+    } else if (track.scrollLeft + track.clientWidth >= track.scrollWidth - 4) {
+      setActiveIndex(videos.length - 1);
+    } else {
+      setActiveIndex(leadingIdx);
+    }
+  }, [videos.length]);
+
+  useEffect(() => {
+    let raf = 0;
+    const onScroll = () => {
+      cancelAnimationFrame(raf);
+      raf = requestAnimationFrame(updateScrollState);
+    };
+    const track = trackRef.current;
+    onScroll();
+    track?.addEventListener("scroll", onScroll, { passive: true });
+    window.addEventListener("resize", onScroll);
+    return () => {
+      cancelAnimationFrame(raf);
+      track?.removeEventListener("scroll", onScroll);
+      window.removeEventListener("resize", onScroll);
+    };
+  }, [updateScrollState]);
+
+  const scrollToEnd = (direction) => {
+    const track = trackRef.current;
+    if (!track) return;
+    const left = direction === "left" ? 0 : track.scrollWidth - track.clientWidth;
+    track.scrollTo({ left, behavior: reduce ? "auto" : "smooth" });
+  };
+
+  const scrollToIndex = (index) => {
+    const bounded = Math.max(0, Math.min(videos.length - 1, index));
+    const el = cardRefs.current[bounded];
+    if (!el) return;
+    el.scrollIntoView({ behavior: reduce ? "auto" : "smooth", block: "nearest", inline: "start" });
+  };
+
+  return (
+    <>
+      <div className="db-head items-center">
+        <div>
+          <h2 id="db-recommended" className="db-h2">Kanthast <Accent>Recommended</Accent></h2>
+        </div>
+        <div className="flex items-center gap-2">
+          <button type="button" className="db-link mr-1" onClick={onOpenLibrary}>
+            Open library <FaArrowRight aria-hidden="true" />
+          </button>
+          {canScroll && videos.length > 1 ? (
+            <>
+              <button
+                type="button"
+                aria-label="Scroll recommended lessons to start"
+                onClick={() => scrollToEnd("left")}
+                disabled={atStart}
+                className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-line bg-surface text-ink transition-colors hover:bg-surface-sunken disabled:opacity-40"
+              >
+                <FaChevronLeft className="h-3.5 w-3.5" aria-hidden="true" />
+              </button>
+              <button
+                type="button"
+                aria-label="Scroll recommended lessons to end"
+                onClick={() => scrollToEnd("right")}
+                disabled={atEnd}
+                className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-line bg-surface text-ink transition-colors hover:bg-surface-sunken disabled:opacity-40"
+              >
+                <FaChevronRight className="h-3.5 w-3.5" aria-hidden="true" />
+              </button>
+            </>
+          ) : null}
+        </div>
+      </div>
+
+      <div
+        ref={trackRef}
+        role="region"
+        aria-label="Kanthast Recommended lessons carousel"
+        className="flex w-full snap-x snap-mandatory gap-4 overflow-x-auto overscroll-x-contain px-1.5 py-5 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
+      >
+        {videos.map((l, idx) => {
+          const done = Boolean(watched[l.videoId]);
+          return (
+            <div
+              key={l.videoId}
+              ref={(node) => { cardRefs.current[idx] = node; }}
+              className="w-[82%] sm:w-[calc((100%-1rem)/2)] lg:w-[calc((100%-2rem)/3)] shrink-0 snap-start"
+            >
+              <article className="flex h-full flex-col justify-between rounded-sheet border border-white/60 bg-white/70 p-4 shadow-e2 backdrop-blur-xl backdrop-saturate-150">
+                <div>
+                  <div className="flex items-start justify-between gap-2.5">
+                    <h3 className="font-display text-sm sm:text-base font-bold leading-snug text-ink line-clamp-2">
+                      {done ? <FaCircleCheck className="mr-1.5 inline h-3.5 w-3.5 text-positive align-text-bottom" aria-hidden="true" /> : null}
+                      {l.title}
+                    </h3>
+                    {l.duration ? (
+                      <span className="inline-flex shrink-0 items-center gap-1 rounded-full bg-surface-sunken/80 px-2 py-0.5 text-[11px] font-medium text-ink-muted tabular-nums">
+                        <FaClock className="h-2.5 w-2.5" aria-hidden="true" />
+                        {l.duration}
+                      </span>
+                    ) : null}
+                  </div>
+                  <p className="mt-1 text-xs font-medium text-ink-muted truncate">
+                    {l.subject} · {l.chapter}
+                  </p>
+                </div>
+
+                <div className="mt-3.5 flex items-center gap-2 border-t border-line/60 pt-2.5">
+                  <button
+                    type="button"
+                    onClick={() => onWatch(l)}
+                    className="inline-flex min-h-touch flex-1 items-center justify-center gap-2 rounded-control bg-brand px-3.5 text-xs font-bold text-brand-fg transition-colors hover:bg-brand-hover"
+                  >
+                    <FaPlay className="h-2.5 w-2.5" aria-hidden="true" />
+                    {done ? "Rewatch" : "Watch"}
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => onNotes(l)}
+                    aria-label={`Notes for ${l.title}`}
+                    className="inline-flex min-h-touch shrink-0 items-center justify-center gap-1.5 rounded-control border border-line bg-surface-sunken/80 px-3.5 text-xs font-semibold text-ink transition-colors hover:border-brand/40 hover:bg-surface"
+                  >
+                    <FaRegFileLines className="h-3.5 w-3.5 text-brand" aria-hidden="true" />
+                    <span>Notes</span>
+                  </button>
+                </div>
+              </article>
+            </div>
+          );
+        })}
+      </div>
+
+      {canScroll && videos.length > 1 ? (
+        <div className="mt-1 flex items-center justify-center gap-1.5" aria-label="Recommended slide indicators">
+          {videos.map((v, idx) => (
+            <button
+              key={v.videoId}
+              type="button"
+              aria-label={`Go to ${v.title}`}
+              aria-current={idx === activeIndex ? "true" : undefined}
+              onClick={() => scrollToIndex(idx)}
+              className={`h-1.5 rounded-full transition-[width,background-color] duration-200 ${
+                idx === activeIndex ? "w-6 bg-brand" : "w-1.5 bg-line hover:bg-ink-subtle"
+              }`}
+            />
+          ))}
+        </div>
+      ) : null}
+    </>
   );
 }
 
 // ─── Pieces ────────────────────────────────────────────────────────────────
 
-function Stat({ icon, tone, label, value, suffix, note, progress }) {
+const SUBJECT_TONES = [
+  [/math/i, { tint: "bg-blue-50/65 border-blue-200/70", icon: "bg-blue-600 text-white", bar: "bg-blue-600", tag: "bg-blue-100/90 text-blue-800" }],
+  [/science/i, { tint: "bg-emerald-50/65 border-emerald-200/70", icon: "bg-emerald-600 text-white", bar: "bg-emerald-600", tag: "bg-emerald-100/90 text-emerald-800" }],
+  [/social/i, { tint: "bg-amber-50/65 border-amber-200/70", icon: "bg-amber-600 text-white", bar: "bg-amber-600", tag: "bg-amber-100/90 text-amber-900" }],
+  [/english/i, { tint: "bg-indigo-50/65 border-indigo-200/70", icon: "bg-indigo-600 text-white", bar: "bg-indigo-600", tag: "bg-indigo-100/90 text-indigo-800" }],
+  [/hindi|sanskrit/i, { tint: "bg-rose-50/65 border-rose-200/70", icon: "bg-rose-600 text-white", bar: "bg-rose-600", tag: "bg-rose-100/90 text-rose-800" }],
+  [/information|computer|\bit\b/i, { tint: "bg-cyan-50/65 border-cyan-200/70", icon: "bg-cyan-600 text-white", bar: "bg-cyan-600", tag: "bg-cyan-100/90 text-cyan-800" }],
+];
+const DEFAULT_TONE = { tint: "bg-white/70 border-white/60", icon: "bg-brand text-brand-fg", bar: "bg-brand", tag: "bg-brand-soft text-brand" };
+const toneFor = (name) => SUBJECT_TONES.find(([re]) => re.test(name))?.[1] || DEFAULT_TONE;
+
+function SubjectsCarousel({ subjects, watched, showPercent, onSelect }) {
+  const trackRef = useRef(null);
+  const cardRefs = useRef([]);
+  const reduce = useReducedMotion();
+  const [activeIndex, setActiveIndex] = useState(0);
+  const [canScroll, setCanScroll] = useState(false);
+  const [atStart, setAtStart] = useState(true);
+  const [atEnd, setAtEnd] = useState(false);
+
+  const orderedSubjects = useMemo(
+    () =>
+      [...subjects].sort((a, b) => {
+        const aReady = a.videos.length > 0 ? 1 : 0;
+        const bReady = b.videos.length > 0 ? 1 : 0;
+        return bReady - aReady;
+      }),
+    [subjects]
+  );
+
+  const update3D = useCallback(() => {
+    const track = trackRef.current;
+    if (!track) return;
+    const overflows = track.scrollWidth > track.clientWidth + 4;
+    setCanScroll(overflows);
+    setAtStart(track.scrollLeft <= 4);
+    setAtEnd(!overflows || track.scrollLeft + track.clientWidth >= track.scrollWidth - 4);
+
+    const trackRect = track.getBoundingClientRect();
+    const trackCenter = trackRect.left + trackRect.width / 2;
+    let leadingIdx = 0;
+    let leadingDist = Infinity;
+
+    cardRefs.current.forEach((el, idx) => {
+      if (!el) return;
+      const rect = el.getBoundingClientRect();
+      const distFromStart = Math.abs(rect.left - trackRect.left);
+      if (distFromStart < leadingDist) {
+        leadingDist = distFromStart;
+        leadingIdx = idx;
+      }
+
+      if (reduce || !overflows) {
+        el.style.transform = "";
+        return;
+      }
+
+      const cardCenter = rect.left + rect.width / 2;
+      const dist = cardCenter - trackCenter;
+      const norm = Math.max(-1.2, Math.min(1.2, dist / Math.max(rect.width * 1.6, 300)));
+      const rotateY = -norm * 5;
+      const scale = 1 - Math.min(0.03, Math.abs(norm) * 0.025);
+      el.style.transform = `perspective(1200px) rotateY(${rotateY.toFixed(2)}deg) scale(${scale.toFixed(3)})`;
+    });
+
+    if (track.scrollLeft <= 4) {
+      setActiveIndex(0);
+    } else if (track.scrollLeft + track.clientWidth >= track.scrollWidth - 4) {
+      setActiveIndex(orderedSubjects.length - 1);
+    } else {
+      setActiveIndex(leadingIdx);
+    }
+  }, [reduce, orderedSubjects.length]);
+
+  useEffect(() => {
+    let raf = 0;
+    const onScroll = () => {
+      cancelAnimationFrame(raf);
+      raf = requestAnimationFrame(update3D);
+    };
+    const track = trackRef.current;
+    onScroll();
+    track?.addEventListener("scroll", onScroll, { passive: true });
+    window.addEventListener("resize", onScroll);
+    return () => {
+      cancelAnimationFrame(raf);
+      track?.removeEventListener("scroll", onScroll);
+      window.removeEventListener("resize", onScroll);
+    };
+  }, [update3D, orderedSubjects.length]);
+
+  const scrollToIndex = (index) => {
+    const bounded = Math.max(0, Math.min(orderedSubjects.length - 1, index));
+    const el = cardRefs.current[bounded];
+    if (!el) return;
+    el.scrollIntoView({ behavior: reduce ? "auto" : "smooth", block: "nearest", inline: "start" });
+  };
+
+  const scrollToEnd = (direction) => {
+    const track = trackRef.current;
+    if (!track) return;
+    const left = direction === "left" ? 0 : track.scrollWidth - track.clientWidth;
+    track.scrollTo({ left, behavior: reduce ? "auto" : "smooth" });
+  };
+
   return (
-    <div className={`db-stat ${tone ? `is-${tone}` : ""}`}>
-      <span className="db-stat-icon" aria-hidden="true">{createElement(icon)}</span>
-      <div className="db-stat-body">
-        <dt className="db-stat-label">{label}</dt>
-        <dd className="db-stat-value">
-          <CountUpNumber value={value} />
-          {suffix ? <span className="db-stat-suffix">{suffix}</span> : null}
-        </dd>
-        {progress != null ? <div className="db-bar db-bar-thin" aria-hidden="true"><span style={{ width: `${Math.max(Math.round(progress * 100), progress ? 2 : 0)}%` }} /></div> : null}
-        <p className="db-stat-note">{note}</p>
+    <>
+      <div className="db-head items-center">
+        <div>
+          <h2 id="db-subjects" className="db-h2">Your <Accent>Subjects</Accent></h2>
+        </div>
+        {canScroll && orderedSubjects.length > 1 ? (
+          <div className="flex items-center gap-2">
+            <button
+              type="button"
+              aria-label="Scroll subjects to start"
+              onClick={() => scrollToEnd("left")}
+              disabled={atStart}
+              className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-line bg-surface text-ink transition-colors hover:bg-surface-sunken disabled:opacity-40"
+            >
+              <FaChevronLeft className="h-3.5 w-3.5" aria-hidden="true" />
+            </button>
+            <button
+              type="button"
+              aria-label="Scroll subjects to end"
+              onClick={() => scrollToEnd("right")}
+              disabled={atEnd}
+              className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-line bg-surface text-ink transition-colors hover:bg-surface-sunken disabled:opacity-40"
+            >
+              <FaChevronRight className="h-3.5 w-3.5" aria-hidden="true" />
+            </button>
+          </div>
+        ) : null}
       </div>
-    </div>
+
+      <div
+        ref={trackRef}
+        role="region"
+        aria-label="Subjects carousel"
+        className="flex w-full snap-x snap-mandatory gap-4 overflow-x-auto overscroll-x-contain px-1.5 py-5 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
+        style={{ perspective: "1200px" }}
+      >
+        {orderedSubjects.map((subject, idx) => (
+          <div
+            key={subject.subjectId}
+            ref={(node) => { cardRefs.current[idx] = node; }}
+            className="w-[82%] sm:w-[calc((100%-1rem)/2)] lg:w-[calc((100%-2rem)/3)] shrink-0 snap-start will-change-transform"
+            style={{ transformStyle: "preserve-3d" }}
+          >
+            <SubjectCard
+              subject={subject}
+              watched={watched}
+              showPercent={showPercent}
+              onClick={() => onSelect(subject.name)}
+            />
+          </div>
+        ))}
+      </div>
+
+      {canScroll && orderedSubjects.length > 1 ? (
+        <div className="mt-1 flex items-center justify-center gap-1.5" aria-label="Subject slide indicators">
+          {orderedSubjects.map((s, idx) => (
+            <button
+              key={s.subjectId}
+              type="button"
+              aria-label={`Go to ${s.name}`}
+              aria-current={idx === activeIndex ? "true" : undefined}
+              onClick={() => scrollToIndex(idx)}
+              className={`h-1.5 rounded-full transition-[width,background-color] duration-200 ${
+                idx === activeIndex ? "w-6 bg-brand" : "w-1.5 bg-line hover:bg-ink-subtle"
+              }`}
+            />
+          ))}
+        </div>
+      ) : null}
+    </>
   );
 }
 
@@ -403,30 +746,68 @@ function SubjectCard({ subject, watched, showPercent, onClick }) {
   const ready = subject.videos.length;
   const done = subject.videos.filter((l) => watched[l.videoId]).length;
   const percent = ready ? Math.round((done / ready) * 100) : 0;
-  const meta = subject.scriptedLessons != null
-    ? `${plural(subject.scriptedChapters, "chapter")} · ${plural(subject.scriptedLessons, "lesson")} scripted`
-    : plural(subject.chapters.length, "chapter");
-  const status = ready ? `${done} of ${ready} watched` : "Videos coming soon";
+  const chaptersCount = subject.scriptedChapters ?? subject.chapters.length;
+  const lessonsCount = subject.scriptedLessons ?? subject.lessons.length;
+  const meta = `${plural(chaptersCount, "chapter")} · ${plural(lessonsCount, "lesson")}`;
+  const status = ready ? `${done} of ${ready} watched` : "Browse chapters";
+  const tone = toneFor(subject.name);
 
   return (
-    <button type="button" onClick={onClick} aria-label={`${subject.name}: ${meta}. ${status}.`} className={`db-subject ${ready ? "is-live" : ""}`}>
-      <span className="db-subject-top">
-        <span className="db-subject-icon" aria-hidden="true">{createElement(iconFor(subject.name))}</span>
-        {ready ? <span className="db-tag is-live">{ready} ready</span> : <span className="db-tag is-soon">Scripted</span>}
-      </span>
-      <span className="db-subject-name">{subject.name}</span>
-      <span className="db-subject-meta">{meta}</span>
-      <span className="db-subject-foot">
+    <button
+      type="button"
+      onClick={onClick}
+      aria-label={`${subject.name}: ${meta}. ${status}.`}
+      className={`group flex h-full w-full flex-col justify-between rounded-sheet border p-5 text-left shadow-e2 backdrop-blur-xl backdrop-saturate-150 transition-colors hover:border-brand/40 ${tone.tint}`}
+    >
+      <div>
+        <div className="flex items-start justify-between gap-3">
+          <span
+            className={`grid h-11 w-11 shrink-0 place-items-center rounded-card text-lg shadow-e1 ${tone.icon}`}
+            aria-hidden="true"
+          >
+            {createElement(iconFor(subject.name))}
+          </span>
+          <span className={`rounded-full px-2.5 py-0.5 text-[11px] font-bold ${ready ? tone.tag : "bg-surface text-ink-muted border border-line"}`}>
+            {ready ? `${ready} ready` : "Scripted"}
+          </span>
+        </div>
+
+        <h3 className="mt-4 font-display text-lg font-bold tracking-tight text-ink">
+          {subject.name}
+        </h3>
+        <p className="mt-1 text-xs font-medium text-ink-muted tabular-nums">
+          {meta}
+        </p>
+      </div>
+
+      <div className="mt-5 pt-3 border-t border-black/5">
         {ready ? (
           <>
-            <span className="db-subject-progress"><span>{status}</span>{showPercent ? <span className="font-semibold">{percent}%</span> : null}</span>
-            <span className="db-bar" role="progressbar" aria-valuenow={percent} aria-valuemin={0} aria-valuemax={100} aria-label={`${subject.name} progress`}><span style={{ width: `${Math.max(percent, 2)}%` }} /></span>
+            <div className="flex items-center justify-between text-xs font-medium text-ink-muted tabular-nums">
+              <span>{status}</span>
+              {showPercent ? <span className="font-bold text-ink">{percent}%</span> : null}
+            </div>
+            <div
+              className="mt-2 h-1.5 w-full overflow-hidden rounded-full bg-white/80"
+              role="progressbar"
+              aria-valuenow={percent}
+              aria-valuemin={0}
+              aria-valuemax={100}
+              aria-label={`${subject.name} progress`}
+            >
+              <span
+                className={`block h-full rounded-full ${tone.bar}`}
+                style={{ width: `${Math.max(percent, 4)}%` }}
+              />
+            </div>
           </>
         ) : (
-          <span className="db-subject-soon">All lessons are scripted. Videos are in production; browse the chapters now.</span>
+          <div className="flex items-center justify-between text-xs font-semibold text-ink-muted group-hover:text-ink">
+            <span>{status}</span>
+            <FaArrowRight className="h-3 w-3 transition-transform group-hover:translate-x-0.5" aria-hidden="true" />
+          </div>
         )}
-        <span className="db-subject-go" aria-hidden="true"><FaArrowRight /></span>
-      </span>
+      </div>
     </button>
   );
 }

@@ -6,7 +6,6 @@ import { getMedicineUsmleContent, getProfile } from "../utils/authApi";
 import { useAppSettings } from "../utils/settings";
 import { getLastWatched, formatRemaining } from "../utils/progress";
 import useDelayedLoading from "../hooks/useDelayedLoading";
-import { TiltFrame } from "../components/landing/CursorEffects";
 import CountUpNumber from "../components/landing/CountUpNumber";
 // Subject cards are typographic on purpose. They previously carried crops of
 // an AI illustration (Card-Thumb-1..5.png) that contained "[cite: 1]" text
@@ -367,10 +366,8 @@ export default function Dashboard() {
               <span className="db-skel w-24" /><span className="db-skel h-7 w-4/5 mt-4" /><span className="db-skel w-1/2 mt-3" /><span className="db-skel h-12 w-40 mt-8 rounded-full" />
             </div>
           ) : upNext ? (
-            <TiltFrame>
-              <div className={`db-next-card is-${upNext.kind}`}>
-                <span className="db-next-glow" aria-hidden="true" />
-                <span className="db-pill">{upNext.kind === "done" ? <FaCircleCheck aria-hidden="true" /> : <FaPlay aria-hidden="true" />}{upNext.label}</span>
+            <div className={`db-next-card is-${upNext.kind}`}>
+              <span className="db-pill">{upNext.kind === "done" ? <FaCircleCheck aria-hidden="true" /> : <FaPlay aria-hidden="true" />}{upNext.label}</span>
                 <h2 className="db-next-title">{upNext.title}</h2>
                 <p className="db-next-meta">
                   {upNext.meta}
@@ -387,7 +384,6 @@ export default function Dashboard() {
                   <FaArrowRight aria-hidden="true" className="text-[0.8em]" />
                 </button>
               </div>
-            </TiltFrame>
           ) : contentError ? (
             <div className="db-next-card">
               <span className="db-pill">Offline?</span>
@@ -441,9 +437,9 @@ export default function Dashboard() {
                 key={tool.href}
                 type="button"
                 onClick={() => navigate(tool.href)}
-                className="group flex items-center gap-3.5 rounded-2xl border border-line bg-surface p-4 text-left transition-all hover:-translate-y-0.5 hover:border-brand/50 hover:shadow-md"
+                className="group flex items-center gap-3.5 rounded-card border border-line bg-surface p-4 text-left transition-colors hover:border-brand/50 hover:bg-surface-sunken/60"
               >
-                <span className="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-brand-soft text-brand transition-transform group-hover:scale-105" aria-hidden="true">
+                <span className="grid h-10 w-10 shrink-0 place-items-center rounded-control bg-brand-soft text-brand" aria-hidden="true">
                   <ToolIcon />
                 </span>
                 <span className="min-w-0 flex-1">
