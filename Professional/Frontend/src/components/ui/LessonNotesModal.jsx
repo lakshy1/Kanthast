@@ -43,6 +43,17 @@ function NotesContent({ lecture, moduleName, sectionName, onWatchVideo, onClose 
   const [submittedMap, setSubmittedMap] = useState({});
 
   useEffect(() => {
+    const prevBodyOverflow = document.body.style.overflow;
+    const prevHtmlOverflow = document.documentElement.style.overflow;
+    document.body.style.overflow = "hidden";
+    document.documentElement.style.overflow = "hidden";
+    return () => {
+      document.body.style.overflow = prevBodyOverflow;
+      document.documentElement.style.overflow = prevHtmlOverflow;
+    };
+  }, []);
+
+  useEffect(() => {
     try {
       localStorage.setItem(
         `kanthastNotesChecked:${lecture.videoId}`,
@@ -164,7 +175,7 @@ function NotesContent({ lecture, moduleName, sectionName, onWatchVideo, onClose 
                 : "text-ink-muted hover:bg-surface hover:text-ink"
             }`}
           >
-            <span>Practice MCQs ({data.mcqs.length})</span>
+            <span>Practice MCQ ({data.mcqs.length})</span>
             {answeredCount > 0 && (
               <span className="rounded-full bg-white/20 px-2 py-0.5 text-[11px] tabular-nums">
                 {correctCount}/{data.mcqs.length}
@@ -174,7 +185,7 @@ function NotesContent({ lecture, moduleName, sectionName, onWatchVideo, onClose 
         </div>
 
         {/* Scrollable Body */}
-        <div className="flex-1 overflow-y-auto px-5 py-5 sm:px-6">
+        <div className="flex-1 overflow-y-auto overscroll-contain px-5 py-5 sm:px-6">
           {tab === "notes" ? (
             <div className="space-y-4">
               <div className="flex items-center justify-between gap-2">
