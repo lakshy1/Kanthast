@@ -2,7 +2,6 @@ import { useEffect, useState } from "react";
 // eslint-disable-next-line no-unused-vars
 import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
 import {
-  FaBookOpen,
   FaCheck,
   FaCheckCircle,
   FaCopy,
@@ -123,18 +122,14 @@ function NotesContent({ lecture, moduleName, sectionName, onWatchVideo, onClose 
         {/* Header */}
         <div className="flex items-start justify-between gap-3 border-b border-line px-5 py-4 sm:px-6">
           <div className="min-w-0">
-            <div className="flex flex-wrap items-center gap-2">
-              <span className="inline-flex items-center gap-1.5 rounded-full bg-brand-soft px-2.5 py-0.5 text-[11px] font-bold uppercase tracking-wider text-brand">
-                <FaBookOpen className="h-3 w-3" />
-                Lesson Notes & Practice
-              </span>
-              {data.subject && (
+            {data.subject && (
+              <div className="flex flex-wrap items-center gap-2">
                 <span className="text-xs font-medium text-ink-muted">
                   {data.subject}
                   {data.chapter ? ` · ${data.chapter}` : ""}
                 </span>
-              )}
-            </div>
+              </div>
+            )}
             <h2
               id="lesson-notes-title"
               className="mt-1.5 font-display text-lg sm:text-xl font-bold leading-snug text-ink"
@@ -400,7 +395,7 @@ function NotesContent({ lecture, moduleName, sectionName, onWatchVideo, onClose 
               onClick={() => setTab("mcq")}
               className="btn-secondary min-h-touch px-4 text-xs font-bold"
             >
-              Practice {data.mcqs.length} Topic MCQs →
+              Practice MCQs →
             </button>
           ) : (
             <button
