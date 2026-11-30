@@ -138,7 +138,7 @@ function StudioCarousel({ headingId, heading, items, renderItem, rightSlot = nul
                 aria-label={`Scroll ${label} to start`}
                 onClick={() => scrollToEnd("left")}
                 disabled={atStart}
-                className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-white/60 bg-white/75 text-ink backdrop-blur-md transition-colors hover:bg-white disabled:opacity-40"
+                className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-white/60 dark:border-white/10 bg-white/75 dark:bg-slate-900/75 text-ink backdrop-blur-md transition-colors hover:bg-white dark:hover:bg-slate-800 disabled:opacity-40"
               >
                 <FiChevronLeft size={16} aria-hidden="true" />
               </button>
@@ -147,7 +147,7 @@ function StudioCarousel({ headingId, heading, items, renderItem, rightSlot = nul
                 aria-label={`Scroll ${label} to end`}
                 onClick={() => scrollToEnd("right")}
                 disabled={atEnd}
-                className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-white/60 bg-white/75 text-ink backdrop-blur-md transition-colors hover:bg-white disabled:opacity-40"
+                className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-white/60 dark:border-white/10 bg-white/75 dark:bg-slate-900/75 text-ink backdrop-blur-md transition-colors hover:bg-white dark:hover:bg-slate-800 disabled:opacity-40"
               >
                 <FiChevronRight size={16} aria-hidden="true" />
               </button>
@@ -442,7 +442,7 @@ export default function PracticeStudio() {
                           <Icon size={20} />
                         </div>
                         {card.badge ? (
-                          <span className="rounded-full border border-white/60 bg-white/80 px-2.5 py-0.5 text-[11px] font-bold text-brand tabular-nums">
+                          <span className="rounded-full border border-white/60 dark:border-white/10 bg-white/80 dark:bg-slate-900/80 px-2.5 py-0.5 text-[11px] font-bold text-brand tabular-nums">
                             {card.badge}
                           </span>
                         ) : null}

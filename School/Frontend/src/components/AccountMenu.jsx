@@ -6,7 +6,7 @@ import { FaChevronDown, FaUserCircle, FaCog, FaSignOutAlt, FaCrown } from "react
 const AVATAR_COLORS = ["#0ea5e9", "#14b8a6", "#f59e0b", "#ef4444", "#8b5cf6", "#22c55e"];
 
 const itemClass =
-  "flex w-full items-center gap-2.5 rounded-xl px-3 py-2.5 text-left text-sm text-slate-700 transition hover:bg-slate-50 focus-visible:bg-slate-50";
+  "flex w-full items-center gap-2.5 rounded-xl px-3 py-2.5 text-left text-sm text-ink-muted transition hover:bg-surface-sunken hover:text-ink focus-visible:bg-surface-sunken";
 
 /**
  * The signed-in account menu, used by both the desktop and the mobile bar.
@@ -62,7 +62,7 @@ export default function AccountMenu({ user, hasSubscription, onLogout, wide = tr
         aria-haspopup="menu"
         aria-expanded={open}
         aria-label="Account menu"
-        className="flex min-h-touch items-center gap-1.5 rounded-full border border-slate-300/70 bg-white/60 px-2 py-1 transition hover:bg-white/90"
+        className="flex min-h-touch items-center gap-1.5 rounded-full border border-slate-300/70 dark:border-white/15 bg-white/70 dark:bg-slate-900/75 px-2 py-1 backdrop-blur-md transition hover:bg-white/90 dark:hover:bg-slate-800/90"
       >
         <span
           className="flex h-8 w-8 items-center justify-center rounded-full text-sm font-bold text-white"
@@ -73,7 +73,7 @@ export default function AccountMenu({ user, hasSubscription, onLogout, wide = tr
         </span>
         <FaChevronDown
           aria-hidden="true"
-          className={`text-micro text-slate-500 transition-transform duration-200 ${open ? "rotate-180" : ""}`}
+          className={`text-micro text-ink-subtle transition-transform duration-200 ${open ? "rotate-180" : ""}`}
         />
       </button>
 
@@ -86,12 +86,12 @@ export default function AccountMenu({ user, hasSubscription, onLogout, wide = tr
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: 8 }}
             transition={{ duration: 0.15 }}
-            className={`absolute right-0 z-50 mt-2 rounded-2xl border border-slate-100 bg-white p-1.5 shadow-2xl shadow-black/15 ${
+            className={`absolute right-0 z-50 mt-2 rounded-2xl border border-white/60 dark:border-white/10 bg-white/95 dark:bg-slate-900/95 p-1.5 shadow-e4 backdrop-blur-xl ${
               wide ? "w-60" : "w-56"
             }`}
           >
-            <div className="mb-1 border-b border-slate-100 px-3 py-2.5">
-              <p className="truncate text-sm font-semibold text-slate-800">
+            <div className="mb-1 border-b border-line px-3 py-2.5">
+              <p className="truncate text-sm font-semibold text-ink">
                 {user?.firstName} {user?.lastName}
               </p>
               <p className="truncate text-xs text-ink-subtle">{user?.email}</p>
@@ -111,7 +111,7 @@ export default function AccountMenu({ user, hasSubscription, onLogout, wide = tr
                 </div>
               ) : (
                 <div className="mt-1.5 flex items-center gap-1.5">
-                  <span aria-hidden="true" className="h-1.5 w-1.5 shrink-0 rounded-full bg-slate-300" />
+                  <span aria-hidden="true" className="h-1.5 w-1.5 shrink-0 rounded-full bg-line-strong" />
                   <span className="text-micro text-ink-subtle">No active plan</span>
                 </div>
               )}
@@ -127,7 +127,7 @@ export default function AccountMenu({ user, hasSubscription, onLogout, wide = tr
                 <FaCrown aria-hidden="true" className="text-xs text-amber-400" /> Subscription
               </Link>
             )}
-            <div role="separator" className="my-1 border-t border-slate-100" />
+            <div role="separator" className="my-1 border-t border-line" />
             <button
               type="button"
               role="menuitem"
@@ -135,7 +135,7 @@ export default function AccountMenu({ user, hasSubscription, onLogout, wide = tr
                 setOpen(false);
                 onLogout();
               }}
-              className="flex w-full items-center gap-2.5 rounded-xl px-3 py-2.5 text-left text-sm text-red-500 transition hover:bg-red-50 focus-visible:bg-red-50"
+              className="flex w-full items-center gap-2.5 rounded-xl px-3 py-2.5 text-left text-sm text-critical transition hover:bg-critical-soft focus-visible:bg-critical-soft"
             >
               <FaSignOutAlt aria-hidden="true" className="text-xs" /> Logout
             </button>

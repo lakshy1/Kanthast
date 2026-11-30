@@ -465,7 +465,7 @@ function RecommendedCarousel({ videos, watched, onWatch, onNotes, onOpenLibrary 
                 aria-label="Scroll recommended lessons to start"
                 onClick={() => scrollToEnd("left")}
                 disabled={atStart}
-                className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-line bg-surface text-ink transition-colors hover:bg-surface-sunken disabled:opacity-40"
+                className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-white/60 dark:border-white/10 bg-white/75 dark:bg-slate-900/75 text-ink backdrop-blur-md transition-colors hover:bg-white dark:hover:bg-slate-800 disabled:opacity-40"
               >
                 <FaChevronLeft className="h-3.5 w-3.5" aria-hidden="true" />
               </button>
@@ -474,7 +474,7 @@ function RecommendedCarousel({ videos, watched, onWatch, onNotes, onOpenLibrary 
                 aria-label="Scroll recommended lessons to end"
                 onClick={() => scrollToEnd("right")}
                 disabled={atEnd}
-                className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-line bg-surface text-ink transition-colors hover:bg-surface-sunken disabled:opacity-40"
+                className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-white/60 dark:border-white/10 bg-white/75 dark:bg-slate-900/75 text-ink backdrop-blur-md transition-colors hover:bg-white dark:hover:bg-slate-800 disabled:opacity-40"
               >
                 <FaChevronRight className="h-3.5 w-3.5" aria-hidden="true" />
               </button>
