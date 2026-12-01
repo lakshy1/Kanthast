@@ -9,31 +9,24 @@ const SECTIONS = [
 ];
 
 /**
- * The three Doubts sections as frosted-glass segmented pill tabs.
+ * The three Doubts sections as underline tabs with subtle vector icons.
  */
-export default function DoubtsSections({ current, exact = true }) {
+export default function DoubtsSections({ current, exact = true, inline = false }) {
   return (
-    <nav aria-label="Doubts sections" className="w-full sm:w-auto">
-      <ul className="grid grid-cols-3 sm:inline-flex items-center gap-1 rounded-sheet border border-white/60 dark:border-white/10 bg-white/70 dark:bg-slate-900/70 p-1 shadow-e1 backdrop-blur-xl backdrop-saturate-150">
-        {SECTIONS.map(({ key, to, label, icon }) => {
-          const active = current === key;
-          return (
-            <li key={key} className="flex min-w-0">
-              <Link
-                to={to}
-                aria-current={active ? (exact ? "page" : "true") : undefined}
-                className={`inline-flex w-full sm:w-auto items-center justify-center gap-1.5 rounded-card px-3 py-2 text-xs font-bold transition-colors ${
-                  active
-                    ? "bg-brand text-brand-fg shadow-e1"
-                    : "text-ink-muted hover:bg-surface-sunken/70 hover:text-ink"
-                }`}
-              >
-                {createElement(icon, { size: 14, "aria-hidden": true })}
-                <span className="truncate">{label}</span>
-              </Link>
-            </li>
-          );
-        })}
+    <nav aria-label="Doubts sections" className={inline ? "dbs-tabs is-inline" : "dbs-tabs"}>
+      <ul>
+        {SECTIONS.map(({ key, to, label, icon }) => (
+          <li key={key} className="flex min-w-0">
+            <Link
+              to={to}
+              className="dbs-tab w-full sm:w-auto"
+              aria-current={current === key ? (exact ? "page" : "true") : undefined}
+            >
+              {createElement(icon, { size: 15, "aria-hidden": true })}
+              <span>{label}</span>
+            </Link>
+          </li>
+        ))}
       </ul>
     </nav>
   );
