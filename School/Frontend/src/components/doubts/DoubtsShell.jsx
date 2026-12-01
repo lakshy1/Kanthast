@@ -1,4 +1,4 @@
-import { Accent } from "../ui/Brandmarks";
+import PageHeader from "../app/PageHeader";
 import DoubtsSections from "./DoubtsSections";
 
 /**
@@ -10,20 +10,11 @@ export default function DoubtsShell({ classLabel = "", current, exact = true, co
   const showPeerControls = current !== "ask" && Boolean(count || action);
 
   return (
-    <div className="db is-school doubts dbs is-workspace">
-      <header className="dbs-workspace-bar">
-        <div className="flex min-w-0 items-center gap-4 lg:gap-6">
-          <div className="hidden sm:flex items-center gap-2 min-w-0">
-            <h1 className="font-display text-[1.0625rem] font-extrabold tracking-tight text-ink whitespace-nowrap">
-              Class <Accent after=".">Doubts</Accent>
-            </h1>
-            {classLabel ? <span className="dbs-class">{classLabel}</span> : null}
-          </div>
-          <DoubtsSections current={current} exact={exact} inline />
-        </div>
-
+    <div className="db is-school doubts dbs is-workspace dash">
+      <PageHeader title="Class" accent="Doubts." subtitle={classLabel ? `${classLabel} · Ask, answer and learn together.` : "Ask, answer and learn together."}>
+        <DoubtsSections current={current} exact={exact} inline />
         {showPeerControls && (
-          <div className="hidden md:flex items-center gap-2.5 flex-shrink-0 py-1">
+          <div className="hidden md:flex items-center gap-2.5 flex-shrink-0">
             {count ? (
               <span className="dbs-count" aria-live="polite">
                 {count}
@@ -32,7 +23,7 @@ export default function DoubtsShell({ classLabel = "", current, exact = true, co
             {action}
           </div>
         )}
-      </header>
+      </PageHeader>
       <div className="dbs-body">{children}</div>
     </div>
   );

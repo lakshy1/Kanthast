@@ -1504,7 +1504,8 @@ function LecturePage() {
                       <div
                         role="group"
                         aria-labelledby="speed-label"
-                        className="inline-flex overflow-hidden rounded-control border border-line"
+                        data-liquid=""
+                        className="inline-flex overflow-hidden rounded-control border border-line [--lq-radius:6px]"
                       >
                         {SPEED_STEPS.map((rate) => {
                           const isActive = activeRate === rate;

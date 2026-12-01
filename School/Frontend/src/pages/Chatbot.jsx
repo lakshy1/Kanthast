@@ -957,7 +957,7 @@ export default function Chatbot({ onDraftReady }) {
           </button>
           <input ref={fileInputRef} type="file" className="hidden" onChange={onFileChange} tabIndex={-1} />
 
-          <div role="group" aria-label="How the AI answers" className="inline-flex h-9 items-center rounded-full bg-surface-sunken p-0.5 ring-1 ring-inset ring-line">
+          <div role="group" aria-label="How the AI answers" data-liquid="" className="lq-raised inline-flex h-9 items-center rounded-full bg-surface-sunken p-0.5 ring-1 ring-inset ring-line">
             {MODES.map((option) => (
               <button
                 key={option.value}

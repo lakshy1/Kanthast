@@ -20,6 +20,7 @@ export const defaultSettings = {
   analyticsSharing: true,
   autoplayNextLecture: true,
   showProgressPercent: true,
+  leaderboardVisible: false,
 };
 
 const settingKeys = Object.keys(defaultSettings);

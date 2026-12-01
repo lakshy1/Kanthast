@@ -2,6 +2,7 @@
 // Full MCQ engine — setup → question loop → results screen
 // Features: 3D perspective card transitions, tactile 3D action buttons (Previous on Left, Next/Confirm on Right),
 // right pop-in badges, 3s auto-advance countdown with pause controls, interactive mistake review modal, and past history.
+import { haptic } from "../native";
 import { useCallback, useEffect, useRef, useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import { motion as Motion, AnimatePresence } from "framer-motion";
@@ -281,10 +282,11 @@ function ReviewModal({ review = [], initialFilter = "incorrect", onClose, subjec
 
         {/* Segmented Filter Control */}
         <div className="px-6 py-3.5 border-b border-line/80 bg-surface-sunken/40 flex items-center justify-between gap-3">
-          <div className="inline-flex p-1 rounded-xl bg-surface-sunken border border-line/80 gap-1 w-full sm:w-auto">
+          <div data-liquid="" data-panel=".review-modal-scroll" role="group" aria-label="Filter answers" className="lq-raised inline-flex p-1 rounded-xl bg-surface-sunken border border-line/80 gap-1 w-full sm:w-auto [--lq-radius:8px]">
             <button
               type="button"
               onClick={() => setFilter("incorrect")}
+              aria-pressed={filter === "incorrect"}
               className={`flex-1 sm:flex-initial px-3.5 py-1.5 rounded-lg text-xs font-bold transition flex items-center justify-center gap-2 ${
                 filter === "incorrect"
                   ? "bg-surface text-critical shadow-sm border border-line/60"
@@ -298,6 +300,7 @@ function ReviewModal({ review = [], initialFilter = "incorrect", onClose, subjec
             <button
               type="button"
               onClick={() => setFilter("correct")}
+              aria-pressed={filter === "correct"}
               className={`flex-1 sm:flex-initial px-3.5 py-1.5 rounded-lg text-xs font-bold transition flex items-center justify-center gap-2 ${
                 filter === "correct"
                   ? "bg-surface text-positive shadow-sm border border-line/60"
@@ -311,6 +314,7 @@ function ReviewModal({ review = [], initialFilter = "incorrect", onClose, subjec
             <button
               type="button"
               onClick={() => setFilter("all")}
+              aria-pressed={filter === "all"}
               className={`flex-1 sm:flex-initial px-3.5 py-1.5 rounded-lg text-xs font-bold transition flex items-center justify-center gap-2 ${
                 filter === "all"
                   ? "bg-surface text-ink shadow-sm border border-line/60"
@@ -809,9 +813,10 @@ function SessionPicker({ onStart, loading: starting }) {
               >
                 <div>
                   <label className="label">Mode</label>
-                  <div className="grid grid-cols-2 gap-2">
+                  <div className="lq-track lq-soft grid grid-cols-2" data-liquid="" role="group" aria-label="Mode">
                     <button
                       onClick={() => setMode("practice")}
+                      aria-pressed={mode === "practice"}
                       className={`p-3 rounded-control border text-left transition-colors duration-fast ${
                         mode === "practice"
                           ? "border-brand bg-brand-soft"
@@ -823,6 +828,7 @@ function SessionPicker({ onStart, loading: starting }) {
                     </button>
                     <button
                       onClick={() => setMode("test")}
+                      aria-pressed={mode === "test"}
                       className={`p-3 rounded-control border text-left transition-colors duration-fast ${
                         mode === "test"
                           ? "border-brand bg-brand-soft"
@@ -837,11 +843,12 @@ function SessionPicker({ onStart, loading: starting }) {
 
                 <div>
                   <label className="label">Difficulty</label>
-                  <div className="flex gap-2">
+                  <div className="lq-track lq-soft flex" data-liquid="" role="group" aria-label="Difficulty">
                     {["mixed", "easy", "medium", "hard"].map((d) => (
                       <button
                         key={d}
                         onClick={() => setDifficulty(d)}
+                        aria-pressed={difficulty === d}
                         className={`flex-1 py-2 rounded-control text-sm font-semibold capitalize transition-colors duration-fast border ${
                           difficulty === d
                             ? "border-brand bg-brand-soft text-brand"
@@ -856,11 +863,12 @@ function SessionPicker({ onStart, loading: starting }) {
 
                 <div>
                   <label className="label">Number of questions</label>
-                  <div className="flex gap-2">
+                  <div className="lq-track lq-soft flex" data-liquid="" role="group" aria-label="Number of questions">
                     {COUNT_OPTIONS.map((n) => (
                       <button
                         key={n}
                         onClick={() => setCount(n)}
+                        aria-pressed={count === n}
                         className={`flex-1 py-2 rounded-control text-sm font-bold tabular-nums transition-colors duration-fast border ${
                           count === n
                             ? "border-brand bg-brand-soft text-brand"
@@ -1112,6 +1120,7 @@ function QuestionScreen({
 
       if (mode === "practice") {
         setFeedback(result.feedback);
+        haptic(result.feedback?.isCorrect ? "success" : "warning");
         // Start 3-second auto-advance countdown
         setAutoAdvanceSeconds(3);
         setIsPaused(false);
@@ -1451,7 +1460,7 @@ export default function McqPractice() {
       <div className={`transition-all duration-300 ${
         phase === "active"
           ? "w-full max-w-6xl mx-auto px-3 sm:px-5 md:px-6 py-2 sm:py-3.5 min-h-[calc(100dvh-var(--navbar-h,4rem))] flex flex-col justify-between"
-          : "max-w-3xl mx-auto px-4 sm:px-6 py-6 md:py-8 min-h-screen"
+          : "prac-setup max-w-3xl mx-auto px-4 sm:px-6 py-6 md:py-8 min-h-screen"
       }`}>
         <AnimatePresence mode="wait">
           {phase === "setup" && (

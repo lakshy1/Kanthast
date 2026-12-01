@@ -1,13 +1,16 @@
 import express from "express";
+import { createOrder, getPlans, razorpayWebhook, verifyPayment } from "../controllers/Payment.js";
+import { auth } from "../middleware/Auth.js";
+import { rateLimit } from "../middleware/RateLimit.js";
 
-// Payments are disabled on purpose. The old capture/verify flow was built around a courseId from an
-// earlier course model and is not wired to plans or to server-side entitlements. Every route answers 503,
-// whatever keys are configured, so no order can be created and no plan can be granted by calling the API.
-// Rebuild around plans (create order, verify signature, grant entitlement) before re-enabling; see PAYMENTS_OPEN.
+// Orders are refused until payments are open (see canSell in controllers/Payment.js).
 const router = express.Router();
+const orderLimiter = rateLimit({ name: "order", windowMs: 10 * 60_000, max: 10 });
+const verifyLimiter = rateLimit({ name: "verify", windowMs: 10 * 60_000, max: 30 });
 
-router.all("/*splat", (_req, res) =>
-  res.status(503).json({ success: false, message: "Payments are not open yet. Nothing can be charged." })
-);
+router.get("/plans", getPlans);
+router.post("/webhook", razorpayWebhook); // signed by Razorpay instead of a login
+router.post("/order", auth, orderLimiter, createOrder);
+router.post("/verify", auth, verifyLimiter, verifyPayment);
 
 export default router;

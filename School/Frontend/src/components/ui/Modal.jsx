@@ -165,7 +165,7 @@ export default function Modal({
           animate={{ opacity: 1 }}
           exit={{ opacity: 0 }}
           transition={{ duration: 0.25, ease: [0.22, 1, 0.36, 1] }}
-          className="fixed inset-0 z-[100] flex items-center justify-center bg-ink/60 px-4 py-6 backdrop-blur-sm"
+          className="kb-sheet-wrap fixed inset-0 z-[100] flex items-center justify-center bg-ink/60 px-4 py-6 backdrop-blur-sm"
           onMouseDown={(event) => {
             // Only a click that both starts and ends on the scrim dismisses.
             if (event.target === event.currentTarget) onClose?.();
@@ -182,7 +182,7 @@ export default function Modal({
             animate={{ opacity: 1, y: 0, scale: 1 }}
             exit={{ opacity: 0, y: 16, scale: 0.98 }}
             transition={{ type: "spring", stiffness: 280, damping: 28 }}
-            className={`card w-full ${maxW} max-h-[90vh] overflow-y-auto rounded-sheet shadow-e5 focus:outline-none`}
+            className={`kb-sheet card w-full ${maxW} max-h-[90vh] overflow-y-auto rounded-sheet shadow-e5 focus:outline-none`}
           >
             {(title || onClose) && (
               <div className="flex items-start gap-4 border-b border-line px-6 py-4">

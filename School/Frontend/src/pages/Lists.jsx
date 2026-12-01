@@ -2,21 +2,25 @@ import { PAYMENTS_OPEN } from "../config/launch";
 import useLiveVideos from "../utils/useLiveVideos";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { useQuery } from "@tanstack/react-query";
+// eslint-disable-next-line no-unused-vars -- used as <motion.*> in JSX
 import { motion, AnimatePresence } from "framer-motion";
-import { FaRegFileAlt, FaPlay, FaChevronRight, FaLock, FaThList, FaTimes, FaChevronDown, FaSearch } from "react-icons/fa";
+import { FaRegFileAlt, FaPlay, FaChevronRight, FaLock, FaThList, FaTimes, FaChevronDown, FaSearch, FaClock } from "react-icons/fa";
 import { useNavigate, useSearchParams } from "react-router-dom";
 import { getProfile } from "../utils/authApi";
 import { useAppSettings } from "../utils/settings";
 import {
   buildSchoolModules,
-  getSchoolClassLabel,
   getSelectedSchoolClass,
   hasPaidForSchoolClass,
   mergeSchoolClassIntoUser,
   setSelectedSchoolClass,
   schoolClassOptions,
 } from "../utils/schoolCatalogData";
-import { Eyebrow, Accent } from "../components/ui/Brandmarks";
+import PageHeader from "../components/app/PageHeader";
+import { flushSync } from "react-dom";
+import { slidePanel } from "../utils/slideTabs";
+import Dropdown from "../components/app/Dropdown";
+import { lookFor } from "../utils/subjectLooks";
 import LessonNotesModal from "../components/ui/LessonNotesModal";
 
 // Auto-generated school lecture titles all end in "... {chapter name}" (see
@@ -33,16 +37,15 @@ function displayLectureTitle(lectureTitle, chapterTitle) {
   return trimmed || lectureTitle;
 }
 
+const scrollsItself = (el) => getComputedStyle(el).overflowY === "auto";
+
 export default function Lists() {
   const settings = useAppSettings();
   const [selectedSchoolClass, setSelectedSchoolClassState] = useState(() => getSelectedSchoolClass());
-  const selectedSchoolClassLabel = getSchoolClassLabel(selectedSchoolClass);
   const [activeTab, setActiveTab] = useState("Science");
   const [query, setQuery] = useState("");
   const [activeSection, setActiveSection] = useState(null);
-  const [colHeight, setColHeight] = useState(null);
   const [isSectionsOpen, setIsSectionsOpen] = useState(false);
-  const [isSubjectsOpen, setIsSubjectsOpen] = useState(false);
   const [activeNotesContext, setActiveNotesContext] = useState(null);
   const token = localStorage.getItem("kanthastSchoolToken") || "";
   const { data: profileData } = useQuery({
@@ -62,16 +65,12 @@ export default function Lists() {
 
   const sectionRefs = useRef({});
   const leftColRef = useRef(null);
-  const rightCardRef = useRef(null);
   const navigate = useNavigate();
   const [searchParams, setSearchParams] = useSearchParams();
   // Capture deep-link params once at mount — cleared after use so re-renders don't re-apply
   const deepSubject = useRef(searchParams.get("subject"));
   const deepChapter = useRef(searchParams.get("chapter"));
   const compact = settings.compactLayout;
-  const MotionDiv = motion.div;
-  const MotionButton = motion.button;
-  const MotionSection = motion.section;
   const isLoggedIn = Boolean(localStorage.getItem("kanthastSchoolToken"));
   // The first two lessons of every chapter are free for any signed in student.
   const FREE_LESSONS_PER_CHAPTER = 2;
@@ -152,26 +151,6 @@ export default function Lists() {
     }
   }, [tabs]);
 
-  // Measure the right card's natural height; left column matches it (min 80vh)
-  useEffect(() => {
-    const el = rightCardRef.current;
-    if (!el) return;
-
-    const measure = () => {
-      setColHeight(Math.max(el.offsetHeight, window.innerHeight));
-    };
-
-    measure();
-    const ro = new ResizeObserver(measure);
-    ro.observe(el);
-
-    window.addEventListener("resize", measure, { passive: true });
-    return () => {
-      ro.disconnect();
-      window.removeEventListener("resize", measure);
-    };
-  }, [activeModule, searching]); // the card unmounts while searching
-
   // Reset scroll + active section when tab changes
   useEffect(() => {
     if (leftColRef.current) leftColRef.current.scrollTop = 0;
@@ -192,7 +171,7 @@ export default function Lists() {
     return () => clearTimeout(t);
   }, [activeModule.sections]);
 
-  // Intersection Observer — uses the left column as scroll root
+  // Highlights the chapter being read. The lesson panel is the scroller on laptops, the page on phones.
   useEffect(() => {
     const container = leftColRef.current;
     if (!container || !activeModule.sections.length) return;
@@ -208,23 +187,26 @@ export default function Lists() {
           }
         });
       },
-      { root: container, rootMargin: "-40px 0px -70% 0px", threshold: 0 }
+      { root: scrollsItself(container) ? container : null, rootMargin: "-40px 0px -70% 0px", threshold: 0 }
     );
 
     const refs = sectionRefs.current;
     Object.values(refs).forEach((el) => { if (el) obs.observe(el); });
     return () => obs.disconnect();
-  }, [activeModule, colHeight, searching]); // re-observe after colHeight settles
+  }, [activeModule, searching]);
 
-  // Smooth-scroll within the left column — positions the heading at the top
+  // Brings a chapter heading to the top of whatever is scrolling.
   const jumpTo = (sectionId) => {
     const target = sectionRefs.current[sectionId];
     const container = leftColRef.current;
     if (!target || !container) return;
-    const containerTop = container.getBoundingClientRect().top;
-    const targetTop = target.getBoundingClientRect().top;
-    const scrollTo = container.scrollTop + (targetTop - containerTop) - 8;
-    container.scrollTo({ top: scrollTo, behavior: "smooth" });
+    if (!scrollsItself(container)) {
+      target.scrollIntoView({ behavior: "smooth" });
+      return;
+    }
+    // Stop short by the pane's top margin, so the card's edge and corners stay in view.
+    const offset = target.getBoundingClientRect().top - container.getBoundingClientRect().top - parseFloat(getComputedStyle(container).paddingTop);
+    container.scrollTo({ top: container.scrollTop + offset, behavior: "smooth" });
   };
 
   const openLectureResource = (resourceType, moduleName, sectionTitle, lecture) => {
@@ -240,8 +222,7 @@ export default function Lists() {
     navigate(`/${resourceType}?${params.toString()}`);
   };
 
-  const handleSchoolClassChange = (event) => {
-    const nextClass = event.target.value;
+  const handleSchoolClassChange = (nextClass) => {
     setSelectedSchoolClass(nextClass);
     mergeSchoolClassIntoUser(nextClass);
     setSelectedSchoolClassState(nextClass);
@@ -307,31 +288,31 @@ export default function Lists() {
     return (
       <div
         key={`${moduleName}-${sec.id}-${lecture.title}-${lectureIndex}`}
-        className="relative rounded-card px-4 py-3 transition-colors duration-base ease-brand hover:bg-surface-sunken"
+        className="lib-row"
       >
-        <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-3">
+        <div className="flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between sm:gap-3">
           <div className="flex min-w-0 items-center gap-3 pr-2">
-            {!comingSoon && (
-              // A single frame from the lesson. Decorative: the title next to it says what the lesson is.
-              <img
-                src={`${import.meta.env.BASE_URL}lesson-thumbs/${lecture.videoId}.webp`}
-                alt=""
-                width="96"
-                height="54"
-                loading="lazy"
-                decoding="async"
-                onError={(event) => {
-                  event.currentTarget.style.display = "none";
-                }}
-                className="hidden aspect-video w-24 shrink-0 rounded-lg bg-surface-sunken object-cover sm:block"
-              />
-            )}
+            {/* A single frame from the lesson. Decorative: the title next to it says what the lesson is. */}
+            <span className={`lib-thumb${comingSoon ? " is-soon" : ""}`} aria-hidden="true">
+              {!comingSoon && (
+                <img
+                  src={`${import.meta.env.BASE_URL}lesson-thumbs/${lecture.videoId}.webp`}
+                  alt=""
+                  loading="lazy"
+                  decoding="async"
+                  onError={(event) => {
+                    event.currentTarget.style.visibility = "hidden";
+                  }}
+                />
+              )}
+              <i>{comingSoon ? <FaClock /> : <FaPlay />}</i>
+            </span>
             <div className="min-w-0">
             <button
               type="button"
               onClick={openVideo}
               aria-describedby={metaId}
-              className="block text-left text-base md:text-lg leading-snug font-semibold text-ink line-clamp-2 rounded-control after:absolute after:inset-0 after:rounded-card"
+              className="lib-title after:absolute after:inset-0 after:rounded-card"
             >
               {title}
             </button>
@@ -384,6 +365,12 @@ export default function Lists() {
     );
   };
 
+  // Later in the list slides in from the right, earlier from the left, like the other tabs.
+  const slideLessons = (options, from, to, change) => {
+    const at = (value) => options.findIndex((option) => option.value === value);
+    slidePanel({ panel: ".lib-panes", direction: at(to) > at(from) ? "next" : "prev", update: () => flushSync(change) });
+  };
+
   const sheetRowClass = (isActive) =>
     `w-full min-h-touch flex items-center justify-between text-left px-4 py-3 rounded-control font-semibold transition-colors duration-base ease-brand border ${
       isActive
@@ -392,245 +379,106 @@ export default function Lists() {
     }`;
 
   return (
-    <div className={`min-h-screen bg-surface-sunken ${compact ? "px-3 md:px-6 py-6" : "px-4 md:px-8 py-8"}`}>
-      <div className="page-frame">
-          <MotionDiv
-            initial={{ opacity: 0, y: 10 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.4, ease: "easeOut" }}
-            className={`rounded-sheet border border-line bg-surface shadow-e4 ${compact ? "mb-5 p-4" : "mb-6 p-5"}`}
-          >
-            <div className="flex flex-col gap-4 md:flex-row md:items-end md:justify-between">
-              <div>
-                <Eyebrow>Kanthast School Library</Eyebrow>
-                <h1 className="kx-title mt-3 text-2xl md:text-3xl">Select a class and explore <Accent>topics</Accent></h1>
-                <p className="mt-2 text-sm leading-6 text-ink-muted">
-                  Each subject opens chapter-wise topics with Notes and Video for every lesson.
-                  Free accounts can open the first 10 topics — full access unlocks after subscription.
-                </p>
-              </div>
-              <label className="block md:min-w-[220px]">
-                <span className="mb-2 block text-xs font-bold uppercase tracking-[0.18em] text-ink-muted">Select class</span>
-                <select
-                  value={selectedSchoolClass}
-                  onChange={handleSchoolClassChange}
-                  className="field text-base font-semibold"
-                >
-                  {schoolClassOptions.map((option) => (
-                    <option key={option.value} value={option.value}>
-                      {option.label}
-                    </option>
-                  ))}
-                </select>
-              </label>
-            </div>
-          </MotionDiv>
-
-
-        {/* ── Subject tabs (desktop only — mobile uses bottom sheet pill) ── */}
-        {!searching && (
-          <MotionDiv
-            initial={{ opacity: 0, y: 12 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.5, ease: "easeOut" }}
-            className={`hidden lg:block ${compact ? "mb-6" : "mb-8"}`}
-          >
-            <div className="flex gap-3 overflow-x-auto pb-1" style={{ scrollbarWidth: "none", msOverflowStyle: "none" }}>
-              {tabs.map((tab, index) => (
-                <MotionButton
-                  key={tab}
-                  initial={{ opacity: 0, y: 6 }}
-                  animate={{ opacity: 1, y: 0 }}
-                  transition={{ delay: index * 0.04, duration: 0.35, ease: "easeOut" }}
-                  onClick={() => setActiveTab(tab)}
-                  aria-pressed={activeTab === tab}
-                  className={`shrink-0 min-h-touch ${compact ? "px-3 py-2 text-sm sm:px-6 sm:py-2.5 sm:text-base" : "px-4 py-2 text-sm sm:px-8 sm:py-3 sm:text-lg"} rounded-card border font-bold transition-colors duration-base ease-brand ${
-                    activeTab === tab
-                      ? "bg-surface shadow-e2 border-line text-ink"
-                      : "bg-transparent border-line-strong text-ink-muted hover:bg-surface/70 hover:text-ink"
-                  }`}
-                >
-                  {tab}
-                </MotionButton>
-              ))}
-            </div>
-          </MotionDiv>
-        )}
-
-        {/* ── Search ── */}
+    <div className={`dash lib${compact ? " is-compact" : ""}`}>
+      <PageHeader title="Your" accent="Library." subtitle="Every chapter, with video and notes for each lesson.">
         {tabs.length > 0 && (
-          <div className={`max-w-xl px-2 lg:px-0 ${compact ? "mb-5" : "mb-6"}`}>
-            <label htmlFor="lecture-search" className="mb-2 block text-xs font-semibold uppercase tracking-[0.12em] text-ink-muted">
-              Search lectures
-            </label>
-            <div className="relative">
-              <FaSearch aria-hidden="true" className="pointer-events-none absolute left-4 top-1/2 -translate-y-1/2 text-sm text-ink-subtle" />
-              <input
-                id="lecture-search"
-                type="search"
-                value={query}
-                onChange={(event) => setQuery(event.target.value)}
-                onKeyDown={(event) => { if (event.key === "Escape") setQuery(""); }}
-                placeholder="Lecture name, e.g. albinism"
-                autoComplete="off"
-                className="field pl-11 pr-12 [&::-webkit-search-cancel-button]:appearance-none"
-              />
-              {query && (
-                <button
-                  type="button"
-                  onClick={() => setQuery("")}
-                  aria-label="Clear search"
-                  className="absolute right-0 top-1/2 -translate-y-1/2 h-touch w-touch grid place-items-center rounded-full text-ink-subtle hover:text-ink"
-                >
-                  <FaTimes className="text-sm" aria-hidden="true" />
-                </button>
-              )}
-            </div>
-          </div>
-        )}
-
-        {!tabs.length ? (
-          <div className="rounded-sheet bg-surface border border-line p-8">
-            <p className="text-ink-muted text-lg font-semibold">No lessons available for this class yet.</p>
-          </div>
-        ) : searching ? (
-          <div className="space-y-6 pb-24 lg:pb-6">
-            <p aria-live="polite" className="px-2 text-sm text-ink-muted tabular-nums">
-              {searchMatchCount
-                ? `${searchMatchCount} ${searchMatchCount === 1 ? "lecture matches" : "lectures match"} “${trimmedQuery}”`
-                : `No lectures match “${trimmedQuery}”.`}
-            </p>
-            {searchMatchCount === 0 && (
-              <button type="button" onClick={() => setQuery("")} className="btn-secondary ml-2">
-                Clear search
+          <div className="pg-search">
+            <FaSearch aria-hidden="true" />
+            <input
+              type="search"
+              aria-label="Search lectures"
+              value={query}
+              onChange={(event) => setQuery(event.target.value)}
+              onKeyDown={(event) => { if (event.key === "Escape") setQuery(""); }}
+              placeholder="Search lectures..."
+              autoComplete="off"
+              className="[&::-webkit-search-cancel-button]:appearance-none"
+            />
+            {query && (
+              <button type="button" onClick={() => setQuery("")} aria-label="Clear search">
+                <FaTimes aria-hidden="true" />
               </button>
             )}
-            {searchResults.map(({ moduleName, sec, matches }) => (
-              <section
-                key={`search-${moduleName}-${sec.id}`}
-                className={`rounded-sheet bg-surface border border-line ${compact ? "p-5 md:p-6" : "p-6 md:p-7"} shadow-e2`}
-              >
-                <h2 className="text-lg sm:text-xl font-black text-ink">
-                  <span className="text-ink-subtle font-semibold">{moduleName} ›</span> {sec.title}
-                </h2>
-                <div className="mt-4 space-y-2">
-                  {matches.map(({ lecture, lectureIndex }) => renderLectureRow(moduleName, sec, lecture, lectureIndex))}
-                </div>
-              </section>
-            ))}
-          </div>
-        ) : (
-          <div className="lg:flex lg:gap-8 items-start">
-
-            {/* ── Left column ──
-                Height = right card height (or 80vh minimum).
-                Content scrolls internally; window does not scroll. */}
-            <div
-              ref={leftColRef}
-              className="flex-1 min-w-0 overflow-y-auto no-scrollbar"
-              style={{ height: colHeight ? `${colHeight}px` : "100vh" }}
-            >
-              <div className="space-y-8 pb-6">
-                <div className="px-2">
-                  {/* Mobile: subject selector opens bottom sheet */}
-                  <button
-                    type="button"
-                    onClick={() => setIsSubjectsOpen(true)}
-                    aria-haspopup="dialog"
-                    className="lg:hidden w-full min-h-touch flex items-center justify-between text-left group"
-                  >
-                    <span className="text-2xl font-black text-ink truncate">
-                      {`${selectedSchoolClassLabel} - ${activeTab}`}
-                    </span>
-                    <div className="flex items-center gap-1.5 shrink-0 ml-3">
-                      <span className="text-lg text-ink-subtle font-medium tabular-nums">({activeModule.totalDuration})</span>
-                      <FaChevronDown className="text-ink-subtle text-xs transition group-hover:text-ink-muted" />
-                    </div>
-                  </button>
-
-                  {/* Desktop: plain title. h2, not h1 — in school mode the
-                      banner above is the page's h1, and two h1s on one page
-                      break the document outline for screen readers. */}
-                  <h2 className="hidden lg:block text-4xl md:text-5xl font-black text-ink">
-                    {`${selectedSchoolClassLabel} - ${activeTab}`}{" "}
-                    <span className="text-2xl md:text-4xl text-ink-subtle font-medium tabular-nums">({activeModule.totalDuration})</span>
-                  </h2>
-                </div>
-
-                {activeModule.sections.map((sec, sectionIndex) => (
-                  <MotionSection
-                    key={sec.id}
-                    ref={(el) => { sectionRefs.current[sec.id] = el; }}
-                    initial={{ opacity: 0, y: 16 }}
-                    whileInView={{ opacity: 1, y: 0 }}
-                    viewport={{ once: false, amount: 0.1, margin: "-60px", root: leftColRef }}
-                    transition={{ delay: sectionIndex * 0.015, duration: 0.45, ease: "easeOut" }}
-                  >
-                    <div className={`rounded-sheet bg-surface border border-line ${compact ? "p-5 md:p-6" : "p-6 md:p-7"} shadow-e4`}>
-                      <h2 className={`font-black text-ink ${compact ? "text-lg sm:text-xl md:text-2xl" : "text-xl sm:text-2xl md:text-3xl"}`}>
-                        {sec.title} <span className={`${compact ? "text-sm" : "text-base"} text-ink-subtle font-medium tabular-nums`}>({sec.total})</span>
-                      </h2>
-
-                      <div className="mt-6 space-y-2">
-                        {sec.lectures.map((lecture, lectureIndex) => renderLectureRow(activeTab, sec, lecture, lectureIndex))}
-                      </div>
-                    </div>
-                  </MotionSection>
-                ))}
-              </div>
-            </div>
-
-            {/* ── Right column ──
-                Natural content height — no max-height, no internal scroll.
-                Its measured height drives the left column's height. */}
-            <div className="hidden lg:block w-[360px] shrink-0">
-              <nav
-                ref={rightCardRef}
-                aria-label="Chapters"
-                className="rounded-sheet bg-surface-raised border border-line shadow-e3"
-              >
-                <p className="text-xl font-semibold text-ink px-6 pt-4 pb-3 border-b border-line">
-                  Jump to:
-                </p>
-                <div className="px-4 py-3 space-y-0.5">
-                  {activeModule.sections.map((sec) => {
-                    const isActive = activeSection === sec.id;
-                    return (
-                      <button
-                        key={`jump-${sec.id}`}
-                        type="button"
-                        onClick={() => jumpTo(sec.id)}
-                        aria-current={isActive ? "true" : undefined}
-                        className={`w-full flex items-center justify-between text-left px-3 py-2 rounded-control font-semibold border transition-colors duration-base ease-brand ${
-                          isActive
-                            ? "bg-brand-soft text-brand border-brand/35"
-                            : "border-transparent text-ink-muted hover:bg-surface-sunken hover:text-ink"
-                        }`}
-                      >
-                        <span className="text-base leading-snug">{sec.title}</span>
-                        <FaChevronRight
-                          aria-hidden="true"
-                          className={`text-xs shrink-0 ml-2 transition-colors ${
-                            isActive ? "text-brand" : "text-ink-subtle"
-                          }`}
-                        />
-                      </button>
-                    );
-                  })}
-                </div>
-              </nav>
-            </div>
-
           </div>
         )}
-      </div>
+        <Dropdown
+          label="Class"
+          value={selectedSchoolClass}
+          options={schoolClassOptions}
+          onChange={(next) => slideLessons(schoolClassOptions, selectedSchoolClass, next, () => handleSchoolClassChange(next))}
+        />
+        {tabs.length > 0 && (
+          <Dropdown
+            label="Subject"
+            value={tabs.includes(activeTab) ? activeTab : tabs[0]}
+            options={tabs.map((tab) => {
+              const [, tone, icon] = lookFor(tab);
+              return { value: tab, label: tab, hint: dbModules[tab].totalDuration, tone, icon };
+            })}
+            onChange={(next) => slideLessons(tabs.map((value) => ({ value })), activeTab, next, () => { setActiveTab(next); setQuery(""); })}
+          />
+        )}
+      </PageHeader>
 
-      {/* ── Mobile: chapters pill + both bottom sheets ── */}
+      {!tabs.length ? (
+        <div className="kb-card kb-panel">
+          <p>No lessons available for this class yet.</p>
+        </div>
+      ) : searching ? (
+        <div className="lib-results">
+          <p aria-live="polite">
+            {searchMatchCount
+              ? `${searchMatchCount} ${searchMatchCount === 1 ? "lecture matches" : "lectures match"} “${trimmedQuery}”`
+              : `No lectures match “${trimmedQuery}”.`}
+          </p>
+          {searchMatchCount === 0 && (
+            <button type="button" onClick={() => setQuery("")} className="kb-btn">
+              Clear search
+            </button>
+          )}
+          {searchResults.map(({ moduleName, sec, matches }) => (
+            <section key={`search-${moduleName}-${sec.id}`} className="kb-card lib-chapter">
+              <h2><span>{moduleName} ›</span> {sec.title}</h2>
+              {matches.map(({ lecture, lectureIndex }) => renderLectureRow(moduleName, sec, lecture, lectureIndex))}
+            </section>
+          ))}
+        </div>
+      ) : (
+        <div className="lib-panes">
+          <nav aria-label="Chapters" className="kb-card lib-index">
+            <p>Chapters</p>
+            <ol data-liquid="">
+              {activeModule.sections.map((sec, index) => (
+                <li key={`jump-${sec.id}`}>
+                  <button type="button" onClick={() => jumpTo(sec.id)} aria-current={activeSection === sec.id ? "true" : undefined}>
+                    <i aria-hidden="true">{index + 1}</i>
+                    <span>{sec.title}</span>
+                  </button>
+                </li>
+              ))}
+            </ol>
+          </nav>
+
+          <div className="lib-lessons">
+            {/* The list is the scroller on laptops, so it is keyed to the refs that track and jump. */}
+            <div ref={leftColRef} className="lib-scroll" tabIndex={-1} aria-label={`${activeTab} lessons`}>
+              {activeModule.sections.map((sec) => (
+                <section key={sec.id} ref={(el) => { sectionRefs.current[sec.id] = el; }} className="kb-card lib-chapter">
+                  <h2>{sec.title} <span>{sec.total}</span></h2>
+                  {sec.lectures.map((lecture, lectureIndex) => renderLectureRow(activeTab, sec, lecture, lectureIndex))}
+                </section>
+              ))}
+            </div>
+          </div>
+        </div>
+      )}
+
+      {/* ── Mobile: chapters pill + its bottom sheet ── */}
       {tabs.length > 0 && !searching && (
         <>
-          {/* Chapters floating pill (right) — hidden while any sheet is open */}
+          {/* Chapters floating pill (right) — hidden while the sheet is open */}
           <AnimatePresence>
-            {!isSectionsOpen && !isSubjectsOpen && (
+            {!isSectionsOpen && (
               <motion.button
                 key="chapters-pill"
                 type="button"
@@ -654,71 +502,6 @@ export default function Lists() {
                 <span className="max-w-[140px] truncate">{activeSectionTitle}</span>
                 <FaChevronDown aria-hidden="true" className="text-ink-subtle text-xs shrink-0" />
               </motion.button>
-            )}
-          </AnimatePresence>
-
-          {/* Subjects bottom sheet */}
-          <AnimatePresence>
-            {isSubjectsOpen && (
-              <>
-                <motion.div
-                  key="subjects-backdrop"
-                  initial={{ opacity: 0 }}
-                  animate={{ opacity: 1 }}
-                  exit={{ opacity: 0 }}
-                  transition={{ duration: 0.2 }}
-                  className="fixed inset-0 bg-ink/45 z-40 lg:hidden"
-                  onClick={() => setIsSubjectsOpen(false)}
-                />
-                <motion.div
-                  key="subjects-sheet"
-                  role="dialog"
-                  aria-label="Select subject"
-                  initial={{ y: "100%" }}
-                  animate={{ y: 0 }}
-                  exit={{ y: "100%" }}
-                  transition={{ type: "spring", stiffness: 320, damping: 32 }}
-                  className="fixed bottom-0 left-0 right-0 z-50 lg:hidden rounded-t-sheet bg-surface-raised shadow-e5 max-h-[70vh] flex flex-col"
-                >
-                  <div className="flex justify-center pt-3 pb-1 shrink-0">
-                    <div className="w-10 h-1 rounded-full bg-line-strong" />
-                  </div>
-                  <div className="flex items-center justify-between px-5 py-3 border-b border-line shrink-0">
-                    <p className="text-base font-bold text-ink">Select subject</p>
-                    <button
-                      type="button"
-                      onClick={() => setIsSubjectsOpen(false)}
-                      aria-label="Close"
-                      className="h-touch w-touch rounded-full bg-surface-sunken flex items-center justify-center text-ink-muted hover:text-ink transition"
-                    >
-                      <FaTimes aria-hidden="true" className="text-sm" />
-                    </button>
-                  </div>
-                  <div
-                    className="overflow-y-auto px-3 py-3 space-y-0.5"
-                    style={{ paddingBottom: "calc(4.5rem + env(safe-area-inset-bottom))" }}
-                  >
-                    {tabs.map((tab) => {
-                      const isActive = activeTab === tab;
-                      return (
-                        <button
-                          key={`mobile-subject-${tab}`}
-                          type="button"
-                          onClick={() => { setActiveTab(tab); setIsSubjectsOpen(false); }}
-                          aria-current={isActive ? "true" : undefined}
-                          className={sheetRowClass(isActive)}
-                        >
-                          <span className="text-base leading-snug pr-2">{tab}</span>
-                          <FaChevronRight
-                            aria-hidden="true"
-                            className={`text-xs shrink-0 transition-colors ${isActive ? "text-brand" : "text-ink-subtle"}`}
-                          />
-                        </button>
-                      );
-                    })}
-                  </div>
-                </motion.div>
-              </>
             )}
           </AnimatePresence>
 

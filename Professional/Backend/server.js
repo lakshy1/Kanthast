@@ -32,7 +32,15 @@ const PORT = process.env.PORT || 4010;
 connectDB().catch(() => {});
 
 // Middlewares
-app.use(express.json({ limit: "15mb" }));
+app.use(
+  express.json({
+    limit: "15mb",
+    // Razorpay signs the exact bytes it sends, so keep them for that one route.
+    verify: (req, _res, buf) => {
+      if (req.originalUrl.startsWith("/api/v1/payments/webhook")) req.rawBody = buf;
+    },
+  })
+);
 app.use(express.urlencoded({ extended: true, limit: "15mb" }));
 app.use(cookieParser());
 

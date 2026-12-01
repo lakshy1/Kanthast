@@ -33,13 +33,24 @@ const nonBlockingCss = {
   },
 };
 
+// The Android and iOS apps (npm run build:app): served from the root of the app, talking to the live
+// server unless VITE_API_BASE_URL says otherwise, with fonts from the app instead of Google.
+const isApp = process.env.CAPACITOR === 'true';
+if (isApp) process.env.VITE_API_BASE_URL ||= 'https://kanthast.in/school/api/v1';
+const noWebFonts = {
+  name: 'app-no-web-fonts',
+  transformIndexHtml: (html) =>
+    html.replace(/<noscript>.*?<\/noscript>/gs, '').replace(/<link[^>]+fonts\.g(oogleapis|static)\.com[^>]*>/g, ''),
+};
+
 export default defineConfig({
   plugins: [
     react(),
     nonBlockingCss,
     redirectToBase,
+    isApp && noWebFonts,
   ],
-  base: '/school/',
+  base: isApp ? '/' : '/school/',
   // Dev: this app runs on :5174 under /school/. Its API calls go to
   // /school/api/... (same paths as production) and are forwarded to the local
   // School backend on :4011 with the /school prefix removed.
@@ -55,13 +66,18 @@ export default defineConfig({
     },
   },
   build: {
-    outDir: 'dist/school',
-    rollupOptions: {
+    outDir: isApp ? 'dist/app' : 'dist/school',
+    // The browsers supported before Vite 8, which would otherwise drop older phones.
+    target: ['es2020', 'edge88', 'firefox78', 'chrome87', 'safari14'],
+    rolldownOptions: {
       output: {
-        manualChunks: {
-          vendor: ['react', 'react-dom'],
-          router: ['react-router-dom'],
-          motion: ['framer-motion'],
+        // Libraries that change rarely get their own files, so browsers keep them between releases.
+        codeSplitting: {
+          groups: [
+            { name: 'vendor', test: /node_modules[\\/](react|react-dom|scheduler)[\\/]/, priority: 3 },
+            { name: 'router', test: /node_modules[\\/](react-router|react-router-dom)[\\/]/, priority: 2 },
+            { name: 'motion', test: /node_modules[\\/](framer-motion|motion-dom|motion-utils)[\\/]/, priority: 1 },
+          ],
         },
       },
     },

@@ -1,5 +1,11 @@
 import "./App.css";
-import { lazy, Suspense, useEffect, useLayoutEffect, useRef, useState } from "react";
+import "./styles/app-shell.css";
+import "./styles/app-account.css";
+import "./styles/app-mobile.css";
+import "./styles/liquid.css";
+import "./styles/scrollbar.css";
+import "./styles/slide.css";
+import { lazy, Suspense, useEffect, useLayoutEffect, useRef } from "react";
 import { Navigate, Route, Routes, useLocation } from "react-router-dom";
 import { MotionConfig } from "framer-motion";
 import { Helmet } from "react-helmet-async";
@@ -15,6 +21,8 @@ import OfflineBanner from "./components/OfflineBanner";
 import { warmupBackend } from "./utils/warmup";
 import { useAppSettings } from "./utils/settings";
 import { getLastDoubtsPath } from "./utils/doubtsStore";
+import { isAppPath } from "./utils/appShell";
+import { isApp } from "./native";
 
 const SchoolHomepage = lazy(() => import("./pages/SchoolHomepage"));
 const About = lazy(() => import("./pages/About"));
@@ -37,6 +45,7 @@ const AdminPanel = lazy(() => import("./pages/AdminPanel"));
 const PageLoader = lazy(() => import("./pages/PageLoader"));
 const NotFound = lazy(() => import("./pages/NotFound"));
 const Legal = lazy(() => import("./pages/Legal"));
+const Performance = lazy(() => import("./pages/Performance"));
 const PracticeStudio = lazy(() => import("./pages/PracticeStudio"));
 const McqPractice = lazy(() => import("./pages/McqPractice"));
 const FlashcardPractice = lazy(() => import("./pages/FlashcardPractice"));
@@ -75,60 +84,45 @@ function AdminGuestOnly({ children }) {
 }
 
 
-// Fixed overlay scrollbar — replaces the native browser scrollbar globally.
-// Hidden at rest, fades in on scroll, auto-hides after 1.2 s of inactivity.
+// One hairline overlay thumb for whatever is scrolling: the page, or an inner scroller such as the
+// signed-in content area. It sits flush on that scroller's right edge, shows while scrolling and
+// goes shortly after (scrollbar.css). Elements marked .no-scrollbar keep none.
 function GlobalScrollbar() {
   const thumbRef = useRef(null);
-  const [visible, setVisible] = useState(false);
-  const hideTimer = useRef(null);
 
   useEffect(() => {
-    const updateThumb = () => {
+    let hideTimer;
+    const onScroll = ({ target }) => {
       const thumb = thumbRef.current;
-      if (!thumb) return;
-      const scrollTop = window.scrollY;
-      const scrollHeight = document.documentElement.scrollHeight;
-      const clientHeight = window.innerHeight;
-      if (scrollHeight <= clientHeight) return;
-      const ratio = clientHeight / scrollHeight;
-      const thumbH = Math.max(ratio * clientHeight, 32);
-      const maxScroll = scrollHeight - clientHeight;
-      const thumbTop = (scrollTop / maxScroll) * (clientHeight - thumbH);
-      thumb.style.height = thumbH + "px";
-      thumb.style.top = thumbTop + "px";
+      const page = target === document;
+      const el = page ? document.documentElement : target;
+      if (!thumb || !(el instanceof Element) || el.classList.contains("no-scrollbar")) return;
+      const view = page ? window.innerHeight : el.clientHeight;
+      const range = el.scrollHeight - view;
+      if (range <= 1) return; // sideways scrolling only
+      const box = page ? { top: 0, right: window.innerWidth, height: view } : el.getBoundingClientRect();
+      const height = Math.max((view / el.scrollHeight) * box.height, 32);
+      const top = box.top + ((page ? window.scrollY : el.scrollTop) / range) * (box.height - height);
+      // Never past the window edge, so the thumb stays visible on a scroller that bleeds off screen.
+      const left = Math.min(box.right, document.documentElement.clientWidth) - thumb.offsetWidth;
+      Object.assign(thumb.style, { height: `${height}px`, transform: `translate(${left}px, ${top}px)` });
+      thumb.classList.add("is-on");
+      clearTimeout(hideTimer);
+      hideTimer = setTimeout(() => thumb.classList.remove("is-on"), 900);
     };
-
-    const onScroll = () => {
-      updateThumb();
-      setVisible(true);
-      if (hideTimer.current) clearTimeout(hideTimer.current);
-      hideTimer.current = setTimeout(() => setVisible(false), 1200);
-    };
-
-    updateThumb();
-    window.addEventListener("scroll", onScroll, { passive: true });
-    window.addEventListener("resize", updateThumb, { passive: true });
-
+    // Capture, because scroll events from inner elements do not bubble.
+    document.addEventListener("scroll", onScroll, { capture: true, passive: true });
     return () => {
-      window.removeEventListener("scroll", onScroll);
-      window.removeEventListener("resize", updateThumb);
-      if (hideTimer.current) clearTimeout(hideTimer.current);
+      document.removeEventListener("scroll", onScroll, { capture: true });
+      clearTimeout(hideTimer);
     };
   }, []);
 
   return (
-    <div
-      className="fixed right-0 top-0 bottom-0 w-1.5 pointer-events-none z-[9999]"
-      style={{ opacity: visible ? 1 : 0, transition: "opacity 0.3s" }}
-    >
-      <div
-        ref={thumbRef}
-        className="absolute w-full bg-ink/40"
-        style={{ top: 0 }}
-      />
-    </div>
+    <div ref={thumbRef} aria-hidden="true" className="scroll-flow" />
   );
 }
+
 
 // Default head tags for every route: canonical and og:url follow the current
 // path; pages with their own <Seo>/<Helmet> override title and description.
@@ -175,7 +169,7 @@ function LibrarySeo() {
 }
 
 // Account, player and admin pages are for signed-in users, not search results.
-const NOINDEX_PATH = /^\/(login|forgot-password|reset-password|signup|dashboard|profile|settings|video|summary|images|chatbot|doubts|practice|subscription|admin|adminlogin)(\/|$)/;
+const NOINDEX_PATH = /^\/(login|forgot-password|reset-password|signup|dashboard|profile|settings|performance|video|summary|images|chatbot|doubts|practice|subscription|admin|adminlogin)(\/|$)/;
 
 function RouteRobots() {
   const { pathname } = useLocation();
@@ -186,6 +180,20 @@ function RouteRobots() {
     </Helmet>
   );
 }
+
+// Queries marked meta.persist === false (classmates on the leaderboard) are never written to the device.
+const persistOptions = {
+  persister: idbPersister,
+  dehydrateOptions: {
+    shouldDehydrateQuery: (query) => query.state.status === "success" && query.meta?.persist !== false,
+  },
+};
+
+// The apps open straight into learning: no marketing pages, and nothing is sold inside them.
+function AppHome() {
+  return <Navigate to={hasAuth() ? "/dashboard" : "/login"} replace />;
+}
+const webOnly = (page, instead = <AppHome />) => (isApp ? instead : page);
 
 function App() {
   const location = useLocation();
@@ -202,6 +210,8 @@ function App() {
   useLayoutEffect(() => {
     if (!location.hash) {
       window.scrollTo({ top: 0, left: 0, behavior: "auto" });
+      // On laptops the signed-in pages scroll inside <main>, not the window.
+      document.getElementById("main-content")?.scrollTo({ top: 0, left: 0, behavior: "auto" });
       return;
     }
 
@@ -217,6 +227,11 @@ function App() {
     const tryScroll = () => {
       const el = document.getElementById(id);
       if (el) {
+        const main = document.getElementById("main-content");
+        if (main && getComputedStyle(main).overflowY === "auto") {
+          el.scrollIntoView({ behavior: "smooth" });
+          return;
+        }
         const navbarH = parseFloat(
           getComputedStyle(document.documentElement).getPropertyValue("--navbar-h")
         ) || 64;
@@ -263,10 +278,20 @@ function App() {
     return () => mq.removeEventListener("change", syncDarkClass);
   }, [settings.appearance, settings.compactLayout, settings.reduceMotion]);
 
+  // Signed-in pages are fetched ahead once the first one has settled, so moving between them (and its slide) is immediate.
+  useEffect(() => {
+    if (!hasAuth()) return undefined;
+    const timer = setTimeout(() => {
+      [import("./pages/Dashboard"), import("./pages/Lists"), import("./pages/Doubts"), import("./pages/PracticeStudio"),
+        import("./pages/Performance"), import("./pages/Settings"), import("./pages/Profile")].forEach((page) => page.catch(() => {}));
+    }, 1500);
+    return () => clearTimeout(timer);
+  }, []);
+
   return (
-    <PersistQueryClientProvider client={queryClient} persistOptions={{ persister: idbPersister }}>
+    <PersistQueryClientProvider client={queryClient} persistOptions={persistOptions}>
     <MotionConfig reducedMotion={settings.reduceMotion ? "always" : "user"}>
-      <div className={`min-h-[100dvh] w-full bg-surface-sunken text-ink${isSkyTheme ? " kb-sky" : ""}`}>
+      <div className={`min-h-[100dvh] w-full bg-surface-sunken text-ink${isSkyTheme ? " kb-sky" : ""}${hasAuth() && isAppPath(location.pathname) ? " kb-app" : ""}`}>
         {isSkyTheme && <div aria-hidden="true" className="kb-sky-bg" />}
         {/* Keyboard users reach content without tabbing the whole navbar. */}
         <a
@@ -304,14 +329,14 @@ function App() {
 
             <ErrorBoundary>
               <Routes>
-                <Route path="/" element={<SchoolHomepage />} />
+                <Route path="/" element={webOnly(<SchoolHomepage />)} />
                 <Route path="/school" element={<Navigate to="/" replace />} />
-                <Route path="/about" element={<About />} />
-                <Route path="/contact" element={<Contact />} />
+                <Route path="/about" element={webOnly(<About />)} />
+                <Route path="/contact" element={webOnly(<Contact />)} />
                 <Route path="/terms" element={<Legal doc="terms" />} />
                 <Route path="/privacy" element={<Legal doc="privacy" />} />
                 <Route path="/refunds" element={<Legal doc="refunds" />} />
-                <Route path="/courses" element={<Courses />} />
+                <Route path="/courses" element={webOnly(<Courses />)} />
                 <Route path="/login" element={<GuestOnly><Login /></GuestOnly>} />
                   <Route path="/forgot-password" element={<GuestOnly><ForgotPassword /></GuestOnly>} />
                   <Route path="/reset-password/:token" element={<ResetPassword />} />
@@ -319,6 +344,7 @@ function App() {
                 <Route path="/dashboard" element={<RequireAuth><Dashboard /></RequireAuth>} />
                 <Route path="/profile" element={<RequireAuth><Profile /></RequireAuth>} />
                 <Route path="/settings" element={<RequireAuth><Settings /></RequireAuth>} />
+                <Route path="/performance" element={<RequireAuth><Performance /></RequireAuth>} />
                 <Route path="/library" element={<><LibrarySeo /><Lists /></>} />
                 <Route path="/lists" element={<Navigate to="/library" replace />} />
                 <Route path="/summary" element={<RequireAuth><SummaryPage /></RequireAuth>} />
@@ -336,7 +362,7 @@ function App() {
                 <Route path="/practice/flashcards" element={<RequireAuth><FlashcardPractice /></RequireAuth>} />
                 <Route path="/practice/voice" element={<RequireAuth><VivaPractice /></RequireAuth>} />
                 <Route path="/practice/viva" element={<RequireAuth><VivaPractice /></RequireAuth>} />
-                <Route path="/subscription" element={<RequireAuth><SubscriptionPage /></RequireAuth>} />
+                <Route path="/subscription" element={webOnly(<RequireAuth><SubscriptionPage /></RequireAuth>, <Navigate to="/profile" replace />)} />
                 <Route path="/adminlogin" element={<AdminGuestOnly><AdminLogin /></AdminGuestOnly>} />
                 <Route path="/admin" element={<RequireAdmin><AdminPanel /></RequireAdmin>} />
                 <Route path="*" element={<NotFound />} />
@@ -348,7 +374,7 @@ function App() {
               the navbar (and the bottom dock on phones) carries the links.
               hasAuth() reads localStorage synchronously, so a signed-in user
               never sees it flash in. */}
-          {!isAdminRoute && !hasAuth() && (
+          {!isAdminRoute && !hasAuth() && !isApp && (
             <div className="footer-wrap">
               <Footer />
             </div>

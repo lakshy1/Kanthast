@@ -23,8 +23,8 @@ export const FAQS = [
     q: "How much does it cost?",
     home: true,
     a: PAYMENTS_OPEN
-      ? "Rs 10,000 for one year, or Rs 18,000 for two years."
-      : "Rs 10,000 for one year, or Rs 18,000 for two years. Payments are not open yet, and we will tell you before anything is charged. A free account works in the meantime.",
+      ? "There are one year and two year plans. The Pricing page shows what each costs."
+      : "There are one year and two year plans, and the Pricing page shows what each costs. Payments are not open yet, and we will tell you before anything is charged. A free account works in the meantime.",
   },
   {
     q: "What can I open without paying?",

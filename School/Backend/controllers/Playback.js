@@ -17,7 +17,7 @@ const refuse = (res, decision) => {
   const status = decision.reason === "login" ? 401 : decision.reason === "unknown" ? 404 : 403;
   const message = {
     login: "Log in to watch this lesson.",
-    plan: "This lesson needs an active plan for this class.",
+    plan: "This lesson needs a Pro plan for this class.",
     unknown: "Lesson not found.",
   }[decision.reason];
   return res.status(status).json({ success: false, message });

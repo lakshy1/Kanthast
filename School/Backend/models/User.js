@@ -60,6 +60,11 @@ const userSettingsSchema = new mongoose.Schema(
       type: Boolean,
       default: true,
     },
+    // Opt-in: classmates see this student on the class leaderboard.
+    leaderboardVisible: {
+      type: Boolean,
+      default: false,
+    },
   },
   { _id: false }
 );
@@ -257,6 +262,8 @@ const userSchema = new mongoose.Schema({
         enum: ["", "INR"],
         default: "",
     },
+    // Razorpay orders already applied to this plan, so none counts twice.
+    appliedOrders: { type: [String], default: undefined },
     subscriptionPaymentId: {
         type: String,
         default: "",

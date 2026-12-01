@@ -227,6 +227,23 @@ export const upsertMedicineUsmleContent = async (req, res) => {
   try {
     const { courseTitle, subjects } = validatePayload(req.body || {});
 
+    // A recording is tied to its lecture's id. Saving the whole catalog must not drop a lecture that has one.
+    const idsIn = (list = []) =>
+      list.flatMap((s) => (s.chapters || []).flatMap((c) => (c.videos || []).map((v) => String(v._id).toLowerCase())));
+    const [current, recordings] = await Promise.all([
+      MedicineUSMLE.findOne({ courseKey: "medicine-usmle" }).lean(),
+      LectureVideo.find().select("lectureId -_id").lean(),
+    ]);
+    const kept = new Set(idsIn(subjects));
+    const recorded = new Set(recordings.map((r) => String(r.lectureId).toLowerCase()));
+    const lost = idsIn(current?.subjects).filter((id) => recorded.has(id) && !kept.has(id));
+    if (lost.length) {
+      return res.status(409).json({
+        success: false,
+        message: `Not saved: this would unlink the video of ${lost.length} lecture(s). Delete those lectures one by one if you mean to.`,
+      });
+    }
+
     const updated = await MedicineUSMLE.findOneAndUpdate(
       { courseKey: "medicine-usmle" },
       {

@@ -1,54 +1,59 @@
-import { useEffect, useMemo, useState } from "react";
+import { createElement, useEffect, useMemo, useState } from "react";
+import { Link } from "react-router-dom";
 import { useQuery, useQueryClient } from "@tanstack/react-query";
-import { motion, AnimatePresence } from "framer-motion";
-import useDelayedLoading from "../hooks/useDelayedLoading";
-import {
-  FaEnvelope,
-  FaIdBadge,
-  FaPhoneAlt,
-  FaUserCircle,
-  FaCalendarAlt,
-  FaPencilAlt,
-  FaSave,
-  FaCheckCircle,
-} from "react-icons/fa";
+import { toast } from "react-toastify";
+import { FiAward, FiCalendar, FiEdit2, FiEye, FiEyeOff, FiPlayCircle, FiSettings, FiZap } from "react-icons/fi";
+import { FaFire } from "react-icons/fa6";
+import Seo from "../components/Seo";
+import PageHeader from "../components/app/PageHeader";
+import { Badges } from "../components/app/Journey";
+import { Avatar } from "../components/app/Leaderboard";
+import { ActivityHeatmap } from "../components/ui/ActivityHeatmap";
+import { Button, Select } from "../components/ui";
 import { getProfile, updateProfile } from "../utils/authApi";
-import { ProfileSkeleton } from "../components/DataLoaderSkeletons";
 import { trackAnalyticsEvent, useAppSettings } from "../utils/settings";
-import { Button, LiveRegion, Select } from "../components/ui";
+import useStudyData from "../utils/useStudyData";
+import { isApp } from "../native";
+import { buildSchoolSubjects, readWatched, summarize } from "../utils/learning";
+import useLiveVideos from "../utils/useLiveVideos";
+import { dayKey } from "../utils/progress";
+import { getSchoolClassLabel, getSelectedSchoolClass } from "../utils/schoolCatalogData";
+
+const MAX_ABOUT = 500;
 
 function formatDate(value) {
-  if (!value) return "-";
+  if (!value) return "Not added";
   const date = new Date(value);
-  if (Number.isNaN(date.getTime())) return "-";
-  return date.toLocaleDateString("en-IN", {
-    day: "2-digit",
-    month: "short",
-    year: "numeric",
-  });
+  if (Number.isNaN(date.getTime())) return "Not added";
+  return date.toLocaleDateString("en-IN", { day: "numeric", month: "short", year: "numeric" });
 }
 
+// The server stores a date of birth as midnight UTC, so the UTC day is the one that was typed.
 function toInputDate(value) {
   if (!value) return "";
   const date = new Date(value);
-  if (Number.isNaN(date.getTime())) return "";
-  const y = date.getFullYear();
-  const m = String(date.getMonth() + 1).padStart(2, "0");
-  const d = String(date.getDate()).padStart(2, "0");
-  return `${y}-${m}-${d}`;
+  return Number.isNaN(date.getTime()) ? "" : date.toISOString().slice(0, 10);
 }
 
-const MAX_ABOUT = 500;
+const mask = (value, kind) => {
+  if (!value) return "Not added";
+  if (kind === "email") {
+    const [name, domain] = value.split("@");
+    return domain ? `${name.slice(0, 2)}***@${domain}` : value;
+  }
+  return `${String(value).slice(0, 2)}******`;
+};
+
+const formFrom = (profile) => ({
+  about: profile?.about || "",
+  gender: profile?.gender || "",
+  dateOfBirth: toInputDate(profile?.dateOfBirth),
+});
 
 export default function Profile() {
   const token = localStorage.getItem("kanthastSchoolToken");
   const settings = useAppSettings();
-  const compact = settings.compactLayout;
-  const profileVisibility = settings.profileVisibility;
-  const privacyIsPublic = profileVisibility === "public";
-  const MotionSection = motion.section;
-  const MotionDiv = motion.div;
-
+  const queryClient = useQueryClient();
   const localUser = useMemo(() => {
     try {
       return JSON.parse(localStorage.getItem("kanthastSchoolUser") || "null");
@@ -57,355 +62,252 @@ export default function Profile() {
     }
   }, []);
 
-  const queryClient = useQueryClient();
-  const [form, setForm] = useState({ about: "", gender: "", dateOfBirth: "" });
-  const [isEditing, setIsEditing] = useState(false);
-  const [isSaving, setIsSaving] = useState(false);
-  const [toast, setToast] = useState(null);
+  const [form, setForm] = useState(() => formFrom(null));
+  const [editing, setEditing] = useState(false);
+  const [saving, setSaving] = useState(false);
+  const [revealed, setRevealed] = useState(false);
 
-  const { data: profileRes, isLoading, isError, error: queryError } = useQuery({
+  const { data, isLoading, error, refetch } = useQuery({
     queryKey: ["profile", token],
     queryFn: () => getProfile(token),
     enabled: Boolean(token),
     staleTime: 2 * 60 * 1000,
   });
-
-  const user = profileRes?.user || localUser;
-  const profile = profileRes?.profile || null;
-  const delayedLoading = useDelayedLoading(Boolean(token) && isLoading, 200);
-  const status = !token || isError ? "error" : delayedLoading ? "loading" : "ready";
-  const error = !token ? "Login required to view profile." : queryError?.message || "Unable to load profile.";
+  const user = data?.user || localUser;
+  const profile = data?.profile || null;
+  const study = useStudyData();
+  const classValue = getSelectedSchoolClass();
+  const liveVersion = useLiveVideos();
+  const subjects = useMemo(
+    () => buildSchoolSubjects(classValue),
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+    [classValue, liveVersion]
+  );
 
   useEffect(() => {
-    if (!profileRes) return;
-    if (profileRes.user) {
-      localStorage.setItem("kanthastSchoolUser", JSON.stringify(profileRes.user));
-    }
-    setForm({
-      about: profileRes.profile?.about || "",
-      gender: profileRes.profile?.gender || "",
-      dateOfBirth: toInputDate(profileRes.profile?.dateOfBirth),
-    });
-  }, [profileRes]);
+    if (data?.user) localStorage.setItem("kanthastSchoolUser", JSON.stringify(data.user));
+  }, [data]);
 
-  const initials = (`${user?.firstName?.[0] || ""}${user?.lastName?.[0] || ""}`).toUpperCase()
-    || user?.firstName?.[0]?.toUpperCase() || "U";
-  const avatarPalette = ["#0ea5e9", "#14b8a6", "#2563eb", "#ef4444", "#0f766e", "#f59e0b"];
-  const seed = initials.charCodeAt(0) + (initials.charCodeAt(1) || 0);
-  const avatarColor = avatarPalette[seed % avatarPalette.length];
+  const startEditing = () => {
+    setForm(formFrom(profile));
+    setEditing(true);
+  };
+  const saved = formFrom(profile);
+  const hasChanges = Object.keys(saved).some((key) => saved[key] !== form[key]);
 
-  const joinedAt = user?.joinedAt || (user?._id ? new Date(parseInt(user._id.substring(0, 8), 16) * 1000) : null);
-  const subscriptionPurchased = Boolean(user?.subscriptionPurchased);
-  const emailParts = String(user?.email || "").split("@");
-  const maskedEmail = privacyIsPublic || emailParts.length < 2
-    ? (user?.email || "No email available")
-    : `${emailParts[0].slice(0, 2)}***@${emailParts[1]}`;
-  const rawPhone = profile?.contactNumber || user?.contactNumber || "";
-  const maskedPhone = privacyIsPublic || !rawPhone
-    ? (rawPhone || "-")
-    : `${String(rawPhone).slice(0, 2)}******`;
-
-  const hasChanges =
-    form.about !== (profile?.about || "") ||
-    form.gender !== (profile?.gender || "") ||
-    form.dateOfBirth !== toInputDate(profile?.dateOfBirth);
-
-  const onSave = async () => {
+  const save = async (event) => {
+    event.preventDefault();
     if (!token || !hasChanges) return;
-    setIsSaving(true);
+    setSaving(true);
     try {
-      const payload = {
+      const result = await updateProfile(token, {
         about: form.about,
         gender: form.gender || null,
         dateOfBirth: form.dateOfBirth || null,
         contactNumber: profile?.contactNumber || user?.contactNumber || "",
-      };
-      const data = await updateProfile(token, payload);
-      const updatedProfile = data.profile || profile;
-      const updatedUser = data.user || user;
+      });
       queryClient.setQueryData(["profile", token], (prev) => ({
         ...(prev || {}),
-        user: updatedUser,
-        profile: updatedProfile,
+        user: result.user || user,
+        profile: result.profile || profile,
       }));
-      localStorage.setItem("kanthastSchoolUser", JSON.stringify(updatedUser));
-      trackAnalyticsEvent("profile_updated", { userId: updatedUser?._id });
-      setToast("Profile updated successfully.");
-      setTimeout(() => setToast(null), 2500);
-      setIsEditing(false);
+      trackAnalyticsEvent("profile_updated", { userId: result.user?._id });
+      toast.success("Profile updated");
+      setEditing(false);
     } catch (err) {
-      setToast(err.message || "Failed to update profile.");
-      setTimeout(() => setToast(null), 3000);
+      toast.error(err.message || "Failed to update profile.");
     } finally {
-      setIsSaving(false);
+      setSaving(false);
     }
   };
 
+  const name = `${user?.firstName || "Student"} ${user?.lastName || ""}`.trim();
+  const classLabel = getSchoolClassLabel(user?.schoolClass || classValue);
+  const joinedAt = user?.joinedAt || (user?._id ? new Date(parseInt(user._id.substring(0, 8), 16) * 1000) : null);
+  const open = settings.profileVisibility === "public" || revealed;
+  const email = user?.email || "";
+  const phone = profile?.contactNumber || user?.contactNumber || "";
+  const summary = summarize(subjects, readWatched());
+  const days = study.activity?.days || [];
+  const points = days.reduce((n, d) => n + d.points, 0);
+  const joinedBoard = settings.leaderboardVisible && settings.profileVisibility !== "private";
+  const calendar = days.map((d) => ({ date: d.date, value: d.actions }));
+
+  const stats = [
+    { tone: "blue", icon: FiZap, label: "Points, past year", value: study.isLoading ? "…" : study.activity ? points : "—" },
+    { tone: "amber", icon: FaFire, label: "Day streak", value: study.streak },
+    { tone: "green", icon: FiPlayCircle, label: "Lessons watched, past year", value: study.isLoading ? "…" : study.activity ? days.reduce((n, d) => n + d.lessons, 0) : "—" },
+    { tone: "violet", icon: FiCalendar, label: "Active days", value: study.isLoading ? "…" : study.activity ? days.filter((d) => d.actions).length : "—" },
+  ];
+
+  const details = [
+    ["First name", user?.firstName || "Not added"],
+    ["Last name", user?.lastName || "Not added"],
+    ["Email", open ? email || "Not added" : mask(email, "email")],
+    ["Contact number", open ? phone || "Not added" : mask(phone)],
+  ];
+
   return (
-    <div className={`min-h-screen bg-[radial-gradient(circle_at_10%_10%,_#dbeafe,_#f8fafc_38%,_#ecfeff_86%)] ${compact ? "px-3 md:px-6 py-6" : "px-4 md:px-8 py-8"}`}>
-      <div className="page-frame">
+    <div className="dash prof">
+      <Seo title="My profile | Kanthast School" description="Your Kanthast School profile, study totals and achievements." path="/profile" noindex />
+      <PageHeader title="My" accent="Profile." subtitle="Who you are on Kanthast, and what you’ve done so far.">
+        <Link to="/performance" className="kb-btn"><FiAward aria-hidden="true" /> Performance</Link>
+        <Link to="/settings" className="kb-btn"><FiSettings aria-hidden="true" /> Settings</Link>
+      </PageHeader>
 
-        {/* ── HERO CARD ── */}
-        <MotionSection
-          initial={{ opacity: 0, y: 16 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.45, ease: "easeOut" }}
-          className="rounded-3xl border border-slate-200 bg-white/90 backdrop-blur overflow-hidden shadow-e4"
-        >
-          {/* Banner with avatar + name + pills all inline */}
-          <div className="bg-gradient-to-r from-blue-500 via-blue-500 to-indigo-500 relative px-4 sm:px-6 md:px-8 py-6">
-            <div className="absolute inset-0 bg-[radial-gradient(circle_at_25%_50%,rgba(255,255,255,0.14),transparent_55%)]" />
-            <div className="relative flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
-              <div className="flex items-center gap-4">
-                <div
-                  className="w-16 h-16 sm:w-20 sm:h-20 rounded-full border-4 border-white/40 shadow-xl grid place-items-center text-white text-2xl sm:text-3xl font-black shrink-0"
-                  style={{ backgroundColor: avatarColor }}
-                >
-                  {initials}
-                </div>
-                <div className="min-w-0">
-                  <p className="text-micro font-semibold uppercase tracking-[0.2em] text-white/65">Profile</p>
-                  <h1 className="text-2xl sm:text-3xl md:text-4xl font-black text-white mt-0.5 truncate">
-                    {user?.firstName || "User"} {user?.lastName || ""}
-                  </h1>
-                  <p className="text-white/70 text-xs sm:text-sm mt-0.5 truncate">{maskedEmail}</p>
-                </div>
-              </div>
+      {error && !data ? (
+        <div className="kb-card kb-panel perf-error" role="alert">
+          <p>We couldn’t load your profile. {error.message}</p>
+          <button type="button" className="kb-btn" onClick={() => refetch()}>Try again</button>
+        </div>
+      ) : null}
 
-              <div className="flex gap-2 sm:gap-3 overflow-x-auto no-scrollbar pb-1 sm:pb-0 sm:flex-wrap">
-                <MetaPill icon={<FaCalendarAlt />} label="Joined" value={formatDate(joinedAt)} />
-                <MetaPill
-                  icon={<FaIdBadge />}
-                  label="Visibility"
-                  value={
-                    profileVisibility === "public"
-                      ? "Public"
-                      : profileVisibility === "private"
-                        ? "Private"
-                        : "Enrolled learners"
-                  }
-                />
-              </div>
-            </div>
-          </div>
-        </MotionSection>
-
-        <div className="mt-6 rounded-2xl border border-stone-200 bg-stone-50 px-5 py-4 text-stone-700">
-          <p className="font-semibold text-stone-900">Privacy mode: {profileVisibility}</p>
-          <p className="mt-1 text-sm text-stone-600">
-            Contact details are {privacyIsPublic ? "shown" : "masked"} on this page to match your visibility setting.
+      <section className="prof-hero" aria-label="Summary">
+        <Avatar name={name} className="prof-avatar" />
+        <div className="prof-name">
+          <h2>{name}</h2>
+          <p>
+            <b>{classLabel}</b>
+            {user?.subscriptionPurchased ? <b className="is-pro"><FiAward aria-hidden="true" /> Pro</b> : null}
+            <span>Joined {formatDate(joinedAt)}</span>
           </p>
         </div>
+        <Badges summary={summary} streak={study.streak} log={study.log} />
+      </section>
 
-        {status === "loading" && <ProfileSkeleton />}
+      <ul className="perf-stats">
+        {stats.map(({ tone, icon, label, value }) => (
+          <li key={label} className={`kb-card stat is-${tone}`}>
+            <i aria-hidden="true">{createElement(icon)}</i>
+            <span>{label}</span>
+            <b>{value}</b>
+          </li>
+        ))}
+      </ul>
 
-        {status === "error" && (
-          <div className="mt-6 rounded-2xl border border-red-200 bg-red-50 p-6 text-red-700">{error}</div>
-        )}
-
-        {status === "ready" && (
-          <MotionDiv
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ delay: 0.06, duration: 0.45, ease: "easeOut" }}
-            className="mt-6 grid grid-cols-1 lg:grid-cols-[minmax(0,1.2fr)_minmax(0,0.8fr)] gap-6 lg:items-start"
-          >
-            {/* ── PERSONAL INFORMATION ── */}
-            <section className="rounded-3xl border border-slate-200 bg-white p-6 shadow-e4">
-              <div className="flex items-center justify-between mb-5">
-                <h2 className="text-2xl font-bold text-slate-900">Personal Information</h2>
-                <button
-                  onClick={() => setIsEditing((prev) => !prev)}
-                  className={`inline-flex items-center gap-2 px-4 py-2 rounded-lg border text-sm font-semibold transition ${
-                    isEditing
-                      ? "border-slate-300 bg-slate-100 text-slate-600 hover:bg-slate-200"
-                      : "border-blue-200 bg-blue-50 text-blue-700 hover:bg-blue-100"
-                  }`}
-                >
-                  <FaPencilAlt className="text-xs" />
-                  {isEditing ? "Cancel" : "Edit Profile"}
-                </button>
-              </div>
-
-              <div className="grid sm:grid-cols-2 gap-4">
-                <FieldCard icon={<FaUserCircle />} iconBg="bg-blue-100" iconColor="text-blue-600" label="First Name" value={user?.firstName || "-"} />
-                <FieldCard icon={<FaUserCircle />} iconBg="bg-blue-100" iconColor="text-blue-600" label="Last Name" value={user?.lastName || "-"} />
-                <FieldCard icon={<FaEnvelope />} iconBg="bg-blue-100" iconColor="text-blue-600" label="Email Address" value={maskedEmail} />
-                <FieldCard
-                  icon={<FaPhoneAlt />} iconBg="bg-slate-100" iconColor="text-slate-600"
-                  label="Contact Number"
-                  value={maskedPhone}
+      <div className="prof-grid">
+        <form className="kb-card perf-card prof-about" onSubmit={save} aria-labelledby="prof-about">
+          <header>
+            <div>
+              <h2 id="prof-about">About me</h2>
+              <p>Only you see this.</p>
+            </div>
+            {!editing ? (
+              <button type="button" className="kb-btn" onClick={startEditing} disabled={isLoading || !data}><FiEdit2 aria-hidden="true" /> Edit</button>
+            ) : null}
+          </header>
+          {editing ? (
+            <>
+              <label className="label" htmlFor="prof-bio">Bio</label>
+              <textarea
+                id="prof-bio"
+                className="field"
+                rows={4}
+                maxLength={MAX_ABOUT}
+                value={form.about}
+                onChange={(e) => setForm((prev) => ({ ...prev, about: e.target.value }))}
+                placeholder="Your goals, what you’re good at, how you like to learn..."
+                autoFocus
+              />
+              <small className="prof-count">{form.about.length}/{MAX_ABOUT}</small>
+              <div className="prof-fields">
+                <Select
+                  label="Gender"
+                  value={form.gender}
+                  onChange={(gender) => setForm((prev) => ({ ...prev, gender }))}
+                  options={[{ value: "", label: "Prefer not to say" }, "Male", "Female", "Other"]}
                 />
-                <FieldCard
-                  icon={subscriptionPurchased ? <FaCheckCircle /> : <FaIdBadge />}
-                  iconBg={subscriptionPurchased ? "bg-emerald-100" : "bg-amber-100"}
-                  iconColor={subscriptionPurchased ? "text-emerald-600" : "text-amber-600"}
-                  label="Subscription"
-                  value={subscriptionPurchased ? "Active" : "Not Purchased"}
-                  variant={subscriptionPurchased ? "success" : "warning"}
-                />
-                <FieldCard
-                  icon={<FaCalendarAlt />} iconBg="bg-purple-100" iconColor="text-purple-600"
-                  label="Purchased On"
-                  value={subscriptionPurchased ? formatDate(user?.subscriptionPurchasedOn) : "-"}
-                />
-                <FieldCard
-                  icon={<FaCalendarAlt />} iconBg="bg-indigo-100" iconColor="text-indigo-600"
-                  label="Valid Till"
-                  value={subscriptionPurchased ? formatDate(user?.subscriptionValidTill) : "-"}
-                />
-
-                <EditableField label="Gender" icon={<FaIdBadge />} iconBg="bg-pink-100" iconColor="text-pink-600">
-                  {isEditing ? (
-                    <Select
-                      label="Gender"
-                      value={form.gender}
-                      onChange={(val) => setForm((prev) => ({ ...prev, gender: val }))}
-                      options={[
-                        { value: "", label: "Select" },
-                        { value: "Male", label: "Male" },
-                        { value: "Female", label: "Female" },
-                        { value: "Other", label: "Other" },
-                      ]}
-                    />
-                  ) : (
-                    <p className="mt-1 text-slate-900 font-semibold">{profile?.gender || "-"}</p>
-                  )}
-                </EditableField>
-
-                <EditableField label="Date of Birth" icon={<FaCalendarAlt />} iconBg="bg-orange-100" iconColor="text-orange-600">
-                  {isEditing ? (
-                    <input
-                      type="date"
-                      // EditableField renders its label as a <p>, which names
-                      // nothing, so the control needs its own accessible name.
-                      aria-label="Date of birth"
-                      autoComplete="bday"
-                      value={form.dateOfBirth}
-                      onChange={(e) => setForm((prev) => ({ ...prev, dateOfBirth: e.target.value }))}
-                      className="field mt-2"
-                    />
-                  ) : (
-                    <p className="mt-1 text-slate-900 font-semibold">{formatDate(profile?.dateOfBirth)}</p>
-                  )}
-                </EditableField>
-              </div>
-            </section>
-
-            {/* ── ABOUT ── */}
-            <section className="rounded-3xl border border-slate-200 bg-white p-6 shadow-e4 flex flex-col">
-              <h2 className="text-2xl font-bold text-slate-900">About</h2>
-
-              {isEditing ? (
-                <div className="mt-4 flex flex-col flex-1">
-                  <textarea
-                    value={form.about}
-                    onChange={(e) => setForm((prev) => ({ ...prev, about: e.target.value.slice(0, MAX_ABOUT) }))}
-                    rows={8}
-                    placeholder="Tell us about your goals, strengths, and learning style..."
-                    className="w-full flex-1 rounded-xl border border-slate-300 bg-slate-50 px-4 py-3 outline-none focus:ring-2 focus:ring-blue-400 resize-none"
+                <div>
+                  <label className="label" htmlFor="prof-dob">Date of birth</label>
+                  <input
+                    id="prof-dob"
+                    type="date"
+                    className="field"
+                    autoComplete="bday"
+                    max={dayKey()}
+                    value={form.dateOfBirth}
+                    onChange={(e) => setForm((prev) => ({ ...prev, dateOfBirth: e.target.value }))}
                   />
-                  <p className={`text-xs text-right mt-1 ${form.about.length >= MAX_ABOUT ? "text-red-500" : "text-ink-subtle"}`}>
-                    {form.about.length}/{MAX_ABOUT}
-                  </p>
                 </div>
-              ) : profile?.about ? (
-                <p className="mt-4 text-slate-600 leading-relaxed">{profile.about}</p>
-              ) : (
-                <div className="mt-4 flex-1 flex flex-col items-center justify-center rounded-xl border-2 border-dashed border-slate-200 py-10 px-4 text-center">
-                  <FaPencilAlt className="text-slate-300 text-2xl mb-3" />
-                  <p className="text-slate-500 font-medium">No bio yet</p>
-                  <p className="text-ink-subtle text-sm mt-1">Click Edit Profile to add your goals and learning style.</p>
-                </div>
-              )}
+              </div>
+              <div className="set-actions">
+                <Button type="button" variant="ghost" onClick={() => setEditing(false)}>Cancel</Button>
+                <Button type="submit" disabled={!hasChanges} loading={saving} loadingText="Saving...">Save changes</Button>
+              </div>
+            </>
+          ) : (
+            <>
+              <p className={profile?.about ? "prof-bio" : "prof-bio is-empty"}>
+                {isLoading ? "Loading…" : profile?.about || "No bio yet. Add your goals and how you like to learn."}
+              </p>
+              <dl className="prof-facts">
+                <div><dt>Gender</dt><dd>{profile?.gender || "Not added"}</dd></div>
+                <div><dt>Date of birth</dt><dd>{formatDate(profile?.dateOfBirth)}</dd></div>
+              </dl>
+            </>
+          )}
+        </form>
 
-              <AnimatePresence>
-                {(isEditing || hasChanges) && (
-                  <motion.button
-                    initial={{ opacity: 0, y: 6 }}
-                    animate={{ opacity: 1, y: 0 }}
-                    exit={{ opacity: 0, y: 6 }}
-                    onClick={onSave}
-                    disabled={!hasChanges || isSaving}
-                    className="mt-5 inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-slate-900 text-white hover:bg-slate-800 disabled:opacity-60 disabled:cursor-not-allowed transition"
-                  >
-                    <FaSave />
-                    {isSaving ? "Saving..." : "Save Changes"}
-                  </motion.button>
-                )}
-              </AnimatePresence>
+        <section className="kb-card perf-card" aria-labelledby="prof-details">
+          <header>
+            <div>
+              <h2 id="prof-details">Account details</h2>
+              <p>Change these in <Link to="/settings">Settings</Link>.</p>
+            </div>
+            {settings.profileVisibility !== "public" ? (
+              <button type="button" className="kb-btn" aria-pressed={revealed} onClick={() => setRevealed((v) => !v)}>
+                {revealed ? <FiEyeOff aria-hidden="true" /> : <FiEye aria-hidden="true" />} {revealed ? "Hide" : "Show"}
+              </button>
+            ) : null}
+          </header>
+          <dl className="prof-facts is-list">
+            {details.map(([label, value]) => (
+              <div key={label}><dt>{label}</dt><dd>{value}</dd></div>
+            ))}
+            <div>
+              <dt>Plan</dt>
+              <dd>
+                {user?.subscriptionPurchased ? `Pro until ${formatDate(user.subscriptionValidTill)}` : isApp ? "Free" : <Link to="/subscription">See plans</Link>}
+              </dd>
+            </div>
+          </dl>
+        </section>
 
-              {error && <p className="mt-4 text-red-600 font-medium">{error}</p>}
-            </section>
-          </MotionDiv>
-        )}
+        <section className="kb-card perf-card prof-activity" aria-labelledby="prof-activity">
+          <header>
+            <div>
+              <h2 id="prof-activity">Recent activity</h2>
+              <p>Your last months of study.</p>
+            </div>
+            <Link to="/performance" className="kb-btn">See all</Link>
+          </header>
+          {study.isLoading ? (
+            <div className="perf-skeleton" role="status"><span className="sr-only">Loading activity</span></div>
+          ) : (
+            <ActivityHeatmap data={calendar} endDate={study.activity?.today || dayKey()} weeks={26} weekStart={1} maxCell={22} unit="activities" color="var(--kb-blue)" animated={!settings.reduceMotion} />
+          )}
+        </section>
+
+        <section className="kb-card perf-card prof-preview" aria-labelledby="prof-preview">
+          <header>
+            <div>
+              <h2 id="prof-preview">What classmates see</h2>
+              <p>{joinedBoard ? "This is your card on the class leaderboard." : "Nothing yet: you are not on the leaderboard."}</p>
+            </div>
+          </header>
+          <div className={`prof-card${joinedBoard ? "" : " is-off"}`}>
+            <Avatar name={user?.firstName || "S"} />
+            <span>
+              <b>{user?.firstName || "Student"}</b>
+              <small>{classLabel}</small>
+            </span>
+            <em><FaFire aria-hidden="true" /> {study.activity?.streak?.current ?? 0}</em>
+          </div>
+          <Link to="/performance?tab=leaderboard" className="kb-btn">
+            {joinedBoard ? "Open the leaderboard" : "See the leaderboard"}
+          </Link>
+        </section>
       </div>
-
-      <AnimatePresence>
-        {toast && (
-          <motion.div
-            initial={{ opacity: 0, y: 28 }}
-            animate={{ opacity: 1, y: 0 }}
-            exit={{ opacity: 0, y: 28 }}
-            className="fixed bottom-6 right-6 z-50 rounded-xl border border-emerald-200 bg-emerald-500 px-5 py-3 text-white shadow-glow-positive"
-          >
-            {toast}
-          </motion.div>
-        )}
-      </AnimatePresence>
-    </div>
-  );
-}
-
-function MetaPill({ icon, label, value }) {
-  return (
-    <div className="flex items-center gap-2 rounded-xl border border-white/25 bg-white/15 backdrop-blur px-3 py-2 shrink-0">
-      <span className="w-6 h-6 sm:w-8 sm:h-8 rounded-full bg-white/20 text-white grid place-items-center text-xs sm:text-sm shrink-0">
-        {icon}
-      </span>
-      <div className="min-w-0">
-        <p className="text-micro uppercase tracking-[0.12em] text-white/65 font-medium">{label}</p>
-        <p className="text-xs sm:text-sm font-bold text-white truncate">{value}</p>
-      </div>
-    </div>
-  );
-}
-
-function FieldCard({ icon, iconBg = "bg-slate-100", iconColor = "text-slate-500", label, value, variant }) {
-  const cardStyle = variant === "success"
-    ? "border-emerald-200 bg-emerald-50/60"
-    : variant === "warning"
-    ? "border-amber-200 bg-amber-50/60"
-    : "border-slate-200 bg-slate-50";
-  const valueColor = variant === "success"
-    ? "text-emerald-700"
-    : variant === "warning"
-    ? "text-amber-700"
-    : "text-slate-900";
-
-  return (
-    <div className={`rounded-xl border px-4 py-3 hover:shadow-md hover:border-slate-300 transition-all duration-200 ${cardStyle}`}>
-      <div className="flex items-center gap-2 mb-1">
-        <span className={`w-6 h-6 rounded-full grid place-items-center text-micro shrink-0 ${iconBg} ${iconColor}`}>
-          {icon}
-        </span>
-        <p className="text-xs uppercase tracking-[0.14em] text-slate-500">{label}</p>
-      </div>
-      <p className={`font-semibold ${valueColor}`}>{value}</p>
-    </div>
-  );
-}
-
-function EditableField({ icon, iconBg = "bg-slate-100", iconColor = "text-slate-500", label, children }) {
-  return (
-    <div className="rounded-xl border border-slate-200 bg-slate-50 px-4 py-3 hover:shadow-md hover:border-slate-300 transition-all duration-200">
-      <div className="flex items-center gap-2 mb-1">
-        <span className={`w-6 h-6 rounded-full grid place-items-center text-micro shrink-0 ${iconBg} ${iconColor}`}>
-          {icon}
-        </span>
-        <p className="text-xs uppercase tracking-[0.14em] text-slate-500">{label}</p>
-      </div>
-      {children}
     </div>
   );
 }

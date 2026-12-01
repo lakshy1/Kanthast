@@ -10,11 +10,11 @@ export class DoubtsError extends Error {
   }
 }
 
-async function request(path, { method = "GET", body } = {}) {
+export async function apiRequest(path, { method = "GET", body } = {}) {
   const token = localStorage.getItem("kanthastSchoolToken") || "";
   let response;
   try {
-    response = await apiFetch(`/doubts${path}`, {
+    response = await apiFetch(path, {
       method,
       headers: {
         Authorization: `Bearer ${token}`,
@@ -43,6 +43,8 @@ async function request(path, { method = "GET", body } = {}) {
   }
   return data;
 }
+
+const request = (path, options) => apiRequest(`/doubts${path}`, options);
 
 const query = (params) => {
   const usable = Object.entries(params).filter(([, value]) => value !== undefined && value !== null && value !== "");

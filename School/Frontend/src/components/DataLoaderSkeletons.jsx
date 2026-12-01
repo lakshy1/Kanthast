@@ -17,31 +17,6 @@ function SkeletonBlock({ className = "" }) {
   );
 }
 
-export function ProfileSkeleton() {
-  return (
-    <div className="mt-6 grid lg:grid-cols-[1.2fr_0.8fr] gap-6">
-      <div className="rounded-card border border-line bg-surface p-6 shadow-e2">
-        <div className="flex items-center justify-between mb-5">
-          <SkeletonBlock className="h-8 w-52" />
-          <SkeletonBlock className="h-9 w-28 rounded-lg" />
-        </div>
-        <div className="grid md:grid-cols-2 gap-4">
-          {Array.from({ length: 8 }).map((_, i) => (
-            <div key={i} className="rounded-control border border-line bg-surface-sunken px-4 py-3">
-              <SkeletonBlock className="h-3 w-20 mb-2" />
-              <SkeletonBlock className="h-5 w-32" />
-            </div>
-          ))}
-        </div>
-      </div>
-      <div className="rounded-card border border-line bg-surface p-6 shadow-e2">
-        <SkeletonBlock className="h-8 w-24 mb-4" />
-        <SkeletonBlock className="h-52 w-full rounded-xl" />
-      </div>
-    </div>
-  );
-}
-
 export function ListsPageSkeleton() {
   return (
     <>

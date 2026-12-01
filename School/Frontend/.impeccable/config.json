@@ -28,6 +28,57 @@
         ],
         "createdAt": "2026-09-29T15:31:29.417Z",
         "reason": "User asked for motion graphics on the hero's 'in motion.'; the sweep is a moving sheen over solid mint text (typed-accent)"
+      },
+      {
+        "rule": "border-accent-on-rounded",
+        "value": "*",
+        "files": [
+          "src/styles/app-shell.css"
+        ],
+        "createdAt": "2026-12-01T09:38:27.203Z",
+        "reason": "agent: .dash-hello h1 em::after is the curved underline swoosh from the user's supplied dashboard mockup, a pseudo-element and not a card border"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "sfmono-regular",
+        "createdAt": "2026-12-01T13:26:57.388Z",
+        "reason": "agent: part of the system monospace fallback stack in src/styles/practice-studio.css:825 (committed 2026-11-26, unchanged); the flagged file is git-ignored build output copied by cap sync"
+      },
+      {
+        "rule": "overused-font",
+        "value": "instrument serif",
+        "files": [
+          "ios/App/App/public/**"
+        ],
+        "createdAt": "2026-12-01T13:29:23.621Z",
+        "reason": "agent: generated, git-ignored copy of the web build made by cap sync; the face is the intentional school homepage font committed 2026-11-25 (e4f052c)"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "instrument serif",
+        "files": [
+          "ios/App/App/public/**"
+        ],
+        "createdAt": "2026-12-01T13:29:23.642Z",
+        "reason": "agent: generated, git-ignored copy of the web build made by cap sync; the face is the intentional school homepage font committed 2026-11-25 (e4f052c)"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "hind",
+        "files": [
+          "ios/App/App/public/**"
+        ],
+        "createdAt": "2026-12-01T13:29:23.665Z",
+        "reason": "agent: generated, git-ignored copy of the web build made by cap sync; the face is the intentional school homepage font committed 2026-11-25 (e4f052c)"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "baloo 2",
+        "files": [
+          "ios/App/App/public/**"
+        ],
+        "createdAt": "2026-12-01T13:29:23.686Z",
+        "reason": "agent: generated, git-ignored copy of the web build made by cap sync; the face is the intentional school homepage font committed 2026-11-25 (e4f052c)"
       }
     ]
   }

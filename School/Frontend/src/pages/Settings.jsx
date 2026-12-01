@@ -1,23 +1,8 @@
-import { useEffect, useMemo, useState } from "react";
-import { useQuery } from "@tanstack/react-query";
+import { createElement, useEffect, useMemo, useRef, useState } from "react";
+import { useQuery, useQueryClient } from "@tanstack/react-query";
 import useDelayedLoading from "../hooks/useDelayedLoading";
-import {
-  FaBell,
-  FaBookOpen,
-  FaClock,
-  FaDatabase,
-  FaLock,
-  FaMapMarkerAlt,
-  FaMobileAlt,
-  FaPalette,
-  FaRobot,
-  FaShieldAlt,
-  FaSignOutAlt,
-  FaTrash,
-  FaUserCircle,
-  FaUserShield,
-} from "react-icons/fa";
-import { Link, useNavigate } from "react-router-dom";
+import { FiBell, FiLock, FiMonitor, FiMoon, FiShield, FiSliders, FiSmartphone, FiSun, FiUser, FiCheck } from "react-icons/fi";
+import { Link, useNavigate, useSearchParams } from "react-router-dom";
 import { toast } from "react-toastify";
 import {
   changePassword as changePasswordApi,
@@ -34,6 +19,9 @@ import {
 import { defaultSettings, readStoredSettings, trackAnalyticsEvent, writeStoredSettings } from "../utils/settings";
 import { Button, Field, LiveRegion, Modal, Select, Toggle } from "../components/ui";
 import ParentApproval from "../components/doubts/ParentApproval";
+import PageHeader from "../components/app/PageHeader";
+import Segmented from "../components/app/Segmented";
+import Seo from "../components/Seo";
 
 const emptyAccountForm = {
   firstName: "",
@@ -72,190 +60,79 @@ function formatDateTime(value) {
   });
 }
 
-function StatChip({ icon, label, value }) {
-  return (
-    <div className="flex items-center gap-2.5 rounded-2xl border border-line bg-surface px-3 py-2.5 shadow-e1 min-w-0">
-      <span className="grid h-8 w-8 shrink-0 place-items-center rounded-xl bg-surface-sunken text-ink-muted text-sm">
-        {icon}
-      </span>
-      <div className="min-w-0">
-        <p className="text-micro uppercase tracking-[0.15em] text-ink-subtle truncate">{label}</p>
-        <p className="font-semibold text-ink text-sm truncate">{value}</p>
-      </div>
-    </div>
-  );
-}
+const SECTIONS = [
+  { id: "account", label: "Account", hint: "Name, email, phone", icon: FiUser },
+  { id: "learning", label: "Learning", hint: "Look and playback", icon: FiSliders },
+  { id: "notifications", label: "Notifications", hint: "What reaches you", icon: FiBell },
+  { id: "security", label: "Security", hint: "Password, devices", icon: FiLock },
+  { id: "privacy", label: "Privacy", hint: "Who sees what", icon: FiShield },
+];
 
-/** The 10 preference switches, in the bordered shell the page has always used. */
-function SettingToggle({ label, description, checked, onChange }) {
-  return (
-    <div className="rounded-2xl border border-line bg-surface px-4 py-3 transition-colors duration-fast ease-brand hover:bg-surface-sunken">
-      <Toggle label={label} description={description} checked={checked} onChange={onChange} />
-    </div>
-  );
-}
+const VISIBILITY = {
+  public: "Your email and phone are shown in full on your profile page.",
+  enrolled: "Your email and phone are partly hidden on your profile page.",
+  private: "Your email and phone are partly hidden, and you never appear on the leaderboard.",
+};
 
-// Accent identity per section. Titles use text-ink rather than a
-// near-black palette value (text-blue-950 etc.), which became invisible
-// against dark surfaces once dark mode went live — the accent now lives in
-// the icon chip, eyebrow and border, all of which read in both themes.
-function getAccentClasses(accent) {
-  switch (accent) {
-    case "blue":
-      return {
-        shell: "border-line bg-gradient-to-br from-surface via-surface-sunken to-surface",
-        icon: "border-line bg-brand-soft text-brand",
-        title: "text-ink",
-        eyebrow: "text-brand",
-      };
-    case "emerald":
-      return {
-        shell: "border-line bg-gradient-to-br from-surface via-surface-sunken to-surface",
-        icon: "border-line bg-positive-soft text-positive",
-        title: "text-ink",
-        eyebrow: "text-positive",
-      };
-    case "cyan":
-    default:
-      return {
-        shell: "border-line bg-gradient-to-br from-surface via-surface-sunken to-surface",
-        icon: "border-line bg-brand-soft text-brand",
-        title: "text-ink",
-        eyebrow: "text-brand",
-      };
-  }
-}
+const NOTIFICATIONS = [
+  ["emailUpdates", "Email updates", "General announcements and platform updates."],
+  ["learningReminders", "Learning reminders", "Nudges to keep your study streak going."],
+  ["courseAnnouncements", "Course announcements", "When lessons change or new ones arrive."],
+  ["subscriptionReminders", "Subscription reminders", "When your access is close to ending."],
+  ["productTips", "Product tips", "Occasional tips about features and shortcuts."],
+];
 
-function SectionCard({ accent = "cyan", icon, title, description, children, actions }) {
-  const accentClasses = getAccentClasses(accent);
+function Panel({ title, description, children, danger = false }) {
   return (
-    <section
-      className={`rounded-3xl border p-5 sm:p-6 shadow-e3 ${accentClasses.shell}`}
-    >
-      <div className="flex items-start gap-3">
-        <div className={`grid h-10 w-10 shrink-0 place-items-center rounded-2xl border ${accentClasses.icon}`}>
-          {icon}
-        </div>
-        <div className="min-w-0 flex-1">
-          <p className={`text-xs font-semibold uppercase tracking-[0.18em] ${accentClasses.eyebrow}`}>
-            {accent === "cyan" ? "General" : accent === "blue" ? "Security" : "Privacy"}
-          </p>
-          <h2 className={`mt-0.5 text-xl sm:text-2xl font-black ${accentClasses.title}`}>{title}</h2>
-          <p className="mt-0.5 text-sm text-ink-subtle">{description}</p>
-        </div>
-      </div>
-      <div className="mt-4">{children}</div>
-      {actions && (
-        <div className="mt-5">{actions}</div>
-      )}
+    <section className={`kb-card set-panel${danger ? " is-danger" : ""}`}>
+      <header>
+        <h2>{title}</h2>
+        {description ? <p>{description}</p> : null}
+      </header>
+      {children}
     </section>
   );
 }
 
-function TabButton({ active, children, onClick, controls, id }) {
+/** One line of a settings list: what it is on the left, the control on the right. */
+function Choice({ label, description, children }) {
   return (
-    <button
-      type="button"
-      // Real tab semantics: the tablist below drives a labelled tabpanel, so
-      // the active tab must be announced as selected rather than signalled by
-      // background colour alone.
-      role="tab"
-      id={id}
-      aria-selected={active}
-      aria-controls={controls}
-      tabIndex={active ? 0 : -1}
-      onClick={onClick}
-      className={`flex min-h-touch items-center justify-center gap-1.5 rounded-2xl px-2 py-2.5 sm:px-4 sm:py-3 text-xs sm:text-sm font-semibold transition-colors duration-fast ease-brand ${
-        active
-          ? "border border-line bg-brand-soft text-ink shadow-e1"
-          : "border border-transparent bg-transparent text-ink-subtle hover:border-line hover:bg-surface hover:text-ink"
-      }`}
-    >
+    <div className="set-choice">
+      <div>
+        <p>{label}</p>
+        {description ? <small>{description}</small> : null}
+      </div>
       {children}
-    </button>
+    </div>
   );
 }
 
-const sectionTabs = [
-  {
-    id: "general",
-    label: "General",
-    subtitle: "Account and learning",
-    icon: <FaUserCircle className="text-base" />,
-    accent: "cyan",
-  },
-  {
-    id: "security",
-    label: "Security",
-    subtitle: "Password and sessions",
-    icon: <FaLock className="text-base" />,
-    accent: "blue",
-  },
-  {
-    id: "privacy",
-    label: "Privacy",
-    subtitle: "Data and visibility",
-    icon: <FaDatabase className="text-base" />,
-    accent: "emerald",
-  },
-];
-
-function SessionCard({ session, onLogout, revokingSessionId }) {
-  const isThisDevice = Boolean(session.isCurrent);
-  const isActive = Boolean(session.isActive);
-
+function SessionRow({ session, onLogout, revokingSessionId }) {
+  const phone = /android|ios|iphone|ipad/i.test(session.osName || "");
   return (
-    <div className="rounded-2xl border border-line bg-surface px-4 py-4">
-      <div className="flex flex-wrap items-start justify-between gap-3">
-        <div className="space-y-1">
-          <div className="flex flex-wrap items-center gap-2">
-            <p className="font-semibold text-ink">{session.deviceName}</p>
-            {isThisDevice && (
-              <span className="rounded-full bg-positive-soft px-2.5 py-1 text-micro font-semibold uppercase tracking-[0.12em] text-positive">
-                This device
-              </span>
-            )}
-            {!isActive && (
-              <span className="rounded-full bg-surface-sunken px-2.5 py-1 text-micro font-semibold uppercase tracking-[0.12em] text-ink-subtle">
-                Signed out
-              </span>
-            )}
-          </div>
-          <p className="text-sm text-ink-subtle">
-            {session.browserName} on {session.osName}
-          </p>
-          <p className="text-sm text-ink-subtle">
-            IP: {session.ipAddress || "-"} | Location: {session.locationLabel || "Unknown"}
-          </p>
-          <p className="text-sm text-ink-subtle">
-            Logged in: {formatDateTime(session.startedAt)} | Last seen: {formatDateTime(session.lastSeenAt)}
-          </p>
-        </div>
-
-        <div className="flex flex-col items-end gap-2">
-          <div className="text-right">
-            <p className="text-xs uppercase tracking-[0.16em] text-ink-subtle">Session ID</p>
-            <p className="text-sm font-mono text-ink-muted">{session.sessionId}</p>
-          </div>
-          {!isThisDevice && isActive && (
-            <Button
-              variant="secondary"
-              onClick={() => onLogout(session.sessionId)}
-              disabled={revokingSessionId === session.sessionId}
-              loading={revokingSessionId === session.sessionId}
-              loadingText="Logging out..."
-            >
-              Logout
-            </Button>
-          )}
-        </div>
+    <li className={session.isActive ? "" : "is-off"}>
+      <i aria-hidden="true">{phone ? <FiSmartphone /> : <FiMonitor />}</i>
+      <div>
+        <p>
+          {session.deviceName}
+          {session.isCurrent ? <b>This device</b> : null}
+          {!session.isActive ? <b className="is-off">Signed out</b> : null}
+        </p>
+        <small>{session.browserName} on {session.osName} · {session.locationLabel || "Unknown location"} · IP {session.ipAddress || "-"}</small>
+        <small>Signed in {formatDateTime(session.startedAt)} · last seen {formatDateTime(session.lastSeenAt)}</small>
       </div>
-    </div>
+      {!session.isCurrent && session.isActive ? (
+        <Button variant="secondary" onClick={() => onLogout(session.sessionId)} loading={revokingSessionId === session.sessionId} loadingText="Signing out...">
+          Sign out
+        </Button>
+      ) : null}
+    </li>
   );
 }
 
 export default function Settings() {
   const navigate = useNavigate();
+  const queryClient = useQueryClient();
   const token = localStorage.getItem("kanthastSchoolToken");
   const rawUser = localStorage.getItem("kanthastSchoolUser");
 
@@ -274,20 +151,23 @@ export default function Settings() {
   }, []);
 
   const [savingAccount, setSavingAccount] = useState(false);
-  const [savingPreferences, setSavingPreferences] = useState(false);
   const [changingPassword, setChangingPassword] = useState(false);
   const [deletingAccount, setDeletingAccount] = useState(false);
   const [loadingSessions, setLoadingSessions] = useState(false);
   const [sessions, setSessions] = useState([]);
   const [revokingOtherSessions, setRevokingOtherSessions] = useState(false);
   const [revokingSessionId, setRevokingSessionId] = useState("");
-  const [activeTab, setActiveTab] = useState("general");
+  const [params, setParams] = useSearchParams();
+  const activeTab = SECTIONS.some((x) => x.id === params.get("section")) ? params.get("section") : "account";
+  const setActiveTab = (id) => setParams(id === "account" ? {} : { section: id }, { replace: true });
+  const [saveState, setSaveState] = useState(""); // "", "saving" or "saved"
+  const [showSignedOut, setShowSignedOut] = useState(false);
+  const saveQueue = useRef(Promise.resolve());
   const [user, setUser] = useState(localUser);
   const [profile, setProfile] = useState(null);
   const [accountForm, setAccountForm] = useState(emptyAccountForm);
   const [passwordForm, setPasswordForm] = useState(emptyPasswordForm);
   const [preferences, setPreferences] = useState(readStoredSettings());
-  const [savedPreferences, setSavedPreferences] = useState(readStoredSettings());
   const [deleteConfirm, setDeleteConfirm] = useState("");
   // Inline field errors, so validation is not toast-only (announced + painted).
   const [passwordErrors, setPasswordErrors] = useState({});
@@ -306,7 +186,9 @@ export default function Settings() {
       return { profileData, settingsData, sessionsData };
     },
     enabled: Boolean(token),
-    staleTime: 2 * 60 * 1000,
+    // Always read fresh: a cached copy would undo a change made moments ago, and sessions hold IP addresses.
+    gcTime: 0,
+    meta: { persist: false },
   });
 
   const loading = useDelayedLoading(Boolean(token) && rawLoading, 200);
@@ -333,7 +215,6 @@ export default function Settings() {
     setUser(nextUser);
     setProfile(nextProfile);
     setPreferences(nextSettings);
-    setSavedPreferences(nextSettings);
     writeStoredSettings(nextSettings);
     setSessions(sessionsData?.sessions || []);
     setAccountForm({
@@ -357,12 +238,6 @@ export default function Settings() {
     );
   }, [accountForm, user, profile]);
 
-  const hasPreferenceChanges = useMemo(
-    () => JSON.stringify(savedPreferences) !== JSON.stringify(preferences),
-    [preferences, savedPreferences]
-  );
-
-  const initials = `${user?.firstName?.[0] || ""}${user?.lastName?.[0] || ""}`.toUpperCase() || "U";
   const subscriptionPurchased = Boolean(user?.subscriptionPurchased);
   // Guard both sides: if the profile failed to load, `user?.email` is "" and a
   // blank confirm field would compare equal to it, ENABLING the destructive
@@ -370,13 +245,6 @@ export default function Settings() {
   const accountEmail = (user?.email || "").trim().toLowerCase();
   const deleteDisabled =
     !accountEmail || deleteConfirm.trim().toLowerCase() !== accountEmail;
-  const visibilityLabel =
-    preferences.profileVisibility === "public"
-      ? "Public"
-      : preferences.profileVisibility === "enrolled"
-        ? "Enrolled learners only"
-        : "Private";
-
   const emailChanged = Boolean(user?.email) && accountForm.email.trim().toLowerCase() !== user.email;
 
   const sendEmailCode = async () => {
@@ -409,6 +277,8 @@ export default function Settings() {
       setAccountForm((prev) => ({ ...prev, currentPassword: "", otp: "" }));
       localStorage.setItem("kanthastSchoolUser", JSON.stringify(nextUser));
       trackAnalyticsEvent("account_profile_updated", { userId: nextUser?._id });
+      queryClient.invalidateQueries({ queryKey: ["profile"] });
+      window.dispatchEvent(new Event("kanthast-session")); // the sidebar shows the new name
       toast.success("Account details updated");
     } catch (error) {
       toast.error(error.message || "Failed to update account");
@@ -417,24 +287,26 @@ export default function Settings() {
     }
   };
 
-  const savePreferences = async () => {
-    if (!token) return;
-
-    setSavingPreferences(true);
-    try {
-      const data = await updateSettingsApi(token, preferences);
-      const nextSettings = data.settings || preferences;
-      setPreferences(nextSettings);
-      setSavedPreferences(nextSettings);
-      setUser((prev) => (prev ? { ...prev, settings: nextSettings } : prev));
-      writeStoredSettings(nextSettings);
-      trackAnalyticsEvent("settings_updated", { settings: nextSettings });
-      toast.success("Preferences saved");
-    } catch (error) {
-      toast.error(error.message || "Failed to save preferences");
-    } finally {
-      setSavingPreferences(false);
-    }
+  // Each change applies at once and saves on its own; saves run in order so the last choice wins.
+  const setPreference = (key, value) => {
+    const before = preferences[key];
+    const apply = (next) => {
+      setPreferences((prev) => ({ ...prev, [key]: next }));
+      writeStoredSettings({ ...readStoredSettings(), [key]: next });
+    };
+    apply(value);
+    setSaveState("saving");
+    saveQueue.current = saveQueue.current.then(async () => {
+      try {
+        await updateSettingsApi(token, { [key]: value });
+        setSaveState("saved");
+        trackAnalyticsEvent("settings_updated", { settings: { [key]: value } });
+      } catch (error) {
+        apply(before);
+        setSaveState("");
+        toast.error(error.message || "That didn’t save. Try again.");
+      }
+    });
   };
 
   const refreshSessions = async () => {
@@ -541,6 +413,7 @@ export default function Settings() {
         "kanthastSchoolUser",
         "kanthastSchoolWatched",
         "kanthastSchoolStreak",
+        "kanthastSchoolStudyLog",
         "kanthastSchoolVisited",
         "kanthastSchoolContentCache",
       ].forEach((key) => localStorage.removeItem(key));
@@ -557,529 +430,181 @@ export default function Settings() {
 
   if (loading) {
     return (
-      <div className="min-h-screen bg-surface-sunken px-4 py-10">
-        <div className="page-frame space-y-4">
-          <div className="h-40 rounded-3xl border border-line bg-surface animate-pulse" />
-          <div className="grid gap-4 lg:grid-cols-2">
-            <div className="h-64 rounded-3xl border border-line bg-surface animate-pulse" />
-            <div className="h-64 rounded-3xl border border-line bg-surface animate-pulse" />
-          </div>
-        </div>
+      <div className="dash set" role="status">
+        <span className="sr-only">Loading settings</span>
+        <div className="kb-card perf-skeleton" />
       </div>
     );
   }
 
+  const signedOut = sessions.filter((x) => !x.isActive).length;
+  const shownSessions = sessions
+    .filter((x) => showSignedOut || x.isActive)
+    .sort((a, b) => Number(b.isCurrent) - Number(a.isCurrent) || Number(b.isActive) - Number(a.isActive));
+  const toggle = (key, label, description, extra) => (
+    <Toggle key={key} label={label} description={description} checked={Boolean(preferences[key])} onChange={(value) => setPreference(key, value)} {...extra} />
+  );
+  const isPrivate = preferences.profileVisibility === "private";
+
   return (
-    <div className="min-h-screen bg-surface-sunken px-4 py-8 md:px-8">
+    <div className="dash set">
+      <Seo title="Settings | Kanthast School" description="Your account, learning, notification, security and privacy settings." path="/settings" noindex />
       <LiveRegion message={statusMessage} />
-      <div className="page-frame">
-        <section className="overflow-hidden rounded-3xl border border-blue-100 bg-gradient-to-br from-surface via-surface-sunken to-blue-50/40 p-6 shadow-e3 md:p-8">
-          <div className="flex flex-wrap items-center justify-between gap-5">
-            <div className="flex items-center gap-4">
-              <div className="grid h-16 w-16 place-items-center rounded-2xl bg-gradient-to-br from-blue-600 to-blue-700 text-lg font-black text-white shadow-e3">
-                {initials}
-              </div>
-              <div>
-                <p className="text-xs font-semibold uppercase tracking-[0.18em] text-blue-700">Account settings</p>
-                <h1 className="mt-1 text-2xl font-black text-ink md:text-4xl">
-                  {user?.firstName || "Your"} settings
-                </h1>
-                <p className="mt-1 text-sm text-ink-subtle hidden sm:block">
-                  Manage account details, password, sessions, privacy, and learning preferences.
-                </p>
-              </div>
-            </div>
+      <PageHeader title="Your" accent="Settings." subtitle="Changes to switches and choices save by themselves.">
+        <p className="set-saved" role="status">
+          {saveState === "saving" ? "Saving…" : saveState === "saved" ? <><FiCheck aria-hidden="true" /> Saved</> : ""}
+        </p>
+        <Link to="/profile" className="kb-btn"><FiUser aria-hidden="true" /> My profile</Link>
+      </PageHeader>
 
-            <div className="hidden sm:flex flex-wrap gap-3">
-              <Link
-                to="/profile"
-                className="inline-flex min-h-touch items-center gap-2 rounded-xl border border-line bg-surface-sunken px-4 py-2.5 text-sm text-ink-muted transition-colors duration-fast ease-brand hover:bg-surface"
-              >
-                <FaUserCircle />
-                Profile
-              </Link>
-              <Link
-                to="/subscription"
-                className="inline-flex min-h-touch items-center gap-2 rounded-xl border border-line bg-surface-sunken px-4 py-2.5 text-sm text-ink-muted transition-colors duration-fast ease-brand hover:bg-surface"
-              >
-                <FaBookOpen />
-                Subscription
-              </Link>
-              <Link
-                to="/doubts/ask"
-                className="inline-flex min-h-touch items-center gap-2 rounded-xl border border-line bg-surface-sunken px-4 py-2.5 text-sm text-ink-muted transition-colors duration-fast ease-brand hover:bg-surface"
-              >
-                <FaRobot />
-                Ask the AI
-              </Link>
-            </div>
-          </div>
+      <div className="set-layout">
+        <nav className="kb-card set-nav" aria-label="Settings sections" data-liquid="" data-panel=".set-body">
+          {SECTIONS.map(({ id, label, hint, icon }) => (
+            <button key={id} type="button" aria-current={activeTab === id ? "page" : undefined} onClick={() => setActiveTab(id)}>
+              <i aria-hidden="true">{createElement(icon)}</i>
+              <span>{label}<small>{hint}</small></span>
+            </button>
+          ))}
+        </nav>
 
-          <div className="mt-6 grid gap-3 grid-cols-2">
-            <StatChip icon={<FaClock />} label="Joined" value={formatDate(user?.joinedAt || user?.createdAt)} />
-            <StatChip
-              icon={<FaShieldAlt />}
-              label="Subscription"
-              value={subscriptionPurchased ? "Active" : "Inactive"}
-            />
-          </div>
-        </section>
+        <div className="set-body">
+          {activeTab === "account" && (
+            <Panel title="Account" description="The details you sign in with. Bio, gender and date of birth are on your profile.">
+              <form onSubmit={saveAccount} className="set-form">
+                <Field label="First name" value={accountForm.firstName} onChange={(e) => setAccountForm((prev) => ({ ...prev, firstName: e.target.value }))} autoComplete="given-name" />
+                <Field label="Last name" value={accountForm.lastName} onChange={(e) => setAccountForm((prev) => ({ ...prev, lastName: e.target.value }))} autoComplete="family-name" />
+                <Field label="Email address" type="email" value={accountForm.email} onChange={(e) => setAccountForm((prev) => ({ ...prev, email: e.target.value }))} autoComplete="email" />
+                <Field label="Contact number" type="tel" inputMode="tel" value={accountForm.contactNumber} onChange={(e) => setAccountForm((prev) => ({ ...prev, contactNumber: e.target.value }))} autoComplete="tel" />
+                {emailChanged && (
+                  <>
+                    <Field label="Current password" type="password" value={accountForm.currentPassword || ""} onChange={(e) => setAccountForm((prev) => ({ ...prev, currentPassword: e.target.value }))} autoComplete="current-password" />
+                    <div className="set-code">
+                      <Field label="Code sent to your new email" inputMode="numeric" value={accountForm.otp || ""} onChange={(e) => setAccountForm((prev) => ({ ...prev, otp: e.target.value }))} autoComplete="one-time-code" />
+                      <Button type="button" variant="secondary" onClick={sendEmailCode}>Send code</Button>
+                    </div>
+                  </>
+                )}
+                <footer>
+                  <p>{hasAccountChanges ? "You have changes to save." : subscriptionPurchased ? `Pro until ${formatDate(user?.subscriptionValidTill)}` : `Joined ${formatDate(user?.joinedAt || user?.createdAt)}`}</p>
+                  <Button type="submit" disabled={!hasAccountChanges || savingAccount} loading={savingAccount} loadingText="Saving...">Save account</Button>
+                </footer>
+              </form>
+            </Panel>
+          )}
 
-        <div className="sticky top-4 z-20 mt-4 overflow-hidden rounded-3xl border border-line bg-surface/90 p-2 shadow-e3 backdrop-blur-xl">
-          <div role="tablist" aria-label="Settings sections" className="grid gap-2 grid-cols-3">
-            {sectionTabs.map((tab) => (
-              <TabButton
-                key={tab.id}
-                id={`settings-tab-${tab.id}`}
-                controls={`settings-panel-${tab.id}`}
-                active={activeTab === tab.id}
-                onClick={() => setActiveTab(tab.id)}
-              >
-                <span
-                  aria-hidden="true"
-                  className={`hidden sm:grid h-9 w-9 place-items-center rounded-xl transition ${
-                    activeTab === tab.id
-                      ? "bg-brand text-brand-fg"
-                      : "bg-surface-sunken text-ink-muted"
-                  }`}
-                >
-                  {tab.icon}
-                </span>
-                <span className="flex flex-col items-start">
-                  <span>{tab.label}</span>
-                  <span
-                    className={`hidden sm:block text-micro font-medium transition ${
-                      activeTab === tab.id ? "text-ink-muted" : "text-ink-subtle"
-                    }`}
-                  >
-                    {tab.subtitle}
-                  </span>
-                </span>
-              </TabButton>
-            ))}
-          </div>
-        </div>
-
-        <div
-          role="tabpanel"
-          id={`settings-panel-${activeTab}`}
-          aria-labelledby={`settings-tab-${activeTab}`}
-          tabIndex={0}
-          className="mt-6 grid gap-6 focus:outline-none"
-        >
-          {activeTab === "general" && (
+          {activeTab === "learning" && (
             <>
-              <SectionCard
-                accent="cyan"
-                icon={<FaUserCircle />}
-                title="Account basics"
-                description="Update the login and identity details used across the platform."
-                actions={
-                  <Button
-                    fullWidth
-                    onClick={saveAccount}
-                    disabled={!hasAccountChanges || savingAccount}
-                    loading={savingAccount}
-                    loadingText="Saving..."
-                  >
-                    Save account
-                  </Button>
-                }
-              >
-                <form onSubmit={saveAccount} className="grid gap-4 md:grid-cols-2">
-                  <Field
-                    label="First name"
-                    value={accountForm.firstName}
-                    onChange={(e) => setAccountForm((prev) => ({ ...prev, firstName: e.target.value }))}
-                    placeholder="First name"
-                    autoComplete="given-name"
-                  />
-                  <Field
-                    label="Last name"
-                    value={accountForm.lastName}
-                    onChange={(e) => setAccountForm((prev) => ({ ...prev, lastName: e.target.value }))}
-                    placeholder="Last name"
-                    autoComplete="family-name"
-                  />
-                  <Field
-                    label="Email address"
-                    type="email"
-                    value={accountForm.email}
-                    onChange={(e) => setAccountForm((prev) => ({ ...prev, email: e.target.value }))}
-                    placeholder="Email address"
-                    autoComplete="email"
-                  />
-                  <Field
-                    label="Contact number"
-                    type="tel"
-                    inputMode="tel"
-                    value={accountForm.contactNumber}
-                    onChange={(e) => setAccountForm((prev) => ({ ...prev, contactNumber: e.target.value }))}
-                    placeholder="Contact number"
-                    autoComplete="tel"
-                  />
-                  {emailChanged && (
-                    <>
-                      <Field
-                        label="Current password"
-                        type="password"
-                        value={accountForm.currentPassword || ""}
-                        onChange={(e) => setAccountForm((prev) => ({ ...prev, currentPassword: e.target.value }))}
-                        autoComplete="current-password"
-                      />
-                      <div className="grid gap-2">
-                        <Field
-                          label="Code sent to your new email"
-                          inputMode="numeric"
-                          value={accountForm.otp || ""}
-                          onChange={(e) => setAccountForm((prev) => ({ ...prev, otp: e.target.value }))}
-                          autoComplete="one-time-code"
-                        />
-                        <Button type="button" onClick={sendEmailCode}>
-                          Send code
-                        </Button>
-                      </div>
-                    </>
-                  )}
-                </form>
-                <p className="mt-4 text-sm text-ink-subtle">
-                  Bio, gender, and date of birth are still available on your profile page.
-                </p>
-              </SectionCard>
-
-              <SectionCard
-                accent="cyan"
-                icon={<FaBell />}
-                title="Notifications"
-                description="Choose how Kanthast reaches you about learning and account activity."
-                actions={
-                  <Button
-                    fullWidth
-                    onClick={savePreferences}
-                    disabled={!hasPreferenceChanges || savingPreferences}
-                    loading={savingPreferences}
-                    loadingText="Saving..."
-                  >
-                    Save preferences
-                  </Button>
-                }
-              >
-                <div className="grid gap-4 md:grid-cols-2">
-                  <SettingToggle
-                    label="Email updates"
-                    description="Receive general announcements and platform updates."
-                    checked={preferences.emailUpdates}
-                    onChange={(value) => setPreferences((prev) => ({ ...prev, emailUpdates: value }))}
-                  />
-                  <SettingToggle
-                    label="Learning reminders"
-                    description="Get nudges to continue your study streak."
-                    checked={preferences.learningReminders}
-                    onChange={(value) => setPreferences((prev) => ({ ...prev, learningReminders: value }))}
-                  />
-                  <SettingToggle
-                    label="Course announcements"
-                    description="Stay informed when content changes or expands."
-                    checked={preferences.courseAnnouncements}
-                    onChange={(value) => setPreferences((prev) => ({ ...prev, courseAnnouncements: value }))}
-                  />
-                  <SettingToggle
-                    label="Subscription reminders"
-                    description="Get alerts when your access is close to expiring."
-                    checked={preferences.subscriptionReminders}
-                    onChange={(value) => setPreferences((prev) => ({ ...prev, subscriptionReminders: value }))}
-                  />
-                  <SettingToggle
-                    label="Product tips"
-                    description="Show occasional tips for features and shortcuts."
-                    checked={preferences.productTips}
-                    onChange={(value) => setPreferences((prev) => ({ ...prev, productTips: value }))}
-                  />
+              <Panel title="Appearance">
+                <div className="set-themes" role="group" aria-label="Appearance" data-liquid="">
+                  {[["System", FiMonitor], ["Light", FiSun], ["Dark", FiMoon]].map(([value, icon]) => (
+                    <button key={value} type="button" aria-pressed={preferences.appearance === value} onClick={() => setPreference("appearance", value)} className={`is-${value.toLowerCase()}`}>
+                      <i aria-hidden="true"><s /><s /><s /></i>
+                      <span>{createElement(icon, { "aria-hidden": true })} {value}</span>
+                    </button>
+                  ))}
                 </div>
-              </SectionCard>
-
-              <SectionCard
-                accent="cyan"
-                icon={<FaPalette />}
-                title="Learning and appearance"
-                description="Tune the experience to match how you like to study."
-              >
-                <div className="grid gap-4 md:grid-cols-2">
-                  <Select
-                    label="Language"
-                    value={preferences.language}
-                    onChange={(val) => setPreferences((prev) => ({ ...prev, language: val }))}
-                    options={["English", "Hindi", "Spanish"]}
-                  />
-                  <Select
-                    label="Appearance"
-                    value={preferences.appearance}
-                    onChange={(val) => setPreferences((prev) => ({ ...prev, appearance: val }))}
-                    options={["System", "Light", "Dark"]}
-                  />
-                  <Select
-                    label="Default playback speed"
-                    value={preferences.defaultPlaybackSpeed}
-                    onChange={(val) => setPreferences((prev) => ({ ...prev, defaultPlaybackSpeed: val }))}
-                    options={["1x", "1.25x", "1.5x", "2x"]}
-                  />
-                  <Select
-                    label="Profile visibility"
-                    value={preferences.profileVisibility}
-                    onChange={(val) => setPreferences((prev) => ({ ...prev, profileVisibility: val }))}
-                    options={[
-                      { value: "public", label: "Public" },
-                      { value: "enrolled", label: "Enrolled learners only" },
-                      { value: "private", label: "Private" },
-                    ]}
-                  />
+                <div className="set-list">
+                  {toggle("compactLayout", "Compact layout", "Denser cards and tighter spacing.")}
+                  {toggle("reduceMotion", "Reduce motion", "Fewer animated transitions.")}
                 </div>
-
-                <div className="mt-4 grid gap-4 md:grid-cols-2">
-                  <SettingToggle
-                    label="Autoplay next lecture"
-                    description="Automatically open the next lesson after one ends."
-                    checked={preferences.autoplayNextLecture}
-                    onChange={(value) => setPreferences((prev) => ({ ...prev, autoplayNextLecture: value }))}
-                  />
-                  <SettingToggle
-                    label="Show progress percentage"
-                    description="Display lesson and chapter completion percentages."
-                    checked={preferences.showProgressPercent}
-                    onChange={(value) => setPreferences((prev) => ({ ...prev, showProgressPercent: value }))}
-                  />
-                  <SettingToggle
-                    label="Compact layout"
-                    description="Use denser cards and tighter spacing."
-                    checked={preferences.compactLayout}
-                    onChange={(value) => setPreferences((prev) => ({ ...prev, compactLayout: value }))}
-                  />
-                  <SettingToggle
-                    label="Reduce motion"
-                    description="Minimize animated transitions across the app."
-                    checked={preferences.reduceMotion}
-                    onChange={(value) => setPreferences((prev) => ({ ...prev, reduceMotion: value }))}
-                  />
+              </Panel>
+              <Panel title="Lessons">
+                <div className="set-list">
+                  <Choice label="Default playback speed" description="Used when a lesson starts.">
+                    <Segmented label="Default playback speed" options={["1x", "1.25x", "1.5x", "2x"].map((v) => [v, v])} value={preferences.defaultPlaybackSpeed} onChange={(v) => setPreference("defaultPlaybackSpeed", v)} />
+                  </Choice>
+                  {toggle("autoplayNextLecture", "Play the next lesson", "Open the next lesson when one ends.")}
+                  {toggle("showProgressPercent", "Show progress percentages", "On lesson and chapter progress.")}
+                  <Choice label="Language">
+                    <div className="set-select">
+                      <Select label="Language" value={preferences.language} onChange={(v) => setPreference("language", v)} options={["English", "Hindi", "Spanish"]} />
+                    </div>
+                  </Choice>
                 </div>
-              </SectionCard>
+              </Panel>
             </>
+          )}
+
+          {activeTab === "notifications" && (
+            <Panel title="Notifications" description="Choose what you would like to hear about.">
+              <div className="set-list">{NOTIFICATIONS.map(([key, label, description]) => toggle(key, label, description))}</div>
+            </Panel>
           )}
 
           {activeTab === "security" && (
             <>
-              <SectionCard
-                accent="blue"
-                icon={<FaLock />}
-                title="Password and security"
-                description="Change your password and keep your login secure."
-                actions={
-                  <Button
-                    fullWidth
-                    onClick={changePassword}
-                    disabled={changingPassword}
-                    loading={changingPassword}
-                    loadingText="Updating..."
-                  >
-                    Change password
-                  </Button>
-                }
-              >
-                <form onSubmit={changePassword} className="grid gap-4 md:grid-cols-3">
-                  <Field
-                    label="Current password"
-                    type="password"
-                    value={passwordForm.currentPassword}
-                    onChange={(e) => setPasswordForm((prev) => ({ ...prev, currentPassword: e.target.value }))}
-                    placeholder="Current password"
-                    autoComplete="current-password"
-                    error={passwordErrors.currentPassword}
-                  />
-                  <Field
-                    label="New password"
-                    type="password"
-                    value={passwordForm.newPassword}
-                    onChange={(e) => setPasswordForm((prev) => ({ ...prev, newPassword: e.target.value }))}
-                    placeholder="New password"
-                    autoComplete="new-password"
-                    error={passwordErrors.newPassword}
-                  />
-                  <Field
-                    label="Confirm new password"
-                    type="password"
-                    value={passwordForm.confirmNewPassword}
-                    onChange={(e) =>
-                      setPasswordForm((prev) => ({ ...prev, confirmNewPassword: e.target.value }))
-                    }
-                    placeholder="Confirm new password"
-                    autoComplete="new-password"
-                    error={passwordErrors.confirmNewPassword}
-                  />
+              <Panel title="Password">
+                <form onSubmit={changePassword} className="set-form is-three">
+                  {[["currentPassword", "Current password", "current-password"], ["newPassword", "New password", "new-password"], ["confirmNewPassword", "Confirm new password", "new-password"]].map(([key, label, autoComplete]) => (
+                    <Field key={key} label={label} type="password" autoComplete={autoComplete} error={passwordErrors[key]} value={passwordForm[key]} onChange={(e) => setPasswordForm((prev) => ({ ...prev, [key]: e.target.value }))} />
+                  ))}
+                  <footer>
+                    <p>Use a password you don’t use anywhere else.</p>
+                    <Button type="submit" disabled={changingPassword} loading={changingPassword} loadingText="Updating...">Change password</Button>
+                  </footer>
                 </form>
-              </SectionCard>
-
-              <SectionCard
-                accent="blue"
-                icon={<FaMobileAlt />}
-                title="Active sessions"
-                description="See where your account is logged in and revoke other devices."
-                actions={
-                  <Button
-                    fullWidth
-                    onClick={handleLogoutOtherSessions}
-                    disabled={revokingOtherSessions}
-                    loading={revokingOtherSessions}
-                    loadingText="Logging out..."
-                  >
-                    Logout other sessions
-                  </Button>
-                }
-              >
-                <div className="grid gap-3">
-                  <div className="flex items-center justify-between gap-3 rounded-2xl border border-line bg-surface-sunken px-4 py-3 text-sm text-ink-muted">
-                    <div className="flex items-center gap-2">
-                      <FaMapMarkerAlt className="text-ink-muted" aria-hidden="true" />
-                      <span>
-                        Location accuracy is based on GPS when allowed, otherwise IP-based location is shown.
-                      </span>
-                    </div>
-                    <Button
-                      variant="secondary"
-                      onClick={refreshSessions}
-                      disabled={loadingSessions}
-                      loading={loadingSessions}
-                      loadingText="Refreshing..."
-                    >
-                      Refresh
+              </Panel>
+              <Panel title="Where you’re signed in" description="Sign out any device you don’t recognise. Location uses GPS when allowed, otherwise your IP address.">
+                {loadingSessions ? <p className="perf-empty" role="status">Loading sessions...</p> : null}
+                <ul className="set-sessions">
+                  {shownSessions.map((session) => (
+                    <SessionRow key={session.sessionId} session={session} onLogout={handleLogoutSession} revokingSessionId={revokingSessionId} />
+                  ))}
+                </ul>
+                {!sessions.length && !loadingSessions ? <p className="perf-empty">No session details yet.</p> : null}
+                <div className="set-actions">
+                  {signedOut ? (
+                    <Button variant="ghost" onClick={() => setShowSignedOut((v) => !v)} aria-expanded={showSignedOut}>
+                      {showSignedOut ? "Hide signed-out sessions" : `Show ${signedOut} signed out`}
                     </Button>
-                  </div>
-
-                  {loadingSessions ? (
-                    <div className="rounded-2xl border border-line bg-surface px-4 py-4 text-sm text-ink-subtle">
-                      Loading sessions...
-                    </div>
-                  ) : sessions.length ? (
-                    sessions.map((session) => (
-                      <SessionCard
-                        key={session.sessionId}
-                        session={session}
-                        onLogout={handleLogoutSession}
-                        revokingSessionId={revokingSessionId}
-                      />
-                    ))
-                  ) : (
-                    <div className="rounded-2xl border border-line bg-surface px-4 py-4 text-sm text-ink-subtle">
-                      No session data available yet.
-                    </div>
-                  )}
+                  ) : null}
+                  <Button variant="ghost" onClick={refreshSessions} loading={loadingSessions} loadingText="Refreshing...">Refresh</Button>
+                  <Button variant="secondary" onClick={handleLogoutOtherSessions} loading={revokingOtherSessions} loadingText="Signing out...">Sign out other devices</Button>
                 </div>
-              </SectionCard>
+              </Panel>
             </>
           )}
 
           {activeTab === "privacy" && (
             <>
-              <SectionCard
-                accent="emerald"
-                icon={<FaUserShield />}
-                title="Parent approval for Doubts"
-                description="A parent or guardian must approve before the class feed in Doubts can be used."
-              >
+              <Panel title="Who sees you">
+                <div className="set-list">
+                  <Choice label="Profile visibility" description={VISIBILITY[preferences.profileVisibility]}>
+                    <Segmented label="Profile visibility" options={[["public", "Public"], ["enrolled", "Learners"], ["private", "Private"]]} value={preferences.profileVisibility} onChange={(v) => setPreference("profileVisibility", v)} />
+                  </Choice>
+                  {toggle(
+                    "leaderboardVisible",
+                    "Show me on the class leaderboard",
+                    isPrivate
+                      ? "Not available while your profile is private."
+                      : "Classmates see your first name, points, streak and activity totals. A parent’s approval is also needed.",
+                    { disabled: isPrivate, checked: !isPrivate && Boolean(preferences.leaderboardVisible) }
+                  )}
+                  {toggle("analyticsSharing", "Usage analytics", "Allow anonymous usage analytics to improve Kanthast.")}
+                </div>
+              </Panel>
+              <Panel title="Parent approval" description="Needed for the class feed in Doubts and for the class leaderboard.">
                 <ParentApproval compact />
-              </SectionCard>
-
-              <SectionCard
-                accent="emerald"
-                icon={<FaDatabase />}
-                title="Privacy and data"
-                description="Review how your data is handled, stored, and removed."
-              >
-                <div className="grid gap-4 md:grid-cols-2">
-                  <SettingToggle
-                    label="Usage analytics"
-                    description="Allow anonymous usage analytics to improve the platform."
-                    checked={preferences.analyticsSharing}
-                    onChange={(value) => setPreferences((prev) => ({ ...prev, analyticsSharing: value }))}
+              </Panel>
+              <Panel title="Delete account" description="Permanently removes your account, login, profile and access. It cannot be undone." danger>
+                <div className="set-delete">
+                  <Field
+                    label="Type your email to confirm"
+                    type="email"
+                    value={deleteConfirm}
+                    onChange={(e) => {
+                      setDeleteConfirm(e.target.value);
+                      if (deleteError) setDeleteError("");
+                    }}
+                    placeholder={user?.email || ""}
+                    autoComplete="off"
+                    error={deleteError}
                   />
-                  <div className="rounded-2xl border border-line bg-surface-sunken px-4 py-4">
-                    <p className="font-semibold text-ink">Subscription state</p>
-                    <p className="mt-1 text-sm text-ink-subtle">
-                      {subscriptionPurchased
-                        ? `Active until ${formatDate(user?.subscriptionValidTill)}`
-                        : "No active subscription"}
-                    </p>
-                  </div>
+                  <Button variant="danger" onClick={handleDeleteAccount} disabled={deletingAccount || deleteDisabled} loading={deletingAccount} loadingText="Deleting...">
+                    Delete account
+                  </Button>
                 </div>
-              </SectionCard>
-
-              <SectionCard
-                accent="emerald"
-                icon={<FaMapMarkerAlt />}
-                title="Privacy mode"
-                description="Control how much of your account is visible on your profile."
-              >
-                <div className="rounded-3xl border border-line bg-surface-sunken p-5">
-                  <div className="flex flex-wrap items-start justify-between gap-3">
-                    <div>
-                      <div className="flex items-center gap-2">
-                        <FaMapMarkerAlt className="text-ink-muted" aria-hidden="true" />
-                        <h3 className="text-lg font-bold text-ink">Current visibility</h3>
-                      </div>
-                      <p className="mt-1 text-sm text-ink-subtle">{visibilityLabel}</p>
-                    </div>
-                  </div>
-                  <p className="mt-4 text-sm text-ink-subtle">
-                    Email, phone, and profile details are masked where privacy mode is restrictive.
-                  </p>
-                </div>
-              </SectionCard>
-
-              <SectionCard
-                accent="emerald"
-                icon={<FaTrash />}
-                title="Delete account"
-                description="Permanently remove your account, login, profile, and access to the platform."
-              >
-                <div className="rounded-3xl border border-line bg-surface-sunken p-5">
-                  <div className="flex items-start gap-4">
-                    <div className="grid h-11 w-11 place-items-center rounded-2xl border border-line bg-surface text-ink-muted">
-                      <FaTrash aria-hidden="true" />
-                    </div>
-                    <div className="flex-1">
-                      <h3 className="text-lg font-bold text-ink">Delete account</h3>
-                      <p className="mt-1 text-sm text-ink-subtle">
-                        Permanently remove your account, login, profile, and access to the platform.
-                      </p>
-                      <div className="mt-4 grid gap-3 md:grid-cols-[1fr_auto] md:items-end">
-                        <Field
-                          label="Confirm with your email address"
-                          type="email"
-                          value={deleteConfirm}
-                          onChange={(e) => {
-                            setDeleteConfirm(e.target.value);
-                            if (deleteError) setDeleteError("");
-                          }}
-                          placeholder="Type your email to confirm"
-                          autoComplete="email"
-                          hint="This permanently deletes your account. It cannot be undone."
-                          error={deleteError}
-                        />
-                        <Button
-                          variant="danger"
-                          onClick={handleDeleteAccount}
-                          disabled={deletingAccount || deleteDisabled}
-                          loading={deletingAccount}
-                          loadingText="Deleting..."
-                        >
-                          <span className="inline-flex items-center gap-2">
-                            <FaSignOutAlt aria-hidden="true" />
-                            Delete account
-                          </span>
-                        </Button>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </SectionCard>
+              </Panel>
             </>
           )}
         </div>

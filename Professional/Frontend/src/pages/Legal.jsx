@@ -91,6 +91,7 @@ const DOCS = {
           "The website and server are hosted on Vercel. Data is stored in MongoDB Atlas.",
           "Emails (one-time codes, password resets and contact replies) are sent through Brevo.",
           "Assistant messages are processed by Google Gemini, with OpenAI as a fallback. Uploaded files are stored on Cloudinary.",
+          "When you buy a plan, Razorpay handles your card, bank or UPI details; we never see them. We keep the order and payment IDs, the plan and the amount, also after an account is deleted.",
         ],
       },
       {
@@ -109,7 +110,7 @@ const DOCS = {
       {
         heading: "Payments today",
         body: [
-          "Kanthast does not currently charge cards. The checkout on the Subscription page is a demonstration, and no money is taken when a plan is activated there.",
+          "Payments are not open yet, so nothing can be charged.",
         ],
       },
       {

@@ -1,12 +1,16 @@
 import { useMemo, useState } from "react";
 // eslint-disable-next-line no-unused-vars
-import { motion, AnimatePresence } from "framer-motion";
-import { FaLockOpen, FaRegCalendarAlt, FaStethoscope, FaReceipt, FaTimes } from "react-icons/fa";
+import { motion } from "framer-motion";
+import { FaLockOpen, FaRegCalendarAlt, FaStethoscope } from "react-icons/fa";
+import { Capacitor } from "@capacitor/core";
 import { Link } from "react-router-dom";
-import MEDICAL_PLANS from "../data/medicalPlans";
-import PaymentReceiptPrinter from "../components/ui/PaymentReceiptPrinter";
+import { useMedicalPlans } from "../data/medicalPlans";
+import { getProfile } from "../utils/authApi";
+import { buyPlan } from "../utils/checkout";
+import { usePlans } from "../utils/plans";
 
-const plans = MEDICAL_PLANS;
+// Google and Apple require their own billing for plans sold inside an app.
+const IN_APP = Capacitor.isNativePlatform();
 
 const formatDate = (value) => {
   if (!value) return "-";
@@ -16,7 +20,7 @@ const formatDate = (value) => {
 };
 
 export default function SubscriptionPage() {
-  const [user] = useState(() => {
+  const [user, setUser] = useState(() => {
     try {
       return JSON.parse(localStorage.getItem("kanthastUser") || "null");
     } catch {
@@ -25,7 +29,30 @@ export default function SubscriptionPage() {
   });
 
   const hasSubscription = Boolean(user?.subscriptionPurchased);
-  const [receiptPlan, setReceiptPlan] = useState(null);
+  const [busy, setBusy] = useState(false);
+  const [message, setMessage] = useState("");
+  const plans = useMedicalPlans();
+  const { data, isError } = usePlans();
+  const canBuy = Boolean(data?.open) && !IN_APP;
+
+  const buy = async (planId) => {
+    setBusy(true);
+    setMessage("");
+    try {
+      if (await buyPlan({ planId, user })) {
+        const profile = await getProfile(localStorage.getItem("kanthastToken") || "");
+        localStorage.setItem("kanthastUser", JSON.stringify(profile.user));
+        setUser(profile.user);
+        setMessage("Your plan is active. Thank you!");
+      }
+    } catch (error) {
+      setMessage(error.message);
+    } finally {
+      setBusy(false);
+    }
+  };
+
+  const buttonLabel = IN_APP ? "Not sold in the app" : !data?.open ? "Coming soon" : hasSubscription ? "Extend plan" : "Buy plan";
 
   const subscriptionSummary = useMemo(() => {
     if (!hasSubscription) return "No active subscription";
@@ -49,7 +76,9 @@ export default function SubscriptionPage() {
               <h1 className="text-3xl md:text-4xl font-black text-ink mt-2">
                 Unlock USMLE / Medicine Content
               </h1>
-              <p className="text-ink-muted mt-2">Plans for lectures as they are released. Payments are not open yet.</p>
+              <p className="text-ink-muted mt-2">
+                Plans for lectures as they are released.{data && !data.open ? " Payments are not open yet." : " Nothing renews by itself."}
+              </p>
             </div>
             <div className="inline-flex items-center gap-2 rounded-full border border-blue-200 bg-blue-50 px-4 py-2 text-blue-800 font-semibold">
               <FaStethoscope />
@@ -86,34 +115,31 @@ export default function SubscriptionPage() {
 
                 <button
                   type="button"
-                  disabled
-                  className="btn-primary mt-6 w-full cursor-not-allowed opacity-60"
+                  onClick={() => buy(plan.id)}
+                  disabled={!canBuy || busy}
+                  className="btn-primary mt-6 w-full disabled:cursor-not-allowed disabled:opacity-60"
                 >
-                  {hasSubscription ? "Already Active" : "Coming soon"}
+                  {busy ? "Please wait..." : buttonLabel}
                 </button>
-                {!hasSubscription && (
+                {data && !data.open && (
                   <p className="mt-2 text-center text-xs text-ink-subtle">
                     Online payments open soon. Nothing is charged today.
                   </p>
                 )}
-                <button
-                  type="button"
-                  onClick={() => setReceiptPlan(plan)}
-                  className="mt-3 inline-flex w-full items-center justify-center gap-1.5 rounded-control border border-line bg-surface-sunken px-3 py-2 text-xs font-semibold text-ink hover:bg-surface transition"
-                >
-                  <FaReceipt className="h-3.5 w-3.5 text-brand" />
-                  Preview Sample Receipt
-                </button>
               </motion.article>
             ))}
           </div>
+
+          <p role="status" className="mt-4 text-center font-semibold text-ink">
+            {isError ? "Prices could not be loaded. Please refresh." : message}
+          </p>
 
           <div className="mt-8 rounded-card border border-line bg-surface-sunken px-4 py-4">
             <p className="text-ink font-medium flex items-center gap-2">
               <FaLockOpen />
               Your plan will unlock every lecture and image as it is released.
             </p>
-            <p className="text-ink-muted text-sm mt-1">Questions before payments open? Ask the chatbot.</p>
+            <p className="text-ink-muted text-sm mt-1">Questions about a plan? Ask the chatbot.</p>
             <Link to="/chatbot" className="inline-block mt-3 text-blue-700 font-semibold hover:text-blue-800">
               Ask the Assistant
             </Link>
@@ -121,55 +147,6 @@ export default function SubscriptionPage() {
 
         </motion.div>
       </div>
-
-      <AnimatePresence>
-        {receiptPlan && (
-          <motion.div
-            initial={{ opacity: 0 }}
-            animate={{ opacity: 1 }}
-            exit={{ opacity: 0 }}
-            className="fixed inset-0 z-50 flex items-center justify-center bg-black/60 p-4 backdrop-blur-sm"
-            onClick={() => setReceiptPlan(null)}
-          >
-            <motion.div
-              initial={{ scale: 0.96, opacity: 0 }}
-              animate={{ scale: 1, opacity: 1 }}
-              exit={{ scale: 0.96, opacity: 0 }}
-              onClick={(e) => e.stopPropagation()}
-              className="relative w-full max-w-md rounded-sheet border border-line bg-surface p-6 shadow-e5"
-            >
-              <button
-                type="button"
-                aria-label="Close receipt preview"
-                onClick={() => setReceiptPlan(null)}
-                className="absolute right-4 top-4 rounded-full p-2 text-ink-muted hover:bg-surface-sunken hover:text-ink"
-              >
-                <FaTimes className="h-4 w-4" />
-              </button>
-              <PaymentReceiptPrinter
-                merchant="Kanthast Professional"
-                merchantSubtext="Medical Learning Platform"
-                orderNumber="#KP-4821"
-                items={[
-                  {
-                    name: receiptPlan.name || "Pro Medical Plan",
-                    description: receiptPlan.durationLabel || "Full Access",
-                    price: receiptPlan.price || "₹2,999",
-                    quantity: 1,
-                  },
-                ]}
-                subtotal={receiptPlan.price || "₹2,999"}
-                total={receiptPlan.price || "₹2,999"}
-                currency="₹"
-                paymentMethod="UPI / Razorpay (Sample)"
-                statusTitle="Sample Receipt"
-                statusSubtitle="Preview of post-payment receipt"
-                message="Thank you for learning with Kanthast!"
-              />
-            </motion.div>
-          </motion.div>
-        )}
-      </AnimatePresence>
     </div>
   );
 }

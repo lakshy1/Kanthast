@@ -607,7 +607,7 @@ export default function FlashcardPractice() {
       <div className={`bg-canvas transition-all duration-300 ${
         screen === "active"
           ? "w-full max-w-6xl mx-auto px-3 sm:px-5 md:px-6 py-2 sm:py-3.5 min-h-[calc(100dvh-var(--navbar-h,4rem))] flex flex-col justify-between"
-          : "max-w-5xl mx-auto px-4 sm:px-6 py-6 md:py-8 min-h-screen"
+          : "prac-setup max-w-5xl mx-auto px-4 sm:px-6 py-6 md:py-8 min-h-screen"
       }`}>
         <div className="w-full h-full flex flex-col flex-1">
           {/* Top Breadcrumb & Navigation (Picker & Results screens) */}
@@ -760,10 +760,11 @@ export default function FlashcardPractice() {
                     <label className="block text-xs font-bold uppercase tracking-wider text-ink-subtle mb-2">
                       Review Mode
                     </label>
-                    <div className="grid grid-cols-2 gap-2">
+                    <div className="lq-track grid grid-cols-2" data-liquid="" role="group" aria-label="Review mode">
                       <button
                         type="button"
                         onClick={() => setMode("practice")}
+                        aria-pressed={mode === "practice"}
                         className={`py-2.5 px-3 rounded-xl text-xs font-bold border transition-all ${
                           mode === "practice"
                             ? "bg-brand text-brand-fg border-brand"
@@ -775,6 +776,7 @@ export default function FlashcardPractice() {
                       <button
                         type="button"
                         onClick={() => setMode("spaced_review")}
+                        aria-pressed={mode === "spaced_review"}
                         className={`py-2.5 px-3 rounded-xl text-xs font-bold border transition-all ${
                           mode === "spaced_review"
                             ? "bg-brand text-brand-fg border-brand"
@@ -791,12 +793,13 @@ export default function FlashcardPractice() {
                     <label className="block text-xs font-bold uppercase tracking-wider text-ink-subtle mb-2">
                       Deck Size
                     </label>
-                    <div className="flex gap-2">
+                    <div className="lq-track flex" data-liquid="" role="group" aria-label="Deck size">
                       {[10, 15, 20].map((num) => (
                         <button
                           key={num}
                           type="button"
                           onClick={() => setCardLimit(num)}
+                          aria-pressed={cardLimit === num}
                           className={`flex-1 py-2.5 rounded-xl text-xs font-bold border transition-all ${
                             cardLimit === num
                               ? "bg-brand text-brand-fg border-brand"

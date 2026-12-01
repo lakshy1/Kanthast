@@ -1,0 +1,9 @@
+/* The overlay scroll thumb (App.jsx): a hairline of light-to-deep blue that keeps flowing while it shows. */
+.scroll-flow { position: fixed; left: 0; top: 0; z-index: 9999; width: 3px; overflow: hidden; border-radius: 3px 0 0 3px; pointer-events: none; opacity: 0; filter: drop-shadow(0 0 4px rgb(56 189 248 / 0.65)); transition: opacity 420ms ease; }
+.scroll-flow.is-on { opacity: 1; transition-duration: 120ms; }
+/* Two identical halves slid by one half: a seamless loop that only moves a layer, so it costs no repaint. */
+.scroll-flow::before { content: ""; position: absolute; inset: 0 0 auto; height: 200%; background: linear-gradient(180deg, #7dd3fc, #38bdf8 20%, #1d4ed8 50%, #38bdf8 80%, #7dd3fc) 0 0 / 100% 50%; animation: scroll-flow 1.4s linear infinite paused; }
+.scroll-flow.is-on::before { animation-play-state: running; }
+@keyframes scroll-flow { to { translate: 0 -50%; } }
+@media (prefers-reduced-motion: reduce) { .scroll-flow::before { animation: none; } }
+[data-reduce-motion="true"] .scroll-flow::before { animation: none; }

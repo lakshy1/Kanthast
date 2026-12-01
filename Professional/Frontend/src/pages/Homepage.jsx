@@ -12,7 +12,7 @@ import FaqStudent from "../components/landing/FaqStudent";
 import { HeroGlow, TiltFrame } from "../components/landing/CursorEffects";
 import DeviceShowcase, { MacbookFrame } from "../components/landing/DeviceShowcase";
 import SYLLABUS_SNAPSHOT from "../data/syllabusSnapshot";
-import MEDICAL_PLANS from "../data/medicalPlans";
+import { useMedicalPlans } from "../data/medicalPlans";
 import ScrollTagline from "../components/landing/ScrollTagline";
 import Reveal from "../components/landing/Reveal";
 import "../styles/pro-home.css";
@@ -372,6 +372,7 @@ function FaqSection() {
 }
 
 const Homepage = () => {
+  const medicalPlans = useMedicalPlans();
   const loggedIn = useIsLoggedIn();
   const { subjects, totals } = useSyllabusSummary();
   const startHref = loggedIn ? "/dashboard" : "/signup";
@@ -490,7 +491,7 @@ const Homepage = () => {
 
         {!LESSONS_OPEN && (
           <WaitlistSection
-            plansLine={MEDICAL_PLANS.map((plan) => `${plan.durationLabel.replace(" Plan", "")} ${plan.priceLabel}`).join(", ")}
+            plansLine={medicalPlans.map((plan) => `${plan.durationLabel.replace(" Plan", "")} ${plan.priceLabel}`).join(", ")}
             startHref={startHref}
             startLabel={startLabel}
           />
@@ -506,7 +507,7 @@ const Homepage = () => {
               </p>
             </Reveal>
             <ul className="mt-10 grid grid-cols-1 gap-6 md:grid-cols-2 lg:max-w-4xl">
-              {MEDICAL_PLANS.map((plan, planIndex) => (
+              {medicalPlans.map((plan, planIndex) => (
                 <Reveal as="li" delay={planIndex * 120} key={plan.id} className={`pro-plan flex flex-col p-8 ${plan.highlight ? "pro-plan-best" : ""}`}>
                   <p className="flex items-center gap-3 text-xl font-bold text-ink">
                     {plan.durationLabel}

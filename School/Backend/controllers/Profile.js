@@ -1,4 +1,5 @@
 import Profile from "../models/Profile.js";
+import { isPaid } from "../services/doubtQuota.js";
 import bcrypt from "bcrypt";
 import OTP from "../models/OTP.js";
 import { deleteAccountData } from "../services/accountDeletion.js";
@@ -29,11 +30,13 @@ const defaultSettings = {
   analyticsSharing: true,
   autoplayNextLecture: true,
   showProgressPercent: true,
+  leaderboardVisible: false,
 };
 
 const normalizeSettings = (settings = {}) => ({
   ...defaultSettings,
-  ...(settings || {}),
+  // A saved user's settings are a Mongoose subdocument, whose values only come out through toObject().
+  ...(settings?.toObject?.() ?? settings ?? {}),
 });
 
 const settingKeys = Object.keys(defaultSettings);
@@ -61,7 +64,7 @@ const buildUserPayload = (userDetails) => ({
   accountType: userDetails.accountType,
   contactNumber: userDetails.contactNumber,
   image: userDetails.image,
-  subscriptionPurchased: Boolean(userDetails.subscriptionPurchased),
+  subscriptionPurchased: isPaid(userDetails), // false once the plan has ended
   subscriptionPurchasedOn: userDetails.subscriptionPurchasedOn || null,
   subscriptionValidTill: userDetails.subscriptionValidTill || null,
   schoolClass: normalizeSchoolClass(userDetails.schoolClass),
@@ -181,94 +184,6 @@ export const getProfile = async (req, res) => {
       message: "Profile fetched successfully",
       profile: userDetails.additionalDetails,
       user: buildUserPayload(userDetails),
-    });
-  } catch (error) {
-    return res.status(500).json({ success: false, message: error.message });
-  }
-};
-
-export const purchaseSubscription = async (req, res) => {
-  // Payments are not live yet. This endpoint used to trust a client-supplied
-  // "dummyPaymentStatus", which let any logged-in user activate a plan for free.
-  // Re-enable only after the Razorpay order is created and verified server-side.
-  return res.status(503).json({
-    success: false,
-    message: "Payments are coming soon. Subscriptions cannot be purchased yet.",
-  });
-  // eslint-disable-next-line no-unreachable
-  try {
-    const userId = req.user.id;
-    const { planDurationYears, dummyPaymentStatus, dummyPaymentId, schoolClass } = req.body;
-    const normalizedSchoolClass = normalizeSchoolClass(schoolClass);
-
-    if (!userId) {
-      return res.status(400).json({ success: false, message: "User ID is required" });
-    }
-
-    if (Number(planDurationYears) !== 1) {
-      return res.status(400).json({
-        success: false,
-        message: "School class plans are available as one-year subscriptions only.",
-      });
-    }
-
-    if (!normalizedSchoolClass) {
-      return res.status(400).json({
-        success: false,
-        message: "Please select a valid class from I-X.",
-      });
-    }
-
-    if (dummyPaymentStatus !== "success" || !String(dummyPaymentId || "").trim()) {
-      return res.status(400).json({
-        success: false,
-        message: "Dummy payment failed. Please retry the payment flow.",
-      });
-    }
-
-    const currentUser = await User.findById(userId);
-    if (!currentUser) {
-      return res.status(404).json({ success: false, message: "User not found" });
-    }
-
-    const now = new Date();
-    const durationYears = 1;
-    const baseDate =
-      currentUser.subscriptionValidTill && new Date(currentUser.subscriptionValidTill) > now
-        ? new Date(currentUser.subscriptionValidTill)
-        : now;
-
-    const validTill = new Date(baseDate);
-    validTill.setFullYear(validTill.getFullYear() + durationYears);
-
-    const subscriptionDetails = {
-      schoolClass: normalizedSchoolClass,
-      subscriptionPlan: "school-class-1y",
-      subscriptionAmount: 5000,
-      subscriptionCurrency: "INR",
-    };
-
-    const userDetails = await User.findByIdAndUpdate(
-      userId,
-      {
-        subscriptionPurchased: true,
-        subscriptionPurchasedOn: now,
-        subscriptionValidTill: validTill,
-        subscriptionPaymentId: String(dummyPaymentId).trim(),
-        ...subscriptionDetails,
-      },
-      { new: true }
-    ).populate("additionalDetails");
-
-    if (!userDetails) {
-      return res.status(404).json({ success: false, message: "User not found" });
-    }
-
-    return res.status(200).json({
-      success: true,
-      message: "Subscription activated successfully",
-      user: buildUserPayload(userDetails),
-      profile: userDetails.additionalDetails || null,
     });
   } catch (error) {
     return res.status(500).json({ success: false, message: error.message });
@@ -475,9 +390,17 @@ export const updateSettings = async (req, res) => {
       return res.status(404).json({ success: false, message: "User not found" });
     }
 
+    const changes = sanitizeSettingsPayload(req.body);
+    // Joining the leaderboard shows the first name to classmates, so it is checked like a new name.
+    if (String(changes.leaderboardVisible) === "true" && !userDetails.settings?.leaderboardVisible) {
+      if (!isValidName(userDetails.firstName) || !(await nameAllowed(userDetails.firstName))) {
+        return res.status(400).json({ success: false, message: NAME_REFUSED_MESSAGE });
+      }
+    }
+
     const nextSettings = normalizeSettings({
       ...userDetails.settings?.toObject?.(),
-      ...sanitizeSettingsPayload(req.body),
+      ...changes,
     });
 
     userDetails.settings = nextSettings;

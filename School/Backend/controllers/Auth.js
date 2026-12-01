@@ -5,6 +5,8 @@ import { JWT_OPTIONS } from "../config/app.js";
 import OTP from "../models/OTP.js";
 import Profile from "../models/Profile.js";
 import User from "../models/User.js";
+import { planEnd } from "../services/plans.js";
+import { isPaid } from "../services/doubtQuota.js";
 import { deleteAccountData } from "../services/accountDeletion.js";
 import { isValidName, NAME_MESSAGE, NAME_REFUSED_MESSAGE } from "../services/doubtModeration.js";
 import { nameAllowed } from "../services/nameCheck.js";
@@ -42,11 +44,13 @@ const defaultSettings = {
   analyticsSharing: true,
   autoplayNextLecture: true,
   showProgressPercent: true,
+  leaderboardVisible: false,
 };
 
 const normalizeSettings = (settings = {}) => ({
   ...defaultSettings,
-  ...(settings || {}),
+  // A saved user's settings are a Mongoose subdocument, whose values only come out through toObject().
+  ...(settings?.toObject?.() ?? settings ?? {}),
 });
 
 const validSchoolClasses = new Set(["1", "2", "3", "4", "5", "6", "7", "8", "9", "10"]);
@@ -306,7 +310,7 @@ export const deactivateUserSubscription = async (req, res) => {
         email: user.email,
         firstName: user.firstName,
         lastName: user.lastName,
-        subscriptionPurchased: user.subscriptionPurchased,
+        subscriptionPurchased: isPaid(user),
         subscriptionPurchasedOn: user.subscriptionPurchasedOn,
         subscriptionValidTill: user.subscriptionValidTill,
         schoolClass: normalizeSchoolClass(user.schoolClass),
@@ -490,7 +494,11 @@ export const updateUserByAdmin = async (req, res) => {
         user.subscriptionPaymentId = "";
       } else {
         user.subscriptionPurchasedOn = subscriptionPurchasedOn || user.subscriptionPurchasedOn || new Date();
-        user.subscriptionValidTill = subscriptionValidTill || user.subscriptionValidTill || null;
+        const validTill = planEnd(subscriptionValidTill, user.subscriptionValidTill);
+        if (!validTill) {
+          return res.status(400).json({ success: false, message: "Enter a valid plan end date." });
+        }
+        user.subscriptionValidTill = validTill;
       }
     }
 

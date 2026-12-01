@@ -1,0 +1,40 @@
+/* ── Tab content slides (utils/slideTabs.js) ─────────────────────────── */
+::view-transition { pointer-events: none; }
+
+/* Only the panel travels. Everything else stays live, so the liquid pill keeps moving over it. */
+html[data-slide]::view-transition-old(root) { display: none; }
+html[data-slide]::view-transition-new(root) { animation: none; }
+
+/* The sidebar and bottom bar stay above the moving page, also live. */
+html[data-slide] .kb-side { view-transition-name: app-side; }
+html[data-slide] .kb-tabbar { view-transition-name: app-tabs; }
+::view-transition-old(app-side), ::view-transition-old(app-tabs) { display: none; }
+::view-transition-new(app-side), ::view-transition-new(app-tabs) { animation: none; }
+::view-transition-group(app-side), ::view-transition-group(app-tabs) { animation: none; }
+
+::view-transition-group(tab-panel) { overflow: clip; animation-duration: 340ms; animation-timing-function: cubic-bezier(0.25, 0.8, 0.25, 1); }
+/* longhands: the build turns a shorthand with no animation name into "none" */
+::view-transition-old(tab-panel), ::view-transition-new(tab-panel) { height: auto; mix-blend-mode: normal; animation-duration: 340ms; animation-timing-function: cubic-bezier(0.25, 0.8, 0.25, 1); animation-fill-mode: both; }
+
+/* side by side: a full push */
+html[data-slide="next"][data-slide-axis="x"]::view-transition-old(tab-panel) { animation-name: slide-out-left; }
+html[data-slide="next"][data-slide-axis="x"]::view-transition-new(tab-panel) { animation-name: slide-in-right; }
+html[data-slide="prev"][data-slide-axis="x"]::view-transition-old(tab-panel) { animation-name: slide-out-right; }
+html[data-slide="prev"][data-slide-axis="x"]::view-transition-new(tab-panel) { animation-name: slide-in-left; }
+/* stacked: a shorter travel with a cross-fade, as a full-height push is too much to follow */
+html[data-slide="next"][data-slide-axis="y"]::view-transition-old(tab-panel) { animation-name: slide-out-up; }
+html[data-slide="next"][data-slide-axis="y"]::view-transition-new(tab-panel) { animation-name: slide-in-up; }
+html[data-slide="prev"][data-slide-axis="y"]::view-transition-old(tab-panel) { animation-name: slide-out-down; }
+html[data-slide="prev"][data-slide-axis="y"]::view-transition-new(tab-panel) { animation-name: slide-in-down; }
+
+@keyframes slide-out-left { to { translate: -100% 0; } }
+@keyframes slide-in-right { from { translate: 100% 0; } }
+@keyframes slide-out-right { to { translate: 100% 0; } }
+@keyframes slide-in-left { from { translate: -100% 0; } }
+@keyframes slide-out-up { to { translate: 0 -56px; opacity: 0; } }
+@keyframes slide-in-up { from { translate: 0 56px; opacity: 0; } }
+@keyframes slide-out-down { to { translate: 0 56px; opacity: 0; } }
+@keyframes slide-in-down { from { translate: 0 -56px; opacity: 0; } }
+
+/* Wrappers added so a panel can move as one piece without changing the layout. */
+.perf-view, .lb-board { display: grid; grid-template-columns: minmax(0, 1fr); gap: inherit; }

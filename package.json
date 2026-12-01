@@ -10,8 +10,5 @@
   },
   "dependencies": {
     "concurrently": "^9.2.1"
-  },
-  "devDependencies": {
-    "nodemon": "^3.0.0"
   }
 }

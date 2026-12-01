@@ -25,6 +25,7 @@ import waitlistRoutes from "./routes/Waitlist.js";
 import mcqRoutes from "./routes/Mcq.js";
 import flashcardRoutes from "./routes/Flashcard.js";
 import vivaRoutes from "./routes/Viva.js";
+import performanceRoutes from "./routes/Performance.js";
 
 dotenv.config();
 
@@ -37,7 +38,15 @@ const PORT = process.env.PORT || 4011;
 connectDB().catch(() => {});
 
 // Middlewares
-app.use(express.json({ limit: "15mb" }));
+app.use(
+  express.json({
+    limit: "15mb",
+    // Razorpay signs the exact bytes it sends, so keep them for that one route.
+    verify: (req, _res, buf) => {
+      if (req.originalUrl.startsWith("/api/v1/payments/webhook")) req.rawBody = buf;
+    },
+  })
+);
 app.use(express.urlencoded({ extended: true, limit: "15mb" }));
 app.use(cookieParser());
 
@@ -49,6 +58,9 @@ const allowedOrigins = [
     : []),
   "http://localhost:5170",
   "http://localhost:5174",
+  // The Android and iOS apps. Sign-in is a token sent in a header, never a cookie.
+  "https://localhost",
+  "capacitor://localhost",
 ].filter(Boolean);
 
 app.use(
@@ -98,6 +110,7 @@ app.use("/api/v1/waitlist", waitlistRoutes);
 app.use("/api/v1/mcq", mcqRoutes);
 app.use("/api/v1/flashcards", flashcardRoutes);
 app.use("/api/v1/viva", vivaRoutes);
+app.use("/api/v1/performance", performanceRoutes);
 
 // Health check — DB ping included, used by Render and frontend
 app.get(["/health", "/api/v1/health"], async (req, res) => {

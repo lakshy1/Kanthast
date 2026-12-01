@@ -120,6 +120,7 @@ export default function ParentApproval({ onApproved, compact = false }) {
           <ul className="list-disc space-y-1 pl-5 text-sm">
             <li>Classmates see your first name and class only. There are no private messages.</li>
             <li>Every post is checked before it is shown.</li>
+            <li>The class leaderboard is optional. If you join it, classmates also see your study points, streak and activity totals.</li>
             <li>Your parent can withdraw approval at any time in Settings.</li>
           </ul>
         </div>

@@ -65,6 +65,7 @@ const DOCS = {
           "Account details: your name, email address and password (stored only as a one-way hash), and your class.",
           "Profile details you choose to add: gender, date of birth, a short bio and a contact number.",
           "Your settings, such as appearance, playback speed and email preferences.",
+          "Study activity: the lessons you play, your practice answers and your doubt replies. It makes your activity chart, streak and points. If a parent has approved and you choose to join the class leaderboard, students in your class see your first name, points, streak and activity totals. You can leave at any time.",
           "Messages you send to the assistant and files you upload to it, and messages sent through the contact form.",
         ],
       },
@@ -94,6 +95,7 @@ const DOCS = {
           "Emails (one-time codes, password resets and contact replies) are sent through Brevo.",
           "Assistant messages are processed by Google Gemini, with OpenAI as a fallback. Uploaded files are stored on Cloudinary.",
           "First names, doubts and replies are checked by Google Gemini before classmates see them.",
+          "When you buy a plan, Razorpay handles your card, bank or UPI details; we never see them. We keep the order and payment IDs, the plan and the amount, also after an account is deleted.",
         ],
       },
       {
@@ -112,7 +114,7 @@ const DOCS = {
       {
         heading: "Payments today",
         body: [
-          "Kanthast does not currently charge cards. The checkout on the Subscription page is a demonstration, and no money is taken when a plan is activated there.",
+          "Payments are not open yet, so nothing can be charged.",
         ],
       },
       {

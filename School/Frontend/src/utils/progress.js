@@ -12,6 +12,7 @@
 
 const POSITION_KEY = "kanthastSchoolProgress";
 const LAST_KEY = "kanthastSchoolLastWatched";
+const STUDY_KEY = "kanthastSchoolStudyLog"; // { "YYYY-MM-DD": seconds played }
 
 // Below this we treat playback as "not really started"; above the completion
 // ratio we stop offering a resume so the user isn't sent to the credits.
@@ -33,6 +34,24 @@ function writeJson(key, value) {
   } catch {
     /* quota or private mode — progress is a convenience, never block playback */
   }
+}
+
+/** The student's local calendar day, "YYYY-MM-DD". */
+export function dayKey(date = new Date()) {
+  const pad = (n) => String(n).padStart(2, "0");
+  return `${date.getFullYear()}-${pad(date.getMonth() + 1)}-${pad(date.getDate())}`;
+}
+
+export const readStudyLog = () => readJson(STUDY_KEY, {});
+
+// Only small forward steps count as playback; a bigger jump is a seek.
+// shortcut: per browser and in video time (2x speed counts double); move to the server if it must follow the account.
+function logStudy(step) {
+  if (!(step > 0 && step <= 15)) return;
+  const log = readStudyLog();
+  log[dayKey()] = (log[dayKey()] || 0) + step;
+  // The dashboard shows this week and last week only.
+  writeJson(STUDY_KEY, Object.fromEntries(Object.entries(log).sort().slice(-21)));
 }
 
 export function readProgressMap() {
@@ -63,6 +82,7 @@ export function saveProgress(videoId, seconds, duration, meta = {}) {
   if (duration <= 0) return;
 
   const map = readProgressMap();
+  logStudy(Math.floor(seconds) - (map[videoId]?.seconds ?? Math.floor(seconds)));
   map[videoId] = {
     seconds: Math.floor(seconds),
     duration: Math.floor(duration),

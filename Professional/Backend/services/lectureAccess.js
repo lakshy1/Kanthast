@@ -11,9 +11,9 @@ export const lecturesLive = () => String(process.env.LECTURES_LIVE || "").trim()
 
 export const paymentsOpen = () => String(process.env.PAYMENTS_OPEN || "").trim().toLowerCase() === "true";
 
-const hasActivePlan = (user, now) => {
+export const hasActivePlan = (user, now = Date.now()) => {
   if (!user?.subscriptionPurchased) return false;
-  if (!user.subscriptionValidTill) return true;
+  if (!user.subscriptionValidTill) return false; // every plan has an end date
   return new Date(user.subscriptionValidTill).getTime() > now;
 };
 

@@ -7,6 +7,7 @@ import { Eyebrow, Accent } from "../components/ui/Brandmarks";
 import { FaArrowRight, FaGraduationCap } from "react-icons/fa6";
 import TiltCard3D from "../components/home/TiltCard3D";
 import SCHOOL_CATALOG from "../data/schoolCatalog";
+import { usePlans } from "../utils/plans";
 
 const fadeUp = {
   hidden: { opacity: 0, y: 24 },
@@ -29,6 +30,7 @@ const stagger = {
 
 export default function Courses() {
   const navigate = useNavigate();
+  const price = usePlans().data?.plans?.[0]?.price || "…";
   const features = [
     "Classes VIII to X now, I to VII planned",
     "Subject filters with chapter-wise topics",
@@ -76,7 +78,7 @@ export default function Courses() {
             >
               <p className="inline-flex rounded-full bg-[#fff4db] px-3 py-1 text-sm font-bold text-[#8a5a00]">Annual access</p>
               <div className="mt-4 flex items-end gap-3">
-                <span className="kx-title text-5xl">Rs 5,000</span>
+                <span className="kx-title text-5xl">{price}</span>
                 <span className="pb-2 text-ink-muted">per class</span>
               </div>
               <p className="mt-4 text-ink-muted">

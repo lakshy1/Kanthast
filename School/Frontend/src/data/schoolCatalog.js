@@ -30,7 +30,6 @@ const SCHOOL_CATALOG = {
   ],
   totals: { classes: 3, chapters: 176, lessons: 923 },
   lessonLength: "2 to 3.5 minutes",
-  price: "Rs 5,000",
 };
 
 // A real lesson script: Class X Science, Chapter 11 (Electricity), topic 1,

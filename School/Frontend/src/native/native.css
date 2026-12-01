@@ -1,0 +1,7 @@
+/* Loaded only inside the apps: the fonts travel with the app. */
+@font-face { font-family: "Inter"; font-style: normal; font-weight: 100 900; font-display: swap; src: url("@fontsource-variable/inter/files/inter-latin-wght-normal.woff2") format("woff2"); }
+@font-face { font-family: "Plus Jakarta Sans"; font-style: normal; font-weight: 200 800; font-display: swap; src: url("@fontsource-variable/plus-jakarta-sans/files/plus-jakarta-sans-latin-wght-normal.woff2") format("woff2"); }
+
+/* App-like touch: no text selection on controls, no callouts on long press. */
+.is-app { -webkit-touch-callout: none; }
+.is-app :is(a, button, label, nav, header) { -webkit-user-select: none; user-select: none; }

@@ -263,31 +263,6 @@ export async function updateSettings(token, payload) {
   return data;
 }
 
-export async function purchaseSubscriptionPlan(token, payload) {
-  const response = await apiFetch("/profile/subscription", {
-    method: "PUT",
-    headers: {
-      "Content-Type": "application/json",
-      ...getAuthHeaders(token),
-    },
-    credentials: "include",
-    body: JSON.stringify(payload),
-  });
-
-  if (response.status === 401) {
-    handleUnauthorized("/profile/subscription");
-    throw new Error("Session expired. Please log in again.");
-  }
-
-  const data = await response.json().catch(() => ({}));
-
-  if (!response.ok || !data.success) {
-    throw new Error(data.message || "Failed to activate subscription");
-  }
-
-  return data;
-}
-
 export async function deleteAccount(token) {
   const response = await apiFetch("/profile/account", {
     method: "DELETE",

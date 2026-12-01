@@ -7,13 +7,6 @@ import IllustratedAvatar from "./IllustratedAvatar";
 
 const AUTOPLAY_MS = 3500;
 
-function wrappedOffset(index, active, total) {
-  let diff = index - active;
-  if (diff > total / 2) diff -= total;
-  if (diff < -total / 2) diff += total;
-  return diff;
-}
-
 export default function PilotSection({ people }) {
   const [active, setActive] = useState(0);
   const [paused, setPaused] = useState(false);
@@ -72,16 +65,12 @@ export default function PilotSection({ people }) {
             const delta = endX - touchStartXRef.current;
             touchStartXRef.current = null;
             if (Math.abs(delta) < 40) return;
-            setActive((prev) =>
-              delta < 0
-                ? (prev + 1) % people.length
-                : (prev - 1 + people.length) % people.length
-            );
+            setActive((prev) => Math.min(Math.max(prev + (delta < 0 ? 1 : -1), 0), people.length - 1));
           }}
         >
           <div className="relative mx-auto h-[270px] sm:h-[250px] max-w-4xl" style={{ perspective: "1200px" }}>
             {people.map((person, idx) => {
-              const offset = wrappedOffset(idx, active, people.length);
+              const offset = idx - active;
               const abs = Math.abs(offset);
               const isVisible = abs <= 1;
               const isCenter = offset === 0;
@@ -137,9 +126,10 @@ export default function PilotSection({ people }) {
           <div className="mt-4 flex items-center justify-center gap-4">
             <button
               type="button"
-              onClick={() => setActive((prev) => (prev - 1 + people.length) % people.length)}
+              onClick={() => setActive((prev) => Math.max(prev - 1, 0))}
+              disabled={active === 0}
               aria-label="Previous testimonial"
-              className="inline-flex h-9 w-9 items-center justify-center rounded-full border border-line bg-white/90 text-ink-muted shadow-sm transition hover:border-[var(--school)] hover:text-ink"
+              className="inline-flex h-9 w-9 items-center justify-center rounded-full border border-line bg-white/90 text-ink-muted shadow-sm transition enabled:hover:border-[var(--school)] enabled:hover:text-ink disabled:cursor-default disabled:opacity-30"
             >
               <CaretLeft weight="bold" className="text-sm" aria-hidden="true" />
             </button>
@@ -176,9 +166,10 @@ export default function PilotSection({ people }) {
 
             <button
               type="button"
-              onClick={() => setActive((prev) => (prev + 1) % people.length)}
+              onClick={() => setActive((prev) => Math.min(prev + 1, people.length - 1))}
+              disabled={active === people.length - 1}
               aria-label="Next testimonial"
-              className="inline-flex h-9 w-9 items-center justify-center rounded-full border border-line bg-white/90 text-ink-muted shadow-sm transition hover:border-[var(--school)] hover:text-ink"
+              className="inline-flex h-9 w-9 items-center justify-center rounded-full border border-line bg-white/90 text-ink-muted shadow-sm transition enabled:hover:border-[var(--school)] enabled:hover:text-ink disabled:cursor-default disabled:opacity-30"
             >
               <CaretRight weight="bold" className="text-sm" aria-hidden="true" />
             </button>

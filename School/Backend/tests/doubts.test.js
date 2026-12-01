@@ -26,7 +26,7 @@ test("free users get 1 post a day, paid users get 5", () => {
   const now = Date.parse("2026-11-18T10:00:00Z");
   assert.equal(postLimitFor({ subscriptionPurchased: false }, now), 1);
   assert.equal(postLimitFor({ subscriptionPurchased: true, subscriptionValidTill: "2027-01-01" }, now), 5);
-  assert.equal(postLimitFor({ subscriptionPurchased: true, subscriptionValidTill: null }, now), 5);
+  assert.equal(postLimitFor({ subscriptionPurchased: true, subscriptionValidTill: null }, now), 1, "a plan with no end date is not a plan");
 });
 
 test("an expired plan counts as free", () => {
@@ -132,7 +132,7 @@ test("AI messages: 20 a day free, 100 paid, an expired plan counts as free", asy
   await withEnv({ DOUBT_AI_FREE: undefined, DOUBT_AI_PAID: undefined }, () => {
     assert.equal(aiLimitFor({ subscriptionPurchased: false }, now), 20);
     assert.equal(aiLimitFor({ subscriptionPurchased: true, subscriptionValidTill: "2027-01-01" }, now), 100);
-    assert.equal(aiLimitFor({ subscriptionPurchased: true, subscriptionValidTill: null }, now), 100);
+    assert.equal(aiLimitFor({ subscriptionPurchased: true, subscriptionValidTill: null }, now), 20);
     assert.equal(aiLimitFor({ subscriptionPurchased: true, subscriptionValidTill: "2026-11-01" }, now), 20);
   });
 });
@@ -148,7 +148,7 @@ test("safety checks: 100 a day by default, DOUBT_CHECKS_PER_DAY changes it, junk
 
 test("AI messages: limits come from the environment, junk values fall back to the defaults", async () => {
   const free = { subscriptionPurchased: false };
-  const paid = { subscriptionPurchased: true, subscriptionValidTill: null };
+  const paid = { subscriptionPurchased: true, subscriptionValidTill: "2099-01-01" };
   await withEnv({ DOUBT_AI_FREE: "3", DOUBT_AI_PAID: "6" }, () => {
     assert.equal(aiLimitFor(free), 3);
     assert.equal(aiLimitFor(paid), 6);

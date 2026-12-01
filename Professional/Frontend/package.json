@@ -13,7 +13,8 @@
     "open:android": "npx cap open android",
     "open:ios": "npx cap open ios",
     "sync": "npx cap sync android",
-    "cap:copy": "npx cap copy android"
+    "cap:copy": "npx cap copy android",
+    "icons": "npx --yes @capacitor/assets@3.0.5 generate"
   },
   "dependencies": {
     "@capacitor/android": "^8.3.1",
@@ -44,16 +45,15 @@
     "toastify": "^2.0.1"
   },
   "devDependencies": {
-    "@capacitor/assets": "^3.0.5",
     "@eslint/js": "^9.39.1",
     "@types/react": "^19.2.5",
     "@types/react-dom": "^19.2.3",
-    "@vitejs/plugin-react": "^4.2.0",
+    "@vitejs/plugin-react": "^6.3.0",
     "eslint": "^9.39.1",
     "eslint-plugin-react-hooks": "^7.0.1",
     "eslint-plugin-react-refresh": "^0.4.24",
     "globals": "^16.5.0",
     "typescript": "^6.0.3",
-    "vite": "^4.5.0"
+    "vite": "^8.4.0"
   }
 }

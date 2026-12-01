@@ -3,7 +3,7 @@ import { Helmet } from "react-helmet-async";
 import { motion as Motion, useReducedMotion } from "framer-motion";
 import { FaArrowRight, FaCheck, FaLock, FaPlay } from "react-icons/fa6";
 import { Link } from "react-router-dom";
-import MEDICAL_PLANS from "../data/medicalPlans";
+import { useMedicalPlans } from "../data/medicalPlans";
 import SYLLABUS_SNAPSHOT from "../data/syllabusSnapshot";
 
 // What a plan adds, from the plan copy in data/medicalPlans.js.
@@ -82,6 +82,7 @@ function FreePreview() {
 
 export default function Pricing() {
   const loggedIn = useIsLoggedIn();
+  const medicalPlans = useMedicalPlans();
   const planHref = loggedIn ? "/subscription" : "/signup";
 
   return (
@@ -106,7 +107,7 @@ export default function Pricing() {
               <p className="kx-eyebrow">With a plan</p>
               <h2 className="mt-3 text-3xl md:text-4xl">Unlock the full library</h2>
             <ul className="mt-7 grid gap-6 md:grid-cols-2">
-              {MEDICAL_PLANS.map((plan) => (
+              {medicalPlans.map((plan) => (
                 <li
                   key={plan.id}
                   className={`relative flex flex-col overflow-hidden rounded-card border bg-surface-raised p-8 ${

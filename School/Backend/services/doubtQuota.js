@@ -13,7 +13,7 @@ const positiveInt = (value, fallback) => {
 
 export const isPaid = (user, now = Date.now()) => {
   if (!user?.subscriptionPurchased) return false;
-  if (!user.subscriptionValidTill) return true;
+  if (!user.subscriptionValidTill) return false; // every plan has an end date
   return new Date(user.subscriptionValidTill).getTime() > now;
 };
 

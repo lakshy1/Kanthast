@@ -1,4 +1,5 @@
 import Profile from "../models/Profile.js";
+import { hasActivePlan } from "../services/lectureAccess.js";
 import bcrypt from "bcrypt";
 import OTP from "../models/OTP.js";
 import { deleteAccountData } from "../services/accountDeletion.js";
@@ -52,7 +53,7 @@ const buildUserPayload = (userDetails) => ({
   accountType: userDetails.accountType,
   contactNumber: userDetails.contactNumber,
   image: userDetails.image,
-  subscriptionPurchased: Boolean(userDetails.subscriptionPurchased),
+  subscriptionPurchased: hasActivePlan(userDetails), // false once the plan has ended
   subscriptionPurchasedOn: userDetails.subscriptionPurchasedOn || null,
   subscriptionValidTill: userDetails.subscriptionValidTill || null,
   subscriptionPlan: userDetails.subscriptionPlan || "",
@@ -162,87 +163,6 @@ export const getProfile = async (req, res) => {
       message: "Profile fetched successfully",
       profile: userDetails.additionalDetails,
       user: buildUserPayload(userDetails),
-    });
-  } catch (error) {
-    return res.status(500).json({ success: false, message: error.message });
-  }
-};
-
-export const purchaseSubscription = async (req, res) => {
-  // Payments are not live yet. This endpoint used to trust a client-supplied
-  // "dummyPaymentStatus", which let any logged-in user activate a plan for free.
-  // Re-enable only after the Razorpay order is created and verified server-side.
-  return res.status(503).json({
-    success: false,
-    message: "Payments are coming soon. Subscriptions cannot be purchased yet.",
-  });
-  // eslint-disable-next-line no-unreachable
-  try {
-    const userId = req.user.id;
-    const { planDurationYears, dummyPaymentStatus, dummyPaymentId } = req.body;
-
-    if (!userId) {
-      return res.status(400).json({ success: false, message: "User ID is required" });
-    }
-
-
-    if (![1, 2].includes(Number(planDurationYears))) {
-      return res.status(400).json({
-        success: false,
-        message: "Invalid plan duration. Allowed values: 1 or 2 years.",
-      });
-    }
-
-    if (dummyPaymentStatus !== "success" || !String(dummyPaymentId || "").trim()) {
-      return res.status(400).json({
-        success: false,
-        message: "Dummy payment failed. Please retry the payment flow.",
-      });
-    }
-
-    const currentUser = await User.findById(userId);
-    if (!currentUser) {
-      return res.status(404).json({ success: false, message: "User not found" });
-    }
-
-    const now = new Date();
-    const durationYears = Number(planDurationYears);
-    const baseDate =
-      currentUser.subscriptionValidTill && new Date(currentUser.subscriptionValidTill) > now
-        ? new Date(currentUser.subscriptionValidTill)
-        : now;
-
-    const validTill = new Date(baseDate);
-    validTill.setFullYear(validTill.getFullYear() + durationYears);
-
-
-    const subscriptionDetails = {
-      subscriptionPlan: durationYears === 2 ? "medical-2y" : "medical-1y",
-      subscriptionAmount: durationYears === 2 ? 200 : 110,
-      subscriptionCurrency: "USD",
-    };
-
-    const userDetails = await User.findByIdAndUpdate(
-      userId,
-      {
-        subscriptionPurchased: true,
-        subscriptionPurchasedOn: now,
-        subscriptionValidTill: validTill,
-        subscriptionPaymentId: String(dummyPaymentId).trim(),
-        ...subscriptionDetails,
-      },
-      { new: true }
-    ).populate("additionalDetails");
-
-    if (!userDetails) {
-      return res.status(404).json({ success: false, message: "User not found" });
-    }
-
-    return res.status(200).json({
-      success: true,
-      message: "Subscription activated successfully",
-      user: buildUserPayload(userDetails),
-      profile: userDetails.additionalDetails || null,
     });
   } catch (error) {
     return res.status(500).json({ success: false, message: error.message });

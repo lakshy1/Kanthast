@@ -58,12 +58,17 @@ export default defineConfig({
   },
   build: {
     outDir: isCapacitor ? 'dist' : 'dist/professional',
-    rollupOptions: {
+    // The browsers supported before Vite 8, which would otherwise drop older phones.
+    target: ['es2020', 'edge88', 'firefox78', 'chrome87', 'safari14'],
+    rolldownOptions: {
       output: {
-        manualChunks: {
-          vendor: ['react', 'react-dom'],
-          router: ['react-router-dom'],
-          motion: ['framer-motion'],
+        // Libraries that change rarely get their own files, so browsers keep them between releases.
+        codeSplitting: {
+          groups: [
+            { name: 'vendor', test: /node_modules[\\/](react|react-dom|scheduler)[\\/]/, priority: 3 },
+            { name: 'router', test: /node_modules[\\/](react-router|react-router-dom)[\\/]/, priority: 2 },
+            { name: 'motion', test: /node_modules[\\/](framer-motion|motion-dom|motion-utils)[\\/]/, priority: 1 },
+          ],
         },
       },
     },

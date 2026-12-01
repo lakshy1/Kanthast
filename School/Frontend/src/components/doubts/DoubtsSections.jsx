@@ -14,7 +14,7 @@ const SECTIONS = [
 export default function DoubtsSections({ current, exact = true, inline = false }) {
   return (
     <nav aria-label="Doubts sections" className={inline ? "dbs-tabs is-inline" : "dbs-tabs"}>
-      <ul>
+      <ul data-liquid="" data-panel=".dbs-body">
         {SECTIONS.map(({ key, to, label, icon }) => (
           <li key={key} className="flex min-w-0">
             <Link

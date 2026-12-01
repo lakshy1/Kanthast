@@ -1,0 +1,97 @@
+/* Phones and tablets, in the browser and in the apps. Under 700px: top bar and bottom tabs.
+   700px and up: the sidebar, which rests as an icon rail on tablets. */
+:root {
+  --sat: var(--safe-area-inset-top, env(safe-area-inset-top, 0px));
+  --sab: var(--safe-area-inset-bottom, env(safe-area-inset-bottom, 0px));
+  --spring: cubic-bezier(0.34, 1.4, 0.5, 1);
+}
+.kb-topbar, .kb-tabbar { display: none; }
+
+@media (max-width: 699px) {
+  .kb-app main { --navbar-h: calc(56px + var(--sat)); padding-bottom: calc(68px + var(--sab)); }
+  html.keyboard-open .kb-app main { padding-bottom: 0; }
+
+  .kb-topbar { position: fixed; inset: 0 0 auto; z-index: 40; display: flex; align-items: center; gap: 4px; height: calc(56px + var(--sat)); padding: var(--sat) 10px 0 16px; background: rgb(var(--surface)); box-shadow: 0 1px 0 rgb(var(--line)); }
+  .kb-topbar-brand { min-height: 44px; display: flex; align-items: center; gap: 8px; min-width: 0; margin-right: auto; white-space: nowrap; color: rgb(var(--ink)); }
+  .kb-topbar-brand svg { flex: none; width: 26px; height: 26px; }
+  .kb-topbar-brand strong { font-size: 18px; font-weight: 750; letter-spacing: -0.025em; }
+  .kb-topbar-brand span { margin: 6px 0 0 -3px; font-size: 11px; font-weight: 600; color: rgb(var(--brand)); }
+  .kb-topbar > button, .kb-topbar > a:not(.kb-topbar-brand) { display: grid; place-items: center; width: 44px; height: 44px; border-radius: 50%; color: rgb(var(--ink)); }
+  .kb-topbar svg { width: 21px; height: 21px; }
+  .kb-topbar [aria-haspopup="menu"] { border: 0; background: transparent; padding: 4px; gap: 0; }
+  .kb-topbar [aria-haspopup="menu"] > svg { display: none; }
+
+  .kb-tabbar { position: fixed; inset: auto 0 0; z-index: 40; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); height: calc(64px + var(--sab)); padding-bottom: var(--sab); background: rgb(var(--surface)); box-shadow: 0 -1px 0 rgb(var(--line)), 0 -12px 28px -22px rgb(30 45 130 / 0.5); transition: translate 220ms; }
+  html.keyboard-open .kb-tabbar { translate: 0 100%; }
+  .kb-tabbar a { position: relative; z-index: 1; display: grid; place-content: center; justify-items: center; gap: 3px; min-width: 0; font-size: 11px; font-weight: 600; color: rgb(var(--ink-subtle)); transition: color 180ms; }
+  .kb-tabbar a > span { display: grid; place-items: center; width: 56px; height: 30px; }
+  .kb-tabbar a svg { width: 22px; height: 22px; transition: translate 320ms var(--spring), scale 320ms var(--spring); }
+  .kb-tabbar a[aria-current] { color: rgb(var(--brand)); }
+  .kb-tabbar a[aria-current] svg { translate: 0 -1px; scale: 1.08; }
+  .kb-tabbar a:active svg { scale: 0.85; }
+
+  /* phone layouts: subjects swipe sideways, so the page is shorter */
+  .kb-app .dash-subjects.is-slider { grid-auto-columns: 84%; margin-inline: -16px; padding-inline: 16px; scroll-padding-inline: 16px; }
+  .kb-app .pg-head p { font-size: 13px; }
+}
+
+@media (min-width: 700px) {
+  .kb-side { padding-top: calc(16px + var(--sat)); }
+  .kb-side-user { height: calc(56px + var(--sab)); padding-bottom: var(--sab); }
+  .kb-app main { --navbar-h: var(--sat); }
+  .kb-app .dash { min-height: calc(100dvh - var(--navbar-h, 0px)); }
+}
+
+/* tablets have room for the subject pills, so they replace the phone's subject picker */
+@media (min-width: 700px) {
+}
+
+/* ── Touch: bigger targets, press feedback, and no costly blur ───────── */
+@media (pointer: coarse) {
+  .kb-app :is(.kb-btn, .seg button, .pg-select, .pg-drop-trigger, .pg-search) { min-height: 44px; }
+  .kb-app .kb-side-link { height: 46px; }
+  .kb-app :is(.kb-btn, .seg button, .dash-subject, .dash-resume, .dash-quote, .dash-reco li a, .doubt-row, .set-nav button, .set-themes button, .lb-list ol button, .lb-podium button, .prac-recent li button) { transition: scale 90ms ease-out, translate 180ms, background-color 150ms; }
+  .kb-app :is(.kb-btn, .seg button, .dash-subject, .dash-resume, .dash-quote, .dash-reco li a, .doubt-row, .set-nav button, .set-themes button, .lb-list ol button, .lb-podium button, .prac-recent li button):active { scale: 0.97; }
+  /* Blurring what lies behind a card is redrawn every frame: expensive on phones. Solid cards instead. */
+  .kb-app *, .kb-app *::before, .kb-app *::after, .kb-sheet-wrap { backdrop-filter: none !important; -webkit-backdrop-filter: none !important; }
+  .kb-app, .kb-app .dash { --kb-card: linear-gradient(150deg, #fdfdff, #f3f5ff); }
+  .dark .kb-app, .dark .kb-app .dash { --kb-card: linear-gradient(150deg, #18224a, #121a38); }
+}
+
+/* ── Screens arrive ──────────────────────────────────────────────────── */
+.kb-app main .dash { animation: kb-page-in 240ms cubic-bezier(0.22, 1, 0.36, 1) backwards; }
+@keyframes kb-page-in { from { opacity: 0; translate: 0 8px; } }
+
+/* Dialogs are bottom sheets on phones. */
+@media (max-width: 639px) {
+  .kb-sheet-wrap { align-items: flex-end; padding: calc(var(--sat) + 24px) 0 0; }
+  .kb-sheet { position: relative; max-width: none; max-height: 100%; border-radius: 28px 28px 0 0; padding-bottom: var(--sab); overscroll-behavior: contain; }
+  .kb-sheet::before { content: ""; position: sticky; top: 8px; display: block; width: 40px; height: 4px; margin: 0 auto -4px; border-radius: 4px; background: rgb(var(--line-strong)); }
+}
+
+/* ── Pull to refresh ─────────────────────────────────────────────────── */
+.kb-pull { position: fixed; top: calc(var(--navbar-h, 56px) + var(--sat)); left: 50%; z-index: 39; width: 36px; height: 36px; border: 3px solid rgb(var(--brand-soft)); border-top-color: rgb(var(--brand)); border-radius: 50%; background: rgb(var(--surface)); box-shadow: 0 8px 18px -8px rgb(30 45 130 / 0.6); pointer-events: none; }
+@media (max-width: 699px) { .kb-pull { top: calc(56px + var(--sat)); } }
+@media (min-width: 700px) { .kb-pull { top: var(--sat); } }
+.kb-pull.is-busy { animation: kb-spin 700ms linear infinite; }
+@keyframes kb-spin { to { rotate: 360deg; } }
+
+/* ── Streak milestone ────────────────────────────────────────────────── */
+.streak { position: relative; display: grid; justify-items: center; gap: 14px; text-align: center; color: rgb(var(--ink)); }
+.streak > div:nth-child(2) { display: grid; justify-items: center; }
+.streak > div:nth-child(2) svg { width: 76px; height: 76px; color: #ff8a1f; filter: drop-shadow(0 12px 22px rgb(255 138 31 / 0.5)); }
+.streak > div:nth-child(2) b { margin-top: -6px; font-size: 64px; font-weight: 800; letter-spacing: -0.05em; line-height: 1.1; }
+.streak p { font-size: 14px; color: rgb(var(--ink-muted)); }
+.streak ol { display: grid; grid-template-columns: repeat(7, 1fr); gap: 6px; width: 100%; }
+.streak li { display: grid; justify-items: center; gap: 4px; font-size: 11px; font-weight: 700; color: rgb(var(--ink-subtle)); }
+.streak li i { display: grid; place-items: center; width: 30px; height: 30px; border-radius: 50%; background: rgb(var(--surface-sunken)); color: #fff; }
+.streak li.is-done i { background: linear-gradient(150deg, #ffb04a, #ff7a1a); }
+.streak-confetti { position: absolute; inset: -20px 0 auto; height: 0; pointer-events: none; }
+.streak-confetti i { position: absolute; left: calc(var(--i) * 5.6%); top: 0; width: 7px; height: 12px; border-radius: 2px; background: hsl(calc(var(--i) * 47) 85% 58%); opacity: 0; animation: streak-fall 1100ms calc(var(--i) * 23ms) cubic-bezier(0.2, 0.6, 0.4, 1) forwards; }
+@keyframes streak-fall { 0% { opacity: 1; translate: 0 -10px; rotate: 0deg; } 100% { opacity: 0; translate: 0 190px; rotate: 320deg; } }
+
+@media (prefers-reduced-motion: reduce) {
+  .kb-app main .dash, .streak-confetti i { animation: none; }
+}
+[data-reduce-motion="true"] .kb-app main .dash, [data-reduce-motion="true"] .streak-confetti i { animation: none; }
+[data-reduce-motion="true"] .kb-tabbar a svg { transition: none; }

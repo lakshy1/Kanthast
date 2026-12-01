@@ -5,6 +5,8 @@ import { JWT_OPTIONS } from "../config/app.js";
 import OTP from "../models/OTP.js";
 import Profile from "../models/Profile.js";
 import User from "../models/User.js";
+import { planEnd } from "../services/plans.js";
+import { hasActivePlan } from "../services/lectureAccess.js";
 import { deleteAccountData } from "../services/accountDeletion.js";
 import {
   buildSessionPayload,
@@ -287,7 +289,7 @@ export const deactivateUserSubscription = async (req, res) => {
         email: user.email,
         firstName: user.firstName,
         lastName: user.lastName,
-        subscriptionPurchased: user.subscriptionPurchased,
+        subscriptionPurchased: hasActivePlan(user),
         subscriptionPurchasedOn: user.subscriptionPurchasedOn,
         subscriptionValidTill: user.subscriptionValidTill,
         subscriptionPlan: user.subscriptionPlan || "",
@@ -460,7 +462,11 @@ export const updateUserByAdmin = async (req, res) => {
         user.subscriptionPaymentId = "";
       } else {
         user.subscriptionPurchasedOn = subscriptionPurchasedOn || user.subscriptionPurchasedOn || new Date();
-        user.subscriptionValidTill = subscriptionValidTill || user.subscriptionValidTill || null;
+        const validTill = planEnd(subscriptionValidTill, user.subscriptionValidTill);
+        if (!validTill) {
+          return res.status(400).json({ success: false, message: "Enter a valid plan end date." });
+        }
+        user.subscriptionValidTill = validTill;
       }
     }
 

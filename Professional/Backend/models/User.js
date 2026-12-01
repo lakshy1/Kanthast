@@ -215,9 +215,11 @@ const userSchema = new mongoose.Schema({
     },
     subscriptionCurrency: {
         type: String,
-        enum: ["", "USD"],
+        enum: ["", "USD", "INR"],
         default: "",
     },
+    // Razorpay orders already applied to this plan, so none counts twice.
+    appliedOrders: { type: [String], default: undefined },
     subscriptionPaymentId: {
         type: String,
         default: "",

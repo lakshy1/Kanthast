@@ -149,10 +149,11 @@ function NotesContent({ lecture, moduleName, sectionName, onWatchVideo, onClose 
         </div>
 
         {/* Tab Bar */}
-        <div className="flex items-center gap-2 border-b border-line bg-surface-sunken/60 px-5 py-2.5 sm:px-6">
+        <div data-liquid="" data-panel=".notes-body" role="group" aria-label="Notes views" className="flex items-center gap-2 border-b border-line bg-surface-sunken/60 px-5 py-2.5 sm:px-6 [--lq-radius:10px]">
           <button
             type="button"
             onClick={() => setTab("notes")}
+            aria-pressed={tab === "notes"}
             className={`min-h-touch rounded-control px-4 text-xs sm:text-sm font-bold transition-all ${
               tab === "notes"
                 ? "bg-brand text-brand-fg shadow-e1"
@@ -164,6 +165,7 @@ function NotesContent({ lecture, moduleName, sectionName, onWatchVideo, onClose 
           <button
             type="button"
             onClick={() => setTab("mcq")}
+            aria-pressed={tab === "mcq"}
             className={`min-h-touch inline-flex items-center gap-2 rounded-control px-4 text-xs sm:text-sm font-bold transition-all ${
               tab === "mcq"
                 ? "bg-brand text-brand-fg shadow-e1"
@@ -180,7 +182,7 @@ function NotesContent({ lecture, moduleName, sectionName, onWatchVideo, onClose 
         </div>
 
         {/* Scrollable Body */}
-        <div className="flex-1 overflow-y-auto overscroll-contain px-5 py-5 sm:px-6">
+        <div className="notes-body flex-1 overflow-y-auto overscroll-contain px-5 py-5 sm:px-6">
           {tab === "notes" ? (
             <div className="space-y-4">
               <div className="flex items-center justify-between gap-2">

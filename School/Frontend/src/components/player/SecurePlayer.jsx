@@ -132,7 +132,7 @@ export default function SecurePlayer({
         setError(
           code === 401 ? "Log in to watch this lesson."
             : code === 409 ? ANOTHER_DEVICE
-              : code === 403 ? "This lesson needs an active plan for your class."
+              : code === 403 ? "This lesson needs a Pro plan for your class."
                 : "This lesson could not be loaded. Check your connection and try again."
         );
       });

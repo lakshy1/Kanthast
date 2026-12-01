@@ -1,5 +1,6 @@
-import { Children, useEffect, useRef, useState } from "react";
+import { Children, useCallback, useEffect, useRef, useState } from "react";
 import { CaretLeft, CaretRight } from "@phosphor-icons/react";
+import useSlider from "../../utils/useSlider";
 
 /**
  * A grid on tablets and desktops; on phones the same cards become a swipeable
@@ -11,6 +12,8 @@ export default function SnapRow({ children, label, columns = "md:grid-cols-3", i
   const itemRefs = useRef([]);
   const [active, setActive] = useState(0);
   const items = Children.toArray(children);
+  const { attach, atStart, atEnd } = useSlider();
+  const setTrack = useCallback((el) => { trackRef.current = el; attach(el); }, [attach]);
 
   useEffect(() => {
     const track = trackRef.current;
@@ -41,7 +44,7 @@ export default function SnapRow({ children, label, columns = "md:grid-cols-3", i
   return (
     <div className="min-w-0">
       <ul
-        ref={trackRef}
+        ref={setTrack}
         aria-label={label}
         className={`sh-snap flex snap-x snap-mandatory gap-3 overflow-x-auto pb-2 md:grid md:gap-6 md:overflow-visible md:pb-0 ${columns}`}
       >
@@ -60,7 +63,7 @@ export default function SnapRow({ children, label, columns = "md:grid-cols-3", i
         <button
           type="button"
           onClick={() => goTo(Math.max(active - 1, 0))}
-          disabled={active === 0}
+          disabled={atStart}
           aria-label={`Previous ${label.toLowerCase()}`}
           className="inline-flex h-7 w-7 items-center justify-center rounded-full border border-white/60 dark:border-white/10 bg-white/70 dark:bg-slate-900/70 text-ink-muted backdrop-blur-md transition-colors hover:bg-white hover:text-ink dark:hover:bg-slate-800 disabled:opacity-30"
         >
@@ -87,7 +90,7 @@ export default function SnapRow({ children, label, columns = "md:grid-cols-3", i
         <button
           type="button"
           onClick={() => goTo(Math.min(active + 1, items.length - 1))}
-          disabled={active === items.length - 1}
+          disabled={atEnd}
           aria-label={`Next ${label.toLowerCase()}`}
           className="inline-flex h-7 w-7 items-center justify-center rounded-full border border-white/60 dark:border-white/10 bg-white/70 dark:bg-slate-900/70 text-ink-muted backdrop-blur-md transition-colors hover:bg-white hover:text-ink dark:hover:bg-slate-800 disabled:opacity-30"
         >

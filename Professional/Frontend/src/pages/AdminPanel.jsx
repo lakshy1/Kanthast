@@ -32,7 +32,6 @@ import {
   updateAdminUser,
   updateMedicineUsmleContent,
 } from "../utils/authApi";
-import { modules as legacyModules } from "../data/modulesSeedData";
 import { Button, EmptyState, Field, LiveRegion, Modal, Select, Toggle } from "../components/ui";
 
 const tabs = [
@@ -51,32 +50,6 @@ function readAuditLog() {
     return [];
   }
 }
-
-const buildSeedPayloadFromLegacyModules = () => {
-  const subjects = Object.entries(legacyModules).map(([subjectName, subjectMeta], subjectIndex) => ({
-    name: subjectName,
-    totalDuration: subjectMeta.totalDuration || "--:--",
-    order: subjectIndex,
-    chapters: (subjectMeta.sections || []).map((chapter, chapterIndex) => ({
-      name: chapter.title || `Chapter ${chapterIndex + 1}`,
-      totalDuration: chapter.total || "--:--",
-      order: chapterIndex,
-      videos: (chapter.lectures || []).map((lecture, videoIndex) => ({
-        name: lecture.title || `Video ${videoIndex + 1}`,
-        duration: lecture.duration || "--:--",
-        summary: lecture.summary || "",
-        videoLink: lecture.videoLink || "",
-        photos: Array.isArray(lecture.photos) ? lecture.photos : [],
-        order: videoIndex,
-      })),
-    })),
-  }));
-
-  return {
-    courseTitle: "Medicine/USMLE",
-    subjects,
-  };
-};
 
 export default function AdminPanel() {
   const navigate = useNavigate();
@@ -253,44 +226,6 @@ export default function AdminPanel() {
     } finally {
       setContentSaving(false);
     }
-  };
-
-  const runSeedCourseContentFromLegacy = async () => {
-    if (!token) return;
-    setContentSaving(true);
-    try {
-      const payload = buildSeedPayloadFromLegacyModules();
-      const data = await updateMedicineUsmleContent(token, payload);
-      syncCourseState(data.content || null);
-      setStatusMessage("Medicine/USMLE data seeded to database");
-      toast.success("Medicine/USMLE data seeded to database");
-    } catch (error) {
-      const message = error.message || "Failed to seed course content";
-      setStatusMessage(message);
-      toast.error(message);
-    } finally {
-      setContentSaving(false);
-    }
-  };
-
-  const seedCourseContentFromLegacy = () => {
-    if (!token) return;
-    const seedPreview = buildSeedPayloadFromLegacyModules();
-    const seedSubjectCount = seedPreview.subjects.length;
-    setPendingAction({
-      title: "Replace the entire Medicine/USMLE catalog?",
-      description:
-        "This overwrites the whole course in the database with the legacy Lists seed data. It cannot be undone.",
-      body: `Every subject, chapter and video currently stored for Medicine/USMLE (${subjects.length} subject${
-        subjects.length === 1 ? "" : "s"
-      }, ${stats.totalVideos} video${
-        stats.totalVideos === 1 ? "" : "s"
-      }) will be deleted and replaced by the ${seedSubjectCount} subject${
-        seedSubjectCount === 1 ? "" : "s"
-      } from the legacy Lists seed file. Any edits made in this panel since the last seed will be lost.`,
-      confirmLabel: "Overwrite catalog with seed data",
-      run: runSeedCourseContentFromLegacy,
-    });
   };
 
   const filteredUsers = useMemo(() => {
@@ -1168,15 +1103,6 @@ export default function AdminPanel() {
                       <div className="flex items-center gap-2">
                         <Button
                           type="button"
-                          variant="secondary"
-                          onClick={seedCourseContentFromLegacy}
-                          loading={contentSaving}
-                          loadingText="Working..."
-                        >
-                          Seed Legacy Data to DB
-                        </Button>
-                        <Button
-                          type="button"
                           onClick={saveCourseContent}
                           loading={contentSaving}
                           loadingText="Saving..."
@@ -1205,7 +1131,7 @@ export default function AdminPanel() {
                           <EmptyState
                             icon={FaBookMedical}
                             title="No subjects in the catalog yet"
-                            description="Create a subject below, or seed the whole Medicine/USMLE catalog from the legacy Lists data."
+                            description="Create a subject below."
                           />
                         ) : (
                           <div className="grid sm:grid-cols-2 xl:grid-cols-3 gap-4">

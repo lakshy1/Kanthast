@@ -1004,7 +1004,7 @@ export default function VivaPractice() {
         className={
           screen === "viva"
             ? "w-full max-w-7xl mx-auto px-3 sm:px-5 md:px-6 py-2 sm:py-3 min-h-[calc(100dvh-var(--navbar-h,4rem))] flex flex-col"
-            : "max-w-5xl mx-auto px-4 sm:px-6 py-6 md:py-8 min-h-screen"
+            : "prac-setup max-w-5xl mx-auto px-4 sm:px-6 py-6 md:py-8 min-h-screen"
         }
       >
         {/* Top Breadcrumb */}
@@ -1233,7 +1233,7 @@ export default function VivaPractice() {
                   <label className="block text-xs font-bold uppercase tracking-wider text-ink-subtle">
                     Elena&apos;s Persona
                   </label>
-                  <div className="grid sm:grid-cols-2 gap-3">
+                  <div className="lq-track lq-soft grid sm:grid-cols-2 [--lq-radius:12px]" data-liquid="" role="group" aria-label="Examiner persona">
                     {[
                       {
                         id: "standard",
@@ -1255,6 +1255,7 @@ export default function VivaPractice() {
                           key={p.id}
                           type="button"
                           onClick={() => setMode(p.id)}
+                          aria-pressed={active}
                           className={`ps-pressable relative text-left p-3.5 rounded-control border flex items-start gap-3 ${
                             active
                               ? "border-brand bg-brand-soft/35 ring-2 ring-brand/20 shadow-e1"
@@ -1290,7 +1291,7 @@ export default function VivaPractice() {
                   <label className="block text-xs font-bold uppercase tracking-wider text-ink-subtle">
                     Session Length
                   </label>
-                  <div className="flex-1 rounded-2xl border border-line bg-surface-sunken p-1.5 grid grid-cols-3 gap-1.5 items-stretch">
+                  <div data-liquid="" role="group" aria-label="Session length" className="lq-raised flex-1 rounded-2xl border border-line bg-surface-sunken p-1.5 grid grid-cols-3 gap-1.5 items-stretch [--lq-radius:12px]">
                     {[
                       { n: 3, est: "~2 min" },
                       { n: 5, est: "~4 min" },
@@ -1302,6 +1303,7 @@ export default function VivaPractice() {
                           key={n}
                           type="button"
                           onClick={() => setQuestionCount(n)}
+                          aria-pressed={active}
                           className={`rounded-xl py-2.5 px-2 flex flex-col items-center justify-center transition-all ${
                             active
                               ? "bg-surface text-ink shadow-e1 border border-line ring-1 ring-brand/20"

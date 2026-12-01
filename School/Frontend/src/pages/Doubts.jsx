@@ -10,6 +10,7 @@ import ParentApproval from "../components/doubts/ParentApproval";
 import DoubtThread from "../components/doubts/DoubtThread";
 import DoubtsShell from "../components/doubts/DoubtsShell";
 import Chatbot from "./Chatbot";
+import { lookFor } from "../utils/subjectLooks";
 import {
   DOUBT_SUBJECTS,
   DRAFT_KEY,
@@ -478,7 +479,7 @@ function DoubtRow({ doubt, from }) {
   };
 
   return (
-    <li className={`group relative rounded-xl border border-line/75 bg-surface p-4 sm:p-5 transition-colors duration-150 hover:border-line-strong ${removed ? "opacity-75" : ""}`}>
+    <li className={`doubt-row is-${lookFor(doubt.subject || "")[1]} group relative p-4 sm:p-5 ${removed ? "opacity-75" : ""}`}>
       <div className="flex h-full flex-col justify-between gap-3">
         <div>
           {/* Top row: compact avatar + author · time + quiet dot status */}
@@ -547,7 +548,7 @@ function DoubtRow({ doubt, from }) {
         {/* Footer: quiet category text + borderless ghost metrics */}
         <div className="relative z-[1] flex items-center justify-between gap-2 pt-1">
           <div className="flex min-w-0 items-center gap-1.5 text-[11px] text-ink-subtle">
-            <span className="shrink-0 rounded bg-surface-sunken px-1.5 py-0.5 font-medium text-ink-muted">
+            <span className="doubt-subject">
               {doubt.subject}
             </span>
             {doubt.chapter && <span className="truncate">{doubt.chapter}</span>}
@@ -673,7 +674,7 @@ function DoubtFilterRail({
           <p className="px-2 pb-1.5 text-micro font-bold uppercase tracking-[0.1em] text-ink-subtle">
             Status
           </p>
-          <div className="space-y-0.5">
+          <div className="lq-raised space-y-0.5 [--lq-radius:8px]" data-liquid="" data-panel=".dbs-feed" aria-label="Filter by status" role="group">
             {statusItems.map((st) => {
               const active = statusFilter === st.id;
               return (
@@ -707,7 +708,7 @@ function DoubtFilterRail({
           <p className="px-2 pb-1.5 text-micro font-bold uppercase tracking-[0.1em] text-ink-subtle">
             {tab === "mine" ? "My subjects" : "Subjects"}
           </p>
-          <div className="space-y-0.5">
+          <div className="lq-raised space-y-0.5 [--lq-radius:8px]" data-liquid="" data-panel=".dbs-feed" aria-label="Filter by subject" role="group">
             {[ALL, ...DOUBT_SUBJECTS].map((subj) => {
               const active = subject === subj;
               const n = subjectCounts[subj];
@@ -1022,7 +1023,7 @@ function DoubtList({ tab, reloadKey, classLabel, onAsk, askDisabled, countText, 
                 <FiSidebar size={15} aria-hidden="true" />
               </button>
             )}
-            <span className="truncate text-xs font-semibold text-ink-muted">
+            <span className="truncate text-xs font-semibold text-ink-muted max-sm:hidden">
               {activeScopeLabel}
             </span>
             {!loading && (
@@ -1077,7 +1078,7 @@ function DoubtList({ tab, reloadKey, classLabel, onAsk, askDisabled, countText, 
         </div>
 
         {/* Scrollable Feed Area */}
-        <div className="no-scrollbar relative min-h-0 flex-1 overflow-y-auto bg-surface-sunken/35">
+        <div className="dbs-feed no-scrollbar relative min-h-0 flex-1 overflow-y-auto bg-surface-sunken/35">
           {statusBanner && (
             <div className="border-b border-line bg-surface-sunken/60 px-5 py-2.5 text-xs font-medium text-ink-muted">
               {statusBanner}

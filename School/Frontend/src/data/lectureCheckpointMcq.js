@@ -372,6 +372,18 @@ const EXACT_LESSON_MCQS = {
     correctIndex: 2,
     explanation: "Doubling ten times gives 2¹⁰ = ₹1024. Plan A adds the same ₹100 each day, so it is linear growth. ₹20 multiplies 2 by 10 instead of doubling, ₹1000 applies Plan A's additive logic (100 × 10), and ₹512 = 2⁹ is one doubling short.",
   },
+  "c8-mathematics-ch03-t01": {
+    stem: "A shepherd with no number names keeps one pebble for each goat that leaves. In the evening each returning goat is matched with one pebble, and 2 pebbles are left over. What does this tell the shepherd?",
+    options: ["All the goats are back", "2 goats have not returned", "2 extra goats have joined the herd", "Pebbles cannot be used to count goats"],
+    correctIndex: 1,
+    explanation: "Matching each goat to exactly one pebble is a one-to-one mapping. A pebble with no goat to match means a goat is missing, so 2 left over means 2 goats have not returned. If extra goats had joined, goats would be left without pebbles instead.",
+  },
+  "c8-mathematics-ch03-t02": {
+    stem: "Taking as many of the largest landmark numbers as possible, how is 1260 written in Roman numerals?",
+    options: ["MCCXL", "MCCLX", "MCLXX", "MCCCX"],
+    correctIndex: 1,
+    explanation: "1260 = 1000 + 100 + 100 + 50 + 10, which is M, C, C, L and X: MCCLX. The other options stand for 1240, 1170 and 1310.",
+  },
 
   // Class 8 Science (Exploring the Investigative World of Science)
   "c8-science-ch01-t01": {

@@ -1,16 +1,12 @@
 // pages/PracticeStudio.jsx
-// Practice Studio hub — aligned with Dashboard's frosted-glass, 3-card carousel, and minimal hero design.
-import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+// Practice Studio hub: shared page header, three mode cards and the recent sessions panel.
+import { createElement, useEffect, useMemo, useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import { useQuery } from "@tanstack/react-query";
 import { fetchPracticeStudioData } from "../utils/queryClient";
-import { useReducedMotion } from "framer-motion";
 import { Helmet } from "react-helmet-async";
-import {
-  FiZap, FiLayers, FiMic, FiArrowRight,
-  FiActivity, FiChevronLeft, FiChevronRight, FiX, FiPlay
-} from "react-icons/fi";
-import { Accent } from "../components/ui/Brandmarks";
+import { FiZap, FiLayers, FiMic, FiArrowRight, FiActivity, FiX, FiPlay } from "react-icons/fi";
+import PageHeader from "../components/app/PageHeader";
 import "../styles/practice-studio.css";
 
 const hasAuth = () =>
@@ -20,22 +16,19 @@ const MODULE_META = {
   mcq: {
     label: "MCQ Practice",
     icon: FiZap,
-    wellTone: "",
-    cardTint: "bg-blue-50/65 border-blue-200/70 dark:bg-blue-950/45 dark:border-blue-400/20",
+    tone: "blue",
     to: "/practice/mcq",
   },
   flashcards: {
     label: "Flashcards",
     icon: FiLayers,
-    wellTone: "is-positive",
-    cardTint: "bg-emerald-50/65 border-emerald-200/70 dark:bg-emerald-950/45 dark:border-emerald-400/20",
+    tone: "green",
     to: "/practice/flashcards",
   },
   viva: {
     label: "Voice Practice",
     icon: FiMic,
-    wellTone: "is-caution",
-    cardTint: "bg-amber-50/65 border-amber-200/70 dark:bg-amber-950/40 dark:border-amber-400/20",
+    tone: "amber",
     to: "/practice/voice",
   },
 };
@@ -51,166 +44,6 @@ function formatRelative(iso) {
   const days = Math.floor(hrs / 24);
   if (days === 1) return "Yesterday";
   return `${days}d ago`;
-}
-
-// ── Reusable 3-Card Frosted-Glass Carousel (matches Dashboard) ────────────────
-function StudioCarousel({ headingId, heading, items, renderItem, rightSlot = null, label }) {
-  const trackRef = useRef(null);
-  const cardRefs = useRef([]);
-  const reduce = useReducedMotion();
-  const [activeIndex, setActiveIndex] = useState(0);
-  const [canScroll, setCanScroll] = useState(false);
-  const [atStart, setAtStart] = useState(true);
-  const [atEnd, setAtEnd] = useState(false);
-
-  const updateScrollState = useCallback(() => {
-    const track = trackRef.current;
-    if (!track) return;
-    const overflows = track.scrollWidth > track.clientWidth + 4;
-    setCanScroll(overflows);
-    setAtStart(track.scrollLeft <= 4);
-    setAtEnd(!overflows || track.scrollLeft + track.clientWidth >= track.scrollWidth - 4);
-
-    const trackRect = track.getBoundingClientRect();
-    let leadingIdx = 0;
-    let leadingDist = Infinity;
-    cardRefs.current.forEach((el, idx) => {
-      if (!el) return;
-      const distFromStart = Math.abs(el.getBoundingClientRect().left - trackRect.left);
-      if (distFromStart < leadingDist) {
-        leadingDist = distFromStart;
-        leadingIdx = idx;
-      }
-    });
-
-    if (track.scrollLeft <= 4) {
-      setActiveIndex(0);
-    } else if (track.scrollLeft + track.clientWidth >= track.scrollWidth - 4) {
-      setActiveIndex(items.length - 1);
-    } else {
-      setActiveIndex(leadingIdx);
-    }
-  }, [items.length]);
-
-  useEffect(() => {
-    let raf = 0;
-    const onScroll = () => {
-      cancelAnimationFrame(raf);
-      raf = requestAnimationFrame(updateScrollState);
-    };
-    const track = trackRef.current;
-    onScroll();
-    track?.addEventListener("scroll", onScroll, { passive: true });
-    window.addEventListener("resize", onScroll);
-    return () => {
-      cancelAnimationFrame(raf);
-      track?.removeEventListener("scroll", onScroll);
-      window.removeEventListener("resize", onScroll);
-    };
-  }, [updateScrollState]);
-
-  const scrollToEnd = (direction) => {
-    const track = trackRef.current;
-    if (!track) return;
-    const left = direction === "left" ? 0 : track.scrollWidth - track.clientWidth;
-    track.scrollTo({ left, behavior: reduce ? "auto" : "smooth" });
-  };
-
-  const scrollToIndex = (index) => {
-    const bounded = Math.max(0, Math.min(items.length - 1, index));
-    const el = cardRefs.current[bounded];
-    if (!el) return;
-    el.scrollIntoView({ behavior: reduce ? "auto" : "smooth", block: "nearest", inline: "start" });
-  };
-
-  return (
-    <>
-      <div className="db-head items-center">
-        <div>
-          <h2 id={headingId} className="db-h2">{heading}</h2>
-        </div>
-        <div className="flex items-center gap-2">
-          {rightSlot}
-          {canScroll && items.length > 1 ? (
-            <>
-              <button
-                type="button"
-                aria-label={`Scroll ${label} to start`}
-                onClick={() => scrollToEnd("left")}
-                disabled={atStart}
-                className="hidden sm:inline-flex h-10 w-10 items-center justify-center rounded-full border border-white/60 dark:border-white/10 bg-white/75 dark:bg-slate-900/75 text-ink backdrop-blur-md transition-colors hover:bg-white dark:hover:bg-slate-800 disabled:opacity-40"
-              >
-                <FiChevronLeft size={16} aria-hidden="true" />
-              </button>
-              <button
-                type="button"
-                aria-label={`Scroll ${label} to end`}
-                onClick={() => scrollToEnd("right")}
-                disabled={atEnd}
-                className="hidden sm:inline-flex h-10 w-10 items-center justify-center rounded-full border border-white/60 dark:border-white/10 bg-white/75 dark:bg-slate-900/75 text-ink backdrop-blur-md transition-colors hover:bg-white dark:hover:bg-slate-800 disabled:opacity-40"
-              >
-                <FiChevronRight size={16} aria-hidden="true" />
-              </button>
-            </>
-          ) : null}
-        </div>
-      </div>
-
-      <div
-        ref={trackRef}
-        role="region"
-        aria-label={label}
-        className="flex w-full snap-x snap-mandatory gap-4 overflow-x-auto overscroll-x-contain px-1.5 py-5 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
-      >
-        {items.map((item, idx) => (
-          <div
-            key={item.key}
-            ref={(node) => { cardRefs.current[idx] = node; }}
-            className="w-[82%] sm:w-[calc((100%-1rem)/2)] lg:w-[calc((100%-2rem)/3)] shrink-0 snap-start"
-          >
-            {renderItem(item)}
-          </div>
-        ))}
-      </div>
-
-      {canScroll && items.length > 1 ? (
-        <div className="mt-1 flex items-center justify-center gap-2.5 sm:gap-1.5" aria-label={`${label} slide indicators`}>
-          <button
-            type="button"
-            aria-label={`Scroll ${label} to start`}
-            onClick={() => scrollToEnd("left")}
-            disabled={atStart}
-            className="inline-flex sm:hidden h-7 w-7 items-center justify-center rounded-full border border-white/60 dark:border-white/10 bg-white/70 dark:bg-slate-900/70 text-ink-muted backdrop-blur-md transition-colors hover:bg-white hover:text-ink dark:hover:bg-slate-800 disabled:opacity-30"
-          >
-            <FiChevronLeft size={13} aria-hidden="true" />
-          </button>
-          <div className="flex items-center gap-1.5">
-            {items.map((item, idx) => (
-              <button
-                key={item.key}
-                type="button"
-                aria-label={`Go to ${item.label || idx + 1}`}
-                aria-current={idx === activeIndex ? "true" : undefined}
-                onClick={() => scrollToIndex(idx)}
-                className={`h-1.5 rounded-full transition-[width,background-color] duration-200 ${
-                  idx === activeIndex ? "w-6 bg-brand" : "w-1.5 bg-line hover:bg-ink-subtle"
-                }`}
-              />
-            ))}
-          </div>
-          <button
-            type="button"
-            aria-label={`Scroll ${label} to end`}
-            onClick={() => scrollToEnd("right")}
-            disabled={atEnd}
-            className="inline-flex sm:hidden h-7 w-7 items-center justify-center rounded-full border border-white/60 dark:border-white/10 bg-white/70 dark:bg-slate-900/70 text-ink-muted backdrop-blur-md transition-colors hover:bg-white hover:text-ink dark:hover:bg-slate-800 disabled:opacity-30"
-          >
-            <FiChevronRight size={13} aria-hidden="true" />
-          </button>
-        </div>
-      ) : null}
-    </>
-  );
 }
 
 // ── Main Page ─────────────────────────────────────────────────────────────────
@@ -362,199 +195,94 @@ export default function PracticeStudio() {
         <meta name="robots" content="noindex, follow" />
       </Helmet>
 
-      <div className="db is-school overflow-x-clip pb-10">
-        {/* ── Minimal Hero: Heading + Recommended Beside It, KPI Row Below ─ */}
-        <section className="db-hero !grid-cols-1 !gap-4" aria-labelledby="ps-title">
-          <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
-            <h1 id="ps-title" className="db-title !mt-0">
-              Ready to <Accent after="">Practice</Accent>?
-            </h1>
-
-            {flashcardStats && flashcardStats.dueCount > 0 ? (
-              <Link
-                to="/practice/flashcards"
-                className="group inline-flex items-center justify-between sm:justify-start gap-3 rounded-sheet border border-emerald-200/80 dark:border-emerald-400/25 bg-emerald-50/75 dark:bg-emerald-950/50 px-3.5 py-2 shadow-e2 backdrop-blur-xl backdrop-saturate-150 transition-colors hover:border-emerald-400/80 dark:hover:border-emerald-400/50 shrink-0"
-              >
-                <div className="flex items-center gap-2.5 min-w-0">
-                  <span className="ps-icon-well is-positive !w-8 !h-8 shrink-0" aria-hidden="true">
-                    <FiLayers size={14} />
-                  </span>
-                  <div className="min-w-0">
-                    <span className="block text-[10px] font-bold uppercase tracking-wider text-positive leading-none">
-                      Recommended
-                    </span>
-                    <p className="mt-0.5 text-xs sm:text-sm font-bold text-ink truncate">
-                      {flashcardStats.dueCount} Flashcard{flashcardStats.dueCount > 1 ? "s" : ""} due
-                    </p>
-                  </div>
-                </div>
-                <span className="inline-flex shrink-0 items-center gap-1 rounded-full bg-positive px-3 py-1 text-[11px] font-bold text-white transition-colors group-hover:bg-emerald-700">
-                  <span>Review</span>
-                  <FiArrowRight size={11} aria-hidden="true" />
+      <div className="dash prac">
+        <PageHeader title="Ready to" accent="Practice?" subtitle="Quick drills, recall cards and voice practice.">
+          {flashcardStats?.dueCount > 0 ? (
+            <Link to="/practice/flashcards" className="kb-btn is-primary">
+              {flashcardStats.dueCount} {flashcardStats.dueCount > 1 ? "flashcards" : "flashcard"} due <FiArrowRight aria-hidden="true" />
+            </Link>
+          ) : null}
+          {/* Totals as small chips; hover or focus explains each one. */}
+          <ul className="prac-stats" aria-label="Your practice totals">
+            {[
+              { tone: "violet", icon: FiActivity, value: totalSessionsAll, title: "Sessions", hint: "Practice sessions you have finished." },
+              { tone: "blue", icon: FiZap, value: totalAttemptedMcqs > 0 ? `${avgMcqMastery}%` : "—", title: "MCQ average", hint: totalAttemptedMcqs > 0 ? `Across ${totalAttemptedMcqs} questions.` : "Answer a few questions to see it." },
+              { tone: "green", icon: FiLayers, value: flashcardStats?.totalCardsReviewed || 0, title: "Cards reviewed", hint: "Flashcards you have rated." },
+              { tone: "amber", icon: FiMic, value: vivaStats?.totalSessions > 0 ? `${vivaStats.avgScore}%` : "—", title: "Voice average", hint: vivaStats?.totalSessions > 0 ? "Across your voice sessions." : "Finish a voice session to see it." },
+            ].map(({ tone, icon: Icon, value, title, hint }) => (
+              <li key={title} className={`is-${tone}`}>
+                <button type="button" aria-label={`${title}: ${value}`} onKeyDown={(e) => { if (e.key === "Escape") e.currentTarget.blur(); }}>
+                  {createElement(Icon, { "aria-hidden": true })}
+                  <b>{value}</b>
+                </button>
+                <span role="tooltip">
+                  <strong>{title}</strong>
+                  {hint}
                 </span>
-              </Link>
-            ) : null}
-          </div>
+              </li>
+            ))}
+          </ul>
+        </PageHeader>
 
-          <dl className="grid grid-cols-2 lg:grid-cols-4 gap-2.5">
-              {[
-                {
-                  label: "Sessions",
-                  value: totalSessionsAll,
-                  icon: FiActivity,
-                  tone: "bg-indigo-50/90 text-indigo-700 dark:bg-indigo-950/70 dark:text-indigo-300",
-                },
-                {
-                  label: "MCQ Avg",
-                  value: totalAttemptedMcqs > 0 ? `${avgMcqMastery}%` : "—",
-                  icon: FiZap,
-                  tone: "bg-blue-50/90 text-blue-700 dark:bg-blue-950/70 dark:text-blue-300",
-                },
-                {
-                  label: "Cards",
-                  value: flashcardStats?.totalCardsReviewed || 0,
-                  icon: FiLayers,
-                  tone: "bg-emerald-50/90 text-emerald-700 dark:bg-emerald-950/70 dark:text-emerald-300",
-                },
-                {
-                  label: "Voice Avg",
-                  value: vivaStats?.totalSessions > 0 ? `${vivaStats.avgScore}%` : "—",
-                  icon: FiMic,
-                  tone: "bg-amber-50/90 text-amber-800 dark:bg-amber-950/70 dark:text-amber-300",
-                },
-              ].map((stat) => {
-                const StatIcon = stat.icon;
+        <ul className="prac-modes" aria-label="Choose your session">
+          {modeCards.map((card) => {
+            const Icon = card.meta.icon;
+            return (
+              <li key={card.key}>
+                <Link to={card.meta.to} className={`dash-subject is-${card.meta.tone}`}>
+                  <span className="dash-subject-icon" aria-hidden="true"><Icon /></span>
+                  {card.badge ? <span className="dash-subject-tag">{card.badge}</span> : null}
+                  <span className="dash-subject-art is-icon" aria-hidden="true"><Icon /></span>
+                  <strong>{card.label}</strong>
+                  <span>{card.tagline}</span>
+                  <span className="dash-subject-status">{card.latestLine}</span>
+                  <span className="kb-round" aria-hidden="true"><FiArrowRight /></span>
+                </Link>
+              </li>
+            );
+          })}
+        </ul>
+
+        <section className="kb-card prac-recent" aria-labelledby="ps-recent-heading">
+          <header>
+            <h2 id="ps-recent-heading">Recent Sessions</h2>
+            {unifiedHistory.length > 0 ? (
+              <div role="group" aria-label="Filter recent sessions" data-liquid="" data-panel=".prac-recent > :is(ul, p)">
+                {[
+                  { id: "all", label: `All (${unifiedHistory.length})` },
+                  { id: "mcq", label: `MCQ (${mcqHistory.length})` },
+                  { id: "flashcards", label: `Cards (${unifiedHistory.filter((i) => i.module === "flashcards").length})` },
+                  { id: "viva", label: `Voice (${vivaHistory.length})` },
+                ].map((tab) => (
+                  <button key={tab.id} type="button" aria-pressed={historyFilter === tab.id} onClick={() => setHistoryFilter(tab.id)}>
+                    {tab.label}
+                  </button>
+                ))}
+              </div>
+            ) : null}
+          </header>
+          {filteredHistory.length > 0 ? (
+            <ul>
+              {filteredHistory.slice(0, 12).map((item) => {
+                const meta = MODULE_META[item.module];
                 return (
-                  <div
-                    key={stat.label}
-                    className="flex items-center justify-between gap-2 rounded-sheet border border-white/60 dark:border-white/10 bg-white/70 dark:bg-slate-900/70 px-3.5 py-2.5 shadow-e1 backdrop-blur-xl backdrop-saturate-150"
-                  >
-                    <div className="flex items-center gap-2 min-w-0">
-                      <span className={`grid h-6 w-6 shrink-0 place-items-center rounded-control ${stat.tone}`} aria-hidden="true">
-                        <StatIcon size={12} />
+                  <li key={item.key}>
+                    <button type="button" onClick={() => setSelectedSession(item)} className={`is-${meta.tone}`}>
+                      <i aria-hidden="true">{createElement(meta.icon)}</i>
+                      <span>
+                        <strong>{item.title}</strong>
+                        <small>{meta.label} · {formatRelative(item.date) || "Recent"}</small>
                       </span>
-                      <dt className="text-[11px] font-semibold text-ink-muted truncate">{stat.label}</dt>
-                    </div>
-                    <dd className="font-display text-base sm:text-lg font-extrabold leading-none text-ink tabular-nums shrink-0">
-                      {stat.value}
-                    </dd>
-                  </div>
+                      <b className={item.score >= 70 ? "is-good" : ""}>{item.score}%</b>
+                    </button>
+                  </li>
                 );
               })}
-            </dl>
+            </ul>
+          ) : (
+            <p>{unifiedHistory.length ? "No sessions of this kind yet." : "Finish a session and your score appears here."}</p>
+          )}
         </section>
-
-        {/* ── Study Modes (3-Card Frosted-Glass Carousel) ────────────────── */}
-        <section className="db-section" aria-labelledby="ps-modes-heading">
-          <StudioCarousel
-            headingId="ps-modes-heading"
-            heading={<>Choose your <Accent>session</Accent></>}
-            items={modeCards}
-            label="Study modes"
-            renderItem={(card) => {
-              const Icon = card.meta.icon;
-              return (
-                <Link to={card.meta.to} className="block group h-full">
-                  <div className={`flex h-full flex-col justify-between rounded-sheet border p-5 shadow-e2 backdrop-blur-xl backdrop-saturate-150 transition-colors hover:border-brand/40 ${card.meta.cardTint}`}>
-                    <div>
-                      <div className="flex items-start justify-between gap-3">
-                        <div className={`ps-icon-well ${card.meta.wellTone}`}>
-                          <Icon size={20} />
-                        </div>
-                        {card.badge ? (
-                          <span className="rounded-full border border-white/60 dark:border-white/10 bg-white/80 dark:bg-slate-900/80 px-2.5 py-0.5 text-[11px] font-bold text-brand tabular-nums">
-                            {card.badge}
-                          </span>
-                        ) : null}
-                      </div>
-
-                      <h3 className="mt-4 font-display text-lg font-bold tracking-tight text-ink">
-                        {card.label}
-                      </h3>
-                      <p className="mt-1 text-xs font-medium text-ink-muted leading-relaxed">
-                        {card.tagline}
-                      </p>
-                    </div>
-
-                    <div className="mt-5 flex items-center justify-between gap-2 border-t border-black/5 pt-3 text-xs font-semibold text-ink-muted group-hover:text-ink">
-                      <span className="truncate">{card.latestLine}</span>
-                      <FiArrowRight className="h-3.5 w-3.5 shrink-0 transition-transform group-hover:translate-x-0.5" aria-hidden="true" />
-                    </div>
-                  </div>
-                </Link>
-              );
-            }}
-          />
-        </section>
-
-        {/* ── Recent Sessions (3-Card Frosted-Glass Carousel + Tabs) ────── */}
-        {unifiedHistory.length > 0 ? (
-          <section className="db-section" aria-labelledby="ps-recent-heading">
-            <StudioCarousel
-              headingId="ps-recent-heading"
-              heading={<>Recent <Accent>Sessions</Accent></>}
-              items={filteredHistory.slice(0, 9)}
-              label="Recent practice sessions"
-              rightSlot={
-                <div className="flex items-center gap-1.5 overflow-x-auto" role="group" aria-label="Filter recent sessions">
-                  {[
-                    { id: "all", label: `All (${unifiedHistory.length})` },
-                    { id: "mcq", label: `MCQ (${mcqHistory.length})` },
-                    {
-                      id: "flashcards",
-                      label: `Cards (${flashcardHistory.filter((f) => !f.status || f.status === "completed").length})`,
-                    },
-                    { id: "viva", label: `Voice (${vivaHistory.length})` },
-                  ].map((tab) => (
-                    <button
-                      key={tab.id}
-                      type="button"
-                      onClick={() => setHistoryFilter(tab.id)}
-                      className={`px-3 py-1 rounded-full text-[11px] font-bold border whitespace-nowrap transition-colors ${
-                        historyFilter === tab.id
-                          ? "bg-brand text-brand-fg border-brand"
-                          : "border-white/60 dark:border-white/10 bg-white/75 dark:bg-slate-900/75 text-ink-muted backdrop-blur-md hover:bg-white dark:hover:bg-slate-800 hover:text-ink"
-                      }`}
-                    >
-                      {tab.label}
-                    </button>
-                  ))}
-                </div>
-              }
-              renderItem={(item) => {
-                const meta = MODULE_META[item.module];
-                const isGood = item.score >= 70;
-                return (
-                  <button
-                    type="button"
-                    onClick={() => setSelectedSession(item)}
-                    className="group flex h-full w-full flex-col justify-between rounded-sheet border border-white/60 dark:border-white/10 bg-white/70 dark:bg-slate-900/70 p-4 text-left shadow-e2 backdrop-blur-xl backdrop-saturate-150 transition-colors hover:border-brand/40"
-                  >
-                    <div className="flex w-full items-start justify-between gap-2.5">
-                      <h3 className="font-display text-sm sm:text-base font-bold leading-snug text-ink line-clamp-2">
-                        {item.title}
-                      </h3>
-                      <span
-                        className={`inline-flex shrink-0 items-center rounded-full px-2 py-0.5 text-[11px] font-bold tabular-nums ${
-                          isGood ? "bg-positive-soft text-positive" : "bg-caution-soft text-caution"
-                        }`}
-                      >
-                        {item.score}%
-                      </span>
-                    </div>
-
-                    <div className="mt-3 flex w-full items-center justify-between gap-2 text-xs font-medium text-ink-muted">
-                      <span className="truncate">{meta.label}</span>
-                      <span className="shrink-0 text-[11px] text-ink-subtle tabular-nums">
-                        {formatRelative(item.date) || "Recent"}
-                      </span>
-                    </div>
-                  </button>
-                );
-              }}
-            />
-          </section>
-        ) : null}
       </div>
 
       {/* Tap-to-view Session Detail Modal */}

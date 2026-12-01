@@ -1,20 +1,28 @@
 import { useEffect, useRef, useState } from "react";
 import { Link } from "react-router-dom";
 import { motion as Motion, AnimatePresence } from "framer-motion";
-import { FaChevronDown, FaUserCircle, FaCog, FaSignOutAlt, FaCrown } from "react-icons/fa";
+import { isApp } from "../native";
+import { FaChevronDown, FaUserCircle, FaCog, FaSignOutAlt, FaCrown, FaChartBar } from "react-icons/fa";
 
 const AVATAR_COLORS = ["#0ea5e9", "#14b8a6", "#f59e0b", "#ef4444", "#8b5cf6", "#22c55e"];
 
 const itemClass =
   "flex w-full items-center gap-2.5 rounded-xl px-3 py-2.5 text-left text-sm text-ink-muted transition hover:bg-surface-sunken hover:text-ink focus-visible:bg-surface-sunken";
 
+const SIDEBAR_MODES = [
+  ["dynamic", "Dynamic", "Opens on hover, closes when you leave"],
+  ["static", "Static", "Stays where you put it"],
+];
+
 /**
- * The signed-in account menu, used by both the desktop and the mobile bar.
+ * The signed-in account menu, used by the navbar and, with `side`, at the foot of the app sidebar.
  * Opens on click or keyboard only (hover-to-open used to fight the click that
  * toggles it). Escape closes it and returns focus to the button.
  */
-export default function AccountMenu({ user, hasSubscription, onLogout, wide = true }) {
+export default function AccountMenu({ user, hasSubscription, onLogout, wide = true, side = false, sidebarMode, onSidebarMode, onOpenChange }) {
   const [open, setOpen] = useState(false);
+  // The sidebar stays open while its menu is.
+  useEffect(() => onOpenChange?.(open), [open, onOpenChange]);
   const rootRef = useRef(null);
   const buttonRef = useRef(null);
 
@@ -62,7 +70,9 @@ export default function AccountMenu({ user, hasSubscription, onLogout, wide = tr
         aria-haspopup="menu"
         aria-expanded={open}
         aria-label="Account menu"
-        className="flex min-h-touch items-center gap-1.5 rounded-full border border-slate-300/70 dark:border-white/15 bg-white/70 dark:bg-slate-900/75 px-2 py-1 backdrop-blur-md transition hover:bg-white/90 dark:hover:bg-slate-800/90"
+        className={side
+          ? "kb-side-user"
+          : "flex min-h-touch items-center gap-1.5 rounded-full border border-slate-300/70 dark:border-white/15 bg-white/70 dark:bg-slate-900/75 px-2 py-1 backdrop-blur-md transition hover:bg-white/90 dark:hover:bg-slate-800/90"}
       >
         <span
           className="flex h-8 w-8 items-center justify-center rounded-full text-sm font-bold text-white"
@@ -71,6 +81,7 @@ export default function AccountMenu({ user, hasSubscription, onLogout, wide = tr
         >
           {initials}
         </span>
+        {side ? <span className="kb-side-name">{user?.firstName || "Account"}</span> : null}
         <FaChevronDown
           aria-hidden="true"
           className={`text-micro text-ink-subtle transition-transform duration-200 ${open ? "rotate-180" : ""}`}
@@ -86,8 +97,11 @@ export default function AccountMenu({ user, hasSubscription, onLogout, wide = tr
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: 8 }}
             transition={{ duration: 0.15 }}
-            className={`absolute right-0 z-50 mt-2 rounded-2xl border border-white/60 dark:border-white/10 bg-white/95 dark:bg-slate-900/95 p-1.5 shadow-e4 backdrop-blur-xl ${
-              wide ? "w-60" : "w-56"
+            className={`absolute z-50 rounded-2xl border border-white/60 dark:border-white/10 p-1.5 shadow-e4 ${
+              side
+                // Solid: it can overlap page content when the sidebar is collapsed.
+                ? "left-0 bottom-full w-full min-w-[204px] rounded-b-none border-b-0 bg-white dark:bg-slate-900"
+                : `right-0 mt-2 bg-white/95 dark:bg-slate-900/95 backdrop-blur-xl ${wide ? "w-60" : "w-56"}`
             }`}
           >
             <div className="mb-1 border-b border-line px-3 py-2.5">
@@ -97,8 +111,9 @@ export default function AccountMenu({ user, hasSubscription, onLogout, wide = tr
               <p className="truncate text-xs text-ink-subtle">{user?.email}</p>
               {hasSubscription ? (
                 <div className="mt-1.5 flex items-center gap-1.5">
-                  <FaCrown aria-hidden="true" className="shrink-0 text-micro text-amber-400" />
-                  <span className="text-micro font-semibold text-emerald-600">Plan active</span>
+                  <span className="inline-flex items-center gap-1 rounded-full bg-amber-100 px-2 py-0.5 text-micro font-bold text-amber-800">
+                    <FaCrown aria-hidden="true" className="text-amber-500" /> Pro
+                  </span>
                   {validTill && !Number.isNaN(validTill.getTime()) && (
                     <>
                       <span aria-hidden="true" className="text-micro text-ink-subtle">·</span>
@@ -119,13 +134,44 @@ export default function AccountMenu({ user, hasSubscription, onLogout, wide = tr
             <Link role="menuitem" to="/profile" onClick={() => setOpen(false)} className={itemClass}>
               <FaUserCircle aria-hidden="true" className="text-xs text-ink-subtle" /> My Profile
             </Link>
+            <Link role="menuitem" to="/performance" onClick={() => setOpen(false)} className={itemClass}>
+              <FaChartBar aria-hidden="true" className="text-xs text-ink-subtle" /> Performance
+            </Link>
             <Link role="menuitem" to="/settings" onClick={() => setOpen(false)} className={itemClass}>
               <FaCog aria-hidden="true" className="text-xs text-ink-subtle" /> Settings
             </Link>
-            {!hasSubscription && (
+            {!hasSubscription && !isApp && (
               <Link role="menuitem" to="/subscription" onClick={() => setOpen(false)} className={itemClass}>
                 <FaCrown aria-hidden="true" className="text-xs text-amber-400" /> Subscription
               </Link>
+            )}
+            {onSidebarMode && (
+              <>
+                <div role="separator" className="my-1 border-t border-line" />
+                <div role="group" aria-label="Sidebar behaviour" className="px-2 pb-1 pt-1">
+                  <p aria-hidden="true" className="mb-1.5 px-1 text-micro font-semibold text-ink-subtle">Sidebar</p>
+                  <div className="grid grid-cols-2 gap-1 rounded-xl bg-surface-sunken p-1 [--lq-radius:8px]" data-liquid="">
+                    {SIDEBAR_MODES.map(([mode, label, detail]) => (
+                      <button
+                        key={mode}
+                        type="button"
+                        role="menuitemradio"
+                        aria-checked={sidebarMode === mode}
+                        title={detail}
+                        onClick={() => {
+                          setOpen(false);
+                          onSidebarMode(mode);
+                        }}
+                        className={`rounded-lg py-1.5 text-xs font-semibold transition ${
+                          sidebarMode === mode ? "bg-brand text-brand-fg shadow-e1" : "text-ink-muted hover:bg-surface hover:text-ink"
+                        }`}
+                      >
+                        {label}
+                      </button>
+                    ))}
+                  </div>
+                </div>
+              </>
             )}
             <div role="separator" className="my-1 border-t border-line" />
             <button

@@ -1,6 +1,7 @@
 import mongoose from "mongoose";
 import User from "../models/User.js";
 import SupportQuery from "../models/SupportQuery.js";
+import { priceList } from "../services/plans.js";
 import { paymentsOpen } from "../services/lessonAccess.js";
 import { isInterfaceIssueMessage, isLockedVideoQuestion, isSubscriptionQuestion } from "../services/chatIntent.js";
 import { uploadImageToCloudinary } from "../utils/imageUploader.js";
@@ -13,10 +14,8 @@ const SUPPORT_SNAPSHOT_LIMIT = 20;
 const supportAcknowledgement =
   "I will notify the support team to resolve your issue within 24-48 hours. Thank you for for reporting this.";
 const subscriptionPagePath = "/subscription";
-const subscriptionReply =
-  "Kanthast subscription details:\n- Basic plan: 110 USD for 1 year.\n- Basic plan: 200 USD for 2 year plan.\n\nAn active subscription unlocks all platform content.";
-const lockedVideoReply =
-  "It looks like your videos are locked. Please purchase a subscription to unlock all content.\n\nSubscription cost:\n- 110 USD for 1 year\n- 200 USD for 2 year plan\n\nOnly 2 videos are available for free.";
+const subscriptionReply = `Kanthast plans: ${priceList()} per class.\n\nA plan unlocks every lesson for your class.`;
+const lockedVideoReply = `It looks like your lessons are locked. A plan unlocks them.\n\nCost: ${priceList()} per class.\n\nThe first 2 lessons of every chapter are free.`;
 const subscriptionReplyWithLink = `${subscriptionReply}\n\nPurchase page: ${subscriptionPagePath}`;
 const lockedVideoReplyWithLink = `${lockedVideoReply}\nPurchase page: ${subscriptionPagePath}`;
 
@@ -40,11 +39,10 @@ ${noPaymentReply()
   ? `6) If asked about price, plans or locked videos, say exactly this: ${noPaymentReply()}
 `
   : `6) If user asks about subscription, pricing, plans, or cost, always use this exact policy:
-   - Basic subscription is 110 USD for 1 year.
-   - Basic subscription is 200 USD for 2 year plan.
-   - Taking a subscription unlocks all content on the platform.
+   - Plans cost ${priceList()} per class.
+   - A plan unlocks every lesson for your class.
    - Also share this purchase link: /subscription
-7) If user says videos are locked or not unlocked, tell them subscription is required and mention only 2 videos are free.
+7) If user says videos are locked or not unlocked, tell them a plan is required and that the first 2 lessons of every chapter are free.
    - Also share this purchase link: /subscription
 `}8) Return plain text only. Keep bullet readability by using "-" for list items. Do not use markdown emphasis symbols like * or **.
 `;
@@ -86,30 +84,23 @@ const getSubscriptionStatusForUser = (user) => {
   const hasValidDate = validTill && !Number.isNaN(validTill.getTime());
   const now = new Date();
 
-  if (!purchased) {
+  if (!purchased || !hasValidDate) {
     return {
       status: "not_purchased",
       line: "Your subscription status: Not purchased yet.",
     };
   }
 
-  if (hasValidDate && validTill > now) {
+  if (validTill > now) {
     return {
       status: "active",
       line: `Your subscription status: Active till ${formatShortDate(validTill)}.`,
     };
   }
 
-  if (hasValidDate) {
-    return {
-      status: "expired",
-      line: `Your subscription status: Expired on ${formatShortDate(validTill)}.`,
-    };
-  }
-
   return {
-    status: "active_no_date",
-    line: "Your subscription status: Active.",
+    status: "expired",
+    line: `Your subscription status: Expired on ${formatShortDate(validTill)}.`,
   };
 };
 
@@ -567,7 +558,7 @@ export const sendChatMessage = async (req, res) => {
     if ((lockedVideoQuestion || subscriptionQuestion) && noPaymentReply()) {
       assistantReply = noPaymentReply();
     } else if (lockedVideoQuestion) {
-      if (subscriptionStatus.status === "active" || subscriptionStatus.status === "active_no_date") {
+      if (subscriptionStatus.status === "active") {
         assistantReply = `${subscriptionStatus.line}\n\nIf content is still locked, please refresh the page or log out and log in again.`;
       } else if (subscriptionStatus.status === "expired") {
         assistantReply = `${subscriptionStatus.line}\n\nPlease renew your subscription to unlock all content.\nPurchase page: ${subscriptionPagePath}`;

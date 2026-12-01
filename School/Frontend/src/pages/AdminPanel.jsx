@@ -245,7 +245,7 @@ export default function AdminPanel() {
         u.email || "",
         u.contactNumber || "",
         u.accountType || "Student",
-        u.subscriptionPurchased ? "Active" : "Free",
+        u.subscriptionPurchased ? "Pro" : "Free",
         u.createdAt ? new Date(u.createdAt).toISOString().slice(0, 10) : "",
       ]),
     ];
@@ -297,7 +297,7 @@ export default function AdminPanel() {
       const data = await updateAdminUser(token, userId, editForm);
       setUsers((prev) => prev.map((u) => (u._id === userId ? { ...u, ...(data.user || {}) } : u)));
       setEditUserId("");
-      recordAudit("user.updated", editForm.email || userId, `Role: ${editForm.accountType}, Plan: ${editForm.subscriptionPurchased ? "Active" : "Free"}`);
+      recordAudit("user.updated", editForm.email || userId, `Role: ${editForm.accountType}, Plan: ${editForm.subscriptionPurchased ? "Pro" : "Free"}`);
       setStatusMessage("User updated");
       toast.success("User updated");
     } catch (error) {
@@ -534,7 +534,7 @@ export default function AdminPanel() {
                                   <td className="px-4 py-2.5 text-xs">
                                     <span className={`inline-flex items-center gap-1.5 font-medium ${u.subscriptionPurchased ? "text-positive" : "text-ink-subtle"}`}>
                                       <span className={`h-1.5 w-1.5 rounded-full ${u.subscriptionPurchased ? "bg-positive" : "bg-ink-subtle/40"}`} />
-                                      {u.subscriptionPurchased ? "Active" : "Free"}
+                                      {u.subscriptionPurchased ? "Pro" : "Free"}
                                     </span>
                                   </td>
                                   <td className="px-4 py-2.5 text-right">
@@ -572,7 +572,7 @@ export default function AdminPanel() {
                         <div className="inline-flex rounded-lg border border-line bg-surface-sunken p-0.5 text-xs">
                           {[
                             { id: "all", label: "All" },
-                            { id: "active", label: "Subscribed" },
+                            { id: "active", label: "Pro" },
                             { id: "free", label: "Free" },
                           ].map((f) => (
                             <button
@@ -711,7 +711,7 @@ export default function AdminPanel() {
                                   <td className="px-4 py-2.5 text-xs">
                                     <span className={`inline-flex items-center gap-1.5 font-semibold ${user.subscriptionPurchased ? "text-positive" : "text-ink-subtle"}`}>
                                       <span className={`h-1.5 w-1.5 rounded-full ${user.subscriptionPurchased ? "bg-positive" : "bg-ink-subtle/40"}`} />
-                                      {user.subscriptionPurchased ? "Active" : "Free"}
+                                      {user.subscriptionPurchased ? "Pro" : "Free"}
                                     </span>
                                   </td>
                                   <td className="px-4 py-2.5 text-right">
@@ -841,7 +841,7 @@ export default function AdminPanel() {
                     ) : subscribedUsers.length === 0 ? (
                       <EmptyState
                         icon={FaCrown}
-                        title="No active subscriptions"
+                        title="No Pro subscriptions"
                         description="Once a user purchases a subscription, their plan and expiry date will be listed here."
                       />
                     ) : (

@@ -20,6 +20,7 @@ export const parentConsentTemplate = ({ parentName, studentName, schoolClass, co
             <ul style="margin:0 0 16px 18px; padding:0;">
               <li>Your child can post study questions and answers that classmates in the same class can read.</li>
               <li>They appear as first name and class only. There are no private messages.</li>
+              <li>Your child can also choose to join the class leaderboard. Classmates then see their first name, study points, study streak and activity totals.</li>
               <li>Every post is checked before it is shown. Phone numbers, links and social media IDs are blocked.</li>
               <li>You can withdraw this approval at any time from Settings in your child's account.</li>
             </ul>

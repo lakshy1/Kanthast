@@ -12,7 +12,7 @@ Professional and School have separate databases, user accounts, JWT secrets and 
 
 ## Run locally
 
-Requires Node 20+.
+Requires Node 20.19+ or 22.12+.
 
 ```bash
 npm run setup   # first time: installs every app

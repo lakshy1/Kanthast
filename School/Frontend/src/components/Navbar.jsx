@@ -5,6 +5,9 @@ import { motion as Motion } from "framer-motion";
 import { FaTachometerAlt, FaList, FaHome, FaBookOpen, FaStar, FaComments } from "react-icons/fa";
 import { FiZap, FiSun, FiMoon } from "react-icons/fi";
 import AccountMenu from "./AccountMenu";
+import AppShell from "./app/AppShell";
+import { isAppPath } from "../utils/appShell";
+import { isApp } from "../native";
 import { logout as logoutApi } from "../utils/authApi";
 import { SITE } from "../utils/siteContext";
 import { prefetchRouteData } from "../utils/queryClient";
@@ -127,6 +130,12 @@ const Navbar = () => {
     window.dispatchEvent(new Event("kanthast-session"));
     navigate(SITE.login);
   };
+
+  const inApp = isLoggedIn && isAppPath(location.pathname);
+
+  // Signed-in pages have their own navigation; the apps never show the website's bar.
+  if (inApp) return <AppShell user={user} hasSubscription={hasSubscription} onLogout={handleLogout} />;
+  if (isApp) return null;
 
   return (
     <>

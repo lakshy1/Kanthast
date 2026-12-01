@@ -1,7 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { rateLimit } from "../middleware/RateLimit.js";
-import { purchaseSubscription } from "../controllers/Profile.js";
 import { resetPassword } from "../controllers/ResetPassword.js";
 
 const makeRes = () => {
@@ -35,16 +34,6 @@ test("rate limits are tracked per client, not shared", () => {
   assert.equal(other, true);
 });
 
-test("a client cannot give itself a subscription by faking a payment", async () => {
-  const res = makeRes();
-  await purchaseSubscription(
-    { user: { id: "someone" }, body: { planDurationYears: 1, schoolClass: "X", dummyPaymentStatus: "success", dummyPaymentId: "FAKE_1" } },
-    res
-  );
-  assert.equal(res.statusCode, 503);
-  assert.equal(res.body.success, false);
-});
-
 test("password reset rejects malformed tokens and weak passwords before touching the database", async () => {
   for (const token of [undefined, { $ne: null }, "short", "z".repeat(64)]) {
     const res = makeRes();
@@ -62,30 +51,4 @@ test("logout without an active session still answers 200 and never touches the d
   await logout({ user: undefined, authTokenId: "" }, res);
   assert.equal(res.statusCode, 200);
   assert.equal(res.body.success, true);
-});
-
-test("payment routes are disabled: capture and verify answer 503 and never reach Razorpay", async () => {
-  const { default: express } = await import("express");
-  const { default: paymentRoutes } = await import("../routes/Payments.js");
-  const app = express();
-  app.use(express.json());
-  app.use("/api/v1/payments", paymentRoutes);
-  const server = app.listen(0);
-  try {
-    const { port } = server.address();
-    for (const path of ["capture", "verify", "anything-else"]) {
-      for (const method of ["POST", "GET"]) {
-        const response = await fetch(`http://127.0.0.1:${port}/api/v1/payments/${path}`, {
-          method,
-          headers: { "Content-Type": "application/json" },
-          body: method === "POST" ? JSON.stringify({ courseId: "x", razorpay_payment_id: "p", razorpay_order_id: "o", razorpay_signature: "s" }) : undefined,
-        });
-        assert.equal(response.status, 503, `${method} ${path}`);
-        const body = await response.json();
-        assert.equal(body.success, false);
-      }
-    }
-  } finally {
-    server.close();
-  }
 });

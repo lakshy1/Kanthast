@@ -21,6 +21,7 @@ import SCHOOL_CATALOG from "../data/schoolCatalog";
 import { PILOT_TESTERS } from "../data/pilotTesters";
 import "../styles/school-home.css";
 import { LESSONS_OPEN, PAYMENTS_OPEN } from "../config/launch";
+import { usePlans } from "../utils/plans";
 
 const { classes: CLASSES, totals: TOTALS } = SCHOOL_CATALOG;
 
@@ -28,8 +29,6 @@ const { classes: CLASSES, totals: TOTALS } = SCHOOL_CATALOG;
 // what is scripted (all of it) and what is animated (added as it is produced).
 const FIRST_LESSONS = "1\u00a0December\u00a02026";
 const CTA_LABEL = "Create a free account";
-// Rs 5,000 a year, spread over twelve months, rounded.
-const PER_MONTH = "about Rs 417 a month";
 // What a plan covers, in words that stay true while lessons are still being released.
 const PLAN_INCLUDES = [
   "Every lesson for one class, as each is released",
@@ -137,7 +136,7 @@ const FAQS = [
   },
   {
     q: "How much does it cost?",
-    a: `${SCHOOL_CATALOG.price} for one class for one academic year, once payments open. Until then every available lesson is free with an account, and we will tell you before anything is charged.`,
+    a: "One price covers one class for one academic year; it is shown under Price on this page. Until payments open, every available lesson is free with an account, and we will tell you before anything is charged.",
   },
 ];
 
@@ -387,6 +386,8 @@ function ClassPicker() {
 }
 
 export default function SchoolHomepage() {
+  const plan = usePlans().data?.plans?.[0];
+  const price = plan?.price || "…";
   const [faqOpen, setFaqOpen] = useState(0);
   return (
     <div className="school-home school-page overflow-x-clip text-ink">
@@ -472,7 +473,7 @@ export default function SchoolHomepage() {
             { label: "New NCERT books", r: "5%", y: "18%", depth: 0.9, at: 0.28 },
             { label: "923 lessons scripted", x: "3%", y: "58%", depth: 1.1, at: 0.4 },
             { label: "Maths, Science, English and more", r: "4%", y: "66%", depth: 0.6, at: 0.55 },
-            { label: PAYMENTS_OPEN ? "Rs 5,000 a year" : "Free until payments open", x: "36%", y: "82%", depth: 0.8, at: 0.7 },
+            { label: PAYMENTS_OPEN ? `${price} a year` : "Free until payments open", x: "36%", y: "82%", depth: 0.8, at: 0.7 },
           ]}
         />
       </div>
@@ -586,9 +587,9 @@ export default function SchoolHomepage() {
           <div className="grid grid-cols-1 gap-10 lg:grid-cols-2 lg:gap-16">
             <div>
               <p className="caption-3 text-[var(--school-ink)]">Price</p>
-              <h2 id="pricing-heading" className="heading-2 mt-1">{SCHOOL_CATALOG.price}</h2>
+              <h2 id="pricing-heading" className="heading-2 mt-1">{price}</h2>
               <p className="body-3 mt-2 max-w-[48ch] text-ink-muted">
-                For one class, for one academic year, {PER_MONTH}. Creating an account is free.{PAYMENTS_OPEN ? "" : " Payments are not open yet."}
+                For one class, for one academic year{plan ? `, about Rs ${Math.round(plan.amount / 12)} a month` : ""}. Creating an account is free.{PAYMENTS_OPEN ? "" : " Payments are not open yet."}
               </p>
               <ul className="mt-5 grid gap-2">
                 {PLAN_INCLUDES.map((item) => (
