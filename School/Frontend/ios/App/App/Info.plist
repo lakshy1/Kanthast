@@ -66,5 +66,9 @@
 	</array>
 	<key>UIViewControllerBasedStatusBarAppearance</key>
 	<true/>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>Voice Practice listens to your spoken answers so Elena can respond.</string>
+	<key>NSSpeechRecognitionUsageDescription</key>
+	<string>Shows live captions of your answers in Voice Practice.</string>
 </dict>
 </plist>

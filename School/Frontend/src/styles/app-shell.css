@@ -386,8 +386,6 @@ html:not(.dark) .kb-app .kb-sky-bg::before {
 .kb-badges [role="tooltip"]::before { content: ""; position: absolute; left: 16px; bottom: 100%; border: 6px solid transparent; border-bottom-color: #0b1233; }
 .kb-badges [role="tooltip"] b { font-size: 13px; font-weight: 700; color: #fff; }
 .kb-badges li:hover [role="tooltip"], .kb-badges li:focus-within [role="tooltip"] { visibility: visible; opacity: 1; translate: 0 0; }
-@media (max-width: 639px) {
-}
 
 /* ── Shared page header (Library, Doubts, Practice) ──────────────────── */
 .pg-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 20px; }
@@ -412,6 +410,7 @@ html:not(.dark) .kb-app .kb-sky-bg::before {
 .pg-drop-chevron { flex: none; color: var(--kb-muted); transition: rotate 220ms; }
 .pg-drop-trigger[aria-expanded="true"] .pg-drop-chevron { rotate: 180deg; }
 .pg-drop-panel { position: absolute; top: calc(100% + 8px); left: 0; z-index: 30; width: max-content; min-width: max(100%, 232px); max-width: calc(100vw - 32px); padding: 6px; border: 1px solid var(--kb-line); border-radius: 20px; background: rgb(var(--surface)); box-shadow: 0 28px 56px -24px rgb(20 32 110 / 0.5), 0 4px 14px -6px rgb(20 32 110 / 0.22); transform-origin: top center; }
+.pg-drop-panel.is-up { top: auto; bottom: calc(100% + 8px); transform-origin: bottom center; }
 .pg-drop-panel > p { padding: 6px 10px 6px; font-size: 11px; font-weight: 700; color: var(--kb-muted); }
 .pg-drop-panel ul { display: grid; gap: 2px; max-height: min(420px, 60dvh); overflow-y: auto; overscroll-behavior: contain; --lq-bg: color-mix(in srgb, var(--kb-blue) 11%, transparent); --lq-shadow: inset 0 0 0 1px color-mix(in srgb, var(--kb-blue) 22%, transparent); --lq-radius: 14px; }
 .pg-drop-panel ul:focus-visible:focus-visible { outline: none !important; }
@@ -560,23 +559,6 @@ html:not(.dark) .kb-app .kb-sky-bg::before {
 }
 @media (prefers-reduced-motion: reduce) { .prac-recent > ul button, .prac-stats [role="tooltip"] { transition: none; } }
 
-/* ── Practice setup screens (MCQ, flashcards, voice) ─────────────────── */
-.kb-app .prac-setup h1 { margin-top: 6px; font-family: Inter, ui-sans-serif, system-ui, sans-serif; font-size: min(calc(var(--s) * 30), 7.4vw); font-weight: 800; letter-spacing: -0.035em; line-height: 1.25; color: var(--kb-ink); }
-.kb-app .prac-setup .bh-eyebrow { padding: 0.25rem 0.7rem; font-size: 12px; }
-.kb-app .prac-setup .ps-card { border-color: rgb(255 255 255 / 0.85); border-radius: calc(var(--s) * 22); background: var(--kb-card); backdrop-filter: blur(16px) saturate(1.35); -webkit-backdrop-filter: blur(16px) saturate(1.35);
-  box-shadow: 0 0 0 1px rgb(110 128 225 / 0.17), 0 22px 44px -26px rgb(56 72 180 / 0.5), inset 0 1px 0 rgb(255 255 255 / 0.7); }
-.dark .kb-app .prac-setup .ps-card { border-color: rgb(165 180 255 / 0.14); box-shadow: 0 22px 44px -26px rgb(0 0 0 / 0.8), inset 0 1px 0 rgb(255 255 255 / 0.07); }
-.kb-app .prac-setup .ps-card-interactive:hover { translate: 0 -2px; }
-.kb-app .prac-setup .ps-card-selected { box-shadow: 0 0 0 2px var(--kb-blue), 0 22px 36px -24px rgb(29 78 216 / 0.7); }
-/* shorter laptop screens: the setup form fits without scrolling where it can */
-@media (min-width: 1024px) and (max-height: 820px) {
-  .kb-app .prac-setup { padding-block: 14px; }
-  .kb-app .prac-setup .ps-card { padding-block: 14px; }
-  .kb-app .prac-setup .space-y-8 > * + *, .kb-app .prac-setup .space-y-6 > * + *, .kb-app .prac-setup .space-y-5 > * + * { margin-top: 12px; }
-  .kb-app .prac-setup .mb-8, .kb-app .prac-setup .mb-6 { margin-bottom: 12px; }
-}
-
-
 /* ── Breakpoints ─────────────────────────────────────────────────────── */
 @media (max-width: 1023px) { .kb-app, .dash { --s: 1px; } }
 /* Between phone and laptop the layout stacks and scrolls, so there is no reason to shrink the text. */
@@ -584,8 +566,6 @@ html:not(.dark) .kb-app .kb-sky-bg::before {
 @media (min-width: 700px) and (max-width: 899px) { .kb-app, .dash { --s: 0.88px; } }
 @media (max-width: 639px) {
   .kb-journey ul { border-right: 0; }
-}
-@media (min-width: 768px) {
 }
 @media (min-width: 768px) and (max-width: 1279px) {
   .dash-subject-art { transform: scale(0.6); transform-origin: 100% 0; opacity: 0.8; }

@@ -160,15 +160,29 @@ export async function startVivaSession({ schoolClass, class: cls, subject, chapt
   return data;
 }
 
-export async function submitVivaAnswer(sessionId, { questionIndex, transcript, inputMode, responseMs }) {
+export async function submitVivaAnswer(sessionId, { questionIndex, transcript, audio, inputMode, responseMs, attempt }) {
   const r = await apiFetch(`/viva/session/${sessionId}/answer`, {
     method: "POST",
     headers: { "Content-Type": "application/json", ...getAuthHeaders() },
-    body: JSON.stringify({ questionIndex, transcript, inputMode, responseMs }),
+    body: JSON.stringify({ questionIndex, transcript, audio, inputMode, responseMs, attempt }),
+    signal: AbortSignal.timeout(25000),
   });
-  const data = await r.json();
-  if (!r.ok || !data.success) throw new Error(data.message || "Failed to evaluate viva answer");
+  const data = await r.json().catch(() => ({}));
+  if (!r.ok || !data.success) throw Object.assign(new Error(data.message || "That answer did not send. Try again."), { code: data.code });
   return data;
+}
+
+/** One of Elena's lines in the natural voice, as a base64 WAV. */
+export async function fetchVivaSpeech({ text, key }) {
+  const r = await apiFetch("/viva/speech", {
+    method: "POST",
+    headers: { "Content-Type": "application/json", ...getAuthHeaders() },
+    body: JSON.stringify({ text, key }),
+    signal: AbortSignal.timeout(12000),
+  });
+  const data = await r.json().catch(() => ({}));
+  if (!r.ok || !data.success) throw Object.assign(new Error(data.message || "Voice unavailable"), { code: data.code });
+  return data.audio;
 }
 
 export async function completeVivaSession(sessionId, { conversationLog, status = "completed" }) {

@@ -1,6 +1,8 @@
 // controllers/Viva.js — Viva Coach Oral Exam Simulator & Rubric/AI Evaluator
 import { refundFailedAi, reserveAi } from "../services/doubtQuota.js";
 import { awaitDoubtIndexes } from "../services/doubtIndexes.js";
+import { aiConfigured } from "../services/aiJson.js";
+import { MAX_AUDIO_CHARS, hearAnswer, isOurLine, line, lines, speak } from "../services/vivaAi.js";
 import VivaQuestion from "../models/VivaQuestion.js";
 import VivaSession from "../models/VivaSession.js";
 import { CLASS_10_VIVA_QUESTIONS } from "../data/class10VivaSeed.js";
@@ -132,10 +134,10 @@ function evaluateRubric(transcript, questionOrPoints = [], mode = "standard") {
   return { score, verdict, matchedPoints, missedPoints, feedback };
 }
 
+// Only for a deployment with an OpenAI key and no Gemini key.
 async function maybeEnhanceFeedbackWithAI(question, transcript, rubricResult) {
-  const geminiKey = (process.env.GEMINI_API_KEY || "").trim();
   const openaiKey = (process.env.OPENAI_API_KEY || "").trim();
-  if (!geminiKey && !openaiKey) return rubricResult.feedback;
+  if (!openaiKey) return rubricResult.feedback;
 
   const prompt = `You are Elena, a warm, sharp CBSE Class 10 Voice Tutor speaking aloud to a student.
 Question: "${question.question}"
@@ -156,50 +158,24 @@ Do NOT use markdown, bullet points, or asterisks, and do NOT tell them to "revie
   const timer = setTimeout(() => controller.abort(), 7000);
 
   try {
-    if (geminiKey) {
-      const models = [process.env.GEMINI_MODEL, "gemini-2.5-flash", "gemini-flash-latest"].filter(Boolean);
-      for (const model of models) {
-        const cleanModel = model.replace(/^models\//, "").trim();
-        const url = `https://generativelanguage.googleapis.com/v1beta/models/${cleanModel}:generateContent?key=${geminiKey}`;
-        const genConfig = { temperature: 0.35, maxOutputTokens: 600 };
-        if (cleanModel.includes("2.5")) {
-          genConfig.thinkingConfig = { thinkingBudget: 0 };
-        }
-        const r = await fetch(url, {
-          method: "POST",
-          headers: { "Content-Type": "application/json" },
-          signal: controller.signal,
-          body: JSON.stringify({
-            contents: [{ parts: [{ text: prompt }] }],
-            generationConfig: genConfig,
-          }),
-        });
-        if (r.ok) {
-          const data = await r.json();
-          const text = data?.candidates?.[0]?.content?.parts?.[0]?.text?.trim();
-          if (text && text.length >= 25) return text;
-        }
-      }
-    } else if (openaiKey) {
-      const r = await fetch("https://api.openai.com/v1/chat/completions", {
-        method: "POST",
-        headers: {
-          "Content-Type": "application/json",
-          Authorization: `Bearer ${openaiKey}`,
-        },
-        signal: controller.signal,
-        body: JSON.stringify({
-          model: process.env.OPENAI_MODEL || "gpt-4o-mini",
-          messages: [{ role: "user", content: prompt }],
-          temperature: 0.35,
-          max_tokens: 140,
-        }),
-      });
-      if (r.ok) {
-        const data = await r.json();
-        const text = data?.choices?.[0]?.message?.content?.trim();
-        if (text) return text;
-      }
+    const r = await fetch("https://api.openai.com/v1/chat/completions", {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json",
+        Authorization: `Bearer ${openaiKey}`,
+      },
+      signal: controller.signal,
+      body: JSON.stringify({
+        model: process.env.OPENAI_MODEL || "gpt-4o-mini",
+        messages: [{ role: "user", content: prompt }],
+        temperature: 0.35,
+        max_tokens: 140,
+      }),
+    });
+    if (r.ok) {
+      const data = await r.json();
+      const text = data?.choices?.[0]?.message?.content?.trim();
+      if (text) return text;
     }
   } catch {
     // Silent fallback to deterministic rubric feedback
@@ -208,6 +184,23 @@ Do NOT use markdown, bullet points, or asterisks, and do NOT tell them to "revie
   }
 
   return rubricResult.feedback;
+}
+
+const CONNECTORS = ["Next question.", "Here is another one.", "Okay, next."];
+const connector = (index, total) => (index === 0 ? "First question." : index === total - 1 ? "Last one." : CONNECTORS[(index - 1) % CONNECTORS.length]);
+const firstNameOf = (user) => String(user?.firstName || "").trim().split(/\s+/)[0] || "there";
+
+/** The fixed lines of a session, signed so the speech route will voice them. */
+function script(user, subject, questions) {
+  const say = (text) => line(user._id, text);
+  return {
+    ai: aiConfigured(),
+    greeting: say(`Hi ${firstNameOf(user)}, let's start your ${subject} practice.`),
+    questions: questions.map((q, i) => lines(user._id, `${connector(i, questions.length)} ${q.question}`)),
+    fillers: ["Okay, let me think.", "Got it.", "Alright, one moment."].map(say),
+    nudge: say("Take your time. Answer when you are ready, or ask me to repeat."),
+    missed: say("Sorry, I did not catch that. Could you say it again?"),
+  };
 }
 
 // ── GET /api/v1/viva/subjects?class=10 ───────────────────────────────────────
@@ -358,6 +351,7 @@ export const startSession = async (req, res) => {
       totalQuestions: chosen.length,
       mode,
       questions: sanitizedQuestions,
+      voice: script(req.user, subject, sanitizedQuestions),
     });
   } catch (err) {
     return fail(res, 500, err.message);
@@ -368,10 +362,15 @@ export const startSession = async (req, res) => {
 export const submitAnswer = async (req, res) => {
   const { sessionId } = req.params;
   const userId = req.user._id;
-  const { questionIndex, transcript, inputMode = "text", responseMs = 0 } = req.body;
+  const { questionIndex, transcript = "", audio, inputMode = "text", responseMs = 0, attempt = 0 } = req.body;
+  const typed = String(transcript || "").trim().slice(0, 4000);
+  const sound = audio?.data;
 
-  if (questionIndex === undefined || !transcript || !String(transcript).trim()) {
-    return fail(res, 400, "questionIndex and transcript are required");
+  if (audio && (audio.mimeType !== "audio/wav" || typeof sound !== "string" || !sound.startsWith("UklGR") || sound.length > MAX_AUDIO_CHARS)) {
+    return fail(res, 400, "The recording must be a WAV of at most about a minute");
+  }
+  if (questionIndex === undefined || (!typed && !sound)) {
+    return fail(res, 400, "questionIndex and an answer are required");
   }
 
   try {
@@ -384,27 +383,59 @@ export const submitAnswer = async (req, res) => {
     const question = await VivaQuestion.findById(qId).lean();
     if (!question) return fail(res, 404, "Viva question not found");
 
-    const rubricResult = evaluateRubric(transcript, question, session.mode);
-    // AI feedback uses one of today's AI messages. With none left, the rubric feedback is shown.
-    let feedback = rubricResult.feedback;
-    if (process.env.GEMINI_API_KEY || process.env.OPENAI_API_KEY) {
+    // Elena hears the audio itself. That uses one of today's AI messages.
+    let heard = null;
+    let outOfAi = false;
+    if (aiConfigured()) {
       await awaitDoubtIndexes();
       const ai = await reserveAi(req.user);
       if (ai.ok) {
-        feedback = await maybeEnhanceFeedbackWithAI(question, transcript, rubricResult);
-        if (feedback === rubricResult.feedback) await refundFailedAi(req.user, ai.day);
-      }
+        try {
+          heard = await hearAnswer({ question, mode: session.mode, audio: sound, text: typed, studentName: firstNameOf(req.user), askedBefore: Math.max(0, Number(attempt) || 0) });
+        } catch (error) {
+          console.error("Viva listening failed:", error.message);
+          await refundFailedAi(req.user, ai.day);
+        }
+      } else outOfAi = true;
     }
+
+    // Without it, the words the browser heard (or the student typed) are marked against the checklist.
+    if (!heard) {
+      if (!typed) {
+        return outOfAi
+          ? fail(res, 429, "You have used today's AI messages. Voice answers are marked from your device's captions or typing until midnight.", { code: "ai_daily_limit" })
+          : fail(res, 502, "Elena could not hear that clearly. Please say it again, or type it.", { code: "voice_unclear" });
+      }
+      const rubricResult = evaluateRubric(typed, question, session.mode);
+      let reply = rubricResult.feedback;
+      if (!aiConfigured() && process.env.OPENAI_API_KEY) {
+        await awaitDoubtIndexes();
+        const ai = await reserveAi(req.user);
+        if (ai.ok) {
+          reply = await maybeEnhanceFeedbackWithAI(question, typed, rubricResult);
+          if (reply === rubricResult.feedback) await refundFailedAi(req.user, ai.day);
+        }
+      }
+      heard = { ...rubricResult, intent: "answer", transcript: typed, reply };
+    }
+
+    // "Say that again", a hint, silence or "stop" are part of the conversation, not an answer to mark.
+    if (heard.intent !== "answer" && heard.intent !== "dont_know") {
+      const reply = heard.reply || (heard.intent === "unclear" ? "Sorry, I did not catch that. Could you say it again?" : "Sure.");
+      return res.json({ success: true, intent: heard.intent, transcript: heard.transcript, reply, say: lines(userId, reply) });
+    }
+    const verdict = heard.score >= 80 ? "excellent" : heard.score >= 60 ? "good" : "needs_polish";
+    const feedback = heard.reply || evaluateRubric(heard.transcript, question, session.mode).feedback;
 
     const evalEntry = {
       questionId: question._id,
       questionIndex: Number(questionIndex),
-      transcript: String(transcript).trim(),
-      inputMode,
-      score: rubricResult.score,
-      verdict: rubricResult.verdict,
-      matchedPoints: rubricResult.matchedPoints,
-      missedPoints: rubricResult.missedPoints,
+      transcript: heard.transcript || "(no answer)",
+      inputMode: inputMode === "voice" ? "voice" : "text",
+      score: heard.score,
+      verdict,
+      matchedPoints: heard.matchedPoints,
+      missedPoints: heard.missedPoints,
       feedback,
       responseMs: Number(responseMs) || 0,
     };
@@ -436,8 +467,14 @@ export const submitAnswer = async (req, res) => {
 
     await session.save();
 
+    const done = session.status === "completed";
     return res.json({
       success: true,
+      intent: heard.intent,
+      say: lines(userId, feedback),
+      closing: done
+        ? lines(userId, `That is all ${session.totalQuestions} questions, ${firstNameOf(req.user)}. You scored ${session.overallScore} percent. Let's see how you did.`)
+        : null,
       evaluation: evalEntry,
       modelAnswer: question.modelAnswer,
       examinerTip: question.examinerTip,
@@ -449,6 +486,22 @@ export const submitAnswer = async (req, res) => {
     });
   } catch (err) {
     return fail(res, 500, err.message);
+  }
+};
+
+// ── POST /api/v1/viva/speech (Auth required) ─────────────────────────────────
+export const speech = async (req, res) => {
+  const { text, key } = req.body || {};
+  if (typeof text !== "string" || !text.trim() || text.length > 700 || !isOurLine(req.user._id, text, key)) {
+    return fail(res, 403, "Only Elena's own lines can be voiced");
+  }
+  if (!aiConfigured()) return fail(res, 503, "Natural voice is not set up", { code: "no_voice" });
+  try {
+    return res.json({ success: true, mimeType: "audio/wav", audio: await speak(text) });
+  } catch (error) {
+    console.error("Viva speech failed:", error.message);
+    // busy or briefly failing: the next line may well work
+    return fail(res, 502, "Voice is unavailable right now", { code: "voice_busy" });
   }
 };
 

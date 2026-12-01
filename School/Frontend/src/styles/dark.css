@@ -114,8 +114,7 @@ html.dark .lesson-chip { background: rgb(8 13 29 / 0.88); color: color-mix(in sr
 html.dark .pg-drop-panel { border-color: rgb(165 185 255 / 0.18); box-shadow: 0 28px 56px -22px rgb(0 0 0 / 0.85); }
 
 /* Main actions keep the deep blue with white text, as in the sidebar; the lifted blue is for text and marks. */
-html.dark :is(.btn-primary, .btn-3d-primary):not(:disabled) { background: linear-gradient(180deg, #2f66e8, #1c47c4) #2455cf; color: #fff; }
-html.dark .btn-3d-primary:not(:disabled) { box-shadow: 0 4px 0 #102a73, 0 10px 22px -12px rgb(47 102 232 / 0.8); }
+html.dark .btn-primary:not(:disabled) { background: linear-gradient(180deg, #2f66e8, #1c47c4) #2455cf; color: #fff; }
 
 /* School pages carry a marigold brand; at night it is a light marigold. */
 html.dark .school-page { --brand: 255 203 107; --brand-hover: 255 220 150; --brand-soft: 58 42 12; --brand-fg: 28 18 2; }

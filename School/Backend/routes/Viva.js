@@ -11,17 +11,20 @@ import {
   getResult,
   getHistory,
   getStats,
+  speech,
 } from "../controllers/Viva.js";
 
 const router = express.Router();
 
 const vivaLimiter = rateLimit({ name: "viva", windowMs: 60_000, max: 120 });
+const speechLimiter = rateLimit({ name: "viva-speech", windowMs: 60_000, max: 90 });
 
 // Public catalog
 router.get("/subjects", vivaLimiter, getSubjects);
 router.get("/chapters", vivaLimiter, getChapters);
 
 // Auth-protected student viva sessions
+router.post("/speech", auth, speechLimiter, speech);
 router.post("/session/start", auth, vivaLimiter, startSession);
 router.post("/session/:sessionId/answer", auth, vivaLimiter, submitAnswer);
 router.post("/session/:sessionId/complete", auth, vivaLimiter, completeSession);

@@ -51,12 +51,27 @@ export default function Dropdown({ label, value, options, onChange, className = 
     }
   };
 
-  // Opens under its button, slid sideways as far as needed to stay inside the window.
+  // Opens under its button, or over it where there is more room, inside the window and any scrolling parent.
   const keepOnScreen = useCallback((panel) => {
     if (!panel) return;
-    const from = root.current.getBoundingClientRect().left;
-    const left = Math.max(12, Math.min(from, document.documentElement.clientWidth - panel.offsetWidth - 12));
-    panel.style.left = `${left - from}px`;
+    const box = root.current.getBoundingClientRect();
+    const left = Math.max(12, Math.min(box.left, document.documentElement.clientWidth - panel.offsetWidth - 12));
+    panel.style.left = `${left - box.left}px`;
+    let top = 0;
+    let bottom = window.innerHeight;
+    for (let node = root.current.parentElement; node; node = node.parentElement) {
+      if (!/auto|scroll|hidden/.test(getComputedStyle(node).overflowY)) continue;
+      const clip = node.getBoundingClientRect();
+      top = Math.max(top, clip.top);
+      bottom = Math.min(bottom, clip.bottom);
+      break;
+    }
+    const below = bottom - box.bottom - 16;
+    const above = box.top - top - 16;
+    const up = below < Math.min(panel.offsetHeight, 260) && above > below;
+    panel.classList.toggle("is-up", up);
+    // the heading above the list takes about 40px of the room
+    panel.querySelector("ul").style.maxHeight = `${Math.max(Math.min((up ? above : below) - 40, 420), 132)}px`;
   }, []);
 
   const mark = (option) => option?.icon && <i aria-hidden="true">{createElement(option.icon)}</i>;

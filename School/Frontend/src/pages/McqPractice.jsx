@@ -1,19 +1,13 @@
 // pages/McqPractice.jsx
-// Full MCQ engine — setup → question loop → results screen
-// Features: 3D perspective card transitions, tactile 3D action buttons (Previous on Left, Next/Confirm on Right),
-// right pop-in badges, 3s auto-advance countdown with pause controls, interactive mistake review modal, and past history.
+// MCQ practice: set up, answer one question at a time, then review. Layout lives in PracticeKit.
 import { haptic } from "../native";
 import { useCallback, useEffect, useRef, useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import { motion as Motion, AnimatePresence } from "framer-motion";
 import { Helmet } from "react-helmet-async";
 import {
-  FiArrowLeft, FiArrowRight, FiCheckCircle, FiXCircle, FiZap,
-  FiClock, FiBookOpen, FiAward, FiRotateCcw, FiInfo, FiChevronDown,
-  FiFilter, FiX, FiPause, FiPlay, FiList, FiEye, FiAlertCircle,
-  FiChevronLeft, FiChevronRight
+  FiArrowLeft, FiArrowRight, FiBookOpen, FiCheck, FiCheckCircle, FiClock, FiInfo, FiList, FiRotateCcw, FiX, FiXCircle, FiZap, FiAlertCircle,
 } from "react-icons/fi";
-import { Eyebrow, Accent } from "../components/ui/Brandmarks";
 import {
   fetchSubjects,
   fetchChapters,
@@ -23,6 +17,7 @@ import {
   getMcqHistory
 } from "../utils/practiceApi";
 import "../styles/practice-studio.css";
+import { Choice, PracticeSetup, Results, SessionBar } from "../components/practice/PracticeKit";
 
 const hasAuth = () =>
   Boolean(localStorage.getItem("kanthastSchoolToken") && localStorage.getItem("kanthastSchoolUser"));
@@ -32,205 +27,59 @@ const DIFF_LABELS = { 1: "Easy", 2: "Medium", 3: "Hard" };
 const DIFF_CLASSES = { 1: "diff-easy", 2: "diff-medium", 3: "diff-hard" };
 const COUNT_OPTIONS = [5, 10, 15, 20];
 
-// ── 3D Card Transition Variants ───────────────────────────────────────────────
 const cardVariants = {
-  enter: (dir) => ({
-    x: dir > 0 ? 120 : -120,
-    rotateY: dir > 0 ? 16 : -16,
-    opacity: 0,
-    scale: 0.95,
-  }),
-  center: {
-    x: 0,
-    rotateY: 0,
-    opacity: 1,
-    scale: 1,
-    transition: {
-      type: "spring",
-      stiffness: 320,
-      damping: 26,
-    },
-  },
-  exit: (dir) => ({
-    x: dir > 0 ? -120 : 120,
-    rotateY: dir > 0 ? -16 : 16,
-    opacity: 0,
-    scale: 0.95,
-    transition: {
-      duration: 0.22,
-      ease: [0.22, 1, 0.36, 1],
-    },
-  }),
+  enter: (dir) => ({ x: dir > 0 ? 48 : -48, opacity: 0 }),
+  center: { x: 0, opacity: 1, transition: { type: "spring", stiffness: 340, damping: 32 } },
+  exit: (dir) => ({ x: dir > 0 ? -48 : 48, opacity: 0, transition: { duration: 0.16 } }),
 };
 
-// ── Utility: score ring SVG ───────────────────────────────────────────────────
-function ScoreRing({ score, size = 120 }) {
-  const r = 48;
-  const C = 2 * Math.PI * r;
-  const offset = C * (1 - score / 100);
-  const color =
-    score >= 80 ? "rgb(var(--positive))" :
-    score >= 50 ? "rgb(var(--caution))" :
-    "rgb(var(--critical))";
-
-  return (
-    <svg width={size} height={size} viewBox="0 0 110 110" aria-hidden="true">
-      <circle className="score-ring-track" cx="55" cy="55" r={r} />
-      <Motion.circle
-        className="score-ring-fill"
-        cx="55" cy="55" r={r}
-        stroke={color}
-        strokeDasharray={C}
-        initial={{ strokeDashoffset: C }}
-        animate={{ strokeDashoffset: offset }}
-        transition={{ duration: 1.2, ease: [0.22, 1, 0.36, 1] }}
-        style={{ transformOrigin: "55px 55px" }}
-      />
-      <text
-        x="55" y="58"
-        textAnchor="middle"
-        fontSize="20"
-        fontWeight="800"
-        fontFamily="inherit"
-        fill={color}
-        style={{ fontVariantNumeric: "tabular-nums" }}
-      >
-        {score}%
-      </text>
-    </svg>
-  );
-}
-
-// ── Streak badge ──────────────────────────────────────────────────────────────
 function StreakBadge({ streak }) {
-  if (streak < 2) return null;
   return (
-    <Motion.div
-      key={streak}
-      className="streak-pop inline-flex items-center gap-1 bg-caution-soft text-caution border border-caution/30 rounded-full px-3 py-1 text-mini font-bold"
-      initial={{ opacity: 0, scale: 0.4 }}
-      animate={{ opacity: 1, scale: 1 }}
-      exit={{ opacity: 0, scale: 0.4 }}
-      transition={{ type: "spring", stiffness: 400, damping: 20 }}
-    >
-      🔥 {streak} in a row!
-    </Motion.div>
+    <Motion.span className="kp-streak" initial={{ opacity: 0, scale: 0.5 }} animate={{ opacity: 1, scale: 1 }} exit={{ opacity: 0, scale: 0.5 }} transition={{ type: "spring", stiffness: 420, damping: 20 }}>
+      <span aria-hidden="true">🔥</span> {streak} in a row
+    </Motion.span>
   );
 }
 
-// ── Option Card with Right Pop-in Badge ────────────────────────────────────────
-function OptionCard({ letter, text, state, onClick, disabled }) {
-  const isCorrect = state === "correct" || state === "correct-unselected";
-  const isIncorrect = state === "incorrect";
-
+function OptionCard({ letter, text, state, onClick, locked }) {
+  const mark = state === "correct" || state === "correct-unselected" ? "Correct" : state === "incorrect" ? "Your answer" : null;
   return (
     <button
-      className="mcq-option w-full text-left relative flex items-center justify-between"
+      type="button"
+      className="kp-option"
       data-state={state || undefined}
-      onClick={!disabled ? onClick : undefined}
-      disabled={disabled && !state}
+      onClick={locked ? undefined : onClick}
+      aria-disabled={locked}
       aria-pressed={state === "selected"}
-      aria-label={`Option ${letter}: ${text}`}
+      aria-label={`Option ${letter}: ${text}${mark ? `. ${mark}` : ""}`}
     >
-      <div className="flex items-start gap-3 flex-1 min-w-0 pr-2">
-        <span className="mcq-letter flex-shrink-0 mt-0.5" aria-hidden="true">{letter}</span>
-        <span className="text-sm leading-snug text-ink">{text}</span>
-      </div>
-
-      {/* Pop-in badges from the right side */}
-      {isCorrect && (
-        <span className="correct-pop-badge flex-shrink-0 inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-positive/15 text-positive text-mini font-bold border border-positive/30 shadow-sm">
-          <FiCheckCircle size={14} /> Correct
-        </span>
-      )}
-
-      {isIncorrect && (
-        <span className="correct-pop-badge flex-shrink-0 inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-critical/15 text-critical text-mini font-bold border border-critical/30 shadow-sm">
-          <FiXCircle size={14} /> Your answer
-        </span>
-      )}
+      <kbd aria-hidden="true">{letter}</kbd>
+      <span>{text}</span>
+      {mark && <em>{state === "incorrect" ? <FiXCircle aria-hidden="true" /> : <FiCheckCircle aria-hidden="true" />} {mark}</em>}
     </button>
   );
 }
 
-// ── Explanation Panel with Auto-advance Progress ──────────────────────────────
-function ExplanationPanel({ feedback, shuffleSeed, autoAdvanceSeconds, isPaused, onTogglePause, onHoverPause }) {
-  if (!feedback) return null;
-
-  const correctShuffledIndex = shuffleSeed
-    ? shuffleSeed.indexOf(feedback.correctIndex)
-    : feedback.correctIndex;
-  const correctLetter = LETTERS[correctShuffledIndex] || "?";
-
+function ExplanationPanel({ feedback, shuffleSeed }) {
+  const correct = shuffleSeed ? shuffleSeed.indexOf(feedback.correctIndex) : feedback.correctIndex;
   return (
-    <AnimatePresence>
-      <Motion.div
-        className="explanation-card mt-4 overflow-hidden relative"
-        style={{ background: feedback.isCorrect ? "rgb(var(--positive-soft))" : "rgb(var(--critical-soft))" }}
-        initial={{ opacity: 0, y: 14, height: 0 }}
-        animate={{ opacity: 1, y: 0, height: "auto" }}
-        exit={{ opacity: 0, y: 14, height: 0 }}
-        transition={{ duration: 0.3, ease: [0.22, 1, 0.36, 1] }}
-        onMouseEnter={() => onHoverPause?.(true)}
-      >
-        {/* Countdown header bar */}
-        {autoAdvanceSeconds != null && (
-          <div className="flex items-center justify-between mb-3 pb-2 border-b border-line/40">
-            <div className="flex items-center gap-2">
-              <span className="w-2 h-2 rounded-full bg-current animate-pulse" />
-              <span className="text-micro font-bold tracking-wide">
-                {isPaused
-                  ? "Auto-advance paused — read at your own pace"
-                  : `Next question in ${autoAdvanceSeconds}s…`}
-              </span>
-            </div>
-            <button
-              type="button"
-              onClick={onTogglePause}
-              className="text-micro font-bold px-2 py-0.5 rounded-md border border-current/30 hover:bg-current/10 transition flex items-center gap-1"
-            >
-              {isPaused ? <><FiPlay size={10} /> Resume</> : <><FiPause size={10} /> Pause</>}
-            </button>
-          </div>
-        )}
-
-        {/* Verdict line */}
-        <div className="flex items-center gap-2 mb-2.5">
-          {feedback.isCorrect
-            ? <FiCheckCircle className="text-positive flex-shrink-0" size={18} />
-            : <FiXCircle className="text-critical flex-shrink-0" size={18} />
-          }
-          <span className={`text-sm font-bold ${feedback.isCorrect ? "text-positive" : "text-critical"}`}>
-            {feedback.isCorrect
-              ? "Correct! Well done."
-              : `The correct answer is Option ${correctLetter}: ${feedback.correctText}`}
-          </span>
-        </div>
-
-        {/* Distractor note */}
-        {!feedback.isCorrect && feedback.distractorNote && (
-          <div className="mb-2.5 p-2 rounded-lg bg-critical/10 border border-critical/20">
-            <p className="text-mini text-ink-muted leading-relaxed">
-              <strong className="text-critical font-semibold">Traps to avoid: </strong>
-              {feedback.distractorNote}
-            </p>
-          </div>
-        )}
-
-        {/* Main explanation */}
-        <div className="flex gap-2">
-          <FiInfo className="text-ink-subtle flex-shrink-0 mt-0.5" size={14} />
-          <p className="text-sm text-ink-muted leading-relaxed">{feedback.explanation}</p>
-        </div>
-
-        {/* Key concept pill */}
-        {feedback.keyConcept && (
-          <div className="mt-3 inline-flex items-center gap-1.5 bg-brand-soft text-brand rounded-full px-3 py-1 text-mini font-semibold">
-            <FiZap size={11} /> {feedback.keyConcept}
-          </div>
-        )}
-      </Motion.div>
-    </AnimatePresence>
+    <Motion.div
+      className={`kp-explain ${feedback.isCorrect ? "is-right" : "is-wrong"}`}
+      role="status"
+      initial={{ opacity: 0, y: 12 }}
+      animate={{ opacity: 1, y: 0 }}
+      transition={{ duration: 0.28, ease: [0.22, 1, 0.36, 1] }}
+      // On a short screen the explanation arrives below the fold.
+      onAnimationComplete={() => document.querySelector(".kp-explain")?.scrollIntoView({ block: "nearest", behavior: "smooth" })}
+    >
+      <h3>
+        {feedback.isCorrect ? <FiCheckCircle aria-hidden="true" /> : <FiXCircle aria-hidden="true" />}
+        {feedback.isCorrect ? "Correct. Well done." : `The answer is ${LETTERS[correct] || "?"}: ${feedback.correctText}`}
+      </h3>
+      {!feedback.isCorrect && feedback.distractorNote && <p><b>Why it tempts: </b>{feedback.distractorNote}</p>}
+      <p>{feedback.explanation}</p>
+      {feedback.keyConcept && <span><FiZap aria-hidden="true" /> {feedback.keyConcept}</span>}
+    </Motion.div>
   );
 }
 
@@ -485,106 +334,53 @@ function ResultsScreen({ result, onRestart, subject }) {
 
   if (!result) {
     return (
-      <div className="max-w-lg mx-auto text-center py-20">
-        <div className="inline-block animate-spin w-8 h-8 border-3 border-brand border-t-transparent rounded-full mb-3" />
-        <p className="text-sm font-semibold text-ink-muted">Calculating your score…</p>
+      <div className="dash kp kp-results is-solo" role="status">
+        <div className="kp-empty"><span className="kp-spin" aria-hidden="true" /> Calculating your score…</div>
       </div>
     );
   }
 
   const { score, correctCount, totalQuestions, timeTakenMs, review = [] } = result;
-  const incorrectCount = totalQuestions - correctCount;
-  const minutes = timeTakenMs ? Math.floor(timeTakenMs / 60000) : null;
-  const seconds = timeTakenMs ? Math.round((timeTakenMs % 60000) / 1000) : null;
-
-  const verdict =
-    score >= 80 ? { text: "Excellent work!", color: "text-positive", emoji: "🏆" } :
-    score >= 60 ? { text: "Good effort!", color: "text-caution", emoji: "👍" } :
-    { text: "Keep practising!", color: "text-critical", emoji: "💪" };
+  const wrong = totalQuestions - correctCount;
+  const total = timeTakenMs ? Math.round(timeTakenMs / 1000) : null;
 
   return (
     <>
-      <Motion.div
-        className="max-w-lg mx-auto text-center py-8"
-        initial={{ opacity: 0, scale: 0.95 }}
-        animate={{ opacity: 1, scale: 1 }}
-        transition={{ duration: 0.5, ease: [0.22, 1, 0.36, 1] }}
-      >
-        <div className="text-5xl mb-3">{verdict.emoji}</div>
-        <h2 className="text-2xl font-extrabold font-display text-ink mb-1">{verdict.text}</h2>
-        <p className="text-ink-muted mb-6">{subject} practice session complete</p>
-
-        {/* Score ring */}
-        <div className="flex justify-center mb-6">
-          <ScoreRing score={score} size={140} />
-        </div>
-
-        {/* Clickable Stats Cards */}
-        <div className="grid grid-cols-3 gap-3 mb-4 text-center">
-          {/* Correct Button Card */}
-          <button
-            type="button"
-            onClick={() => setReviewFilter("correct")}
-            className="clickable-stat-card rounded-card border border-positive/40 bg-surface p-3.5 text-center group"
-            title="Click to review correct questions"
-          >
-            <p className="text-2xl font-extrabold font-display text-positive tabular-nums">{correctCount}</p>
-            <p className="text-mini font-semibold text-positive mt-0.5 flex items-center justify-center gap-1">
-              Correct <FiArrowRight size={10} className="group-hover:translate-x-0.5 transition-transform" />
-            </p>
-          </button>
-
-          {/* Incorrect Button Card */}
-          <button
-            type="button"
-            onClick={() => setReviewFilter("incorrect")}
-            className="clickable-stat-card rounded-card border border-critical/40 bg-surface p-3.5 text-center group"
-            title="Click to review mistakes"
-          >
-            <p className="text-2xl font-extrabold font-display text-critical tabular-nums">{incorrectCount}</p>
-            <p className="text-mini font-semibold text-critical mt-0.5 flex items-center justify-center gap-1">
-              Incorrect <FiArrowRight size={10} className="group-hover:translate-x-0.5 transition-transform" />
-            </p>
-          </button>
-
-          {/* Time Taken Card */}
-          <div className="rounded-card border border-line bg-surface p-3.5 text-center">
-            <p className="text-2xl font-extrabold font-display text-ink tabular-nums">
-              {minutes != null ? `${minutes}:${String(seconds).padStart(2, "0")}` : "—"}
-            </p>
-            <p className="text-mini text-ink-subtle mt-0.5">Time taken</p>
-          </div>
-        </div>
-
-        <p className="text-micro text-ink-subtle mb-8 flex items-center justify-center gap-1">
-          <FiEye size={12} /> Tap <strong>Correct</strong> or <strong>Incorrect</strong> above to review questions
-        </p>
-
-        {/* Actions with 3D tactile buttons */}
-        <div className="flex flex-col sm:flex-row gap-3 justify-center">
-          <button onClick={onRestart} className="btn-3d btn-3d-primary flex items-center gap-2">
-            <FiRotateCcw size={16} /> Practice again
-          </button>
-          <button
-            onClick={() => setReviewFilter("all")}
-            className="btn-3d btn-3d-secondary flex items-center gap-2"
-          >
-            <FiList size={16} /> Review all questions
-          </button>
-          <Link to="/practice" className="btn-secondary flex items-center gap-2 justify-center">
-            <FiArrowLeft size={16} /> Studio
-          </Link>
-        </div>
-      </Motion.div>
-
-      {/* Review Modal popup */}
+      <Results
+        score={score}
+        scoreLabel="Score"
+        headline={score >= 80 ? "Excellent work!" : score >= 60 ? "Good effort!" : "Keep practising"}
+        line={wrong ? `${subject}: review the ${wrong === 1 ? "one you missed" : `${wrong} you missed`} while the question is still fresh.` : `${subject}: every answer right.`}
+        stats={[
+          { label: "Correct", value: correctCount, tone: "good", onClick: () => setReviewFilter("correct") },
+          { label: "To review", value: wrong, tone: "low", onClick: () => setReviewFilter("incorrect") },
+          { label: "Time", value: total === null ? "—" : `${Math.floor(total / 60)}:${String(total % 60).padStart(2, "0")}` },
+        ]}
+        actions={(
+          <>
+            <button type="button" onClick={onRestart} className="kb-btn is-primary"><FiRotateCcw aria-hidden="true" /> Practise again</button>
+            <button type="button" onClick={() => setReviewFilter("all")} className="kb-btn"><FiList aria-hidden="true" /> Review answers</button>
+            <Link to="/practice" className="kb-btn"><FiArrowLeft aria-hidden="true" /> Studio</Link>
+          </>
+        )}
+        side={review.length > 0 && (
+          <section className="kb-card kp-side" aria-label="Question by question">
+            <h2>Question by question</h2>
+            <ol>
+              {review.map((item, i) => (
+                <li key={item.questionId || i} data-mark={item.isCorrect ? "right" : "wrong"}>
+                  <button type="button" onClick={() => setReviewFilter(item.isCorrect ? "correct" : "incorrect")}>
+                    <i aria-hidden="true">{item.isCorrect ? <FiCheck /> : <FiX />}</i>
+                    <span><span className="sr-only">{item.isCorrect ? "Correct: " : "Missed: "}</span>{item.stem}</span>
+                  </button>
+                </li>
+              ))}
+            </ol>
+          </section>
+        )}
+      />
       {reviewFilter && (
-        <ReviewModal
-          review={review}
-          initialFilter={reviewFilter}
-          onClose={() => setReviewFilter(null)}
-          subjectTitle={subject}
-        />
+        <ReviewModal review={review} initialFilter={reviewFilter} onClose={() => setReviewFilter(null)} subjectTitle={subject} />
       )}
     </>
   );
@@ -592,7 +388,7 @@ function ResultsScreen({ result, onRestart, subject }) {
 
 // ── Session Picker with History ───────────────────────────────────────────────
 function SessionPicker({ onStart, loading: starting }) {
-  const [selectedClass, setSelectedClass] = useState("10");
+  const selectedClass = "10"; // the only class with questions so far
   const [subjects, setSubjects] = useState([]);
   const [chapters, setChapters] = useState([]);
   const [loadingSubjects, setLoadingSubjects] = useState(true);
@@ -602,7 +398,6 @@ function SessionPicker({ onStart, loading: starting }) {
   const [mode, setMode] = useState("practice");
   const [difficulty, setDifficulty] = useState("mixed");
   const [count, setCount] = useState(10);
-  const [showFilters, setShowFilters] = useState(false);
 
   // Recent MCQ attempts history
   const [history, setHistory] = useState([]);
@@ -679,664 +474,198 @@ function SessionPicker({ onStart, loading: starting }) {
   };
 
   const selectedSubjectInfo = subjects.find((s) => s.subject === subject);
+  const chapterTitle = chapters.find((c) => String(c.chapterNo) === String(chapterNo))?.chapterTitle;
 
   return (
-    <Motion.div
-      className="max-w-lg mx-auto py-6"
-      initial={{ opacity: 0, y: 16 }}
-      animate={{ opacity: 1, y: 0 }}
-      transition={{ duration: 0.4, ease: [0.22, 1, 0.36, 1] }}
-    >
-      <div className="mb-6">
-        <Link to="/practice" className="inline-flex items-center gap-1.5 text-xs font-bold text-ink-muted hover:text-ink transition-colors">
-          <FiArrowLeft size={14} /> Practice Studio
-        </Link>
-        <div className="mt-4">
-          <Eyebrow icon={FiZap}>Active Recall</Eyebrow>
-          <h1 className="text-3xl font-extrabold font-display text-ink tracking-tight mt-2">
-            MCQ <Accent after=".">Practice</Accent>
-          </h1>
-          <p className="text-sm text-ink-muted mt-1.5">
-            One question at a time, with instant feedback and mistake review.
-          </p>
-        </div>
-      </div>
-
-      <div className="ps-card p-6 space-y-5">
-        {/* Class selector dropdown */}
-        <div>
-          <div className="flex items-center justify-between mb-1.5">
-            <label className="label mb-0">Class</label>
-            <span className="text-micro font-semibold uppercase tracking-[0.08em] px-2 py-0.5 rounded-full bg-brand-soft text-brand">
-              Class X Live
-            </span>
-          </div>
-          <div className="relative">
-            <select
-              className="field appearance-none pr-10 cursor-pointer font-medium"
-              value={selectedClass}
-              onChange={(e) => setSelectedClass(e.target.value)}
-            >
-              <option value="10">Class 10 (Available)</option>
-              <option value="9" disabled>Class 9 (Coming soon)</option>
-              <option value="11" disabled>Class 11 (Coming soon)</option>
-              <option value="12" disabled>Class 12 (Coming soon)</option>
-            </select>
-            <div className="pointer-events-none absolute inset-y-0 right-0 flex items-center px-3 text-ink-subtle">
-              <FiChevronDown size={16} />
-            </div>
-          </div>
-          <p className="text-micro text-ink-subtle mt-1.5">
-            Only Class X questions are available currently. All students can practice this material.
-          </p>
-        </div>
-
-        {/* Subject picker */}
-        <div>
-          <label className="label">Subject</label>
-          {loadingSubjects ? (
-            <div className="h-11 rounded-control bg-surface-sunken animate-pulse" />
-          ) : subjects.length === 0 ? (
-            <div className="rounded-control border border-line bg-surface-sunken p-4 text-center">
-              <p className="text-sm text-ink-muted mb-2">No subjects loaded yet.</p>
-              <button
-                type="button"
-                onClick={() => loadSubjects(selectedClass)}
-                className="btn-secondary text-sm py-1.5 px-3"
-              >
-                Reload questions
-              </button>
-            </div>
-          ) : (
-            <div className="grid grid-cols-2 gap-2">
-              {subjects.map((s) => (
-                <button
-                  key={s.subject}
-                  onClick={() => setSubject(s.subject)}
-                  className={`flex flex-col items-start p-3 rounded-control border text-left transition-colors duration-fast ${
-                    subject === s.subject
-                      ? "border-brand bg-brand-soft"
-                      : "border-line bg-surface-sunken hover:border-brand/50"
-                  }`}
-                >
-                  <span className="text-sm font-semibold text-ink leading-snug">{s.subject}</span>
-                  <span className="text-micro text-ink-subtle mt-0.5">
-                    {s.questionCount} questions
-                  </span>
-                </button>
-              ))}
-            </div>
-          )}
-        </div>
-
-        {/* Chapter picker (optional) */}
-        {chapters.length > 0 && (
-          <div>
-            <label className="label">Chapter (optional — leave blank for all)</label>
-            <select
-              className="field"
-              value={chapterNo}
-              onChange={(e) => setChapterNo(e.target.value)}
-            >
-              <option value="">All chapters ({selectedSubjectInfo?.questionCount || "?"} questions)</option>
-              {chapters.map((c) => (
-                <option key={c.chapterNo} value={c.chapterNo}>
-                  Ch {c.chapterNo}: {c.chapterTitle} ({c.questionCount}Q)
-                </option>
-              ))}
-            </select>
-          </div>
-        )}
-
-        {/* Advanced filters toggle */}
-        <div>
-          <button
-            onClick={() => setShowFilters((p) => !p)}
-            className="flex items-center gap-2 text-sm font-semibold text-ink-muted hover:text-ink transition"
-          >
-            <FiFilter size={14} />
-            Advanced options
-            <FiChevronDown
-              size={14}
-              className={`transition-transform duration-fast ${showFilters ? "rotate-180" : ""}`}
-            />
-          </button>
-
-          <AnimatePresence>
-            {showFilters && (
-              <Motion.div
-                initial={{ opacity: 0, height: 0 }}
-                animate={{ opacity: 1, height: "auto" }}
-                exit={{ opacity: 0, height: 0 }}
-                transition={{ duration: 0.25, ease: [0.22, 1, 0.36, 1] }}
-                className="pt-4 space-y-4"
-              >
-                <div>
-                  <label className="label">Mode</label>
-                  <div className="lq-track lq-soft grid grid-cols-2" data-liquid="" role="group" aria-label="Mode">
-                    <button
-                      onClick={() => setMode("practice")}
-                      aria-pressed={mode === "practice"}
-                      className={`p-3 rounded-control border text-left transition-colors duration-fast ${
-                        mode === "practice"
-                          ? "border-brand bg-brand-soft"
-                          : "border-line bg-surface-sunken"
-                      }`}
-                    >
-                      <p className="text-sm font-semibold text-ink">Practice</p>
-                      <p className="text-micro text-ink-subtle mt-0.5">Instant feedback & explanations</p>
-                    </button>
-                    <button
-                      onClick={() => setMode("test")}
-                      aria-pressed={mode === "test"}
-                      className={`p-3 rounded-control border text-left transition-colors duration-fast ${
-                        mode === "test"
-                          ? "border-brand bg-brand-soft"
-                          : "border-line bg-surface-sunken"
-                      }`}
-                    >
-                      <p className="text-sm font-semibold text-ink">Exam mode</p>
-                      <p className="text-micro text-ink-subtle mt-0.5">Results only at the end</p>
-                    </button>
-                  </div>
-                </div>
-
-                <div>
-                  <label className="label">Difficulty</label>
-                  <div className="lq-track lq-soft flex" data-liquid="" role="group" aria-label="Difficulty">
-                    {["mixed", "easy", "medium", "hard"].map((d) => (
-                      <button
-                        key={d}
-                        onClick={() => setDifficulty(d)}
-                        aria-pressed={difficulty === d}
-                        className={`flex-1 py-2 rounded-control text-sm font-semibold capitalize transition-colors duration-fast border ${
-                          difficulty === d
-                            ? "border-brand bg-brand-soft text-brand"
-                            : "border-line bg-surface-sunken text-ink-muted hover:border-brand/50"
-                        }`}
-                      >
-                        {d}
-                      </button>
-                    ))}
-                  </div>
-                </div>
-
-                <div>
-                  <label className="label">Number of questions</label>
-                  <div className="lq-track lq-soft flex" data-liquid="" role="group" aria-label="Number of questions">
-                    {COUNT_OPTIONS.map((n) => (
-                      <button
-                        key={n}
-                        onClick={() => setCount(n)}
-                        aria-pressed={count === n}
-                        className={`flex-1 py-2 rounded-control text-sm font-bold tabular-nums transition-colors duration-fast border ${
-                          count === n
-                            ? "border-brand bg-brand-soft text-brand"
-                            : "border-line bg-surface-sunken text-ink-muted hover:border-brand/50"
-                        }`}
-                      >
-                        {n}
-                      </button>
-                    ))}
-                  </div>
-                </div>
-              </Motion.div>
-            )}
-          </AnimatePresence>
-        </div>
-
-        {/* 3D Start Button */}
-        <button
-          className="btn-3d btn-3d-primary w-full"
-          onClick={handleStart}
-          disabled={!subject || starting}
-        >
-          {starting ? (
-            <span className="inline-flex items-center gap-2">
-              <svg className="animate-spin w-4 h-4" viewBox="0 0 24 24" fill="none">
-                <circle className="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" strokeWidth="4" />
-                <path className="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4z" />
-              </svg>
-              Loading questions…
-            </span>
-          ) : (
-            <span className="flex items-center gap-2 justify-center">
-              <FiZap size={16} /> Start {count} questions
-            </span>
-          )}
-        </button>
-      </div>
-
-      {/* ── Recent MCQ Attempts History Section ──────────────────────────────── */}
-      <div className="mt-10">
-        <div className="flex items-center justify-between mb-3.5">
-          <h2 className="text-base font-bold font-display text-ink flex items-center gap-2">
-            <FiClock size={16} className="text-brand" /> Recent MCQ Attempts
-          </h2>
-          {history.length > 0 && (
-            <span className="text-micro font-semibold text-ink-subtle">
-              {history.length} completed
-            </span>
-          )}
-        </div>
-
-        {loadingHistory ? (
-          <div className="rounded-card border border-line bg-surface p-6 text-center">
-            <div className="inline-block animate-spin w-5 h-5 border-2 border-brand border-t-transparent rounded-full mb-2" />
-            <p className="text-xs text-ink-muted">Loading your past attempts…</p>
-          </div>
-        ) : history.length === 0 ? (
-          <div className="rounded-card border border-line bg-surface p-6 text-center">
-            <p className="text-sm font-semibold text-ink mb-1">No practice attempts yet</p>
-            <p className="text-xs text-ink-muted max-w-xs mx-auto">
-              Choose your subject above and start your first test. Your scores and reviews will be saved here.
-            </p>
-          </div>
-        ) : (
-          <div className="rounded-card border border-line bg-surface shadow-e1 divide-y divide-line overflow-hidden">
-            {history.slice(0, 6).map((session) => {
-              const scorePct = session.score ?? 0;
-              const isGood = scorePct >= 70;
-              const dateStr = session.completedAt
-                ? new Date(session.completedAt).toLocaleDateString("en-IN", {
-                    day: "numeric",
-                    month: "short",
-                    hour: "2-digit",
-                    minute: "2-digit",
-                  })
-                : "—";
-
-              return (
-                <div key={session._id} className="p-4 flex items-center justify-between gap-3 hover:bg-surface-sunken/40 transition">
-                  <div className="min-w-0 flex-1">
-                    <div className="flex items-center gap-2">
-                      <span className="text-sm font-bold text-ink truncate">{session.subject}</span>
-                      <span className={`text-micro font-bold px-2 py-0.5 rounded-full ${
-                        isGood ? "bg-positive-soft text-positive" : "bg-critical-soft text-critical"
-                      }`}>
-                        {scorePct}%
-                      </span>
-                    </div>
-                    <p className="text-micro text-ink-subtle mt-0.5">
-                      {session.correctCount}/{session.totalQuestions} correct
-                      {session.chapterNo ? ` · Ch ${session.chapterNo}` : ""} · {dateStr}
-                    </p>
-                  </div>
-
-                  <button
-                    type="button"
-                    onClick={() => handleOpenPastReview(session._id)}
-                    disabled={loadingReviewId === session._id}
-                    className="btn-secondary text-xs py-1.5 px-3 max-md:min-h-touch flex items-center gap-1.5 flex-shrink-0"
-                  >
-                    {loadingReviewId === session._id ? (
-                      <span className="w-3.5 h-3.5 border-2 border-current border-t-transparent rounded-full animate-spin" />
-                    ) : (
-                      <FiEye size={13} />
-                    )}
-                    Review
-                  </button>
-                </div>
-              );
-            })}
-          </div>
-        )}
-      </div>
-
-      {/* Past Review Modal */}
-      {historyReview && (
-        <ReviewModal
-          review={historyReview.review || []}
-          initialFilter="all"
-          onClose={() => setHistoryReview(null)}
-          subjectTitle={historyReview.subject}
+    <>
+      <PracticeSetup
+        title="MCQ"
+        accent="Practice."
+        subtitle="One question at a time, with instant feedback and mistake review."
+        subjects={subjects.map((s) => ({ name: s.subject, hint: `${s.questionCount} questions` }))}
+        subject={subject}
+        onSubject={setSubject}
+        loadingSubjects={loadingSubjects}
+        onReload={() => loadSubjects(selectedClass)}
+        chapters={chapters.map((c) => ({ ...c, hint: `${c.questionCount} questions` }))}
+        chapter={chapterNo}
+        onChapter={setChapterNo}
+        allHint={`${selectedSubjectInfo?.questionCount ?? "?"} questions`}
+        summary={`${chapterTitle || "All chapters"} · ${mode === "test" ? "Exam" : "Practice"} · ${difficulty} · up to ${count} questions`}
+        startLabel={`Start ${count} questions`}
+        startIcon={FiZap}
+        onStart={handleStart}
+        starting={starting}
+        history={{
+          title: "Recent attempts",
+          loading: loadingHistory,
+          empty: "Your scores and answer reviews appear here after your first attempt.",
+          openingId: loadingReviewId,
+          onOpen: handleOpenPastReview,
+          items: history.slice(0, 20).map((h) => ({
+            id: h._id,
+            subject: h.subject,
+            score: h.score ?? 0,
+            date: h.completedAt,
+            detail: [h.totalQuestions ? `${h.correctCount}/${h.totalQuestions} correct` : null, h.chapterNo ? `Ch ${h.chapterNo}` : null].filter(Boolean).join(" · "),
+          })),
+        }}
+      >
+        <Choice
+          label="Mode"
+          value={mode}
+          onChange={setMode}
+          options={[
+            { value: "practice", label: "Practice", hint: "Answers explained as you go", icon: FiBookOpen },
+            { value: "test", label: "Exam", hint: "Results only at the end", icon: FiClock },
+          ]}
         />
+        <div className="kp-options is-two">
+          <Choice label="Difficulty" value={difficulty} onChange={setDifficulty} options={["mixed", "easy", "medium", "hard"].map((d) => ({ value: d, label: d[0].toUpperCase() + d.slice(1) }))} />
+          <Choice label="Questions" value={count} onChange={setCount} options={COUNT_OPTIONS.map((n) => ({ value: n, label: String(n) }))} />
+        </div>
+      </PracticeSetup>
+
+      {historyReview && (
+        <ReviewModal review={historyReview.review || []} initialFilter="all" onClose={() => setHistoryReview(null)} subjectTitle={historyReview.subject} />
       )}
-    </Motion.div>
+    </>
   );
 }
 
-// ── Question Screen with 3D Transitions & Bilateral Buttons ───────────────────
+// ── Question screen ──────────────────────────────────────────────────────────
 function QuestionScreen({
-  question,
-  questionIndex,
-  totalQuestions,
-  sessionId,
-  mode,
-  savedAnswer,
-  direction,
-  onAnswerRecord,
-  onAdvance,
-  onPrevious,
-  onComplete,
+  question, questionIndex, totalQuestions, sessionId, mode, subject, savedAnswer, marks, direction,
+  onAnswerRecord, onAdvance, onPrevious, onComplete, onQuit,
 }) {
-  const [selected, setSelected] = useState(savedAnswer ? savedAnswer.chosenIndex : null);
-  const [feedback, setFeedback] = useState(savedAnswer ? savedAnswer.feedback : null);
+  const [choice, setChoice] = useState({ index: questionIndex, option: null });
   const [submitting, setSubmitting] = useState(false);
   const [streak, setStreak] = useState(0);
   const [shake, setShake] = useState(false);
-
-  // 3-second auto-advance timer states
-  const [autoAdvanceSeconds, setAutoAdvanceSeconds] = useState(null);
-  const [isPaused, setIsPaused] = useState(false);
-  const timerRef = useRef(null);
-
   const startTimeRef = useRef(Date.now());
-  const questionKey = `${sessionId}-${questionIndex}`;
 
-  // Sync state when questionIndex or question changes
+  // An answered question shows what was chosen; a fresh one starts empty.
+  const selected = savedAnswer ? savedAnswer.chosenIndex : choice.index === questionIndex ? choice.option : null;
+  const answered = Boolean(savedAnswer);
+  // Exam mode keeps the answers to itself until the end.
+  const feedback = mode === "practice" ? savedAnswer?.feedback ?? null : null;
+  const isLast = questionIndex + 1 >= totalQuestions;
+  const pick = (option) => !answered && setChoice({ index: questionIndex, option });
+
   useEffect(() => {
-    if (savedAnswer) {
-      setSelected(savedAnswer.chosenIndex);
-      setFeedback(savedAnswer.feedback);
-      setAutoAdvanceSeconds(null);
-      setIsPaused(false);
-    } else {
-      setSelected(null);
-      setFeedback(null);
-      setAutoAdvanceSeconds(null);
-      setIsPaused(false);
-      startTimeRef.current = Date.now();
-    }
+    startTimeRef.current = Date.now();
     setShake(false);
-    if (timerRef.current) clearInterval(timerRef.current);
-  }, [question?.id, questionIndex, savedAnswer]);
-
-  // Clean up timer on unmount
-  useEffect(() => {
-    return () => {
-      if (timerRef.current) clearInterval(timerRef.current);
-    };
-  }, []);
-
-  // Handle pause / resume
-  const togglePause = () => {
-    if (isPaused) {
-      setIsPaused(false);
-      if (timerRef.current) clearInterval(timerRef.current);
-      timerRef.current = setInterval(() => {
-        setAutoAdvanceSeconds((prev) => {
-          if (prev == null) return null;
-          if (prev <= 1) {
-            clearInterval(timerRef.current);
-            handleNext();
-            return 0;
-          }
-          return prev - 1;
-        });
-      }, 1000);
-    } else {
-      setIsPaused(true);
-      if (timerRef.current) clearInterval(timerRef.current);
-    }
-  };
-
-  const handleHoverPause = () => {
-    if (!isPaused && autoAdvanceSeconds != null && autoAdvanceSeconds > 0) {
-      togglePause();
-    }
-  };
-
-  // Keyboard shortcuts: 1-4 to select, ArrowLeft for prev, Enter/Space/ArrowRight for next
-  useEffect(() => {
-    const handler = (e) => {
-      if (e.key === "ArrowLeft" && questionIndex > 0) {
-        e.preventDefault();
-        onPrevious();
-        return;
-      }
-      if (feedback) {
-        if (e.key === "Enter" || e.key === " " || e.key === "ArrowRight") {
-          e.preventDefault();
-          handleNext();
-        }
-        return;
-      }
-      const idx = ["1", "2", "3", "4"].indexOf(e.key);
-      if (idx !== -1 && !isAnswered) {
-        e.preventDefault();
-        setSelected(idx);
-      }
-      if ((e.key === "Enter" || e.key === " ") && selected !== null && !isAnswered) {
-        e.preventDefault();
-        handleSubmit();
-      }
-    };
-    window.addEventListener("keydown", handler);
-    return () => window.removeEventListener("keydown", handler);
-  }, [selected, feedback, questionIndex]); // eslint-disable-line
+  }, [questionIndex]);
 
   const handleSubmit = async () => {
-    if (selected === null || submitting) return;
+    if (selected === null || submitting || answered) return;
     setSubmitting(true);
-    const responseMs = Date.now() - startTimeRef.current;
     try {
       const result = await submitMcqAnswer(sessionId, {
         questionIndex,
         shuffleSeed: question.shuffleSeed,
         chosenShuffledIndex: selected,
-        responseMs,
+        responseMs: Date.now() - startTimeRef.current,
       });
-
-      if (mode === "practice") {
-        setFeedback(result.feedback);
-        haptic(result.feedback?.isCorrect ? "success" : "warning");
-        // Start 3-second auto-advance countdown
-        setAutoAdvanceSeconds(3);
-        setIsPaused(false);
-        if (timerRef.current) clearInterval(timerRef.current);
-        timerRef.current = setInterval(() => {
-          setAutoAdvanceSeconds((prev) => {
-            if (prev == null) return null;
-            if (prev <= 1) {
-              clearInterval(timerRef.current);
-              handleNext();
-              return 0;
-            }
-            return prev - 1;
-          });
-        }, 1000);
+      onAnswerRecord({ index: questionIndex, chosenIndex: selected, feedback: result.feedback, isCorrect: result.feedback.isCorrect, nextQuestion: result.nextQuestion });
+      if (mode !== "practice") {
+        if (result.isLast || isLast) onComplete();
+        else onAdvance();
+        return;
       }
-
-      // Update streak
-      if (result.feedback.isCorrect) {
-        setStreak((s) => s + 1);
-      } else {
+      haptic(result.feedback?.isCorrect ? "success" : "warning");
+      if (result.feedback.isCorrect) setStreak((n) => n + 1);
+      else {
         setStreak(0);
         setShake(true);
         setTimeout(() => setShake(false), 500);
       }
-
-      if (result.isLast) {
-        if (mode !== "practice") {
-          onComplete(result.feedback);
-        }
-      }
-
-      onAnswerRecord({
-        index: questionIndex,
-        chosenIndex: selected,
-        feedback: result.feedback,
-        isCorrect: result.feedback.isCorrect,
-        isLast: result.isLast,
-        nextQuestion: result.nextQuestion,
-      });
     } catch (err) {
       console.error(err);
+      alert(err.message || "That answer didn’t send. Try again.");
     } finally {
       setSubmitting(false);
     }
   };
 
-  const handleNext = () => {
-    if (timerRef.current) clearInterval(timerRef.current);
-    onAdvance();
-  };
+  // Keyboard: 1-4 choose, Enter confirms then moves on, arrows move.
+  useEffect(() => {
+    const handler = (e) => {
+      if (document.querySelector('[role="dialog"]')) return;
+      const confirmKey = e.key === "Enter" || e.key === " ";
+      // A focused button keeps its own Enter, except the chosen option, which confirms.
+      if (confirmKey && e.target.closest?.("button, a") && !e.target.closest('.kp-option[aria-pressed="true"]')) return;
+      if (e.key === "ArrowLeft" && questionIndex > 0) { e.preventDefault(); onPrevious(); return; }
+      if (answered) {
+        if (confirmKey || e.key === "ArrowRight") { e.preventDefault(); onAdvance(); }
+        return;
+      }
+      const option = ["1", "2", "3", "4"].indexOf(e.key);
+      if (option !== -1 && option < question.options.length) { e.preventDefault(); pick(option); }
+      else if (confirmKey && selected !== null) { e.preventDefault(); handleSubmit(); }
+    };
+    window.addEventListener("keydown", handler);
+    return () => window.removeEventListener("keydown", handler);
+  });
 
-  const isAnswered = feedback !== null;
-  const progress = ((questionIndex + 1) / totalQuestions) * 100;
-
-  // Determine option states
   const getOptionState = (i) => {
-    if (!isAnswered) {
-      return selected === i ? "selected" : null;
-    }
+    if (!feedback) return selected === i ? (answered ? "chosen" : "selected") : answered ? "locked" : null;
     const originalI = question.shuffleSeed ? question.shuffleSeed[i] : i;
-    if (originalI === feedback.correctIndex) {
-      return i === selected ? "correct" : "correct-unselected";
-    }
-    if (i === selected) return "incorrect";
-    return "locked";
+    if (originalI === feedback.correctIndex) return i === selected ? "correct" : "correct-unselected";
+    return i === selected ? "incorrect" : "locked";
   };
 
   const diffLabel = DIFF_LABELS[question.difficulty] || "";
-  const diffClass = DIFF_CLASSES[question.difficulty] || "";
 
   return (
-    <div className="w-full flex items-center justify-center gap-2 sm:gap-4 md:gap-5 flex-1 my-auto py-1">
-      {/* ── Left Arrow Button (Vertically Centered to Question Container) ── */}
-      <div className="flex-shrink-0 flex items-center justify-center">
-        <button
-          type="button"
-          onClick={onPrevious}
-          disabled={questionIndex === 0}
-          className="flank-arrow-btn flank-arrow-left group"
-          title={questionIndex > 0 ? "Previous question (← ArrowLeft)" : "First question"}
-          aria-label="Previous question"
-        >
-          <FiChevronLeft size={24} className="translate-x-[-1px] group-hover:-translate-x-1 transition-transform duration-200" />
-        </button>
-      </div>
+    <div className="kp-session">
+      <SessionBar
+        subject={subject || question.subject}
+        detail={[question.chapterTitle, question.topicTitle].filter(Boolean).join(" · ")}
+        index={questionIndex}
+        total={totalQuestions}
+        marks={marks}
+        onQuit={onQuit}
+        quitText={mode === "test" ? "Your exam stops here and is not scored." : "Answers so far are kept, but this set stops here."}
+      >
+        <AnimatePresence mode="wait">{streak >= 2 && <StreakBadge key={streak} streak={streak} />}</AnimatePresence>
+        {mode === "test" && <span className="kp-tag">Exam</span>}
+      </SessionBar>
 
-      {/* ── Center: Question Container ── */}
-      <div className="flex-1 max-w-4xl min-w-0 perspective-container w-full">
+      <div className="kp-stage">
         <AnimatePresence mode="wait" custom={direction}>
-          <Motion.div
-            key={questionKey}
-            custom={direction}
-            variants={cardVariants}
-            initial="enter"
-            animate="center"
-            exit="exit"
-            style={{ transformStyle: "preserve-3d" }}
-          >
-            {/* Progress bar */}
-            <div className="mb-3.5">
-              <div className="flex items-center justify-between mb-1.5">
-                <span className="text-xs sm:text-sm font-semibold text-ink-muted tabular-nums">
-                  Question {questionIndex + 1} of {totalQuestions}
-                </span>
-                <div className="flex items-center gap-2">
-                  <AnimatePresence mode="wait">
-                    {streak >= 2 && <StreakBadge key={streak} streak={streak} />}
-                  </AnimatePresence>
-                  {diffLabel && (
-                    <span className={`text-micro font-semibold uppercase tracking-[0.1em] ${diffClass}`}>
-                      {diffLabel}
-                    </span>
-                  )}
-                </div>
-              </div>
-              <div className="practice-progress-bar h-1.5 rounded-full overflow-hidden">
-                <Motion.div
-                  className="practice-progress-fill"
-                  initial={{ width: `${((questionIndex) / totalQuestions) * 100}%` }}
-                  animate={{ width: `${progress}%` }}
-                  transition={{ duration: 0.5, ease: [0.22, 1, 0.36, 1] }}
-                />
-              </div>
+          <Motion.div key={`${sessionId}-${questionIndex}`} className="kp-quiz" custom={direction} variants={cardVariants} initial="enter" animate="center" exit="exit">
+            <div className={`kb-card kp-question${shake ? " mcq-shake" : ""}`}>
+              {diffLabel && <span className={`kp-tag is-${diffLabel.toLowerCase()}`}>{diffLabel}</span>}
+              <h1>{question.stem}</h1>
             </div>
-
-            {/* Breadcrumb */}
-            <div className="flex items-center gap-1.5 mb-2.5">
-              <FiBookOpen size={14} className="text-ink-subtle" />
-              <span className="text-xs text-ink-subtle font-medium">
-                {question.subject} · {question.chapterTitle}
-                {question.topicTitle ? ` · ${question.topicTitle}` : ""}
-              </span>
-            </div>
-
-            {/* Question stem */}
-            <div className={`rounded-xl border border-line bg-surface shadow-e1 p-4.5 sm:p-5.5 mb-3.5 ${shake ? "mcq-shake" : ""}`}>
-              <p className="text-base sm:text-lg font-bold font-display text-ink leading-relaxed">{question.stem}</p>
-            </div>
-
-            {/* Keyboard hint */}
-            <p className="text-xs text-ink-subtle mb-2 text-right hidden md:block">
-              Press <kbd className="px-1.5 py-0.5 rounded bg-surface-sunken border border-line font-mono text-xs">1</kbd>
-              –<kbd className="px-1.5 py-0.5 rounded bg-surface-sunken border border-line font-mono text-xs">4</kbd> to select,
-              <kbd className="ml-1 px-1.5 py-0.5 rounded bg-surface-sunken border border-line font-mono text-xs">Enter</kbd> or right arrow to proceed
-            </p>
-
-            {/* Options in Responsive 2-column Grid */}
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-2.5 sm:gap-3">
-              {question.options.map((opt, i) => (
-                <OptionCard
-                  key={i}
-                  letter={LETTERS[i]}
-                  text={opt.text}
-                  state={getOptionState(i)}
-                  onClick={() => !isAnswered && setSelected(i)}
-                  disabled={isAnswered}
-                />
+            <div className="kp-answers" role="group" aria-label="Answers">
+              {question.options.map((option, i) => (
+                <OptionCard key={i} letter={LETTERS[i]} text={option.text} state={getOptionState(i)} onClick={() => pick(i)} locked={answered} />
               ))}
             </div>
-
-            {/* Explanation with 3-second auto-advance */}
-            {mode === "practice" && feedback && (
-              <ExplanationPanel
-                feedback={feedback}
-                shuffleSeed={question.shuffleSeed}
-                autoAdvanceSeconds={autoAdvanceSeconds}
-                isPaused={isPaused}
-                onTogglePause={togglePause}
-                onHoverPause={handleHoverPause}
-              />
-            )}
-
-            {/* In-card Action for Confirming Answer */}
-            {!isAnswered && (
-              <div className="mt-6 flex items-center justify-between pt-3 border-t border-line/40">
-                <span className="text-micro text-ink-subtle hidden sm:block">
-                  {selected !== null ? "Click right arrow or press Enter" : "Pick an option to continue"}
-                </span>
-                <button
-                  type="button"
-                  className="btn-3d btn-3d-primary ml-auto text-xs py-2 px-4"
-                  onClick={handleSubmit}
-                  disabled={selected === null || submitting}
-                >
-                  {submitting ? "Checking…" : "Confirm answer"}
-                </button>
-              </div>
-            )}
+            {feedback && <ExplanationPanel feedback={feedback} shuffleSeed={question.shuffleSeed} />}
           </Motion.div>
         </AnimatePresence>
       </div>
 
-      {/* ── Right Arrow Button (Vertically Centered to Question Container) ── */}
-      <div className="flex-shrink-0 flex items-center justify-center">
-        <button
-          type="button"
-          onClick={isAnswered ? handleNext : handleSubmit}
-          disabled={!isAnswered && (selected === null || submitting)}
-          className={`flank-arrow-btn flank-arrow-right group ${
-            isAnswered || selected !== null ? "flank-arrow-active" : ""
-          }`}
-          title={
-            isAnswered
-              ? questionIndex + 1 < totalQuestions
-                ? "Next question (→ ArrowRight)"
-                : "See results"
-              : selected !== null
-              ? "Confirm answer (Enter)"
-              : "Select an option first"
-          }
-          aria-label={isAnswered ? "Next question" : "Confirm answer"}
-        >
-          <FiChevronRight size={28} className="translate-x-[1px] group-hover:translate-x-1 transition-transform duration-200" />
+      <footer className="kp-dock">
+        <button type="button" className="kb-btn" onClick={onPrevious} disabled={questionIndex === 0} aria-label="Previous question">
+          <FiArrowLeft aria-hidden="true" /> Back
         </button>
-      </div>
+        <p>
+          {answered ? <><kbd>Enter</kbd> to continue</> : <><kbd>1</kbd>–<kbd>{question.options.length}</kbd> to choose, <kbd>Enter</kbd> to confirm</>}
+        </p>
+        {answered ? (
+          <button type="button" className="kb-btn is-primary" onClick={onAdvance}>
+            {isLast ? "See results" : "Next question"} <FiArrowRight aria-hidden="true" />
+          </button>
+        ) : (
+          <button type="button" className="kb-btn is-primary" onClick={handleSubmit} disabled={selected === null || submitting}>
+            {submitting ? "Checking…" : "Confirm answer"}
+          </button>
+        )}
+      </footer>
     </div>
   );
 }
@@ -1357,7 +686,6 @@ export default function McqPractice() {
   const [sessionConfig, setSessionConfig] = useState({});
   const [starting, setStarting] = useState(false);
   const [result, setResult] = useState(null);
-  const pendingResultRef = useRef(null);
 
   useEffect(() => {
     if (!hasAuth()) { navigate("/login", { replace: true }); }
@@ -1395,37 +723,30 @@ export default function McqPractice() {
     }
   };
 
-  const handleAnswerRecord = ({ index, chosenIndex, feedback, isCorrect, isLast, nextQuestion }) => {
+  const handleAnswerRecord = ({ index, chosenIndex, feedback, isCorrect, nextQuestion }) => {
     setAnswers((prev) => {
       const copy = [...prev];
       copy[index] = { chosenIndex, feedback, isCorrect };
       return copy;
     });
+    if (nextQuestion) {
+      setQuestions((prev) => {
+        const copy = [...prev];
+        copy[index + 1] = nextQuestion;
+        return copy;
+      });
+    }
+  };
 
-    pendingResultRef.current = { isLast, nextQuestion };
+  const showResults = () => {
+    setResult(null);
+    setPhase("results");
   };
 
   const handleAdvance = () => {
     setDirection(1);
-    // If we're at the last question
-    if (currentIndex + 1 >= totalQuestions || pendingResultRef.current?.isLast) {
-      setResult(null);
-      setPhase("results");
-      return;
-    }
-
-    // If next question is available from submission
-    if (pendingResultRef.current?.nextQuestion) {
-      const nextQ = pendingResultRef.current.nextQuestion;
-      setQuestions((prev) => {
-        const copy = [...prev];
-        copy[currentIndex + 1] = nextQ;
-        return copy;
-      });
-      pendingResultRef.current = null;
-    }
-
-    setCurrentIndex((i) => i + 1);
+    if (currentIndex + 1 >= totalQuestions) showResults();
+    else setCurrentIndex((i) => i + 1);
   };
 
   const handlePrevious = () => {
@@ -1444,7 +765,6 @@ export default function McqPractice() {
     setDirection(1);
     setTotalQuestions(0);
     setResult(null);
-    pendingResultRef.current = null;
   };
 
   const currentQuestion = questions[currentIndex];
@@ -1457,50 +777,28 @@ export default function McqPractice() {
         <meta name="robots" content="noindex, follow" />
       </Helmet>
 
-      <div className={`transition-all duration-300 ${
-        phase === "active"
-          ? "w-full max-w-6xl mx-auto px-3 sm:px-5 md:px-6 py-2 sm:py-3.5 min-h-[calc(100dvh-var(--navbar-h,4rem))] flex flex-col justify-between"
-          : "prac-setup max-w-3xl mx-auto px-4 sm:px-6 py-6 md:py-8 min-h-screen"
-      }`}>
-        <AnimatePresence mode="wait">
-          {phase === "setup" && (
-            <Motion.div key="setup" initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }}>
-              <SessionPicker onStart={handleStart} loading={starting} />
-            </Motion.div>
-          )}
+      {phase === "setup" && <SessionPicker onStart={handleStart} loading={starting} />}
 
-          {phase === "active" && currentQuestion && (
-            <Motion.div key="active" initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }}>
-              <QuestionScreen
-                question={currentQuestion}
-                questionIndex={currentIndex}
-                totalQuestions={totalQuestions}
-                sessionId={sessionId}
-                mode={sessionConfig.mode || "practice"}
-                subject={sessionConfig.subject || ""}
-                savedAnswer={savedAnswer}
-                direction={direction}
-                onAnswerRecord={handleAnswerRecord}
-                onAdvance={handleAdvance}
-                onPrevious={handlePrevious}
-                onComplete={() => {
-                  setPhase("results");
-                }}
-              />
-            </Motion.div>
-          )}
+      {phase === "active" && currentQuestion && (
+        <QuestionScreen
+          question={currentQuestion}
+          questionIndex={currentIndex}
+          totalQuestions={totalQuestions}
+          sessionId={sessionId}
+          mode={sessionConfig.mode || "practice"}
+          subject={sessionConfig.subject || ""}
+          savedAnswer={savedAnswer}
+          marks={Array.from({ length: totalQuestions }, (_, n) => (!answers[n] ? "" : sessionConfig.mode === "test" ? "done" : answers[n].isCorrect ? "right" : "wrong"))}
+          direction={direction}
+          onAnswerRecord={handleAnswerRecord}
+          onAdvance={handleAdvance}
+          onPrevious={handlePrevious}
+          onComplete={showResults}
+          onQuit={handleRestart}
+        />
+      )}
 
-          {phase === "results" && (
-            <Motion.div key="results" initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }}>
-              <ResultsScreen
-                result={result}
-                subject={sessionConfig.subject || ""}
-                onRestart={handleRestart}
-              />
-            </Motion.div>
-          )}
-        </AnimatePresence>
-      </div>
+      {phase === "results" && <ResultsScreen result={result} subject={sessionConfig.subject || ""} onRestart={handleRestart} />}
     </>
   );
 }

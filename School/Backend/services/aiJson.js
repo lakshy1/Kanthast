@@ -36,21 +36,26 @@ async function discoverModel(apiKey, signal) {
   return usable.find((name) => name.includes("flash")) || usable[0] || "";
 }
 
-async function callModel({ apiKey, model, system, prompt, maxOutputTokens, temperature, json, signal }) {
+async function callModel({ apiKey, model, system, prompt, maxOutputTokens, temperature, json, signal, media = [], quick = false }) {
   const generationConfig = { temperature, maxOutputTokens };
   if (json) generationConfig.responseMimeType = "application/json";
-  const response = await fetch(`${base()}/models/${model}:generateContent?key=${apiKey}`, {
+  // `quick` keeps thinking to a minimum, for replies someone is waiting to hear.
+  const thinkingConfig = !quick ? undefined : model.includes("2.5") ? { thinkingBudget: 0 } : { thinkingLevel: "low" };
+  const send = (config) => fetch(`${base()}/models/${model}:generateContent?key=${apiKey}`, {
     method: "POST",
     headers: { "Content-Type": "application/json" },
     signal,
     body: JSON.stringify({
       systemInstruction: { parts: [{ text: system }] },
-      contents: [{ role: "user", parts: [{ text: prompt }] }],
-      generationConfig,
+      contents: [{ role: "user", parts: [...media, { text: prompt }] }],
+      generationConfig: config,
     }),
   });
+  let response = await send(thinkingConfig ? { ...generationConfig, thinkingConfig } : generationConfig);
+  // A model that does not take the thinking setting answers 400; ask again without it.
+  if (response.status === 400 && thinkingConfig) response = await send(generationConfig);
   const data = await response.json().catch(() => ({}));
-  const text = data?.candidates?.[0]?.content?.parts?.[0]?.text;
+  const text = data?.candidates?.[0]?.content?.parts?.find((part) => part.text && !part.thought)?.text;
   if (!response.ok || !text) {
     const error = new Error(data?.error?.message || `Gemini request failed for ${model}`);
     error.status = response.status;
@@ -62,7 +67,7 @@ async function callModel({ apiKey, model, system, prompt, maxOutputTokens, tempe
 
 // Tries the configured model, the last one that worked and a few known ones, then asks
 // Gemini which models exist. Everything shares one deadline.
-async function generate({ system, prompt, maxOutputTokens, temperature, timeoutMs, json }) {
+async function generate({ system, prompt, maxOutputTokens, temperature, timeoutMs, json, models = [], media, quick, attemptMs }) {
   const apiKey = (process.env.GEMINI_API_KEY || "").trim();
   if (!apiKey) throw new Error("GEMINI_API_KEY is missing");
 
@@ -84,7 +89,10 @@ async function generate({ system, prompt, maxOutputTokens, temperature, timeoutM
           maxOutputTokens,
           temperature,
           json,
-          signal: controller.signal,
+          // a model that hangs or is busy must not use up the time the next one needs
+          signal: attemptMs ? AbortSignal.any([controller.signal, AbortSignal.timeout(attemptMs)]) : controller.signal,
+          media,
+          quick,
         });
         if (!json && !result) throw new Error(`Gemini returned no text for ${name}`);
         return result;
@@ -94,7 +102,7 @@ async function generate({ system, prompt, maxOutputTokens, temperature, timeoutM
       }
     };
 
-    for (const model of [process.env.GEMINI_MODEL, discoveredModel, ...FALLBACK_MODELS]) {
+    for (const model of [...models, process.env.GEMINI_MODEL, discoveredModel, ...FALLBACK_MODELS]) {
       const result = await attempt(model);
       if (result !== undefined) return result;
       if (controller.signal.aborted) break;
@@ -110,9 +118,9 @@ async function generate({ system, prompt, maxOutputTokens, temperature, timeoutM
   }
 }
 
-/** Ask Gemini for a JSON object. Throws when no model answers in time. */
-export const geminiJson = ({ system, prompt, maxOutputTokens = 600, timeoutMs = 6000 }) =>
-  generate({ system, prompt, maxOutputTokens, temperature: 0, timeoutMs, json: true });
+/** Ask Gemini for a JSON object. Throws when no model answers in time. `media` are extra parts, such as audio. */
+export const geminiJson = ({ system, prompt, maxOutputTokens = 600, timeoutMs = 6000, models, media, quick, attemptMs }) =>
+  generate({ system, prompt, maxOutputTokens, temperature: 0, timeoutMs, json: true, models, media, quick, attemptMs });
 
 /** Ask Gemini for plain text. Throws when no model answers in time. */
 export const geminiText = ({ system, prompt, maxOutputTokens = 700, timeoutMs = 15000, temperature = 0.3 }) =>
