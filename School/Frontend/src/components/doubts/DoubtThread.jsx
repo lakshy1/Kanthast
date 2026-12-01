@@ -40,6 +40,9 @@ const REASONS = [
 const TEXT_ACTION =
   "inline-flex h-10 items-center gap-2 rounded-full px-3 text-xs sm:text-sm font-semibold transition-colors duration-fast ease-brand";
 
+const GLASS_CARD =
+  "rounded-sheet border border-white/60 dark:border-white/10 bg-white/70 dark:bg-slate-900/70 shadow-e2 backdrop-blur-xl backdrop-saturate-150";
+
 function HelpfulButton({ active, count, disabled, onClick }) {
   return (
     <button
@@ -237,12 +240,12 @@ export default function DoubtThread({ id, back: backTo = { to: "/doubts/class", 
       <div className="space-y-4">
         {back}
         <div className="grid lg:grid-cols-12 gap-6">
-          <div className="lg:col-span-8 card p-6 space-y-4 animate-pulse motion-reduce:animate-none">
+          <div className={`lg:col-span-8 ${GLASS_CARD} p-6 space-y-4 animate-pulse motion-reduce:animate-none`}>
             <div className="h-5 w-28 rounded-full bg-surface-sunken" />
             <div className="h-7 w-3/4 rounded-lg bg-surface-sunken" />
             <div className="h-20 w-full rounded-xl bg-surface-sunken" />
           </div>
-          <div className="lg:col-span-4 card p-5 space-y-3 animate-pulse motion-reduce:animate-none">
+          <div className={`lg:col-span-4 ${GLASS_CARD} p-5 space-y-3 animate-pulse motion-reduce:animate-none`}>
             <div className="h-4 w-24 rounded bg-surface-sunken" />
             <div className="h-10 w-full rounded-xl bg-surface-sunken" />
           </div>
@@ -296,7 +299,7 @@ export default function DoubtThread({ id, back: backTo = { to: "/doubts/class", 
       <div className="grid lg:grid-cols-12 gap-6 items-start">
         {/* Main Column */}
         <div className="lg:col-span-8 space-y-5 min-w-0">
-          <article className="card p-5 sm:p-7">
+          <article className={`${GLASS_CARD} p-5 sm:p-7`}>
             <div className="flex flex-wrap items-center gap-2 text-xs">
               <span className="dbs-subject">{doubt.subject}</span>
               {doubt.chapter && (
@@ -403,7 +406,14 @@ export default function DoubtThread({ id, back: backTo = { to: "/doubts/class", 
                 {orderedReplies.map((reply) => {
                   const replier = reply.mine ? "You" : reply.author?.firstName || "A classmate";
                   return (
-                    <li key={reply.id} className={`card p-5 sm:p-6 ${reply.accepted ? "is-accepted" : ""}`}>
+                    <li
+                      key={reply.id}
+                      className={`rounded-sheet border p-5 sm:p-6 shadow-e2 backdrop-blur-xl backdrop-saturate-150 ${
+                        reply.accepted
+                          ? "border-emerald-300/80 dark:border-emerald-400/30 bg-emerald-50/70 dark:bg-emerald-950/40"
+                          : "border-white/60 dark:border-white/10 bg-white/70 dark:bg-slate-900/70"
+                      }`}
+                    >
                       <div className="flex flex-wrap items-center justify-between gap-2 text-xs">
                         <div className="flex flex-wrap items-center gap-2 text-ink-subtle">
                           {reply.isAI ? (
@@ -469,7 +479,7 @@ export default function DoubtThread({ id, back: backTo = { to: "/doubts/class", 
           </div>
 
           {doubt.status === "live" && muted && (
-            <div role="status" className="card p-5 sm:p-6">
+            <div role="status" className={`${GLASS_CARD} p-5 sm:p-6`}>
               <p className="font-display text-base font-bold text-ink">{muteLabel(mute)}</p>
               <p className="mt-1 text-sm text-ink-muted">
                 A moderator has paused posting for your account. You can still read answers, mark what helped you, and use Ask AI.
@@ -479,7 +489,7 @@ export default function DoubtThread({ id, back: backTo = { to: "/doubts/class", 
 
           {/* Answer Composer */}
           {doubt.status === "live" && !muted && (
-            <form onSubmit={submitAnswer} className="card space-y-3.5 p-5 sm:p-6">
+            <form onSubmit={submitAnswer} className={`${GLASS_CARD} space-y-3.5 p-5 sm:p-6`}>
               <div className="flex items-center justify-between gap-2">
                 <label htmlFor="doubt-answer" className="font-display text-sm font-extrabold text-ink">
                   Write an answer
@@ -555,7 +565,7 @@ export default function DoubtThread({ id, back: backTo = { to: "/doubts/class", 
 
         {/* Sticky Context Rail */}
         <aside className="lg:col-span-4 space-y-4 lg:sticky lg:top-24">
-          <div className="card p-5 space-y-3.5">
+          <div className={`${GLASS_CARD} p-5 space-y-3.5`}>
             <h3 className="text-xs font-extrabold uppercase tracking-[0.1em] text-ink-subtle">
               Thread Details
             </h3>
@@ -583,7 +593,7 @@ export default function DoubtThread({ id, back: backTo = { to: "/doubts/class", 
             </dl>
           </div>
 
-          <div className="card p-5 space-y-3">
+          <div className={`${GLASS_CARD} p-5 space-y-3`}>
             <div className="flex items-center gap-2">
               <span className="w-8 h-8 rounded-full bg-brand-soft text-brand flex items-center justify-center">
                 <FiCpu size={15} />

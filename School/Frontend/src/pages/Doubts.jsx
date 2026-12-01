@@ -1,8 +1,8 @@
-import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { Link, useLocation, useNavigate, useParams } from "react-router-dom";
 import { AnimatePresence, motion as Motion } from "framer-motion";
-import { FaCheck, FaHeart, FaPlus, FaRegCommentDots, FaRegHeart, FaRobot, FaSlidersH, FaTimes } from "react-icons/fa";
-import { FiSearch, FiSidebar, FiX } from "react-icons/fi";
+import { FaHeart, FaPlus, FaRegCommentDots, FaRegHeart, FaRobot, FaSlidersH, FaTimes } from "react-icons/fa";
+import { FiCheckCircle, FiClock, FiMessageCircle, FiSearch, FiSend, FiSidebar, FiX } from "react-icons/fi";
 import Seo from "../components/Seo";
 import useDelayedLoading from "../hooks/useDelayedLoading";
 import { Button, EmptyState, Field, Modal, Select } from "../components/ui";
@@ -109,7 +109,7 @@ function ClassPicker({ onDone }) {
   };
 
   return (
-    <div className="card max-w-xl space-y-5 p-5 sm:p-6">
+    <div className="max-w-xl space-y-5 rounded-sheet border border-white/60 dark:border-white/10 bg-white/70 dark:bg-slate-900/70 p-5 sm:p-6 shadow-e2 backdrop-blur-xl backdrop-saturate-150">
       <div>
         <h2 className="font-display text-lg font-bold text-ink">Which class are you in?</h2>
         <p className="mt-1 text-sm text-ink-muted">
@@ -434,10 +434,16 @@ function readDoubtsRailOpen() {
   }
 }
 
-const MIN_PANEL = 420;
-const PANEL_GAP_DESKTOP = 12;
-const PANEL_GAP_PHONE = 12;
-const DOCK_PX = 64;
+const SUBJECT_TAG_TONES = [
+  [/math/i, "bg-blue-100/90 text-blue-800 dark:bg-blue-900/60 dark:text-blue-200"],
+  [/science/i, "bg-emerald-100/90 text-emerald-800 dark:bg-emerald-900/60 dark:text-emerald-200"],
+  [/social/i, "bg-amber-100/90 text-amber-900 dark:bg-amber-900/60 dark:text-amber-200"],
+  [/english/i, "bg-indigo-100/90 text-indigo-800 dark:bg-indigo-900/60 dark:text-indigo-200"],
+  [/hindi|sanskrit/i, "bg-rose-100/90 text-rose-800 dark:bg-rose-900/60 dark:text-rose-200"],
+  [/information|computer|\bit\b/i, "bg-cyan-100/90 text-cyan-800 dark:bg-cyan-900/60 dark:text-cyan-200"],
+];
+const subjectTagTone = (name) =>
+  SUBJECT_TAG_TONES.find(([re]) => re.test(String(name || "")))?.[1] || "bg-brand-soft text-brand";
 
 function DoubtRow({ doubt, from }) {
   const [helpOverride, setHelpOverride] = useState(null);
@@ -478,7 +484,7 @@ function DoubtRow({ doubt, from }) {
   };
 
   return (
-    <li className={`group relative rounded-xl border border-line/75 bg-surface p-4 sm:p-5 transition-colors duration-150 hover:border-line-strong ${removed ? "opacity-75" : ""}`}>
+    <li className={`group relative rounded-sheet border border-white/60 dark:border-white/10 bg-white/70 dark:bg-slate-900/70 p-4 sm:p-5 shadow-e2 backdrop-blur-xl backdrop-saturate-150 transition-colors duration-150 hover:border-brand/40 ${removed ? "opacity-75" : ""}`}>
       <div className="flex h-full flex-col justify-between gap-3">
         <div>
           {/* Top row: compact avatar + author · time + quiet dot status */}
@@ -544,10 +550,10 @@ function DoubtRow({ doubt, from }) {
           </div>
         </div>
 
-        {/* Footer: quiet category text + borderless ghost metrics */}
-        <div className="relative z-[1] flex items-center justify-between gap-2 pt-1">
+        {/* Footer: subject pill + borderless ghost metrics */}
+        <div className="relative z-[1] flex items-center justify-between gap-2 border-t border-line/50 pt-2.5">
           <div className="flex min-w-0 items-center gap-1.5 text-[11px] text-ink-subtle">
-            <span className="shrink-0 rounded bg-surface-sunken px-1.5 py-0.5 font-medium text-ink-muted">
+            <span className={`shrink-0 rounded-full px-2.5 py-0.5 font-bold ${subjectTagTone(doubt.subject)}`}>
               {doubt.subject}
             </span>
             {doubt.chapter && <span className="truncate">{doubt.chapter}</span>}
@@ -759,7 +765,7 @@ function computeSubjectCounts(doubts) {
   return map;
 }
 
-function DoubtList({ tab, reloadKey, classLabel, onAsk, askDisabled, countText, statusBanner }) {
+function DoubtList({ tab, reloadKey, classLabel, onAsk, askDisabled, countText, quotaSummary, statusBanner }) {
   const savedUi = getTabUi(tab);
   const initialSubject = savedUi?.subject || ALL;
   const initialFeed = getFeedCache(tab, tab === "class" && initialSubject !== ALL ? initialSubject : "");
@@ -784,37 +790,6 @@ function DoubtList({ tab, reloadKey, classLabel, onAsk, askDisabled, countText, 
   });
   const requestId = useRef(0);
   const lastReloadKey = useRef(reloadKey);
-  const panelRef = useRef(null);
-  const [panelTop, setPanelTop] = useState(null);
-  const [panelFits, setPanelFits] = useState(true);
-
-  useLayoutEffect(() => {
-    const measure = () => {
-      const el = panelRef.current;
-      if (!el) return;
-      const top = Math.round(el.getBoundingClientRect().top + window.scrollY);
-      const desktop = window.matchMedia("(min-width: 768px)").matches;
-      const room = window.innerHeight - top - (desktop ? PANEL_GAP_DESKTOP : PANEL_GAP_PHONE + DOCK_PX);
-      setPanelTop(top);
-      setPanelFits(room >= MIN_PANEL);
-    };
-    measure();
-    const timer = setTimeout(measure, 350);
-    window.addEventListener("resize", measure);
-    return () => {
-      clearTimeout(timer);
-      window.removeEventListener("resize", measure);
-    };
-  }, []);
-
-  useEffect(() => {
-    if (!panelFits) return undefined;
-    const prev = document.body.style.overflow;
-    document.body.style.overflow = "hidden";
-    return () => {
-      document.body.style.overflow = prev;
-    };
-  }, [panelFits]);
 
   const toggleRail = () => {
     setRailOpen((prev) => {
@@ -977,201 +952,245 @@ function DoubtList({ tab, reloadKey, classLabel, onAsk, askDisabled, countText, 
     loading,
   };
 
+  const kpiStats = [
+    {
+      label: tab === "mine" ? "My Doubts" : "In Feed",
+      value: loading ? "—" : subjectScopedDoubts.length,
+      icon: FiMessageCircle,
+      tone: "bg-indigo-50/90 text-indigo-700 dark:bg-indigo-950/70 dark:text-indigo-300",
+    },
+    {
+      label: "Resolved",
+      value: loading ? "—" : statusCounts.answered,
+      icon: FiCheckCircle,
+      tone: "bg-emerald-50/90 text-emerald-700 dark:bg-emerald-950/70 dark:text-emerald-300",
+    },
+    {
+      label: "Open",
+      value: loading ? "—" : statusCounts.open,
+      icon: FiClock,
+      tone: "bg-amber-50/90 text-amber-800 dark:bg-amber-950/70 dark:text-amber-300",
+    },
+    {
+      label: "Posts Left",
+      value: quotaSummary || "—",
+      icon: FiSend,
+      tone: "bg-blue-50/90 text-blue-700 dark:bg-blue-950/70 dark:text-blue-300",
+    },
+  ];
+
   return (
-    <div
-      ref={panelRef}
-      role="region"
-      aria-label={tab === "mine" ? "My doubts workspace" : "Class feed workspace"}
-      className="card flex overflow-hidden [--feed-gap:8px] [--feed-dock:calc(4rem+env(safe-area-inset-bottom))] md:[--feed-dock:0px] md:[--feed-gap:12px]"
-      style={{
-        height:
-          panelTop === null
-            ? `${MIN_PANEL}px`
-            : `max(${MIN_PANEL}px, calc(100dvh - ${panelTop}px - var(--feed-gap) - var(--feed-dock)))`,
-      }}
-    >
-      {/* ── Collapsible Filter Rail (lg and up) ── */}
-      {railOpen && (
-        <aside aria-label="Doubt filters" className="hidden w-[248px] flex-shrink-0 flex-col border-r border-line bg-surface-sunken/60 lg:flex">
-          <DoubtFilterRail {...railProps} onCollapse={toggleRail} />
-        </aside>
-      )}
-
-      {/* ── Main Feed Canvas ── */}
-      <div className="flex min-w-0 flex-1 flex-col">
-        {/* Compact Subheader Toolbar (matches Ask AI 42px strip) */}
-        <div className="flex h-[46px] flex-shrink-0 items-center justify-between gap-2 border-b border-line/70 px-2.5 md:px-4">
-          <div className="flex min-w-0 items-center gap-1.5">
-            <button
-              type="button"
-              onClick={() => setDrawerOpen(true)}
-              className="inline-flex h-8 max-md:min-h-touch items-center gap-1.5 rounded-lg px-2 text-xs font-semibold text-ink-muted transition-colors duration-fast hover:bg-surface-sunken hover:text-ink lg:hidden"
-              aria-label="Open filters"
+    <div className="space-y-4">
+      <dl className="grid grid-cols-2 lg:grid-cols-4 gap-2.5">
+        {kpiStats.map((stat) => {
+          const StatIcon = stat.icon;
+          return (
+            <div
+              key={stat.label}
+              className="flex items-center justify-between gap-2 rounded-sheet border border-white/60 dark:border-white/10 bg-white/70 dark:bg-slate-900/70 px-3.5 py-2.5 shadow-e1 backdrop-blur-xl backdrop-saturate-150"
             >
-              <FaSlidersH size={12} aria-hidden="true" />
-              <span>Filters</span>
-            </button>
-            {!railOpen && (
-              <button
-                type="button"
-                onClick={toggleRail}
-                className="hidden lg:inline-flex h-8 w-8 items-center justify-center rounded-lg text-ink-muted transition-colors duration-fast hover:bg-surface-sunken hover:text-ink"
-                aria-label="Show filters sidebar"
-                title="Show filters sidebar"
-              >
-                <FiSidebar size={15} aria-hidden="true" />
-              </button>
-            )}
-            <span className="truncate text-xs font-semibold text-ink-muted">
-              {activeScopeLabel}
-            </span>
-            {!loading && (
-              <span className="hidden sm:inline text-micro font-semibold text-ink-subtle tabular-nums">
-                ({visibleDoubts.length})
-              </span>
-            )}
-            {filtered && (
-              <button
-                type="button"
-                onClick={clearFilters}
-                className="hidden sm:inline-flex rounded-full px-2 py-0.5 text-micro font-bold text-brand hover:bg-brand-soft transition-colors"
-              >
-                Reset
-              </button>
-            )}
-          </div>
+              <div className="flex items-center gap-2 min-w-0">
+                <span className={`grid h-6 w-6 shrink-0 place-items-center rounded-control ${stat.tone}`} aria-hidden="true">
+                  <StatIcon size={12} />
+                </span>
+                <dt className="text-[11px] font-semibold text-ink-muted truncate">{stat.label}</dt>
+              </div>
+              <dd className="font-display text-base sm:text-lg font-extrabold leading-none text-ink tabular-nums shrink-0">
+                {stat.value}
+              </dd>
+            </div>
+          );
+        })}
+      </dl>
 
-          <div className="flex items-center gap-2">
-            <div className="relative w-40 sm:w-64">
-              <FiSearch size={13} className="pointer-events-none absolute left-2.5 top-1/2 -translate-y-1/2 text-ink-subtle" />
-              <input
-                type="search"
-                value={searchQuery}
-                onChange={(e) => changeSearch(e.target.value)}
-                placeholder="Search doubts…"
-                aria-label="Search doubts"
-                className="h-8 w-full rounded-full border border-line bg-surface-sunken/70 pl-8 pr-7 text-xs text-ink placeholder:text-ink-subtle focus:border-brand focus:bg-surface focus:outline-none"
-              />
-              {searchQuery && (
+      <div
+        role="region"
+        aria-label={tab === "mine" ? "My doubts workspace" : "Class feed workspace"}
+        className="flex min-h-[420px] overflow-hidden rounded-sheet border border-white/60 dark:border-white/10 bg-white/60 dark:bg-slate-900/60 shadow-e2 backdrop-blur-xl backdrop-saturate-150"
+      >
+        {/* ── Collapsible Filter Rail (lg and up) ── */}
+        {railOpen && (
+          <aside aria-label="Doubt filters" className="hidden w-[248px] flex-shrink-0 flex-col border-r border-line/70 bg-white/45 dark:bg-slate-950/35 lg:flex">
+            <DoubtFilterRail {...railProps} onCollapse={toggleRail} />
+          </aside>
+        )}
+
+        {/* ── Main Feed Canvas ── */}
+        <div className="flex min-w-0 flex-1 flex-col">
+          {/* Compact Subheader Toolbar */}
+          <div className="flex h-[50px] flex-shrink-0 items-center justify-between gap-2 border-b border-line/70 px-3 md:px-4">
+            <div className="flex min-w-0 items-center gap-1.5">
+              <button
+                type="button"
+                onClick={() => setDrawerOpen(true)}
+                className="inline-flex h-8 max-md:min-h-touch items-center gap-1.5 rounded-lg px-2 text-xs font-semibold text-ink-muted transition-colors duration-fast hover:bg-surface-sunken hover:text-ink lg:hidden"
+                aria-label="Open filters"
+              >
+                <FaSlidersH size={12} aria-hidden="true" />
+                <span>Filters</span>
+              </button>
+              {!railOpen && (
                 <button
                   type="button"
-                  onClick={() => changeSearch("")}
-                  aria-label="Clear search"
-                  className="absolute right-2 top-1/2 flex h-5 w-5 -translate-y-1/2 items-center justify-center rounded-full text-ink-subtle hover:text-ink"
+                  onClick={toggleRail}
+                  className="hidden lg:inline-flex h-8 w-8 items-center justify-center rounded-lg text-ink-muted transition-colors duration-fast hover:bg-surface-sunken hover:text-ink"
+                  aria-label="Show filters sidebar"
+                  title="Show filters sidebar"
                 >
-                  <FiX size={12} />
+                  <FiSidebar size={15} aria-hidden="true" />
+                </button>
+              )}
+              <span className="truncate text-xs font-semibold text-ink-muted">
+                {activeScopeLabel}
+              </span>
+              {!loading && (
+                <span className="hidden sm:inline text-micro font-semibold text-ink-subtle tabular-nums">
+                  ({visibleDoubts.length})
+                </span>
+              )}
+              {filtered && (
+                <button
+                  type="button"
+                  onClick={clearFilters}
+                  className="hidden sm:inline-flex rounded-full px-2 py-0.5 text-micro font-bold text-brand hover:bg-brand-soft transition-colors"
+                >
+                  Reset
                 </button>
               )}
             </div>
 
-            <button
-              type="button"
-              onClick={onAsk}
-              disabled={askDisabled}
-              className="inline-flex h-8 max-md:min-h-touch items-center gap-1.5 rounded-full bg-brand px-3 text-xs font-bold text-brand-fg shadow-e1 transition-colors hover:bg-brand-hover disabled:cursor-not-allowed disabled:opacity-55 md:hidden"
-            >
-              <FaPlus size={9} aria-hidden="true" />
-              Ask
-            </button>
+            <div className="flex items-center gap-2">
+              <div className="relative w-40 sm:w-64">
+                <FiSearch size={13} className="pointer-events-none absolute left-3 top-1/2 -translate-y-1/2 text-ink-subtle" />
+                <input
+                  type="search"
+                  value={searchQuery}
+                  onChange={(e) => changeSearch(e.target.value)}
+                  placeholder="Search doubts…"
+                  aria-label="Search doubts"
+                  className="h-8 w-full rounded-full border border-white/60 dark:border-white/10 bg-white/75 dark:bg-slate-900/75 pl-8 pr-7 text-xs text-ink placeholder:text-ink-subtle backdrop-blur-md focus:border-brand focus:bg-surface focus:outline-none"
+                />
+                {searchQuery && (
+                  <button
+                    type="button"
+                    onClick={() => changeSearch("")}
+                    aria-label="Clear search"
+                    className="absolute right-2 top-1/2 flex h-5 w-5 -translate-y-1/2 items-center justify-center rounded-full text-ink-subtle hover:text-ink"
+                  >
+                    <FiX size={12} />
+                  </button>
+                )}
+              </div>
+
+              <button
+                type="button"
+                onClick={onAsk}
+                disabled={askDisabled}
+                className="inline-flex h-8 max-md:min-h-touch items-center gap-1.5 rounded-full bg-brand px-3 text-xs font-bold text-brand-fg shadow-e1 transition-colors hover:bg-brand-hover disabled:cursor-not-allowed disabled:opacity-55 md:hidden"
+              >
+                <FaPlus size={9} aria-hidden="true" />
+                Ask
+              </button>
+            </div>
+          </div>
+
+          {/* Feed Area */}
+          <div className="relative min-h-0 flex-1">
+            {statusBanner && (
+              <div className="border-b border-line/70 bg-surface-sunken/50 px-5 py-2.5 text-xs font-medium text-ink-muted">
+                {statusBanner}
+              </div>
+            )}
+
+            {loading ? (
+              showSkeleton ? <DoubtFeedSkeleton /> : null
+            ) : error ? (
+              <div className="p-6">
+                <EmptyState variant="error" title="We couldn't load doubts" description={error} action="Try again" onAction={() => load()} />
+              </div>
+            ) : visibleDoubts.length === 0 ? (
+              tab === "mine" && !filtered ? (
+                <QuietEmpty
+                  title="You haven't asked anything yet"
+                  action={
+                    <Button onClick={onAsk} disabled={askDisabled} className="rounded-full px-5">
+                      Ask your class
+                    </Button>
+                  }
+                >
+                  Doubts you post to your class appear here, with their answers.
+                </QuietEmpty>
+              ) : filtered ? (
+                <QuietEmpty
+                  title="No matching doubts found"
+                  action={
+                    <Button variant="secondary" onClick={clearFilters} className="rounded-full px-5">
+                      Clear filters
+                    </Button>
+                  }
+                >
+                  Try clearing your search or switching subject/status filters.
+                </QuietEmpty>
+              ) : (
+                <QuietEmpty
+                  title={`No doubts in ${classLabel || "your class"} yet`}
+                  action={
+                    <Button onClick={onAsk} disabled={askDisabled} className="rounded-full px-5">
+                      Ask your class
+                    </Button>
+                  }
+                >
+                  Be the first to ask, or try Ask AI for an instant explanation.
+                </QuietEmpty>
+              )
+            ) : (
+              <>
+                <ul className="grid grid-cols-1 gap-3.5 p-3.5 sm:p-5 xl:grid-cols-2" aria-label="Doubts">
+                  {visibleDoubts.map((doubt) => (
+                    <DoubtRow key={doubt.id} doubt={doubt} from={tab} />
+                  ))}
+                </ul>
+                {tab === "class" && nextBefore && (
+                  <div className="flex justify-center pb-5 pt-1">
+                    <Button variant="secondary" onClick={loadMore} loading={loadingMore}>
+                      Show more
+                    </Button>
+                  </div>
+                )}
+              </>
+            )}
           </div>
         </div>
 
-        {/* Scrollable Feed Area */}
-        <div className="no-scrollbar relative min-h-0 flex-1 overflow-y-auto bg-surface-sunken/35">
-          {statusBanner && (
-            <div className="border-b border-line bg-surface-sunken/60 px-5 py-2.5 text-xs font-medium text-ink-muted">
-              {statusBanner}
-            </div>
-          )}
-
-          {loading ? (
-            showSkeleton ? <DoubtFeedSkeleton /> : null
-          ) : error ? (
-            <div className="p-6">
-              <EmptyState variant="error" title="We couldn't load doubts" description={error} action="Try again" onAction={() => load()} />
-            </div>
-          ) : visibleDoubts.length === 0 ? (
-            tab === "mine" && !filtered ? (
-              <QuietEmpty
-                title="You haven't asked anything yet"
-                action={
-                  <Button onClick={onAsk} disabled={askDisabled} className="rounded-full px-5">
-                    Ask your class
-                  </Button>
-                }
-              >
-                Doubts you post to your class appear here, with their answers.
-              </QuietEmpty>
-            ) : filtered ? (
-              <QuietEmpty
-                title="No matching doubts found"
-                action={
-                  <Button variant="secondary" onClick={clearFilters} className="rounded-full px-5">
-                    Clear filters
-                  </Button>
-                }
-              >
-                Try clearing your search or switching subject/status filters.
-              </QuietEmpty>
-            ) : (
-              <QuietEmpty
-                title={`No doubts in ${classLabel || "your class"} yet`}
-                action={
-                  <Button onClick={onAsk} disabled={askDisabled} className="rounded-full px-5">
-                    Ask your class
-                  </Button>
-                }
-              >
-                Be the first to ask, or try Ask AI for an instant explanation.
-              </QuietEmpty>
-            )
-          ) : (
-            <>
-              <ul className="grid grid-cols-1 gap-3 p-3 sm:p-4 xl:grid-cols-2" aria-label="Doubts">
-                {visibleDoubts.map((doubt) => (
-                  <DoubtRow key={doubt.id} doubt={doubt} from={tab} />
-                ))}
-              </ul>
-              {tab === "class" && nextBefore && (
-                <div className="flex justify-center pb-5 pt-1">
-                  <Button variant="secondary" onClick={loadMore} loading={loadingMore}>
-                    Show more
-                  </Button>
-                </div>
-              )}
-            </>
-          )}
-        </div>
-      </div>
-
-      {/* ── Mobile Filter Drawer (below lg) ── */}
-      <AnimatePresence>
-        {drawerOpen && (
-          <Motion.div
-            initial={{ opacity: 0 }}
-            animate={{ opacity: 1 }}
-            exit={{ opacity: 0 }}
-            transition={{ duration: 0.2 }}
-            className="fixed inset-0 z-50 lg:hidden"
-            onClick={() => setDrawerOpen(false)}
-          >
-            <div className="absolute inset-0 bg-slate-950/45 backdrop-blur-[2px]" />
+        {/* ── Mobile Filter Drawer (below lg) ── */}
+        <AnimatePresence>
+          {drawerOpen && (
             <Motion.div
-              role="dialog"
-              aria-modal="true"
-              aria-label="Filter doubts"
-              initial={{ x: "-100%" }}
-              animate={{ x: 0 }}
-              exit={{ x: "-100%" }}
-              transition={{ type: "spring", damping: 28, stiffness: 280 }}
-              className="absolute left-0 top-0 h-full w-72 max-w-[85vw] border-r border-line bg-surface shadow-e5"
-              onClick={(e) => e.stopPropagation()}
+              initial={{ opacity: 0 }}
+              animate={{ opacity: 1 }}
+              exit={{ opacity: 0 }}
+              transition={{ duration: 0.2 }}
+              className="fixed inset-0 z-50 lg:hidden"
+              onClick={() => setDrawerOpen(false)}
             >
-              <DoubtFilterRail {...railProps} onClose={() => setDrawerOpen(false)} />
+              <div className="absolute inset-0 bg-slate-950/45 backdrop-blur-[2px]" />
+              <Motion.div
+                role="dialog"
+                aria-modal="true"
+                aria-label="Filter doubts"
+                initial={{ x: "-100%" }}
+                animate={{ x: 0 }}
+                exit={{ x: "-100%" }}
+                transition={{ type: "spring", damping: 28, stiffness: 280 }}
+                className="absolute left-0 top-0 h-full w-72 max-w-[85vw] border-r border-line bg-surface shadow-e5"
+                onClick={(e) => e.stopPropagation()}
+              >
+                <DoubtFilterRail {...railProps} onClose={() => setDrawerOpen(false)} />
+              </Motion.div>
             </Motion.div>
-          </Motion.div>
-        )}
-      </AnimatePresence>
+          )}
+        </AnimatePresence>
+      </div>
     </div>
   );
 }
@@ -1331,7 +1350,7 @@ export default function Doubts({ section = "class" }) {
     content = <EmptyState variant="error" title="We couldn't open Doubts" description={error} action="Try again" onAction={checkConsent} />;
   } else if (consent === "needed") {
     content = (
-      <div className="card max-w-2xl p-5 sm:p-6">
+      <div className="max-w-2xl rounded-sheet border border-white/60 dark:border-white/10 bg-white/70 dark:bg-slate-900/70 p-5 sm:p-6 shadow-e2 backdrop-blur-xl backdrop-saturate-150">
         <h2 className="font-display text-lg font-bold text-ink">Ask a parent to approve</h2>
         <p className="mt-1 text-sm text-ink-muted">Class feed and My doubts open once a parent approves. Ask AI works now.</p>
         <div className="mt-5">
@@ -1363,6 +1382,8 @@ export default function Doubts({ section = "class" }) {
       </>
     ) : null;
 
+    const quotaSummary = muted ? "Muted" : hasLeft ? `${left}/${quota.limit}` : "—";
+
     content = (
       <DoubtList
         key={current}
@@ -1372,6 +1393,7 @@ export default function Doubts({ section = "class" }) {
         onAsk={openComposer}
         askDisabled={muted || (hasLeft && left === 0)}
         countText={count}
+        quotaSummary={quotaSummary}
         statusBanner={statusBanner}
       />
     );
