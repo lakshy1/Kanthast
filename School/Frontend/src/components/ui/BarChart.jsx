@@ -137,7 +137,7 @@ export function BarChart({ data, series, variant = "grouped", height = 260, form
               <p className="mb-1.5 font-medium text-neutral-900 dark:text-neutral-100">{data[active].label}</p>
               <ul className="space-y-1">
                 {visible.map((s) => (<li key={s.key} className="flex items-center justify-between gap-4">
-                    <span className="flex items-center gap-2 text-neutral-500">
+                    <span className="flex items-center gap-2 text-neutral-500 dark:text-neutral-400">
                       <Dot color={s.color}/>
                       {s.label}
                     </span>
@@ -145,7 +145,7 @@ export function BarChart({ data, series, variant = "grouped", height = 260, form
                   </li>))}
               </ul>
               {stacked && visible.length > 1 && (<p className="mt-1.5 flex justify-between gap-4 border-t border-black/[0.06] pt-1.5 dark:border-white/[0.08]">
-                  <span className="text-neutral-500">Total</span>
+                  <span className="text-neutral-500 dark:text-neutral-400">Total</span>
                   <span className="tabular-nums text-neutral-900 dark:text-neutral-100">
                     {formatValue(visible.reduce((s, x) => s + val(data[active], x.key), 0))}
                   </span>

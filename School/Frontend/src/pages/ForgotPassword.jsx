@@ -40,7 +40,7 @@ export default function ForgotPassword() {
               If <strong className="text-ink">{email}</strong> has an account, we have sent a reset link. It expires in 1 hour.
               Check your spam folder if it does not arrive.
             </p>
-            <Link to="/login" className="font-semibold text-blue-700 hover:text-blue-800">Back to log in</Link>
+            <Link to="/login" className="font-semibold text-brand hover:text-brand-hover">Back to log in</Link>
           </div>
         ) : (
           <form onSubmit={handleSubmit} className="mt-4 space-y-4" noValidate>
@@ -60,7 +60,7 @@ export default function ForgotPassword() {
               Send reset link
             </Button>
             <p className="text-center text-sm text-ink-muted">
-              <Link to="/login" className="font-semibold text-blue-700 hover:text-blue-800">Back to log in</Link>
+              <Link to="/login" className="font-semibold text-brand hover:text-brand-hover">Back to log in</Link>
             </p>
           </form>
         )}

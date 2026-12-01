@@ -1,0 +1,134 @@
+/* ── Dark theme: "Midnight study" ─────────────────────────────────────────
+   The sidebar's navy carried through the whole site: a deep canvas with a faint blue light, cards one
+   step up, one lifted blue for actions, marigold for School highlights. Colour tokens are in index.css;
+   this file holds the surfaces that were drawn with fixed light colours. Loaded last, and every rule
+   starts at `html.dark`, so light is never touched. */
+
+html.dark {
+  --school-ink: #ffcb6b;
+  --school-soft: rgb(242 160 7 / 0.15);
+  --brand-blue: #7da3ff;
+  --brand-blue-hover: #a8c1ff;
+  --glass-hairline: rgb(165 185 255 / 0.12);
+  --lift: 48%;
+}
+html.dark body { background-color: #080d1d; }
+
+/* ── The canvas ──────────────────────────────────────────────────────── */
+html.dark .kb-sky,
+html.dark .kb-sky main,
+html.dark .kb-sky .footer-wrap,
+html.dark .kb-sky-bg { background-color: #080d1d; }
+html.dark .kb-sky-bg::before {
+  background-image:
+    radial-gradient(55% 48% at 100% 0%, rgb(47 99 227 / 0.28), transparent 72%),
+    radial-gradient(40% 44% at 0% 100%, rgb(70 60 190 / 0.18), transparent 70%),
+    linear-gradient(150deg, #080d1d 0%, #0b1329 55%, #0e1838 100%);
+}
+html.dark .kb-sky-bg::after { opacity: 0.18; }
+/* signed-in pages: the same wash, held still */
+html.dark .kb-app .kb-sky-bg::before { inset: 0; }
+
+/* ── Marketing pages ─────────────────────────────────────────────────── */
+html.dark .page-aurora,
+html.dark .kb-sky .home-page { color: rgb(var(--ink)); color-scheme: dark; }
+html.dark .page-aurora .hero { background-color: transparent; }
+html.dark .kx-title { color: rgb(var(--ink)); }
+html.dark .kx-page-lead { color: rgb(var(--ink-muted)); }
+html.dark .kx-panel { background: var(--glass-bg); border-color: var(--glass-border); box-shadow: var(--e4); }
+html.dark .bh-accent { color: rgb(var(--brand)); }
+html.dark .bh-underline { stroke: rgb(var(--brand)); }
+html.dark .bh-eyebrow { background: rgb(var(--brand-soft)); color: #b9ccff; }
+html.dark .bh-btn-ghost { background: rgb(var(--surface-raised)); color: rgb(var(--ink)); border-color: rgb(var(--line-strong)); }
+html.dark .bh-btn-ghost:hover { border-color: rgb(var(--brand)); }
+html.dark .kx-footer-track { color: #8fb0ff; }
+
+/* Homepage colour bands: the same three tints, at night. */
+html.dark .school-home { background-color: rgb(var(--surface-sunken)); }
+html.dark .school-home .band-sky { background-color: #0d1736; }
+html.dark .school-home .band-sun { background-color: #1a1509; }
+html.dark .school-home .band-mint { background-color: #081c18; }
+html.dark .school-home .band-night { background-color: #050914; }
+html.dark .school-home .sh-card { border-color: rgb(var(--line)); box-shadow: 0 4px 0 rgb(0 0 0 / 0.45); }
+html.dark .school-home .sh-clip { box-shadow: 0 4px 0 rgb(0 0 0 / 0.45), 0 24px 48px -24px rgb(0 0 0 / 0.7); }
+html.dark .school-home .sh-clip:hover { box-shadow: 0 4px 0 rgb(0 0 0 / 0.45), 0 32px 56px -24px rgb(0 0 0 / 0.8); }
+html.dark .school-home .sh-btn:focus-visible { outline-color: #ffcb6b; }
+
+/* ── Top bar, bottom dock ────────────────────────────────────────────── */
+html.dark nav.kb-bar.fixed.nav-aurora {
+  background: rgb(8 13 29 / 0.78); border-color: var(--glass-hairline); box-shadow: 0 10px 30px -22px rgb(0 0 0 / 0.8);
+}
+html.dark .kb-bar.nav-aurora .nav-logo { color: #fff; }
+html.dark .kb-bar.nav-aurora .nav-track-label,
+html.dark nav.kb-bar.fixed .nav-track-school .nav-track-label { color: #ffcb6b; }
+html.dark .kb-bar.nav-aurora .nav-link,
+html.dark .kb-bar.nav-aurora .nav-courses-chev { color: #c0c9e8; }
+html.dark .kb-bar.nav-aurora .nav-link:hover { color: #fff; }
+html.dark nav.kb-bar.fixed.nav-aurora .nav-link:hover { background-color: rgb(165 185 255 / 0.09); }
+html.dark .kb-bar.nav-aurora .nav-link-active,
+html.dark .kb-bar.nav-aurora .nav-link-active:hover { color: rgb(var(--brand)); }
+html.dark .kb-bar.nav-aurora .nav-link-active::after { background-color: rgb(var(--brand)); }
+html.dark .kb-bar.nav-aurora .nav-chev { background-color: rgb(var(--brand-soft)); }
+html.dark .kb-bar.nav-aurora .nav-chev svg { color: rgb(var(--brand)); }
+html.dark .kb-bar.nav-aurora .nav-login,
+html.dark .kb-bar.nav-aurora .nav-m-login { background: rgb(var(--surface-raised)); color: rgb(var(--ink)); border-color: rgb(var(--line-strong)); }
+html.dark .kb-bar.nav-aurora .nav-signup,
+html.dark .kb-bar.nav-aurora .nav-m-signup { background: linear-gradient(180deg, #2f66e8, #1c47c4); color: #fff; }
+html.dark .nav-dock.nav-aurora .nav-dock-bar { background: rgb(11 18 38 / 0.86); border-color: var(--glass-hairline); box-shadow: none; }
+html.dark .nav-dock.nav-aurora .nav-dock-bar a,
+html.dark .nav-dock.nav-aurora .nav-dock-bar a span { color: #a3b0d8; }
+html.dark .nav-dock.nav-aurora .nav-dock-bar a.text-mint,
+html.dark .nav-dock.nav-aurora .nav-dock-bar a.text-mint span { color: rgb(var(--brand)); }
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  html.dark nav.kb-bar.fixed.nav-aurora, html.dark .nav-dock.nav-aurora .nav-dock-bar { background: #0b1226; }
+}
+@media (prefers-reduced-transparency: reduce) {
+  html.dark nav.kb-bar.fixed.nav-aurora, html.dark .nav-dock.nav-aurora .nav-dock-bar { background: #0b1226; }
+}
+
+/* ── Doubts and dashboard scopes ─────────────────────────────────────── */
+html.dark .db {
+  --db-ink: #eef2ff; --db-muted: #c0c9e8; --db-subtle: #92a0ca; --db-blue: #7da3ff;
+  --db-soft: rgb(125 163 255 / 0.17); --db-line: rgb(165 185 255 / 0.13);
+  color: var(--db-ink);
+}
+html.dark .db-btn { background: rgb(var(--surface-raised)); }
+
+/* ── Boot and page loader ────────────────────────────────────────────── */
+html.dark .app-loader { background: radial-gradient(60% 60% at 70% 28%, rgb(47 99 227 / 0.22), transparent 70%), #080d1d; }
+html.dark .app-loader-word { color: #eef2ff; }
+html.dark .app-loader-track { background: #1d2b5c; }
+
+/* ── Signed-in app ───────────────────────────────────────────────────── */
+html.dark .kb-app, html.dark .dash { --kb-ink: #eef2ff; --kb-muted: #b4bee0; --kb-blue: #7da3ff; }
+html.dark .kb-side { border-right: 1px solid rgb(165 185 255 / 0.1); }
+/* White text sits on these fills, so they keep the deeper blue. */
+html.dark .kb-app :is(.kb-btn.is-primary, .kb-round.is-solid) { background: linear-gradient(180deg, #2f66e8, #1c47c4); color: #fff; }
+html.dark .dash-reco .kb-slide,
+html.dark .dash-reco .kb-slide[aria-disabled="true"] { background: #eef2ff; color: #0b1233; }
+@media (hover: hover) {
+  html.dark :is(.kb-slide, .dash-reco .kb-slide):not([aria-disabled="true"]):hover { background: #2a5ce0; color: #fff; }
+  html.dark .dash-subject:hover .kb-round { color: #0b1233; }
+}
+html.dark .lesson-chip { background: rgb(8 13 29 / 0.88); color: color-mix(in srgb, var(--tone) 40%, #fff); }
+html.dark .pg-drop-panel { border-color: rgb(165 185 255 / 0.18); box-shadow: 0 28px 56px -22px rgb(0 0 0 / 0.85); }
+
+/* Main actions keep the deep blue with white text, as in the sidebar; the lifted blue is for text and marks. */
+html.dark :is(.btn-primary, .btn-3d-primary):not(:disabled) { background: linear-gradient(180deg, #2f66e8, #1c47c4) #2455cf; color: #fff; }
+html.dark .btn-3d-primary:not(:disabled) { box-shadow: 0 4px 0 #102a73, 0 10px 22px -12px rgb(47 102 232 / 0.8); }
+
+/* School pages carry a marigold brand; at night it is a light marigold. */
+html.dark .school-page { --brand: 255 203 107; --brand-hover: 255 220 150; --brand-soft: 58 42 12; --brand-fg: 28 18 2; }
+
+/* Subject art sits behind the card's words on narrow cards. */
+@media (max-width: 767px) { html.dark .dash-subject-art { opacity: 0.45; } }
+
+/* Every blue button reads the same: deep blue, white text (chips and marks keep the lifted blue). */
+html.dark :is(button, a).bg-brand:not(:disabled) { background-color: #2455cf; color: #fff; }
+html.dark :is(button, a).bg-brand:not(:disabled):hover { background-color: #2f66e8; }
+html.dark .lq-brand { --lq-bg: #2455cf; }
+html.dark .lq-brand :is([aria-pressed="true"], [aria-checked="true"]) { color: #fff; }
+
+/* Practice scores: the same amber and green, as tints on navy. */
+html.dark .prac-recent li b { background: rgb(251 191 36 / 0.17); color: #fcd34d; }
+html.dark .prac-recent li b.is-good { background: rgb(52 211 153 / 0.17); color: #6ee7b7; }

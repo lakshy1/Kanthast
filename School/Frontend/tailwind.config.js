@@ -7,10 +7,9 @@ export default {
     "./index.html",
     "./src/**/*.{js,ts,jsx,tsx}",
   ],
-  // Dark mode is driven by <html data-theme="dark">, set from the Appearance
-  // setting in App.jsx. 'class' strategy + attribute selector so the in-app
-  // toggle wins over the OS preference in both directions.
-  darkMode: ["class", '[data-theme="dark"]'],
+  // App.jsx (and the early script in index.html) put `.dark` on <html> whenever the
+  // page is dark, for "Dark" and for "System" on a dark device alike.
+  darkMode: "class",
   theme: {
     extend: {
       fontFamily: {
@@ -29,6 +28,7 @@ export default {
         hairline: "#2A3A50",
         softwhite: "#F4F7FB",
         coolgrey: "#B6C2D2",
+        scrim: "rgb(var(--scrim) / <alpha-value>)",
         surface: {
           DEFAULT: "rgb(var(--surface) / <alpha-value>)",
           sunken: "rgb(var(--surface-sunken) / <alpha-value>)",

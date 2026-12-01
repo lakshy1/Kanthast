@@ -865,7 +865,7 @@
 
 /* 1: Again (Red) */
 .btn-rating-again {
-  background: #ef4444;
+  background: #d92d2d;
   color: #ffffff;
   border: 1px solid rgba(255, 255, 255, 0.15);
   box-shadow:
@@ -883,7 +883,7 @@
 
 /* 2: Hard (Amber) */
 .btn-rating-hard {
-  background: #f59e0b;
+  background: #b45309;
   color: #ffffff;
   border: 1px solid rgba(255, 255, 255, 0.15);
   box-shadow:
@@ -901,7 +901,7 @@
 
 /* 3: Good (Blue) */
 .btn-rating-good {
-  background: #3b82f6;
+  background: #2563eb;
   color: #ffffff;
   border: 1px solid rgba(255, 255, 255, 0.15);
   box-shadow:
@@ -919,7 +919,7 @@
 
 /* 4: Easy (Emerald) */
 .btn-rating-easy {
-  background: #10b981;
+  background: #047857;
   color: #ffffff;
   border: 1px solid rgba(255, 255, 255, 0.15);
   box-shadow:
@@ -981,7 +981,7 @@
 }
 
 .btn-rating-again-compact {
-  background: #ef4444;
+  background: #d92d2d;
   color: #ffffff;
   border: 1px solid rgba(255, 255, 255, 0.15);
   box-shadow: 0 2px 0 #b91c1c, 0 4px 10px rgba(239, 68, 68, 0.25);
@@ -996,7 +996,7 @@
 }
 
 .btn-rating-hard-compact {
-  background: #f59e0b;
+  background: #b45309;
   color: #ffffff;
   border: 1px solid rgba(255, 255, 255, 0.15);
   box-shadow: 0 2px 0 #b45309, 0 4px 10px rgba(245, 158, 11, 0.25);
@@ -1011,7 +1011,7 @@
 }
 
 .btn-rating-good-compact {
-  background: #3b82f6;
+  background: #2563eb;
   color: #ffffff;
   border: 1px solid rgba(255, 255, 255, 0.15);
   box-shadow: 0 2px 0 #1d4ed8, 0 4px 10px rgba(59, 130, 246, 0.25);
@@ -1026,7 +1026,7 @@
 }
 
 .btn-rating-easy-compact {
-  background: #10b981;
+  background: #047857;
   color: #ffffff;
   border: 1px solid rgba(255, 255, 255, 0.15);
   box-shadow: 0 2px 0 #047857, 0 4px 10px rgba(16, 185, 129, 0.25);
@@ -1047,7 +1047,7 @@
   width: 1rem;
   height: 1rem;
   border-radius: 4px;
-  background: rgba(255, 255, 255, 0.25);
+  background: rgba(0, 0, 0, 0.28);
   font-size: 0.625rem;
   font-weight: 800;
   line-height: 1;
@@ -1055,7 +1055,7 @@
 
 .rating-compact-interval {
   font-size: 0.6875rem;
-  opacity: 0.85;
+  opacity: 0.96;
   font-weight: 500;
 }
 

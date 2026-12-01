@@ -760,7 +760,7 @@ export default function FlashcardPractice() {
                     <label className="block text-xs font-bold uppercase tracking-wider text-ink-subtle mb-2">
                       Review Mode
                     </label>
-                    <div className="lq-track grid grid-cols-2" data-liquid="" role="group" aria-label="Review mode">
+                    <div className="lq-track lq-brand grid grid-cols-2" data-liquid="" role="group" aria-label="Review mode">
                       <button
                         type="button"
                         onClick={() => setMode("practice")}
@@ -793,7 +793,7 @@ export default function FlashcardPractice() {
                     <label className="block text-xs font-bold uppercase tracking-wider text-ink-subtle mb-2">
                       Deck Size
                     </label>
-                    <div className="lq-track flex" data-liquid="" role="group" aria-label="Deck size">
+                    <div className="lq-track lq-brand flex" data-liquid="" role="group" aria-label="Deck size">
                       {[10, 15, 20].map((num) => (
                         <button
                           key={num}
@@ -880,7 +880,7 @@ export default function FlashcardPractice() {
               {/* Progress & Breadcrumbs Header */}
               <div className="w-full max-w-4xl mx-auto space-y-1.5 mb-1.5 sm:mb-2.5">
                 <div className="flex items-center justify-between text-xs sm:text-sm text-ink-muted">
-                  <div className="flex items-center gap-1.5 font-bold" style={{ color: theme.color }}>
+                  <div className="flex items-center gap-1.5 font-bold" style={{ color: `color-mix(in srgb, ${theme.color}, white var(--lift, 0%))` }}>
                     <FiBookOpen size={15} />
                     <span>{currentCard.subject}</span>
                     <span className="text-ink-subtle">•</span>
@@ -951,7 +951,7 @@ export default function FlashcardPractice() {
                               className="text-xs font-bold uppercase tracking-wider px-2.5 py-0.5 rounded-full"
                               style={{
                                 backgroundColor: theme.softBg,
-                                color: theme.text,
+                                color: `color-mix(in srgb, ${theme.text}, white var(--lift, 0%))`,
                                 border: `1px solid ${theme.badgeBorder}`,
                               }}
                             >

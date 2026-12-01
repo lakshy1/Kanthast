@@ -17,6 +17,8 @@
     --ink-muted: 60 74 99;       /* #3c4a63 */
     --ink-subtle: 100 116 139;   /* 4.76:1 on white — the AA-safe body grey */
     --ink-inverse: 248 250 252;
+    --card-line: 237 241 250;
+    --scrim: 11 21 48;           /* behind dialogs; dark in both themes */
 
     --line: 223 230 243;         /* #dfe6f3 */
     --line-strong: 203 213 225;
@@ -53,90 +55,51 @@
     --glass-border: rgba(255, 255, 255, 0.65);
   }
 
-  /* Dark is opt-in via the Appearance setting (data-theme="dark") or html.dark. */
+  /* "Midnight study": the sidebar's navy carried through every page. `.dark` is set on <html>
+     for the Dark setting and for System on a dark device. Component rules live in styles/dark.css. */
   :root[data-theme="dark"],
   html.dark {
-    --surface: 17 24 39;          /* #111827 — elevated slate card */
-    --surface-sunken: 11 17 32;   /* #0B1120 — deep slate canvas (no #000 halation) */
-    --surface-raised: 30 41 59;   /* #1E293B — popovers, modals, raised panels */
+    --surface: 17 26 51;          /* #111a33 cards */
+    --surface-sunken: 8 13 29;    /* #080d1d canvas */
+    --surface-raised: 25 35 66;   /* #192342 popovers and dialogs */
 
-    --ink: 241 245 249;           /* #F1F5F9 — crisp off-white */
-    --ink-muted: 203 213 225;     /* #CBD5E1 */
-    --ink-subtle: 148 163 184;    /* #94A3B8 — 7.2:1 on dark surface */
-    --ink-inverse: 15 23 42;
+    --ink: 238 242 255;           /* #eef2ff */
+    --ink-muted: 192 201 232;     /* #c0c9e8 */
+    --ink-subtle: 146 160 202;    /* #92a0ca, over 5.5:1 on every surface */
+    --ink-inverse: 8 13 29;
+    --card-line: 38 51 92;
+    --scrim: 1 3 10;
 
-    --line: 51 65 85;             /* #334155 */
-    --line-strong: 71 85 105;     /* #475569 */
+    --line: 38 51 92;             /* #26335c */
+    --line-strong: 63 79 130;     /* #3f4f82 */
 
-    --brand: 96 165 250;          /* #60A5FA — luminous desaturated blue for dark */
-    --brand-hover: 147 197 253;   /* #93C5FD */
-    --brand-soft: 23 37 84;       /* #172554 */
-    --brand-fg: 9 13 22;          /* #090D16 — high-contrast dark ink on lifted blue */
+    --brand: 125 163 255;         /* #7da3ff */
+    --brand-hover: 168 193 255;
+    --brand-soft: 29 43 92;       /* #1d2b5c */
+    --brand-fg: 6 11 30;          /* dark text on the lifted blue */
 
-    --positive: 52 211 153;       /* #34D399 */
-    --positive-soft: 12 43 30;
-    --critical: 251 113 133;      /* #FB7185 */
-    --critical-soft: 51 21 28;
-    --caution: 251 191 36;        /* #FBBF24 */
-    --caution-soft: 46 28 12;
+    --positive: 52 211 153;
+    --positive-soft: 10 42 38;
+    --critical: 251 123 142;
+    --critical-soft: 55 20 38;
+    --caution: 251 191 36;
+    --caution-soft: 49 35 12;
 
-    --disabled-bg: 51 65 85;
-    --disabled-fg: 148 163 184;
+    --disabled-bg: 38 51 92;
+    --disabled-fg: 146 160 202;
 
-    --glass-bg: rgba(17, 24, 39, 0.72);
-    --glass-border: rgba(255, 255, 255, 0.10);
+    --glass-bg: rgba(17, 26, 51, 0.74);
+    --glass-border: rgba(165, 185, 255, 0.13);
 
     --e1: 0 1px 2px rgba(0, 0, 0, .40);
-    --e2: 0 4px 12px -2px rgba(0, 0, 0, .50);
-    --e3: 0 12px 28px -6px rgba(0, 0, 0, .55);
+    --e2: 0 6px 16px -4px rgba(0, 0, 0, .50);
+    --e3: 0 14px 32px -8px rgba(0, 0, 0, .55);
     --e4: 0 24px 60px -12px rgba(0, 0, 0, .60);
     --e5: 0 40px 90px -20px rgba(0, 0, 0, .70);
 
-    --glow-brand: 0 14px 34px -10px rgba(147, 197, 253, .35);
-    --glow-positive: 0 14px 34px -10px rgba(71, 205, 137, .35);
-    --glow-caution: 0 14px 34px -10px rgba(243, 135, 68, .35);
-  }
-
-  /* "System" appearance follows the OS, without needing a dark: variant. */
-  @media (prefers-color-scheme: dark) {
-    :root[data-theme="system"] {
-      --surface: 20 25 34;
-      --surface-sunken: 13 16 23;
-      --surface-raised: 26 32 43;
-
-      --ink: 238 241 246;
-      --ink-muted: 185 193 207;
-      --ink-subtle: 148 163 184;
-      --ink-inverse: 15 23 42;
-
-      --line: 41 49 63;
-      --line-strong: 60 70 88;
-
-      --brand: 147 197 253;
-      --brand-hover: 191 219 254;
-      --brand-soft: 23 37 84;
-      --brand-fg: 2 6 23;
-
-      --positive: 71 205 137;
-      --positive-soft: 12 43 30;
-      --critical: 253 138 138;
-      --critical-soft: 51 21 15;
-      --caution: 243 135 68;
-      --caution-soft: 46 26 12;
-
-      --disabled-bg: 41 49 63;
-      --disabled-fg: 148 163 184;
-
-      --e1: 0 1px 2px rgba(0, 0, 0, .40);
-      --e2: 0 4px 12px -2px rgba(0, 0, 0, .50);
-      --e3: 0 12px 28px -6px rgba(0, 0, 0, .55);
-      --e4: 0 24px 60px -12px rgba(0, 0, 0, .60);
-      --e5: 0 40px 90px -20px rgba(0, 0, 0, .70);
-
-      --glow-brand: 0 14px 34px -10px rgba(147, 197, 253, .35);
-      --glow-positive: 0 14px 34px -10px rgba(71, 205, 137, .35);
-      --glow-caution: 0 14px 34px -10px rgba(243, 135, 68, .35);
-    }
+    --glow-brand: 0 14px 34px -10px rgba(125, 163, 255, .35);
+    --glow-positive: 0 14px 34px -10px rgba(52, 211, 153, .35);
+    --glow-caution: 0 14px 34px -10px rgba(251, 191, 36, .35);
   }
 
   /* clip, not hidden: `hidden` turns <body> into a scroll container that never
@@ -262,7 +225,7 @@
   }
 
   .card {
-    @apply rounded-card border border-[#edf1fa] bg-surface shadow-e3;
+    @apply rounded-card border border-[rgb(var(--card-line))] bg-surface shadow-e3;
   }
 
   /* ── Kanthast navy: the brand stage ────────────────────────────────────
@@ -652,30 +615,7 @@
   }
 }
 
-/* ── Whole homepage on the navy + mint identity ───────────────────────────
-   Remapping the semantic tokens on the page wrapper recolours every section
-   (and the live product screens in the tour) without per-class edits. */
-.home-page {
-  --surface: 9 19 34;          /* #091322 */
-  --surface-sunken: 12 24 41;  /* #0C1829 */
-  --surface-raised: 17 29 48;  /* #111D30 */
-  --ink: 244 247 251;
-  --ink-muted: 182 194 210;    /* #B6C2D2 */
-  --ink-subtle: 143 160 184;
-  --ink-inverse: 9 19 34;
-  --line: 29 50 73;            /* #1D3249 */
-  --line-strong: 51 79 115;    /* #334F73 */
-  --brand: 107 236 201;        /* mint #6BECC9 */
-  --brand-hover: 92 222 187;
-  --brand-soft: 16 52 56;
-  --brand-fg: 6 17 31;
-  --e1: 0 1px 2px rgba(0, 0, 0, .4);
-  --e2: 0 6px 16px -4px rgba(0, 0, 0, .5);
-  --e3: 0 14px 32px -8px rgba(0, 0, 0, .55);
-  --e4: 0 24px 60px -12px rgba(0, 0, 0, .6);
-  --e5: 0 40px 90px -20px rgba(0, 0, 0, .7);
-  --glow-brand: 0 14px 34px -10px rgba(107, 236, 201, .35);
-}
+/* Headings on the About and Contact pages. */
 .home-page h2 {
   font-family: Inter, ui-sans-serif, system-ui, sans-serif;
   font-weight: 800;
@@ -964,8 +904,9 @@
 /* Homepage and the marketing pages (About, Contact, Courses, Pricing share
    `.home-page`) on the sky: light tokens over the old navy ones. */
 .kb-sky .home-page,
-.page-aurora {
-  position: relative;
+.page-aurora { position: relative; }
+html:not(.dark) .kb-sky .home-page,
+html:not(.dark) .page-aurora {
   color: #0b1b33;
   --surface: 255 255 255;
   --surface-sunken: 241 246 253;
@@ -988,27 +929,27 @@
   --glow-brand: 0 14px 34px -10px rgba(29, 78, 216, .45);
   color-scheme: light;
 }
-.page-aurora .hero { background-color: transparent; color: #0b1b33; }
-.page-aurora .hero-accent { color: #1d4ed8; }
-.page-aurora .hero-sub { color: #142a4d; }
-.page-aurora .hero-desc { color: #3d4f6b; }
-.page-aurora .hero-btn-primary { background-color: #1d4ed8; color: #ffffff; box-shadow: 0 10px 24px -10px rgba(29, 78, 216, 0.6); }
-.page-aurora .hero-btn-primary:hover { background-color: #1e40af; filter: none; }
-.page-aurora .hero-btn-secondary { background-color: rgb(255 255 255 / 0.6); border-color: rgb(11 27 51 / 0.14); color: #0b1b33; font-weight: 500; backdrop-filter: blur(8px); }
-.page-aurora .hero-btn-secondary:hover { background-color: rgb(255 255 255 / 0.9); border-color: rgb(11 27 51 / 0.24); }
-.page-aurora .hero-exam { color: #0b1b33; }
-.page-aurora .hero-exam:hover { color: #1d4ed8; }
-.page-aurora .hero-caption { color: #2a4366; }
+html:not(.dark) .page-aurora .hero { background-color: transparent; color: #0b1b33; }
+html:not(.dark) .page-aurora .hero-accent { color: #1d4ed8; }
+html:not(.dark) .page-aurora .hero-sub { color: #142a4d; }
+html:not(.dark) .page-aurora .hero-desc { color: #3d4f6b; }
+html:not(.dark) .page-aurora .hero-btn-primary { background-color: #1d4ed8; color: #ffffff; box-shadow: 0 10px 24px -10px rgba(29, 78, 216, 0.6); }
+html:not(.dark) .page-aurora .hero-btn-primary:hover { background-color: #1e40af; filter: none; }
+html:not(.dark) .page-aurora .hero-btn-secondary { background-color: rgb(255 255 255 / 0.6); border-color: rgb(11 27 51 / 0.14); color: #0b1b33; font-weight: 500; backdrop-filter: blur(8px); }
+html:not(.dark) .page-aurora .hero-btn-secondary:hover { background-color: rgb(255 255 255 / 0.9); border-color: rgb(11 27 51 / 0.24); }
+html:not(.dark) .page-aurora .hero-exam { color: #0b1b33; }
+html:not(.dark) .page-aurora .hero-exam:hover { color: #1d4ed8; }
+html:not(.dark) .page-aurora .hero-caption { color: #2a4366; }
 .page-aurora .hero-glow,
 .kb-sky .home-glow { display: none; }
-.page-aurora .typed-caret::after { background: #1d4ed8; box-shadow: 0 0 14px rgba(29, 78, 216, 0.5); }
-.page-aurora .typed-accent.is-done .typed-accent-glyphs {
+html:not(.dark) .page-aurora .typed-caret::after { background: #1d4ed8; box-shadow: 0 0 14px rgba(29, 78, 216, 0.5); }
+html:not(.dark) .page-aurora .typed-accent.is-done .typed-accent-glyphs {
   background-image: linear-gradient(100deg, #1d4ed8 0%, #1d4ed8 38%, #60a5fa 50%, #1d4ed8 62%, #1d4ed8 100%);
 }
 /* No section bands: borders become faint hairlines so the sky reads as one surface. */
 .page-aurora .aurora-band,
 .page-aurora .aurora-close { border-top-color: transparent; }
-.page-aurora .border-line { border-color: rgb(var(--line)); }
+html:not(.dark) .page-aurora .border-line { border-color: rgb(var(--line)); }
 
 /* Navbar on Kanthast School: frosted white glass over the wash. */
 .kb-bar.nav-aurora {
@@ -1502,7 +1443,7 @@
 .kb-sky .footer-wrap { background: #eef3fd; }
 .kx-footer { padding: 0 var(--kb-chrome-edge) clamp(1.25rem, 2.4vw, 2rem); background: #eef3fd; color: #0b1530; }
 .kx-footer-panel {
-  border-radius: 32px; background: #fff; border: 1px solid #edf1fa; box-shadow: 0 30px 70px -44px rgba(30, 58, 138, 0.35);
+  border-radius: 32px; background: #fff; border: 1px solid rgb(var(--card-line)); box-shadow: 0 30px 70px -44px rgba(30, 58, 138, 0.35);
   padding: clamp(1.5rem, 3vw, 2.75rem) clamp(1.25rem, 3vw, 2.75rem) clamp(1.1rem, 2vw, 1.5rem);
 }
 .kx-footer-top { display: grid; gap: 2rem; }
@@ -1601,7 +1542,7 @@
   box-shadow: 0 14px 34px -28px rgba(30, 58, 138, 0.45); text-align: left; transition: border-color 150ms ease, transform 150ms ease; }
 
 .db-subject { position: relative; width: 100%; display: flex; flex-direction: column; text-align: left; padding: 1.4rem 1.4rem 1.25rem; border-radius: 24px; background: var(--glass-bg); backdrop-filter: blur(18px) saturate(1.5); -webkit-backdrop-filter: blur(18px) saturate(1.5);
-  border: 1px solid #edf1fa; box-shadow: 0 18px 40px -28px rgba(30, 58, 138, 0.4); transition: transform 180ms ease, box-shadow 180ms ease, border-color 180ms ease; }
+  border: 1px solid rgb(var(--card-line)); box-shadow: 0 18px 40px -28px rgba(30, 58, 138, 0.4); transition: transform 180ms ease, box-shadow 180ms ease, border-color 180ms ease; }
 
 @keyframes db-pulse { 50% { opacity: 0.55; } }
 
@@ -1630,33 +1571,18 @@ a.db-muted:hover, button.db-muted:hover { color: var(--db-ink); }
    colour with a faint line, so its edges vanish. Sit it on the sunken surface
    with the strong line; focus, an open Select and errors keep their colours.
    Light appearance is unchanged. */
-:root[data-theme="dark"] .doubts .card .field {
+html.dark .doubts .card .field {
   background-color: rgb(var(--surface-sunken));
   border-color: rgb(var(--line-strong));
 }
-:root[data-theme="dark"] .doubts .card .field:focus,
-:root[data-theme="dark"] .doubts .card .field[aria-expanded="true"] {
+html.dark .doubts .card .field:focus,
+html.dark .doubts .card .field[aria-expanded="true"] {
   border-color: rgb(var(--brand));
 }
-:root[data-theme="dark"] .doubts .card .field-error {
+html.dark .doubts .card .field-error {
   background-color: rgb(var(--critical-soft));
   border-color: rgb(var(--critical));
 }
-@media (prefers-color-scheme: dark) {
-  :root[data-theme="system"] .doubts .card .field {
-    background-color: rgb(var(--surface-sunken));
-    border-color: rgb(var(--line-strong));
-  }
-  :root[data-theme="system"] .doubts .card .field:focus,
-  :root[data-theme="system"] .doubts .card .field[aria-expanded="true"] {
-    border-color: rgb(var(--brand));
-  }
-  :root[data-theme="system"] .doubts .card .field-error {
-    background-color: rgb(var(--critical-soft));
-    border-color: rgb(var(--critical));
-  }
-}
-
 /* ── Doubts shell ─────────────────────────────────────────────────────────
    One layout for Class feed, Ask AI, My doubts and a thread: a compact page
    header, a row of underline tabs on a hairline, then the section. Everything
@@ -1877,92 +1803,3 @@ nav.kb-bar.fixed .nav-medical, nav.kb-bar.fixed .nav-track-label { font-size: 0.
 
 /* Brighter glass: stays light and clean over dark sections */
 nav.kb-bar.fixed.nav-aurora { background: rgb(255 255 255 / 0.82); -webkit-backdrop-filter: saturate(200%) blur(28px); backdrop-filter: saturate(200%) blur(28px); }
-
-/* ── System-Wide Dark Mode ("Moonlit Study Desk") ─────────────────────────────────────────────── */
-html.dark .kb-sky,
-html.dark .kb-sky main {
-  background-color: #0b1120;
-}
-html.dark .kb-sky-bg {
-  background-color: #0b1120;
-}
-html.dark .kb-sky-bg::before {
-  background-image:
-    radial-gradient(55% 50% at 100% 0%, rgba(59, 130, 246, 0.22), transparent 72%),
-    radial-gradient(45% 45% at 0% 100%, rgba(16, 185, 129, 0.08), transparent 70%),
-    linear-gradient(135deg, #0b1120 0%, #0f172a 55%, #111c33 100%);
-}
-html.dark .kb-sky .footer-wrap,
-html.dark .kx-footer {
-  background: #0b1120;
-  color: #f1f5f9;
-}
-html.dark .kx-footer-panel {
-  background: var(--glass-bg);
-  border-color: var(--glass-border);
-  backdrop-filter: blur(18px) saturate(1.5);
-  -webkit-backdrop-filter: blur(18px) saturate(1.5);
-  box-shadow: var(--e4);
-}
-html.dark .kx-footer-logo,
-html.dark .kx-footer-col a {
-  color: #f1f5f9;
-}
-html.dark .kx-footer-brand p,
-html.dark .kx-footer-col p {
-  color: #94a3b8;
-}
-html.dark .kx-footer-track {
-  color: #fbbf24;
-}
-html.dark .kx-footer-social {
-  background: rgba(96, 165, 250, 0.14);
-  color: #93c5fd;
-}
-html.dark .db {
-  --db-ink: #f1f5f9;
-  --db-muted: #cbd5e1;
-  --db-subtle: #94a3b8;
-  --db-blue: #60a5fa;
-  --db-soft: rgba(59, 130, 246, 0.18);
-  --db-line: rgba(255, 255, 255, 0.10);
-  --school-soft: rgba(251, 191, 36, 0.16);
-  --school-ink: #fcd34d;
-  color: var(--db-ink);
-}
-html.dark .bh-accent {
-  color: #60a5fa;
-}
-html.dark .bh-eyebrow {
-  background: rgba(59, 130, 246, 0.16);
-  color: #93c5fd;
-}
-html.dark nav.kb-bar.fixed.nav-aurora {
-  background: rgba(15, 23, 42, 0.76);
-  border-color: rgba(255, 255, 255, 0.08);
-  -webkit-backdrop-filter: saturate(180%) blur(24px);
-  backdrop-filter: saturate(180%) blur(24px);
-}
-html.dark .kb-bar.nav-aurora .nav-logo,
-html.dark .kb-bar.nav-aurora .nav-link {
-  color: #e2e8f0;
-}
-html.dark .kb-bar.nav-aurora .nav-link:hover,
-html.dark .kb-bar.nav-aurora .nav-link-active {
-  color: #93c5fd;
-}
-html.dark .kb-bar.nav-aurora .nav-track-label {
-  color: #94a3b8;
-}
-html.dark .nav-dock.nav-aurora .nav-dock-bar {
-  background-color: rgba(15, 23, 42, 0.80);
-  border-color: rgba(255, 255, 255, 0.10);
-}
-html.dark .nav-dock.nav-aurora .nav-dock-bar a,
-html.dark .nav-dock.nav-aurora .nav-dock-bar a span {
-  color: #94a3b8;
-}
-html.dark .nav-dock.nav-aurora .nav-dock-bar a.text-mint,
-html.dark .nav-dock.nav-aurora .nav-dock-bar a.text-mint span {
-  color: #60a5fa;
-}

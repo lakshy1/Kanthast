@@ -193,9 +193,9 @@ export function ActivityHeatmap({ mode = "calendar", data = [], matrix, rowLabel
         <Tooltip pos={active ? { x: gx(active.c) + cwEff / 2, y: gy(active.r) } : null} boundsWidth={width}>
           {cur && (<>
               <p className="font-medium tabular-nums text-neutral-900 dark:text-neutral-100">
-                {fullFmt.format(cur.v)} <span className="font-normal text-neutral-500">{noun(cur.v)}</span>
+                {fullFmt.format(cur.v)} <span className="font-normal text-neutral-500 dark:text-neutral-400">{noun(cur.v)}</span>
               </p>
-              <p className="mt-0.5 text-neutral-500">{cur.title}</p>
+              <p className="mt-0.5 text-neutral-500 dark:text-neutral-400">{cur.title}</p>
             </>)}
         </Tooltip>
       </div>
@@ -204,7 +204,7 @@ export function ActivityHeatmap({ mode = "calendar", data = [], matrix, rowLabel
         {cur ? `${cur.title}: ${fullFmt.format(cur.v)} ${noun(cur.v)}` : ""}
       </p>
 
-      <div className="mt-3 flex items-center justify-end gap-2 text-[11.5px] text-neutral-500">
+      <div className="mt-3 flex items-center justify-end gap-2 text-[11.5px] text-neutral-500 dark:text-neutral-400">
         Less
         <span className="flex gap-[3px]" aria-hidden>
           {LEVEL_MIX.map((m, i) => (<span key={i} className={cx("h-[11px] w-[11px] rounded-[3px]", i === 0 && "bg-black/[0.05] dark:bg-white/[0.06]")} style={i === 0 ? undefined : { background: `color-mix(in srgb, ${color} ${m}%, transparent)` }}/>))}

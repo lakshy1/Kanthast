@@ -5,6 +5,7 @@ import "./styles/app-mobile.css";
 import "./styles/liquid.css";
 import "./styles/scrollbar.css";
 import "./styles/slide.css";
+import "./styles/dark.css";
 import { lazy, Suspense, useEffect, useLayoutEffect, useRef } from "react";
 import { Navigate, Route, Routes, useLocation } from "react-router-dom";
 import { MotionConfig } from "framer-motion";
@@ -272,6 +273,7 @@ function App() {
     const syncDarkClass = () => {
       const isDark = theme === "dark" || (theme === "system" && mq.matches);
       root.classList.toggle("dark", isDark);
+      document.querySelector('meta[name="theme-color"]')?.setAttribute("content", isDark ? "#080d1d" : "#F7F9FD");
     };
     syncDarkClass();
     mq.addEventListener("change", syncDarkClass);

@@ -165,7 +165,7 @@ export default function Modal({
           animate={{ opacity: 1 }}
           exit={{ opacity: 0 }}
           transition={{ duration: 0.25, ease: [0.22, 1, 0.36, 1] }}
-          className="kb-sheet-wrap fixed inset-0 z-[100] flex items-center justify-center bg-ink/60 px-4 py-6 backdrop-blur-sm"
+          className="kb-sheet-wrap fixed inset-0 z-[100] flex items-center justify-center bg-scrim/60 px-4 py-6 backdrop-blur-sm"
           onMouseDown={(event) => {
             // Only a click that both starts and ends on the scrim dismisses.
             if (event.target === event.currentTarget) onClose?.();

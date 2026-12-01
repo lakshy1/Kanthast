@@ -8,7 +8,7 @@ import AccountMenu from "./AccountMenu";
 import AppShell from "./app/AppShell";
 import { isAppPath } from "../utils/appShell";
 import { isApp } from "../native";
-import { logout as logoutApi } from "../utils/authApi";
+import { logout as logoutApi, updateSettings } from "../utils/authApi";
 import { SITE } from "../utils/siteContext";
 import { prefetchRouteData } from "../utils/queryClient";
 import { useAppSettings, writeStoredSettings } from "../utils/settings";
@@ -74,7 +74,11 @@ const Navbar = () => {
       typeof window !== "undefined" &&
       window.matchMedia("(prefers-color-scheme: dark)").matches);
   const toggleTheme = () => {
-    writeStoredSettings({ ...settings, appearance: isDark ? "Light" : "Dark" });
+    const appearance = isDark ? "Light" : "Dark";
+    writeStoredSettings({ ...settings, appearance });
+    const savedToken = localStorage.getItem("kanthastSchoolToken");
+    // Kept on this device either way; a failed save only means the account keeps its old choice.
+    if (savedToken) updateSettings(savedToken, { appearance }).catch(() => {});
   };
 
   const { token, user, isLoggedIn } = useSession();

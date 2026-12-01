@@ -74,9 +74,9 @@ export default function Courses() {
           <motion.div variants={fadeUp} initial="hidden" animate="show">
             <TiltCard3D
               as="div"
-              className="rounded-sheet border border-[#edf1fa] bg-surface p-7 text-ink shadow-e5"
+              className="rounded-sheet border border-[#edf1fa] dark:border-line bg-surface p-7 text-ink shadow-e5"
             >
-              <p className="inline-flex rounded-full bg-[#fff4db] px-3 py-1 text-sm font-bold text-[#8a5a00]">Annual access</p>
+              <p className="inline-flex rounded-full bg-[#fff4db] dark:bg-[var(--school-soft)] px-3 py-1 text-sm font-bold text-[#8a5a00] dark:text-[var(--school-ink)]">Annual access</p>
               <div className="mt-4 flex items-end gap-3">
                 <span className="kx-title text-5xl">{price}</span>
                 <span className="pb-2 text-ink-muted">per class</span>

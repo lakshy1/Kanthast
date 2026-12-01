@@ -18,7 +18,7 @@ export const fullFmt = new Intl.NumberFormat("en-US", { maximumFractionDigits: 1
 export const defaultFormat = (n) => fullFmt.format(n);
 export const defaultTick = (n) => compactFmt.format(n);
 export const ring = "ring-1 ring-black/[0.07] dark:ring-white/[0.07]";
-export const muted = "text-neutral-500";
+export const muted = "text-neutral-500 dark:text-neutral-400";
 export const focus = "outline-none focus-visible:ring-2 focus-visible:ring-neutral-400/70 dark:focus-visible:ring-white/40";
 // "Nice" step so that step × 4 covers `raw × 4`
 export function niceStep(raw) {

@@ -76,7 +76,7 @@ export default function SchoolTeaser() {
           <div className="flex flex-wrap items-center justify-between gap-4 rounded-xl border border-line bg-surface-sunken px-4 py-3.5">
             <div className="flex items-center gap-3">
               <span
-                className="inline-flex h-10 w-10 items-center justify-center rounded-full bg-amber-400/20 text-amber-600 transition-all"
+                className="inline-flex h-10 w-10 items-center justify-center rounded-full bg-amber-400/20 text-amber-600 dark:text-amber-300 transition-all"
                 style={{
                   boxShadow: `0 0 ${Math.round(voltage * 1.8)}px rgba(245, 158, 11, ${glowOpacity})`,
                   opacity: glowOpacity,

@@ -137,7 +137,7 @@ export default function Legal({ doc }) {
         <title>{`${page.title} | Kanthast School`}</title>
         <link rel="canonical" href={`${SITE_URL}/${doc}`} />
       </Helmet>
-      <article className="mx-auto my-10 max-w-3xl rounded-sheet border border-[#edf1fa] bg-surface px-6 py-10 shadow-e3 md:my-14 md:px-12 md:py-14">
+      <article className="mx-auto my-10 max-w-3xl rounded-sheet border border-[#edf1fa] dark:border-line bg-surface px-6 py-10 shadow-e3 md:my-14 md:px-12 md:py-14">
         <Eyebrow>Legal</Eyebrow>
         <h1 className="kx-title mt-4 text-4xl md:text-5xl">{page.title}</h1>
         <p className="mt-3 text-sm text-ink-subtle">Last updated {page.updated || UPDATED}</p>

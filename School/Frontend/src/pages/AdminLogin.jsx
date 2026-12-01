@@ -33,7 +33,7 @@ export default function AdminLogin() {
         initial={{ opacity: 0, y: 20 }}
         animate={{ opacity: 1, y: 0 }}
         onSubmit={onSubmit}
-        className="w-full max-w-md rounded-sheet border border-[#edf1fa] bg-surface p-7 shadow-e5"
+        className="w-full max-w-md rounded-sheet border border-[#edf1fa] dark:border-line bg-surface p-7 shadow-e5"
       >
         <Eyebrow>Admin Access</Eyebrow>
         <h1 className="kx-title mt-4 text-3xl">Admin <Accent>Login</Accent></h1>

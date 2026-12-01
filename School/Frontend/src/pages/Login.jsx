@@ -131,7 +131,7 @@ export default function Login() {
         variants={panelVariants}
         initial="hidden"
         animate="show"
-        className="relative z-10 w-full max-w-md rounded-3xl border border-white/60 bg-surface/70 p-7 md:p-9 backdrop-blur-2xl shadow-e5"
+        className="relative z-10 w-full max-w-md rounded-3xl border border-white/60 dark:border-white/10 bg-surface/70 p-7 md:p-9 backdrop-blur-2xl shadow-e5"
       >
         <Motion.div variants={itemVariants}>
           <Eyebrow>Welcome Back</Eyebrow>
@@ -174,7 +174,7 @@ export default function Login() {
           </Motion.div>
 
           <Motion.p variants={itemVariants} className="-mt-1 text-right text-sm">
-            <Link to="/forgot-password" className="font-semibold text-blue-700 hover:text-blue-800">
+            <Link to="/forgot-password" className="font-semibold text-brand hover:text-brand-hover">
               Forgot password?
             </Link>
           </Motion.p>
@@ -192,7 +192,7 @@ export default function Login() {
 
           <Motion.p variants={itemVariants} className="text-center text-sm text-ink-muted">
             Don't have an account?{" "}
-            <Link to="/signup" className="font-semibold text-blue-700 hover:text-blue-800">
+            <Link to="/signup" className="font-semibold text-brand hover:text-brand-hover">
               Sign Up
             </Link>
           </Motion.p>

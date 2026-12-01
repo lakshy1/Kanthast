@@ -66,7 +66,7 @@ const GUIDES = [
     name: "Neo",
     role: "The explainer",
     Art: NeoSolo,
-    panel: "bg-white",
+    panel: "bg-surface",
     tone: "text-[var(--school-ink)]",
     body: "A round, cheerful owl in a lab coat, goggles pushed up on his forehead. Calm and a little witty, he does the explaining.",
   },
@@ -74,7 +74,7 @@ const GUIDES = [
     name: "Zippy",
     role: "The question asker",
     Art: ZippySolo,
-    panel: "bg-white",
+    panel: "bg-surface",
     tone: "text-brand",
     body: "A small, bouncy electric blue spark. He asks the questions a student would ask, and sometimes gets things wrong so Neo can put them right.",
   },
@@ -152,8 +152,8 @@ function FaqList({ open, setOpen }) {
             key={item.q}
             className={`rounded-2xl border px-5 transition-all duration-200 ${
               isOpen
-                ? "border-[var(--school)]/45 bg-white shadow-[0_14px_34px_-16px_rgba(180,83,9,0.2)]"
-                : "border-line bg-white/55 hover:border-[var(--school)]/35 hover:bg-white/85"
+                ? "border-[var(--school)]/45 bg-surface shadow-[0_14px_34px_-16px_rgba(180,83,9,0.2)]"
+                : "border-line bg-surface/55 hover:border-[var(--school)]/35 hover:bg-surface/85"
             }`}
           >
             <button
@@ -540,7 +540,7 @@ export default function SchoolHomepage() {
               {/* eslint-disable-next-line no-unused-vars */}
               {FOR_PARENTS.map(({ icon: Icon, title, body }) => (
                 <article key={title} className="sh-card h-full p-6 md:p-8">
-                  <span className="grid h-12 w-12 place-items-center rounded-full bg-[#e3f6ee] text-2xl text-[#0b6b4a]">
+                  <span className="grid h-12 w-12 place-items-center rounded-full bg-[#e3f6ee] dark:bg-emerald-500/15 text-2xl text-[#0b6b4a] dark:text-emerald-300">
                     <Icon aria-hidden="true" weight="duotone" />
                   </span>
                   <h3 className="title-card mt-5 text-ink">{title}</h3>
@@ -548,8 +548,8 @@ export default function SchoolHomepage() {
                 </article>
               ))}
               {COMING_NEXT.map((item) => (
-                <article key={item.title} className="h-full rounded-2xl border-2 border-dashed border-[#0b6b4a]/45 bg-white/50 p-6 md:p-8">
-                  <span className="caption-3 inline-flex rounded-full bg-white px-3 py-1 text-[#0b6b4a]">Coming soon</span>
+                <article key={item.title} className="h-full rounded-2xl border-2 border-dashed border-[#0b6b4a]/45 dark:border-emerald-400/35 bg-white/50 dark:bg-white/5 p-6 md:p-8">
+                  <span className="caption-3 inline-flex rounded-full bg-white dark:bg-emerald-500/15 px-3 py-1 text-[#0b6b4a] dark:text-emerald-300">Coming soon</span>
                   <h3 className="title-card mt-5 text-ink">{item.title}</h3>
                   <p className="body-3 mt-2 text-ink-muted">{item.body}</p>
                 </article>

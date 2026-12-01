@@ -10,7 +10,7 @@ function SkeletonBlock({ className = "" }) {
           aria-hidden="true"
           animate={{ x: ["-100%", "100%"] }}
           transition={{ repeat: Infinity, duration: 1.4, ease: "linear" }}
-          className="absolute inset-0 bg-gradient-to-r from-transparent via-white/30 to-transparent"
+          className="absolute inset-0 bg-gradient-to-r from-transparent via-surface/30 to-transparent"
         />
       )}
     </div>
@@ -88,7 +88,7 @@ export function SummaryPageSkeleton() {
         </div>
       </article>
 
-      <aside className="rounded-card border border-blue-200 bg-gradient-to-br from-blue-50 to-blue-50 p-6 shadow-e2">
+      <aside className="rounded-card border border-blue-200 bg-gradient-to-br from-blue-50 dark:from-brand-soft to-blue-50 dark:to-surface p-6 shadow-e2">
         <SkeletonBlock className="h-7 w-52" />
         <SkeletonBlock className="mt-4 h-4 w-full" />
         <div className="mt-5 space-y-3">

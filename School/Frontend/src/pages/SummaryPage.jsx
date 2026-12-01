@@ -237,7 +237,7 @@ export default function SummaryPage() {
               initial={{ opacity: 0, y: 18 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.16, duration: 0.45, ease: "easeOut" }}
-              className="rounded-card border border-blue-200 bg-gradient-to-br from-blue-50 to-blue-50 p-6 shadow-glow-brand"
+              className="rounded-card border border-blue-200 dark:border-line-strong bg-gradient-to-br from-blue-50 dark:from-brand-soft to-blue-50 dark:to-surface p-6 shadow-glow-brand"
             >
               <h3 className="text-xl font-bold text-ink">Quick Revision Sprint</h3>
               <p className="mt-3 text-ink-muted">
@@ -252,7 +252,7 @@ export default function SummaryPage() {
                       className={`flex w-full items-center gap-3 rounded-control border px-4 py-3 text-left text-sm transition ${
                         checkedSteps[idx]
                           ? "border-emerald-300 bg-emerald-50/80 text-emerald-900 line-through"
-                          : "border-blue-100 bg-surface/85 text-ink-muted hover:border-blue-300"
+                          : "border-blue-100 dark:border-line-strong bg-surface/85 text-ink-muted hover:border-blue-300"
                       }`}
                     >
                       <FaRegCheckCircle className={checkedSteps[idx] ? "text-emerald-600" : "text-blue-400"} />

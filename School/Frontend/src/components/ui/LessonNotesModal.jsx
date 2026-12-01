@@ -149,7 +149,7 @@ function NotesContent({ lecture, moduleName, sectionName, onWatchVideo, onClose 
         </div>
 
         {/* Tab Bar */}
-        <div data-liquid="" data-panel=".notes-body" role="group" aria-label="Notes views" className="flex items-center gap-2 border-b border-line bg-surface-sunken/60 px-5 py-2.5 sm:px-6 [--lq-radius:10px]">
+        <div data-liquid="" data-panel=".notes-body" role="group" aria-label="Notes views" className="lq-brand flex items-center gap-2 border-b border-line bg-surface-sunken/60 px-5 py-2.5 sm:px-6 [--lq-radius:10px]">
           <button
             type="button"
             onClick={() => setTab("notes")}

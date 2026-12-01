@@ -47,7 +47,7 @@ export default function ResetPassword() {
               value={form.confirm} onChange={(e) => { setForm((f) => ({ ...f, confirm: e.target.value })); setError(""); }} error={error} />
             <Button type="submit" fullWidth loading={status === "loading"} loadingText="Saving...">Update password</Button>
             <p className="text-center text-sm text-ink-muted">
-              Link expired? <Link to="/forgot-password" className="font-semibold text-blue-700 hover:text-blue-800">Request a new one</Link>
+              Link expired? <Link to="/forgot-password" className="font-semibold text-brand hover:text-brand-hover">Request a new one</Link>
             </p>
           </form>
         )}

@@ -144,7 +144,7 @@ export default function Signup() {
         variants={panelVariants}
         initial="hidden"
         animate="show"
-        className="relative z-10 w-full max-w-2xl rounded-3xl border border-white/60 bg-surface/70 p-7 md:p-9 backdrop-blur-2xl shadow-e5"
+        className="relative z-10 w-full max-w-2xl rounded-3xl border border-white/60 dark:border-white/10 bg-surface/70 p-7 md:p-9 backdrop-blur-2xl shadow-e5"
       >
         <motion.div variants={itemVariants} className="mb-7">
           <Eyebrow>Start Learning</Eyebrow>
@@ -295,7 +295,7 @@ export default function Signup() {
 
           <motion.p variants={itemVariants} className="text-center text-sm text-ink-muted">
             Already have an account?{" "}
-            <Link to="/login" className="font-semibold text-blue-700 hover:text-blue-800">
+            <Link to="/login" className="font-semibold text-brand hover:text-brand-hover">
               Log In
             </Link>
           </motion.p>

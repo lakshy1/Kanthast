@@ -4,7 +4,7 @@ import { motion as Motion, AnimatePresence } from "framer-motion";
 import { isApp } from "../native";
 import { FaChevronDown, FaUserCircle, FaCog, FaSignOutAlt, FaCrown, FaChartBar } from "react-icons/fa";
 
-const AVATAR_COLORS = ["#0ea5e9", "#14b8a6", "#f59e0b", "#ef4444", "#8b5cf6", "#22c55e"];
+const AVATAR_COLORS = ["#0369a1", "#0f766e", "#b45309", "#dc2626", "#7c3aed", "#15803d"];
 
 const itemClass =
   "flex w-full items-center gap-2.5 rounded-xl px-3 py-2.5 text-left text-sm text-ink-muted transition hover:bg-surface-sunken hover:text-ink focus-visible:bg-surface-sunken";
@@ -150,7 +150,7 @@ export default function AccountMenu({ user, hasSubscription, onLogout, wide = tr
                 <div role="separator" className="my-1 border-t border-line" />
                 <div role="group" aria-label="Sidebar behaviour" className="px-2 pb-1 pt-1">
                   <p aria-hidden="true" className="mb-1.5 px-1 text-micro font-semibold text-ink-subtle">Sidebar</p>
-                  <div className="grid grid-cols-2 gap-1 rounded-xl bg-surface-sunken p-1 [--lq-radius:8px]" data-liquid="">
+                  <div className="lq-brand grid grid-cols-2 gap-1 rounded-xl bg-surface-sunken p-1 [--lq-radius:8px]" data-liquid="">
                     {SIDEBAR_MODES.map(([mode, label, detail]) => (
                       <button
                         key={mode}

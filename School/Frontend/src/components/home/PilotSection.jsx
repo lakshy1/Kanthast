@@ -94,12 +94,12 @@ export default function PilotSection({ people }) {
                   }}
                   className={`absolute left-0 right-0 mx-auto top-0 w-[86%] sm:w-[440px] cursor-pointer rounded-3xl border p-6 sm:p-7 backdrop-blur-md transition-shadow ${
                     isCenter
-                      ? "border-[var(--school)]/40 bg-white/95 shadow-[0_24px_60px_-15px_rgba(15,23,42,0.16)]"
-                      : "border-line bg-white/75 shadow-[0_12px_30px_-10px_rgba(15,23,42,0.08)]"
+                      ? "border-[var(--school)]/40 bg-surface/95 shadow-[0_24px_60px_-15px_rgba(15,23,42,0.16)]"
+                      : "border-line bg-surface/75 shadow-[0_12px_30px_-10px_rgba(15,23,42,0.08)]"
                   }`}
                 >
                   <div className="flex items-center gap-3.5">
-                    <div className="h-12 w-12 shrink-0 overflow-hidden rounded-full ring-2 ring-white shadow-md">
+                    <div className="h-12 w-12 shrink-0 overflow-hidden rounded-full ring-2 ring-white dark:ring-white/15 shadow-md">
                       {person.avatar ? (
                         <IllustratedAvatar config={person.avatar} title={person.name} className="h-full w-full" />
                       ) : (
@@ -129,7 +129,7 @@ export default function PilotSection({ people }) {
               onClick={() => setActive((prev) => Math.max(prev - 1, 0))}
               disabled={active === 0}
               aria-label="Previous testimonial"
-              className="inline-flex h-9 w-9 items-center justify-center rounded-full border border-line bg-white/90 text-ink-muted shadow-sm transition enabled:hover:border-[var(--school)] enabled:hover:text-ink disabled:cursor-default disabled:opacity-30"
+              className="inline-flex h-9 w-9 items-center justify-center rounded-full border border-line bg-surface/90 text-ink-muted shadow-sm transition enabled:hover:border-[var(--school)] enabled:hover:text-ink disabled:cursor-default disabled:opacity-30"
             >
               <CaretLeft weight="bold" className="text-sm" aria-hidden="true" />
             </button>
@@ -169,7 +169,7 @@ export default function PilotSection({ people }) {
               onClick={() => setActive((prev) => Math.min(prev + 1, people.length - 1))}
               disabled={active === people.length - 1}
               aria-label="Next testimonial"
-              className="inline-flex h-9 w-9 items-center justify-center rounded-full border border-line bg-white/90 text-ink-muted shadow-sm transition enabled:hover:border-[var(--school)] enabled:hover:text-ink disabled:cursor-default disabled:opacity-30"
+              className="inline-flex h-9 w-9 items-center justify-center rounded-full border border-line bg-surface/90 text-ink-muted shadow-sm transition enabled:hover:border-[var(--school)] enabled:hover:text-ink disabled:cursor-default disabled:opacity-30"
             >
               <CaretRight weight="bold" className="text-sm" aria-hidden="true" />
             </button>

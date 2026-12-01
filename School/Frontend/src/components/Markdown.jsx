@@ -178,7 +178,7 @@ export default function Markdown({ children, className = "" }) {
             return (
               <pre
                 key={key}
-                className="overflow-x-auto rounded-control bg-ink/90 p-3 text-[0.82em] leading-relaxed text-white"
+                className="overflow-x-auto rounded-control bg-[#0b1530]/90 p-3 text-[0.82em] leading-relaxed text-white"
               >
                 <code>{block.content}</code>
               </pre>

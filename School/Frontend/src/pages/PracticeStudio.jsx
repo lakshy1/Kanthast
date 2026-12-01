@@ -288,7 +288,7 @@ export default function PracticeStudio() {
       {/* Tap-to-view Session Detail Modal */}
       {selectedSession ? (
         <div
-          className="fixed inset-0 z-50 flex items-end sm:items-center justify-center bg-ink/40 p-0 sm:p-4 backdrop-blur-sm"
+          className="fixed inset-0 z-50 flex items-end sm:items-center justify-center bg-scrim/50 p-0 sm:p-4 backdrop-blur-sm"
           role="dialog"
           aria-modal="true"
           aria-labelledby="ps-session-modal-title"

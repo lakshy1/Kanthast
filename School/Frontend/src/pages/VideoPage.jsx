@@ -1505,7 +1505,7 @@ function LecturePage() {
                         role="group"
                         aria-labelledby="speed-label"
                         data-liquid=""
-                        className="inline-flex overflow-hidden rounded-control border border-line [--lq-radius:6px]"
+                        className="lq-brand inline-flex overflow-hidden rounded-control border border-line [--lq-radius:6px]"
                       >
                         {SPEED_STEPS.map((rate) => {
                           const isActive = activeRate === rate;

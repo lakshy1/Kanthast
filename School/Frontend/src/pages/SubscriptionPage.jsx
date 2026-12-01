@@ -74,14 +74,14 @@ export default function SubscriptionPage() {
   const buttonLabel = !data?.open ? "Coming soon" : active ? "Add one more year" : `Pay ${plan?.price}`;
 
   return (
-    <div className="min-h-screen bg-[#f7fbff] px-4 py-10 md:px-8">
+    <div className="min-h-screen bg-[#f7fbff] dark:bg-surface-sunken px-4 py-10 md:px-8">
       <Helmet>
         <title>Plans | Kanthast School for Classes VIII to X</title>
         <meta name="description" content="One-year Kanthast School plans for Classes VIII to X." />
       </Helmet>
 
       <div className="page-frame">
-        <section className="rounded-sheet border border-[#edf1fa] bg-surface p-6 shadow-e5 md:p-8">
+        <section className="rounded-sheet border border-[#edf1fa] dark:border-line bg-surface p-6 shadow-e5 md:p-8">
           <div className="flex flex-col gap-5 lg:flex-row lg:items-start lg:justify-between">
             <div>
               <Eyebrow>Kanthast School plan</Eyebrow>
@@ -92,8 +92,8 @@ export default function SubscriptionPage() {
                 A plan opens one class in the Library and Dashboard for one year. Nothing renews by itself.
               </p>
             </div>
-            <div className="rounded-card border border-blue-200 bg-blue-50 px-5 py-4">
-              <p className="text-sm font-semibold text-blue-800">Current status</p>
+            <div className="rounded-card border border-blue-200 dark:border-line-strong bg-blue-50 dark:bg-brand-soft px-5 py-4">
+              <p className="text-sm font-semibold text-blue-800 dark:text-brand">Current status</p>
               <p className="mt-1 font-bold text-ink">
                 {active ? `${getSchoolClassLabel(accountClass)} · Pro` : "No School class active"}
               </p>
@@ -122,8 +122,8 @@ export default function SubscriptionPage() {
                         onClick={() => !accountClass && selectClass(option.value)}
                         className={`rounded-control border px-4 py-3 text-left transition ${
                           current
-                            ? "border-blue-400 bg-blue-50 text-blue-900 shadow-glow-brand"
-                            : "border-line bg-surface text-ink-muted hover:border-blue-200"
+                            ? "border-blue-400 bg-blue-50 dark:bg-brand-soft text-blue-900 dark:text-ink shadow-glow-brand"
+                            : "border-line bg-surface text-ink-muted hover:border-blue-200 dark:border-line-strong"
                         }`}
                       >
                         <span className="text-xs font-bold uppercase tracking-[0.14em] text-ink-subtle">Class</span>
@@ -134,8 +134,8 @@ export default function SubscriptionPage() {
               </div>
             </div>
 
-            <TiltCard3D as="aside" className="rounded-card border border-[#edf1fa] bg-surface p-6 text-ink shadow-e3">
-              <p className="inline-flex rounded-full bg-[#fff4db] px-3 py-1 text-sm font-bold text-[#8a5a00]">Annual access</p>
+            <TiltCard3D as="aside" className="rounded-card border border-[#edf1fa] dark:border-line bg-surface p-6 text-ink shadow-e3">
+              <p className="inline-flex rounded-full bg-[#fff4db] dark:bg-[var(--school-soft)] px-3 py-1 text-sm font-bold text-[#8a5a00] dark:text-[var(--school-ink)]">Annual access</p>
               <h2 className="kx-title mt-3 text-2xl">{classLabel}</h2>
               {catalogClass && (
                 <p className="mt-1 text-xs font-semibold text-ink-muted">
