@@ -1,0 +1,2246 @@
+{
+ "class": "9",
+ "subject": "Mathematics",
+ "questions": [
+  {
+   "id": "9-math-01-001-mcq",
+   "chapterNo": 1,
+   "chapterTitle": "Number Systems",
+   "stem": "Decimal representation of a rational number cannot be",
+   "options": [
+    {
+     "text": "terminating",
+     "distractorNote": ""
+    },
+    {
+     "text": "non-terminating",
+     "distractorNote": ""
+    },
+    {
+     "text": "non-terminating repeating",
+     "distractorNote": ""
+    },
+    {
+     "text": "non-terminating non-repeating",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "A rational number always has a terminating or a non-terminating repeating decimal expansion.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT Exemplar 2018"
+   ]
+  },
+  {
+   "id": "9-math-01-002-mcq",
+   "chapterNo": 1,
+   "chapterTitle": "Number Systems",
+   "stem": "The decimal expansion of the number √2 is",
+   "options": [
+    {
+     "text": "a finite decimal",
+     "distractorNote": ""
+    },
+    {
+     "text": "1.41421",
+     "distractorNote": ""
+    },
+    {
+     "text": "non-terminating recurring",
+     "distractorNote": ""
+    },
+    {
+     "text": "non-terminating non-recurring",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "√2 is irrational, so its decimal expansion neither ends nor repeats.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT Exemplar 2018"
+   ]
+  },
+  {
+   "id": "9-math-01-003-mcq",
+   "chapterNo": 1,
+   "chapterTitle": "Number Systems",
+   "stem": "The value of 1.999... in the form p/q, where p and q are integers and q ≠ 0, is",
+   "options": [
+    {
+     "text": "19/10",
+     "distractorNote": ""
+    },
+    {
+     "text": "1999/1000",
+     "distractorNote": ""
+    },
+    {
+     "text": "2",
+     "distractorNote": ""
+    },
+    {
+     "text": "1/9",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "Let x = 1.999...; 10x = 19.999...; subtracting, 9x = 18, so x = 2.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT Exemplar 2018"
+   ]
+  },
+  {
+   "id": "9-math-01-004-mcq",
+   "chapterNo": 1,
+   "chapterTitle": "Number Systems",
+   "stem": "The number obtained on rationalising the denominator of 1/(√7 − 2) is",
+   "options": [
+    {
+     "text": "(√7 + 2)/3",
+     "distractorNote": ""
+    },
+    {
+     "text": "(√7 − 2)/3",
+     "distractorNote": ""
+    },
+    {
+     "text": "(√7 + 2)/5",
+     "distractorNote": ""
+    },
+    {
+     "text": "(√7 + 2)/45",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Multiply by (√7 + 2)/(√7 + 2): denominator = 7 − 4 = 3.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT Exemplar 2018"
+   ]
+  },
+  {
+   "id": "9-math-01-005-mcq",
+   "chapterNo": 1,
+   "chapterTitle": "Number Systems",
+   "stem": "After rationalising the denominator of 7/(3√3 − 2√2), we get the denominator as",
+   "options": [
+    {
+     "text": "13",
+     "distractorNote": ""
+    },
+    {
+     "text": "19",
+     "distractorNote": ""
+    },
+    {
+     "text": "5",
+     "distractorNote": ""
+    },
+    {
+     "text": "35",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Multiplying by the conjugate gives denominator (3√3)² − (2√2)² = 27 − 8 = 19.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT Exemplar 2018"
+   ]
+  },
+  {
+   "id": "9-math-01-006-mcq",
+   "chapterNo": 1,
+   "chapterTitle": "Number Systems",
+   "stem": "The value of (256)^0.16 × (256)^0.09 is",
+   "options": [
+    {
+     "text": "4",
+     "distractorNote": ""
+    },
+    {
+     "text": "16",
+     "distractorNote": ""
+    },
+    {
+     "text": "64",
+     "distractorNote": ""
+    },
+    {
+     "text": "256.25",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Add the powers: 256^(0.16 + 0.09) = 256^0.25 = 256^(1/4) = 4.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT Exemplar 2018"
+   ]
+  },
+  {
+   "id": "9-math-01-007-mcq",
+   "chapterNo": 1,
+   "chapterTitle": "Number Systems",
+   "stem": "√10 × √15 is equal to",
+   "options": [
+    {
+     "text": "6√5",
+     "distractorNote": ""
+    },
+    {
+     "text": "5√6",
+     "distractorNote": ""
+    },
+    {
+     "text": "√25",
+     "distractorNote": ""
+    },
+    {
+     "text": "10√5",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "√10 × √15 = √150 = √(25 × 6) = 5√6.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT Exemplar 2018"
+   ]
+  },
+  {
+   "id": "9-math-02-001-mcq",
+   "chapterNo": 2,
+   "chapterTitle": "Polynomials",
+   "stem": "Degree of the zero polynomial is",
+   "options": [
+    {
+     "text": "0",
+     "distractorNote": ""
+    },
+    {
+     "text": "1",
+     "distractorNote": ""
+    },
+    {
+     "text": "Any natural number",
+     "distractorNote": ""
+    },
+    {
+     "text": "Not defined",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "The zero polynomial has no non-zero term, so no highest power can be named.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT Exemplar 2018"
+   ]
+  },
+  {
+   "id": "9-math-02-002-mcq",
+   "chapterNo": 2,
+   "chapterTitle": "Polynomials",
+   "stem": "If x⁵¹ + 51 is divided by x + 1, the remainder is",
+   "options": [
+    {
+     "text": "0",
+     "distractorNote": ""
+    },
+    {
+     "text": "1",
+     "distractorNote": ""
+    },
+    {
+     "text": "49",
+     "distractorNote": ""
+    },
+    {
+     "text": "50",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Remainder = p(−1) = (−1)⁵¹ + 51 = −1 + 51 = 50.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT Exemplar 2018"
+   ]
+  },
+  {
+   "id": "9-math-02-003-mcq",
+   "chapterNo": 2,
+   "chapterTitle": "Polynomials",
+   "stem": "If x + 1 is a factor of the polynomial 2x² + kx, then the value of k is",
+   "options": [
+    {
+     "text": "−3",
+     "distractorNote": ""
+    },
+    {
+     "text": "4",
+     "distractorNote": ""
+    },
+    {
+     "text": "2",
+     "distractorNote": ""
+    },
+    {
+     "text": "−2",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "By the Factor Theorem p(−1) = 2 − k = 0, so k = 2.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT Exemplar 2018"
+   ]
+  },
+  {
+   "id": "9-math-02-004-mcq",
+   "chapterNo": 2,
+   "chapterTitle": "Polynomials",
+   "stem": "x + 1 is a factor of the polynomial",
+   "options": [
+    {
+     "text": "x³ + x² − x + 1",
+     "distractorNote": ""
+    },
+    {
+     "text": "x³ + x² + x + 1",
+     "distractorNote": ""
+    },
+    {
+     "text": "x⁴ + x³ + x² + 1",
+     "distractorNote": ""
+    },
+    {
+     "text": "x⁴ + 3x³ + 3x² + x + 1",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "At x = −1: −1 + 1 − 1 + 1 = 0, so (x + 1) divides it. The other three do not give 0.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT Exemplar 2018"
+   ]
+  },
+  {
+   "id": "9-math-02-005-mcq",
+   "chapterNo": 2,
+   "chapterTitle": "Polynomials",
+   "stem": "The value of 249² − 248² is",
+   "options": [
+    {
+     "text": "12",
+     "distractorNote": ""
+    },
+    {
+     "text": "477",
+     "distractorNote": ""
+    },
+    {
+     "text": "487",
+     "distractorNote": ""
+    },
+    {
+     "text": "497",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "249² − 248² = (249 + 248)(249 − 248) = 497 × 1 = 497.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT Exemplar 2018"
+   ]
+  },
+  {
+   "id": "9-math-02-006-mcq",
+   "chapterNo": 2,
+   "chapterTitle": "Polynomials",
+   "stem": "If a + b + c = 0, then a³ + b³ + c³ is equal to",
+   "options": [
+    {
+     "text": "0",
+     "distractorNote": ""
+    },
+    {
+     "text": "abc",
+     "distractorNote": ""
+    },
+    {
+     "text": "3abc",
+     "distractorNote": ""
+    },
+    {
+     "text": "2abc",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "a³ + b³ + c³ − 3abc = (a + b + c)(a² + b² + c² − ab − bc − ca) = 0.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT Exemplar 2018"
+   ]
+  },
+  {
+   "id": "9-math-03-001-mcq",
+   "chapterNo": 3,
+   "chapterTitle": "Coordinate Geometry",
+   "stem": "Point (−3, 5) lies in the",
+   "options": [
+    {
+     "text": "first quadrant",
+     "distractorNote": ""
+    },
+    {
+     "text": "second quadrant",
+     "distractorNote": ""
+    },
+    {
+     "text": "third quadrant",
+     "distractorNote": ""
+    },
+    {
+     "text": "fourth quadrant",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "The x-coordinate is negative and the y-coordinate is positive (−, +), which is the second quadrant.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT Exemplar 2018"
+   ]
+  },
+  {
+   "id": "9-math-03-002-mcq",
+   "chapterNo": 3,
+   "chapterTitle": "Coordinate Geometry",
+   "stem": "Ordinate of all points on the x-axis is",
+   "options": [
+    {
+     "text": "0",
+     "distractorNote": ""
+    },
+    {
+     "text": "1",
+     "distractorNote": ""
+    },
+    {
+     "text": "−1",
+     "distractorNote": ""
+    },
+    {
+     "text": "any number",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Every point on the x-axis has the form (x, 0).",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT Exemplar 2018"
+   ]
+  },
+  {
+   "id": "9-math-03-003-mcq",
+   "chapterNo": 3,
+   "chapterTitle": "Coordinate Geometry",
+   "stem": "Points (1, −1), (2, −2), (4, −5), (−3, −4)",
+   "options": [
+    {
+     "text": "lie in II quadrant",
+     "distractorNote": ""
+    },
+    {
+     "text": "lie in III quadrant",
+     "distractorNote": ""
+    },
+    {
+     "text": "lie in IV quadrant",
+     "distractorNote": ""
+    },
+    {
+     "text": "do not lie in the same quadrant",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "(1, −1), (2, −2) and (4, −5) are in the IV quadrant, but (−3, −4) is in the III quadrant.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT Exemplar 2018"
+   ]
+  },
+  {
+   "id": "9-math-03-004-mcq",
+   "chapterNo": 3,
+   "chapterTitle": "Coordinate Geometry",
+   "stem": "If the perpendicular distance of a point P from the x-axis is 5 units and the foot of the perpendicular lies on the negative direction of the x-axis, then the point P has",
+   "options": [
+    {
+     "text": "x coordinate = −5",
+     "distractorNote": ""
+    },
+    {
+     "text": "y coordinate = 5 only",
+     "distractorNote": ""
+    },
+    {
+     "text": "y coordinate = −5 only",
+     "distractorNote": ""
+    },
+    {
+     "text": "y coordinate = 5 or −5",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "The distance from the x-axis is |y| = 5, so y = 5 or y = −5 (P lies above or below the axis).",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT Exemplar 2018"
+   ]
+  },
+  {
+   "id": "9-math-03-005-mcq",
+   "chapterNo": 3,
+   "chapterTitle": "Coordinate Geometry",
+   "stem": "On plotting the points O(0, 0), A(3, 0), B(3, 4), C(0, 4) and joining OA, AB, BC and CO, which of the following figures is obtained?",
+   "options": [
+    {
+     "text": "Square",
+     "distractorNote": ""
+    },
+    {
+     "text": "Rectangle",
+     "distractorNote": ""
+    },
+    {
+     "text": "Trapezium",
+     "distractorNote": ""
+    },
+    {
+     "text": "Rhombus",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "OA = 3, AB = 4, BC = 3, CO = 4: opposite sides are equal and all angles are right angles, but adjacent sides are unequal.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT Exemplar 2018"
+   ]
+  },
+  {
+   "id": "9-math-03-006-mcq",
+   "chapterNo": 3,
+   "chapterTitle": "Coordinate Geometry",
+   "stem": "If P(−1, 1), Q(3, −4), R(1, −1), S(−2, −3) and T(−4, 4) are plotted on the graph paper, then the point(s) in the fourth quadrant are",
+   "options": [
+    {
+     "text": "P and T",
+     "distractorNote": ""
+    },
+    {
+     "text": "Q and R",
+     "distractorNote": ""
+    },
+    {
+     "text": "Only S",
+     "distractorNote": ""
+    },
+    {
+     "text": "P and R",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "The fourth quadrant has (+, −): Q(3, −4) and R(1, −1).",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT Exemplar 2018"
+   ]
+  },
+  {
+   "id": "9-math-03-007-mcq",
+   "chapterNo": 3,
+   "chapterTitle": "Coordinate Geometry",
+   "stem": "The perpendicular distance of the point P(3, 4) from the y-axis is",
+   "options": [
+    {
+     "text": "3",
+     "distractorNote": ""
+    },
+    {
+     "text": "4",
+     "distractorNote": ""
+    },
+    {
+     "text": "5",
+     "distractorNote": ""
+    },
+    {
+     "text": "7",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "The distance from the y-axis is the absolute value of the x-coordinate, which is 3.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT Exemplar 2018"
+   ]
+  },
+  {
+   "id": "9-math-04-001-mcq",
+   "chapterNo": 4,
+   "chapterTitle": "Linear Equations in Two Variables",
+   "stem": "The linear equation 2x − 5y = 7 has",
+   "options": [
+    {
+     "text": "A unique solution",
+     "distractorNote": ""
+    },
+    {
+     "text": "Two solutions",
+     "distractorNote": ""
+    },
+    {
+     "text": "Infinitely many solutions",
+     "distractorNote": ""
+    },
+    {
+     "text": "No solution",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "For every value of x we can find a matching value of y, so a linear equation in two variables has infinitely many solutions.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT Exemplar 2018"
+   ]
+  },
+  {
+   "id": "9-math-04-002-mcq",
+   "chapterNo": 4,
+   "chapterTitle": "Linear Equations in Two Variables",
+   "stem": "If (2, 0) is a solution of the linear equation 2x + 3y = k, then the value of k is",
+   "options": [
+    {
+     "text": "4",
+     "distractorNote": ""
+    },
+    {
+     "text": "6",
+     "distractorNote": ""
+    },
+    {
+     "text": "5",
+     "distractorNote": ""
+    },
+    {
+     "text": "2",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Put x = 2, y = 0: k = 2(2) + 3(0) = 4.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT Exemplar 2018"
+   ]
+  },
+  {
+   "id": "9-math-04-003-mcq",
+   "chapterNo": 4,
+   "chapterTitle": "Linear Equations in Two Variables",
+   "stem": "The graph of the linear equation 2x + 3y = 6 cuts the y-axis at the point",
+   "options": [
+    {
+     "text": "(2, 0)",
+     "distractorNote": ""
+    },
+    {
+     "text": "(0, 3)",
+     "distractorNote": ""
+    },
+    {
+     "text": "(3, 0)",
+     "distractorNote": ""
+    },
+    {
+     "text": "(0, 2)",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "On the y-axis x = 0, so 3y = 6 and y = 2.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT Exemplar 2018"
+   ]
+  },
+  {
+   "id": "9-math-04-004-mcq",
+   "chapterNo": 4,
+   "chapterTitle": "Linear Equations in Two Variables",
+   "stem": "If a linear equation has solutions (−2, 2), (0, 0) and (2, −2), then it is of the form",
+   "options": [
+    {
+     "text": "y − x = 0",
+     "distractorNote": ""
+    },
+    {
+     "text": "x + y = 0",
+     "distractorNote": ""
+    },
+    {
+     "text": "−2x + y = 0",
+     "distractorNote": ""
+    },
+    {
+     "text": "−x + 2y = 0",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "In every solution the sum x + y = 0.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT Exemplar 2018"
+   ]
+  },
+  {
+   "id": "9-math-04-005-mcq",
+   "chapterNo": 4,
+   "chapterTitle": "Linear Equations in Two Variables",
+   "stem": "The graph of the linear equation 2x + 3y = 6 is a line which meets the x-axis at the point",
+   "options": [
+    {
+     "text": "(0, 2)",
+     "distractorNote": ""
+    },
+    {
+     "text": "(2, 0)",
+     "distractorNote": ""
+    },
+    {
+     "text": "(3, 0)",
+     "distractorNote": ""
+    },
+    {
+     "text": "(0, 3)",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "On the x-axis y = 0, so 2x = 6 and x = 3.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT Exemplar 2018"
+   ]
+  },
+  {
+   "id": "9-math-04-006-mcq",
+   "chapterNo": 4,
+   "chapterTitle": "Linear Equations in Two Variables",
+   "stem": "How many linear equations in x and y can be satisfied by x = 1 and y = 2?",
+   "options": [
+    {
+     "text": "Only one",
+     "distractorNote": ""
+    },
+    {
+     "text": "Two",
+     "distractorNote": ""
+    },
+    {
+     "text": "Infinitely many",
+     "distractorNote": ""
+    },
+    {
+     "text": "Three",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "Many lines pass through the point (1, 2), e.g. x + y = 3, 2x + y = 4, y = 2x, and so on.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT Exemplar 2018"
+   ]
+  },
+  {
+   "id": "9-math-04-007-mcq",
+   "chapterNo": 4,
+   "chapterTitle": "Linear Equations in Two Variables",
+   "stem": "The point of the form (a, −a) always lies on the line",
+   "options": [
+    {
+     "text": "x = a",
+     "distractorNote": ""
+    },
+    {
+     "text": "y = −a",
+     "distractorNote": ""
+    },
+    {
+     "text": "y = x",
+     "distractorNote": ""
+    },
+    {
+     "text": "x + y = 0",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "For (a, −a), x + y = a − a = 0.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT Exemplar 2018"
+   ]
+  },
+  {
+   "id": "9-math-05-001-mcq",
+   "chapterNo": 5,
+   "chapterTitle": "Introduction to Euclid Geometry",
+   "stem": "Euclid's second axiom (as per the order given in the Class IX textbook) is",
+   "options": [
+    {
+     "text": "The things which are equal to the same thing are equal to one another.",
+     "distractorNote": ""
+    },
+    {
+     "text": "If equals be added to equals, the wholes are equal.",
+     "distractorNote": ""
+    },
+    {
+     "text": "If equals be subtracted from equals, the remainders are equals.",
+     "distractorNote": ""
+    },
+    {
+     "text": "Things which coincide with one another are equal to one another.",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "This is the second axiom in the textbook list.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT Exemplar 2018"
+   ]
+  },
+  {
+   "id": "9-math-05-002-mcq",
+   "chapterNo": 5,
+   "chapterTitle": "Introduction to Euclid Geometry",
+   "stem": "Euclid's fifth postulate is",
+   "options": [
+    {
+     "text": "The whole is greater than the part.",
+     "distractorNote": ""
+    },
+    {
+     "text": "A circle may be described with any centre and any radius.",
+     "distractorNote": ""
+    },
+    {
+     "text": "All right angles are equal to one another.",
+     "distractorNote": ""
+    },
+    {
+     "text": "If a straight line falling on two straight lines makes the interior angles on the same side of it taken together less than two right angles, then the two straight lines, if produced indefinitely, meet on that side on which the sum of angles is less than two right angles.",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Options (A) is an axiom, (B) is the third postulate and (C) is the fourth postulate; (D) is the fifth postulate.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT Exemplar 2018"
+   ]
+  },
+  {
+   "id": "9-math-05-003-mcq",
+   "chapterNo": 5,
+   "chapterTitle": "Introduction to Euclid Geometry",
+   "stem": "It is known that if x + y = 10 then x + y + z = 10 + z. The Euclid's axiom that illustrates this statement is",
+   "options": [
+    {
+     "text": "First Axiom",
+     "distractorNote": ""
+    },
+    {
+     "text": "Second Axiom",
+     "distractorNote": ""
+    },
+    {
+     "text": "Third Axiom",
+     "distractorNote": ""
+    },
+    {
+     "text": "Fourth Axiom",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Z is added to equals (x + y and 10), so the wholes are equal.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT Exemplar 2018"
+   ]
+  },
+  {
+   "id": "9-math-05-004-mcq",
+   "chapterNo": 5,
+   "chapterTitle": "Introduction to Euclid Geometry",
+   "stem": "Which of the following needs a proof?",
+   "options": [
+    {
+     "text": "Theorem",
+     "distractorNote": ""
+    },
+    {
+     "text": "Axiom",
+     "distractorNote": ""
+    },
+    {
+     "text": "Definition",
+     "distractorNote": ""
+    },
+    {
+     "text": "Postulate",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Axioms and postulates are assumed without proof; a theorem is a statement that has to be proved.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT Exemplar 2018"
+   ]
+  },
+  {
+   "id": "9-math-05-005-mcq",
+   "chapterNo": 5,
+   "chapterTitle": "Introduction to Euclid Geometry",
+   "stem": "Euclid stated that all right angles are equal to each other in the form of",
+   "options": [
+    {
+     "text": "an axiom",
+     "distractorNote": ""
+    },
+    {
+     "text": "a definition",
+     "distractorNote": ""
+    },
+    {
+     "text": "a postulate",
+     "distractorNote": ""
+    },
+    {
+     "text": "a proof",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "This is Euclid's fourth postulate.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT Exemplar 2018"
+   ]
+  },
+  {
+   "id": "9-math-05-006-mcq",
+   "chapterNo": 5,
+   "chapterTitle": "Introduction to Euclid Geometry",
+   "stem": "'Lines are parallel if they do not intersect' is stated in the form of",
+   "options": [
+    {
+     "text": "an axiom",
+     "distractorNote": ""
+    },
+    {
+     "text": "a definition",
+     "distractorNote": ""
+    },
+    {
+     "text": "a postulate",
+     "distractorNote": ""
+    },
+    {
+     "text": "a proof",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "It only says what the term \"parallel lines\" means.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT Exemplar 2018"
+   ]
+  },
+  {
+   "id": "9-math-05-007-mcq",
+   "chapterNo": 5,
+   "chapterTitle": "Introduction to Euclid Geometry",
+   "stem": "In the Indus Valley Civilisation (about 3000 B.C.), the bricks used for construction work had dimensions in the ratio",
+   "options": [
+    {
+     "text": "1 : 3 : 4",
+     "distractorNote": ""
+    },
+    {
+     "text": "4 : 2 : 1",
+     "distractorNote": ""
+    },
+    {
+     "text": "4 : 4 : 1",
+     "distractorNote": ""
+    },
+    {
+     "text": "4 : 3 : 2",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "This is the ratio of length : breadth : thickness of the bricks found.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT Exemplar 2018"
+   ]
+  },
+  {
+   "id": "9-math-06-001-mcq",
+   "chapterNo": 6,
+   "chapterTitle": "Lines and Angles",
+   "stem": "If one angle of a triangle is equal to the sum of the other two angles, then the triangle is",
+   "options": [
+    {
+     "text": "an isosceles triangle",
+     "distractorNote": ""
+    },
+    {
+     "text": "an obtuse triangle",
+     "distractorNote": ""
+    },
+    {
+     "text": "an equilateral triangle",
+     "distractorNote": ""
+    },
+    {
+     "text": "a right triangle",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "If A = B + C, then A + B + C = 2A = 180°, so A = 90°.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT Exemplar 2018"
+   ]
+  },
+  {
+   "id": "9-math-06-002-mcq",
+   "chapterNo": 6,
+   "chapterTitle": "Lines and Angles",
+   "stem": "An exterior angle of a triangle is 105° and its two interior opposite angles are equal. Each of these equal angles is",
+   "options": [
+    {
+     "text": "37½°",
+     "distractorNote": ""
+    },
+    {
+     "text": "52½°",
+     "distractorNote": ""
+    },
+    {
+     "text": "72½°",
+     "distractorNote": ""
+    },
+    {
+     "text": "75°",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Exterior angle = sum of the interior opposite angles, so 2x = 105° and x = 52½°.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT Exemplar 2018"
+   ]
+  },
+  {
+   "id": "9-math-06-003-mcq",
+   "chapterNo": 6,
+   "chapterTitle": "Lines and Angles",
+   "stem": "The angles of a triangle are in the ratio 5 : 3 : 7. The triangle is",
+   "options": [
+    {
+     "text": "an acute angled triangle",
+     "distractorNote": ""
+    },
+    {
+     "text": "an obtuse angled triangle",
+     "distractorNote": ""
+    },
+    {
+     "text": "a right triangle",
+     "distractorNote": ""
+    },
+    {
+     "text": "an isosceles triangle",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "The angles are 5x + 3x + 7x = 15x = 180°, x = 12°: 60°, 36°, 84°. All are less than 90°.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT Exemplar 2018"
+   ]
+  },
+  {
+   "id": "9-math-06-004-mcq",
+   "chapterNo": 6,
+   "chapterTitle": "Lines and Angles",
+   "stem": "If one of the angles of a triangle is 130°, then the angle between the bisectors of the other two angles can be",
+   "options": [
+    {
+     "text": "50°",
+     "distractorNote": ""
+    },
+    {
+     "text": "65°",
+     "distractorNote": ""
+    },
+    {
+     "text": "145°",
+     "distractorNote": ""
+    },
+    {
+     "text": "155°",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "The angle between the bisectors of B and C is 90° + ½A = 90° + 65° = 155°.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT Exemplar 2018"
+   ]
+  },
+  {
+   "id": "9-math-06-005-mcq",
+   "chapterNo": 6,
+   "chapterTitle": "Lines and Angles",
+   "stem": "Angles of a triangle are in the ratio 2 : 4 : 3. The smallest angle of the triangle is",
+   "options": [
+    {
+     "text": "60°",
+     "distractorNote": ""
+    },
+    {
+     "text": "40°",
+     "distractorNote": ""
+    },
+    {
+     "text": "80°",
+     "distractorNote": ""
+    },
+    {
+     "text": "20°",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "2x + 4x + 3x = 180°, so x = 20° and the smallest angle is 2x = 40°.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT Exemplar 2018"
+   ]
+  },
+  {
+   "id": "9-math-07-001-mcq",
+   "chapterNo": 7,
+   "chapterTitle": "Triangles",
+   "stem": "Which of the following is not a criterion for congruence of triangles?",
+   "options": [
+    {
+     "text": "SAS",
+     "distractorNote": ""
+    },
+    {
+     "text": "ASA",
+     "distractorNote": ""
+    },
+    {
+     "text": "SSA",
+     "distractorNote": ""
+    },
+    {
+     "text": "SSS",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "Two sides and a non-included angle do not fix a triangle; SAS, ASA and SSS do.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT Exemplar 2018"
+   ]
+  },
+  {
+   "id": "9-math-07-002-mcq",
+   "chapterNo": 7,
+   "chapterTitle": "Triangles",
+   "stem": "In ∆ABC, AB = AC and ∠B = 50°. Then ∠C is equal to",
+   "options": [
+    {
+     "text": "40°",
+     "distractorNote": ""
+    },
+    {
+     "text": "50°",
+     "distractorNote": ""
+    },
+    {
+     "text": "80°",
+     "distractorNote": ""
+    },
+    {
+     "text": "130°",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Angles opposite equal sides are equal, so ∠C = ∠B = 50°.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT Exemplar 2018"
+   ]
+  },
+  {
+   "id": "9-math-07-003-mcq",
+   "chapterNo": 7,
+   "chapterTitle": "Triangles",
+   "stem": "In ∆ABC, BC = AB and ∠B = 80°. Then ∠A is equal to",
+   "options": [
+    {
+     "text": "80°",
+     "distractorNote": ""
+    },
+    {
+     "text": "40°",
+     "distractorNote": ""
+    },
+    {
+     "text": "50°",
+     "distractorNote": ""
+    },
+    {
+     "text": "100°",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "BC = AB gives ∠A = ∠C. So 2∠A = 180° − 80° = 100° and ∠A = 50°.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT Exemplar 2018"
+   ]
+  },
+  {
+   "id": "9-math-07-004-mcq",
+   "chapterNo": 7,
+   "chapterTitle": "Triangles",
+   "stem": "Two sides of a triangle are of lengths 5 cm and 1.5 cm. The length of the third side of the triangle cannot be",
+   "options": [
+    {
+     "text": "3.6 cm",
+     "distractorNote": ""
+    },
+    {
+     "text": "4.1 cm",
+     "distractorNote": ""
+    },
+    {
+     "text": "3.8 cm",
+     "distractorNote": ""
+    },
+    {
+     "text": "3.4 cm",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "The third side must be more than 5 − 1.5 = 3.5 cm and less than 5 + 1.5 = 6.5 cm. 3.4 cm is less than 3.5 cm.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT Exemplar 2018"
+   ]
+  },
+  {
+   "id": "9-math-07-005-mcq",
+   "chapterNo": 7,
+   "chapterTitle": "Triangles",
+   "stem": "In ∆PQR, if ∠R > ∠Q, then",
+   "options": [
+    {
+     "text": "QR > PR",
+     "distractorNote": ""
+    },
+    {
+     "text": "PQ > PR",
+     "distractorNote": ""
+    },
+    {
+     "text": "PQ < PR",
+     "distractorNote": ""
+    },
+    {
+     "text": "QR < PR",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "The side opposite the greater angle is longer: PQ is opposite ∠R and PR is opposite ∠Q.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT Exemplar 2018"
+   ]
+  },
+  {
+   "id": "9-math-07-006-mcq",
+   "chapterNo": 7,
+   "chapterTitle": "Triangles",
+   "stem": "In triangles ABC and DEF, AB = FD and ∠A = ∠D. The two triangles will be congruent by SAS axiom if",
+   "options": [
+    {
+     "text": "BC = EF",
+     "distractorNote": ""
+    },
+    {
+     "text": "AC = DE",
+     "distractorNote": ""
+    },
+    {
+     "text": "AC = EF",
+     "distractorNote": ""
+    },
+    {
+     "text": "BC = DE",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "The equal angle ∠A = ∠D must be included between the equal sides: AB = FD and AC = DE.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT Exemplar 2018"
+   ]
+  },
+  {
+   "id": "9-math-08-001-mcq",
+   "chapterNo": 8,
+   "chapterTitle": "Quadrilaterals",
+   "stem": "Three angles of a quadrilateral are 75°, 90° and 75°. The fourth angle is",
+   "options": [
+    {
+     "text": "90°",
+     "distractorNote": ""
+    },
+    {
+     "text": "95°",
+     "distractorNote": ""
+    },
+    {
+     "text": "105°",
+     "distractorNote": ""
+    },
+    {
+     "text": "120°",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "The angle sum of a quadrilateral is 360°: 360° − (75° + 90° + 75°) = 120°.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT Exemplar 2018"
+   ]
+  },
+  {
+   "id": "9-math-08-002-mcq",
+   "chapterNo": 8,
+   "chapterTitle": "Quadrilaterals",
+   "stem": "A diagonal of a rectangle is inclined to one side of the rectangle at 25°. The acute angle between the diagonals is",
+   "options": [
+    {
+     "text": "55°",
+     "distractorNote": ""
+    },
+    {
+     "text": "50°",
+     "distractorNote": ""
+    },
+    {
+     "text": "40°",
+     "distractorNote": ""
+    },
+    {
+     "text": "25°",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "In the isosceles triangle formed by half-diagonals, the base angles are 25° each, so the angle at the centre is 180° − 50° = 130°; its supplement, the acute angle between the diagonals, is 50°.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT Exemplar 2018"
+   ]
+  },
+  {
+   "id": "9-math-08-003-mcq",
+   "chapterNo": 8,
+   "chapterTitle": "Quadrilaterals",
+   "stem": "ABCD is a rhombus such that ∠ACB = 40°. Then ∠ADB is",
+   "options": [
+    {
+     "text": "40°",
+     "distractorNote": ""
+    },
+    {
+     "text": "45°",
+     "distractorNote": ""
+    },
+    {
+     "text": "50°",
+     "distractorNote": ""
+    },
+    {
+     "text": "60°",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "AC bisects ∠C, so ∠BCD = 80° = ∠A. ∠ADC = 100°, and BD bisects it, so ∠ADB = 50°.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT Exemplar 2018"
+   ]
+  },
+  {
+   "id": "9-math-08-004-mcq",
+   "chapterNo": 8,
+   "chapterTitle": "Quadrilaterals",
+   "stem": "The figure obtained by joining the mid-points of the sides of a rhombus, taken in order, is",
+   "options": [
+    {
+     "text": "a rhombus",
+     "distractorNote": ""
+    },
+    {
+     "text": "a rectangle",
+     "distractorNote": ""
+    },
+    {
+     "text": "a square",
+     "distractorNote": ""
+    },
+    {
+     "text": "any parallelogram",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "The mid-point figure is a parallelogram with sides parallel to the diagonals; the diagonals of a rhombus are perpendicular, so it has a right angle.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT Exemplar 2018"
+   ]
+  },
+  {
+   "id": "9-math-08-005-mcq",
+   "chapterNo": 8,
+   "chapterTitle": "Quadrilaterals",
+   "stem": "The diagonals AC and BD of a parallelogram ABCD intersect each other at the point O. If ∠DAC = 32° and ∠AOB = 70°, then ∠DBC is equal to",
+   "options": [
+    {
+     "text": "24°",
+     "distractorNote": ""
+    },
+    {
+     "text": "86°",
+     "distractorNote": ""
+    },
+    {
+     "text": "38°",
+     "distractorNote": ""
+    },
+    {
+     "text": "32°",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "AD ∥ BC gives ∠ACB = ∠DAC = 32°. ∠AOB is the exterior angle of ∆OBC: 70° = ∠OBC + 32°, so ∠DBC = 38°.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT Exemplar 2018"
+   ]
+  },
+  {
+   "id": "9-math-08-006-mcq",
+   "chapterNo": 8,
+   "chapterTitle": "Quadrilaterals",
+   "stem": "Which of the following is not true for a parallelogram?",
+   "options": [
+    {
+     "text": "opposite sides are equal",
+     "distractorNote": ""
+    },
+    {
+     "text": "opposite angles are equal",
+     "distractorNote": ""
+    },
+    {
+     "text": "opposite angles are bisected by the diagonals",
+     "distractorNote": ""
+    },
+    {
+     "text": "diagonals bisect each other",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "This is true only for a rhombus, not for every parallelogram.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT Exemplar 2018"
+   ]
+  },
+  {
+   "id": "9-math-09-001-mcq",
+   "chapterNo": 9,
+   "chapterTitle": "Circles",
+   "stem": "AD is a diameter of a circle and AB is a chord. If AD = 34 cm and AB = 30 cm, the distance of AB from the centre of the circle is",
+   "options": [
+    {
+     "text": "17 cm",
+     "distractorNote": ""
+    },
+    {
+     "text": "15 cm",
+     "distractorNote": ""
+    },
+    {
+     "text": "4 cm",
+     "distractorNote": ""
+    },
+    {
+     "text": "8 cm",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Radius = 17 cm; the perpendicular from the centre bisects the chord, so half-chord = 15 cm.\nDistance = √(17² − 15²) = √(289 − 225) = √64 = 8 cm.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT Exemplar 2018"
+   ]
+  },
+  {
+   "id": "9-math-09-002-mcq",
+   "chapterNo": 9,
+   "chapterTitle": "Circles",
+   "stem": "If AB = 12 cm, BC = 16 cm and AB is perpendicular to BC, then the radius of the circle passing through the points A, B and C is",
+   "options": [
+    {
+     "text": "6 cm",
+     "distractorNote": ""
+    },
+    {
+     "text": "8 cm",
+     "distractorNote": ""
+    },
+    {
+     "text": "10 cm",
+     "distractorNote": ""
+    },
+    {
+     "text": "12 cm",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "Angle B = 90°, so AC is a diameter. AC = √(12² + 16²) = 20 cm, so the radius is 10 cm.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT Exemplar 2018"
+   ]
+  },
+  {
+   "id": "9-math-09-003-mcq",
+   "chapterNo": 9,
+   "chapterTitle": "Circles",
+   "stem": "ABCD is a cyclic quadrilateral such that AB is a diameter of the circle circumscribing it and ∠ADC = 140°. Then ∠BAC is equal to",
+   "options": [
+    {
+     "text": "80°",
+     "distractorNote": ""
+    },
+    {
+     "text": "50°",
+     "distractorNote": ""
+    },
+    {
+     "text": "40°",
+     "distractorNote": ""
+    },
+    {
+     "text": "30°",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Opposite angles of a cyclic quadrilateral are supplementary: ∠ABC = 180° − 140° = 40°.\n∠ACB = 90° (angle in a semicircle), so ∠BAC = 180° − 90° − 40° = 50°.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT Exemplar 2018"
+   ]
+  },
+  {
+   "id": "9-math-09-004-mcq",
+   "chapterNo": 9,
+   "chapterTitle": "Circles",
+   "stem": "Two congruent circles have centres O and O′. Arc AXB subtends an angle of 75° at the centre O and arc A′YB′ subtends an angle of 25° at the centre O′. Then the ratio of arcs AXB and A′YB′ is",
+   "options": [
+    {
+     "text": "2 : 1",
+     "distractorNote": ""
+    },
+    {
+     "text": "1 : 2",
+     "distractorNote": ""
+    },
+    {
+     "text": "3 : 1",
+     "distractorNote": ""
+    },
+    {
+     "text": "1 : 3",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "In congruent circles, arcs are proportional to the angles they subtend at the centre: 75° : 25° = 3 : 1.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT Exemplar 2018"
+   ]
+  },
+  {
+   "id": "9-math-10-001-mcq",
+   "chapterNo": 10,
+   "chapterTitle": "Heron's Formula",
+   "stem": "An isosceles right triangle has area 8 cm². The length of its hypotenuse is",
+   "options": [
+    {
+     "text": "√32 cm",
+     "distractorNote": ""
+    },
+    {
+     "text": "√16 cm",
+     "distractorNote": ""
+    },
+    {
+     "text": "√48 cm",
+     "distractorNote": ""
+    },
+    {
+     "text": "√24 cm",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Area = ½ a² = 8, so a² = 16 and a = 4 cm. Hypotenuse = √(4² + 4²) = √32 cm.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT Exemplar 2018"
+   ]
+  },
+  {
+   "id": "9-math-10-002-mcq",
+   "chapterNo": 10,
+   "chapterTitle": "Heron's Formula",
+   "stem": "The perimeter of an equilateral triangle is 60 m. The area is",
+   "options": [
+    {
+     "text": "10√3 m²",
+     "distractorNote": ""
+    },
+    {
+     "text": "15√3 m²",
+     "distractorNote": ""
+    },
+    {
+     "text": "20√3 m²",
+     "distractorNote": ""
+    },
+    {
+     "text": "100√3 m²",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Side = 60/3 = 20 m. Area = (√3/4) × 20² = (√3/4) × 400 = 100√3 m².",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT Exemplar 2018"
+   ]
+  },
+  {
+   "id": "9-math-10-003-mcq",
+   "chapterNo": 10,
+   "chapterTitle": "Heron's Formula",
+   "stem": "The sides of a triangle are 56 cm, 60 cm and 52 cm long. Then the area of the triangle is",
+   "options": [
+    {
+     "text": "1322 cm²",
+     "distractorNote": ""
+    },
+    {
+     "text": "1311 cm²",
+     "distractorNote": ""
+    },
+    {
+     "text": "1344 cm²",
+     "distractorNote": ""
+    },
+    {
+     "text": "1392 cm²",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "s = (56 + 60 + 52)/2 = 84.\nArea = √(84 × 28 × 24 × 32) = √(1806336) = 1344 cm².",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT Exemplar 2018"
+   ]
+  },
+  {
+   "id": "9-math-10-004-mcq",
+   "chapterNo": 10,
+   "chapterTitle": "Heron's Formula",
+   "stem": "The length of each side of an equilateral triangle having an area of 9√3 cm² is",
+   "options": [
+    {
+     "text": "8 cm",
+     "distractorNote": ""
+    },
+    {
+     "text": "36 cm",
+     "distractorNote": ""
+    },
+    {
+     "text": "4 cm",
+     "distractorNote": ""
+    },
+    {
+     "text": "6 cm",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "(√3/4)a² = 9√3, so a² = 36 and a = 6 cm.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT Exemplar 2018"
+   ]
+  },
+  {
+   "id": "9-math-10-005-mcq",
+   "chapterNo": 10,
+   "chapterTitle": "Heron's Formula",
+   "stem": "The edges of a triangular board are 6 cm, 8 cm and 10 cm. The cost of painting it at the rate of 9 paise per cm² is",
+   "options": [
+    {
+     "text": "₹2.00",
+     "distractorNote": ""
+    },
+    {
+     "text": "₹2.16",
+     "distractorNote": ""
+    },
+    {
+     "text": "₹2.48",
+     "distractorNote": ""
+    },
+    {
+     "text": "₹3.00",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "6, 8, 10 form a right triangle, so area = ½ × 6 × 8 = 24 cm².\nCost = 24 × 9 paise = 216 paise = ₹2.16.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT Exemplar 2018"
+   ]
+  },
+  {
+   "id": "9-math-11-001-mcq",
+   "chapterNo": 11,
+   "chapterTitle": "Surface Areas and Volumes",
+   "stem": "The radius of a sphere is 2r, then its volume will be",
+   "options": [
+    {
+     "text": "4πr³/3",
+     "distractorNote": ""
+    },
+    {
+     "text": "4πr³",
+     "distractorNote": ""
+    },
+    {
+     "text": "8πr³/3",
+     "distractorNote": ""
+    },
+    {
+     "text": "32πr³/3",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "V = (4/3)π(2r)³ = (4/3)π × 8r³ = 32πr³/3.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT Exemplar 2018"
+   ]
+  },
+  {
+   "id": "9-math-11-002-mcq",
+   "chapterNo": 11,
+   "chapterTitle": "Surface Areas and Volumes",
+   "stem": "A cone is 8.4 cm high and the radius of its base is 2.1 cm. It is melted and recast into a sphere. The radius of the sphere is",
+   "options": [
+    {
+     "text": "4.2 cm",
+     "distractorNote": ""
+    },
+    {
+     "text": "2.1 cm",
+     "distractorNote": ""
+    },
+    {
+     "text": "2.4 cm",
+     "distractorNote": ""
+    },
+    {
+     "text": "1.6 cm",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Volume of cone = (1/3)π(2.1)²(8.4). Equate to (4/3)πR³: R³ = (2.1)² × 8.4/4 = (2.1)² × 2.1 = (2.1)³, so R = 2.1 cm.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT Exemplar 2018"
+   ]
+  },
+  {
+   "id": "9-math-11-003-mcq",
+   "chapterNo": 11,
+   "chapterTitle": "Surface Areas and Volumes",
+   "stem": "The radius of a hemispherical balloon increases from 6 cm to 12 cm as air is being pumped into it. The ratio of the surface areas of the balloon in the two cases is",
+   "options": [
+    {
+     "text": "1 : 4",
+     "distractorNote": ""
+    },
+    {
+     "text": "1 : 3",
+     "distractorNote": ""
+    },
+    {
+     "text": "2 : 3",
+     "distractorNote": ""
+    },
+    {
+     "text": "2 : 1",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Surface area is proportional to r²: 6² : 12² = 36 : 144 = 1 : 4.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT Exemplar 2018"
+   ]
+  },
+  {
+   "id": "9-math-12-001-mcq",
+   "chapterNo": 12,
+   "chapterTitle": "Statistics",
+   "stem": "The class mark of the class 90-120 is",
+   "options": [
+    {
+     "text": "90",
+     "distractorNote": ""
+    },
+    {
+     "text": "105",
+     "distractorNote": ""
+    },
+    {
+     "text": "115",
+     "distractorNote": ""
+    },
+    {
+     "text": "120",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Class mark = (upper limit + lower limit)/2 = (90 + 120)/2 = 105.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT Exemplar 2018"
+   ]
+  },
+  {
+   "id": "9-math-12-002-mcq",
+   "chapterNo": 12,
+   "chapterTitle": "Statistics",
+   "stem": "The range of the data 25, 18, 20, 22, 16, 6, 17, 15, 12, 30, 32, 10, 19, 8, 11, 20 is",
+   "options": [
+    {
+     "text": "10",
+     "distractorNote": ""
+    },
+    {
+     "text": "15",
+     "distractorNote": ""
+    },
+    {
+     "text": "18",
+     "distractorNote": ""
+    },
+    {
+     "text": "26",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Range = greatest value − least value = 32 − 6 = 26.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT Exemplar 2018"
+   ]
+  },
+  {
+   "id": "9-math-12-003-mcq",
+   "chapterNo": 12,
+   "chapterTitle": "Statistics",
+   "stem": "In a frequency distribution, the mid value of a class is 10 and the width of the class is 6. The lower limit of the class is",
+   "options": [
+    {
+     "text": "6",
+     "distractorNote": ""
+    },
+    {
+     "text": "7",
+     "distractorNote": ""
+    },
+    {
+     "text": "8",
+     "distractorNote": ""
+    },
+    {
+     "text": "12",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Lower limit = mid value − width/2 = 10 − 3 = 7 (the class is 7-13).",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT Exemplar 2018"
+   ]
+  },
+  {
+   "id": "9-math-12-004-mcq",
+   "chapterNo": 12,
+   "chapterTitle": "Statistics",
+   "stem": "The width of each of five continuous classes in a frequency distribution is 5 and the lower class-limit of the lowest class is 10. The upper class-limit of the highest class is",
+   "options": [
+    {
+     "text": "15",
+     "distractorNote": ""
+    },
+    {
+     "text": "25",
+     "distractorNote": ""
+    },
+    {
+     "text": "35",
+     "distractorNote": ""
+    },
+    {
+     "text": "40",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "The classes cover 5 × 5 = 25 units starting from 10, so the highest upper limit is 10 + 25 = 35.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT Exemplar 2018"
+   ]
+  },
+  {
+   "id": "9-math-12-005-mcq",
+   "chapterNo": 12,
+   "chapterTitle": "Statistics",
+   "stem": "In the class intervals 10-20, 20-30, the number 20 is included in",
+   "options": [
+    {
+     "text": "10-20",
+     "distractorNote": ""
+    },
+    {
+     "text": "20-30",
+     "distractorNote": ""
+    },
+    {
+     "text": "both the intervals",
+     "distractorNote": ""
+    },
+    {
+     "text": "none of these intervals",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "By the exclusive convention, the upper limit of a class is not included in it but goes to the next class.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT Exemplar 2018"
+   ]
+  },
+  {
+   "id": "9-math-12-006-mcq",
+   "chapterNo": 12,
+   "chapterTitle": "Statistics",
+   "stem": "For drawing a frequency polygon of a continuous frequency distribution, we plot the points whose ordinates are the frequencies of the respective classes and abscissae are respectively",
+   "options": [
+    {
+     "text": "upper limits of the classes",
+     "distractorNote": ""
+    },
+    {
+     "text": "lower limits of the classes",
+     "distractorNote": ""
+    },
+    {
+     "text": "class marks of the classes",
+     "distractorNote": ""
+    },
+    {
+     "text": "upper limits of preceding classes",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "The vertices of a frequency polygon are at the class marks (mid-points of the class intervals).",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT Exemplar 2018"
+   ]
+  },
+  {
+   "id": "9-math-12-007-mcq",
+   "chapterNo": 12,
+   "chapterTitle": "Statistics",
+   "stem": "To draw a histogram to represent the following frequency distribution, the adjusted frequency for the class 25-45 is\nClass interval: 5-10, 10-15, 15-25, 25-45, 45-75; Frequency: 6, 12, 10, 8, 15",
+   "options": [
+    {
+     "text": "6",
+     "distractorNote": ""
+    },
+    {
+     "text": "5",
+     "distractorNote": ""
+    },
+    {
+     "text": "3",
+     "distractorNote": ""
+    },
+    {
+     "text": "2",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "The smallest class width is 5. Adjusted frequency = frequency × (smallest width)/(class width) = 8 × 5/20 = 2.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT Exemplar 2018"
+   ]
+  }
+ ]
+}

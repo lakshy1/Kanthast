@@ -1,0 +1,3168 @@
+{
+ "class": "9",
+ "subject": "Mathematics",
+ "updated": "2026-12-03",
+ "sources": [
+  {
+   "id": "exemplar-9-01",
+   "kind": "exemplar",
+   "year": 2018,
+   "label": "NCERT Exemplar Class 9 Mathematics, unit for Number Systems",
+   "url": "https://ncert.nic.in/pdf/publication/exemplarproblem/classIX/mathematics/ieep201.pdf"
+  },
+  {
+   "id": "exemplar-9-02",
+   "kind": "exemplar",
+   "year": 2018,
+   "label": "NCERT Exemplar Class 9 Mathematics, unit for Polynomials",
+   "url": "https://ncert.nic.in/pdf/publication/exemplarproblem/classIX/mathematics/ieep202.pdf"
+  },
+  {
+   "id": "exemplar-9-03",
+   "kind": "exemplar",
+   "year": 2018,
+   "label": "NCERT Exemplar Class 9 Mathematics, unit for Coordinate Geometry",
+   "url": "https://ncert.nic.in/pdf/publication/exemplarproblem/classIX/mathematics/ieep203.pdf"
+  },
+  {
+   "id": "exemplar-9-04",
+   "kind": "exemplar",
+   "year": 2018,
+   "label": "NCERT Exemplar Class 9 Mathematics, unit for Linear Equations in Two Variables",
+   "url": "https://ncert.nic.in/pdf/publication/exemplarproblem/classIX/mathematics/ieep204.pdf"
+  },
+  {
+   "id": "exemplar-9-05",
+   "kind": "exemplar",
+   "year": 2018,
+   "label": "NCERT Exemplar Class 9 Mathematics, unit for Introduction to Euclid Geometry",
+   "url": "https://ncert.nic.in/pdf/publication/exemplarproblem/classIX/mathematics/ieep205.pdf"
+  },
+  {
+   "id": "exemplar-9-06",
+   "kind": "exemplar",
+   "year": 2018,
+   "label": "NCERT Exemplar Class 9 Mathematics, unit for Lines and Angles",
+   "url": "https://ncert.nic.in/pdf/publication/exemplarproblem/classIX/mathematics/ieep206.pdf"
+  },
+  {
+   "id": "exemplar-9-07",
+   "kind": "exemplar",
+   "year": 2018,
+   "label": "NCERT Exemplar Class 9 Mathematics, unit for Triangles",
+   "url": "https://ncert.nic.in/pdf/publication/exemplarproblem/classIX/mathematics/ieep207.pdf"
+  },
+  {
+   "id": "exemplar-9-08",
+   "kind": "exemplar",
+   "year": 2018,
+   "label": "NCERT Exemplar Class 9 Mathematics, unit for Quadrilaterals",
+   "url": "https://ncert.nic.in/pdf/publication/exemplarproblem/classIX/mathematics/ieep208.pdf"
+  },
+  {
+   "id": "exemplar-9-09",
+   "kind": "exemplar",
+   "year": 2018,
+   "label": "NCERT Exemplar Class 9 Mathematics, unit for Circles",
+   "url": "https://ncert.nic.in/pdf/publication/exemplarproblem/classIX/mathematics/ieep210.pdf"
+  },
+  {
+   "id": "exemplar-9-10",
+   "kind": "exemplar",
+   "year": 2018,
+   "label": "NCERT Exemplar Class 9 Mathematics, unit for Heron's Formula",
+   "url": "https://ncert.nic.in/pdf/publication/exemplarproblem/classIX/mathematics/ieep212.pdf"
+  },
+  {
+   "id": "exemplar-9-11",
+   "kind": "exemplar",
+   "year": 2018,
+   "label": "NCERT Exemplar Class 9 Mathematics, unit for Surface Areas and Volumes",
+   "url": "https://ncert.nic.in/pdf/publication/exemplarproblem/classIX/mathematics/ieep213.pdf"
+  },
+  {
+   "id": "exemplar-9-12",
+   "kind": "exemplar",
+   "year": 2018,
+   "label": "NCERT Exemplar Class 9 Mathematics, unit for Statistics",
+   "url": "https://ncert.nic.in/pdf/publication/exemplarproblem/classIX/mathematics/ieep214.pdf"
+  },
+  {
+   "id": "ncert-9-01",
+   "kind": "ncert",
+   "year": 2024,
+   "label": "NCERT Class 9 Mathematics textbook (2024-25), Chapter 1 exercises",
+   "url": "https://ncert.nic.in/textbook/pdf/iemh101.pdf"
+  },
+  {
+   "id": "ncert-9-02",
+   "kind": "ncert",
+   "year": 2024,
+   "label": "NCERT Class 9 Mathematics textbook (2024-25), Chapter 2 exercises",
+   "url": "https://ncert.nic.in/textbook/pdf/iemh102.pdf"
+  },
+  {
+   "id": "ncert-9-03",
+   "kind": "ncert",
+   "year": 2024,
+   "label": "NCERT Class 9 Mathematics textbook (2024-25), Chapter 3 exercises",
+   "url": "https://ncert.nic.in/textbook/pdf/iemh103.pdf"
+  },
+  {
+   "id": "ncert-9-04",
+   "kind": "ncert",
+   "year": 2024,
+   "label": "NCERT Class 9 Mathematics textbook (2024-25), Chapter 4 exercises",
+   "url": "https://ncert.nic.in/textbook/pdf/iemh104.pdf"
+  },
+  {
+   "id": "ncert-9-05",
+   "kind": "ncert",
+   "year": 2024,
+   "label": "NCERT Class 9 Mathematics textbook (2024-25), Chapter 5 exercises",
+   "url": "https://ncert.nic.in/textbook/pdf/iemh105.pdf"
+  },
+  {
+   "id": "ncert-9-06",
+   "kind": "ncert",
+   "year": 2024,
+   "label": "NCERT Class 9 Mathematics textbook (2024-25), Chapter 6 exercises",
+   "url": "https://ncert.nic.in/textbook/pdf/iemh106.pdf"
+  },
+  {
+   "id": "ncert-9-07",
+   "kind": "ncert",
+   "year": 2024,
+   "label": "NCERT Class 9 Mathematics textbook (2024-25), Chapter 7 exercises",
+   "url": "https://ncert.nic.in/textbook/pdf/iemh107.pdf"
+  },
+  {
+   "id": "ncert-9-08",
+   "kind": "ncert",
+   "year": 2024,
+   "label": "NCERT Class 9 Mathematics textbook (2024-25), Chapter 8 exercises",
+   "url": "https://ncert.nic.in/textbook/pdf/iemh108.pdf"
+  },
+  {
+   "id": "ncert-9-09",
+   "kind": "ncert",
+   "year": 2024,
+   "label": "NCERT Class 9 Mathematics textbook (2024-25), Chapter 9 exercises",
+   "url": "https://ncert.nic.in/textbook/pdf/iemh109.pdf"
+  },
+  {
+   "id": "ncert-9-10",
+   "kind": "ncert",
+   "year": 2024,
+   "label": "NCERT Class 9 Mathematics textbook (2024-25), Chapter 10 exercises",
+   "url": "https://ncert.nic.in/textbook/pdf/iemh110.pdf"
+  },
+  {
+   "id": "ncert-9-11",
+   "kind": "ncert",
+   "year": 2024,
+   "label": "NCERT Class 9 Mathematics textbook (2024-25), Chapter 11 exercises",
+   "url": "https://ncert.nic.in/textbook/pdf/iemh111.pdf"
+  },
+  {
+   "id": "ncert-9-12",
+   "kind": "ncert",
+   "year": 2024,
+   "label": "NCERT Class 9 Mathematics textbook (2024-25), Chapter 12 exercises",
+   "url": "https://ncert.nic.in/textbook/pdf/iemh112.pdf"
+  }
+ ],
+ "chapters": [
+  {
+   "no": 1,
+   "title": "Number Systems",
+   "questions": [
+    {
+     "id": "9-math-01-001",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Decimal representation of a rational number cannot be",
+     "options": [
+      "(A) terminating",
+      "(B) non-terminating",
+      "(C) non-terminating repeating",
+      "(D) non-terminating non-repeating"
+     ],
+     "answer": "(D) non-terminating non-repeating\nA rational number always has a terminating or a non-terminating repeating decimal expansion.",
+     "sources": [
+      "exemplar-9-01"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-01-002",
+     "marks": 1,
+     "type": "mcq",
+     "q": "The decimal expansion of the number √2 is",
+     "options": [
+      "(A) a finite decimal",
+      "(B) 1.41421",
+      "(C) non-terminating recurring",
+      "(D) non-terminating non-recurring"
+     ],
+     "answer": "(D) non-terminating non-recurring\n√2 is irrational, so its decimal expansion neither ends nor repeats.",
+     "sources": [
+      "exemplar-9-01"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-01-003",
+     "marks": 1,
+     "type": "mcq",
+     "q": "The value of 1.999... in the form p/q, where p and q are integers and q ≠ 0, is",
+     "options": [
+      "(A) 19/10",
+      "(B) 1999/1000",
+      "(C) 2",
+      "(D) 1/9"
+     ],
+     "answer": "(C) 2\nLet x = 1.999...; 10x = 19.999...; subtracting, 9x = 18, so x = 2.",
+     "sources": [
+      "exemplar-9-01"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-01-004",
+     "marks": 1,
+     "type": "mcq",
+     "q": "The number obtained on rationalising the denominator of 1/(√7 − 2) is",
+     "options": [
+      "(A) (√7 + 2)/3",
+      "(B) (√7 − 2)/3",
+      "(C) (√7 + 2)/5",
+      "(D) (√7 + 2)/45"
+     ],
+     "answer": "(A) (√7 + 2)/3\nMultiply by (√7 + 2)/(√7 + 2): denominator = 7 − 4 = 3.",
+     "sources": [
+      "exemplar-9-01"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-01-005",
+     "marks": 1,
+     "type": "mcq",
+     "q": "After rationalising the denominator of 7/(3√3 − 2√2), we get the denominator as",
+     "options": [
+      "(A) 13",
+      "(B) 19",
+      "(C) 5",
+      "(D) 35"
+     ],
+     "answer": "(B) 19\nMultiplying by the conjugate gives denominator (3√3)² − (2√2)² = 27 − 8 = 19.",
+     "sources": [
+      "exemplar-9-01"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-01-006",
+     "marks": 1,
+     "type": "mcq",
+     "q": "The value of (256)^0.16 × (256)^0.09 is",
+     "options": [
+      "(A) 4",
+      "(B) 16",
+      "(C) 64",
+      "(D) 256.25"
+     ],
+     "answer": "(A) 4\nAdd the powers: 256^(0.16 + 0.09) = 256^0.25 = 256^(1/4) = 4.",
+     "sources": [
+      "exemplar-9-01"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-01-007",
+     "marks": 1,
+     "type": "mcq",
+     "q": "√10 × √15 is equal to",
+     "options": [
+      "(A) 6√5",
+      "(B) 5√6",
+      "(C) √25",
+      "(D) 10√5"
+     ],
+     "answer": "(B) 5√6\n√10 × √15 = √150 = √(25 × 6) = 5√6.",
+     "sources": [
+      "exemplar-9-01"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-01-008",
+     "marks": 2,
+     "type": "very-short",
+     "q": "Is zero a rational number? Can you write it in the form p/q, where p and q are integers and q ≠ 0?",
+     "answer": "Yes, zero is a rational number.\n0 = 0/1 = 0/2 = 0/5, so it has the form p/q with p = 0 and q ≠ 0.",
+     "sources": [
+      "ncert-9-01"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-01-009",
+     "marks": 2,
+     "type": "very-short",
+     "q": "Find six rational numbers between 3 and 4.",
+     "answer": "Write 3 = 21/7 and 4 = 28/7 (multiply by 7, since we need 6 numbers).\nSix rational numbers between them are 22/7, 23/7, 24/7, 25/7, 26/7, 27/7.\n(Any six such numbers are correct.)",
+     "sources": [
+      "ncert-9-01"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-01-010",
+     "marks": 3,
+     "type": "short",
+     "q": "Find five rational numbers between 3/5 and 4/5.",
+     "answer": "Multiply numerator and denominator by 6: 3/5 = 18/30 and 4/5 = 24/30.\nFive rational numbers between them are 19/30, 20/30, 21/30, 22/30, 23/30.\nSimplified: 19/30, 2/3, 7/10, 11/15, 23/30.",
+     "sources": [
+      "ncert-9-01"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-01-011",
+     "marks": 3,
+     "type": "short",
+     "q": "State whether the following statements are true or false. Give reasons for your answers.\n(i) Every natural number is a whole number.\n(ii) Every integer is a whole number.\n(iii) Every rational number is a whole number.",
+     "answer": "(i) True. Whole numbers are 0, 1, 2, 3, ... which contain all natural numbers 1, 2, 3, ...\n(ii) False. Negative integers such as −3 are not whole numbers.\n(iii) False. A rational number such as 1/2 or −5 is not a whole number.",
+     "sources": [
+      "ncert-9-01"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-01-012",
+     "marks": 3,
+     "type": "short",
+     "q": "State whether the following statements are true or false. Justify your answers.\n(i) Every irrational number is a real number.\n(ii) Every point on the number line is of the form √m, where m is a natural number.\n(iii) Every real number is an irrational number.",
+     "answer": "(i) True. Real numbers consist of all rational and all irrational numbers.\n(ii) False. Negative numbers lie on the number line but cannot be square roots of natural numbers; e.g. −2 is not of the form √m.\n(iii) False. Rational numbers such as 3 are real numbers but are not irrational.",
+     "sources": [
+      "ncert-9-01"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-01-013",
+     "marks": 3,
+     "type": "short",
+     "q": "Show how √5 can be represented on the number line.",
+     "answer": "Write 5 = 4 + 1 = 2² + 1².\nOn the number line take OA = 2 units. At A draw AB = 1 unit perpendicular to OA, and join OB.\nBy Pythagoras theorem, OB = √(2² + 1²) = √5.\nWith centre O and radius OB, draw an arc to cut the number line at C. Then OC = √5, so C represents √5.",
+     "sources": [
+      "ncert-9-01"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-01-014",
+     "marks": 3,
+     "type": "short",
+     "q": "Express each of the following in the form p/q, where p and q are integers and q ≠ 0:\n(i) 0.666... (6 repeating)\n(ii) 0.4777... (7 repeating)\n(iii) 0.001001001... (001 repeating)",
+     "answer": "(i) Let x = 0.666...; 10x = 6.666...; 9x = 6, so x = 2/3.\n(ii) Let x = 0.4777...; 10x = 4.777..., 100x = 47.777...; subtracting, 90x = 43, so x = 43/90.\n(iii) Let x = 0.001001...; 1000x = 1.001001...; 999x = 1, so x = 1/999.",
+     "sources": [
+      "ncert-9-01"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-01-015",
+     "marks": 3,
+     "type": "short",
+     "q": "Express 0.99999... in the form p/q. Are you surprised by your answer?",
+     "answer": "Let x = 0.9999...; then 10x = 9.9999...\nSubtracting: 9x = 9, so x = 1 = 1/1.\nThe answer is not strange: 0.9999... is as close to 1 as we like, so it is exactly 1.",
+     "sources": [
+      "ncert-9-01"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-01-016",
+     "marks": 3,
+     "type": "short",
+     "q": "What can the maximum number of digits be in the repeating block of the decimal expansion of 1/17? Perform the division to check your answer.",
+     "answer": "On dividing by 17 the possible non-zero remainders are 1, 2, ..., 16, so a remainder must repeat within 16 steps.\nHence the repeating block has at most 16 digits.\nLong division gives 1/17 = 0.0588235294117647 0588..., and the block 0588235294117647 has exactly 16 digits.",
+     "sources": [
+      "ncert-9-01"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-01-017",
+     "marks": 3,
+     "type": "short",
+     "q": "Classify the following numbers as rational or irrational:\n(i) 2 − √5   (ii) (3 + √23) − √23   (iii) 2√7/(7√7)   (iv) 1/√2   (v) 2π",
+     "answer": "(i) Irrational: a rational minus an irrational is irrational.\n(ii) Rational: the expression equals 3.\n(iii) Rational: it equals 2/7.\n(iv) Irrational: 1/√2 = √2/2 and √2 is irrational.\n(v) Irrational: π is irrational, and 2 × (irrational) is irrational.",
+     "sources": [
+      "ncert-9-01"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-01-018",
+     "marks": 3,
+     "type": "short",
+     "q": "Simplify:\n(i) (3 + √3)(2 + √2)   (ii) (3 + √3)(3 − √3)   (iii) (√5 + √2)²   (iv) (√5 − √2)(√5 + √2)",
+     "answer": "(i) 6 + 3√2 + 2√3 + √6\n(ii) 3² − (√3)² = 9 − 3 = 6\n(iii) 5 + 2√10 + 2 = 7 + 2√10\n(iv) (√5)² − (√2)² = 5 − 2 = 3",
+     "sources": [
+      "ncert-9-01"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-01-019",
+     "marks": 2,
+     "type": "very-short",
+     "q": "π is defined as the ratio of the circumference c of a circle to its diameter d, that is, π = c/d. This seems to contradict the fact that π is irrational. How will you resolve this contradiction?",
+     "answer": "When we measure c or d with a scale, we get only an approximate value; one of them is not an exact rational length.\nSo c/d is never exactly a ratio of two integers, and π remains irrational.",
+     "sources": [
+      "ncert-9-01"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-01-020",
+     "marks": 3,
+     "type": "short",
+     "q": "Find the values of: (i) 64^(1/2)  (ii) 32^(1/5)  (iii) 125^(1/3)  (iv) 9^(3/2)  (v) 16^(3/4)  (vi) 125^(−1/3)",
+     "answer": "(i) 64^(1/2) = (8²)^(1/2) = 8\n(ii) 32^(1/5) = (2⁵)^(1/5) = 2\n(iii) 125^(1/3) = (5³)^(1/3) = 5\n(iv) 9^(3/2) = (3²)^(3/2) = 3³ = 27\n(v) 16^(3/4) = (2⁴)^(3/4) = 2³ = 8\n(vi) 125^(−1/3) = 1/(5³)^(1/3) = 1/5",
+     "sources": [
+      "ncert-9-01"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-01-021",
+     "marks": 2,
+     "type": "very-short",
+     "q": "Are there two irrational numbers whose sum and product are both rational? Justify.",
+     "answer": "Yes. Take 3 + √2 and 3 − √2, both irrational.\nSum = (3 + √2) + (3 − √2) = 6, rational.\nProduct = 3² − (√2)² = 9 − 2 = 7, rational.",
+     "sources": [
+      "exemplar-9-01"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-01-022",
+     "marks": 3,
+     "type": "short",
+     "q": "Express 0.6 + 0.7 + 0.47 in the form p/q, where p and q are integers and q ≠ 0 (a bar over 0.6, 0.7 and 0.47 means the digits repeat: 0.666..., 0.777..., 0.4747...).",
+     "answer": "0.666... = 6/9 = 2/3\n0.777... = 7/9\n0.4747... = 47/99\nSum = 2/3 + 7/9 + 47/99 = 66/99 + 77/99 + 47/99 = 190/99.",
+     "sources": [
+      "exemplar-9-01"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-01-023",
+     "marks": 3,
+     "type": "short",
+     "q": "If a = 2 + √3, find the value of a − 1/a.",
+     "answer": "1/a = 1/(2 + √3) × (2 − √3)/(2 − √3) = (2 − √3)/(4 − 3) = 2 − √3.\nSo a − 1/a = (2 + √3) − (2 − √3) = 2√3.",
+     "sources": [
+      "exemplar-9-01"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-01-024",
+     "marks": 5,
+     "type": "long",
+     "q": "If a = 5 + 2√6 and b = 1/a, find the value of a² + b².",
+     "answer": "b = 1/(5 + 2√6) × (5 − 2√6)/(5 − 2√6) = (5 − 2√6)/(25 − 24) = 5 − 2√6.\na + b = (5 + 2√6) + (5 − 2√6) = 10.\nab = 1.\na² + b² = (a + b)² − 2ab = 100 − 2 = 98.",
+     "sources": [
+      "exemplar-9-01"
+     ],
+     "asked": 1
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "title": "Polynomials",
+   "questions": [
+    {
+     "id": "9-math-02-001",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Degree of the zero polynomial is",
+     "options": [
+      "(A) 0",
+      "(B) 1",
+      "(C) Any natural number",
+      "(D) Not defined"
+     ],
+     "answer": "(D) Not defined\nThe zero polynomial has no non-zero term, so no highest power can be named.",
+     "sources": [
+      "exemplar-9-02"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-02-002",
+     "marks": 1,
+     "type": "mcq",
+     "q": "If x⁵¹ + 51 is divided by x + 1, the remainder is",
+     "options": [
+      "(A) 0",
+      "(B) 1",
+      "(C) 49",
+      "(D) 50"
+     ],
+     "answer": "(D) 50\nRemainder = p(−1) = (−1)⁵¹ + 51 = −1 + 51 = 50.",
+     "sources": [
+      "exemplar-9-02"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-02-003",
+     "marks": 1,
+     "type": "mcq",
+     "q": "If x + 1 is a factor of the polynomial 2x² + kx, then the value of k is",
+     "options": [
+      "(A) −3",
+      "(B) 4",
+      "(C) 2",
+      "(D) −2"
+     ],
+     "answer": "(C) 2\nBy the Factor Theorem p(−1) = 2 − k = 0, so k = 2.",
+     "sources": [
+      "exemplar-9-02"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-02-004",
+     "marks": 1,
+     "type": "mcq",
+     "q": "x + 1 is a factor of the polynomial",
+     "options": [
+      "(A) x³ + x² − x + 1",
+      "(B) x³ + x² + x + 1",
+      "(C) x⁴ + x³ + x² + 1",
+      "(D) x⁴ + 3x³ + 3x² + x + 1"
+     ],
+     "answer": "(B) x³ + x² + x + 1\nAt x = −1: −1 + 1 − 1 + 1 = 0, so (x + 1) divides it. The other three do not give 0.",
+     "sources": [
+      "exemplar-9-02"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-02-005",
+     "marks": 1,
+     "type": "mcq",
+     "q": "The value of 249² − 248² is",
+     "options": [
+      "(A) 12",
+      "(B) 477",
+      "(C) 487",
+      "(D) 497"
+     ],
+     "answer": "(D) 497\n249² − 248² = (249 + 248)(249 − 248) = 497 × 1 = 497.",
+     "sources": [
+      "exemplar-9-02"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-02-006",
+     "marks": 1,
+     "type": "mcq",
+     "q": "If a + b + c = 0, then a³ + b³ + c³ is equal to",
+     "options": [
+      "(A) 0",
+      "(B) abc",
+      "(C) 3abc",
+      "(D) 2abc"
+     ],
+     "answer": "(C) 3abc\na³ + b³ + c³ − 3abc = (a + b + c)(a² + b² + c² − ab − bc − ca) = 0.",
+     "sources": [
+      "exemplar-9-02"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-02-007",
+     "marks": 3,
+     "type": "short",
+     "q": "Which of the following expressions are polynomials in one variable and which are not? State reasons.\n(i) 4x² − 3x + 7   (ii) y² + √2   (iii) 3√t + t√2   (iv) y + 2/y   (v) x¹⁰ + y³ + t⁵⁰",
+     "answer": "(i) Polynomial in one variable: all powers of x are whole numbers.\n(ii) Polynomial in one variable: y² + √2, powers whole numbers.\n(iii) Not a polynomial: 3√t has the power 1/2 of t, which is not a whole number.\n(iv) Not a polynomial: 2/y = 2y⁻¹ has a negative power.\n(v) A polynomial, but in three variables x, y, t, not one.",
+     "sources": [
+      "ncert-9-02"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-02-008",
+     "marks": 5,
+     "type": "long",
+     "q": "Verify whether the following are zeroes of the polynomial indicated against them.\n(i) p(x) = 3x + 1, x = −1/3\n(ii) p(x) = 5x − π, x = 4/5\n(iii) p(x) = x² − 1, x = 1, −1\n(iv) p(x) = (x + 1)(x − 2), x = −1, 2\n(v) p(x) = x², x = 0\n(vi) p(x) = lx + m, x = −m/l\n(vii) p(x) = 3x² − 1, x = −1/√3, 2/√3",
+     "answer": "(i) p(−1/3) = 3(−1/3) + 1 = 0. Yes, a zero.\n(ii) p(4/5) = 4 − π ≠ 0. Not a zero.\n(iii) p(1) = 0 and p(−1) = 0. Both are zeroes.\n(iv) p(−1) = 0 × (−3) = 0 and p(2) = 3 × 0 = 0. Both are zeroes.\n(v) p(0) = 0. Yes, a zero.\n(vi) p(−m/l) = l(−m/l) + m = 0. Yes, a zero.\n(vii) p(−1/√3) = 3 × 1/3 − 1 = 0, so −1/√3 is a zero.\np(2/√3) = 3 × 4/3 − 1 = 3 ≠ 0, so 2/√3 is not a zero.",
+     "sources": [
+      "ncert-9-02"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-02-009",
+     "marks": 3,
+     "type": "short",
+     "q": "Determine which of the following polynomials has (x + 1) as a factor:\n(i) x³ + x² + x + 1\n(ii) x⁴ + x³ + x² + x + 1\n(iii) x⁴ + 3x³ + 3x² + x + 1",
+     "answer": "By the Factor Theorem, (x + 1) is a factor if p(−1) = 0.\n(i) p(−1) = −1 + 1 − 1 + 1 = 0. Yes, a factor.\n(ii) p(−1) = 1 − 1 + 1 − 1 + 1 = 1 ≠ 0. Not a factor.\n(iii) p(−1) = 1 − 3 + 3 − 1 + 1 = 1 ≠ 0. Not a factor.",
+     "sources": [
+      "ncert-9-02"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-02-010",
+     "marks": 3,
+     "type": "short",
+     "q": "Use the Factor Theorem to determine whether g(x) is a factor of p(x):\n(i) p(x) = 2x³ + x² − 2x − 1, g(x) = x + 1\n(ii) p(x) = x³ + 3x² + 3x + 1, g(x) = x + 2\n(iii) p(x) = x³ − 4x² + x + 6, g(x) = x − 3",
+     "answer": "(i) p(−1) = −2 + 1 + 2 − 1 = 0, so g(x) is a factor.\n(ii) p(−2) = −8 + 12 − 6 + 1 = −1 ≠ 0, so g(x) is not a factor.\n(iii) p(3) = 27 − 36 + 3 + 6 = 0, so g(x) is a factor.",
+     "sources": [
+      "ncert-9-02"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-02-011",
+     "marks": 3,
+     "type": "short",
+     "q": "Find the value of k, if x − 1 is a factor of p(x) in each case:\n(i) p(x) = x² + x + k\n(ii) p(x) = 2x² + kx + √2\n(iii) p(x) = kx² − √2 x + 1\n(iv) p(x) = kx² − 3x + k",
+     "answer": "Since x − 1 is a factor, p(1) = 0.\n(i) 1 + 1 + k = 0, so k = −2.\n(ii) 2 + k + √2 = 0, so k = −(2 + √2).\n(iii) k − √2 + 1 = 0, so k = √2 − 1.\n(iv) k − 3 + k = 0, so 2k = 3 and k = 3/2.",
+     "sources": [
+      "ncert-9-02"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-02-012",
+     "marks": 3,
+     "type": "short",
+     "q": "Factorise: (i) 12x² − 7x + 1  (ii) 2x² + 7x + 3  (iii) 6x² + 5x − 6  (iv) 3x² − x − 4",
+     "answer": "(i) 12x² − 3x − 4x + 1 = 3x(4x − 1) − 1(4x − 1) = (3x − 1)(4x − 1)\n(ii) 2x² + x + 6x + 3 = x(2x + 1) + 3(2x + 1) = (2x + 1)(x + 3)\n(iii) 6x² + 9x − 4x − 6 = 3x(2x + 3) − 2(2x + 3) = (3x − 2)(2x + 3)\n(iv) 3x² − 4x + 3x − 4 = x(3x − 4) + 1(3x − 4) = (3x − 4)(x + 1)",
+     "sources": [
+      "ncert-9-02"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-02-013",
+     "marks": 5,
+     "type": "long",
+     "q": "Factorise:\n(i) x³ − 2x² − x + 2\n(ii) x³ − 3x² − 9x − 5\n(iii) x³ + 13x² + 32x + 20\n(iv) 2y³ + y² − 2y − 1",
+     "answer": "(i) p(1) = 1 − 2 − 1 + 2 = 0, so (x − 1) is a factor. Dividing: x³ − 2x² − x + 2 = (x − 1)(x² − x − 2) = (x − 1)(x − 2)(x + 1).\n(ii) p(−1) = −1 − 3 + 9 − 5 = 0, so (x + 1) is a factor. Dividing: (x + 1)(x² − 4x − 5) = (x + 1)(x − 5)(x + 1) = (x + 1)²(x − 5).\n(iii) p(−1) = −1 + 13 − 32 + 20 = 0. Dividing: (x + 1)(x² + 12x + 20) = (x + 1)(x + 2)(x + 10).\n(iv) p(1) = 2 + 1 − 2 − 1 = 0, so (y − 1) is a factor. Dividing: (y − 1)(2y² + 3y + 1) = (y − 1)(2y + 1)(y + 1).",
+     "sources": [
+      "ncert-9-02"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-02-014",
+     "marks": 3,
+     "type": "short",
+     "q": "Evaluate without multiplying directly: (i) 103 × 107  (ii) 95 × 96  (iii) 104 × 96",
+     "answer": "(i) (100 + 3)(100 + 7) = 100² + (3 + 7)100 + 21 = 10000 + 1000 + 21 = 10021\n(ii) (100 − 5)(100 − 4) = 10000 − 900 + 20 = 9120\n(iii) (100 + 4)(100 − 4) = 100² − 4² = 10000 − 16 = 9984",
+     "sources": [
+      "ncert-9-02"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-02-015",
+     "marks": 3,
+     "type": "short",
+     "q": "Expand using suitable identities:\n(i) (x + 2y + 4z)²   (ii) (2x − y + z)²",
+     "answer": "Use (a + b + c)² = a² + b² + c² + 2ab + 2bc + 2ca.\n(i) x² + 4y² + 16z² + 4xy + 16yz + 8zx\n(ii) 4x² + y² + z² − 4xy − 2yz + 4zx",
+     "sources": [
+      "ncert-9-02"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-02-016",
+     "marks": 3,
+     "type": "short",
+     "q": "Without actually calculating the cubes, find the value of 48³ − 30³ − 18³.",
+     "answer": "Write it as 48³ + (−30)³ + (−18)³.\nHere 48 + (−30) + (−18) = 0, so a³ + b³ + c³ = 3abc.\nValue = 3 × 48 × (−30) × (−18) = 77760.",
+     "sources": [
+      "exemplar-9-02"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-02-017",
+     "marks": 3,
+     "type": "short",
+     "q": "If a + b + c = 9 and ab + bc + ca = 26, find a² + b² + c².",
+     "answer": "(a + b + c)² = a² + b² + c² + 2(ab + bc + ca)\n81 = a² + b² + c² + 52\na² + b² + c² = 29.",
+     "sources": [
+      "exemplar-9-02"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-02-018",
+     "marks": 3,
+     "type": "short",
+     "q": "If x + 1 is a factor of ax³ + x² − 2x + 4a − 9, find the value of a.",
+     "answer": "Put x = −1: a(−1) + 1 + 2 + 4a − 9 = 0\n3a − 6 = 0\na = 2.",
+     "sources": [
+      "exemplar-9-02"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-02-019",
+     "marks": 5,
+     "type": "long",
+     "q": "If x + y = 12 and xy = 27, find the value of x³ + y³.",
+     "answer": "x³ + y³ = (x + y)(x² − xy + y²) = (x + y)[(x + y)² − 3xy]\n= 12 × [12² − 3 × 27]\n= 12 × (144 − 81)\n= 12 × 63 = 756.",
+     "sources": [
+      "exemplar-9-02"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-02-020",
+     "marks": 5,
+     "type": "long",
+     "q": "If the polynomials az³ + 4z² + 3z − 4 and z³ − 4z + a leave the same remainder when divided by z − 3, find the value of a.",
+     "answer": "Remainders are found by putting z = 3.\nFirst: 27a + 36 + 9 − 4 = 27a + 41.\nSecond: 27 − 12 + a = a + 15.\nEqual remainders: 27a + 41 = a + 15\n26a = −26\na = −1.",
+     "sources": [
+      "exemplar-9-02"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-02-021",
+     "marks": 5,
+     "type": "long",
+     "q": "If both x − 2 and x − 1/2 are factors of px² + 5x + r, show that p = r.",
+     "answer": "p(2) = 0: 4p + 10 + r = 0, so 4p + r = −10 ...(1)\np(1/2) = 0: p/4 + 5/2 + r = 0; multiplying by 4: p + 10 + 4r = 0, so p + 4r = −10 ...(2)\nSubtract (2) from (1): 3p − 3r = 0\nHence p = r.",
+     "sources": [
+      "exemplar-9-02"
+     ],
+     "asked": 1
+    }
+   ]
+  },
+  {
+   "no": 3,
+   "title": "Coordinate Geometry",
+   "questions": [
+    {
+     "id": "9-math-03-001",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Point (−3, 5) lies in the",
+     "options": [
+      "(A) first quadrant",
+      "(B) second quadrant",
+      "(C) third quadrant",
+      "(D) fourth quadrant"
+     ],
+     "answer": "(B) second quadrant\nThe x-coordinate is negative and the y-coordinate is positive (−, +), which is the second quadrant.",
+     "sources": [
+      "exemplar-9-03"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-03-002",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Ordinate of all points on the x-axis is",
+     "options": [
+      "(A) 0",
+      "(B) 1",
+      "(C) −1",
+      "(D) any number"
+     ],
+     "answer": "(A) 0\nEvery point on the x-axis has the form (x, 0).",
+     "sources": [
+      "exemplar-9-03"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-03-003",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Points (1, −1), (2, −2), (4, −5), (−3, −4)",
+     "options": [
+      "(A) lie in II quadrant",
+      "(B) lie in III quadrant",
+      "(C) lie in IV quadrant",
+      "(D) do not lie in the same quadrant"
+     ],
+     "answer": "(D) do not lie in the same quadrant\n(1, −1), (2, −2) and (4, −5) are in the IV quadrant, but (−3, −4) is in the III quadrant.",
+     "sources": [
+      "exemplar-9-03"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-03-004",
+     "marks": 1,
+     "type": "mcq",
+     "q": "If the perpendicular distance of a point P from the x-axis is 5 units and the foot of the perpendicular lies on the negative direction of the x-axis, then the point P has",
+     "options": [
+      "(A) x coordinate = −5",
+      "(B) y coordinate = 5 only",
+      "(C) y coordinate = −5 only",
+      "(D) y coordinate = 5 or −5"
+     ],
+     "answer": "(D) y coordinate = 5 or −5\nThe distance from the x-axis is |y| = 5, so y = 5 or y = −5 (P lies above or below the axis).",
+     "sources": [
+      "exemplar-9-03"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-03-005",
+     "marks": 1,
+     "type": "mcq",
+     "q": "On plotting the points O(0, 0), A(3, 0), B(3, 4), C(0, 4) and joining OA, AB, BC and CO, which of the following figures is obtained?",
+     "options": [
+      "(A) Square",
+      "(B) Rectangle",
+      "(C) Trapezium",
+      "(D) Rhombus"
+     ],
+     "answer": "(B) Rectangle\nOA = 3, AB = 4, BC = 3, CO = 4: opposite sides are equal and all angles are right angles, but adjacent sides are unequal.",
+     "sources": [
+      "exemplar-9-03"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-03-006",
+     "marks": 1,
+     "type": "mcq",
+     "q": "If P(−1, 1), Q(3, −4), R(1, −1), S(−2, −3) and T(−4, 4) are plotted on the graph paper, then the point(s) in the fourth quadrant are",
+     "options": [
+      "(A) P and T",
+      "(B) Q and R",
+      "(C) Only S",
+      "(D) P and R"
+     ],
+     "answer": "(B) Q and R\nThe fourth quadrant has (+, −): Q(3, −4) and R(1, −1).",
+     "sources": [
+      "exemplar-9-03"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-03-007",
+     "marks": 1,
+     "type": "mcq",
+     "q": "The perpendicular distance of the point P(3, 4) from the y-axis is",
+     "options": [
+      "(A) 3",
+      "(B) 4",
+      "(C) 5",
+      "(D) 7"
+     ],
+     "answer": "(A) 3\nThe distance from the y-axis is the absolute value of the x-coordinate, which is 3.",
+     "sources": [
+      "exemplar-9-03"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-03-008",
+     "marks": 2,
+     "type": "very-short",
+     "q": "Street plan: two main roads cross at the centre of a city. All other streets run parallel to them, 200 m apart, with 5 streets in each direction. A cross-street is named (m, n) if the m-th street in the North-South direction meets the n-th street in the East-West direction. How many cross-streets can be referred to as (i) (4, 3), (ii) (3, 4)?",
+     "answer": "(i) Only one: the 4th North-South street meets the 3rd East-West street at exactly one crossing.\n(ii) Only one: the 3rd North-South street meets the 4th East-West street at exactly one crossing.\nThe order matters, so (4, 3) and (3, 4) are different crossings.",
+     "sources": [
+      "ncert-9-03"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-03-009",
+     "marks": 3,
+     "type": "short",
+     "q": "Answer the following:\n(i) What are the horizontal and the vertical lines drawn to determine the position of a point in the Cartesian plane called?\n(ii) What is each part of the plane formed by these lines called?\n(iii) Name the point where these two lines intersect.",
+     "answer": "(i) The horizontal line is the x-axis and the vertical line is the y-axis.\n(ii) Each of the four parts is called a quadrant.\n(iii) They intersect at the origin, O(0, 0).",
+     "sources": [
+      "ncert-9-03"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-03-010",
+     "marks": 3,
+     "type": "short",
+     "q": "Write whether the following statements are True or False. Justify your answer.\n(i) Point (3, 0) lies in the first quadrant.\n(ii) Points (1, −1) and (−1, 1) lie in the same quadrant.\n(iii) A point lies on the y-axis at a distance of 2 units from the x-axis. Its coordinates are (2, 0).\n(iv) (−1, 7) is a point in the II quadrant.",
+     "answer": "(i) False. A point with ordinate 0 lies on the x-axis, not in any quadrant.\n(ii) False. (1, −1) is in the IV quadrant and (−1, 1) is in the II quadrant.\n(iii) False. A point on the y-axis has abscissa 0; it is (0, 2) or (0, −2).\n(iv) True. The abscissa is negative and the ordinate is positive, which is the II quadrant.",
+     "sources": [
+      "exemplar-9-03"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-03-011",
+     "marks": 3,
+     "type": "short",
+     "q": "Without plotting the points, indicate the quadrant in which each will lie:\n(i) ordinate is 5 and abscissa is −3\n(ii) abscissa is −5 and ordinate is −3\n(iii) abscissa is −5 and ordinate is 3\n(iv) ordinate is 5 and abscissa is 3",
+     "answer": "(i) (−3, 5): signs (−, +), II quadrant.\n(ii) (−5, −3): signs (−, −), III quadrant.\n(iii) (−5, 3): signs (−, +), II quadrant.\n(iv) (3, 5): signs (+, +), I quadrant.",
+     "sources": [
+      "exemplar-9-03"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-03-012",
+     "marks": 3,
+     "type": "short",
+     "q": "A point lies on the x-axis at a distance of 7 units from the y-axis. What are its coordinates? What will be the coordinates if it lies on the y-axis at a distance of −7 units from the x-axis?",
+     "answer": "A point on the x-axis has ordinate 0, and its distance from the y-axis is the abscissa. So it is (7, 0) (or (−7, 0) if on the negative side).\nA point on the y-axis has abscissa 0; at −7 from the x-axis it is (0, −7).",
+     "sources": [
+      "exemplar-9-03"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-03-013",
+     "marks": 3,
+     "type": "short",
+     "q": "Plot the following points and check whether they are collinear: (i) (1, 3), (−1, −1), (−2, −3)  (ii) (1, 1), (2, −3), (−1, −2)  (iii) (0, 0), (2, 2), (5, 5)",
+     "answer": "Joining the points (equivalently, comparing the slopes between pairs):\n(i) Slope from (1, 3) to (−1, −1) = (−1 − 3)/(−1 − 1) = 2; from (−1, −1) to (−2, −3) = (−3 + 1)/(−2 + 1) = 2. Equal, so collinear (all lie on y = 2x + 1).\n(ii) Slope from (1, 1) to (2, −3) = −4; from (1, 1) to (−1, −2) = 3/2. Not equal, so not collinear.\n(iii) All points have equal abscissa and ordinate, so they lie on y = x. Collinear.",
+     "sources": [
+      "exemplar-9-03"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-03-014",
+     "marks": 3,
+     "type": "short",
+     "q": "Write the coordinates of the vertices of a rectangle whose length and breadth are 5 and 3 units respectively, one vertex at the origin, the longer side lies on the x-axis and one of the vertices lies in the third quadrant.",
+     "answer": "One vertex is O(0, 0) and the longer side (5 units) is on the x-axis. A vertex in the third quadrant means the rectangle extends to the left and downward.\nVertices: O(0, 0), A(−5, 0), B(−5, −3), C(0, −3).",
+     "sources": [
+      "exemplar-9-03"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-03-015",
+     "marks": 5,
+     "type": "long",
+     "q": "Three vertices of a rectangle are (3, 2), (−4, 2) and (−4, 5). Plot these points and find the coordinates of the fourth vertex.",
+     "answer": "Let A(3, 2), B(−4, 2), C(−4, 5) and D be the fourth vertex of rectangle ABCD.\nAB is horizontal (same ordinate 2) and BC is vertical (same abscissa −4).\nOpposite sides of a rectangle are equal and parallel, so D has the same abscissa as A, which is 3, and the same ordinate as C, which is 5.\nHence D = (3, 5). (Check: AB = 7 = DC, BC = 3 = AD.)",
+     "sources": [
+      "exemplar-9-03"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-03-016",
+     "marks": 5,
+     "type": "long",
+     "q": "Points A(5, 3), B(−2, 3) and D(5, −4) are three vertices of a square ABCD. Plot these points on a graph paper and hence find the coordinates of the vertex C.",
+     "answer": "AB is horizontal with length 5 − (−2) = 7.\nAD is vertical with length 3 − (−4) = 7. Equal adjacent sides at right angle, so ABCD is a square with AB and AD as sides.\nC is opposite to A, so it has the abscissa of B (−2) and the ordinate of D (−4).\nHence C = (−2, −4). (Check: BC = 7 and DC = 7.)",
+     "sources": [
+      "exemplar-9-03"
+     ],
+     "asked": 1
+    }
+   ]
+  },
+  {
+   "no": 4,
+   "title": "Linear Equations in Two Variables",
+   "questions": [
+    {
+     "id": "9-math-04-001",
+     "marks": 1,
+     "type": "mcq",
+     "q": "The linear equation 2x − 5y = 7 has",
+     "options": [
+      "(A) A unique solution",
+      "(B) Two solutions",
+      "(C) Infinitely many solutions",
+      "(D) No solution"
+     ],
+     "answer": "(C) Infinitely many solutions\nFor every value of x we can find a matching value of y, so a linear equation in two variables has infinitely many solutions.",
+     "sources": [
+      "exemplar-9-04"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-04-002",
+     "marks": 1,
+     "type": "mcq",
+     "q": "If (2, 0) is a solution of the linear equation 2x + 3y = k, then the value of k is",
+     "options": [
+      "(A) 4",
+      "(B) 6",
+      "(C) 5",
+      "(D) 2"
+     ],
+     "answer": "(A) 4\nPut x = 2, y = 0: k = 2(2) + 3(0) = 4.",
+     "sources": [
+      "exemplar-9-04"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-04-003",
+     "marks": 1,
+     "type": "mcq",
+     "q": "The graph of the linear equation 2x + 3y = 6 cuts the y-axis at the point",
+     "options": [
+      "(A) (2, 0)",
+      "(B) (0, 3)",
+      "(C) (3, 0)",
+      "(D) (0, 2)"
+     ],
+     "answer": "(D) (0, 2)\nOn the y-axis x = 0, so 3y = 6 and y = 2.",
+     "sources": [
+      "exemplar-9-04"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-04-004",
+     "marks": 1,
+     "type": "mcq",
+     "q": "If a linear equation has solutions (−2, 2), (0, 0) and (2, −2), then it is of the form",
+     "options": [
+      "(A) y − x = 0",
+      "(B) x + y = 0",
+      "(C) −2x + y = 0",
+      "(D) −x + 2y = 0"
+     ],
+     "answer": "(B) x + y = 0\nIn every solution the sum x + y = 0.",
+     "sources": [
+      "exemplar-9-04"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-04-005",
+     "marks": 1,
+     "type": "mcq",
+     "q": "The graph of the linear equation 2x + 3y = 6 is a line which meets the x-axis at the point",
+     "options": [
+      "(A) (0, 2)",
+      "(B) (2, 0)",
+      "(C) (3, 0)",
+      "(D) (0, 3)"
+     ],
+     "answer": "(C) (3, 0)\nOn the x-axis y = 0, so 2x = 6 and x = 3.",
+     "sources": [
+      "exemplar-9-04"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-04-006",
+     "marks": 1,
+     "type": "mcq",
+     "q": "How many linear equations in x and y can be satisfied by x = 1 and y = 2?",
+     "options": [
+      "(A) Only one",
+      "(B) Two",
+      "(C) Infinitely many",
+      "(D) Three"
+     ],
+     "answer": "(C) Infinitely many\nMany lines pass through the point (1, 2), e.g. x + y = 3, 2x + y = 4, y = 2x, and so on.",
+     "sources": [
+      "exemplar-9-04"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-04-007",
+     "marks": 1,
+     "type": "mcq",
+     "q": "The point of the form (a, −a) always lies on the line",
+     "options": [
+      "(A) x = a",
+      "(B) y = −a",
+      "(C) y = x",
+      "(D) x + y = 0"
+     ],
+     "answer": "(D) x + y = 0\nFor (a, −a), x + y = a − a = 0.",
+     "sources": [
+      "exemplar-9-04"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-04-008",
+     "marks": 2,
+     "type": "very-short",
+     "q": "The cost of a notebook is twice the cost of a pen. Write a linear equation in two variables to represent this statement. (Take the cost of a notebook to be ₹x and that of a pen to be ₹y.)",
+     "answer": "Cost of notebook = 2 × cost of pen\nx = 2y, that is, x − 2y = 0.",
+     "sources": [
+      "ncert-9-04"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-04-009",
+     "marks": 3,
+     "type": "short",
+     "q": "Express each linear equation in the form ax + by + c = 0 and indicate the values of a, b and c:\n(i) 2x + 3y = 9.35  (ii) −2x + 3y = 6  (iii) x = 3y  (iv) 3x + 2 = 0  (v) 5 = 2x",
+     "answer": "(i) 2x + 3y − 9.35 = 0; a = 2, b = 3, c = −9.35\n(ii) −2x + 3y − 6 = 0; a = −2, b = 3, c = −6\n(iii) x − 3y + 0 = 0; a = 1, b = −3, c = 0\n(iv) 3x + 0·y + 2 = 0; a = 3, b = 0, c = 2\n(v) 2x + 0·y − 5 = 0; a = 2, b = 0, c = −5",
+     "sources": [
+      "ncert-9-04"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-04-010",
+     "marks": 2,
+     "type": "very-short",
+     "q": "Which one of the following options is true, and why? y = 3x + 5 has (i) a unique solution, (ii) only two solutions, (iii) infinitely many solutions.",
+     "answer": "Option (iii) is true.\nFor every real value of x, the equation gives a value y = 3x + 5, so there are infinitely many pairs (x, y) that satisfy it.",
+     "sources": [
+      "ncert-9-04"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-04-011",
+     "marks": 3,
+     "type": "short",
+     "q": "Write four solutions for each of the following equations: (i) 2x + y = 7  (ii) x = 4y",
+     "answer": "(i) y = 7 − 2x. Taking x = 0, 1, 2, 3: (0, 7), (1, 5), (2, 3), (3, 1).\n(ii) Taking y = 0, 1, 2, −1: (0, 0), (4, 1), (8, 2), (−4, −1).\n(Any four correct pairs are accepted.)",
+     "sources": [
+      "ncert-9-04"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-04-012",
+     "marks": 3,
+     "type": "short",
+     "q": "Check which of the following are solutions of the equation x − 2y = 4 and which are not: (i) (0, 2)  (ii) (2, 0)  (iii) (4, 0)  (iv) (1, 1)",
+     "answer": "Substitute in x − 2y and compare with 4.\n(i) 0 − 4 = −4 ≠ 4: not a solution.\n(ii) 2 − 0 = 2 ≠ 4: not a solution.\n(iii) 4 − 0 = 4: a solution.\n(iv) 1 − 2 = −1 ≠ 4: not a solution.",
+     "sources": [
+      "ncert-9-04"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-04-013",
+     "marks": 2,
+     "type": "very-short",
+     "q": "Find the value of k, if x = 2, y = 1 is a solution of the equation 2x + 3y = k.",
+     "answer": "Substitute x = 2, y = 1: k = 2(2) + 3(1) = 4 + 3 = 7.",
+     "sources": [
+      "ncert-9-04"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-04-014",
+     "marks": 3,
+     "type": "short",
+     "q": "Write whether the following statements are True or False. Justify your answers.\n(i) ax + by + c = 0, where a, b, c are real numbers, is a linear equation in two variables.\n(ii) The linear equation 2x + 3y = 5 has a unique solution.\n(iii) The line parallel to the y-axis at a distance 4 units to the left of the y-axis is x = −4.\n(iv) The graph of y = mx + c passes through the origin.",
+     "answer": "(i) False. It is a linear equation in two variables only if both a and b are non-zero.\n(ii) False. A linear equation in two variables has infinitely many solutions.\n(iii) True. A line parallel to the y-axis, a units to the left of it, has equation x = −a.\n(iv) False. At x = 0, y = c, which is 0 only when c = 0; so the origin does not always satisfy the equation.",
+     "sources": [
+      "exemplar-9-04"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-04-015",
+     "marks": 3,
+     "type": "short",
+     "q": "Find the points where the graph of the equation 3x + 4y = 12 cuts the x-axis and the y-axis.",
+     "answer": "On the x-axis y = 0: 3x = 12, so x = 4. The point is (4, 0).\nOn the y-axis x = 0: 4y = 12, so y = 3. The point is (0, 3).",
+     "sources": [
+      "exemplar-9-04"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-04-016",
+     "marks": 3,
+     "type": "short",
+     "q": "Determine the point on the graph of the equation 2x + 5y = 20 whose x-coordinate is 5/2 times its ordinate.",
+     "answer": "Given x = (5/2)y.\nSubstitute in 2x + 5y = 20: 2 × (5/2)y + 5y = 20\n5y + 5y = 20, so y = 2.\nThen x = (5/2) × 2 = 5. The point is (5, 2).",
+     "sources": [
+      "exemplar-9-04"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-04-017",
+     "marks": 3,
+     "type": "short",
+     "q": "Show that the points A(1, 2), B(−1, −16) and C(0, −7) lie on the graph of the linear equation y = 9x − 7.",
+     "answer": "A(1, 2): 9(1) − 7 = 2 = y. It satisfies the equation.\nB(−1, −16): 9(−1) − 7 = −16 = y. It satisfies the equation.\nC(0, −7): 9(0) − 7 = −7 = y. It satisfies the equation.\nAll three points satisfy y = 9x − 7, so they lie on its graph.",
+     "sources": [
+      "exemplar-9-04"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-04-018",
+     "marks": 3,
+     "type": "short",
+     "q": "If the temperature of a liquid is measured in Kelvin as x K or in Fahrenheit as y °F, then y = (9/5)(x − 273) + 32.\n(i) Find the temperature in Fahrenheit if the liquid is at 313 K.\n(ii) If the temperature is 158 °F, find the temperature in Kelvin.",
+     "answer": "(i) y = (9/5)(313 − 273) + 32 = (9/5)(40) + 32 = 72 + 32 = 104 °F.\n(ii) 158 = (9/5)(x − 273) + 32, so (9/5)(x − 273) = 126\nx − 273 = 126 × 5/9 = 70\nx = 343 K.",
+     "sources": [
+      "exemplar-9-04"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-04-019",
+     "marks": 5,
+     "type": "long",
+     "q": "The linear equation that converts Fahrenheit (F) to Celsius (C) is (5F − 160)/9 = C.\n(i) If the temperature is 86 °F, what is the temperature in Celsius?\n(ii) If the temperature is 35 °C, what is the temperature in Fahrenheit?\n(iii) If the temperature is 0 °C, what is it in Fahrenheit, and if it is 0 °F, what is it in Celsius?\n(iv) What is the numerical value of the temperature which is the same in both scales?",
+     "answer": "(i) C = (5 × 86 − 160)/9 = (430 − 160)/9 = 270/9 = 30 °C.\n(ii) 35 = (5F − 160)/9, so 5F − 160 = 315, 5F = 475, F = 95 °F.\n(iii) For C = 0: 5F − 160 = 0, so F = 32 °F. For F = 0: C = −160/9 ≈ −17.8 °C.\n(iv) Put F = C = x: x = (5x − 160)/9, so 9x = 5x − 160, 4x = −160, x = −40.\nThe temperature is −40 in both scales.",
+     "sources": [
+      "exemplar-9-04"
+     ],
+     "asked": 1
+    }
+   ]
+  },
+  {
+   "no": 5,
+   "title": "Introduction to Euclid Geometry",
+   "questions": [
+    {
+     "id": "9-math-05-001",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Euclid's second axiom (as per the order given in the Class IX textbook) is",
+     "options": [
+      "(A) The things which are equal to the same thing are equal to one another.",
+      "(B) If equals be added to equals, the wholes are equal.",
+      "(C) If equals be subtracted from equals, the remainders are equals.",
+      "(D) Things which coincide with one another are equal to one another."
+     ],
+     "answer": "(B) If equals be added to equals, the wholes are equal.\nThis is the second axiom in the textbook list.",
+     "sources": [
+      "exemplar-9-05"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-05-002",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Euclid's fifth postulate is",
+     "options": [
+      "(A) The whole is greater than the part.",
+      "(B) A circle may be described with any centre and any radius.",
+      "(C) All right angles are equal to one another.",
+      "(D) If a straight line falling on two straight lines makes the interior angles on the same side of it taken together less than two right angles, then the two straight lines, if produced indefinitely, meet on that side on which the sum of angles is less than two right angles."
+     ],
+     "answer": "(D)\nOptions (A) is an axiom, (B) is the third postulate and (C) is the fourth postulate; (D) is the fifth postulate.",
+     "sources": [
+      "exemplar-9-05"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-05-003",
+     "marks": 1,
+     "type": "mcq",
+     "q": "It is known that if x + y = 10 then x + y + z = 10 + z. The Euclid's axiom that illustrates this statement is",
+     "options": [
+      "(A) First Axiom",
+      "(B) Second Axiom",
+      "(C) Third Axiom",
+      "(D) Fourth Axiom"
+     ],
+     "answer": "(B) Second Axiom\nZ is added to equals (x + y and 10), so the wholes are equal.",
+     "sources": [
+      "exemplar-9-05"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-05-004",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Which of the following needs a proof?",
+     "options": [
+      "(A) Theorem",
+      "(B) Axiom",
+      "(C) Definition",
+      "(D) Postulate"
+     ],
+     "answer": "(A) Theorem\nAxioms and postulates are assumed without proof; a theorem is a statement that has to be proved.",
+     "sources": [
+      "exemplar-9-05"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-05-005",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Euclid stated that all right angles are equal to each other in the form of",
+     "options": [
+      "(A) an axiom",
+      "(B) a definition",
+      "(C) a postulate",
+      "(D) a proof"
+     ],
+     "answer": "(C) a postulate\nThis is Euclid's fourth postulate.",
+     "sources": [
+      "exemplar-9-05"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-05-006",
+     "marks": 1,
+     "type": "mcq",
+     "q": "'Lines are parallel if they do not intersect' is stated in the form of",
+     "options": [
+      "(A) an axiom",
+      "(B) a definition",
+      "(C) a postulate",
+      "(D) a proof"
+     ],
+     "answer": "(B) a definition\nIt only says what the term \"parallel lines\" means.",
+     "sources": [
+      "exemplar-9-05"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-05-007",
+     "marks": 1,
+     "type": "mcq",
+     "q": "In the Indus Valley Civilisation (about 3000 B.C.), the bricks used for construction work had dimensions in the ratio",
+     "options": [
+      "(A) 1 : 3 : 4",
+      "(B) 4 : 2 : 1",
+      "(C) 4 : 4 : 1",
+      "(D) 4 : 3 : 2"
+     ],
+     "answer": "(B) 4 : 2 : 1\nThis is the ratio of length : breadth : thickness of the bricks found.",
+     "sources": [
+      "exemplar-9-05"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-05-008",
+     "marks": 3,
+     "type": "short",
+     "q": "Which of the following statements are true and which are false? Give reasons.\n(i) Only one line can pass through a single point.\n(ii) There are an infinite number of lines which pass through two distinct points.\n(iii) A terminated line can be produced indefinitely on both the sides.\n(iv) If two circles are equal, then their radii are equal.",
+     "answer": "(i) False. Infinitely many lines can pass through a single point.\n(ii) False. Only one line passes through two distinct points.\n(iii) True. This is Euclid's second postulate.\n(iv) True. Equal circles coincide when placed over each other, so their radii are equal.",
+     "sources": [
+      "ncert-9-05"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-05-009",
+     "marks": 3,
+     "type": "short",
+     "q": "Consider two 'postulates': (i) Given any two distinct points A and B, there exists a third point C which is in between A and B. (ii) There exist at least three points that are not on the same line. Do these postulates contain any undefined terms? Are they consistent? Do they follow from Euclid's postulates? Explain.",
+     "answer": "Yes, they use undefined terms: point, line and \"in between\".\nThey are consistent: nothing in them contradicts each other, and both hold in the plane (for (i), the mid-point of AB lies between A and B).\nThey do not follow from Euclid's postulates: those postulates do not say anything about a point lying between two points or about three non-collinear points.",
+     "sources": [
+      "ncert-9-05"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-05-010",
+     "marks": 3,
+     "type": "short",
+     "q": "If a point C lies between two points A and B such that AC = BC, prove that AC = ½ AB. Explain by drawing the figure.",
+     "answer": "[Figure: line segment AB with C between A and B.]\nAC + BC = AB (the whole equals the sum of its parts).\nAC = BC (given), so AC + AC = AB.\n2AC = AB.\nTherefore AC = ½ AB (things which are halves of the same thing are equal).",
+     "sources": [
+      "ncert-9-05"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-05-011",
+     "marks": 3,
+     "type": "short",
+     "q": "C is called a mid-point of line segment AB if C lies between A and B and AC = BC. Prove that every line segment has one and only one mid-point.",
+     "answer": "Let, if possible, C and D be two different mid-points of AB.\nThen AC = ½ AB and AD = ½ AB.\nSo AC = AD (things equal to the same thing are equal).\nBut C and D lie on AB at the same distance from A, so they coincide (things which coincide with one another are equal).\nHence C and D are the same point: the mid-point is unique.",
+     "sources": [
+      "ncert-9-05"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-05-012",
+     "marks": 3,
+     "type": "short",
+     "q": "[Figure: points A, B, C, D lie in this order on a line.] If AC = BD, prove that AB = CD.",
+     "answer": "AC = AB + BC and BD = BC + CD (the whole is the sum of its parts).\nAC = BD (given), so AB + BC = BC + CD.\nSubtract BC from both sides (if equals are subtracted from equals, the remainders are equal).\nHence AB = CD.",
+     "sources": [
+      "ncert-9-05"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-05-013",
+     "marks": 2,
+     "type": "very-short",
+     "q": "Why is Axiom 5, 'The whole is greater than the part', considered a 'universal truth'?",
+     "answer": "It is true in every branch of mathematics and in everyday life, not only in geometry.\nFor example, a whole class is larger than any group of its students, and a whole number of marks is more than a part of it.",
+     "sources": [
+      "ncert-9-05"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-05-014",
+     "marks": 2,
+     "type": "very-short",
+     "q": "Ram and Ravi have the same weight. If they each gain weight by 2 kg, how will their new weights compare?",
+     "answer": "Let each weight be x kg. After gaining 2 kg both weigh x + 2 kg.\nBy Euclid's second axiom (if equals are added to equals, the wholes are equal), their new weights are again equal.",
+     "sources": [
+      "exemplar-9-05"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-05-015",
+     "marks": 2,
+     "type": "very-short",
+     "q": "Solve the equation a − 15 = 25 and state which axiom you use.",
+     "answer": "a − 15 = 25\nAdd 15 to both sides: a − 15 + 15 = 25 + 15 (Euclid's second axiom: equals added to equals give equals).\na = 40.",
+     "sources": [
+      "exemplar-9-05"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-05-016",
+     "marks": 2,
+     "type": "very-short",
+     "q": "It is known that x + y = 10 and that x = z. Show that z + y = 10.",
+     "answer": "x + y = 10 and x = z.\nSince x = z, replace x by z (things which are equal to the same thing are equal: Euclid's first axiom).\nHence z + y = 10.",
+     "sources": [
+      "exemplar-9-05"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-05-017",
+     "marks": 3,
+     "type": "short",
+     "q": "Study the axioms: (i) If two lines intersect each other, then the vertically opposite angles are not equal. (ii) If a ray stands on a line, then the sum of the two adjacent angles so formed is equal to 180°. Is this system of axioms consistent? Justify.",
+     "answer": "From (ii): for two intersecting lines, ∠1 + ∠2 = 180° and ∠2 + ∠3 = 180° (a linear pair on each side).\nSo ∠1 = ∠3, that is, vertically opposite angles are equal.\nThis contradicts (i). Hence the system of axioms is inconsistent.",
+     "sources": [
+      "exemplar-9-05"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-05-018",
+     "marks": 5,
+     "type": "long",
+     "q": "Read the statement: \"A square is a polygon made up of four line segments, out of which the length of three line segments are equal to the length of the fourth one and all its angles are right angles.\" Define the terms used which you feel necessary. Are there any undefined terms? Can you justify that all angles and sides of a square are equal?",
+     "answer": "Terms to define:\n- Polygon: a simple closed figure made up of three or more line segments.\n- Line segment: part of a line with two end points.\n- Angle: a figure formed by two rays with a common initial point.\n- Right angle: an angle of measure 90°.\nUndefined terms used: point and line.\nAll angles: Euclid's fourth postulate says all right angles are equal; every angle of the square is a right angle, so all angles are equal.\nAll sides: three sides are equal to the fourth side (given), so by Euclid's first axiom (things equal to the same thing are equal) all four sides are equal.",
+     "sources": [
+      "exemplar-9-05"
+     ],
+     "asked": 1
+    }
+   ]
+  },
+  {
+   "no": 6,
+   "title": "Lines and Angles",
+   "questions": [
+    {
+     "id": "9-math-06-001",
+     "marks": 1,
+     "type": "mcq",
+     "q": "If one angle of a triangle is equal to the sum of the other two angles, then the triangle is",
+     "options": [
+      "(A) an isosceles triangle",
+      "(B) an obtuse triangle",
+      "(C) an equilateral triangle",
+      "(D) a right triangle"
+     ],
+     "answer": "(D) a right triangle\nIf A = B + C, then A + B + C = 2A = 180°, so A = 90°.",
+     "sources": [
+      "exemplar-9-06"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-06-002",
+     "marks": 1,
+     "type": "mcq",
+     "q": "An exterior angle of a triangle is 105° and its two interior opposite angles are equal. Each of these equal angles is",
+     "options": [
+      "(A) 37½°",
+      "(B) 52½°",
+      "(C) 72½°",
+      "(D) 75°"
+     ],
+     "answer": "(B) 52½°\nExterior angle = sum of the interior opposite angles, so 2x = 105° and x = 52½°.",
+     "sources": [
+      "exemplar-9-06"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-06-003",
+     "marks": 1,
+     "type": "mcq",
+     "q": "The angles of a triangle are in the ratio 5 : 3 : 7. The triangle is",
+     "options": [
+      "(A) an acute angled triangle",
+      "(B) an obtuse angled triangle",
+      "(C) a right triangle",
+      "(D) an isosceles triangle"
+     ],
+     "answer": "(A) an acute angled triangle\nThe angles are 5x + 3x + 7x = 15x = 180°, x = 12°: 60°, 36°, 84°. All are less than 90°.",
+     "sources": [
+      "exemplar-9-06"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-06-004",
+     "marks": 1,
+     "type": "mcq",
+     "q": "If one of the angles of a triangle is 130°, then the angle between the bisectors of the other two angles can be",
+     "options": [
+      "(A) 50°",
+      "(B) 65°",
+      "(C) 145°",
+      "(D) 155°"
+     ],
+     "answer": "(D) 155°\nThe angle between the bisectors of B and C is 90° + ½A = 90° + 65° = 155°.",
+     "sources": [
+      "exemplar-9-06"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-06-005",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Angles of a triangle are in the ratio 2 : 4 : 3. The smallest angle of the triangle is",
+     "options": [
+      "(A) 60°",
+      "(B) 40°",
+      "(C) 80°",
+      "(D) 20°"
+     ],
+     "answer": "(B) 40°\n2x + 4x + 3x = 180°, so x = 20° and the smallest angle is 2x = 40°.",
+     "sources": [
+      "exemplar-9-06"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-06-006",
+     "marks": 2,
+     "type": "very-short",
+     "q": "Can a triangle have all angles less than 60°? Give reason for your answer.",
+     "answer": "No.\nIf every angle were less than 60°, the sum would be less than 180°, but the angle sum of a triangle is exactly 180°.",
+     "sources": [
+      "exemplar-9-06"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-06-007",
+     "marks": 2,
+     "type": "very-short",
+     "q": "Can a triangle have two obtuse angles? Give reason for your answer.",
+     "answer": "No.\nTwo obtuse angles would add up to more than 180°, but the sum of all three angles of a triangle is 180°.",
+     "sources": [
+      "exemplar-9-06"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-06-008",
+     "marks": 3,
+     "type": "short",
+     "q": "How many triangles can be drawn having its angles as (i) 45°, 64°, 72°?  (ii) 53°, 64°, 63°? Give reasons.",
+     "answer": "(i) None. 45° + 64° + 72° = 181° ≠ 180°, so these cannot be the angles of a triangle.\n(ii) Infinitely many. 53° + 64° + 63° = 180°, so such triangles exist, and any enlargement of one keeps the same angles.",
+     "sources": [
+      "exemplar-9-06"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-06-009",
+     "marks": 2,
+     "type": "very-short",
+     "q": "Two lines l and m are perpendicular to the same line n. Are l and m perpendicular to each other? Give reason.",
+     "answer": "No. Since l ⊥ n and m ⊥ n, the corresponding angles are both 90°, so l ∥ m.\nTwo parallel lines are not perpendicular to each other.",
+     "sources": [
+      "exemplar-9-06"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-06-010",
+     "marks": 3,
+     "type": "short",
+     "q": "If two lines intersect, prove that the vertically opposite angles are equal.",
+     "answer": "Let lines AB and CD intersect at O. We prove ∠AOC = ∠BOD.\nRay OC stands on line AB, so ∠AOC + ∠COB = 180° ...(1) (linear pair)\nRay OB stands on line CD, so ∠COB + ∠BOD = 180° ...(2)\nFrom (1) and (2): ∠AOC + ∠COB = ∠COB + ∠BOD\nHence ∠AOC = ∠BOD. Similarly ∠AOD = ∠COB.",
+     "sources": [
+      "ncert-9-06",
+      "exemplar-9-06"
+     ],
+     "asked": 2
+    },
+    {
+     "id": "9-math-06-011",
+     "marks": 3,
+     "type": "short",
+     "q": "POQ is a line. Ray OR is perpendicular to line PQ. OS is another ray lying between rays OP and OR. Prove that ∠ROS = ½(∠QOS − ∠POS).",
+     "answer": "∠POR = ∠ROQ = 90°.\n∠QOS = ∠ROQ + ∠ROS = 90° + ∠ROS ...(1)\n∠POS = ∠POR − ∠ROS = 90° − ∠ROS ...(2)\nSubtract (2) from (1): ∠QOS − ∠POS = 2∠ROS.\nHence ∠ROS = ½(∠QOS − ∠POS).",
+     "sources": [
+      "ncert-9-06"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-06-012",
+     "marks": 3,
+     "type": "short",
+     "q": "It is given that ∠XYZ = 64° and XY is produced to point P. If ray YQ bisects ∠ZYP, find ∠XYQ and reflex ∠QYP.",
+     "answer": "[Figure: XYP is a straight line, ray YZ above it, ray YQ inside ∠ZYP.]\n∠ZYP = 180° − 64° = 116° (linear pair).\nYQ bisects ∠ZYP, so ∠QYP = ∠ZYQ = 58°.\n∠XYQ = ∠XYZ + ∠ZYQ = 64° + 58° = 122°.\nReflex ∠QYP = 360° − 58° = 302°.",
+     "sources": [
+      "ncert-9-06"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-06-013",
+     "marks": 3,
+     "type": "short",
+     "q": "A triangle ABC is right angled at A. L is a point on BC such that AL ⊥ BC. Prove that ∠BAL = ∠ACB.",
+     "answer": "In right triangle ALB, ∠BAL + ∠ABL = 90° (angle sum), so ∠BAL = 90° − ∠ABL.\nIn right triangle ABC, ∠ACB + ∠ABC = 90°, so ∠ACB = 90° − ∠ABC.\nBut ∠ABL = ∠ABC (same angle, L lies on BC).\nHence ∠BAL = ∠ACB.",
+     "sources": [
+      "exemplar-9-06"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-06-014",
+     "marks": 3,
+     "type": "short",
+     "q": "Two lines are respectively perpendicular to two parallel lines. Show that they are parallel to each other.",
+     "answer": "Let l ∥ m, p ⊥ l and q ⊥ m.\nThe line p cuts l at right angles. Since l ∥ m, p cuts m as well and the corresponding angle is 90° (corresponding angles of parallel lines are equal). So p ⊥ m.\nNow p and q are both perpendicular to m, so the corresponding angles they make with m are each 90°, equal.\nHence p ∥ q.",
+     "sources": [
+      "exemplar-9-06"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-06-015",
+     "marks": 3,
+     "type": "short",
+     "q": "Prove that a triangle must have at least two acute angles.",
+     "answer": "Suppose a triangle had two angles that are not acute, i.e. each ≥ 90°.\nThen their sum would be ≥ 180°, leaving nothing positive for the third angle, which contradicts the angle sum property (180°).\nSo at most one angle can be ≥ 90°, and the other two are acute.",
+     "sources": [
+      "exemplar-9-06"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-06-016",
+     "marks": 5,
+     "type": "long",
+     "q": "Prove that the sum of the three angles of a triangle is 180°.",
+     "answer": "Given: triangle ABC. To prove: ∠A + ∠B + ∠C = 180°.\nConstruction: through A draw line PAQ parallel to BC.\nProof: PQ ∥ BC and AB is a transversal, so ∠PAB = ∠ABC (alternate interior angles).\nPQ ∥ BC and AC is a transversal, so ∠QAC = ∠ACB.\nNow ∠PAB + ∠BAC + ∠QAC = 180° (angles on a straight line PQ).\nSubstituting: ∠ABC + ∠BAC + ∠ACB = 180°. Hence proved.",
+     "sources": [
+      "exemplar-9-06"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-06-017",
+     "marks": 5,
+     "type": "long",
+     "q": "Bisectors of angles B and C of a triangle ABC intersect each other at the point O. Prove that ∠BOC = 90° + ½∠A.",
+     "answer": "In triangle ABC: ∠A + ∠ABC + ∠ACB = 180°.\nHalving: ½∠A + ½∠ABC + ½∠ACB = 90°.\nSince BO and CO are bisectors: ½∠A + ∠OBC + ∠OCB = 90° ...(1)\nIn triangle BOC: ∠BOC + ∠OBC + ∠OCB = 180° ...(2)\nSubtract (1) from (2): ∠BOC − ½∠A = 90°.\nHence ∠BOC = 90° + ½∠A.",
+     "sources": [
+      "exemplar-9-06"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-06-018",
+     "marks": 5,
+     "type": "long",
+     "q": "Bisectors of the interior ∠B and exterior ∠ACD of a triangle ABC intersect at the point T. Prove that ∠BTC = ½∠BAC.",
+     "answer": "Side BC is produced to D, so ∠ACD is the exterior angle at C.\nExterior angle: ∠ACD = ∠BAC + ∠ABC ...(1)\nT lies on the bisector of ∠ABC and of ∠ACD, so ∠TCD = ½∠ACD and ∠TBC = ½∠ABC.\n∠TCD is the exterior angle of triangle BTC: ∠TCD = ∠TBC + ∠BTC.\nSo ½∠ACD = ½∠ABC + ∠BTC.\nUsing (1): ½(∠BAC + ∠ABC) = ½∠ABC + ∠BTC.\nHence ∠BTC = ½∠BAC.",
+     "sources": [
+      "exemplar-9-06"
+     ],
+     "asked": 1
+    }
+   ]
+  },
+  {
+   "no": 7,
+   "title": "Triangles",
+   "questions": [
+    {
+     "id": "9-math-07-001",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Which of the following is not a criterion for congruence of triangles?",
+     "options": [
+      "(A) SAS",
+      "(B) ASA",
+      "(C) SSA",
+      "(D) SSS"
+     ],
+     "answer": "(C) SSA\nTwo sides and a non-included angle do not fix a triangle; SAS, ASA and SSS do.",
+     "sources": [
+      "exemplar-9-07"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-07-002",
+     "marks": 1,
+     "type": "mcq",
+     "q": "In ∆ABC, AB = AC and ∠B = 50°. Then ∠C is equal to",
+     "options": [
+      "(A) 40°",
+      "(B) 50°",
+      "(C) 80°",
+      "(D) 130°"
+     ],
+     "answer": "(B) 50°\nAngles opposite equal sides are equal, so ∠C = ∠B = 50°.",
+     "sources": [
+      "exemplar-9-07"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-07-003",
+     "marks": 1,
+     "type": "mcq",
+     "q": "In ∆ABC, BC = AB and ∠B = 80°. Then ∠A is equal to",
+     "options": [
+      "(A) 80°",
+      "(B) 40°",
+      "(C) 50°",
+      "(D) 100°"
+     ],
+     "answer": "(C) 50°\nBC = AB gives ∠A = ∠C. So 2∠A = 180° − 80° = 100° and ∠A = 50°.",
+     "sources": [
+      "exemplar-9-07"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-07-004",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Two sides of a triangle are of lengths 5 cm and 1.5 cm. The length of the third side of the triangle cannot be",
+     "options": [
+      "(A) 3.6 cm",
+      "(B) 4.1 cm",
+      "(C) 3.8 cm",
+      "(D) 3.4 cm"
+     ],
+     "answer": "(D) 3.4 cm\nThe third side must be more than 5 − 1.5 = 3.5 cm and less than 5 + 1.5 = 6.5 cm. 3.4 cm is less than 3.5 cm.",
+     "sources": [
+      "exemplar-9-07"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-07-005",
+     "marks": 1,
+     "type": "mcq",
+     "q": "In ∆PQR, if ∠R > ∠Q, then",
+     "options": [
+      "(A) QR > PR",
+      "(B) PQ > PR",
+      "(C) PQ < PR",
+      "(D) QR < PR"
+     ],
+     "answer": "(B) PQ > PR\nThe side opposite the greater angle is longer: PQ is opposite ∠R and PR is opposite ∠Q.",
+     "sources": [
+      "exemplar-9-07"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-07-006",
+     "marks": 1,
+     "type": "mcq",
+     "q": "In triangles ABC and DEF, AB = FD and ∠A = ∠D. The two triangles will be congruent by SAS axiom if",
+     "options": [
+      "(A) BC = EF",
+      "(B) AC = DE",
+      "(C) AC = EF",
+      "(D) BC = DE"
+     ],
+     "answer": "(B) AC = DE\nThe equal angle ∠A = ∠D must be included between the equal sides: AB = FD and AC = DE.",
+     "sources": [
+      "exemplar-9-07"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-07-007",
+     "marks": 2,
+     "type": "very-short",
+     "q": "\"If two sides and an angle of one triangle are equal to two sides and an angle of another triangle, then the two triangles must be congruent.\" Is the statement true? Why?",
+     "answer": "No, it is not always true.\nThe equal angle must be the angle included between the two equal sides (SAS). If the angle is not included, the triangles need not be congruent (SSA is not a congruence rule).",
+     "sources": [
+      "exemplar-9-07"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-07-008",
+     "marks": 2,
+     "type": "very-short",
+     "q": "In ∆PQR, ∠P = 70° and ∠R = 30°. Which side of this triangle is the longest? Give reason.",
+     "answer": "∠Q = 180° − 70° − 30° = 80°, the greatest angle.\nThe side opposite the greatest angle is the longest, so PR (opposite ∠Q) is the longest side.",
+     "sources": [
+      "exemplar-9-07"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-07-009",
+     "marks": 3,
+     "type": "short",
+     "q": "Is it possible to construct a triangle with the given side lengths? Give reasons.\n(i) 4 cm, 3 cm, 7 cm\n(ii) 9 cm, 7 cm, 17 cm\n(iii) 8 cm, 7 cm, 4 cm",
+     "answer": "In a triangle the sum of any two sides is greater than the third.\n(i) 4 + 3 = 7, not greater than 7. Not possible.\n(ii) 9 + 7 = 16 < 17. Not possible.\n(iii) 8 + 7 > 4, 8 + 4 > 7, 7 + 4 > 8. Possible.",
+     "sources": [
+      "exemplar-9-07"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-07-010",
+     "marks": 3,
+     "type": "short",
+     "q": "In quadrilateral ACBD, AC = AD and AB bisects ∠A. Show that ∆ABC ≅ ∆ABD. What can you say about BC and BD?",
+     "answer": "In ∆ABC and ∆ABD:\nAC = AD (given)\n∠CAB = ∠DAB (AB bisects ∠A)\nAB = AB (common)\nSo ∆ABC ≅ ∆ABD (SAS).\nBy CPCT, BC = BD.",
+     "sources": [
+      "ncert-9-07"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-07-011",
+     "marks": 3,
+     "type": "short",
+     "q": "Line l is the bisector of ∠A and B is any point on l. BP and BQ are perpendiculars from B to the arms of ∠A. Show that (i) ∆APB ≅ ∆AQB (ii) BP = BQ, i.e. B is equidistant from the arms of ∠A.",
+     "answer": "(i) In ∆APB and ∆AQB:\n∠APB = ∠AQB = 90° (given)\n∠PAB = ∠QAB (l bisects ∠A)\nAB = AB (common)\nSo ∆APB ≅ ∆AQB (AAS).\n(ii) By CPCT, BP = BQ. So B is equidistant from the arms of ∠A.",
+     "sources": [
+      "ncert-9-07"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-07-012",
+     "marks": 5,
+     "type": "long",
+     "q": "In an isosceles triangle ABC with AB = AC, the bisectors of ∠B and ∠C intersect each other at O. Join A to O. Show that (i) OB = OC (ii) AO bisects ∠A.",
+     "answer": "(i) AB = AC, so ∠B = ∠C (angles opposite equal sides).\n½∠B = ½∠C, i.e. ∠OBC = ∠OCB.\nSides opposite equal angles are equal, so OB = OC.\n(ii) In ∆AOB and ∆AOC:\nAB = AC (given)\n∠ABO = ½∠B = ½∠C = ∠ACO\nOB = OC (proved)\nSo ∆AOB ≅ ∆AOC (SAS).\nBy CPCT, ∠BAO = ∠CAO. Hence AO bisects ∠A.",
+     "sources": [
+      "ncert-9-07"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-07-013",
+     "marks": 3,
+     "type": "short",
+     "q": "In ∆ABC, AD is the perpendicular bisector of BC. Show that ∆ABC is an isosceles triangle in which AB = AC.",
+     "answer": "In ∆ADB and ∆ADC:\nBD = CD (D is the mid-point of BC)\n∠ADB = ∠ADC = 90° (AD ⊥ BC)\nAD = AD (common)\nSo ∆ADB ≅ ∆ADC (SAS).\nBy CPCT, AB = AC. Hence ∆ABC is isosceles.",
+     "sources": [
+      "ncert-9-07"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-07-014",
+     "marks": 3,
+     "type": "short",
+     "q": "BE and CF are two equal altitudes of a triangle ABC. Using the RHS congruence rule, prove that the triangle ABC is isosceles.",
+     "answer": "In right triangles BEC and CFB:\n∠BEC = ∠CFB = 90°\nHypotenuse BC = BC (common)\nBE = CF (given)\nSo ∆BEC ≅ ∆CFB (RHS).\nBy CPCT, ∠C = ∠B (that is, ∠ECB = ∠FBC).\nSides opposite equal angles are equal, so AB = AC. Hence ∆ABC is isosceles.",
+     "sources": [
+      "ncert-9-07"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-07-015",
+     "marks": 5,
+     "type": "long",
+     "q": "Two sides AB and BC and median AM of ∆ABC are respectively equal to sides PQ and QR and median PN of ∆PQR. Show that (i) ∆ABM ≅ ∆PQN (ii) ∆ABC ≅ ∆PQR.",
+     "answer": "(i) M is the mid-point of BC and N is the mid-point of QR.\nBC = QR, so ½BC = ½QR, that is, BM = QN.\nIn ∆ABM and ∆PQN: AB = PQ (given), BM = QN (shown), AM = PN (given).\nSo ∆ABM ≅ ∆PQN (SSS).\n(ii) By CPCT, ∠B = ∠Q.\nIn ∆ABC and ∆PQR: AB = PQ (given), ∠B = ∠Q (shown), BC = QR (given).\nSo ∆ABC ≅ ∆PQR (SAS).",
+     "sources": [
+      "ncert-9-07"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-07-016",
+     "marks": 5,
+     "type": "long",
+     "q": "If the bisector of an angle of a triangle also bisects the opposite side, prove that the triangle is isosceles.",
+     "answer": "Given: in ∆ABC, D is a point on BC with ∠BAD = ∠CAD and BD = CD. To prove: AB = AC.\nProduce AD to E so that AD = DE, and join CE.\nIn ∆ABD and ∆ECD: BD = CD (given), AD = ED (construction), ∠ADB = ∠EDC (vertically opposite).\nSo ∆ABD ≅ ∆ECD (SAS). By CPCT, AB = EC ...(1) and ∠BAD = ∠CED ...(2).\nBut ∠BAD = ∠CAD (given), so ∠CAD = ∠CED by (2).\nIn ∆ACE, equal angles ∠CAE = ∠CEA give AC = EC (sides opposite equal angles) ...(3).\nFrom (1) and (3), AB = AC. Hence ∆ABC is isosceles.",
+     "sources": [
+      "exemplar-9-07"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-07-017",
+     "marks": 5,
+     "type": "long",
+     "q": "S is any point in the interior of ∆PQR. Show that SQ + SR < PQ + PR.",
+     "answer": "Produce QS to meet PR at T.\nIn ∆PQT: PQ + PT > QT = QS + ST ...(1) (sum of two sides is greater than the third)\nIn ∆TSR: ST + TR > SR ...(2)\nAdd (1) and (2): PQ + PT + ST + TR > SQ + ST + SR\nPQ + (PT + TR) > SQ + SR\nSince PT + TR = PR: SQ + SR < PQ + PR.",
+     "sources": [
+      "exemplar-9-07"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-07-018",
+     "marks": 5,
+     "type": "long",
+     "q": "ABC is a right triangle with AB = AC. The bisector of ∠A meets BC at D. Prove that BC = 2AD.",
+     "answer": "AB = AC, so ∠B = ∠C. ∠A = 90°, so ∠B = ∠C = 45°.\nIn ∆ABD and ∆ACD: AB = AC, ∠BAD = ∠CAD (bisector), AD = AD. So ∆ABD ≅ ∆ACD (SAS).\nBy CPCT, BD = DC, so D is the mid-point of BC, and ∠ADB = ∠ADC = 90°.\nIn ∆ABD: ∠BAD = 45° = ∠B, so AD = BD (sides opposite equal angles).\nBC = BD + DC = AD + AD = 2AD.",
+     "sources": [
+      "exemplar-9-07"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-07-019",
+     "marks": 2,
+     "type": "very-short",
+     "q": "Find all the angles of an equilateral triangle.",
+     "answer": "All sides are equal, so all angles are equal (angles opposite equal sides).\nLet each angle be x: 3x = 180°, so x = 60°.\nEach angle is 60°.",
+     "sources": [
+      "exemplar-9-07"
+     ],
+     "asked": 1
+    }
+   ]
+  },
+  {
+   "no": 8,
+   "title": "Quadrilaterals",
+   "questions": [
+    {
+     "id": "9-math-08-001",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Three angles of a quadrilateral are 75°, 90° and 75°. The fourth angle is",
+     "options": [
+      "(A) 90°",
+      "(B) 95°",
+      "(C) 105°",
+      "(D) 120°"
+     ],
+     "answer": "(D) 120°\nThe angle sum of a quadrilateral is 360°: 360° − (75° + 90° + 75°) = 120°.",
+     "sources": [
+      "exemplar-9-08"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-08-002",
+     "marks": 1,
+     "type": "mcq",
+     "q": "A diagonal of a rectangle is inclined to one side of the rectangle at 25°. The acute angle between the diagonals is",
+     "options": [
+      "(A) 55°",
+      "(B) 50°",
+      "(C) 40°",
+      "(D) 25°"
+     ],
+     "answer": "(B) 50°\nIn the isosceles triangle formed by half-diagonals, the base angles are 25° each, so the angle at the centre is 180° − 50° = 130°; its supplement, the acute angle between the diagonals, is 50°.",
+     "sources": [
+      "exemplar-9-08"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-08-003",
+     "marks": 1,
+     "type": "mcq",
+     "q": "ABCD is a rhombus such that ∠ACB = 40°. Then ∠ADB is",
+     "options": [
+      "(A) 40°",
+      "(B) 45°",
+      "(C) 50°",
+      "(D) 60°"
+     ],
+     "answer": "(C) 50°\nAC bisects ∠C, so ∠BCD = 80° = ∠A. ∠ADC = 100°, and BD bisects it, so ∠ADB = 50°.",
+     "sources": [
+      "exemplar-9-08"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-08-004",
+     "marks": 1,
+     "type": "mcq",
+     "q": "The figure obtained by joining the mid-points of the sides of a rhombus, taken in order, is",
+     "options": [
+      "(A) a rhombus",
+      "(B) a rectangle",
+      "(C) a square",
+      "(D) any parallelogram"
+     ],
+     "answer": "(B) a rectangle\nThe mid-point figure is a parallelogram with sides parallel to the diagonals; the diagonals of a rhombus are perpendicular, so it has a right angle.",
+     "sources": [
+      "exemplar-9-08"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-08-005",
+     "marks": 1,
+     "type": "mcq",
+     "q": "The diagonals AC and BD of a parallelogram ABCD intersect each other at the point O. If ∠DAC = 32° and ∠AOB = 70°, then ∠DBC is equal to",
+     "options": [
+      "(A) 24°",
+      "(B) 86°",
+      "(C) 38°",
+      "(D) 32°"
+     ],
+     "answer": "(C) 38°\nAD ∥ BC gives ∠ACB = ∠DAC = 32°. ∠AOB is the exterior angle of ∆OBC: 70° = ∠OBC + 32°, so ∠DBC = 38°.",
+     "sources": [
+      "exemplar-9-08"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-08-006",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Which of the following is not true for a parallelogram?",
+     "options": [
+      "(A) opposite sides are equal",
+      "(B) opposite angles are equal",
+      "(C) opposite angles are bisected by the diagonals",
+      "(D) diagonals bisect each other"
+     ],
+     "answer": "(C) opposite angles are bisected by the diagonals\nThis is true only for a rhombus, not for every parallelogram.",
+     "sources": [
+      "exemplar-9-08"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-08-007",
+     "marks": 2,
+     "type": "very-short",
+     "q": "ABCD is a parallelogram. If its diagonals are equal, find the value of ∠ABC.",
+     "answer": "A parallelogram with equal diagonals is a rectangle.\nTherefore ∠ABC = 90°.",
+     "sources": [
+      "exemplar-9-08"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-08-008",
+     "marks": 2,
+     "type": "very-short",
+     "q": "Diagonals of a rhombus are equal and perpendicular to each other. Is this statement true? Give reason.",
+     "answer": "False.\nThe diagonals of a rhombus are perpendicular to each other (and bisect each other), but they are not equal in general. Equal diagonals occur only in a rectangle or a square.",
+     "sources": [
+      "exemplar-9-08"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-08-009",
+     "marks": 2,
+     "type": "very-short",
+     "q": "In ∆ABC, AB = 5 cm, BC = 8 cm and CA = 7 cm. If D and E are respectively the mid-points of AB and BC, determine the length of DE.",
+     "answer": "D and E are mid-points of AB and BC, so by the mid-point theorem DE ∥ AC and DE = ½AC.\nDE = ½ × 7 = 3.5 cm.",
+     "sources": [
+      "exemplar-9-08"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-08-010",
+     "marks": 3,
+     "type": "short",
+     "q": "The angles of a quadrilateral are in the ratio 3 : 5 : 9 : 13. Find all the angles of the quadrilateral.",
+     "answer": "Let the angles be 3x, 5x, 9x and 13x.\n3x + 5x + 9x + 13x = 360°\n30x = 360°, so x = 12°.\nAngles: 36°, 60°, 108° and 156°.",
+     "sources": [
+      "ncert-9-08"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-08-011",
+     "marks": 5,
+     "type": "long",
+     "q": "If the diagonals of a parallelogram are equal, then show that it is a rectangle.",
+     "answer": "Let ABCD be a parallelogram with AC = BD.\nIn ∆ABC and ∆DCB: AB = DC (opposite sides of a parallelogram), BC = CB (common), AC = DB (given).\nSo ∆ABC ≅ ∆DCB (SSS), and ∠ABC = ∠DCB ...(1)\nAB ∥ DC and BC is a transversal, so ∠ABC + ∠DCB = 180° ...(2)\nFrom (1) and (2): 2∠ABC = 180°, so ∠ABC = 90°.\nA parallelogram with one right angle is a rectangle. Hence ABCD is a rectangle.",
+     "sources": [
+      "ncert-9-08"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-08-012",
+     "marks": 5,
+     "type": "long",
+     "q": "Show that the diagonals of a square are equal and bisect each other at right angles.",
+     "answer": "Let ABCD be a square with diagonals AC and BD meeting at O.\nEqual: in ∆ABC and ∆BAD: AB = BA (common), BC = AD (sides of a square), ∠ABC = ∠BAD = 90°. So ∆ABC ≅ ∆BAD (SAS) and AC = BD.\nBisect: a square is a parallelogram, so its diagonals bisect each other: OA = OC and OB = OD.\nRight angles: in ∆AOB and ∆AOD: OB = OD (shown), AB = AD (sides of a square), AO = AO (common). So ∆AOB ≅ ∆AOD (SSS) and ∠AOB = ∠AOD.\nBut ∠AOB + ∠AOD = 180° (linear pair), so each is 90°. Hence the diagonals are perpendicular.",
+     "sources": [
+      "ncert-9-08"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-08-013",
+     "marks": 5,
+     "type": "long",
+     "q": "Diagonal AC of a parallelogram ABCD bisects ∠A. Show that (i) it bisects ∠C also, (ii) ABCD is a rhombus.",
+     "answer": "(i) ∠DAC = ∠BAC (given).\nAB ∥ DC with transversal AC: ∠BAC = ∠DCA (alternate angles).\nAD ∥ BC with transversal AC: ∠DAC = ∠BCA.\nSo ∠DCA = ∠BCA, i.e. AC bisects ∠C.\n(ii) In ∆ADC: ∠DAC = ∠DCA, so DC = AD (sides opposite equal angles).\nOpposite sides of a parallelogram are equal, so AB = DC and BC = AD.\nHence AB = BC = CD = DA, and ABCD is a rhombus.",
+     "sources": [
+      "ncert-9-08",
+      "exemplar-9-08"
+     ],
+     "asked": 2
+    },
+    {
+     "id": "9-math-08-014",
+     "marks": 5,
+     "type": "long",
+     "q": "ABCD is a quadrilateral in which P, Q, R and S are the mid-points of the sides AB, BC, CD and DA. AC is a diagonal. Show that (i) SR ∥ AC and SR = ½AC (ii) PQ = SR (iii) PQRS is a parallelogram.",
+     "answer": "(i) In ∆DAC, S is the mid-point of DA and R is the mid-point of DC. By the mid-point theorem, SR ∥ AC and SR = ½AC.\n(ii) In ∆BAC, P and Q are the mid-points of AB and BC, so PQ ∥ AC and PQ = ½AC.\nHence PQ = SR (both equal ½AC).\n(iii) PQ ∥ AC and SR ∥ AC give PQ ∥ SR. With PQ = SR, one pair of opposite sides is equal and parallel, so PQRS is a parallelogram.",
+     "sources": [
+      "ncert-9-08"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-08-015",
+     "marks": 5,
+     "type": "long",
+     "q": "ABCD is a trapezium in which AB ∥ DC, BD is a diagonal and E is the mid-point of AD. A line is drawn through E parallel to AB, intersecting BC at F. Show that F is the mid-point of BC.",
+     "answer": "Let EF meet BD at G.\nEF ∥ AB and AB ∥ DC, so EG ∥ AB and GF ∥ DC.\nIn ∆ABD, E is the mid-point of AD and EG ∥ AB, so G is the mid-point of BD (converse of the mid-point theorem).\nIn ∆BDC, G is the mid-point of BD and GF ∥ DC, so F is the mid-point of BC.",
+     "sources": [
+      "ncert-9-08"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-08-016",
+     "marks": 3,
+     "type": "short",
+     "q": "One angle of a quadrilateral is 108° and the remaining three angles are equal. Find each of the three equal angles.",
+     "answer": "Let each equal angle be x.\n108° + 3x = 360°\n3x = 252°, so x = 84°.\nEach of the three equal angles is 84°.",
+     "sources": [
+      "exemplar-9-08"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-08-017",
+     "marks": 3,
+     "type": "short",
+     "q": "ABCD is a trapezium in which AB ∥ DC and ∠A = ∠B = 45°. Find angles C and D of the trapezium.",
+     "answer": "AB ∥ DC, so ∠A + ∠D = 180° (co-interior angles): ∠D = 180° − 45° = 135°.\nSimilarly ∠B + ∠C = 180°: ∠C = 180° − 45° = 135°.\n∠C = ∠D = 135°.",
+     "sources": [
+      "exemplar-9-08"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-08-018",
+     "marks": 3,
+     "type": "short",
+     "q": "The angle between two altitudes of a parallelogram through the vertex of an obtuse angle of the parallelogram is 60°. Find the angles of the parallelogram.",
+     "answer": "Let ∠B be obtuse; the altitudes from B meet AD at E and DC at F, with ∠EBF = 60°.\nIn quadrilateral BEDF: ∠E = ∠F = 90°, so ∠D = 360° − 90° − 90° − 60° = 120°.\nOpposite angles are equal: ∠B = ∠D = 120°.\nAdjacent angles are supplementary: ∠A = ∠C = 180° − 120° = 60°.\nAngles: 60°, 120°, 60°, 120°.",
+     "sources": [
+      "exemplar-9-08"
+     ],
+     "asked": 1
+    }
+   ]
+  },
+  {
+   "no": 9,
+   "title": "Circles",
+   "questions": [
+    {
+     "id": "9-math-09-001",
+     "marks": 1,
+     "type": "mcq",
+     "q": "AD is a diameter of a circle and AB is a chord. If AD = 34 cm and AB = 30 cm, the distance of AB from the centre of the circle is",
+     "options": [
+      "(A) 17 cm",
+      "(B) 15 cm",
+      "(C) 4 cm",
+      "(D) 8 cm"
+     ],
+     "answer": "(D) 8 cm\nRadius = 17 cm; the perpendicular from the centre bisects the chord, so half-chord = 15 cm.\nDistance = √(17² − 15²) = √(289 − 225) = √64 = 8 cm.",
+     "sources": [
+      "exemplar-9-09"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-09-002",
+     "marks": 1,
+     "type": "mcq",
+     "q": "If AB = 12 cm, BC = 16 cm and AB is perpendicular to BC, then the radius of the circle passing through the points A, B and C is",
+     "options": [
+      "(A) 6 cm",
+      "(B) 8 cm",
+      "(C) 10 cm",
+      "(D) 12 cm"
+     ],
+     "answer": "(C) 10 cm\nAngle B = 90°, so AC is a diameter. AC = √(12² + 16²) = 20 cm, so the radius is 10 cm.",
+     "sources": [
+      "exemplar-9-09"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-09-003",
+     "marks": 1,
+     "type": "mcq",
+     "q": "ABCD is a cyclic quadrilateral such that AB is a diameter of the circle circumscribing it and ∠ADC = 140°. Then ∠BAC is equal to",
+     "options": [
+      "(A) 80°",
+      "(B) 50°",
+      "(C) 40°",
+      "(D) 30°"
+     ],
+     "answer": "(B) 50°\nOpposite angles of a cyclic quadrilateral are supplementary: ∠ABC = 180° − 140° = 40°.\n∠ACB = 90° (angle in a semicircle), so ∠BAC = 180° − 90° − 40° = 50°.",
+     "sources": [
+      "exemplar-9-09"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-09-004",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Two congruent circles have centres O and O′. Arc AXB subtends an angle of 75° at the centre O and arc A′YB′ subtends an angle of 25° at the centre O′. Then the ratio of arcs AXB and A′YB′ is",
+     "options": [
+      "(A) 2 : 1",
+      "(B) 1 : 2",
+      "(C) 3 : 1",
+      "(D) 1 : 3"
+     ],
+     "answer": "(C) 3 : 1\nIn congruent circles, arcs are proportional to the angles they subtend at the centre: 75° : 25° = 3 : 1.",
+     "sources": [
+      "exemplar-9-09"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-09-005",
+     "marks": 2,
+     "type": "very-short",
+     "q": "Write True or False and justify: The angles subtended by a chord at any two points of a circle are equal.",
+     "answer": "False.\nThe angles are equal only if the two points lie in the same segment (both on the major arc or both on the minor arc). A point on the minor arc and a point on the major arc give different angles (they add up to 180°).",
+     "sources": [
+      "exemplar-9-09"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-09-006",
+     "marks": 2,
+     "type": "very-short",
+     "q": "Write True or False and justify: Two chords of a circle of lengths 10 cm and 8 cm are at distances 8.0 cm and 3.5 cm respectively from the centre.",
+     "answer": "False.\nA longer chord is nearer to the centre. The 10 cm chord should be closer to the centre than the 8 cm chord, but here it is farther (8.0 cm against 3.5 cm).",
+     "sources": [
+      "exemplar-9-09"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-09-007",
+     "marks": 3,
+     "type": "short",
+     "q": "Write True or False and justify:\n(i) Through three collinear points a circle can be drawn.\n(ii) A circle of radius 3 cm can be drawn through two points A, B such that AB = 6 cm.\n(iii) ABCD is a cyclic quadrilateral with ∠A = 90°, ∠B = 70°, ∠C = 95°, ∠D = 105°.",
+     "answer": "(i) False. Exactly one circle passes through three non-collinear points; for collinear points there is none.\n(ii) True. AB = 6 cm = 2 × 3 cm can be a diameter of a circle of radius 3 cm.\n(iii) False. For a cyclic quadrilateral ∠A + ∠C = 180°, but here 90° + 95° = 185°.",
+     "sources": [
+      "exemplar-9-09"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-09-008",
+     "marks": 3,
+     "type": "short",
+     "q": "Recall that two circles are congruent if they have the same radii. Prove that equal chords of congruent circles subtend equal angles at their centres.",
+     "answer": "Let the congruent circles have centres O and O′ and equal radii, and let chords AB = CD in them.\nIn ∆AOB and ∆CO′D: OA = O′C (equal radii), OB = O′D (equal radii), AB = CD (given).\nSo ∆AOB ≅ ∆CO′D (SSS).\nBy CPCT, ∠AOB = ∠CO′D. Hence equal chords subtend equal angles at the centres.",
+     "sources": [
+      "ncert-9-09"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-09-009",
+     "marks": 5,
+     "type": "long",
+     "q": "Two circles of radii 5 cm and 3 cm intersect at two points and the distance between their centres is 4 cm. Find the length of the common chord.",
+     "answer": "Let the centres be O (radius 5 cm) and O′ (radius 3 cm), OO′ = 4 cm, and let A be a common point.\nIn ∆OAO′: OA² = 25 and O′A² + OO′² = 9 + 16 = 25, so ∠AO′O = 90° (converse of Pythagoras).\nThe common chord is perpendicular to the line of centres OO′. Since AO′ ⟂ OO′, the foot of the perpendicular from A on OO′ is O′ itself, so the common chord passes through O′ and O′ is its mid-point.\nHalf the chord = O′A = 3 cm.\nCommon chord = 2 × 3 = 6 cm.",
+     "sources": [
+      "ncert-9-09"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-09-010",
+     "marks": 3,
+     "type": "short",
+     "q": "If a line intersects two concentric circles (circles with the same centre) with centre O at A, B, C and D (in this order), prove that AB = CD.",
+     "answer": "Draw OM ⊥ the line, with M on the line.\nFor the larger circle, chord AD: OM ⊥ AD, so AM = MD ...(1) (perpendicular from the centre bisects a chord).\nFor the smaller circle, chord BC: OM ⊥ BC, so BM = MC ...(2)\nSubtract (2) from (1): AM − BM = MD − MC, that is, AB = CD.",
+     "sources": [
+      "ncert-9-09"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-09-011",
+     "marks": 5,
+     "type": "long",
+     "q": "Three girls Reshma, Salma and Mandip are playing a game by standing on a circle of radius 5 m drawn in a park. Reshma throws a ball to Salma, Salma to Mandip, Mandip to Reshma. If the distance between Reshma and Salma and between Salma and Mandip is 6 m each, what is the distance between Reshma and Mandip?",
+     "answer": "Let R, S, M be the girls on the circle with centre O, SR = SM = 6 m.\nS is equidistant from R and M, so S and O both lie on the perpendicular bisector of RM; let it meet RM at N, with ON = d and RN = x.\nIn right ∆ORN: x² = 25 − d².\nIn right ∆SRN: SN² + x² = 36, with SN = 5 − d (S and N on the same side of O).\n(5 − d)² + 25 − d² = 36, so 50 − 10d = 36 and d = 1.4 m.\nx² = 25 − 1.96 = 23.04, so x = 4.8 m.\nRM = 2x = 9.6 m.",
+     "sources": [
+      "ncert-9-09"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-09-012",
+     "marks": 3,
+     "type": "short",
+     "q": "A, B and C are three points on a circle with centre O such that ∠BOC = 30° and ∠AOB = 60°. If D is a point on the circle other than the arc ABC, find ∠ADC.",
+     "answer": "∠AOC = ∠AOB + ∠BOC = 60° + 30° = 90°.\nThe angle subtended by an arc at the centre is double the angle at any point on the remaining part of the circle.\n∠ADC = ½ ∠AOC = ½ × 90° = 45°.",
+     "sources": [
+      "ncert-9-09"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-09-013",
+     "marks": 3,
+     "type": "short",
+     "q": "A chord of a circle is equal to the radius of the circle. Find the angle subtended by the chord at a point on the minor arc and also at a point on the major arc.",
+     "answer": "Let chord AB = radius, so OA = OB = AB and ∆OAB is equilateral: ∠AOB = 60°.\nAt a point C on the major arc: ∠ACB = ½ × 60° = 30°.\nAt a point D on the minor arc: ∠ADB = 180° − 30° = 150° (opposite angles of the cyclic quadrilateral ADBC).",
+     "sources": [
+      "ncert-9-09"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-09-014",
+     "marks": 3,
+     "type": "short",
+     "q": "Two chords AB and AC of a circle subtend angles equal to 90° and 150° at the centre. Find ∠BAC, if AB and AC lie on the opposite sides of the centre.",
+     "answer": "∠AOB = 90° and ∠AOC = 150°, so the arc BC not containing A subtends 360° − 90° − 150° = 120° at the centre.\nThe angle at the circumference is half the central angle: ∠BAC = ½ × 120° = 60°.",
+     "sources": [
+      "exemplar-9-09"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-09-015",
+     "marks": 3,
+     "type": "short",
+     "q": "O is the circumcentre of ∆ABC and D is the mid-point of the base BC. Prove that ∠BOD = ∠A.",
+     "answer": "∠BOC = 2∠A (angle at the centre is twice the angle at the circumference).\nOB = OC (radii) and D is the mid-point of BC, so OD bisects ∠BOC (∆OBD ≅ ∆OCD by SSS).\n∠BOD = ½∠BOC = ½ × 2∠A = ∠A.",
+     "sources": [
+      "exemplar-9-09"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-09-016",
+     "marks": 5,
+     "type": "long",
+     "q": "AB and AC are two equal chords of a circle. Prove that the bisector of the angle BAC passes through the centre of the circle.",
+     "answer": "Let the bisector of ∠BAC meet BC at P.\nIn ∆ABP and ∆ACP: AB = AC (given), ∠BAP = ∠CAP (bisector), AP = AP (common). So ∆ABP ≅ ∆ACP (SAS).\nBy CPCT: BP = PC and ∠APB = ∠APC = 90° (linear pair of equal angles).\nSo AP is the perpendicular bisector of the chord BC.\nThe perpendicular bisector of a chord passes through the centre, so the bisector of ∠BAC passes through the centre.",
+     "sources": [
+      "exemplar-9-09"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-09-017",
+     "marks": 5,
+     "type": "long",
+     "q": "Prove that two circles cannot intersect at more than two points.",
+     "answer": "Suppose two different circles intersect at three points A, B and C.\nThree distinct points of two circles that are common cannot be collinear (a line cuts a circle in at most two points), so A, B, C are non-collinear.\nThrough three non-collinear points one and only one circle can pass.\nBut here two different circles pass through A, B and C, a contradiction.\nHence two circles cannot intersect at more than two points.",
+     "sources": [
+      "exemplar-9-09"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-09-018",
+     "marks": 5,
+     "type": "long",
+     "q": "If two equal chords of a circle intersect, prove that the parts of one chord are separately equal to the parts of the other chord.",
+     "answer": "Let equal chords AB and CD of a circle with centre O intersect at P; A and C are the ends of the longer parts. Draw OM ⊥ AB and ON ⊥ CD.\nEqual chords are equidistant from the centre: OM = ON.\nIn right triangles OMP and ONP: OM = ON, OP = OP, so ∆OMP ≅ ∆ONP (RHS) and MP = NP.\nThe perpendicular from the centre bisects a chord: AM = ½AB = ½CD = CN.\nPA = AM + MP = CN + NP = PC.\nThen PB = AB − PA = CD − PC = PD.\nSo PA = PC and PB = PD.",
+     "sources": [
+      "exemplar-9-09"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-09-019",
+     "marks": 2,
+     "type": "very-short",
+     "q": "If arcs AXB and CYD of a circle are congruent, find the ratio of the chords AB and CD.",
+     "answer": "Congruent arcs of a circle have equal chords (they subtend equal angles at the centre).\nSo AB = CD, and AB : CD = 1 : 1.",
+     "sources": [
+      "exemplar-9-09"
+     ],
+     "asked": 1
+    }
+   ]
+  },
+  {
+   "no": 10,
+   "title": "Heron's Formula",
+   "questions": [
+    {
+     "id": "9-math-10-001",
+     "marks": 1,
+     "type": "mcq",
+     "q": "An isosceles right triangle has area 8 cm². The length of its hypotenuse is",
+     "options": [
+      "(A) √32 cm",
+      "(B) √16 cm",
+      "(C) √48 cm",
+      "(D) √24 cm"
+     ],
+     "answer": "(A) √32 cm\nArea = ½ a² = 8, so a² = 16 and a = 4 cm. Hypotenuse = √(4² + 4²) = √32 cm.",
+     "sources": [
+      "exemplar-9-10"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-10-002",
+     "marks": 1,
+     "type": "mcq",
+     "q": "The perimeter of an equilateral triangle is 60 m. The area is",
+     "options": [
+      "(A) 10√3 m²",
+      "(B) 15√3 m²",
+      "(C) 20√3 m²",
+      "(D) 100√3 m²"
+     ],
+     "answer": "(D) 100√3 m²\nSide = 60/3 = 20 m. Area = (√3/4) × 20² = (√3/4) × 400 = 100√3 m².",
+     "sources": [
+      "exemplar-9-10"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-10-003",
+     "marks": 1,
+     "type": "mcq",
+     "q": "The sides of a triangle are 56 cm, 60 cm and 52 cm long. Then the area of the triangle is",
+     "options": [
+      "(A) 1322 cm²",
+      "(B) 1311 cm²",
+      "(C) 1344 cm²",
+      "(D) 1392 cm²"
+     ],
+     "answer": "(C) 1344 cm²\ns = (56 + 60 + 52)/2 = 84.\nArea = √(84 × 28 × 24 × 32) = √(1806336) = 1344 cm².",
+     "sources": [
+      "exemplar-9-10"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-10-004",
+     "marks": 1,
+     "type": "mcq",
+     "q": "The length of each side of an equilateral triangle having an area of 9√3 cm² is",
+     "options": [
+      "(A) 8 cm",
+      "(B) 36 cm",
+      "(C) 4 cm",
+      "(D) 6 cm"
+     ],
+     "answer": "(D) 6 cm\n(√3/4)a² = 9√3, so a² = 36 and a = 6 cm.",
+     "sources": [
+      "exemplar-9-10"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-10-005",
+     "marks": 1,
+     "type": "mcq",
+     "q": "The edges of a triangular board are 6 cm, 8 cm and 10 cm. The cost of painting it at the rate of 9 paise per cm² is",
+     "options": [
+      "(A) ₹2.00",
+      "(B) ₹2.16",
+      "(C) ₹2.48",
+      "(D) ₹3.00"
+     ],
+     "answer": "(B) ₹2.16\n6, 8, 10 form a right triangle, so area = ½ × 6 × 8 = 24 cm².\nCost = 24 × 9 paise = 216 paise = ₹2.16.",
+     "sources": [
+      "exemplar-9-10"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-10-006",
+     "marks": 3,
+     "type": "short",
+     "q": "Write True or False and justify:\n(i) The area of ∆ABC is 8 cm² in which AB = AC = 4 cm and ∠A = 90°.\n(ii) The area of an equilateral triangle of side 8 cm is 20√3 cm².\n(iii) The base and the corresponding altitude of a parallelogram are 10 cm and 3.5 cm; its area is 30 cm².\n(iv) The cost of levelling a triangular ground with sides 51 m, 37 m and 20 m at ₹3 per m² is ₹918.",
+     "answer": "(i) True. Area = ½ × 4 × 4 = 8 cm².\n(ii) False. Area = (√3/4) × 8² = 16√3 cm², not 20√3.\n(iii) False. Area = 10 × 3.5 = 35 cm², not 30.\n(iv) True. s = 54; area = √(54 × 3 × 17 × 34) = √93636 = 306 m². Cost = 306 × 3 = ₹918.",
+     "sources": [
+      "exemplar-9-10"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-10-007",
+     "marks": 3,
+     "type": "short",
+     "q": "The sides of a triangular field are 41 m, 40 m and 9 m. Find the number of rose beds that can be prepared in the field, if each rose bed, on an average, needs 900 cm² space.",
+     "answer": "s = (41 + 40 + 9)/2 = 45 m.\nArea = √(45 × 4 × 5 × 36) = √32400 = 180 m².\n900 cm² = 0.09 m².\nNumber of beds = 180/0.09 = 2000.",
+     "sources": [
+      "exemplar-9-10"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-10-008",
+     "marks": 3,
+     "type": "short",
+     "q": "Find the cost of laying grass in a triangular field of sides 50 m, 65 m and 65 m at the rate of ₹7 per m².",
+     "answer": "s = (50 + 65 + 65)/2 = 90 m.\nArea = √(90 × 40 × 25 × 25) = 25 × √3600 = 25 × 60 = 1500 m².\nCost = 1500 × 7 = ₹10,500.",
+     "sources": [
+      "exemplar-9-10"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-10-009",
+     "marks": 5,
+     "type": "long",
+     "q": "From a point in the interior of an equilateral triangle, perpendiculars are drawn on the three sides. The lengths of the perpendiculars are 14 cm, 10 cm and 6 cm. Find the area of the triangle.",
+     "answer": "Let the side be a and the altitude h.\nJoin the point to the three vertices. Area of triangle = ½a(14) + ½a(10) + ½a(6) = ½a × 30 = 15a.\nAlso, area = ½ × a × h, so h = 30 cm.\nFor an equilateral triangle h = (√3/2)a, so a = 60/√3 = 20√3 cm.\nArea = 15a = 15 × 20√3 = 300√3 cm² (≈ 519.6 cm²).",
+     "sources": [
+      "exemplar-9-10"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-10-010",
+     "marks": 5,
+     "type": "long",
+     "q": "The sides of a quadrilateral ABCD are 6 cm, 8 cm, 12 cm and 14 cm (taken in order) and the angle between the first two sides is a right angle. Find its area.",
+     "answer": "AB = 6, BC = 8, CD = 12, DA = 14, ∠B = 90°.\nDiagonal AC = √(6² + 8²) = 10 cm. Area of ∆ABC = ½ × 6 × 8 = 24 cm².\n∆ACD has sides 10, 12, 14: s = 18.\nArea = √(18 × 8 × 6 × 4) = √3456 = 24√6 cm².\nArea of quadrilateral = 24 + 24√6 = 24(1 + √6) cm² ≈ 82.8 cm².",
+     "sources": [
+      "exemplar-9-10"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-10-011",
+     "marks": 3,
+     "type": "short",
+     "q": "The perimeter of a triangle is 50 cm. One side of the triangle is 4 cm longer than the smaller side and the third side is 6 cm less than twice the smaller side. Find the area of the triangle.",
+     "answer": "Let the smallest side be x cm. The sides are x, x + 4 and 2x − 6.\nx + x + 4 + 2x − 6 = 50, so 4x = 52 and x = 13.\nSides: 13 cm, 17 cm, 20 cm; s = 25.\nArea = √(25 × 12 × 8 × 5) = √12000 = 20√30 cm² (≈ 109.5 cm²).",
+     "sources": [
+      "exemplar-9-10"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-10-012",
+     "marks": 5,
+     "type": "long",
+     "q": "A field is in the shape of a trapezium having parallel sides 90 m and 30 m. These sides meet the third side at right angles. The length of the fourth side is 100 m. If it costs ₹4 to plough 1 m² of the field, find the total cost of ploughing the field.",
+     "answer": "The third side (perpendicular to both parallel sides) is the height h.\nThe difference of the parallel sides = 90 − 30 = 60 m. The fourth side is the hypotenuse of a right triangle with legs h and 60: h = √(100² − 60²) = √6400 = 80 m.\nArea = ½ × (90 + 30) × 80 = 4800 m².\nCost = 4800 × 4 = ₹19,200.",
+     "sources": [
+      "exemplar-9-10"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-10-013",
+     "marks": 5,
+     "type": "long",
+     "q": "If each side of a triangle is doubled, find the ratio of the area of the new triangle thus formed and the given triangle.",
+     "answer": "Let the sides be a, b, c with semi-perimeter s and area Δ = √[s(s − a)(s − b)(s − c)].\nNew sides 2a, 2b, 2c have semi-perimeter S = (2a + 2b + 2c)/2 = 2s.\nNew area = √[2s(2s − 2a)(2s − 2b)(2s − 2c)] = √[16 s(s − a)(s − b)(s − c)] = 4Δ.\nRatio of new area to old = 4 : 1.",
+     "sources": [
+      "exemplar-9-10"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-10-014",
+     "marks": 5,
+     "type": "long",
+     "q": "A traffic signal board indicating \"SCHOOL AHEAD\" is an equilateral triangle with side a. Find its area using Heron's formula. If its perimeter is 180 cm, what is the area?",
+     "answer": "s = 3a/2.\nArea = √[s(s − a)(s − a)(s − a)] = √[(3a/2)(a/2)(a/2)(a/2)] = √(3a⁴/16) = (√3/4)a².\nPerimeter 180 cm gives a = 60 cm.\nArea = (√3/4) × 60² = (√3/4) × 3600 = 900√3 cm² (≈ 1558.8 cm²).",
+     "sources": [
+      "ncert-9-10"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-10-015",
+     "marks": 3,
+     "type": "short",
+     "q": "The triangular side walls of a flyover have been used for advertisements. The sides of the walls are 122 m, 22 m and 120 m. The advertisements yield an earning of ₹5000 per m² per year. A company hired one of its walls for 3 months. How much rent did it pay?",
+     "answer": "s = (122 + 22 + 120)/2 = 132 m.\nArea = √(132 × 10 × 110 × 12) = √1742400 = 1320 m².\nYearly rent = 1320 × 5000 = ₹66,00,000.\nFor 3 months = ¼ of a year: 66,00,000/4 = ₹16,50,000.",
+     "sources": [
+      "ncert-9-10"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-10-016",
+     "marks": 3,
+     "type": "short",
+     "q": "Find the area of a triangle two sides of which are 18 cm and 10 cm and the perimeter is 42 cm.",
+     "answer": "Third side = 42 − 18 − 10 = 14 cm; s = 21 cm.\nArea = √(21 × 3 × 11 × 7) = √4851 = 21√11 cm² (≈ 69.65 cm²).",
+     "sources": [
+      "ncert-9-10"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-10-017",
+     "marks": 3,
+     "type": "short",
+     "q": "Sides of a triangle are in the ratio of 12 : 17 : 25 and its perimeter is 540 cm. Find its area.",
+     "answer": "Sides: 12k + 17k + 25k = 54k = 540, so k = 10: 120 cm, 170 cm, 250 cm.\ns = 270 cm.\nArea = √(270 × 150 × 100 × 20) = √81000000 = 9000 cm².",
+     "sources": [
+      "ncert-9-10"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-10-018",
+     "marks": 3,
+     "type": "short",
+     "q": "An isosceles triangle has perimeter 30 cm and each of the equal sides is 12 cm. Find the area of the triangle.",
+     "answer": "Base = 30 − 12 − 12 = 6 cm; s = 15 cm.\nArea = √(15 × 3 × 3 × 9) = √1215 = 9√15 cm² (≈ 34.86 cm²).",
+     "sources": [
+      "ncert-9-10"
+     ],
+     "asked": 1
+    }
+   ]
+  },
+  {
+   "no": 11,
+   "title": "Surface Areas and Volumes",
+   "questions": [
+    {
+     "id": "9-math-11-001",
+     "marks": 1,
+     "type": "mcq",
+     "q": "The radius of a sphere is 2r, then its volume will be",
+     "options": [
+      "(A) 4πr³/3",
+      "(B) 4πr³",
+      "(C) 8πr³/3",
+      "(D) 32πr³/3"
+     ],
+     "answer": "(D) 32πr³/3\nV = (4/3)π(2r)³ = (4/3)π × 8r³ = 32πr³/3.",
+     "sources": [
+      "exemplar-9-11"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-11-002",
+     "marks": 1,
+     "type": "mcq",
+     "q": "A cone is 8.4 cm high and the radius of its base is 2.1 cm. It is melted and recast into a sphere. The radius of the sphere is",
+     "options": [
+      "(A) 4.2 cm",
+      "(B) 2.1 cm",
+      "(C) 2.4 cm",
+      "(D) 1.6 cm"
+     ],
+     "answer": "(B) 2.1 cm\nVolume of cone = (1/3)π(2.1)²(8.4). Equate to (4/3)πR³: R³ = (2.1)² × 8.4/4 = (2.1)² × 2.1 = (2.1)³, so R = 2.1 cm.",
+     "sources": [
+      "exemplar-9-11"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-11-003",
+     "marks": 1,
+     "type": "mcq",
+     "q": "The radius of a hemispherical balloon increases from 6 cm to 12 cm as air is being pumped into it. The ratio of the surface areas of the balloon in the two cases is",
+     "options": [
+      "(A) 1 : 4",
+      "(B) 1 : 3",
+      "(C) 2 : 3",
+      "(D) 2 : 1"
+     ],
+     "answer": "(A) 1 : 4\nSurface area is proportional to r²: 6² : 12² = 36 : 144 = 1 : 4.",
+     "sources": [
+      "exemplar-9-11"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-11-004",
+     "marks": 3,
+     "type": "short",
+     "q": "Write True or False and justify:\n(i) If the radius of a right circular cone is halved and its height is doubled, the volume will remain unchanged.\n(ii) The volume of the largest right circular cone that can be fitted in a cube whose edge is 2r equals the volume of a hemisphere of radius r.\n(iii) If the length of the diagonal of a cube is 6√3 cm, the length of the edge of the cube is 3 cm.",
+     "answer": "(i) False. New volume = (1/3)π(r/2)²(2h) = (1/2) × (1/3)πr²h, which is half the original.\n(ii) True. The largest cone has radius r and height 2r: V = (1/3)πr²(2r) = (2/3)πr³, the volume of a hemisphere of radius r.\n(iii) False. Diagonal = a√3 = 6√3, so the edge a = 6 cm.",
+     "sources": [
+      "exemplar-9-11"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-11-005",
+     "marks": 3,
+     "type": "short",
+     "q": "The surface area of a sphere of radius 5 cm is five times the curved surface area of a cone of radius 4 cm. Find the height and the volume of the cone (π = 22/7).",
+     "answer": "Surface area of sphere = 4π × 5² = 100π cm².\nCurved surface area of cone = π × 4 × l = 4πl.\n100π = 5 × 4πl, so l = 5 cm.\nh = √(l² − r²) = √(25 − 16) = 3 cm.\nVolume = (1/3)π r² h = (1/3) × (22/7) × 16 × 3 = 352/7 ≈ 50.29 cm³.",
+     "sources": [
+      "exemplar-9-11"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-11-006",
+     "marks": 3,
+     "type": "short",
+     "q": "The radius of a sphere is increased by 10%. Prove that the volume will increase by approximately 33.1%.",
+     "answer": "Original volume V = (4/3)πr³.\nNew radius = 1.1r, so new volume = (4/3)π(1.1r)³ = (4/3)πr³ × 1.331.\nIncrease = (4/3)πr³ × (1.331 − 1) = 0.331 V.\nPercentage increase = 0.331 × 100 = 33.1%.",
+     "sources": [
+      "exemplar-9-11"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-11-007",
+     "marks": 3,
+     "type": "short",
+     "q": "The curved surface area of a cone is 308 cm² and its slant height is 14 cm. Find (i) the radius of the base and (ii) the total surface area of the cone. (π = 22/7)",
+     "answer": "(i) CSA = πrl: 308 = (22/7) × r × 14 = 44r, so r = 7 cm.\n(ii) Total surface area = πr(l + r) = (22/7) × 7 × (14 + 7) = 22 × 21 = 462 cm².",
+     "sources": [
+      "ncert-9-11"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-11-008",
+     "marks": 5,
+     "type": "long",
+     "q": "A conical tent is 10 m high and the radius of its base is 24 m. Find (i) the slant height of the tent, (ii) the cost of the canvas required to make the tent, if the cost of 1 m² of canvas is ₹70. (π = 22/7)",
+     "answer": "(i) l = √(h² + r²) = √(100 + 576) = √676 = 26 m.\n(ii) Canvas needed = curved surface area = πrl = (22/7) × 24 × 26 = 13728/7 m².\nCost = (13728/7) × 70 = 13728 × 10 = ₹1,37,280.",
+     "sources": [
+      "ncert-9-11"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-11-009",
+     "marks": 3,
+     "type": "short",
+     "q": "A joker's cap is in the form of a right circular cone of base radius 7 cm and height 24 cm. Find the area of the sheet required to make 10 such caps. (π = 22/7)",
+     "answer": "l = √(7² + 24²) = √(49 + 576) = 25 cm.\nCurved surface area of one cap = πrl = (22/7) × 7 × 25 = 550 cm².\nFor 10 caps: 10 × 550 = 5500 cm².",
+     "sources": [
+      "ncert-9-11"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-11-010",
+     "marks": 3,
+     "type": "short",
+     "q": "Find the surface area of a sphere of diameter (i) 14 cm (ii) 21 cm (iii) 3.5 m. (π = 22/7)",
+     "answer": "Surface area = 4πr².\n(i) r = 7 cm: 4 × (22/7) × 49 = 616 cm².\n(ii) r = 10.5 cm: 4 × (22/7) × 110.25 = 1386 cm².\n(iii) r = 1.75 m: 4 × (22/7) × 3.0625 = 38.5 m².",
+     "sources": [
+      "ncert-9-11"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-11-011",
+     "marks": 2,
+     "type": "very-short",
+     "q": "The radius of a spherical balloon increases from 7 cm to 14 cm as air is pumped into it. Find the ratio of the surface areas of the balloon in the two cases.",
+     "answer": "Surface area = 4πr².\nRatio = 4π(7)² : 4π(14)² = 49 : 196 = 1 : 4.",
+     "sources": [
+      "ncert-9-11"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-11-012",
+     "marks": 3,
+     "type": "short",
+     "q": "Find the volume of the right circular cone with (i) radius 6 cm, height 7 cm (ii) radius 3.5 cm, height 12 cm. (π = 22/7)",
+     "answer": "V = (1/3)πr²h.\n(i) V = (1/3) × (22/7) × 36 × 7 = 264 cm³.\n(ii) V = (1/3) × (22/7) × 12.25 × 12 = 154 cm³.",
+     "sources": [
+      "ncert-9-11"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-11-013",
+     "marks": 2,
+     "type": "very-short",
+     "q": "If the volume of a right circular cone of height 9 cm is 48π cm³, find the diameter of its base.",
+     "answer": "(1/3)πr²(9) = 48π\n3r² = 48, so r² = 16 and r = 4 cm.\nDiameter = 2r = 8 cm.",
+     "sources": [
+      "ncert-9-11"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-11-014",
+     "marks": 5,
+     "type": "long",
+     "q": "The volume of a right circular cone is 9856 cm³. If the diameter of the base is 28 cm, find (i) the height of the cone (ii) the slant height of the cone (iii) the curved surface area of the cone. (π = 22/7)",
+     "answer": "r = 14 cm.\n(i) V = (1/3)πr²h: 9856 = (1/3) × (22/7) × 196 × h = (616/3)h, so h = 9856 × 3/616 = 48 cm.\n(ii) l = √(h² + r²) = √(2304 + 196) = √2500 = 50 cm.\n(iii) CSA = πrl = (22/7) × 14 × 50 = 2200 cm².",
+     "sources": [
+      "ncert-9-11"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-11-015",
+     "marks": 3,
+     "type": "short",
+     "q": "The diameter of a metallic ball is 4.2 cm. What is the mass of the ball, if the density of the metal is 8.9 g per cm³? (π = 22/7)",
+     "answer": "r = 2.1 cm.\nVolume = (4/3)πr³ = (4/3) × (22/7) × 2.1³ = (4/3) × (22/7) × 9.261 = 38.808 cm³.\nMass = volume × density = 38.808 × 8.9 = 345.39 g (approximately).",
+     "sources": [
+      "ncert-9-11"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-11-016",
+     "marks": 2,
+     "type": "very-short",
+     "q": "The diameter of the moon is approximately one-fourth of the diameter of the earth. What fraction of the volume of the earth is the volume of the moon?",
+     "answer": "Let the earth's radius be r; the moon's radius is r/4.\nVolume of moon/volume of earth = (4/3)π(r/4)³ ÷ (4/3)πr³ = 1/64.\nThe moon's volume is 1/64 of the earth's volume.",
+     "sources": [
+      "ncert-9-11"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-11-017",
+     "marks": 3,
+     "type": "short",
+     "q": "Find the volume of a sphere whose surface area is 154 cm². (π = 22/7)",
+     "answer": "4πr² = 154, so r² = 154 × 7/(4 × 22) = 12.25 and r = 3.5 cm.\nV = (4/3)πr³ = (4/3) × (22/7) × 42.875 = 179⅔ cm³ (approximately 179.67 cm³).",
+     "sources": [
+      "ncert-9-11"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-11-018",
+     "marks": 5,
+     "type": "long",
+     "q": "A dome of a building is in the form of a hemisphere. From inside, it was white-washed at the cost of ₹4989.60. If the cost of white-washing is ₹20 per square metre, find (i) the inside surface area of the dome, (ii) the volume of the air inside the dome. (π = 22/7)",
+     "answer": "(i) Inside surface area = 4989.60/20 = 249.48 m².\n(ii) For a hemisphere the curved surface area is 2πr² = 249.48.\nr² = 249.48 × 7/44 = 39.69, so r = 6.3 m.\nVolume = (2/3)πr³ = (2/3) × (22/7) × 6.3³ = (2/3) × (22/7) × 250.047 ≈ 523.9 m³.",
+     "sources": [
+      "ncert-9-11"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-11-019",
+     "marks": 3,
+     "type": "short",
+     "q": "Twenty-seven solid iron spheres, each of radius r and surface area S, are melted to form a sphere with surface area S′. Find (i) the radius r′ of the new sphere, (ii) the ratio of S and S′.",
+     "answer": "Volume is conserved: (4/3)πr′³ = 27 × (4/3)πr³, so r′³ = 27r³ and r′ = 3r.\nS = 4πr² and S′ = 4π(3r)² = 36πr² = 9S.\nS : S′ = 1 : 9.",
+     "sources": [
+      "ncert-9-11"
+     ],
+     "asked": 1
+    }
+   ]
+  },
+  {
+   "no": 12,
+   "title": "Statistics",
+   "questions": [
+    {
+     "id": "9-math-12-001",
+     "marks": 1,
+     "type": "mcq",
+     "q": "The class mark of the class 90-120 is",
+     "options": [
+      "(A) 90",
+      "(B) 105",
+      "(C) 115",
+      "(D) 120"
+     ],
+     "answer": "(B) 105\nClass mark = (upper limit + lower limit)/2 = (90 + 120)/2 = 105.",
+     "sources": [
+      "exemplar-9-12"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-12-002",
+     "marks": 1,
+     "type": "mcq",
+     "q": "The range of the data 25, 18, 20, 22, 16, 6, 17, 15, 12, 30, 32, 10, 19, 8, 11, 20 is",
+     "options": [
+      "(A) 10",
+      "(B) 15",
+      "(C) 18",
+      "(D) 26"
+     ],
+     "answer": "(D) 26\nRange = greatest value − least value = 32 − 6 = 26.",
+     "sources": [
+      "exemplar-9-12"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-12-003",
+     "marks": 1,
+     "type": "mcq",
+     "q": "In a frequency distribution, the mid value of a class is 10 and the width of the class is 6. The lower limit of the class is",
+     "options": [
+      "(A) 6",
+      "(B) 7",
+      "(C) 8",
+      "(D) 12"
+     ],
+     "answer": "(B) 7\nLower limit = mid value − width/2 = 10 − 3 = 7 (the class is 7-13).",
+     "sources": [
+      "exemplar-9-12"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-12-004",
+     "marks": 1,
+     "type": "mcq",
+     "q": "The width of each of five continuous classes in a frequency distribution is 5 and the lower class-limit of the lowest class is 10. The upper class-limit of the highest class is",
+     "options": [
+      "(A) 15",
+      "(B) 25",
+      "(C) 35",
+      "(D) 40"
+     ],
+     "answer": "(C) 35\nThe classes cover 5 × 5 = 25 units starting from 10, so the highest upper limit is 10 + 25 = 35.",
+     "sources": [
+      "exemplar-9-12"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-12-005",
+     "marks": 1,
+     "type": "mcq",
+     "q": "In the class intervals 10-20, 20-30, the number 20 is included in",
+     "options": [
+      "(A) 10-20",
+      "(B) 20-30",
+      "(C) both the intervals",
+      "(D) none of these intervals"
+     ],
+     "answer": "(B) 20-30\nBy the exclusive convention, the upper limit of a class is not included in it but goes to the next class.",
+     "sources": [
+      "exemplar-9-12"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-12-006",
+     "marks": 1,
+     "type": "mcq",
+     "q": "For drawing a frequency polygon of a continuous frequency distribution, we plot the points whose ordinates are the frequencies of the respective classes and abscissae are respectively",
+     "options": [
+      "(A) upper limits of the classes",
+      "(B) lower limits of the classes",
+      "(C) class marks of the classes",
+      "(D) upper limits of preceding classes"
+     ],
+     "answer": "(C) class marks of the classes\nThe vertices of a frequency polygon are at the class marks (mid-points of the class intervals).",
+     "sources": [
+      "exemplar-9-12"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-12-007",
+     "marks": 1,
+     "type": "mcq",
+     "q": "To draw a histogram to represent the following frequency distribution, the adjusted frequency for the class 25-45 is\nClass interval: 5-10, 10-15, 15-25, 25-45, 45-75; Frequency: 6, 12, 10, 8, 15",
+     "options": [
+      "(A) 6",
+      "(B) 5",
+      "(C) 3",
+      "(D) 2"
+     ],
+     "answer": "(D) 2\nThe smallest class width is 5. Adjusted frequency = frequency × (smallest width)/(class width) = 8 × 5/20 = 2.",
+     "sources": [
+      "exemplar-9-12"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-12-008",
+     "marks": 2,
+     "type": "very-short",
+     "q": "In a histogram, the areas of the rectangles are proportional to the frequencies. Can we say that the lengths of the rectangles are also proportional to the frequencies?",
+     "answer": "No.\nArea = width × length, so length is proportional to frequency only when all class widths are equal. For unequal classes the lengths must be adjusted.",
+     "sources": [
+      "exemplar-9-12"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-12-009",
+     "marks": 2,
+     "type": "very-short",
+     "q": "The class marks of a continuous distribution are 1.04, 1.14, 1.24, 1.34, 1.44, 1.54 and 1.64. Is it correct to say that the last interval will be 1.55-1.73? Justify.",
+     "answer": "No.\nThe class width is 1.14 − 1.04 = 0.10, so each class extends 0.05 on either side of its class mark.\nThe last interval is 1.64 ± 0.05 = 1.59-1.69, not 1.55-1.73.",
+     "sources": [
+      "exemplar-9-12"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-12-010",
+     "marks": 2,
+     "type": "very-short",
+     "q": "Thirty children were asked about the number of hours they watched TV programmes last week: 0-5: 8, 5-10: 16, 10-15: 4, 15-20: 2. Can we say that the number of children who watched TV for 10 or more hours a week is 22? Justify.",
+     "answer": "No.\nChildren who watched for 10 or more hours are in the classes 10-15 and 15-20: 4 + 2 = 6.\nThe number 22 is wrong (8 + 16 = 24 children watched less than 10 hours).",
+     "sources": [
+      "exemplar-9-12"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-12-011",
+     "marks": 3,
+     "type": "short",
+     "q": "Convert the given frequency distribution into a continuous grouped frequency distribution: 150-153: 7, 154-157: 7, 158-161: 15, 162-165: 10, 166-169: 5, 170-173: 6. In which intervals would 153.5 and 157.5 be included?",
+     "answer": "The gap between classes is 1 (153 to 154), so subtract and add 0.5 to make the classes continuous.\nContinuous classes: 149.5-153.5 (7), 153.5-157.5 (7), 157.5-161.5 (15), 161.5-165.5 (10), 165.5-169.5 (5), 169.5-173.5 (6).\nWith the exclusive convention the upper limit is excluded: 153.5 lies in 153.5-157.5 and 157.5 lies in 157.5-161.5.",
+     "sources": [
+      "exemplar-9-12"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-12-012",
+     "marks": 3,
+     "type": "short",
+     "q": "Prepare a continuous grouped frequency distribution from the following data, and also find the size of the class intervals.\nMid-point: 5, 15, 25, 35, 45; Frequency: 4, 8, 13, 12, 6",
+     "answer": "The mid-points differ by 10, so the class size is 10.\nEach class runs from mid-point − 5 to mid-point + 5.\nClasses and frequencies: 0-10: 4, 10-20: 8, 20-30: 13, 30-40: 12, 40-50: 6.\nClass size = 10.",
+     "sources": [
+      "exemplar-9-12"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-12-013",
+     "marks": 3,
+     "type": "short",
+     "q": "Heights (in cm) of 30 girls of Class IX are given below. Prepare a frequency distribution table.\n140, 140, 160, 139, 153, 153, 146, 150, 148, 150, 152, 146, 154, 150, 160, 148, 150, 148, 140, 148, 153, 138, 152, 150, 148, 138, 152, 140, 146, 148",
+     "answer": "Count the number of times each height occurs (tally marks):\nHeight (cm): 138: 2; 139: 1; 140: 4; 146: 3; 148: 6; 150: 5; 152: 3; 153: 3; 154: 1; 160: 2.\nTotal = 30.",
+     "sources": [
+      "exemplar-9-12"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-12-014",
+     "marks": 2,
+     "type": "very-short",
+     "q": "Given below are the seats won by different political parties in a state assembly election: A: 75, B: 55, C: 37, D: 29, E: 10, F: 37. (i) Draw a bar graph to represent the results. (ii) Which political party won the maximum number of seats?",
+     "answer": "(i) Draw equal-width, equally spaced bars for A, B, C, D, E, F on the x-axis, with heights 75, 55, 37, 29, 10, 37 on the y-axis (scale 1 cm = 10 seats).\n(ii) Party A won the maximum number of seats, 75.",
+     "sources": [
+      "ncert-9-12"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-12-015",
+     "marks": 5,
+     "type": "long",
+     "q": "The lengths of 40 leaves of a plant are measured correct to one millimetre: 118-126: 3, 127-135: 5, 136-144: 9, 145-153: 12, 154-162: 5, 163-171: 4, 172-180: 2.\n(i) Draw a histogram to represent the data. (ii) Is there any other suitable graphical representation? (iii) Is it correct to conclude that the maximum number of leaves are 153 mm long? Why?",
+     "answer": "(i) The classes are not continuous: the gap between 126 and 127 is 1, so subtract 0.5 from each lower limit and add 0.5 to each upper limit: 117.5-126.5, 126.5-135.5, 135.5-144.5, 144.5-153.5, 153.5-162.5, 162.5-171.5, 171.5-180.5. All widths are 9, so the heights are the frequencies 3, 5, 9, 12, 5, 4, 2. Draw adjacent rectangles on a continuous x-axis (starting with a break mark from 0 to 117.5).\n(ii) A frequency polygon: plot the class marks (122, 131, 140, 149, 158, 167, 176) against the frequencies and join the points.\n(iii) No. The maximum number (12) lies in the class 145-153; this does not mean that 12 leaves are exactly 153 mm long. The individual lengths inside the class are not known.",
+     "sources": [
+      "ncert-9-12"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-12-016",
+     "marks": 3,
+     "type": "short",
+     "q": "The following table gives the life times of 400 neon lamps: 300-400: 14, 400-500: 56, 500-600: 60, 600-700: 86, 700-800: 74, 800-900: 62, 900-1000: 48. (i) Represent the information with the help of a histogram. (ii) How many lamps have a life time of more than 700 hours?",
+     "answer": "(i) The classes are continuous with equal width 100, so draw adjacent rectangles with heights 14, 56, 60, 86, 74, 62 and 48 (a break mark on the x-axis before 300).\n(ii) Lamps with life more than 700 hours are in the classes 700-800, 800-900 and 900-1000: 74 + 62 + 48 = 184.",
+     "sources": [
+      "ncert-9-12"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-12-017",
+     "marks": 5,
+     "type": "long",
+     "q": "The frequency distribution of total marks obtained by students of different sections is: 100-150: 60, 150-200: 100, 200-300: 100, 300-500: 80, 500-800: 180. Draw a histogram for the distribution.",
+     "answer": "The class widths are unequal (50, 50, 100, 200, 300), so the heights must be adjusted so that area is proportional to frequency. The smallest width is 50.\nAdjusted height = frequency × 50 / class width:\n100-150: 60 × 50/50 = 60\n150-200: 100 × 50/50 = 100\n200-300: 100 × 50/100 = 50\n300-500: 80 × 50/200 = 20\n500-800: 180 × 50/300 = 30\nDraw adjacent rectangles with these heights over the class intervals on a continuous marks axis.",
+     "sources": [
+      "exemplar-9-12"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-math-12-018",
+     "marks": 5,
+     "type": "long",
+     "q": "Two sections of Class IX having 30 students each appeared for a mathematics olympiad. The marks are: 46 31 74 68 42 54 14 61 83 48 37 26 8 64 57 93 72 53 59 38 16 88 75 56 46 66 45 61 54 27 27 44 63 58 43 81 64 67 36 49 50 76 38 47 55 77 62 53 40 71 60 58 45 42 34 46 40 59 42 29. Construct a grouped frequency distribution using the classes 0-9, 10-19, etc., and hence find the number of students who secured more than 49 marks.",
+     "answer": "Tally the 60 marks class by class:\n0-9: 1\n10-19: 2\n20-29: 4\n30-39: 6\n40-49: 15\n50-59: 12\n60-69: 10\n70-79: 6\n80-89: 3\n90-99: 1\nTotal = 60.\nStudents with more than 49 marks are in the classes 50-59 and above: 12 + 10 + 6 + 3 + 1 = 32.",
+     "sources": [
+      "exemplar-9-12"
+     ],
+     "asked": 1
+    }
+   ]
+  }
+ ]
+}

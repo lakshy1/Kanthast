@@ -1,0 +1,4614 @@
+{
+ "class": "10",
+ "subject": "Science",
+ "questions": [
+  {
+   "id": "10-sci-01-001-mcq",
+   "chapterNo": 1,
+   "chapterTitle": "Chemical Reactions and Equations",
+   "stem": "Assertion (A): Decomposition of vegetable matter into compost is an exothermic reaction.\nReason (R): Decomposition reactions need energy to break down the reactants.",
+   "options": [
+    {
+     "text": "Both A and R are true, and R is the correct explanation of A.",
+     "distractorNote": ""
+    },
+    {
+     "text": "Both A and R are true, but R is not the correct explanation of A.",
+     "distractorNote": ""
+    },
+    {
+     "text": "A is true, but R is false.",
+     "distractorNote": ""
+    },
+    {
+     "text": "A is false, but R is true.",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Compost formation releases heat, so A is true.\nR is also true as a general statement (most decomposition reactions need heat, light or electricity), but it does not explain why composting is exothermic.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Compartment 2025"
+   ]
+  },
+  {
+   "id": "10-sci-01-002-mcq",
+   "chapterNo": 1,
+   "chapterTitle": "Chemical Reactions and Equations",
+   "stem": "Electrolysis of water is a decomposition reaction. The mass ratio (MH : MO) of hydrogen and oxygen gases liberated at the electrodes during electrolysis of water is :",
+   "options": [
+    {
+     "text": "8 : 1",
+     "distractorNote": ""
+    },
+    {
+     "text": "2 : 1",
+     "distractorNote": ""
+    },
+    {
+     "text": "1 : 2",
+     "distractorNote": ""
+    },
+    {
+     "text": "1 : 8",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Water splits as 2H2O → 2H2 + O2.\nVolume ratio H2 : O2 = 2 : 1, so mass ratio = (2 × 2) : 32 = 1 : 8.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Board 2025"
+   ]
+  },
+  {
+   "id": "10-sci-01-003-mcq",
+   "chapterNo": 1,
+   "chapterTitle": "Chemical Reactions and Equations",
+   "stem": "Consider the following chemical equation : p Al + q H2O → r Al2O3 + s H2 To balance this chemical equation, the values of ‘p’, ‘q’, ‘r’ and ‘s’ must be respectively :",
+   "options": [
+    {
+     "text": "3, 2, 2, 1",
+     "distractorNote": ""
+    },
+    {
+     "text": "2, 3, 3, 1",
+     "distractorNote": ""
+    },
+    {
+     "text": "2, 3, 1, 3",
+     "distractorNote": ""
+    },
+    {
+     "text": "3, 1, 2, 2",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "Balanced equation: 2Al + 3H2O → Al2O3 + 3H2.\nSo p = 2, q = 3, r = 1, s = 3.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Board 2025"
+   ]
+  },
+  {
+   "id": "10-sci-01-004-mcq",
+   "chapterNo": 1,
+   "chapterTitle": "Chemical Reactions and Equations",
+   "stem": "When aqueous solutions of barium chloride and sodium sulphate react together, an insoluble substance along with aqueous solution of sodium chloride is formed. This reaction is an example of a :",
+   "options": [
+    {
+     "text": "combination reaction",
+     "distractorNote": ""
+    },
+    {
+     "text": "decomposition reaction",
+     "distractorNote": ""
+    },
+    {
+     "text": "displacement reaction",
+     "distractorNote": ""
+    },
+    {
+     "text": "double displacement reaction",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Barium chloride and sodium sulphate exchange ions: BaCl2 + Na2SO4 → BaSO4↓ + 2NaCl.\nThe insoluble BaSO4 is the precipitate, so it is a double displacement (precipitation) reaction.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Compartment 2024"
+   ]
+  },
+  {
+   "id": "10-sci-01-005-mcq",
+   "chapterNo": 1,
+   "chapterTitle": "Chemical Reactions and Equations",
+   "stem": "Select the correct statement from the following about the reaction : CuO + H2 → Cu + H2O",
+   "options": [
+    {
+     "text": "CuO is getting oxidised and H2 is getting reduced.",
+     "distractorNote": ""
+    },
+    {
+     "text": "H2 is getting oxidised and CuO is getting reduced.",
+     "distractorNote": ""
+    },
+    {
+     "text": "CuO is a reducing agent.",
+     "distractorNote": ""
+    },
+    {
+     "text": "H2 is an oxidising agent.",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "H2 gains oxygen to form H2O, so H2 is oxidised (the reducing agent).\nCuO loses oxygen to form Cu, so CuO is reduced (the oxidising agent).",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Compartment 2024"
+   ]
+  },
+  {
+   "id": "10-sci-01-006-mcq",
+   "chapterNo": 1,
+   "chapterTitle": "Chemical Reactions and Equations",
+   "stem": "In which one of the following situations a chemical reaction does not occur?",
+   "options": [
+    {
+     "text": "Milk is left open at room temperature during summer",
+     "distractorNote": ""
+    },
+    {
+     "text": "Grapes get fermented",
+     "distractorNote": ""
+    },
+    {
+     "text": "An iron nail is left exposed to humid atmosphere",
+     "distractorNote": ""
+    },
+    {
+     "text": "Melting of glaciers",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Melting of glaciers is only a physical change (ice to water).\nSouring of milk, fermentation and rusting all form new substances.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Board 2025"
+   ]
+  },
+  {
+   "id": "10-sci-01-007-mcq",
+   "chapterNo": 1,
+   "chapterTitle": "Chemical Reactions and Equations",
+   "stem": "The values of a, b, c and d in the following balanced chemical equation are respectively :\na Pb(NO3)2 → b PbO + c NO2 + d O2 (heat)",
+   "options": [
+    {
+     "text": "1, 1, 2, 1",
+     "distractorNote": ""
+    },
+    {
+     "text": "1, 1, 1, 2",
+     "distractorNote": ""
+    },
+    {
+     "text": "2, 2, 1, 4",
+     "distractorNote": ""
+    },
+    {
+     "text": "2, 2, 4, 1",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "The balanced equation is 2Pb(NO3)2 → 2PbO + 4NO2 + O2.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Board 2025"
+   ]
+  },
+  {
+   "id": "10-sci-01-008-mcq",
+   "chapterNo": 1,
+   "chapterTitle": "Chemical Reactions and Equations",
+   "stem": "Consider the following chemical equation:\na Al2O3 + b HCl → c AlCl3 + d H2O\nIn order to balance this chemical equation, the values of a, b, c and d must be",
+   "options": [
+    {
+     "text": "1, 6, 2 and 3",
+     "distractorNote": ""
+    },
+    {
+     "text": "1, 6, 3 and 2",
+     "distractorNote": ""
+    },
+    {
+     "text": "2, 6, 2 and 3",
+     "distractorNote": ""
+    },
+    {
+     "text": "2, 6, 3 and 2",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Balanced equation: Al2O3 + 6HCl → 2AlCl3 + 3H2O.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Board 2024"
+   ]
+  },
+  {
+   "id": "10-sci-01-009-mcq",
+   "chapterNo": 1,
+   "chapterTitle": "Chemical Reactions and Equations",
+   "stem": "Which one of the following reactions is different from the remaining three?",
+   "options": [
+    {
+     "text": "NaCl + AgNO3 → AgCl + NaNO3",
+     "distractorNote": ""
+    },
+    {
+     "text": "CaO + H2O → Ca(OH)2",
+     "distractorNote": ""
+    },
+    {
+     "text": "KNO3 + H2SO4 → KHSO4 + HNO3",
+     "distractorNote": ""
+    },
+    {
+     "text": "ZnCl2 + H2S → ZnS + 2HCl",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "CaO + H2O → Ca(OH)2 is a combination reaction.\nThe other three are double displacement reactions (exchange of ions).",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Board 2024"
+   ]
+  },
+  {
+   "id": "10-sci-01-010-mcq",
+   "chapterNo": 1,
+   "chapterTitle": "Chemical Reactions and Equations",
+   "stem": "Identify the correct statement about the following reaction:\n2H2S + SO2 → 2H2O + 3S",
+   "options": [
+    {
+     "text": "H2S is oxidising agent and SO2 is reducing agent.",
+     "distractorNote": ""
+    },
+    {
+     "text": "H2S is reduced to sulphur.",
+     "distractorNote": ""
+    },
+    {
+     "text": "SO2 is oxidising agent and H2S is reducing agent.",
+     "distractorNote": ""
+    },
+    {
+     "text": "SO2 is oxidised to sulphur.",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "H2S loses hydrogen (is oxidised), so it is the reducing agent.\nSO2 loses oxygen (is reduced), so it is the oxidising agent.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Board 2024"
+   ]
+  },
+  {
+   "id": "10-sci-01-011-mcq",
+   "chapterNo": 1,
+   "chapterTitle": "Chemical Reactions and Equations",
+   "stem": "Which of the following equations represent redox reactions and what are the values for 'p' and 'q' in these equations? Equation 1: Fe2O3(s) + 2Al(s) → Al2O3(s) + p Fe(l) + heat Equation 2: 2C4H10(g) + 13O2(g) → 8CO2(g) + q H2O(g)",
+   "options": [
+    {
+     "text": "Only equation 1 is a redox reaction, p = 1 and q = 3",
+     "distractorNote": ""
+    },
+    {
+     "text": "Both equations 1 and 2 are redox reactions, p = 2 and q = 4",
+     "distractorNote": ""
+    },
+    {
+     "text": "Only equation 2 is a redox reaction, p = 2 and q = 10",
+     "distractorNote": ""
+    },
+    {
+     "text": "Both equations 1 and 2 are redox reactions, p = 2 and q = 10",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "In equation 1 Al is oxidised and Fe2O3 is reduced; in equation 2 butane is oxidised and O2 is reduced.\nBalancing gives p = 2 (Fe) and q = 10 (H atoms: 20 on the left).",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Sample Paper 2025"
+   ]
+  },
+  {
+   "id": "10-sci-01-012-mcq",
+   "chapterNo": 1,
+   "chapterTitle": "Chemical Reactions and Equations",
+   "stem": "In the reaction of aqueous solution of barium chloride with aqueous solution of sodium sulphate, the aqueous solution formed will be:",
+   "options": [
+    {
+     "text": "BaCl2",
+     "distractorNote": ""
+    },
+    {
+     "text": "BaSO4",
+     "distractorNote": ""
+    },
+    {
+     "text": "Na2SO4",
+     "distractorNote": ""
+    },
+    {
+     "text": "NaCl",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "BaCl2 + Na2SO4 → BaSO4↓ + 2NaCl.\nBaSO4 is the insoluble precipitate; NaCl stays dissolved in the solution.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Sample Paper 2025"
+   ]
+  },
+  {
+   "id": "10-sci-02-001-mcq",
+   "chapterNo": 2,
+   "chapterTitle": "Acids Bases and Salts",
+   "stem": "Which of the given option represents a family of salts ?",
+   "options": [
+    {
+     "text": "NaCl, Na2SO4, CaSO4",
+     "distractorNote": ""
+    },
+    {
+     "text": "K2SO4, Na2SO4, CaSO4",
+     "distractorNote": ""
+    },
+    {
+     "text": "NaNO3, CaCO3, Na2CO3",
+     "distractorNote": ""
+    },
+    {
+     "text": "MgSO4, CuSO4, MgCl2",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "All three salts in (B) are sulphates, so they share the same acidic radical.\nSalts with the same acidic or basic radical form a family.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Board 2025"
+   ]
+  },
+  {
+   "id": "10-sci-02-002-mcq",
+   "chapterNo": 2,
+   "chapterTitle": "Acids Bases and Salts",
+   "stem": "Juice of tamarind turns blue litmus to red. It is because of the presence of a chemical compound called",
+   "options": [
+    {
+     "text": "Acetic acid",
+     "distractorNote": ""
+    },
+    {
+     "text": "Methanoic acid",
+     "distractorNote": ""
+    },
+    {
+     "text": "Oxalic acid",
+     "distractorNote": ""
+    },
+    {
+     "text": "Tartaric acid",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Tamarind contains tartaric acid.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Board 2025"
+   ]
+  },
+  {
+   "id": "10-sci-02-003-mcq",
+   "chapterNo": 2,
+   "chapterTitle": "Acids Bases and Salts",
+   "stem": "A few drops of turmeric solution are added to a colourless liquid. If the liquid becomes red, the liquid may be :",
+   "options": [
+    {
+     "text": "Hydrochloric acid",
+     "distractorNote": ""
+    },
+    {
+     "text": "Distilled water",
+     "distractorNote": ""
+    },
+    {
+     "text": "Ammonium hydroxide",
+     "distractorNote": ""
+    },
+    {
+     "text": "Lemon juice",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "Turmeric turns red in a base, and ammonium hydroxide is the only base in the options.\nIt stays yellow in acids and water.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Compartment 2024"
+   ]
+  },
+  {
+   "id": "10-sci-02-004-mcq",
+   "chapterNo": 2,
+   "chapterTitle": "Acids Bases and Salts",
+   "stem": "Sodium hydroxide is termed an alkali while Ferric hydroxide is not because :",
+   "options": [
+    {
+     "text": "Sodium hydroxide is a strong base, while Ferric hydroxide is a weak base.",
+     "distractorNote": ""
+    },
+    {
+     "text": "Sodium hydroxide is a base which is soluble in water while Ferric hydroxide is also a base but it is not soluble in water.",
+     "distractorNote": ""
+    },
+    {
+     "text": "Sodium hydroxide is a strong base while Ferric hydroxide is a strong acid.",
+     "distractorNote": ""
+    },
+    {
+     "text": "Sodium hydroxide and Ferric hydroxide both are strong base but the solubility of Sodium hydroxide in water is comparatively higher than that of Ferric hydroxide.",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Sodium hydroxide dissolves in water, so it is an alkali. Ferric hydroxide is a base that does not dissolve in water, so it is not an alkali.\nAll alkalis are bases, but not all bases are alkalis.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Board 2023"
+   ]
+  },
+  {
+   "id": "10-sci-02-005-mcq",
+   "chapterNo": 2,
+   "chapterTitle": "Acids Bases and Salts",
+   "stem": "In one formula unit of salt ‘X’, seven molecules of water of crystallisation are present. The salt ‘X’ is :",
+   "options": [
+    {
+     "text": "CuSO4",
+     "distractorNote": ""
+    },
+    {
+     "text": "Na2CO3",
+     "distractorNote": ""
+    },
+    {
+     "text": "FeSO4",
+     "distractorNote": ""
+    },
+    {
+     "text": "CaSO4",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "Iron(II) sulphate crystals are FeSO4·7H2O.\nCopper sulphate has 5, washing soda 10 and gypsum 2 molecules of water.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Board 2025"
+   ]
+  },
+  {
+   "id": "10-sci-02-006-mcq",
+   "chapterNo": 2,
+   "chapterTitle": "Acids Bases and Salts",
+   "stem": "You have three aqueous solutions A, B and C as given below:\nA - Potassium nitrate\nB - Ammonium chloride\nC - Sodium carbonate\nThe ascending order of the pH of these solutions is:",
+   "options": [
+    {
+     "text": "A < B < C",
+     "distractorNote": ""
+    },
+    {
+     "text": "B < C < A",
+     "distractorNote": ""
+    },
+    {
+     "text": "C < A < B",
+     "distractorNote": ""
+    },
+    {
+     "text": "B < A < C",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "NH4Cl is acidic (pH below 7), KNO3 is neutral (pH 7) and Na2CO3 is basic (pH above 7), so B < A < C.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Board 2025"
+   ]
+  },
+  {
+   "id": "10-sci-02-007-mcq",
+   "chapterNo": 2,
+   "chapterTitle": "Acids Bases and Salts",
+   "stem": "A common feature observed in the crystals of washing soda, copper sulphate, gypsum and ferrous sulphate is that all",
+   "options": [
+    {
+     "text": "exhibit basic nature",
+     "distractorNote": ""
+    },
+    {
+     "text": "exhibit acidic nature",
+     "distractorNote": ""
+    },
+    {
+     "text": "have fixed number of molecules of water of crystallisation in one formula unit of these salts",
+     "distractorNote": ""
+    },
+    {
+     "text": "are coloured",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "All four are hydrated salts, with a fixed number of water molecules in each formula unit.\n(Gypsum is white, so the colour option is wrong.)",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Board 2025"
+   ]
+  },
+  {
+   "id": "10-sci-02-008-mcq",
+   "chapterNo": 2,
+   "chapterTitle": "Acids Bases and Salts",
+   "stem": "Assertion (A): Concentrated nitric acid is diluted by adding water slowly to acid with constant stirring.\nReason (R): Concentrated nitric acid is easily soluble in water.",
+   "options": [
+    {
+     "text": "Both A and R are true, and R is the correct explanation of A.",
+     "distractorNote": ""
+    },
+    {
+     "text": "Both A and R are true, but R is not the correct explanation of A.",
+     "distractorNote": ""
+    },
+    {
+     "text": "A is true, but R is false.",
+     "distractorNote": ""
+    },
+    {
+     "text": "A is false, but R is true.",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "A is false: the acid should be added slowly to water, not water to acid.\nR is true: nitric acid dissolves easily in water.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Board 2025"
+   ]
+  },
+  {
+   "id": "10-sci-02-009-mcq",
+   "chapterNo": 2,
+   "chapterTitle": "Acids Bases and Salts",
+   "stem": "Bleaching powder can be prepared by reacting :",
+   "options": [
+    {
+     "text": "Baking power with chlorine",
+     "distractorNote": ""
+    },
+    {
+     "text": "Washing soda with chlorine",
+     "distractorNote": ""
+    },
+    {
+     "text": "Baking soda with chlorine",
+     "distractorNote": ""
+    },
+    {
+     "text": "Slaked lime with chlorine",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Slaked lime reacts with chlorine: Ca(OH)2 + Cl2 → CaOCl2 + H2O.\nThe product is bleaching powder.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Compartment 2024"
+   ]
+  },
+  {
+   "id": "10-sci-02-010-mcq",
+   "chapterNo": 2,
+   "chapterTitle": "Acids Bases and Salts",
+   "stem": "Consider the following compounds: FeSO4; CuSO4; CaSO4; Na2CO3\nThe compound having maximum number of water of crystallisation in its crystalline form in one molecule is:",
+   "options": [
+    {
+     "text": "FeSO4",
+     "distractorNote": ""
+    },
+    {
+     "text": "CuSO4",
+     "distractorNote": ""
+    },
+    {
+     "text": "CaSO4",
+     "distractorNote": ""
+    },
+    {
+     "text": "Na2CO3",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Washing soda is Na2CO3·10H2O, which has 10 molecules of water.\nFeSO4·7H2O, CuSO4·5H2O and CaSO4·2H2O have fewer.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Board 2024"
+   ]
+  },
+  {
+   "id": "10-sci-02-011-mcq",
+   "chapterNo": 2,
+   "chapterTitle": "Acids Bases and Salts",
+   "stem": "Select a pair of natural indicator from the following:",
+   "options": [
+    {
+     "text": "Litmus and methyl orange",
+     "distractorNote": ""
+    },
+    {
+     "text": "Turmeric and Litmus",
+     "distractorNote": ""
+    },
+    {
+     "text": "Phenolphthalein and methyl orange",
+     "distractorNote": ""
+    },
+    {
+     "text": "Methyl orange and Turmeric",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Turmeric and litmus are obtained from natural sources.\nMethyl orange and phenolphthalein are synthetic indicators.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Board 2024"
+   ]
+  },
+  {
+   "id": "10-sci-02-012-mcq",
+   "chapterNo": 2,
+   "chapterTitle": "Acids Bases and Salts",
+   "stem": "Methyl orange is added to dilute hydrochloric acid and to aqueous sodium hydroxide. What is the colour of the methyl orange in each solution?",
+   "options": [
+    {
+     "text": "Orange in HCl, red in NaOH",
+     "distractorNote": ""
+    },
+    {
+     "text": "Red in HCl, yellow in NaOH",
+     "distractorNote": ""
+    },
+    {
+     "text": "Red in HCl, orange in NaOH",
+     "distractorNote": ""
+    },
+    {
+     "text": "Yellow in HCl, red in NaOH",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Methyl orange is red in acid and yellow in base.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Sample Paper 2025"
+   ]
+  },
+  {
+   "id": "10-sci-02-013-mcq",
+   "chapterNo": 2,
+   "chapterTitle": "Acids Bases and Salts",
+   "stem": "Which of the following substances when dissolved in equal volume of water, will have the highest pH value?",
+   "options": [
+    {
+     "text": "Sulphuric acid",
+     "distractorNote": ""
+    },
+    {
+     "text": "Acetic acid",
+     "distractorNote": ""
+    },
+    {
+     "text": "Magnesium hydroxide",
+     "distractorNote": ""
+    },
+    {
+     "text": "Sodium hydroxide",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "NaOH is a strong, highly soluble base, so its solution has the highest pH.\nMg(OH)2 is only sparingly soluble.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Sample Paper 2025"
+   ]
+  },
+  {
+   "id": "10-sci-02-014-mcq",
+   "chapterNo": 2,
+   "chapterTitle": "Acids Bases and Salts",
+   "stem": "When excess of carbon dioxide is passed through lime water, the milkiness disappears because",
+   "options": [
+    {
+     "text": "water soluble calcium carbonate converts to water soluble calcium bicarbonate.",
+     "distractorNote": ""
+    },
+    {
+     "text": "insoluble calcium carbonate converts to water soluble calcium bicarbonate.",
+     "distractorNote": ""
+    },
+    {
+     "text": "water soluble calcium carbonate converts to insoluble calcium bicarbonate.",
+     "distractorNote": ""
+    },
+    {
+     "text": "insoluble calcium carbonate converts to insoluble calcium bicarbonate.",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Ca(OH)2 + CO2 → CaCO3↓ + H2O makes lime water milky.\nWith excess CO2: CaCO3 + H2O + CO2 → Ca(HCO3)2, which dissolves, so the milkiness goes.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Sample Paper 2025"
+   ]
+  },
+  {
+   "id": "10-sci-03-001-mcq",
+   "chapterNo": 3,
+   "chapterTitle": "Metals and Non-Metals",
+   "stem": "The products formed when Aluminium and Magnesium are burnt in the presence of air respectively are :",
+   "options": [
+    {
+     "text": "Al3O4 and MgO2",
+     "distractorNote": ""
+    },
+    {
+     "text": "Al2O3 and MgO",
+     "distractorNote": ""
+    },
+    {
+     "text": "Al3O4 and MgO",
+     "distractorNote": ""
+    },
+    {
+     "text": "Al2O3 and MgO2",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Aluminium forms Al2O3 (4Al + 3O2 → 2Al2O3).\nMagnesium forms MgO (2Mg + O2 → 2MgO).",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Board 2025"
+   ]
+  },
+  {
+   "id": "10-sci-03-002-mcq",
+   "chapterNo": 3,
+   "chapterTitle": "Metals and Non-Metals",
+   "stem": "The metals obtained from their molten chlorides by the process of electrolytic reduction are :",
+   "options": [
+    {
+     "text": "Gold and silver",
+     "distractorNote": ""
+    },
+    {
+     "text": "Calcium and magnesium",
+     "distractorNote": ""
+    },
+    {
+     "text": "Aluminium and silver",
+     "distractorNote": ""
+    },
+    {
+     "text": "Sodium and iron",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Calcium and magnesium are highly reactive metals, so they are obtained by electrolytic reduction of their molten chlorides.\nGold and silver occur in the native state and are not extracted this way.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Board 2025"
+   ]
+  },
+  {
+   "id": "10-sci-03-003-mcq",
+   "chapterNo": 3,
+   "chapterTitle": "Metals and Non-Metals",
+   "stem": "Aluminium powder is used in thermit welding because :",
+   "options": [
+    {
+     "text": "Its reaction with iron is highly exothermic.",
+     "distractorNote": ""
+    },
+    {
+     "text": "When it is heated with iron (III) oxide, molten iron is obtained.",
+     "distractorNote": ""
+    },
+    {
+     "text": "When it is heated with iron (III) oxide, molten aluminium oxide is obtained to join railway tracks.",
+     "distractorNote": ""
+    },
+    {
+     "text": "Its melting point is low as compared to iron and a molten alloy of iron and aluminium is formed on heating which is used to join railway tracks.",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Thermit welding uses the reaction Fe2O3 + 2Al → Al2O3 + 2Fe + heat.\nThe heat is so large that iron forms in the molten state and joins the rail tracks.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Board 2025"
+   ]
+  },
+  {
+   "id": "10-sci-03-004-mcq",
+   "chapterNo": 3,
+   "chapterTitle": "Metals and Non-Metals",
+   "stem": "The most malleable metals are :",
+   "options": [
+    {
+     "text": "Iron and gold",
+     "distractorNote": ""
+    },
+    {
+     "text": "Copper and silver",
+     "distractorNote": ""
+    },
+    {
+     "text": "Silver and gold",
+     "distractorNote": ""
+    },
+    {
+     "text": "Gold and copper",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "Gold and silver are the most malleable metals.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Compartment 2025"
+   ]
+  },
+  {
+   "id": "10-sci-03-005-mcq",
+   "chapterNo": 3,
+   "chapterTitle": "Metals and Non-Metals",
+   "stem": "Assertion (A): Hydrogen gas is not evolved when a metal reacts with nitric acid.\nReason (R): Nitric acid is a strong reducing agent and reduces the hydrogen produced in the reaction to water.",
+   "options": [
+    {
+     "text": "Both A and R are true, and R is the correct explanation of A.",
+     "distractorNote": ""
+    },
+    {
+     "text": "Both A and R are true, but R is not the correct explanation of A.",
+     "distractorNote": ""
+    },
+    {
+     "text": "A is true, but R is false.",
+     "distractorNote": ""
+    },
+    {
+     "text": "A is false, but R is true.",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "A is true: hydrogen is generally not evolved when metals react with nitric acid.\nR is false: nitric acid is a strong oxidising agent, which oxidises the hydrogen produced to water.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Board 2025"
+   ]
+  },
+  {
+   "id": "10-sci-03-006-mcq",
+   "chapterNo": 3,
+   "chapterTitle": "Metals and Non-Metals",
+   "stem": "Oxides of aluminium and zinc are :",
+   "options": [
+    {
+     "text": "Acidic",
+     "distractorNote": ""
+    },
+    {
+     "text": "Amphoteric",
+     "distractorNote": ""
+    },
+    {
+     "text": "Basic",
+     "distractorNote": ""
+    },
+    {
+     "text": "Neutral",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Aluminium oxide and zinc oxide react with both acids and bases to form salt and water, so they are amphoteric.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Compartment 2025"
+   ]
+  },
+  {
+   "id": "10-sci-03-007-mcq",
+   "chapterNo": 3,
+   "chapterTitle": "Metals and Non-Metals",
+   "stem": "A metal, M, displaces iron from aqueous solution of ferrous sulphate but fails to do so in case of aqueous solution of aluminium sulphate. The metal M is",
+   "options": [
+    {
+     "text": "Magnesium",
+     "distractorNote": ""
+    },
+    {
+     "text": "Copper",
+     "distractorNote": ""
+    },
+    {
+     "text": "Lead",
+     "distractorNote": ""
+    },
+    {
+     "text": "Zinc",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "M is more reactive than iron but less reactive than aluminium, which fits zinc.\nMagnesium would displace aluminium too; copper and lead cannot displace iron.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Board 2025"
+   ]
+  },
+  {
+   "id": "10-sci-03-008-mcq",
+   "chapterNo": 3,
+   "chapterTitle": "Metals and Non-Metals",
+   "stem": "A metal, 'X', on treatment with sodium hydroxide liberates a gas 'G'. It also liberates the same gas, 'G' on treatment with dilute sulphuric acid. Based on above information, 'X' and 'G' respectively are",
+   "options": [
+    {
+     "text": "Copper and Sulphur dioxide",
+     "distractorNote": ""
+    },
+    {
+     "text": "Zinc and Sulphur dioxide",
+     "distractorNote": ""
+    },
+    {
+     "text": "Zinc and Hydrogen",
+     "distractorNote": ""
+    },
+    {
+     "text": "Copper and Hydrogen",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "Zinc reacts with both NaOH and dilute H2SO4 to give hydrogen gas.\nCopper does not react with either.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Board 2025"
+   ]
+  },
+  {
+   "id": "10-sci-03-009-mcq",
+   "chapterNo": 3,
+   "chapterTitle": "Metals and Non-Metals",
+   "stem": "During electrolytic refining of copper, the anode, the cathode and the electrolyte used respectively are",
+   "options": [
+    {
+     "text": "Impure copper, pure copper, acidified copper sulphate solution",
+     "distractorNote": ""
+    },
+    {
+     "text": "Pure copper, impure copper, sulphuric acid",
+     "distractorNote": ""
+    },
+    {
+     "text": "Pure copper, impure copper, acidified copper sulphate solution",
+     "distractorNote": ""
+    },
+    {
+     "text": "Impure copper, pure copper, distilled water",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "The anode is impure copper, the cathode is a thin strip of pure copper, and the electrolyte is acidified copper sulphate solution.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Board 2025"
+   ]
+  },
+  {
+   "id": "10-sci-03-010-mcq",
+   "chapterNo": 3,
+   "chapterTitle": "Metals and Non-Metals",
+   "stem": "The oxide which can react with HCl as well as KOH to give corresponding salt and water is",
+   "options": [
+    {
+     "text": "CuO",
+     "distractorNote": ""
+    },
+    {
+     "text": "Al2O3",
+     "distractorNote": ""
+    },
+    {
+     "text": "Na2O",
+     "distractorNote": ""
+    },
+    {
+     "text": "K2O",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Al2O3 is amphoteric, reacting with both acids and bases.\nThe other oxides are basic.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Board 2024"
+   ]
+  },
+  {
+   "id": "10-sci-03-011-mcq",
+   "chapterNo": 3,
+   "chapterTitle": "Metals and Non-Metals",
+   "stem": "Consider the following cases:\n(a) CaSO4 + Al  (b) CuSO4 + Ca  (c) FeSO4 + Cu  (d) ZnSO4 + Mg\nThe cases in which new products will form are -",
+   "options": [
+    {
+     "text": "(a) and (b)",
+     "distractorNote": ""
+    },
+    {
+     "text": "(b) and (c)",
+     "distractorNote": ""
+    },
+    {
+     "text": "(c) and (d)",
+     "distractorNote": ""
+    },
+    {
+     "text": "(b) and (d)",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "A metal displaces another only if it is more reactive.\nCa displaces Cu (b) and Mg displaces Zn (d); Al cannot displace Ca and Cu cannot displace Fe.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Board 2024"
+   ]
+  },
+  {
+   "id": "10-sci-03-012-mcq",
+   "chapterNo": 3,
+   "chapterTitle": "Metals and Non-Metals",
+   "stem": "Assertion (A): A piece of Zinc metal gets reddish brown coating when kept in copper sulphate solution for some time.\nReason (R): Copper is more reactive metal than Zinc.",
+   "options": [
+    {
+     "text": "Both A and R are true, and R is the correct explanation of A.",
+     "distractorNote": ""
+    },
+    {
+     "text": "Both A and R are true, but R is not the correct explanation of A.",
+     "distractorNote": ""
+    },
+    {
+     "text": "A is true, but R is false.",
+     "distractorNote": ""
+    },
+    {
+     "text": "A is false, but R is true.",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "A is true: zinc displaces copper, which deposits as a reddish-brown coating.\nR is false: zinc is more reactive than copper.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Board 2024"
+   ]
+  },
+  {
+   "id": "10-sci-03-013-mcq",
+   "chapterNo": 3,
+   "chapterTitle": "Metals and Non-Metals",
+   "stem": "Four statements about the reactions of oxides with dilute hydrochloric acid and aqueous sodium hydroxide are listed. I. Aluminium oxide reacts with both dilute hydrochloric acid and aqueous sodium hydroxide. II. Calcium oxide reacts with dilute hydrochloric acid and aqueous sodium hydroxide. III. Zinc oxide reacts with both dilute hydrochloric acid and aqueous sodium hydroxide. IV. Sulphur dioxide does not react with either dilute hydrochloric acid or aqueous sodium hydroxide. Which statements are correct?",
+   "options": [
+    {
+     "text": "I and II",
+     "distractorNote": ""
+    },
+    {
+     "text": "I and III",
+     "distractorNote": ""
+    },
+    {
+     "text": "II and IV",
+     "distractorNote": ""
+    },
+    {
+     "text": "III and IV",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Al2O3 and ZnO are amphoteric, so I and III are correct.\nCaO is basic and does not react with NaOH; SO2 is acidic and reacts with NaOH.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Sample Paper 2025"
+   ]
+  },
+  {
+   "id": "10-sci-03-014-mcq",
+   "chapterNo": 3,
+   "chapterTitle": "Metals and Non-Metals",
+   "stem": "An iron nail is added to each of the two test tubes 'P' and 'Q' containing aqueous copper (II) sulphate, and aqueous silver nitrate respectively. Which of the following observation is correct?",
+   "options": [
+    {
+     "text": "In test tube 'P' iron nail is coated with a blue coating and in test tube 'Q' there is no reaction.",
+     "distractorNote": ""
+    },
+    {
+     "text": "Iron nail is coated with a brown coating in test tube 'P' and silver coating in test tube 'Q'.",
+     "distractorNote": ""
+    },
+    {
+     "text": "There is no reaction in either of the test tubes 'P' or 'Q'.",
+     "distractorNote": ""
+    },
+    {
+     "text": "There is no reaction in test tube 'P' but a silver coating on iron nail is seen in test tube 'Q'.",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Iron is more reactive than both copper and silver.\nIt displaces copper (brown coating) from CuSO4 and silver (silvery coating) from AgNO3.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Sample Paper 2025"
+   ]
+  },
+  {
+   "id": "10-sci-04-001-mcq",
+   "chapterNo": 4,
+   "chapterTitle": "Carbon and Its Compounds",
+   "stem": "Choose the incorrect statement about the common reaction used in hydrogenation of vegetable oils.",
+   "options": [
+    {
+     "text": "It is an addition reaction.",
+     "distractorNote": ""
+    },
+    {
+     "text": "It takes place in the presence of nickel or palladium catalyst.",
+     "distractorNote": ""
+    },
+    {
+     "text": "The product contains only single bonds between carbon atoms.",
+     "distractorNote": ""
+    },
+    {
+     "text": "It is an addition reaction which occurs in the presence of an acid catalyst.",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Hydrogenation of vegetable oils is an addition reaction with nickel or palladium catalyst, giving saturated compounds.\nIt does not need an acid catalyst, so (D) is the incorrect statement.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Board 2025"
+   ]
+  },
+  {
+   "id": "10-sci-04-002-mcq",
+   "chapterNo": 4,
+   "chapterTitle": "Carbon and Its Compounds",
+   "stem": "Assertion (A): Soaps do not form lather (foam) with hard water.\nReason (R): Hard water has calcium and magnesium salts dissolved in it which on reacting with soap form scum.",
+   "options": [
+    {
+     "text": "Both A and R are true, and R is the correct explanation of A.",
+     "distractorNote": ""
+    },
+    {
+     "text": "Both A and R are true, but R is not the correct explanation of A.",
+     "distractorNote": ""
+    },
+    {
+     "text": "A is true, but R is false.",
+     "distractorNote": ""
+    },
+    {
+     "text": "A is false, but R is true.",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Soap reacts with the calcium and magnesium salts of hard water to form insoluble scum, so little lather forms.\nBoth A and R are true and R explains A.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Compartment 2024"
+   ]
+  },
+  {
+   "id": "10-sci-04-003-mcq",
+   "chapterNo": 4,
+   "chapterTitle": "Carbon and Its Compounds",
+   "stem": "The number of covalent bond(s) present in a nitrogen molecule is/are : (Atomic number of nitrogen is 7)",
+   "options": [
+    {
+     "text": "1",
+     "distractorNote": ""
+    },
+    {
+     "text": "3",
+     "distractorNote": ""
+    },
+    {
+     "text": "5",
+     "distractorNote": ""
+    },
+    {
+     "text": "7",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "In N2 the atoms share three pairs of electrons, giving a triple bond (3 covalent bonds).",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Compartment 2025"
+   ]
+  },
+  {
+   "id": "10-sci-04-004-mcq",
+   "chapterNo": 4,
+   "chapterTitle": "Carbon and Its Compounds",
+   "stem": "A hydrocarbon which contains two C – C single bonds and one C ≡ C triple bond is :",
+   "options": [
+    {
+     "text": "Ethyne",
+     "distractorNote": ""
+    },
+    {
+     "text": "Propyne",
+     "distractorNote": ""
+    },
+    {
+     "text": "Butyne",
+     "distractorNote": ""
+    },
+    {
+     "text": "Benzene",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "A C≡C bond with two C–C single bonds means four carbons: CH≡C–CH2–CH3, which is butyne.\nPropyne has only one C–C single bond.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Compartment 2024"
+   ]
+  },
+  {
+   "id": "10-sci-04-005-mcq",
+   "chapterNo": 4,
+   "chapterTitle": "Carbon and Its Compounds",
+   "stem": "Assertion (A): Carbon and its compounds are our major sources of fuels.\nReason (R): Most of the carbon compounds on burning release a large amount of heat and light.",
+   "options": [
+    {
+     "text": "Both A and R are true, and R is the correct explanation of A.",
+     "distractorNote": ""
+    },
+    {
+     "text": "Both A and R are true, but R is not the correct explanation of A.",
+     "distractorNote": ""
+    },
+    {
+     "text": "A is true, but R is false.",
+     "distractorNote": ""
+    },
+    {
+     "text": "A is false, but R is true.",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Both are true, and R explains A: carbon compounds burn to give heat and light, so they are used as fuels.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Board 2025"
+   ]
+  },
+  {
+   "id": "10-sci-04-006-mcq",
+   "chapterNo": 4,
+   "chapterTitle": "Carbon and Its Compounds",
+   "stem": "Carbon compounds:\n(i) are good conductors of electricity.\n(ii) are bad conductors of electricity.\n(iii) have strong forces of attraction between their molecules.\n(iv) have weak forces of attraction between their molecules.\nThe correct statements are:",
+   "options": [
+    {
+     "text": "(i) and (ii)",
+     "distractorNote": ""
+    },
+    {
+     "text": "(ii) and (iii)",
+     "distractorNote": ""
+    },
+    {
+     "text": "(ii) and (iv)",
+     "distractorNote": ""
+    },
+    {
+     "text": "(i) and (iii)",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "Carbon compounds are covalent: they have no ions, so they are bad conductors, and have weak forces between molecules, so low melting and boiling points.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Board 2024"
+   ]
+  },
+  {
+   "id": "10-sci-04-007-mcq",
+   "chapterNo": 4,
+   "chapterTitle": "Carbon and Its Compounds",
+   "stem": "Assertion (A): C4H8, C4H6 and C4H10 are members of the same homologous series\nReason (R): C4H8, C4H6, C3H4, C3H6, C2H4, C2H2 are unsaturated hydrocarbons.",
+   "options": [
+    {
+     "text": "Both A and R are true, and R is the correct explanation of A.",
+     "distractorNote": ""
+    },
+    {
+     "text": "Both A and R are true, but R is not the correct explanation of A.",
+     "distractorNote": ""
+    },
+    {
+     "text": "A is true, but R is false.",
+     "distractorNote": ""
+    },
+    {
+     "text": "A is false, but R is true.",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "C4H8, C4H6 and C4H10 belong to alkene, alkyne and alkane series, so A is false.\nAll the compounds listed in R have double or triple bonds, so R is true.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Sample Paper 2025"
+   ]
+  },
+  {
+   "id": "10-sci-05-001-mcq",
+   "chapterNo": 5,
+   "chapterTitle": "Life Processes",
+   "stem": "The breakdown of glucose has taken the following pathway : Glucose –[a]→ Pyruvate + Energy –[b]→ Lactic acid + Energy The sites 'a' and 'b' respectively are :",
+   "options": [
+    {
+     "text": "Mitochondria and Oxygen deficient muscle cells",
+     "distractorNote": ""
+    },
+    {
+     "text": "Cytoplasm and Oxygen rich muscle cells",
+     "distractorNote": ""
+    },
+    {
+     "text": "Cytoplasm and Yeast cells",
+     "distractorNote": ""
+    },
+    {
+     "text": "Cytoplasm and Oxygen deficient muscle cells",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Glucose is first broken into pyruvate in the cytoplasm (site a).\nIn oxygen-deficient muscle cells, pyruvate is converted to lactic acid (site b).",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Board 2025"
+   ]
+  },
+  {
+   "id": "10-sci-05-002-mcq",
+   "chapterNo": 5,
+   "chapterTitle": "Life Processes",
+   "stem": "The valves in the human heart ensure that : (i) Oxygen-rich blood flows from left atrium to left ventricle only. (ii) Deoxygenated blood flows from left atrium to left ventricle only. (iii) Oxygen-rich blood flows from right atrium to right ventricle only. (iv) Deoxygenated blood flows from right atrium to right ventricle only.",
+   "options": [
+    {
+     "text": "(i) and (iii)",
+     "distractorNote": ""
+    },
+    {
+     "text": "(ii) and (iv)",
+     "distractorNote": ""
+    },
+    {
+     "text": "(i) and (iv)",
+     "distractorNote": ""
+    },
+    {
+     "text": "(ii) and (iii)",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "The valves keep blood flowing one way. Oxygen-rich blood moves from the left atrium to the left ventricle only (i), and deoxygenated blood from the right atrium to the right ventricle only (iv).",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Compartment 2025"
+   ]
+  },
+  {
+   "id": "10-sci-05-003-mcq",
+   "chapterNo": 5,
+   "chapterTitle": "Life Processes",
+   "stem": "The essential element taken up from the soil by the plants to synthesize proteins is:",
+   "options": [
+    {
+     "text": "Phosphorus",
+     "distractorNote": ""
+    },
+    {
+     "text": "Nitrogen",
+     "distractorNote": ""
+    },
+    {
+     "text": "Iron",
+     "distractorNote": ""
+    },
+    {
+     "text": "Magnesium",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Nitrogen is needed to make amino acids and proteins.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Board 2025"
+   ]
+  },
+  {
+   "id": "10-sci-05-004-mcq",
+   "chapterNo": 5,
+   "chapterTitle": "Life Processes",
+   "stem": "Select TRUE statements about lymph from the following:\nA. Lymph vessels carry lymph through the body and finally open into larger arteries.\nB. Lymph contains some amount of plasma, proteins and blood cells.\nC. Lymph contains some amount of plasma, proteins and red blood cells.\nD. Lymph vessels carry lymph through the body and finally open into larger veins.\nThe true statements are:",
+   "options": [
+    {
+     "text": "A and B",
+     "distractorNote": ""
+    },
+    {
+     "text": "B and D",
+     "distractorNote": ""
+    },
+    {
+     "text": "A and C",
+     "distractorNote": ""
+    },
+    {
+     "text": "C and D",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Lymph has plasma, proteins and white blood cells, and the lymph vessels open into larger veins.\nLymph has no red blood cells.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Board 2025"
+   ]
+  },
+  {
+   "id": "10-sci-05-005-mcq",
+   "chapterNo": 5,
+   "chapterTitle": "Life Processes",
+   "stem": "Listed below are the steps of nutrition in Amoeba. Select the correct sequence of these steps:\n(i) Diffusion of simple nutrients into cytoplasm\n(ii) Food vacuole formation\n(iii) Formation of finger like temporary extensions of cell surface\n(iv) Complex substances broken to simpler ones\n(v) Undigested material thrown out of the cell surface",
+   "options": [
+    {
+     "text": "(iv), (i), (ii), (iii), (v)",
+     "distractorNote": ""
+    },
+    {
+     "text": "(iii), (ii), (iv), (i), (v)",
+     "distractorNote": ""
+    },
+    {
+     "text": "(ii), (i), (iv), (v), (iii)",
+     "distractorNote": ""
+    },
+    {
+     "text": "(iii), (iv), (i), (ii), (v)",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Amoeba extends pseudopodia, engulfs food in a vacuole, digests it, absorbs the nutrients, and expels the rest.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Board 2025"
+   ]
+  },
+  {
+   "id": "10-sci-05-006-mcq",
+   "chapterNo": 5,
+   "chapterTitle": "Life Processes",
+   "stem": "In aerobic respiration, the steps are: breakdown of glucose to pyruvate and its further conversion to carbon dioxide. Both processes respectively occur in -",
+   "options": [
+    {
+     "text": "Vacuole and Cytoplasm",
+     "distractorNote": ""
+    },
+    {
+     "text": "Chloroplast and Mitochondria",
+     "distractorNote": ""
+    },
+    {
+     "text": "Mitochondria and Cytoplasm",
+     "distractorNote": ""
+    },
+    {
+     "text": "Cytoplasm and Mitochondria",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Glucose breaks into pyruvate in the cytoplasm; pyruvate is oxidised to CO2 in the mitochondria.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Board 2025"
+   ]
+  },
+  {
+   "id": "10-sci-05-007-mcq",
+   "chapterNo": 5,
+   "chapterTitle": "Life Processes",
+   "stem": "The basic filtration unit of the excretory system in human beings is:",
+   "options": [
+    {
+     "text": "Nephron",
+     "distractorNote": ""
+    },
+    {
+     "text": "Urethra",
+     "distractorNote": ""
+    },
+    {
+     "text": "Neuron",
+     "distractorNote": ""
+    },
+    {
+     "text": "Urinary bladder",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "The nephron filters the blood in the kidney.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Board 2025"
+   ]
+  },
+  {
+   "id": "10-sci-05-008-mcq",
+   "chapterNo": 5,
+   "chapterTitle": "Life Processes",
+   "stem": "In human alimentary canal, the digestive juice secreted by the gastric glands are",
+   "options": [
+    {
+     "text": "Bile, Trypsin, Pepsin",
+     "distractorNote": ""
+    },
+    {
+     "text": "Hydrochloric acid, Pepsin, Mucus",
+     "distractorNote": ""
+    },
+    {
+     "text": "Lipase, Bile, Mucus",
+     "distractorNote": ""
+    },
+    {
+     "text": "Salivary amylase, Pepsin, Bile",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Gastric glands secrete hydrochloric acid, pepsin and mucus.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Board 2025"
+   ]
+  },
+  {
+   "id": "10-sci-05-009-mcq",
+   "chapterNo": 5,
+   "chapterTitle": "Life Processes",
+   "stem": "Select the group in which all organisms have the same mode of nutrition.",
+   "options": [
+    {
+     "text": "Cuscuta, yeast, legumes, leeches and tapeworm",
+     "distractorNote": ""
+    },
+    {
+     "text": "Cactus, ticks, lice, leeches and cow",
+     "distractorNote": ""
+    },
+    {
+     "text": "Cuscuta, ticks, lice, leeches and tapeworm",
+     "distractorNote": ""
+    },
+    {
+     "text": "Cactus, grass, lice, lion and tapeworm",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "Cuscuta, ticks, lice, leeches and tapeworm are all parasites.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Sample Paper 2025"
+   ]
+  },
+  {
+   "id": "10-sci-05-010-mcq",
+   "chapterNo": 5,
+   "chapterTitle": "Life Processes",
+   "stem": "Which of the following options indicates the products formed after breakdown of the glucose in our muscle cells when there is lack of oxygen?",
+   "options": [
+    {
+     "text": "Ethanol + carbon dioxide + Energy",
+     "distractorNote": ""
+    },
+    {
+     "text": "Lactic acid + Energy",
+     "distractorNote": ""
+    },
+    {
+     "text": "Lactic acid + carbon monoxide + Energy",
+     "distractorNote": ""
+    },
+    {
+     "text": "Carbon dioxide + Water + Energy",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Without oxygen, pyruvate in muscle cells is converted to lactic acid with release of energy.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Sample Paper 2025"
+   ]
+  },
+  {
+   "id": "10-sci-06-001-mcq",
+   "chapterNo": 6,
+   "chapterTitle": "Control and Coordination",
+   "stem": "The part of the hindbrain present immediately above the medulla is :",
+   "options": [
+    {
+     "text": "Cerebellum",
+     "distractorNote": ""
+    },
+    {
+     "text": "Pons",
+     "distractorNote": ""
+    },
+    {
+     "text": "Cerebrum",
+     "distractorNote": ""
+    },
+    {
+     "text": "Spinal cord",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "The pons lies in the hindbrain just above the medulla.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Compartment 2025"
+   ]
+  },
+  {
+   "id": "10-sci-06-002-mcq",
+   "chapterNo": 6,
+   "chapterTitle": "Control and Coordination",
+   "stem": "The plant hormone whose concentration stimulates the cells to grow longer on the side of the shoot which is away from light is :",
+   "options": [
+    {
+     "text": "Cytokinins",
+     "distractorNote": ""
+    },
+    {
+     "text": "Gibberellins",
+     "distractorNote": ""
+    },
+    {
+     "text": "Adrenaline",
+     "distractorNote": ""
+    },
+    {
+     "text": "Auxins",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Auxin collects on the shaded side of the shoot and makes those cells elongate more, so the shoot bends towards light.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Board 2025"
+   ]
+  },
+  {
+   "id": "10-sci-06-003-mcq",
+   "chapterNo": 6,
+   "chapterTitle": "Control and Coordination",
+   "stem": "Assertion (A): In our actions of writing or talking, our nervous system communicates with the muscles.\nReason (R): Cranial nerves and spinal nerves form the peripheral nervous system.",
+   "options": [
+    {
+     "text": "Both A and R are true, and R is the correct explanation of A.",
+     "distractorNote": ""
+    },
+    {
+     "text": "Both A and R are true, but R is not the correct explanation of A.",
+     "distractorNote": ""
+    },
+    {
+     "text": "A is true, but R is false.",
+     "distractorNote": ""
+    },
+    {
+     "text": "A is false, but R is true.",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "A is true: nerves link the nervous system to muscles when we write or speak.\nR is also true, but cranial and spinal nerves forming the peripheral system does not explain A.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Board 2025"
+   ]
+  },
+  {
+   "id": "10-sci-06-004-mcq",
+   "chapterNo": 6,
+   "chapterTitle": "Control and Coordination",
+   "stem": "A doctor advised a person to take an injection of insulin because :",
+   "options": [
+    {
+     "text": "his heart was beating slowly.",
+     "distractorNote": ""
+    },
+    {
+     "text": "his blood pressure was low.",
+     "distractorNote": ""
+    },
+    {
+     "text": "he was looking short in height.",
+     "distractorNote": ""
+    },
+    {
+     "text": "his pancreas was not secreting the required hormone in proper amounts.",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Insulin is made by the pancreas and controls blood sugar; the person's pancreas was not making enough.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Compartment 2024"
+   ]
+  },
+  {
+   "id": "10-sci-06-005-mcq",
+   "chapterNo": 6,
+   "chapterTitle": "Control and Coordination",
+   "stem": "The plant hormones promoting rapid cell division in seeds and wilting of leaves respectively are",
+   "options": [
+    {
+     "text": "Auxins and Abscisic acid",
+     "distractorNote": ""
+    },
+    {
+     "text": "Cytokinins and Abscisic acid",
+     "distractorNote": ""
+    },
+    {
+     "text": "Gibberellins and Auxins",
+     "distractorNote": ""
+    },
+    {
+     "text": "Abscisic acid and Gibberellins",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Cytokinins promote cell division, and abscisic acid causes wilting of leaves.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Board 2025"
+   ]
+  },
+  {
+   "id": "10-sci-06-006-mcq",
+   "chapterNo": 6,
+   "chapterTitle": "Control and Coordination",
+   "stem": "A pair of endocrine glands located in the human brain is",
+   "options": [
+    {
+     "text": "Parathyroid and Pituitary",
+     "distractorNote": ""
+    },
+    {
+     "text": "Pineal and Thymus",
+     "distractorNote": ""
+    },
+    {
+     "text": "Hypothalamus and Thymus",
+     "distractorNote": ""
+    },
+    {
+     "text": "Hypothalamus and Pineal",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "The hypothalamus and the pineal gland are both located in the brain.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Board 2025"
+   ]
+  },
+  {
+   "id": "10-sci-06-007-mcq",
+   "chapterNo": 6,
+   "chapterTitle": "Control and Coordination",
+   "stem": "Select from the following a plant hormone which promotes cell division.",
+   "options": [
+    {
+     "text": "Gibberellins",
+     "distractorNote": ""
+    },
+    {
+     "text": "Auxins",
+     "distractorNote": ""
+    },
+    {
+     "text": "Abscissic Acid",
+     "distractorNote": ""
+    },
+    {
+     "text": "Cytokinins",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Cytokinins promote cell division, especially in fruits and seeds.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Board 2024"
+   ]
+  },
+  {
+   "id": "10-sci-06-008-mcq",
+   "chapterNo": 6,
+   "chapterTitle": "Control and Coordination",
+   "stem": "Select out of the following a gland which does NOT occur as a pair in the human body:",
+   "options": [
+    {
+     "text": "Pituitary",
+     "distractorNote": ""
+    },
+    {
+     "text": "Ovary",
+     "distractorNote": ""
+    },
+    {
+     "text": "Testis",
+     "distractorNote": ""
+    },
+    {
+     "text": "Adrenal",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "The pituitary is a single gland; ovaries, testes and adrenals occur in pairs.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Board 2024"
+   ]
+  },
+  {
+   "id": "10-sci-06-009-mcq",
+   "chapterNo": 6,
+   "chapterTitle": "Control and Coordination",
+   "stem": "Which of the following is a correct combination of function and part of the brain?",
+   "options": [
+    {
+     "text": "Posture and balance: Cerebrum",
+     "distractorNote": ""
+    },
+    {
+     "text": "Salivation: Medulla in midbrain",
+     "distractorNote": ""
+    },
+    {
+     "text": "Hunger: Pons in hindbrain",
+     "distractorNote": ""
+    },
+    {
+     "text": "Blood pressure: Medulla in hindbrain",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "The medulla in the hindbrain controls involuntary actions such as blood pressure.\nPosture and balance are controlled by the cerebellum, and hunger by the forebrain.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Sample Paper 2025"
+   ]
+  },
+  {
+   "id": "10-sci-06-010-mcq",
+   "chapterNo": 6,
+   "chapterTitle": "Control and Coordination",
+   "stem": "The blood glucose level in a patient was very high. It may be due to inadequate secretion of:",
+   "options": [
+    {
+     "text": "growth hormone from pituitary gland",
+     "distractorNote": ""
+    },
+    {
+     "text": "oestrogen from ovary",
+     "distractorNote": ""
+    },
+    {
+     "text": "insulin from pituitary gland",
+     "distractorNote": ""
+    },
+    {
+     "text": "insulin from pancreas",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Insulin from the pancreas lowers blood glucose; too little insulin leaves glucose high.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Sample Paper 2025"
+   ]
+  },
+  {
+   "id": "10-sci-07-001-mcq",
+   "chapterNo": 7,
+   "chapterTitle": "How do Organisms Reproduce",
+   "stem": "The end product of meiosis in a reproductive cell in plants is :",
+   "options": [
+    {
+     "text": "Zygote",
+     "distractorNote": ""
+    },
+    {
+     "text": "Pollen grains",
+     "distractorNote": ""
+    },
+    {
+     "text": "Sperms",
+     "distractorNote": ""
+    },
+    {
+     "text": "Egg",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Meiosis in the pollen mother cells of a flower produces haploid pollen grains.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Compartment 2025"
+   ]
+  },
+  {
+   "id": "10-sci-07-002-mcq",
+   "chapterNo": 7,
+   "chapterTitle": "How do Organisms Reproduce",
+   "stem": "The correct/true statement(s) for a bisexual flower is/are : (i) They possess both stamen and pistil. (ii) They possess either stamen or pistil. (iii) They exhibit either self-pollination or cross-pollination. (iv) They cannot produce fruits on their own.",
+   "options": [
+    {
+     "text": "(i) only",
+     "distractorNote": ""
+    },
+    {
+     "text": "(iv) only",
+     "distractorNote": ""
+    },
+    {
+     "text": "(i) and (iii)",
+     "distractorNote": ""
+    },
+    {
+     "text": "(i) and (iv)",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "A bisexual flower has both stamens and pistil (i), and can be self-pollinated or cross-pollinated (iii).\nIt can produce fruits on its own, so (iv) is wrong.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Board 2025"
+   ]
+  },
+  {
+   "id": "10-sci-07-003-mcq",
+   "chapterNo": 7,
+   "chapterTitle": "How do Organisms Reproduce",
+   "stem": "Bryophyllum produces new plant through :",
+   "options": [
+    {
+     "text": "Apical buds formed on the tip of the plant",
+     "distractorNote": ""
+    },
+    {
+     "text": "Vegetative buds produced in the notches of the leaf",
+     "distractorNote": ""
+    },
+    {
+     "text": "Flowers produced in the notches of the branches",
+     "distractorNote": ""
+    },
+    {
+     "text": "Fruits formed on the branches of the plant",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Bryophyllum forms tiny plantlets from buds in the notches of its leaves.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Board 2025"
+   ]
+  },
+  {
+   "id": "10-sci-07-004-mcq",
+   "chapterNo": 7,
+   "chapterTitle": "How do Organisms Reproduce",
+   "stem": "Plants like rose and banana have lost the capacity to produce:",
+   "options": [
+    {
+     "text": "flowers",
+     "distractorNote": ""
+    },
+    {
+     "text": "buds",
+     "distractorNote": ""
+    },
+    {
+     "text": "seeds",
+     "distractorNote": ""
+    },
+    {
+     "text": "fruits",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "Banana and rose are propagated vegetatively because they have lost the ability to produce viable seeds.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Board 2025"
+   ]
+  },
+  {
+   "id": "10-sci-07-005-mcq",
+   "chapterNo": 7,
+   "chapterTitle": "How do Organisms Reproduce",
+   "stem": "In a bisexual flower the male gametes are present in the:",
+   "options": [
+    {
+     "text": "anther",
+     "distractorNote": ""
+    },
+    {
+     "text": "ovary",
+     "distractorNote": ""
+    },
+    {
+     "text": "stigma",
+     "distractorNote": ""
+    },
+    {
+     "text": "filament",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Pollen grains (male gametes) form in the anther.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Board 2025"
+   ]
+  },
+  {
+   "id": "10-sci-07-006-mcq",
+   "chapterNo": 7,
+   "chapterTitle": "How do Organisms Reproduce",
+   "stem": "The modes of reproduction in Spirogyra and Planaria respectively are",
+   "options": [
+    {
+     "text": "Regeneration and budding",
+     "distractorNote": ""
+    },
+    {
+     "text": "Regeneration and fragmentation",
+     "distractorNote": ""
+    },
+    {
+     "text": "Fragmentation and regeneration",
+     "distractorNote": ""
+    },
+    {
+     "text": "Budding and regeneration",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "Spirogyra reproduces by fragmentation and Planaria by regeneration.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Board 2025"
+   ]
+  },
+  {
+   "id": "10-sci-07-007-mcq",
+   "chapterNo": 7,
+   "chapterTitle": "How do Organisms Reproduce",
+   "stem": "Select the option having correct matching of the organism given in Column I with the mode of reproduction in Column II:\nColumn I: P Leishmania, Q Spirogyra, R Planaria, S Plasmodium\nColumn II: 1 Regeneration, 2 Multiple Fission, 3 Binary Fission, 4 Fragmentation, 5 Budding",
+   "options": [
+    {
+     "text": "P-4, Q-2, R-1, S-3",
+     "distractorNote": ""
+    },
+    {
+     "text": "P-3, Q-4, R-5, S-2",
+     "distractorNote": ""
+    },
+    {
+     "text": "P-3, Q-4, R-1, S-2",
+     "distractorNote": ""
+    },
+    {
+     "text": "P-4, Q-3, R-2, S-1",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "Leishmania: binary fission; Spirogyra: fragmentation; Planaria: regeneration; Plasmodium: multiple fission.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Board 2025"
+   ]
+  },
+  {
+   "id": "10-sci-07-008-mcq",
+   "chapterNo": 7,
+   "chapterTitle": "How do Organisms Reproduce",
+   "stem": "In which of the following organisms, multiple fission is a means of asexual reproduction?",
+   "options": [
+    {
+     "text": "Yeast",
+     "distractorNote": ""
+    },
+    {
+     "text": "Leishmania",
+     "distractorNote": ""
+    },
+    {
+     "text": "Paramoecium",
+     "distractorNote": ""
+    },
+    {
+     "text": "Plasmodium",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Plasmodium divides into many daughter cells at once (multiple fission).",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Board 2024"
+   ]
+  },
+  {
+   "id": "10-sci-07-009-mcq",
+   "chapterNo": 7,
+   "chapterTitle": "How do Organisms Reproduce",
+   "stem": "Part(s) of a flower which attracts insects for pollination is (are)",
+   "options": [
+    {
+     "text": "petals and Sepals",
+     "distractorNote": ""
+    },
+    {
+     "text": "anther and Stigma",
+     "distractorNote": ""
+    },
+    {
+     "text": "petals only",
+     "distractorNote": ""
+    },
+    {
+     "text": "sepals only",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "The brightly coloured petals attract insects.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Board 2024"
+   ]
+  },
+  {
+   "id": "10-sci-07-010-mcq",
+   "chapterNo": 7,
+   "chapterTitle": "How do Organisms Reproduce",
+   "stem": "Assertion (A): Offsprings produced by asexual reproduction are genetically similar to the parents.\nReason (R): Asexual reproduction involves a single parent.",
+   "options": [
+    {
+     "text": "Both A and R are true, and R is the correct explanation of A.",
+     "distractorNote": ""
+    },
+    {
+     "text": "Both A and R are true, but R is not the correct explanation of A.",
+     "distractorNote": ""
+    },
+    {
+     "text": "A is true, but R is false.",
+     "distractorNote": ""
+    },
+    {
+     "text": "A is false, but R is true.",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Both are true; because only one parent is involved and the cells divide by mitosis, offspring are copies of the parent.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Board 2024"
+   ]
+  },
+  {
+   "id": "10-sci-08-001-mcq",
+   "chapterNo": 8,
+   "chapterTitle": "Heredity",
+   "stem": "If pea plants with round and green seeds (RRyy) are crossed with pea plants having wrinkled and yellow seeds (rrYY), the seeds developed by the plants of F1 generation will be :",
+   "options": [
+    {
+     "text": "50% round and green",
+     "distractorNote": ""
+    },
+    {
+     "text": "75% wrinkled and green",
+     "distractorNote": ""
+    },
+    {
+     "text": "100% round and yellow",
+     "distractorNote": ""
+    },
+    {
+     "text": "75% wrinkled and yellow",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "RRyy gives Ry gametes and rrYY gives rY gametes, so all F1 plants are RrYy.\nRound and yellow are dominant, so 100% round and yellow.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Board 2025"
+   ]
+  },
+  {
+   "id": "10-sci-08-002-mcq",
+   "chapterNo": 8,
+   "chapterTitle": "Heredity",
+   "stem": "Assertion (A): A human child bears all the basic features of human beings.\nReason (R): It looks exactly like its parents, showing very little variations.",
+   "options": [
+    {
+     "text": "Both A and R are true, and R is the correct explanation of A.",
+     "distractorNote": ""
+    },
+    {
+     "text": "Both A and R are true, but R is not the correct explanation of A.",
+     "distractorNote": ""
+    },
+    {
+     "text": "A is true, but R is false.",
+     "distractorNote": ""
+    },
+    {
+     "text": "A is false, but R is true.",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "A is true: all human children have the basic human features.\nR is false: children resemble their parents but not exactly, as there are variations.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Board 2025"
+   ]
+  },
+  {
+   "id": "10-sci-08-003-mcq",
+   "chapterNo": 8,
+   "chapterTitle": "Heredity",
+   "stem": "The number of chromosomes in a cell division is halved. This kind of cell division is observed in :",
+   "options": [
+    {
+     "text": "Only testis",
+     "distractorNote": ""
+    },
+    {
+     "text": "Only ovary",
+     "distractorNote": ""
+    },
+    {
+     "text": "Ovary and testis both",
+     "distractorNote": ""
+    },
+    {
+     "text": "All cells of the body",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "Meiosis halves the chromosome number and occurs in the ovary and testis to make gametes.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Board 2025"
+   ]
+  },
+  {
+   "id": "10-sci-08-004-mcq",
+   "chapterNo": 8,
+   "chapterTitle": "Heredity",
+   "stem": "A zygote is formed by the fusion of a male gamete and a female gamete. The number of chromosomes in the zygote of a human is :",
+   "options": [
+    {
+     "text": "23",
+     "distractorNote": ""
+    },
+    {
+     "text": "44",
+     "distractorNote": ""
+    },
+    {
+     "text": "46",
+     "distractorNote": ""
+    },
+    {
+     "text": "92",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "Each gamete has 23 chromosomes, so the zygote has 23 + 23 = 46.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Board 2024"
+   ]
+  },
+  {
+   "id": "10-sci-08-005-mcq",
+   "chapterNo": 8,
+   "chapterTitle": "Heredity",
+   "stem": "In garden pea, violet colour flower is the dominant trait over white colour flower which is the recessive trait. When parent plant with violet coloured flowers (Vv) is crossed with a parent plant with white flowers, the possible percentage of occurrence of traits in the F1 progeny would be :",
+   "options": [
+    {
+     "text": "100% violet",
+     "distractorNote": ""
+    },
+    {
+     "text": "50% violet, 50% white",
+     "distractorNote": ""
+    },
+    {
+     "text": "25% violet, 75% white",
+     "distractorNote": ""
+    },
+    {
+     "text": "75% violet, 25% white",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Vv × vv gives gametes V, v and v, v, so offspring are Vv (violet) and vv (white) in equal numbers: 50% violet, 50% white.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Compartment 2025"
+   ]
+  },
+  {
+   "id": "10-sci-08-006-mcq",
+   "chapterNo": 8,
+   "chapterTitle": "Heredity",
+   "stem": "When a pure-tall pea plant is crossed with a pure-dwarf pea plant, the percentage of tall pea plants in F1 and F2 generation pea plants will be respectively:",
+   "options": [
+    {
+     "text": "100%; 25%",
+     "distractorNote": ""
+    },
+    {
+     "text": "100%; 50%",
+     "distractorNote": ""
+    },
+    {
+     "text": "100%; 75%",
+     "distractorNote": ""
+    },
+    {
+     "text": "100%; 100%",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "All F1 plants are tall (Tt); in F2 the ratio is 3 tall : 1 dwarf, so 75% tall.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Board 2025"
+   ]
+  },
+  {
+   "id": "10-sci-08-007-mcq",
+   "chapterNo": 8,
+   "chapterTitle": "Heredity",
+   "stem": "A tall pea plant with round seeds (TTRR) is crossed with a short pea plant with wrinkled seeds (ttrr). The F1 generation will be",
+   "options": [
+    {
+     "text": "25% tall with round seeds",
+     "distractorNote": ""
+    },
+    {
+     "text": "50% tall with wrinkled seeds",
+     "distractorNote": ""
+    },
+    {
+     "text": "75% tall with wrinkled seeds",
+     "distractorNote": ""
+    },
+    {
+     "text": "100% tall with round seeds",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "F1 are all TtRr; tall and round are dominant.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Board 2025"
+   ]
+  },
+  {
+   "id": "10-sci-08-008-mcq",
+   "chapterNo": 8,
+   "chapterTitle": "Heredity",
+   "stem": "Assertion (A): In reptiles, the temperature at which the fertilized eggs are kept decides the sex of the offsprings.\nReason (R): Sex is not genetically determined in some animals.",
+   "options": [
+    {
+     "text": "Both A and R are true, and R is the correct explanation of A.",
+     "distractorNote": ""
+    },
+    {
+     "text": "Both A and R are true, but R is not the correct explanation of A.",
+     "distractorNote": ""
+    },
+    {
+     "text": "A is true, but R is false.",
+     "distractorNote": ""
+    },
+    {
+     "text": "A is false, but R is true.",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Both are true, and R explains A: in some reptiles the incubation temperature, not chromosomes, determines sex.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Board 2025"
+   ]
+  },
+  {
+   "id": "10-sci-08-011-mcq",
+   "chapterNo": 8,
+   "chapterTitle": "Heredity",
+   "stem": "In an experiment to study independent inheritance of two separate traits: shape and colour of seeds, the ratio of the different combinations in F2 progeny would be",
+   "options": [
+    {
+     "text": "1:3",
+     "distractorNote": ""
+    },
+    {
+     "text": "1:2:1",
+     "distractorNote": ""
+    },
+    {
+     "text": "9:3:3:1",
+     "distractorNote": ""
+    },
+    {
+     "text": "9:1:1:3",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "A dihybrid cross gives the 9 : 3 : 3 : 1 ratio in F2.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Board 2024"
+   ]
+  },
+  {
+   "id": "10-sci-08-012-mcq",
+   "chapterNo": 8,
+   "chapterTitle": "Heredity",
+   "stem": "Consider the following statements:\n(i) The sex of a child is determined by what it inherits from the mother.\n(ii) The sex of a child is determined by what it inherits from the father.\n(iii) The probability of having a male child is more than that of a female child.\n(iv) The sex of a child is determined at the time of fertilisation when male and female gametes fuse to form a zygote.\nThe correct statements are:",
+   "options": [
+    {
+     "text": "(i) and (iii)",
+     "distractorNote": ""
+    },
+    {
+     "text": "(ii) and (iv)",
+     "distractorNote": ""
+    },
+    {
+     "text": "(iii) and (iv)",
+     "distractorNote": ""
+    },
+    {
+     "text": "(i), (iii) and (iv)",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "The mother always gives an X; the father gives X or Y, so the sperm decides the sex at fertilisation.\nThe chance of a boy or a girl is equal.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Board 2024"
+   ]
+  },
+  {
+   "id": "10-sci-08-013-mcq",
+   "chapterNo": 8,
+   "chapterTitle": "Heredity",
+   "stem": "Assertion (A): Human female has a perfect pair of sex chromosome.\nReason (R): Sex chromosome contributed by the human male in the zygote decides the sex of a child.",
+   "options": [
+    {
+     "text": "Both A and R are true, and R is the correct explanation of A.",
+     "distractorNote": ""
+    },
+    {
+     "text": "Both A and R are true, but R is not the correct explanation of A.",
+     "distractorNote": ""
+    },
+    {
+     "text": "A is true, but R is false.",
+     "distractorNote": ""
+    },
+    {
+     "text": "A is false, but R is true.",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Females have XX, a perfect pair; men have XY and the sperm (X or Y) decides the sex of the child. R explains why.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Board 2024"
+   ]
+  },
+  {
+   "id": "10-sci-08-015-mcq",
+   "chapterNo": 8,
+   "chapterTitle": "Heredity",
+   "stem": "Assertion (A): Tallness of a pea plant is controlled by an enzyme.\nReason (R): The gene for that enzyme makes proteins which help the plant to be tall.",
+   "options": [
+    {
+     "text": "Both A and R are true, and R is the correct explanation of A.",
+     "distractorNote": ""
+    },
+    {
+     "text": "Both A and R are true, but R is not the correct explanation of A.",
+     "distractorNote": ""
+    },
+    {
+     "text": "A is true, but R is false.",
+     "distractorNote": ""
+    },
+    {
+     "text": "A is false, but R is true.",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Both are true; the gene makes the enzyme (protein) that controls the plant hormone for height, so R explains A.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Sample Paper 2025"
+   ]
+  },
+  {
+   "id": "10-sci-09-001-mcq",
+   "chapterNo": 9,
+   "chapterTitle": "Light Reflection and Refraction",
+   "stem": "Absolute refractive index of water and glass is 4/3 and 3/2 respectively. If the speed of light in glass is 2 × 10⁸ m/s, the speed of light in water is :",
+   "options": [
+    {
+     "text": "(9/4) × 10⁸ m/s",
+     "distractorNote": ""
+    },
+    {
+     "text": "(7/3) × 10⁸ m/s",
+     "distractorNote": ""
+    },
+    {
+     "text": "(16/9) × 10⁸ m/s",
+     "distractorNote": ""
+    },
+    {
+     "text": "(9/8) × 10⁸ m/s",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Refractive index n = c / v. For glass, 3/2 = (3 × 10⁸) / (2 × 10⁸), so c = 3 × 10⁸ m/s.\nFor water, v = c / n = (3 × 10⁸) / (4/3) = (9/4) × 10⁸ m/s.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Board 2025"
+   ]
+  },
+  {
+   "id": "10-sci-09-002-mcq",
+   "chapterNo": 9,
+   "chapterTitle": "Light Reflection and Refraction",
+   "stem": "An optical device which always produces images of m = + 1 is :",
+   "options": [
+    {
+     "text": "Plane mirror",
+     "distractorNote": ""
+    },
+    {
+     "text": "Convex mirror",
+     "distractorNote": ""
+    },
+    {
+     "text": "Concave mirror",
+     "distractorNote": ""
+    },
+    {
+     "text": "Convex lens",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "A plane mirror always forms a virtual, erect image of the same size, so m = +1.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Compartment 2025"
+   ]
+  },
+  {
+   "id": "10-sci-09-003-mcq",
+   "chapterNo": 9,
+   "chapterTitle": "Light Reflection and Refraction",
+   "stem": "An object is placed at a distance of 30 cm from the pole of a concave mirror. If its real and inverted image is formed at 60 cm in front of the mirror, the focal length of the mirror is :",
+   "options": [
+    {
+     "text": "– 15 cm",
+     "distractorNote": ""
+    },
+    {
+     "text": "– 20 cm",
+     "distractorNote": ""
+    },
+    {
+     "text": "+ 20 cm",
+     "distractorNote": ""
+    },
+    {
+     "text": "+ 15 cm",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Concave mirror: u = –30 cm, v = –60 cm.\n1/f = 1/v + 1/u = –1/60 – 1/30 = –3/60 = –1/20\nf = –20 cm",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Board 2025"
+   ]
+  },
+  {
+   "id": "10-sci-09-004-mcq",
+   "chapterNo": 9,
+   "chapterTitle": "Light Reflection and Refraction",
+   "stem": "To get an image of magnification –1 on a screen using a lens of focal length 20 cm, the object distance must be:",
+   "options": [
+    {
+     "text": "Less than 20 cm",
+     "distractorNote": ""
+    },
+    {
+     "text": "30 cm",
+     "distractorNote": ""
+    },
+    {
+     "text": "40 cm",
+     "distractorNote": ""
+    },
+    {
+     "text": "80 cm",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "For m = –1 the object is at 2f = 40 cm, and the image is also at 40 cm.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Board 2025"
+   ]
+  },
+  {
+   "id": "10-sci-09-005-mcq",
+   "chapterNo": 9,
+   "chapterTitle": "Light Reflection and Refraction",
+   "stem": "An optical device 'X' is placed obliquely in the path of a narrow parallel beam of light. If the emergent beam gets displaced laterally, the device 'X' is:",
+   "options": [
+    {
+     "text": "plane mirror",
+     "distractorNote": ""
+    },
+    {
+     "text": "convex lens",
+     "distractorNote": ""
+    },
+    {
+     "text": "glass slab",
+     "distractorNote": ""
+    },
+    {
+     "text": "glass prism",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "A glass slab has parallel faces, so the emergent ray is parallel to the incident ray but shifted sideways.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Board 2025"
+   ]
+  },
+  {
+   "id": "10-sci-09-006-mcq",
+   "chapterNo": 9,
+   "chapterTitle": "Light Reflection and Refraction",
+   "stem": "In order to obtain large images of the teeth of patients, the dentist holds the concave mirror in such a manner that the teeth are positioned",
+   "options": [
+    {
+     "text": "at the focus of mirror.",
+     "distractorNote": ""
+    },
+    {
+     "text": "between pole and focus of the mirror.",
+     "distractorNote": ""
+    },
+    {
+     "text": "between focus and centre of curvature of the mirror.",
+     "distractorNote": ""
+    },
+    {
+     "text": "at the centre of curvature of the mirror.",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "A concave mirror forms a virtual, erect and magnified image only when the object is between the pole and the focus.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Board 2025"
+   ]
+  },
+  {
+   "id": "10-sci-09-007-mcq",
+   "chapterNo": 9,
+   "chapterTitle": "Light Reflection and Refraction",
+   "stem": "At what distance from a convex lens should an object be placed to get an image of the same size as that of the object on a screen?",
+   "options": [
+    {
+     "text": "Beyond twice the focal length of the lens.",
+     "distractorNote": ""
+    },
+    {
+     "text": "At the principal focus of the lens.",
+     "distractorNote": ""
+    },
+    {
+     "text": "At twice the focal length of the lens.",
+     "distractorNote": ""
+    },
+    {
+     "text": "Between the optical centre of the lens and its principal focus.",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "When the object is at 2F, the real, inverted image is at 2F on the other side and is of the same size.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Board 2024"
+   ]
+  },
+  {
+   "id": "10-sci-09-008-mcq",
+   "chapterNo": 9,
+   "chapterTitle": "Light Reflection and Refraction",
+   "stem": "A student wants to obtain an erect image of an object using a concave mirror of 10 cm focal length. What will be the distance of the object from mirror?",
+   "options": [
+    {
+     "text": "Less than 10 cm",
+     "distractorNote": ""
+    },
+    {
+     "text": "10 cm",
+     "distractorNote": ""
+    },
+    {
+     "text": "between 10 cm and 20 cm",
+     "distractorNote": ""
+    },
+    {
+     "text": "more than 20 cm",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "An erect (virtual) image forms only when the object is between the pole and the focus, i.e. less than 10 cm.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Board 2023"
+   ]
+  },
+  {
+   "id": "10-sci-09-009-mcq",
+   "chapterNo": 9,
+   "chapterTitle": "Light Reflection and Refraction",
+   "stem": "Arnav was making notes and he wrote down the following statements from his understanding of reflection from curved surfaces. I. Concave mirrors can produce both real and virtual images depending on the position of the object. II. Convex mirrors always produce real, inverted images regardless of the object's position. III. In both concave and convex mirrors, the image location can be determined using the mirror formula 1/f = 1/v + 1/u, where f is the focal length, v is the image distance, and u is the object distance. Choose from the following the correct option that lists the correct statements about reflection from curved surfaces.",
+   "options": [
+    {
+     "text": "I and II",
+     "distractorNote": ""
+    },
+    {
+     "text": "I, II and III",
+     "distractorNote": ""
+    },
+    {
+     "text": "II and III",
+     "distractorNote": ""
+    },
+    {
+     "text": "I and III",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Statements I and III are correct.\nII is wrong: a convex mirror always forms a virtual, erect, diminished image.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Sample Paper 2025"
+   ]
+  },
+  {
+   "id": "10-sci-09-010-mcq",
+   "chapterNo": 9,
+   "chapterTitle": "Light Reflection and Refraction",
+   "stem": "Assertion (A): A point object is placed at a distance of 26 cm from a convex mirror of focal length 26 cm. The image will not form at infinity.\nReason (R): For above given system the equation 1/f = 1/v + 1/u gives v = ∞.",
+   "options": [
+    {
+     "text": "Both A and R are true, and R is the correct explanation of A.",
+     "distractorNote": ""
+    },
+    {
+     "text": "Both A and R are true, but R is not the correct explanation of A.",
+     "distractorNote": ""
+    },
+    {
+     "text": "A is true, but R is false.",
+     "distractorNote": ""
+    },
+    {
+     "text": "A is false, but R is true.",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "Here f = +26 cm and u = –26 cm, so 1/v = 1/26 + 1/26 and v = 13 cm, so the image forms at 13 cm and A is true.\nR is false, because the formula does not give v = ∞.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Sample Paper 2025"
+   ]
+  },
+  {
+   "id": "10-sci-10-001-mcq",
+   "chapterNo": 10,
+   "chapterTitle": "Human Eye and the Colourful World",
+   "stem": "When a beam of white light passes through a region of very fine dust particles, the colour of light that scatters the most in that region is :",
+   "options": [
+    {
+     "text": "red",
+     "distractorNote": ""
+    },
+    {
+     "text": "orange",
+     "distractorNote": ""
+    },
+    {
+     "text": "blue",
+     "distractorNote": ""
+    },
+    {
+     "text": "yellow",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "Blue light has the shortest wavelength of the options, so it is scattered the most by fine particles.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Board 2025"
+   ]
+  },
+  {
+   "id": "10-sci-10-002-mcq",
+   "chapterNo": 10,
+   "chapterTitle": "Human Eye and the Colourful World",
+   "stem": "Assertion (A): Due to scattering of sunlight, the clear sky predominantly appears blue.\nReason (R): The wavelength of blue light is nearly 1·8 times the wavelength of red light.",
+   "options": [
+    {
+     "text": "Both A and R are true, and R is the correct explanation of A.",
+     "distractorNote": ""
+    },
+    {
+     "text": "Both A and R are true, but R is not the correct explanation of A.",
+     "distractorNote": ""
+    },
+    {
+     "text": "A is true, but R is false.",
+     "distractorNote": ""
+    },
+    {
+     "text": "A is false, but R is true.",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "A is true: the sky looks blue because blue light is scattered the most.\nR is false: the wavelength of red light is nearly 1.8 times that of blue light, not the other way round.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Compartment 2025"
+   ]
+  },
+  {
+   "id": "10-sci-10-003-mcq",
+   "chapterNo": 10,
+   "chapterTitle": "Human Eye and the Colourful World",
+   "stem": "The white light entering a glass prism, gets split into its constituent colours. It is observed that :",
+   "options": [
+    {
+     "text": "Red light deviates the most.",
+     "distractorNote": ""
+    },
+    {
+     "text": "Violet light deviates the least.",
+     "distractorNote": ""
+    },
+    {
+     "text": "Yellow light deviates more than the blue light.",
+     "distractorNote": ""
+    },
+    {
+     "text": "Green light deviates more than the orange light.",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "In a prism, violet bends most and red least, so green deviates more than orange.\nThe other three statements are wrong.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Board 2025"
+   ]
+  },
+  {
+   "id": "10-sci-10-004-mcq",
+   "chapterNo": 10,
+   "chapterTitle": "Human Eye and the Colourful World",
+   "stem": "In order to restore clear vision of those people whose eyeball has elongated, the possible way is the use of suitable",
+   "options": [
+    {
+     "text": "bifocal lens",
+     "distractorNote": ""
+    },
+    {
+     "text": "concave lens",
+     "distractorNote": ""
+    },
+    {
+     "text": "converging lens",
+     "distractorNote": ""
+    },
+    {
+     "text": "convex lens",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "An elongated eyeball causes myopia; a concave (diverging) lens corrects it.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Board 2025"
+   ]
+  },
+  {
+   "id": "10-sci-10-005-mcq",
+   "chapterNo": 10,
+   "chapterTitle": "Human Eye and the Colourful World",
+   "stem": "The part of human eye which controls the amount of light entering into it is:",
+   "options": [
+    {
+     "text": "Iris",
+     "distractorNote": ""
+    },
+    {
+     "text": "Cornea",
+     "distractorNote": ""
+    },
+    {
+     "text": "Ciliary muscles",
+     "distractorNote": ""
+    },
+    {
+     "text": "Pupil",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "The iris changes the size of the pupil and so controls the amount of light entering the eye.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Board 2025"
+   ]
+  },
+  {
+   "id": "10-sci-10-006-mcq",
+   "chapterNo": 10,
+   "chapterTitle": "Human Eye and the Colourful World",
+   "stem": "The lens system of human eye forms an image on a light sensitive screen, which is called as:",
+   "options": [
+    {
+     "text": "Cornea",
+     "distractorNote": ""
+    },
+    {
+     "text": "Ciliary muscles",
+     "distractorNote": ""
+    },
+    {
+     "text": "Optic nerves",
+     "distractorNote": ""
+    },
+    {
+     "text": "Retina",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "The image forms on the retina, which has light-sensitive cells.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Board 2024"
+   ]
+  },
+  {
+   "id": "10-sci-10-007-mcq",
+   "chapterNo": 10,
+   "chapterTitle": "Human Eye and the Colourful World",
+   "stem": "Assertion (A): Red light signals are used to stop the vehicles on the road.\nReason (R): Red coloured light is scattered the most so as to be visible from a large distance.",
+   "options": [
+    {
+     "text": "Both A and R are true, and R is the correct explanation of A.",
+     "distractorNote": ""
+    },
+    {
+     "text": "Both A and R are true, but R is not the correct explanation of A.",
+     "distractorNote": ""
+    },
+    {
+     "text": "A is true, but R is false.",
+     "distractorNote": ""
+    },
+    {
+     "text": "A is false, but R is true.",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "A is true: red light is used for danger signals.\nR is false: red light is scattered the least, so it travels farthest.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Board 2024"
+   ]
+  },
+  {
+   "id": "10-sci-10-008-mcq",
+   "chapterNo": 10,
+   "chapterTitle": "Human Eye and the Colourful World",
+   "stem": "Assertion (A): Myopic eye cannot see distant objects distinctly.\nReason (R): For the correction of myopia converging lenses of appropriate power are prescribed by eye-surgeons.",
+   "options": [
+    {
+     "text": "Both A and R are true, and R is the correct explanation of A.",
+     "distractorNote": ""
+    },
+    {
+     "text": "Both A and R are true, but R is not the correct explanation of A.",
+     "distractorNote": ""
+    },
+    {
+     "text": "A is true, but R is false.",
+     "distractorNote": ""
+    },
+    {
+     "text": "A is false, but R is true.",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "A is true: a myopic eye sees nearby objects clearly but not distant ones.\nR is false: myopia is corrected with diverging (concave) lenses.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Board 2024"
+   ]
+  },
+  {
+   "id": "10-sci-10-009-mcq",
+   "chapterNo": 10,
+   "chapterTitle": "Human Eye and the Colourful World",
+   "stem": "Assertion (A): The rainbow is a natural spectrum of sunlight in the sky.\nReason (R): Rainbow is formed in the sky when the sun is overhead and water droplets are also present in air.",
+   "options": [
+    {
+     "text": "Both A and R are true, and R is the correct explanation of A.",
+     "distractorNote": ""
+    },
+    {
+     "text": "Both A and R are true, but R is not the correct explanation of A.",
+     "distractorNote": ""
+    },
+    {
+     "text": "A is true, but R is false.",
+     "distractorNote": ""
+    },
+    {
+     "text": "A is false, but R is true.",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "A is true.\nR is false: a rainbow forms when the Sun is behind the observer, low in the sky, and raindrops are in front.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Board 2024"
+   ]
+  },
+  {
+   "id": "10-sci-10-010-mcq",
+   "chapterNo": 10,
+   "chapterTitle": "Human Eye and the Colourful World",
+   "stem": "Choose the correct option from the below which explains the reason for us to perceive the day sky as blue.",
+   "options": [
+    {
+     "text": "As sunlight passes through the atmosphere, shorter wavelengths, such as blue are scattered more than other colors.",
+     "distractorNote": ""
+    },
+    {
+     "text": "The sky appears blue because all colors are scattered equally, but blue light is stronger and more visible to the human eye.",
+     "distractorNote": ""
+    },
+    {
+     "text": "The blue color of the sky is due to longer wavelengths like red and orange scattering more than shorter wavelengths, making blue stand out more.",
+     "distractorNote": ""
+    },
+    {
+     "text": "The atmosphere contains blue-colored particles that give the sky its blue appearance.",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Atmospheric molecules scatter shorter wavelengths (blue and violet) the most; our eyes are more sensitive to blue than violet, so the sky looks blue.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Sample Paper 2025"
+   ]
+  },
+  {
+   "id": "10-sci-11-001-mcq",
+   "chapterNo": 11,
+   "chapterTitle": "Electricity",
+   "stem": "Which one of the following factors affects the electrical resistivity of a conductor ?",
+   "options": [
+    {
+     "text": "Temperature",
+     "distractorNote": ""
+    },
+    {
+     "text": "Length",
+     "distractorNote": ""
+    },
+    {
+     "text": "Shape",
+     "distractorNote": ""
+    },
+    {
+     "text": "Thickness",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "The resistivity of a conductor depends on its material and temperature, not on its length, shape or thickness.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Compartment 2025"
+   ]
+  },
+  {
+   "id": "10-sci-11-002-mcq",
+   "chapterNo": 11,
+   "chapterTitle": "Electricity",
+   "stem": "Assertion (A): In our homes we receive supply of electric power through a main supply. One of the wires in this supply, usually with red insulation, is called live wire and another wire with green insulation is called neutral wire.\nReason (R): In our country, the potential difference between the live wire and the neutral wire is 220 volts.",
+   "options": [
+    {
+     "text": "Both A and R are true, and R is the correct explanation of A.",
+     "distractorNote": ""
+    },
+    {
+     "text": "Both A and R are true, but R is not the correct explanation of A.",
+     "distractorNote": ""
+    },
+    {
+     "text": "A is true, but R is false.",
+     "distractorNote": ""
+    },
+    {
+     "text": "A is false, but R is true.",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "A is false: the live wire has red insulation, but the neutral wire has black insulation (green is the earth wire).\nR is true: the potential difference between live and neutral is 220 V.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Compartment 2025"
+   ]
+  },
+  {
+   "id": "10-sci-11-003-mcq",
+   "chapterNo": 11,
+   "chapterTitle": "Electricity",
+   "stem": "Assertion (A): The commercial unit of electric energy is kilowatt hour (kWh).\nReason (R): 1 kWh = 106 joule (J)",
+   "options": [
+    {
+     "text": "Both A and R are true, and R is the correct explanation of A.",
+     "distractorNote": ""
+    },
+    {
+     "text": "Both A and R are true, but R is not the correct explanation of A.",
+     "distractorNote": ""
+    },
+    {
+     "text": "A is true, but R is false.",
+     "distractorNote": ""
+    },
+    {
+     "text": "A is false, but R is true.",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "A is true: kWh is the commercial unit of energy.\nR is false: 1 kWh = 3.6 × 10⁶ J.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Compartment 2024"
+   ]
+  },
+  {
+   "id": "10-sci-11-004-mcq",
+   "chapterNo": 11,
+   "chapterTitle": "Electricity",
+   "stem": "An electric iron of resistance 20 Ω draws a current of 5 A. The heat developed in the iron in 30 seconds is :",
+   "options": [
+    {
+     "text": "15000 J",
+     "distractorNote": ""
+    },
+    {
+     "text": "6000 J",
+     "distractorNote": ""
+    },
+    {
+     "text": "1500 J",
+     "distractorNote": ""
+    },
+    {
+     "text": "3000 J",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Heat H = I²Rt = 5² × 20 × 30 = 15000 J.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Board 2024"
+   ]
+  },
+  {
+   "id": "10-sci-11-005-mcq",
+   "chapterNo": 11,
+   "chapterTitle": "Electricity",
+   "stem": "An electric bulb is connected to a power supply of 220 V. If the current drawn by the bulb from the supply is 500 mA, the power of the bulb is :",
+   "options": [
+    {
+     "text": "11 W",
+     "distractorNote": ""
+    },
+    {
+     "text": "110 W",
+     "distractorNote": ""
+    },
+    {
+     "text": "220 W",
+     "distractorNote": ""
+    },
+    {
+     "text": "1100 W",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "P = VI = 220 V × 0.5 A = 110 W (500 mA = 0.5 A).",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Board 2025"
+   ]
+  },
+  {
+   "id": "10-sci-11-006-mcq",
+   "chapterNo": 11,
+   "chapterTitle": "Electricity",
+   "stem": "A wire of length ‘l’ is gradually stretched so that its length increases to 3l. If its original resistance is R, then its new resistance will be :",
+   "options": [
+    {
+     "text": "3R",
+     "distractorNote": ""
+    },
+    {
+     "text": "6R",
+     "distractorNote": ""
+    },
+    {
+     "text": "9R",
+     "distractorNote": ""
+    },
+    {
+     "text": "27R",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "The volume stays constant, so when the length becomes 3l the area becomes A/3.\nR' = ρ(3l)/(A/3) = 9ρl/A = 9R.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Board 2025"
+   ]
+  },
+  {
+   "id": "10-sci-11-007-mcq",
+   "chapterNo": 11,
+   "chapterTitle": "Electricity",
+   "stem": "Assertion (A): Nichrome is an alloy which is commonly used in electrical heating devices such as electric irons, toasters, etc.\nReason (R): The resistivity of nichrome is high and its resistance decreases with increase in temperature.",
+   "options": [
+    {
+     "text": "Both A and R are true, and R is the correct explanation of A.",
+     "distractorNote": ""
+    },
+    {
+     "text": "Both A and R are true, but R is not the correct explanation of A.",
+     "distractorNote": ""
+    },
+    {
+     "text": "A is true, but R is false.",
+     "distractorNote": ""
+    },
+    {
+     "text": "A is false, but R is true.",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "A is true: nichrome is used in heaters because of its high resistivity.\nR is false: the resistance of nichrome increases slightly with temperature (it does not decrease).",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Board 2025"
+   ]
+  },
+  {
+   "id": "10-sci-11-008-mcq",
+   "chapterNo": 11,
+   "chapterTitle": "Electricity",
+   "stem": "A piece of wire of resistance 'R' is cut lengthwise into three identical parts. These parts are then connected in parallel. If the equivalent resistance of this combination is R', then the value of R/R' is:",
+   "options": [
+    {
+     "text": "1/9",
+     "distractorNote": ""
+    },
+    {
+     "text": "1/3",
+     "distractorNote": ""
+    },
+    {
+     "text": "3",
+     "distractorNote": ""
+    },
+    {
+     "text": "9",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Each part has resistance R/3, and three in parallel give (R/3)/3 = R/9.\nSo R/R' = 9.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Board 2025"
+   ]
+  },
+  {
+   "id": "10-sci-11-009-mcq",
+   "chapterNo": 11,
+   "chapterTitle": "Electricity",
+   "stem": "An electric bulb is rated 220 V; 11 W. The resistance of its filament when it glows with a power supply of 220 V is:",
+   "options": [
+    {
+     "text": "4400 Ω",
+     "distractorNote": ""
+    },
+    {
+     "text": "440 Ω",
+     "distractorNote": ""
+    },
+    {
+     "text": "400 Ω",
+     "distractorNote": ""
+    },
+    {
+     "text": "20 Ω",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "R = V²/P = (220 × 220)/11 = 4400 Ω.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Board 2025"
+   ]
+  },
+  {
+   "id": "10-sci-11-010-mcq",
+   "chapterNo": 11,
+   "chapterTitle": "Electricity",
+   "stem": "The minimum number of identical bulbs of rating 4 V; 6 W, that can work safely with desired brightness, when connected in series with a 240 V mains supply is:",
+   "options": [
+    {
+     "text": "20",
+     "distractorNote": ""
+    },
+    {
+     "text": "40",
+     "distractorNote": ""
+    },
+    {
+     "text": "60",
+     "distractorNote": ""
+    },
+    {
+     "text": "80",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "Each bulb must get only 4 V, so the number of bulbs = 240/4 = 60.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Board 2025"
+   ]
+  },
+  {
+   "id": "10-sci-11-011-mcq",
+   "chapterNo": 11,
+   "chapterTitle": "Electricity",
+   "stem": "In case of four wires of same material, the resistance will be minimum if the diameter and length of the wire respectively are",
+   "options": [
+    {
+     "text": "D/2 and L/4",
+     "distractorNote": ""
+    },
+    {
+     "text": "D/4 and 4L",
+     "distractorNote": ""
+    },
+    {
+     "text": "2D and L",
+     "distractorNote": ""
+    },
+    {
+     "text": "4D and 2L",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "R is proportional to L/D². The values are L/D², 64L/D², L/(4D²) and 2L/(16D²) = L/(8D²), so the last is the smallest.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Board 2024"
+   ]
+  },
+  {
+   "id": "10-sci-12-001-mcq",
+   "chapterNo": 12,
+   "chapterTitle": "Magnetic Effects of Electric Current",
+   "stem": "The strength of the magnetic field inside a current carrying long straight solenoid is :",
+   "options": [
+    {
+     "text": "maximum at its centre.",
+     "distractorNote": ""
+    },
+    {
+     "text": "minimum at its centre.",
+     "distractorNote": ""
+    },
+    {
+     "text": "maximum at the ends and minimum at its centre.",
+     "distractorNote": ""
+    },
+    {
+     "text": "uniform throughout its length.",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Inside a long straight solenoid the magnetic field is uniform (parallel field lines).",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Compartment 2025"
+   ]
+  },
+  {
+   "id": "10-sci-12-002-mcq",
+   "chapterNo": 12,
+   "chapterTitle": "Magnetic Effects of Electric Current",
+   "stem": "Assertion (A): No two magnetic field lines are found to cross each other.\nReason (R): The compass needle cannot point towards two directions at the point of intersection of two magnetic field lines.",
+   "options": [
+    {
+     "text": "Both A and R are true, and R is the correct explanation of A.",
+     "distractorNote": ""
+    },
+    {
+     "text": "Both A and R are true, but R is not the correct explanation of A.",
+     "distractorNote": ""
+    },
+    {
+     "text": "A is true, but R is false.",
+     "distractorNote": ""
+    },
+    {
+     "text": "A is false, but R is true.",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Both are true; at the point where two lines cross the compass needle would have to point in two directions, which is impossible.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Board 2025"
+   ]
+  },
+  {
+   "id": "10-sci-12-003-mcq",
+   "chapterNo": 12,
+   "chapterTitle": "Magnetic Effects of Electric Current",
+   "stem": "Which one of the following statements is not true about a bar magnet ?",
+   "options": [
+    {
+     "text": "It sets itself in north-south direction when suspended freely.",
+     "distractorNote": ""
+    },
+    {
+     "text": "It has attractive power for iron filings.",
+     "distractorNote": ""
+    },
+    {
+     "text": "It produces magnetic field lines.",
+     "distractorNote": ""
+    },
+    {
+     "text": "The direction of magnetic field lines inside a bar magnet is from its north pole to its south pole.",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Inside a bar magnet the field lines run from the south pole to the north pole, so (D) is wrong.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Board 2025"
+   ]
+  },
+  {
+   "id": "10-sci-12-004-mcq",
+   "chapterNo": 12,
+   "chapterTitle": "Magnetic Effects of Electric Current",
+   "stem": "The strength of magnetic field produced inside a long straight current carrying solenoid does not depend upon :",
+   "options": [
+    {
+     "text": "number of turns in the solenoid",
+     "distractorNote": ""
+    },
+    {
+     "text": "direction of current flowing through the solenoid",
+     "distractorNote": ""
+    },
+    {
+     "text": "material of the core filled inside the solenoid",
+     "distractorNote": ""
+    },
+    {
+     "text": "radius of the coil of the solenoid",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "The solenoid's field depends on the number of turns, the current (its strength and direction) and the core, but not on the radius of the coil.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Board 2025"
+   ]
+  },
+  {
+   "id": "10-sci-12-005-mcq",
+   "chapterNo": 12,
+   "chapterTitle": "Magnetic Effects of Electric Current",
+   "stem": "Assertion (A): Magnetic field lines never intersect each other.\nReason (R): If they intersect, then at the point of intersection, the compass needle would point towards two directions, which is not possible.",
+   "options": [
+    {
+     "text": "Both A and R are true, and R is the correct explanation of A.",
+     "distractorNote": ""
+    },
+    {
+     "text": "Both A and R are true, but R is not the correct explanation of A.",
+     "distractorNote": ""
+    },
+    {
+     "text": "A is true, but R is false.",
+     "distractorNote": ""
+    },
+    {
+     "text": "A is false, but R is true.",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Both are true; if two field lines crossed, a compass needle would point in two directions at that point, which is not possible.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Board 2024"
+   ]
+  },
+  {
+   "id": "10-sci-12-006-mcq",
+   "chapterNo": 12,
+   "chapterTitle": "Magnetic Effects of Electric Current",
+   "stem": "Assertion (A): A current carrying straight conductor experiences a force when placed perpendicular to the direction of magnetic field.\nReason (R): The net charge on a current carrying conductor is always zero.",
+   "options": [
+    {
+     "text": "Both A and R are true, and R is the correct explanation of A.",
+     "distractorNote": ""
+    },
+    {
+     "text": "Both A and R are true, but R is not the correct explanation of A.",
+     "distractorNote": ""
+    },
+    {
+     "text": "A is true, but R is false.",
+     "distractorNote": ""
+    },
+    {
+     "text": "A is false, but R is true.",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "A is true: a current-carrying conductor in a perpendicular field feels a force.\nR is also true (the conductor is neutral overall) but it does not explain the force; the force comes from moving charges in the field.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Board 2023"
+   ]
+  },
+  {
+   "id": "10-sci-12-007-mcq",
+   "chapterNo": 12,
+   "chapterTitle": "Magnetic Effects of Electric Current",
+   "stem": "Assertion (A): The pattern of the magnetic field of a solenoid carrying a current is similar to that of a bar magnet.\nReason (R): The pattern of the magnetic field around a current carrying conductor is independent of the shape of the conductor.",
+   "options": [
+    {
+     "text": "Both A and R are true, and R is the correct explanation of A.",
+     "distractorNote": ""
+    },
+    {
+     "text": "Both A and R are true, but R is not the correct explanation of A.",
+     "distractorNote": ""
+    },
+    {
+     "text": "A is true, but R is false.",
+     "distractorNote": ""
+    },
+    {
+     "text": "A is false, but R is true.",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "A is true: a solenoid acts as a bar magnet.\nR is false: the field pattern depends on the shape of the conductor (straight wire, loop or solenoid).",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Board 2025"
+   ]
+  },
+  {
+   "id": "10-sci-12-008-mcq",
+   "chapterNo": 12,
+   "chapterTitle": "Magnetic Effects of Electric Current",
+   "stem": "Assertion (A): In the common domestic circuits the earth wire is connected to a metallic plate buried deep inside the earth.\nReason (R): Earth wire ensures that any leakage of current to the metallic body of the appliance keeps its potential to that of the earth, so the user may not get a severe electric shock.",
+   "options": [
+    {
+     "text": "Both A and R are true, and R is the correct explanation of A.",
+     "distractorNote": ""
+    },
+    {
+     "text": "Both A and R are true, but R is not the correct explanation of A.",
+     "distractorNote": ""
+    },
+    {
+     "text": "A is true, but R is false.",
+     "distractorNote": ""
+    },
+    {
+     "text": "A is false, but R is true.",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Both are true, and R explains A.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Board 2025"
+   ]
+  },
+  {
+   "id": "10-sci-12-009-mcq",
+   "chapterNo": 12,
+   "chapterTitle": "Magnetic Effects of Electric Current",
+   "stem": "Assertion (A): The deflection of a compass needle placed near a current carrying wire decreases when the magnitude of an electric current in the wire is increased.\nReason (R): Strength of the magnetic field at a point due to a current carrying conductor increases on increasing the current in the conductor.",
+   "options": [
+    {
+     "text": "Both A and R are true, and R is the correct explanation of A.",
+     "distractorNote": ""
+    },
+    {
+     "text": "Both A and R are true, but R is not the correct explanation of A.",
+     "distractorNote": ""
+    },
+    {
+     "text": "A is true, but R is false.",
+     "distractorNote": ""
+    },
+    {
+     "text": "A is false, but R is true.",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "A is false: the deflection increases with current.\nR is true.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Board 2024"
+   ]
+  },
+  {
+   "id": "10-sci-12-010-mcq",
+   "chapterNo": 12,
+   "chapterTitle": "Magnetic Effects of Electric Current",
+   "stem": "In domestic electric circuits the wiring with 15 A current rating is for the electric devices which have",
+   "options": [
+    {
+     "text": "higher power ratings such as geyser.",
+     "distractorNote": ""
+    },
+    {
+     "text": "lower power ratings such as fan.",
+     "distractorNote": ""
+    },
+    {
+     "text": "metallic bodies and low power ratings.",
+     "distractorNote": ""
+    },
+    {
+     "text": "non-metallic bodies and low power ratings.",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "High-power appliances such as geysers and air conditioners draw large currents, so they use the 15 A circuit.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Board 2023"
+   ]
+  },
+  {
+   "id": "10-sci-13-001-mcq",
+   "chapterNo": 13,
+   "chapterTitle": "Our Environment",
+   "stem": "The organism occupying the fourth trophic level in a food chain operating in grassland is :",
+   "options": [
+    {
+     "text": "Green plants",
+     "distractorNote": ""
+    },
+    {
+     "text": "Frog",
+     "distractorNote": ""
+    },
+    {
+     "text": "Grasshopper",
+     "distractorNote": ""
+    },
+    {
+     "text": "Snake",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Grass → grasshopper → frog → snake, so the snake is at the fourth trophic level.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Compartment 2025"
+   ]
+  },
+  {
+   "id": "10-sci-13-002-mcq",
+   "chapterNo": 13,
+   "chapterTitle": "Our Environment",
+   "stem": "Which of the following groups do not constitute a food chain ? (i) Wolf, rabbit, grass, lion (ii) Plankton, man, grasshopper, fish (iii) Hawk, grass, snake, grasshopper, frog (iv) Grass, snake, wolf, tiger",
+   "options": [
+    {
+     "text": "(i) and (iv)",
+     "distractorNote": ""
+    },
+    {
+     "text": "(i) and (iii)",
+     "distractorNote": ""
+    },
+    {
+     "text": "(ii) and (iii)",
+     "distractorNote": ""
+    },
+    {
+     "text": "(ii) and (iv)",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "(ii) is not a food chain because a grasshopper does not link plankton and fish, and (iv) is not because a snake does not eat grass; the others can form chains.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Board 2025"
+   ]
+  },
+  {
+   "id": "10-sci-13-003-mcq",
+   "chapterNo": 13,
+   "chapterTitle": "Our Environment",
+   "stem": "Assertion (A): The amount of ozone in the atmosphere began to drop sharply in the 1980s.\nReason (R): The oxygen atoms combine with molecular oxygen to form ozone.",
+   "options": [
+    {
+     "text": "Both A and R are true, and R is the correct explanation of A.",
+     "distractorNote": ""
+    },
+    {
+     "text": "Both A and R are true, but R is not the correct explanation of A.",
+     "distractorNote": ""
+    },
+    {
+     "text": "A is true, but R is false.",
+     "distractorNote": ""
+    },
+    {
+     "text": "A is false, but R is true.",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "A is true: ozone fell sharply in the 1980s (due to CFCs).\nR is true: oxygen atoms combine with O2 to form ozone, but this does not explain the drop.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Board 2025"
+   ]
+  },
+  {
+   "id": "10-sci-13-004-mcq",
+   "chapterNo": 13,
+   "chapterTitle": "Our Environment",
+   "stem": "Identify from the following a group containing all non-biodegradable substances.",
+   "options": [
+    {
+     "text": "Leather, Glass, Plastic",
+     "distractorNote": ""
+    },
+    {
+     "text": "Cotton, Wood, Nylon",
+     "distractorNote": ""
+    },
+    {
+     "text": "DDT, Polyester, Glass",
+     "distractorNote": ""
+    },
+    {
+     "text": "Leather, Silk, Wool",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "DDT, polyester and glass are not broken down by microbes; the others contain biodegradable materials.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Board 2025"
+   ]
+  },
+  {
+   "id": "10-sci-13-005-mcq",
+   "chapterNo": 13,
+   "chapterTitle": "Our Environment",
+   "stem": "The percentage of solar energy which is not converted into food energy by the leaves of green plants in a terrestrial ecosystem is about :",
+   "options": [
+    {
+     "text": "1%",
+     "distractorNote": ""
+    },
+    {
+     "text": "10%",
+     "distractorNote": ""
+    },
+    {
+     "text": "90%",
+     "distractorNote": ""
+    },
+    {
+     "text": "99%",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Green plants convert only about 1% of the incident solar energy into food energy, so about 99% is not converted.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Board 2025"
+   ]
+  },
+  {
+   "id": "10-sci-13-006-mcq",
+   "chapterNo": 13,
+   "chapterTitle": "Our Environment",
+   "stem": "In the food chains given below. Select the most efficient food chain in terms of energy:",
+   "options": [
+    {
+     "text": "Grass → Grasshopper → Frog → Snake",
+     "distractorNote": ""
+    },
+    {
+     "text": "Plants → Deer → Lion",
+     "distractorNote": ""
+    },
+    {
+     "text": "Plants → Man",
+     "distractorNote": ""
+    },
+    {
+     "text": "Phytoplankton → Zooplankton → Small Fish → Big Fish",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "The shortest food chain loses the least energy, so Plants → Man is most efficient.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Board 2025"
+   ]
+  },
+  {
+   "id": "10-sci-13-007-mcq",
+   "chapterNo": 13,
+   "chapterTitle": "Our Environment",
+   "stem": "Which one of the following gets biomagnified at different levels in a food chain?",
+   "options": [
+    {
+     "text": "Carbon monoxide",
+     "distractorNote": ""
+    },
+    {
+     "text": "CFC's",
+     "distractorNote": ""
+    },
+    {
+     "text": "DDT",
+     "distractorNote": ""
+    },
+    {
+     "text": "Manure",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "DDT is non-biodegradable and accumulates in the bodies of organisms at higher trophic levels.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Board 2025"
+   ]
+  },
+  {
+   "id": "10-sci-13-008-mcq",
+   "chapterNo": 13,
+   "chapterTitle": "Our Environment",
+   "stem": "The examples of natural and manmade (artificial) ecosystems are respectively",
+   "options": [
+    {
+     "text": "Forests and ponds",
+     "distractorNote": ""
+    },
+    {
+     "text": "Crop fields and lakes",
+     "distractorNote": ""
+    },
+    {
+     "text": "Lakes and gardens",
+     "distractorNote": ""
+    },
+    {
+     "text": "Crop fields and forests",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "Lakes are natural ecosystems and gardens are man-made.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Board 2025"
+   ]
+  },
+  {
+   "id": "10-sci-13-009-mcq",
+   "chapterNo": 13,
+   "chapterTitle": "Our Environment",
+   "stem": "Consider the following food chain:\nGrass → Grasshopper → Frog → Snake → Eagle\nIf the amount of energy available at third trophic level is 50 kJ, the available energy at the producer level was:",
+   "options": [
+    {
+     "text": "0.5 kJ",
+     "distractorNote": ""
+    },
+    {
+     "text": "5 kJ",
+     "distractorNote": ""
+    },
+    {
+     "text": "500 kJ",
+     "distractorNote": ""
+    },
+    {
+     "text": "5000 kJ",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "The third level (frog) has 50 kJ. By the 10% law, the second has 500 kJ and the producer has 5000 kJ.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Board 2025"
+   ]
+  },
+  {
+   "id": "10-sci-13-010-mcq",
+   "chapterNo": 13,
+   "chapterTitle": "Our Environment",
+   "stem": "The incorrect statement about ozone is",
+   "options": [
+    {
+     "text": "It is a deadly poisonous gas.",
+     "distractorNote": ""
+    },
+    {
+     "text": "It shields the surface of the earth from UV radiation from sun.",
+     "distractorNote": ""
+    },
+    {
+     "text": "It is used as a refrigerant and in fire-extinguishers.",
+     "distractorNote": ""
+    },
+    {
+     "text": "It is formed by combining oxygen molecule with free oxygen atom.",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "Ozone is not used as a refrigerant or in fire extinguishers (CFCs are used as refrigerants).",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Board 2025"
+   ]
+  },
+  {
+   "id": "10-sci-13-011-mcq",
+   "chapterNo": 13,
+   "chapterTitle": "Our Environment",
+   "stem": "Assertion (A): Food web is a network of several food chains operating in an ecosystem.\nReason (R): Food web decreases the stability of an ecosystem.",
+   "options": [
+    {
+     "text": "Both A and R are true, and R is the correct explanation of A.",
+     "distractorNote": ""
+    },
+    {
+     "text": "Both A and R are true, but R is not the correct explanation of A.",
+     "distractorNote": ""
+    },
+    {
+     "text": "A is true, but R is false.",
+     "distractorNote": ""
+    },
+    {
+     "text": "A is false, but R is true.",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "A is true.\nR is false: a food web increases the stability of an ecosystem.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Board 2025"
+   ]
+  },
+  {
+   "id": "10-sci-13-012-mcq",
+   "chapterNo": 13,
+   "chapterTitle": "Our Environment",
+   "stem": "Which are the correct statements related to ozone? (i) Ozone layer helps in increasing the UV radiations reaching earth. (ii) Ozone is a deadly poison. (iii) Ozone layer shields the earth from UV radiations. (iv) Ozone layer prevents UV rays which cause skin cancer. (v) Ozone is formed with the help of Chlorofluorocarbons.",
+   "options": [
+    {
+     "text": "(i), (ii), (iii)",
+     "distractorNote": ""
+    },
+    {
+     "text": "(ii), (iii), (iv)",
+     "distractorNote": ""
+    },
+    {
+     "text": "(iii), (iv), (v)",
+     "distractorNote": ""
+    },
+    {
+     "text": "(i), (iv), (v)",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Ozone is a poisonous gas that shields the Earth from UV radiation and so prevents skin cancer.\n(i) and (v) are wrong: it reduces UV, and CFCs destroy ozone.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Sample Paper 2025"
+   ]
+  },
+  {
+   "id": "10-sci-13-013-mcq",
+   "chapterNo": 13,
+   "chapterTitle": "Our Environment",
+   "stem": "Which of the following human activities has resulted in an increase of non-biodegradable substances?",
+   "options": [
+    {
+     "text": "Organic farming",
+     "distractorNote": ""
+    },
+    {
+     "text": "Increase in tree plantation",
+     "distractorNote": ""
+    },
+    {
+     "text": "Use of plastic as packaging material",
+     "distractorNote": ""
+    },
+    {
+     "text": "Composting of kitchen waste",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "Plastic is not broken down by microbes, so its use as packaging adds non-biodegradable waste.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Sample Paper 2025"
+   ]
+  },
+  {
+   "id": "10-sci-13-014-mcq",
+   "chapterNo": 13,
+   "chapterTitle": "Our Environment",
+   "stem": "Assertion (A): Vulture will always have the least amount of pesticides in a food chain.\nReason (R): Vulture occupies the last trophic level and it gets only 10% of energy of the previous trophic level.",
+   "options": [
+    {
+     "text": "Both A and R are true, and R is the correct explanation of A.",
+     "distractorNote": ""
+    },
+    {
+     "text": "Both A and R are true, but R is not the correct explanation of A.",
+     "distractorNote": ""
+    },
+    {
+     "text": "A is true, but R is false.",
+     "distractorNote": ""
+    },
+    {
+     "text": "A is false, but R is true.",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "A is false: vultures are at the top, so biomagnification gives them the highest pesticide level.\nR is true: top consumers get only about 10% of the energy of the level below.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Sample Paper 2025"
+   ]
+  }
+ ]
+}

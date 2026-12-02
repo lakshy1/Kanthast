@@ -1,0 +1,166 @@
+{
+ "class": "8",
+ "subject": "Science",
+ "questions": [
+  {
+   "id": "8-sci-02-001-mcq",
+   "chapterNo": 2,
+   "chapterTitle": "The Invisible Living World: Beyond Our Naked Eye",
+   "stem": "Aanandi took two test tubes, A and B, each with two spoonfuls of sugar solution. In test tube B she added a spoonful of yeast and attached an incompletely inflated balloon to the mouth of each tube. She kept the set-up in a warm place away from sunlight. After 3-4 days the balloon on test tube B was inflated. What can be a possible explanation?",
+   "options": [
+    {
+     "text": "Water evaporated in test tube B and filled the balloon with the water vapour.",
+     "distractorNote": ""
+    },
+    {
+     "text": "The warm atmosphere expanded the air inside the test tube B, which inflated the balloon.",
+     "distractorNote": ""
+    },
+    {
+     "text": "Yeast produced a gas inside the test tube B which inflated the balloon.",
+     "distractorNote": ""
+    },
+    {
+     "text": "Sugar reacted with warm air, which produced gas, eventually inflating the balloon.",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "Yeast ferments sugar and releases carbon dioxide; test tube A, without yeast, shows no change.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT 2025"
+   ]
+  },
+  {
+   "id": "8-sci-03-002-mcq",
+   "chapterNo": 3,
+   "chapterTitle": "Health: The Ultimate Treasure",
+   "stem": "Diseases can be broadly grouped into communicable and non-communicable diseases. Identify the non-communicable diseases from: (i) Typhoid (ii) Asthma (iii) Diabetes (iv) Measles",
+   "options": [
+    {
+     "text": "(i) and (ii)",
+     "distractorNote": ""
+    },
+    {
+     "text": "(ii) and (iii)",
+     "distractorNote": ""
+    },
+    {
+     "text": "(i) and (iv)",
+     "distractorNote": ""
+    },
+    {
+     "text": "(ii) and (iv)",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Asthma and diabetes do not spread from person to person; typhoid and measles are caused by pathogens and spread.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT 2025"
+   ]
+  },
+  {
+   "id": "8-sci-04-003-mcq",
+   "chapterNo": 4,
+   "chapterTitle": "Electricity: Magnetic and Heating Effects",
+   "stem": "An electric current flows through a nichrome wire for a short time. (i) The wire becomes warm. (ii) A magnetic compass placed below the wire is deflected. Choose the correct option.",
+   "options": [
+    {
+     "text": "Only (i) is correct",
+     "distractorNote": ""
+    },
+    {
+     "text": "Only (ii) is correct",
+     "distractorNote": ""
+    },
+    {
+     "text": "Both (i) and (ii) are correct",
+     "distractorNote": ""
+    },
+    {
+     "text": "Both (i) and (ii) are not correct",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "A current-carrying wire shows both heating and magnetic effects.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT 2025"
+   ]
+  },
+  {
+   "id": "8-sci-06-001-mcq",
+   "chapterNo": 6,
+   "chapterTitle": "Pressure, Winds, Storms, and Cyclones",
+   "stem": "A rubber sucker (M) is pressed on a flat smooth surface and an identical sucker (N) is pressed on a rough surface. Which is correct?",
+   "options": [
+    {
+     "text": "Both M and N will stick to their surfaces.",
+     "distractorNote": ""
+    },
+    {
+     "text": "Both M and N will not stick to their surfaces.",
+     "distractorNote": ""
+    },
+    {
+     "text": "M will stick but N will not stick.",
+     "distractorNote": ""
+    },
+    {
+     "text": "M will not stick but N will stick.",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "On a smooth surface the sucker pushes the air out and atmospheric pressure presses it on; on a rough surface air leaks in, so it does not stick.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT 2025"
+   ]
+  },
+  {
+   "id": "8-sci-06-002-mcq",
+   "chapterNo": 6,
+   "chapterTitle": "Pressure, Winds, Storms, and Cyclones",
+   "stem": "A water tank is placed on the roof of a building at a height 'H'. To get water with more pressure on the ground floor, one has to",
+   "options": [
+    {
+     "text": "increase the height 'H' at which the tank is placed.",
+     "distractorNote": ""
+    },
+    {
+     "text": "decrease the height 'H' at which the tank is placed.",
+     "distractorNote": ""
+    },
+    {
+     "text": "replace the tank with another tank of the same height that can hold more water.",
+     "distractorNote": ""
+    },
+    {
+     "text": "replace the tank with another tank of the same height that can hold less water.",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Pressure in a liquid increases with the height (depth) of the liquid column, not with the amount of water.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT 2025"
+   ]
+  }
+ ]
+}

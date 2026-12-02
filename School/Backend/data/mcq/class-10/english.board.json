@@ -1,0 +1,358 @@
+{
+ "class": "10",
+ "subject": "English",
+ "questions": [
+  {
+   "id": "10-eng-01-004-mcq",
+   "chapterNo": 1,
+   "chapterTitle": "Grammar",
+   "stem": "Read the dialogue between Amit and his sister Ananya.\nAmit: Are you sure you can manage to go to the railway station on your own?\nAnanya: Oh yes! I have already booked a cab.\nComplete the report: Amit asked Ananya ______ to go to the railway station on her own.",
+   "options": [
+    {
+     "text": "if she is sure she can manage",
+     "distractorNote": ""
+    },
+    {
+     "text": "if she was sure she could manage",
+     "distractorNote": ""
+    },
+    {
+     "text": "if she surely can manage",
+     "distractorNote": ""
+    },
+    {
+     "text": "if she was sure to managing",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "A yes/no question is reported with 'if', and 'are/can' change to 'was/could'.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Board 2025"
+   ]
+  },
+  {
+   "id": "10-eng-01-007-mcq",
+   "chapterNo": 1,
+   "chapterTitle": "Grammar",
+   "stem": "Select the option that identifies the error and supplies the correction for the following line.\nObesity in teenage children is a major concern between parents today.",
+   "options": [
+    {
+     "text": "teenage → teenagers",
+     "distractorNote": ""
+    },
+    {
+     "text": "concern → concerns",
+     "distractorNote": ""
+    },
+    {
+     "text": "between → among",
+     "distractorNote": ""
+    },
+    {
+     "text": "today → now",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "'Among' is used for more than two persons or things (parents in general).",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Board 2025"
+   ]
+  },
+  {
+   "id": "10-eng-01-008-mcq",
+   "chapterNo": 1,
+   "chapterTitle": "Grammar",
+   "stem": "Complete the narrative: Yesterday, Tanu walked to the park and __________ a breezy evening.",
+   "options": [
+    {
+     "text": "to enjoying",
+     "distractorNote": ""
+    },
+    {
+     "text": "will enjoy",
+     "distractorNote": ""
+    },
+    {
+     "text": "enjoyed",
+     "distractorNote": ""
+    },
+    {
+     "text": "did enjoyed",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "Both verbs are in the simple past, joined by 'and'.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Board 2025"
+   ]
+  },
+  {
+   "id": "10-eng-01-010-mcq",
+   "chapterNo": 1,
+   "chapterTitle": "Grammar",
+   "stem": "Fill in the blank to complete the notice on a school notice board.\nWe are pleased to announce that our Annual Sports Day _________ on 30th April, 2025 at the school playground from 9 a.m. to 3 p.m.",
+   "options": [
+    {
+     "text": "is held",
+     "distractorNote": ""
+    },
+    {
+     "text": "will be held",
+     "distractorNote": ""
+    },
+    {
+     "text": "had been held",
+     "distractorNote": ""
+    },
+    {
+     "text": "to be held",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "A future event takes the passive future 'will be held'.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Board 2025"
+   ]
+  },
+  {
+   "id": "10-eng-01-011-mcq",
+   "chapterNo": 1,
+   "chapterTitle": "Grammar",
+   "stem": "Complete the slogan on 'Save Earth'.\nLets join hands, cultivate conservation, and _________ a greener tomorrow for generations to come.",
+   "options": [
+    {
+     "text": "ensuring",
+     "distractorNote": ""
+    },
+    {
+     "text": "ensure",
+     "distractorNote": ""
+    },
+    {
+     "text": "ensures",
+     "distractorNote": ""
+    },
+    {
+     "text": "ensured",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "It follows the same base form as 'join' and 'cultivate' in the imperative.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Board 2025"
+   ]
+  },
+  {
+   "id": "10-eng-01-014-mcq",
+   "chapterNo": 1,
+   "chapterTitle": "Grammar",
+   "stem": "Complete: People who do not recycle items like bottles and cans ____________ the world's resources.",
+   "options": [
+    {
+     "text": "will waste",
+     "distractorNote": ""
+    },
+    {
+     "text": "have wasted",
+     "distractorNote": ""
+    },
+    {
+     "text": "waste",
+     "distractorNote": ""
+    },
+    {
+     "text": "are wasting",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "A general truth is expressed in the simple present.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Compartment 2024"
+   ]
+  },
+  {
+   "id": "10-eng-01-015-mcq",
+   "chapterNo": 1,
+   "chapterTitle": "Grammar",
+   "stem": "The following line has an error. Select the correct option to replace the word 'may'.\nShe may play the piano when she was only eleven.",
+   "options": [
+    {
+     "text": "could",
+     "distractorNote": ""
+    },
+    {
+     "text": "ought to",
+     "distractorNote": ""
+    },
+    {
+     "text": "must",
+     "distractorNote": ""
+    },
+    {
+     "text": "should",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "'Could' expresses ability in the past.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Compartment 2024"
+   ]
+  },
+  {
+   "id": "10-eng-01-016-mcq",
+   "chapterNo": 1,
+   "chapterTitle": "Grammar",
+   "stem": "Choose the correct option: I feel certain that Soham ___________ in his new business because he works so hard all the time.",
+   "options": [
+    {
+     "text": "is succeeding",
+     "distractorNote": ""
+    },
+    {
+     "text": "will succeed",
+     "distractorNote": ""
+    },
+    {
+     "text": "has succeeded",
+     "distractorNote": ""
+    },
+    {
+     "text": "will be succeeding",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "The sentence predicts the future with certainty.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Compartment 2024"
+   ]
+  },
+  {
+   "id": "10-eng-01-018-mcq",
+   "chapterNo": 1,
+   "chapterTitle": "Grammar",
+   "stem": "Select the option that identifies the error and supplies the correction.\nAir pollution is continuous damaging the whole ecological system affecting the lives of plants and animals as well.",
+   "options": [
+    {
+     "text": "is → are",
+     "distractorNote": ""
+    },
+    {
+     "text": "continuous → continuously",
+     "distractorNote": ""
+    },
+    {
+     "text": "affecting → effecting",
+     "distractorNote": ""
+    },
+    {
+     "text": "lives → life",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "An adverb is needed to modify the verb 'damaging'.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Compartment 2024"
+   ]
+  },
+  {
+   "id": "10-eng-01-019-mcq",
+   "chapterNo": 1,
+   "chapterTitle": "Grammar",
+   "stem": "It was so dark that I fell down the stairs last night. I ___________ fixed the light.",
+   "options": [
+    {
+     "text": "must have",
+     "distractorNote": ""
+    },
+    {
+     "text": "would have",
+     "distractorNote": ""
+    },
+    {
+     "text": "could have",
+     "distractorNote": ""
+    },
+    {
+     "text": "should have",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "'Should have + past participle' expresses a missed duty or regret about the past.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Compartment 2024"
+   ]
+  },
+  {
+   "id": "10-eng-01-021-mcq",
+   "chapterNo": 1,
+   "chapterTitle": "Grammar",
+   "stem": "Complete the narrative: I __________ watching that programme every week since it started.",
+   "options": [
+    {
+     "text": "has been",
+     "distractorNote": ""
+    },
+    {
+     "text": "had",
+     "distractorNote": ""
+    },
+    {
+     "text": "have been",
+     "distractorNote": ""
+    },
+    {
+     "text": "was been",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "Present perfect continuous with 'since' and the subject 'I'.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Board 2024"
+   ]
+  }
+ ]
+}

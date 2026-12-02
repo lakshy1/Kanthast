@@ -5,7 +5,7 @@ import { Link, useNavigate } from "react-router-dom";
 import { useQuery } from "@tanstack/react-query";
 import { fetchPracticeStudioData } from "../utils/queryClient";
 import { Helmet } from "react-helmet-async";
-import { FiZap, FiLayers, FiMic, FiArrowRight, FiActivity, FiX, FiPlay } from "react-icons/fi";
+import { FiZap, FiLayers, FiMic, FiArrowRight, FiActivity, FiX, FiPlay, FiFileText } from "react-icons/fi";
 import PageHeader from "../components/app/PageHeader";
 import "../styles/practice-studio.css";
 
@@ -30,6 +30,12 @@ const MODULE_META = {
     icon: FiMic,
     tone: "amber",
     to: "/practice/voice",
+  },
+  questions: {
+    label: "Board Questions",
+    icon: FiFileText,
+    tone: "violet",
+    to: "/practice/questions",
   },
 };
 
@@ -182,6 +188,14 @@ export default function PracticeStudio() {
         latestLine: latestViva
           ? `Last: ${latestViva.subject} · ${vivaStats?.avgScore ?? latestViva.overallScore}%`
           : "Talk with Elena",
+      },
+      {
+        key: "questions",
+        label: MODULE_META.questions.label,
+        meta: MODULE_META.questions,
+        tagline: "Real CBSE board questions for every chapter, by marks.",
+        badge: null,
+        latestLine: "Most asked first",
       },
     ],
     [totalAttemptedMcqs, avgMcqMastery, latestMcq, flashcardStats, latestFlashcard, vivaStats, latestViva]

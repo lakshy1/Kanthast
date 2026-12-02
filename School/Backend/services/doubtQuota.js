@@ -27,6 +27,13 @@ export const postLimitFor = (user, now = Date.now()) =>
 export const aiLimitFor = (user, now = Date.now()) =>
   isPaid(user, now) ? positiveInt(process.env.DOUBT_AI_PAID, 100) : positiveInt(process.env.DOUBT_AI_FREE, 20);
 
+/** Lines Elena's natural voice may newly voice for a user per day; lines voiced before cost nothing. */
+export const speechLimit = () => positiveInt(process.env.VIVA_SPEECH_PER_DAY, 400);
+
+/** Doubt Explainer sessions a user may start per day: 1 on the free plan, 2 on a paid plan. */
+export const explainLimitFor = (user, now = Date.now()) =>
+  isPaid(user, now) ? positiveInt(process.env.EXPLAIN_PAID, 2) : positiveInt(process.env.EXPLAIN_FREE, 1);
+
 /** Safety checks (each one a Gemini call) a user may cause per day: posts, replies, carried chat answers. */
 export const checkLimit = () => positiveInt(process.env.DOUBT_CHECKS_PER_DAY, 100);
 
@@ -38,7 +45,7 @@ const counted = (usage, field, limit) => {
   return { limit, used, left: Math.max(0, limit - used) };
 };
 
-const todaysUsage = (user, day) => DailyUsage.findOne({ user: user._id, day }).select("posts aiMessages").lean();
+const todaysUsage = (user, day) => DailyUsage.findOne({ user: user._id, day }).select("posts aiMessages explainers").lean();
 
 export async function getPostQuota(user) {
   const day = istDay();
@@ -118,6 +125,20 @@ export const releasePost = (userId, day) => release(userId, day, "posts");
 export const reserveAi = (user) => reserve(user, "aiMessages", aiLimitFor(user));
 /** Give an AI message back when the AI failed. */
 export const releaseAi = (userId, day) => release(userId, day, "aiMessages");
+
+/** One newly voiced line. */
+export const reserveSpeech = (user) => reserve(user, "speech", speechLimit());
+export const releaseSpeech = (userId, day) => release(userId, day, "speech");
+
+/** One Doubt Explainer session, given back if the tutor could not start. */
+export const reserveExplainer = (user) => reserve(user, "explainers", explainLimitFor(user));
+export const releaseExplainer = (userId, day) => release(userId, day, "explainers");
+
+/** Today's Doubt Explainer sessions: { limit, used, left, paid }. */
+export async function getExplainQuota(user) {
+  const usage = await todaysUsage(user, istDay());
+  return { ...counted(usage, "explainers", explainLimitFor(user)), paid: isPaid(user) };
+}
 
 /** Take one safety check for this user. { ok: false } when today's checks are used up. */
 export const reserveCheck = (user) => reserve(user, "checks", checkLimit());

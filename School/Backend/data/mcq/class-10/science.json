@@ -1,0 +1,5255 @@
+{
+  "class": "10",
+  "subject": "Science",
+  "questions": [
+    {
+      "id": "10-sci-mcq-01-001",
+      "chapterNo": 1,
+      "chapterTitle": "Chemical Reactions and Equations",
+      "topicTitle": "Types of reactions",
+      "stem": "A magnesium ribbon burns in air with a dazzling white flame. The white powder left behind is",
+      "options": [
+        {
+          "text": "magnesium hydroxide",
+          "distractorNote": "Hydroxide needs water; only oxygen reacts here."
+        },
+        {
+          "text": "magnesium oxide",
+          "distractorNote": ""
+        },
+        {
+          "text": "magnesium carbonate",
+          "distractorNote": "No carbon source takes part in the burning."
+        },
+        {
+          "text": "magnesium nitride",
+          "distractorNote": "A little nitride may form, but the main white ash is the oxide."
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": "Mg burns in oxygen: 2Mg + O₂ → 2MgO, a combination reaction.",
+      "keyConcept": "Burning of a metal in air forms its oxide.",
+      "difficulty": 1
+    },
+    {
+      "id": "10-sci-mcq-01-002",
+      "chapterNo": 1,
+      "chapterTitle": "Chemical Reactions and Equations",
+      "topicTitle": "Exothermic and endothermic",
+      "stem": "Slaking of lime, CaO + H₂O → Ca(OH)₂, is best described as a",
+      "options": [
+        {
+          "text": "decomposition reaction that releases heat",
+          "distractorNote": "Two substances join into one, so it is a combination."
+        },
+        {
+          "text": "combination reaction that releases heat",
+          "distractorNote": ""
+        },
+        {
+          "text": "displacement reaction that absorbs heat",
+          "distractorNote": "No element is displaced, and the mixture becomes hot."
+        },
+        {
+          "text": "combination reaction that absorbs heat",
+          "distractorNote": "The water gets hot, so heat is released."
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": "Two reactants give a single product, and the mixture gets very hot, so it is a combination and exothermic.",
+      "keyConcept": "Quicklime with water is an exothermic combination reaction.",
+      "difficulty": 1
+    },
+    {
+      "id": "10-sci-mcq-01-003",
+      "chapterNo": 1,
+      "chapterTitle": "Chemical Reactions and Equations",
+      "topicTitle": "Decomposition",
+      "stem": "Green crystals of ferrous sulphate are heated strongly in a dry test tube. The products formed are",
+      "options": [
+        {
+          "text": "FeO and SO₃ only",
+          "distractorNote": "FeO is not the stable oxide formed; SO₂ is also given off."
+        },
+        {
+          "text": "Fe₂O₃, SO₂ and SO₃",
+          "distractorNote": ""
+        },
+        {
+          "text": "Fe and SO₂",
+          "distractorNote": "Iron metal is not produced by simple heating."
+        },
+        {
+          "text": "Fe₂O₃ and H₂S",
+          "distractorNote": "No hydrogen source for H₂S; the gases are sulphur oxides."
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": "2FeSO₄ → Fe₂O₃ + SO₂ + SO₃. The colour changes from green to brown, and a smell of burning sulphur is noticed.",
+      "keyConcept": "Thermal decomposition of FeSO₄ gives Fe₂O₃, SO₂ and SO₃.",
+      "difficulty": 2
+    },
+    {
+      "id": "10-sci-mcq-01-004",
+      "chapterNo": 1,
+      "chapterTitle": "Chemical Reactions and Equations",
+      "topicTitle": "Decomposition",
+      "stem": "White silver chloride turns grey when kept in sunlight because",
+      "options": [
+        {
+          "text": "it combines with oxygen from air",
+          "distractorNote": "Sunlight causes splitting, not combination."
+        },
+        {
+          "text": "it melts and recrystallises",
+          "distractorNote": "No melting occurs at room temperature."
+        },
+        {
+          "text": "it dissolves in moisture of the air",
+          "distractorNote": "Silver chloride is insoluble in water."
+        },
+        {
+          "text": "it decomposes into silver and chlorine",
+          "distractorNote": ""
+        }
+      ],
+      "correctIndex": 3,
+      "explanation": "2AgCl → 2Ag + Cl₂ in sunlight. Fine silver powder looks grey.",
+      "keyConcept": "Photolytic decomposition: light supplies the energy.",
+      "difficulty": 1
+    },
+    {
+      "id": "10-sci-mcq-01-005",
+      "chapterNo": 1,
+      "chapterTitle": "Chemical Reactions and Equations",
+      "topicTitle": "Oxidation and rancidity",
+      "stem": "Packets of potato chips are flushed with nitrogen gas mainly to",
+      "options": [
+        {
+          "text": "make the chips crispier by absorbing water",
+          "distractorNote": "Nitrogen does not remove moisture."
+        },
+        {
+          "text": "prevent the oils and fats from becoming rancid",
+          "distractorNote": ""
+        },
+        {
+          "text": "increase the energy value of the chips",
+          "distractorNote": "Nitrogen adds no calories."
+        },
+        {
+          "text": "speed up the cooking of the chips",
+          "distractorNote": "Cooking is done before packing."
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": "Nitrogen is unreactive and keeps out oxygen, so the fats in the chips are not oxidised.",
+      "keyConcept": "Rancidity is oxidation of fats and oils; excluding oxygen slows it.",
+      "difficulty": 1
+    },
+    {
+      "id": "10-sci-mcq-01-006",
+      "chapterNo": 1,
+      "chapterTitle": "Chemical Reactions and Equations",
+      "topicTitle": "Corrosion",
+      "stem": "An iron nail kept in boiled distilled water covered with a layer of oil does not rust because",
+      "options": [
+        {
+          "text": "iron cannot react with water at all",
+          "distractorNote": "Iron does rust when both air and water are present."
+        },
+        {
+          "text": "the oil reacts with iron to form a protective coat",
+          "distractorNote": "Oil only acts as a barrier; it does not react."
+        },
+        {
+          "text": "boiling makes the nail non-magnetic",
+          "distractorNote": "Boiling water has no effect on the nail's properties."
+        },
+        {
+          "text": "dissolved air and fresh air are both excluded",
+          "distractorNote": ""
+        }
+      ],
+      "correctIndex": 3,
+      "explanation": "Rusting needs both oxygen and water. Boiling removes dissolved air and oil blocks fresh air from entering.",
+      "keyConcept": "Rusting needs both oxygen (air) and moisture.",
+      "difficulty": 2
+    },
+    {
+      "id": "10-sci-mcq-01-007",
+      "chapterNo": 1,
+      "chapterTitle": "Chemical Reactions and Equations",
+      "topicTitle": "Balancing equations",
+      "stem": "In the balanced equation 3Fe + _H₂O → Fe₃O₄ + _H₂, the number of H₂O molecules needed is",
+      "options": [
+        {
+          "text": "3",
+          "distractorNote": "Balancing only iron gives 3, but O atoms must also match (4 in Fe₃O₄)."
+        },
+        {
+          "text": "4",
+          "distractorNote": ""
+        },
+        {
+          "text": "2",
+          "distractorNote": "Four O atoms are needed on the right."
+        },
+        {
+          "text": "8",
+          "distractorNote": "This doubles the correct number and breaks the iron balance."
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": "Fe₃O₄ has 4 O atoms, so 4 H₂O are required, giving 4 H₂ on the right: 3Fe + 4H₂O → Fe₃O₄ + 4H₂.",
+      "keyConcept": "Balance each element so atoms are equal on both sides.",
+      "difficulty": 2
+    },
+    {
+      "id": "10-sci-mcq-01-008",
+      "chapterNo": 1,
+      "chapterTitle": "Chemical Reactions and Equations",
+      "topicTitle": "Types of reactions",
+      "stem": "Consider these statements.\nI. A precipitation reaction is a double displacement reaction.\nII. In a displacement reaction a more reactive element replaces a less reactive one.\nIII. All combination reactions absorb heat.\nIV. The reaction of CaO with water is exothermic.\nWhich statements are correct?",
+      "options": [
+        {
+          "text": "I and III only",
+          "distractorNote": "III is wrong: burning and slaking are exothermic combinations."
+        },
+        {
+          "text": "II, III and IV only",
+          "distractorNote": "III is wrong, so this set is not correct."
+        },
+        {
+          "text": "I, II and IV only",
+          "distractorNote": ""
+        },
+        {
+          "text": "I, II, III and IV",
+          "distractorNote": "III cannot be included because many combinations release heat."
+        }
+      ],
+      "correctIndex": 2,
+      "explanation": "Precipitation reactions exchange ions, so I is true. II and IV are true. III is false, since burning of coal and slaking of lime are combination reactions that release heat.",
+      "keyConcept": "Combination reactions are usually exothermic, not always endothermic.",
+      "difficulty": 2
+    },
+    {
+      "id": "10-sci-mcq-01-009",
+      "chapterNo": 1,
+      "chapterTitle": "Chemical Reactions and Equations",
+      "topicTitle": "Oxidation and reduction",
+      "stem": "In the reaction ZnO + C → Zn + CO, the substance that is oxidised is",
+      "options": [
+        {
+          "text": "zinc oxide",
+          "distractorNote": "ZnO loses oxygen, so it is reduced."
+        },
+        {
+          "text": "zinc",
+          "distractorNote": "Zinc is the product that results from reduction."
+        },
+        {
+          "text": "carbon monoxide",
+          "distractorNote": "CO is a product, not the reactant that is oxidised."
+        },
+        {
+          "text": "carbon",
+          "distractorNote": ""
+        }
+      ],
+      "correctIndex": 3,
+      "explanation": "Carbon gains oxygen to form CO, so it is oxidised. ZnO loses oxygen and is reduced.",
+      "keyConcept": "Gain of oxygen is oxidation; loss of oxygen is reduction.",
+      "difficulty": 2
+    },
+    {
+      "id": "10-sci-mcq-01-010",
+      "chapterNo": 1,
+      "chapterTitle": "Chemical Reactions and Equations",
+      "topicTitle": "Corrosion",
+      "stem": "Assertion (A): Copper vessels lose their shine and acquire a green coating on long exposure to moist air.\nReason (R): Copper reacts with moist carbon dioxide of the air to form basic copper carbonate.",
+      "options": [
+        {
+          "text": "Both A and R are true, and R is the correct explanation of A.",
+          "distractorNote": ""
+        },
+        {
+          "text": "Both A and R are true, but R is not the correct explanation of A.",
+          "distractorNote": "Here A is true and R is true, and R explains A."
+        },
+        {
+          "text": "A is true, but R is false.",
+          "distractorNote": "Here A is true and R is true, and R explains A."
+        },
+        {
+          "text": "A is false, but R is true.",
+          "distractorNote": "Here A is true and R is true, and R explains A."
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": "The green coating is basic copper carbonate, formed by copper reacting with CO₂ and moisture, so R explains A.",
+      "keyConcept": "Corrosion of copper gives a green basic carbonate layer.",
+      "difficulty": 2
+    },
+    {
+      "id": "10-sci-mcq-01-011",
+      "chapterNo": 1,
+      "chapterTitle": "Chemical Reactions and Equations",
+      "topicTitle": "Decomposition",
+      "stem": "Assertion (A): Silver chloride is white but becomes grey in sunlight.\nReason (R): The change in colour is due to the formation of silver oxide.",
+      "options": [
+        {
+          "text": "Both A and R are true, and R is the correct explanation of A.",
+          "distractorNote": "Here A is true and R is false."
+        },
+        {
+          "text": "Both A and R are true, but R is not the correct explanation of A.",
+          "distractorNote": "Here A is true and R is false."
+        },
+        {
+          "text": "A is true, but R is false.",
+          "distractorNote": ""
+        },
+        {
+          "text": "A is false, but R is true.",
+          "distractorNote": "Here A is true and R is false."
+        }
+      ],
+      "correctIndex": 2,
+      "explanation": "A is true: AgCl decomposes in light. R is false: the grey solid is silver metal, not silver oxide.",
+      "keyConcept": "Light turns AgCl into grey Ag and chlorine gas.",
+      "difficulty": 2
+    },
+    {
+      "id": "10-sci-mcq-01-012",
+      "chapterNo": 1,
+      "chapterTitle": "Chemical Reactions and Equations",
+      "topicTitle": "Quantitative",
+      "stem": "On strong heating, 100 g of calcium carbonate (CaCO₃) gives CaO and CO₂. The mass of CaO formed is (Ca = 40, C = 12, O = 16)",
+      "options": [
+        {
+          "text": "44 g",
+          "distractorNote": "44 g is the mass of CO₂ formed, not CaO."
+        },
+        {
+          "text": "56 g",
+          "distractorNote": ""
+        },
+        {
+          "text": "28 g",
+          "distractorNote": "This is half of the right answer."
+        },
+        {
+          "text": "100 g",
+          "distractorNote": "Mass is shared between CaO and CO₂."
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": "CaCO₃ (100 g/mol) gives CaO (56 g/mol) + CO₂ (44 g/mol). So 100 g gives 56 g CaO.",
+      "keyConcept": "Total mass is conserved: 56 g + 44 g = 100 g.",
+      "difficulty": 3
+    },
+    {
+      "id": "10-sci-mcq-01-013",
+      "chapterNo": 1,
+      "chapterTitle": "Chemical Reactions and Equations",
+      "topicTitle": "Types of reactions",
+      "stem": "When zinc granules are added to dilute sulphuric acid, bubbles of hydrogen gas appear. The reaction is a",
+      "options": [
+        {
+          "text": "combination reaction",
+          "distractorNote": "Two reactants do not join into one product."
+        },
+        {
+          "text": "decomposition reaction",
+          "distractorNote": "A single compound does not split."
+        },
+        {
+          "text": "displacement reaction",
+          "distractorNote": ""
+        },
+        {
+          "text": "double displacement reaction",
+          "distractorNote": "Only one element swaps places, not two ions."
+        }
+      ],
+      "correctIndex": 2,
+      "explanation": "Zn + H₂SO₄ → ZnSO₄ + H₂. Zinc displaces hydrogen from the acid.",
+      "keyConcept": "Displacement: a more reactive element replaces a less reactive one.",
+      "difficulty": 1
+    },
+    {
+      "id": "10-sci-mcq-02-001",
+      "chapterNo": 2,
+      "chapterTitle": "Acids Bases and Salts",
+      "topicTitle": "pH scale",
+      "stem": "Solution X has pH 2 and solution Y has pH 5. The hydrogen ion concentration of X compared with Y is",
+      "options": [
+        {
+          "text": "3 times higher",
+          "distractorNote": "The pH scale is logarithmic, not linear."
+        },
+        {
+          "text": "1000 times lower",
+          "distractorNote": "X is more acidic, so it has more H⁺ ions."
+        },
+        {
+          "text": "100 times higher",
+          "distractorNote": "A difference of 3 pH units is a factor of 10³, not 10²."
+        },
+        {
+          "text": "1000 times higher",
+          "distractorNote": ""
+        }
+      ],
+      "correctIndex": 3,
+      "explanation": "Each unit change in pH changes [H⁺] by a factor of 10. A difference of 3 units means 10³ = 1000 times.",
+      "keyConcept": "Lower pH means more H⁺; each pH unit is a ten-fold change.",
+      "difficulty": 3
+    },
+    {
+      "id": "10-sci-mcq-02-002",
+      "chapterNo": 2,
+      "chapterTitle": "Acids Bases and Salts",
+      "topicTitle": "Important salts",
+      "stem": "On heating, baking soda gives sodium carbonate and",
+      "options": [
+        {
+          "text": "water and oxygen",
+          "distractorNote": "Oxygen is not released; CO₂ is."
+        },
+        {
+          "text": "water and carbon dioxide",
+          "distractorNote": ""
+        },
+        {
+          "text": "carbon monoxide and hydrogen",
+          "distractorNote": "These gases are not formed here."
+        },
+        {
+          "text": "sodium oxide and carbon dioxide",
+          "distractorNote": "The sodium stays in the sodium carbonate."
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": "2NaHCO₃ → Na₂CO₃ + H₂O + CO₂. The CO₂ makes cakes rise.",
+      "keyConcept": "Baking soda decomposes on heating to give Na₂CO₃, H₂O and CO₂.",
+      "difficulty": 2
+    },
+    {
+      "id": "10-sci-mcq-02-003",
+      "chapterNo": 2,
+      "chapterTitle": "Acids Bases and Salts",
+      "topicTitle": "Chlor-alkali process",
+      "stem": "During electrolysis of brine (aqueous NaCl), the gases released at the anode and at the cathode respectively are",
+      "options": [
+        {
+          "text": "hydrogen and chlorine",
+          "distractorNote": "Negative ions go to the anode, so chlorine comes out there."
+        },
+        {
+          "text": "oxygen and hydrogen",
+          "distractorNote": "Oxygen is not formed from brine in this process."
+        },
+        {
+          "text": "chlorine and hydrogen",
+          "distractorNote": ""
+        },
+        {
+          "text": "chlorine and oxygen",
+          "distractorNote": "Hydrogen, not oxygen, appears at the cathode."
+        }
+      ],
+      "correctIndex": 2,
+      "explanation": "2NaCl + 2H₂O → 2NaOH + Cl₂ (anode) + H₂ (cathode).",
+      "keyConcept": "Brine electrolysis gives NaOH, Cl₂ at anode and H₂ at cathode.",
+      "difficulty": 2
+    },
+    {
+      "id": "10-sci-mcq-02-004",
+      "chapterNo": 2,
+      "chapterTitle": "Acids Bases and Salts",
+      "topicTitle": "Important salts",
+      "stem": "The chemical formula of plaster of Paris is",
+      "options": [
+        {
+          "text": "CaSO₄·2H₂O",
+          "distractorNote": "This is gypsum, which has two water molecules."
+        },
+        {
+          "text": "CaSO₄",
+          "distractorNote": "This is anhydrous calcium sulphate."
+        },
+        {
+          "text": "CaCO₃",
+          "distractorNote": "This is limestone, not plaster of Paris."
+        },
+        {
+          "text": "CaSO₄·½H₂O",
+          "distractorNote": ""
+        }
+      ],
+      "correctIndex": 3,
+      "explanation": "Plaster of Paris is calcium sulphate hemihydrate, made by heating gypsum at 373 K.",
+      "keyConcept": "Gypsum loses water to become plaster of Paris.",
+      "difficulty": 1
+    },
+    {
+      "id": "10-sci-mcq-02-005",
+      "chapterNo": 2,
+      "chapterTitle": "Acids Bases and Salts",
+      "topicTitle": "Acids with carbonates",
+      "stem": "Dilute HCl is added to sodium carbonate and the gas evolved is passed through lime water, which turns milky. The gas is",
+      "options": [
+        {
+          "text": "hydrogen",
+          "distractorNote": "Hydrogen burns with a pop sound; it does not turn lime water milky."
+        },
+        {
+          "text": "carbon dioxide",
+          "distractorNote": ""
+        },
+        {
+          "text": "oxygen",
+          "distractorNote": "Oxygen relights a glowing splinter."
+        },
+        {
+          "text": "chlorine",
+          "distractorNote": "Chlorine has a pungent smell and does not turn lime water milky."
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": "Na₂CO₃ + 2HCl → 2NaCl + H₂O + CO₂. CO₂ forms insoluble CaCO₃ with lime water.",
+      "keyConcept": "Carbonates with acids release CO₂, which turns lime water milky.",
+      "difficulty": 1
+    },
+    {
+      "id": "10-sci-mcq-02-006",
+      "chapterNo": 2,
+      "chapterTitle": "Acids Bases and Salts",
+      "topicTitle": "Neutralisation in daily life",
+      "stem": "Rubbing moist baking soda on an ant sting gives relief because baking soda",
+      "options": [
+        {
+          "text": "neutralises the base in the sting",
+          "distractorNote": "The sting is acidic, not basic."
+        },
+        {
+          "text": "oxidises the poison",
+          "distractorNote": "This is not a redox process."
+        },
+        {
+          "text": "neutralises the methanoic (formic) acid injected by the ant",
+          "distractorNote": ""
+        },
+        {
+          "text": "cools the skin by evaporation",
+          "distractorNote": "Relief comes from a chemical reaction, not cooling."
+        }
+      ],
+      "correctIndex": 2,
+      "explanation": "Ant stings contain methanoic acid. Baking soda is mildly basic and neutralises it.",
+      "keyConcept": "Acid + base neutralise each other.",
+      "difficulty": 1
+    },
+    {
+      "id": "10-sci-mcq-02-007",
+      "chapterNo": 2,
+      "chapterTitle": "Acids Bases and Salts",
+      "topicTitle": "pH in everyday life",
+      "stem": "Tooth decay starts when the pH of the mouth falls below about",
+      "options": [
+        {
+          "text": "7.0",
+          "distractorNote": "pH 7 is neutral and does not damage enamel."
+        },
+        {
+          "text": "8.5",
+          "distractorNote": "This is basic, and enamel is safe in a basic medium."
+        },
+        {
+          "text": "2.0",
+          "distractorNote": "Decay begins much earlier than this very acidic value."
+        },
+        {
+          "text": "5.5",
+          "distractorNote": ""
+        }
+      ],
+      "correctIndex": 3,
+      "explanation": "Tooth enamel, calcium phosphate, corrodes when the pH is below 5.5.",
+      "keyConcept": "Enamel is attacked by acids below pH 5.5; toothpaste is basic.",
+      "difficulty": 2
+    },
+    {
+      "id": "10-sci-mcq-02-008",
+      "chapterNo": 2,
+      "chapterTitle": "Acids Bases and Salts",
+      "topicTitle": "Acids and bases in water",
+      "stem": "Assertion (A): Dry hydrogen chloride gas does not change the colour of dry blue litmus paper.\nReason (R): Acids show their acidic properties only in the presence of water.",
+      "options": [
+        {
+          "text": "Both A and R are true, and R is the correct explanation of A.",
+          "distractorNote": ""
+        },
+        {
+          "text": "Both A and R are true, but R is not the correct explanation of A.",
+          "distractorNote": "Here A is true and R is true, and R explains A."
+        },
+        {
+          "text": "A is true, but R is false.",
+          "distractorNote": "Here A is true and R is true, and R explains A."
+        },
+        {
+          "text": "A is false, but R is true.",
+          "distractorNote": "Here A is true and R is true, and R explains A."
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": "Acids release H⁺ ions only in water. Dry HCl gas has no free H⁺ ions, so there is no colour change.",
+      "keyConcept": "Acidic behaviour is due to H⁺(aq) ions.",
+      "difficulty": 2
+    },
+    {
+      "id": "10-sci-mcq-02-009",
+      "chapterNo": 2,
+      "chapterTitle": "Acids Bases and Salts",
+      "topicTitle": "Strength of acids",
+      "stem": "Assertion (A): A glucose solution does not conduct electricity although glucose contains hydrogen.\nReason (R): Glucose releases H⁺ ions in aqueous solution.",
+      "options": [
+        {
+          "text": "Both A and R are true, and R is the correct explanation of A.",
+          "distractorNote": "Here A is true and R is false."
+        },
+        {
+          "text": "Both A and R are true, but R is not the correct explanation of A.",
+          "distractorNote": "Here A is true and R is false."
+        },
+        {
+          "text": "A is true, but R is false.",
+          "distractorNote": ""
+        },
+        {
+          "text": "A is false, but R is true.",
+          "distractorNote": "Here A is true and R is false."
+        }
+      ],
+      "correctIndex": 2,
+      "explanation": "Glucose has hydrogen but does not form H⁺ ions in water, so it is not an acid. R is false.",
+      "keyConcept": "Having hydrogen is not enough: an acid must release H⁺ in water.",
+      "difficulty": 2
+    },
+    {
+      "id": "10-sci-mcq-02-010",
+      "chapterNo": 2,
+      "chapterTitle": "Acids Bases and Salts",
+      "topicTitle": "pH scale",
+      "stem": "Consider the statements.\nI. Pure water at 25 °C has pH 7.\nII. A strong acid has a pH close to 0.\nIII. Human blood has a pH of about 7.4.\nIV. Rain with pH 6.0 is acid rain.\nWhich statements are correct?",
+      "options": [
+        {
+          "text": "I and II only",
+          "distractorNote": "III is also correct; blood is slightly basic."
+        },
+        {
+          "text": "I, II and III only",
+          "distractorNote": ""
+        },
+        {
+          "text": "II, III and IV only",
+          "distractorNote": "I is correct, and IV is wrong."
+        },
+        {
+          "text": "I, II, III and IV",
+          "distractorNote": "Acid rain has a pH below 5.6, so IV is wrong."
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": "Pure water is neutral (7), strong acids are near 0, blood is 7.35–7.45. Acid rain means pH below 5.6.",
+      "keyConcept": "Rain with pH below 5.6 is called acid rain.",
+      "difficulty": 2
+    },
+    {
+      "id": "10-sci-mcq-02-011",
+      "chapterNo": 2,
+      "chapterTitle": "Acids Bases and Salts",
+      "topicTitle": "Acids in nature",
+      "stem": "Which acid is correctly matched with its natural source?",
+      "options": [
+        {
+          "text": "citric acid – vinegar",
+          "distractorNote": "Vinegar contains acetic acid."
+        },
+        {
+          "text": "tartaric acid – tomato",
+          "distractorNote": "Tomato has oxalic acid, not tartaric."
+        },
+        {
+          "text": "lactic acid – sour milk (curd)",
+          "distractorNote": ""
+        },
+        {
+          "text": "oxalic acid – orange",
+          "distractorNote": "Orange contains citric acid."
+        }
+      ],
+      "correctIndex": 2,
+      "explanation": "Curd and sour milk contain lactic acid. Vinegar has acetic acid, orange citric acid, tomato oxalic acid.",
+      "keyConcept": "Match each natural source with its acid.",
+      "difficulty": 1
+    },
+    {
+      "id": "10-sci-mcq-03-001",
+      "chapterNo": 3,
+      "chapterTitle": "Metals and Non-Metals",
+      "topicTitle": "Physical properties",
+      "stem": "Which metal is a liquid at room temperature?",
+      "options": [
+        {
+          "text": "sodium",
+          "distractorNote": "Sodium is a soft solid metal at room temperature."
+        },
+        {
+          "text": "lead",
+          "distractorNote": "Lead is a solid with a low but not room-temperature melting point."
+        },
+        {
+          "text": "tin",
+          "distractorNote": "Tin is solid and melts at about 232 °C."
+        },
+        {
+          "text": "mercury",
+          "distractorNote": ""
+        }
+      ],
+      "correctIndex": 3,
+      "explanation": "Mercury is the only common metal that is liquid at room temperature; bromine is the only liquid non-metal.",
+      "keyConcept": "Mercury is the liquid metal.",
+      "difficulty": 1
+    },
+    {
+      "id": "10-sci-mcq-03-002",
+      "chapterNo": 3,
+      "chapterTitle": "Metals and Non-Metals",
+      "topicTitle": "Reactivity series",
+      "stem": "Which sequence lists metals in decreasing order of reactivity?",
+      "options": [
+        {
+          "text": "Cu > Zn > Mg > Na",
+          "distractorNote": "This is the increasing order."
+        },
+        {
+          "text": "Na > Mg > Zn > Cu",
+          "distractorNote": ""
+        },
+        {
+          "text": "Mg > Na > Cu > Zn",
+          "distractorNote": "Sodium is more reactive than magnesium, and zinc more than copper."
+        },
+        {
+          "text": "Zn > Na > Cu > Mg",
+          "distractorNote": "Zinc is less reactive than both sodium and magnesium."
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": "The reactivity series runs K, Na, Ca, Mg, Al, Zn, Fe, Pb, H, Cu, Hg, Ag, Au from most to least reactive.",
+      "keyConcept": "Learn the reactivity series in order.",
+      "difficulty": 2
+    },
+    {
+      "id": "10-sci-mcq-03-003",
+      "chapterNo": 3,
+      "chapterTitle": "Metals and Non-Metals",
+      "topicTitle": "Extraction of metals",
+      "stem": "Mercury is obtained from its ore cinnabar (HgS) by",
+      "options": [
+        {
+          "text": "electrolysis of molten HgS",
+          "distractorNote": "Electrolysis is used for highly reactive metals."
+        },
+        {
+          "text": "reducing with carbon",
+          "distractorNote": "Carbon reduction is for metals in the middle of the series."
+        },
+        {
+          "text": "roasting the ore in air",
+          "distractorNote": ""
+        },
+        {
+          "text": "calcination in absence of air",
+          "distractorNote": "Calcination is used for carbonate ores."
+        }
+      ],
+      "correctIndex": 2,
+      "explanation": "Mercury is low in the reactivity series, so heating its sulphide in air converts it to the oxide, which splits further on heat to give Hg.",
+      "keyConcept": "Metals low in the series are extracted by heating the ore.",
+      "difficulty": 2
+    },
+    {
+      "id": "10-sci-mcq-03-004",
+      "chapterNo": 3,
+      "chapterTitle": "Metals and Non-Metals",
+      "topicTitle": "Extraction of metals",
+      "stem": "Zinc carbonate ore is converted into zinc oxide before reduction by",
+      "options": [
+        {
+          "text": "roasting, which is heating strongly in excess air",
+          "distractorNote": "Roasting is the process for sulphide ores."
+        },
+        {
+          "text": "electrolysis of the ore",
+          "distractorNote": "Zinc is not extracted by this process."
+        },
+        {
+          "text": "froth flotation",
+          "distractorNote": "Flotation is only a concentration step and gives no oxide."
+        },
+        {
+          "text": "calcination, which is heating strongly in limited air",
+          "distractorNote": ""
+        }
+      ],
+      "correctIndex": 3,
+      "explanation": "ZnCO₃ → ZnO + CO₂ on calcination. Sulphide ores are roasted instead.",
+      "keyConcept": "Carbonate ores are calcined; sulphide ores are roasted.",
+      "difficulty": 3
+    },
+    {
+      "id": "10-sci-mcq-03-005",
+      "chapterNo": 3,
+      "chapterTitle": "Metals and Non-Metals",
+      "topicTitle": "Ionic compounds",
+      "stem": "Which property is shown by ionic compounds?",
+      "options": [
+        {
+          "text": "They have low melting points",
+          "distractorNote": "They have high melting points due to strong ionic attraction."
+        },
+        {
+          "text": "They conduct electricity in the molten state",
+          "distractorNote": ""
+        },
+        {
+          "text": "They are insoluble in water",
+          "distractorNote": "Many ionic compounds dissolve in water."
+        },
+        {
+          "text": "They conduct electricity in the solid state",
+          "distractorNote": "Ions are fixed in position in solids."
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": "In the molten state the ions are free to move and carry charge.",
+      "keyConcept": "Ionic compounds conduct only when molten or dissolved.",
+      "difficulty": 1
+    },
+    {
+      "id": "10-sci-mcq-03-006",
+      "chapterNo": 3,
+      "chapterTitle": "Metals and Non-Metals",
+      "topicTitle": "Corrosion",
+      "stem": "Iron articles are galvanised by coating them with a layer of",
+      "options": [
+        {
+          "text": "copper",
+          "distractorNote": "Copper is less reactive than iron, so it cannot protect it sacrificially."
+        },
+        {
+          "text": "tin",
+          "distractorNote": "Tin is used for tinplate but is not galvanisation."
+        },
+        {
+          "text": "zinc",
+          "distractorNote": ""
+        },
+        {
+          "text": "chromium",
+          "distractorNote": "Chromium plating is a different method."
+        }
+      ],
+      "correctIndex": 2,
+      "explanation": "Zinc coating protects iron even if scratched, since zinc is more reactive than iron.",
+      "keyConcept": "Galvanisation uses zinc.",
+      "difficulty": 1
+    },
+    {
+      "id": "10-sci-mcq-03-007",
+      "chapterNo": 3,
+      "chapterTitle": "Metals and Non-Metals",
+      "topicTitle": "Alloys",
+      "stem": "Solder, used for welding electrical wires, is an alloy of",
+      "options": [
+        {
+          "text": "copper and zinc",
+          "distractorNote": "This is brass."
+        },
+        {
+          "text": "copper and tin",
+          "distractorNote": "This is bronze."
+        },
+        {
+          "text": "iron and carbon",
+          "distractorNote": "This is steel."
+        },
+        {
+          "text": "lead and tin",
+          "distractorNote": ""
+        }
+      ],
+      "correctIndex": 3,
+      "explanation": "Solder is lead and tin, and it has a low melting point.",
+      "keyConcept": "Solder: Pb + Sn; brass: Cu + Zn; bronze: Cu + Sn.",
+      "difficulty": 2
+    },
+    {
+      "id": "10-sci-mcq-03-008",
+      "chapterNo": 3,
+      "chapterTitle": "Metals and Non-Metals",
+      "topicTitle": "Non-metals",
+      "stem": "Consider the statements.\nI. Graphite conducts electricity.\nII. Iodine is a lustrous non-metal.\nIII. Oxides of non-metals are generally basic.\nIV. Diamond is the hardest natural substance.\nThe correct statements are",
+      "options": [
+        {
+          "text": "I and III only",
+          "distractorNote": "II and IV are also correct."
+        },
+        {
+          "text": "I, II and IV only",
+          "distractorNote": ""
+        },
+        {
+          "text": "II, III and IV only",
+          "distractorNote": "III is wrong and I is right."
+        },
+        {
+          "text": "I, II, III and IV",
+          "distractorNote": "Oxides of non-metals are acidic or neutral, not basic."
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": "Graphite conducts, iodine is lustrous and diamond is the hardest natural substance. Non-metal oxides are generally acidic.",
+      "keyConcept": "Non-metals are mostly poor conductors and non-lustrous, but graphite and iodine are exceptions.",
+      "difficulty": 3
+    },
+    {
+      "id": "10-sci-mcq-03-009",
+      "chapterNo": 3,
+      "chapterTitle": "Metals and Non-Metals",
+      "topicTitle": "Reactivity of metals",
+      "stem": "Assertion (A): Sodium is stored under kerosene oil.\nReason (R): Sodium reacts vigorously with oxygen and moisture present in air.",
+      "options": [
+        {
+          "text": "Both A and R are true, and R is the correct explanation of A.",
+          "distractorNote": ""
+        },
+        {
+          "text": "Both A and R are true, but R is not the correct explanation of A.",
+          "distractorNote": "Here A is true and R is true, and R explains A."
+        },
+        {
+          "text": "A is true, but R is false.",
+          "distractorNote": "Here A is true and R is true, and R explains A."
+        },
+        {
+          "text": "A is false, but R is true.",
+          "distractorNote": "Here A is true and R is true, and R explains A."
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": "Sodium catches fire in air, so kerosene keeps oxygen and moisture away.",
+      "keyConcept": "Highly reactive metals are stored under oil.",
+      "difficulty": 2
+    },
+    {
+      "id": "10-sci-mcq-03-010",
+      "chapterNo": 3,
+      "chapterTitle": "Metals and Non-Metals",
+      "topicTitle": "Reactivity series",
+      "stem": "Assertion (A): Copper does not react with dilute hydrochloric acid.\nReason (R): Copper is more reactive than hydrogen.",
+      "options": [
+        {
+          "text": "Both A and R are true, and R is the correct explanation of A.",
+          "distractorNote": "Here A is true and R is false."
+        },
+        {
+          "text": "Both A and R are true, but R is not the correct explanation of A.",
+          "distractorNote": "Here A is true and R is false."
+        },
+        {
+          "text": "A is true, but R is false.",
+          "distractorNote": ""
+        },
+        {
+          "text": "A is false, but R is true.",
+          "distractorNote": "Here A is true and R is false."
+        }
+      ],
+      "correctIndex": 2,
+      "explanation": "Copper is below hydrogen in the reactivity series, so it cannot displace hydrogen from acids. R is false.",
+      "keyConcept": "Metals above hydrogen displace it from dilute acids.",
+      "difficulty": 2
+    },
+    {
+      "id": "10-sci-mcq-03-011",
+      "chapterNo": 3,
+      "chapterTitle": "Metals and Non-Metals",
+      "topicTitle": "Corrosion",
+      "stem": "Aluminium resists corrosion in air even though it is a reactive metal because",
+      "options": [
+        {
+          "text": "it does not react with oxygen",
+          "distractorNote": "Aluminium reacts readily with oxygen."
+        },
+        {
+          "text": "it is coated with zinc by nature",
+          "distractorNote": "No zinc coat forms naturally."
+        },
+        {
+          "text": "a thin protective oxide layer forms on its surface",
+          "distractorNote": ""
+        },
+        {
+          "text": "it is a poor conductor of heat",
+          "distractorNote": "Conduction of heat does not affect corrosion."
+        }
+      ],
+      "correctIndex": 2,
+      "explanation": "Aluminium forms a thin, strong layer of Al₂O₃ that stops further oxidation.",
+      "keyConcept": "A protective oxide film shields the metal beneath.",
+      "difficulty": 2
+    },
+    {
+      "id": "10-sci-mcq-04-001",
+      "chapterNo": 4,
+      "chapterTitle": "Carbon and Its Compounds",
+      "topicTitle": "Covalent bonding",
+      "stem": "The total number of covalent bonds present in one molecule of ethane (C₂H₆) is",
+      "options": [
+        {
+          "text": "6",
+          "distractorNote": "Six C–H bonds are counted, but the C–C bond is missed."
+        },
+        {
+          "text": "8",
+          "distractorNote": "Each carbon makes four bonds, but the shared C–C bond is counted twice."
+        },
+        {
+          "text": "5",
+          "distractorNote": "Too few; ethane has six C–H bonds plus one C–C bond."
+        },
+        {
+          "text": "7",
+          "distractorNote": ""
+        }
+      ],
+      "correctIndex": 3,
+      "explanation": "Ethane has one C–C single bond and six C–H single bonds, so 7 bonds.",
+      "keyConcept": "Count each shared pair once.",
+      "difficulty": 2
+    },
+    {
+      "id": "10-sci-mcq-04-002",
+      "chapterNo": 4,
+      "chapterTitle": "Carbon and Its Compounds",
+      "topicTitle": "Functional groups",
+      "stem": "The functional group present in ethanoic acid is",
+      "options": [
+        {
+          "text": "–OH",
+          "distractorNote": "This is the alcohol group."
+        },
+        {
+          "text": "–COOH",
+          "distractorNote": ""
+        },
+        {
+          "text": "–CHO",
+          "distractorNote": "This is the aldehyde group."
+        },
+        {
+          "text": "–CO–",
+          "distractorNote": "This is the ketone group."
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": "Carboxylic acids contain –COOH.",
+      "keyConcept": "–COOH is carboxylic acid; –OH is alcohol.",
+      "difficulty": 1
+    },
+    {
+      "id": "10-sci-mcq-04-003",
+      "chapterNo": 4,
+      "chapterTitle": "Carbon and Its Compounds",
+      "topicTitle": "Nomenclature",
+      "stem": "The IUPAC name of CH₃CH₂CH₂OH is",
+      "options": [
+        {
+          "text": "propanal",
+          "distractorNote": "Aldehydes end in –al, but this is an alcohol."
+        },
+        {
+          "text": "propanone",
+          "distractorNote": "Ketones end in –one."
+        },
+        {
+          "text": "propanol",
+          "distractorNote": ""
+        },
+        {
+          "text": "propanoic acid",
+          "distractorNote": "This would have a –COOH group."
+        }
+      ],
+      "correctIndex": 2,
+      "explanation": "Three carbons give 'prop' and the –OH group changes the ending to –ol.",
+      "keyConcept": "Alcohol names end in –ol.",
+      "difficulty": 2
+    },
+    {
+      "id": "10-sci-mcq-04-004",
+      "chapterNo": 4,
+      "chapterTitle": "Carbon and Its Compounds",
+      "topicTitle": "Hydrocarbons",
+      "stem": "The molecular formula of cyclohexane is",
+      "options": [
+        {
+          "text": "C₆H₁₄",
+          "distractorNote": "This is hexane, an open chain."
+        },
+        {
+          "text": "C₆H₁₀",
+          "distractorNote": "This has fewer hydrogens than the ring needs."
+        },
+        {
+          "text": "C₆H₆",
+          "distractorNote": "This is benzene."
+        },
+        {
+          "text": "C₆H₁₂",
+          "distractorNote": ""
+        }
+      ],
+      "correctIndex": 3,
+      "explanation": "A ring of six carbon atoms, each bonded to two hydrogens, gives C₆H₁₂.",
+      "keyConcept": "Cycloalkanes follow CₙH₂ₙ.",
+      "difficulty": 2
+    },
+    {
+      "id": "10-sci-mcq-04-005",
+      "chapterNo": 4,
+      "chapterTitle": "Carbon and Its Compounds",
+      "topicTitle": "Isomerism",
+      "stem": "The number of structural isomers of pentane (C₅H₁₂) is",
+      "options": [
+        {
+          "text": "3",
+          "distractorNote": ""
+        },
+        {
+          "text": "2",
+          "distractorNote": "Two isomers is for butane."
+        },
+        {
+          "text": "4",
+          "distractorNote": "There are only three arrangements."
+        },
+        {
+          "text": "5",
+          "distractorNote": "Not possible for C₅H₁₂."
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": "Pentane has three chain arrangements: straight chain, 2-methylbutane and 2,2-dimethylpropane.",
+      "keyConcept": "Structural isomers have the same formula but different structures.",
+      "difficulty": 3
+    },
+    {
+      "id": "10-sci-mcq-04-006",
+      "chapterNo": 4,
+      "chapterTitle": "Carbon and Its Compounds",
+      "topicTitle": "Homologous series",
+      "stem": "Two successive members of a homologous series differ in their molecular mass by",
+      "options": [
+        {
+          "text": "12 u",
+          "distractorNote": "This is the mass of one carbon atom alone."
+        },
+        {
+          "text": "14 u",
+          "distractorNote": ""
+        },
+        {
+          "text": "16 u",
+          "distractorNote": "This would be a CH₄ difference."
+        },
+        {
+          "text": "28 u",
+          "distractorNote": "This would be two CH₂ units."
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": "Successive members differ by one –CH₂– unit, which has mass 12 + 2 = 14 u.",
+      "keyConcept": "Successive members differ by CH₂.",
+      "difficulty": 1
+    },
+    {
+      "id": "10-sci-mcq-04-007",
+      "chapterNo": 4,
+      "chapterTitle": "Carbon and Its Compounds",
+      "topicTitle": "Chemical properties",
+      "stem": "Ethanol is warmed with ethanoic acid in the presence of a few drops of concentrated H₂SO₄. The product has",
+      "options": [
+        {
+          "text": "a pungent smell and is an aldehyde",
+          "distractorNote": "Aldehydes are not formed in this reaction."
+        },
+        {
+          "text": "a vinegar smell and is a carboxylic acid",
+          "distractorNote": "The acid is a reactant, not the product."
+        },
+        {
+          "text": "a sweet, fruity smell and is called an ester",
+          "distractorNote": ""
+        },
+        {
+          "text": "no smell and is an alcohol",
+          "distractorNote": "The new product is an ester with a fruity smell."
+        }
+      ],
+      "correctIndex": 2,
+      "explanation": "CH₃COOH + C₂H₅OH → CH₃COOC₂H₅ + H₂O (esterification, conc. H₂SO₄ catalyst).",
+      "keyConcept": "Acid + alcohol gives ester + water.",
+      "difficulty": 3
+    },
+    {
+      "id": "10-sci-mcq-04-008",
+      "chapterNo": 4,
+      "chapterTitle": "Carbon and Its Compounds",
+      "topicTitle": "Chemical properties",
+      "stem": "The reaction of an ester with sodium hydroxide, giving alcohol and the sodium salt of the acid, is called",
+      "options": [
+        {
+          "text": "esterification",
+          "distractorNote": "This forms the ester; it is the reverse."
+        },
+        {
+          "text": "hydrogenation",
+          "distractorNote": "This adds hydrogen to unsaturated compounds."
+        },
+        {
+          "text": "polymerisation",
+          "distractorNote": "This joins many small molecules."
+        },
+        {
+          "text": "saponification",
+          "distractorNote": ""
+        }
+      ],
+      "correctIndex": 3,
+      "explanation": "Alkaline hydrolysis of esters is saponification, which is used to make soap.",
+      "keyConcept": "Saponification: ester + NaOH → alcohol + soap.",
+      "difficulty": 2
+    },
+    {
+      "id": "10-sci-mcq-04-009",
+      "chapterNo": 4,
+      "chapterTitle": "Carbon and Its Compounds",
+      "topicTitle": "Ethanol",
+      "stem": "When ethanol is heated at 443 K with excess concentrated sulphuric acid, it gives",
+      "options": [
+        {
+          "text": "ethene",
+          "distractorNote": ""
+        },
+        {
+          "text": "ethanoic acid",
+          "distractorNote": "Oxidation, not dehydration, gives the acid."
+        },
+        {
+          "text": "ethane",
+          "distractorNote": "Ethane would need hydrogenation."
+        },
+        {
+          "text": "methane",
+          "distractorNote": "Carbon chain does not break here."
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": "The acid removes water: CH₃CH₂OH → CH₂=CH₂ + H₂O.",
+      "keyConcept": "Conc. H₂SO₄ acts as a dehydrating agent.",
+      "difficulty": 2
+    },
+    {
+      "id": "10-sci-mcq-04-010",
+      "chapterNo": 4,
+      "chapterTitle": "Carbon and Its Compounds",
+      "topicTitle": "Combustion",
+      "stem": "Which hydrocarbon burns in air with a sooty yellow flame?",
+      "options": [
+        {
+          "text": "methane (CH₄)",
+          "distractorNote": "Methane burns with a clean blue flame."
+        },
+        {
+          "text": "ethyne (C₂H₂)",
+          "distractorNote": ""
+        },
+        {
+          "text": "ethane (C₂H₆)",
+          "distractorNote": "Saturated hydrocarbons burn cleanly."
+        },
+        {
+          "text": "propane (C₃H₈)",
+          "distractorNote": "Saturated hydrocarbons burn cleanly."
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": "Unsaturated hydrocarbons such as ethyne have a high carbon content and burn incompletely, giving soot.",
+      "keyConcept": "Unsaturated hydrocarbons burn with a sooty flame.",
+      "difficulty": 2
+    },
+    {
+      "id": "10-sci-mcq-04-011",
+      "chapterNo": 4,
+      "chapterTitle": "Carbon and Its Compounds",
+      "topicTitle": "Cleansing action of soap",
+      "stem": "In a soap micelle surrounding a drop of grease, the part of the soap molecule that points towards the grease is",
+      "options": [
+        {
+          "text": "the ionic (hydrophilic) head",
+          "distractorNote": "The head stays in water, facing outwards."
+        },
+        {
+          "text": "the sodium ion",
+          "distractorNote": "Sodium ions remain in the water."
+        },
+        {
+          "text": "the hydrocarbon (hydrophobic) tail",
+          "distractorNote": ""
+        },
+        {
+          "text": "the carboxylate group",
+          "distractorNote": "This is part of the hydrophilic head and faces water."
+        }
+      ],
+      "correctIndex": 2,
+      "explanation": "The hydrocarbon tail dissolves in grease, while the ionic head faces the water on the outside.",
+      "keyConcept": "Tail goes into the oil, head stays in water.",
+      "difficulty": 2
+    },
+    {
+      "id": "10-sci-mcq-04-012",
+      "chapterNo": 4,
+      "chapterTitle": "Carbon and Its Compounds",
+      "topicTitle": "Allotropes",
+      "stem": "Buckminsterfullerene (C₆₀) has its carbon atoms arranged like",
+      "options": [
+        {
+          "text": "a sheet of hexagons",
+          "distractorNote": "This is graphite."
+        },
+        {
+          "text": "a tetrahedral network",
+          "distractorNote": "This is diamond."
+        },
+        {
+          "text": "a long straight chain",
+          "distractorNote": "C₆₀ is a closed cage."
+        },
+        {
+          "text": "a football",
+          "distractorNote": ""
+        }
+      ],
+      "correctIndex": 3,
+      "explanation": "C₆₀ has 60 carbon atoms in a hollow spherical cage of hexagons and pentagons like a football.",
+      "keyConcept": "Fullerene is a cage-like allotrope of carbon.",
+      "difficulty": 1
+    },
+    {
+      "id": "10-sci-mcq-04-013",
+      "chapterNo": 4,
+      "chapterTitle": "Carbon and Its Compounds",
+      "topicTitle": "Chemical properties",
+      "stem": "The conversion of ethanol to ethanoic acid using alkaline potassium permanganate is an example of",
+      "options": [
+        {
+          "text": "oxidation",
+          "distractorNote": ""
+        },
+        {
+          "text": "reduction",
+          "distractorNote": "The acid has more oxygen, so oxygen is gained."
+        },
+        {
+          "text": "substitution",
+          "distractorNote": "No hydrogen is replaced by another atom."
+        },
+        {
+          "text": "addition",
+          "distractorNote": "Nothing adds across a double bond."
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": "Alkaline KMnO₄ is an oxidising agent. Ethanol gains oxygen and becomes ethanoic acid.",
+      "keyConcept": "Alcohol to acid is oxidation.",
+      "difficulty": 2
+    },
+    {
+      "id": "10-sci-mcq-04-014",
+      "chapterNo": 4,
+      "chapterTitle": "Carbon and Its Compounds",
+      "topicTitle": "Hydrocarbons",
+      "stem": "An open-chain hydrocarbon has 5 carbon atoms and one triple bond. Its molecular formula is",
+      "options": [
+        {
+          "text": "C₅H₁₀",
+          "distractorNote": "This is for one double bond."
+        },
+        {
+          "text": "C₅H₈",
+          "distractorNote": ""
+        },
+        {
+          "text": "C₅H₁₂",
+          "distractorNote": "This is pentane, fully saturated."
+        },
+        {
+          "text": "C₅H₆",
+          "distractorNote": "Too few hydrogens for CₙH₂ₙ₋₂."
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": "Alkynes follow CₙH₂ₙ₋₂. For n = 5: C₅H₈.",
+      "keyConcept": "Alkanes CₙH₂ₙ₊₂, alkenes CₙH₂ₙ, alkynes CₙH₂ₙ₋₂.",
+      "difficulty": 2
+    },
+    {
+      "id": "10-sci-mcq-04-015",
+      "chapterNo": 4,
+      "chapterTitle": "Carbon and Its Compounds",
+      "topicTitle": "Carbon properties",
+      "stem": "Consider the statements.\nI. Carbon forms strong bonds with other carbon atoms.\nII. Most carbon compounds have low melting and boiling points.\nIII. Carbon readily forms ionic bonds by losing four electrons.\nIV. Carbon forms covalent bonds by sharing electrons.\nWhich are correct?",
+      "options": [
+        {
+          "text": "I, II and III only",
+          "distractorNote": "III is wrong: it is too hard to remove four electrons."
+        },
+        {
+          "text": "II and III only",
+          "distractorNote": "III is wrong, and I and IV are right."
+        },
+        {
+          "text": "I, II and IV only",
+          "distractorNote": ""
+        },
+        {
+          "text": "I, II, III and IV",
+          "distractorNote": "Carbon does not form ionic bonds by losing four electrons."
+        }
+      ],
+      "correctIndex": 2,
+      "explanation": "Carbon shows catenation and forms covalent bonds, and covalent compounds have weak intermolecular forces, so low melting points.",
+      "keyConcept": "Carbon is tetravalent and forms covalent compounds.",
+      "difficulty": 3
+    },
+    {
+      "id": "10-sci-mcq-04-016",
+      "chapterNo": 4,
+      "chapterTitle": "Carbon and Its Compounds",
+      "topicTitle": "Allotropes",
+      "stem": "Assertion (A): Diamond is very hard while graphite is soft and slippery.\nReason (R): In diamond each carbon is bonded to four others in a rigid network, while graphite has layers that slide over each other.",
+      "options": [
+        {
+          "text": "Both A and R are true, and R is the correct explanation of A.",
+          "distractorNote": ""
+        },
+        {
+          "text": "Both A and R are true, but R is not the correct explanation of A.",
+          "distractorNote": "Here A is true and R is true, and R explains A."
+        },
+        {
+          "text": "A is true, but R is false.",
+          "distractorNote": "Here A is true and R is true, and R explains A."
+        },
+        {
+          "text": "A is false, but R is true.",
+          "distractorNote": "Here A is true and R is true, and R explains A."
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": "The structures explain the properties: rigid 3-D network in diamond, weakly held layers in graphite.",
+      "keyConcept": "Structure decides the properties of an allotrope.",
+      "difficulty": 2
+    },
+    {
+      "id": "10-sci-mcq-04-017",
+      "chapterNo": 4,
+      "chapterTitle": "Carbon and Its Compounds",
+      "topicTitle": "Unsaturated hydrocarbons",
+      "stem": "Assertion (A): Ethene decolourises bromine water.\nReason (R): Ethene is a saturated hydrocarbon.",
+      "options": [
+        {
+          "text": "Both A and R are true, and R is the correct explanation of A.",
+          "distractorNote": "Here A is true and R is false."
+        },
+        {
+          "text": "Both A and R are true, but R is not the correct explanation of A.",
+          "distractorNote": "Here A is true and R is false."
+        },
+        {
+          "text": "A is true, but R is false.",
+          "distractorNote": ""
+        },
+        {
+          "text": "A is false, but R is true.",
+          "distractorNote": "Here A is true and R is false."
+        }
+      ],
+      "correctIndex": 2,
+      "explanation": "Ethene is unsaturated, with a C=C double bond, so it adds bromine and decolourises it. R is false.",
+      "keyConcept": "Unsaturated hydrocarbons undergo addition reactions.",
+      "difficulty": 2
+    },
+    {
+      "id": "10-sci-mcq-04-018",
+      "chapterNo": 4,
+      "chapterTitle": "Carbon and Its Compounds",
+      "topicTitle": "Chemical properties",
+      "stem": "Which of the following hydrocarbons can undergo an addition reaction with hydrogen in the presence of nickel?",
+      "options": [
+        {
+          "text": "propane (C₃H₈)",
+          "distractorNote": "Saturated; it gives substitution, not addition."
+        },
+        {
+          "text": "ethane (C₂H₆)",
+          "distractorNote": "Saturated; no multiple bond to open."
+        },
+        {
+          "text": "methane (CH₄)",
+          "distractorNote": "Saturated; no multiple bond."
+        },
+        {
+          "text": "propene (C₃H₆)",
+          "distractorNote": ""
+        }
+      ],
+      "correctIndex": 3,
+      "explanation": "Propene has a C=C double bond that opens up to add hydrogen, giving propane.",
+      "keyConcept": "Only unsaturated compounds undergo addition.",
+      "difficulty": 2
+    },
+    {
+      "id": "10-sci-mcq-05-001",
+      "chapterNo": 5,
+      "chapterTitle": "Life Processes",
+      "topicTitle": "Photosynthesis",
+      "stem": "Stomatal pores in a leaf open when the guard cells",
+      "options": [
+        {
+          "text": "take in water, swell and become turgid",
+          "distractorNote": ""
+        },
+        {
+          "text": "lose water and become flaccid",
+          "distractorNote": "Flaccid guard cells close the pore."
+        },
+        {
+          "text": "take in carbon dioxide and burst",
+          "distractorNote": "Guard cells do not burst; they swell with water."
+        },
+        {
+          "text": "stop photosynthesis and shrink",
+          "distractorNote": "Pore opening depends on water, not photosynthesis stopping."
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": "When water enters the guard cells they swell and curve apart, opening the pore. Loss of water closes it.",
+      "keyConcept": "Turgid guard cells open the stomata.",
+      "difficulty": 2
+    },
+    {
+      "id": "10-sci-mcq-05-002",
+      "chapterNo": 5,
+      "chapterTitle": "Life Processes",
+      "topicTitle": "Photosynthesis",
+      "stem": "During photosynthesis, the oxygen released comes from",
+      "options": [
+        {
+          "text": "carbon dioxide",
+          "distractorNote": "CO₂ supplies the carbon, not the oxygen gas released."
+        },
+        {
+          "text": "water",
+          "distractorNote": ""
+        },
+        {
+          "text": "glucose",
+          "distractorNote": "Glucose is a product, not the source of oxygen."
+        },
+        {
+          "text": "chlorophyll",
+          "distractorNote": "Chlorophyll only traps light energy."
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": "Light energy splits water molecules into hydrogen and oxygen. The oxygen is released and the hydrogen reduces CO₂.",
+      "keyConcept": "Photolysis of water gives oxygen.",
+      "difficulty": 3
+    },
+    {
+      "id": "10-sci-mcq-05-003",
+      "chapterNo": 5,
+      "chapterTitle": "Life Processes",
+      "topicTitle": "Nutrition in humans",
+      "stem": "Bile juice helps in digestion by",
+      "options": [
+        {
+          "text": "digesting proteins into amino acids",
+          "distractorNote": "Proteins are acted on by pepsin and trypsin."
+        },
+        {
+          "text": "converting starch into sugar",
+          "distractorNote": "Amylase, not bile, does this."
+        },
+        {
+          "text": "breaking large fat globules into smaller droplets",
+          "distractorNote": ""
+        },
+        {
+          "text": "killing bacteria in the stomach",
+          "distractorNote": "Acid in the stomach does that."
+        }
+      ],
+      "correctIndex": 2,
+      "explanation": "Bile from the liver emulsifies fats, giving enzymes a larger surface area to work on, and makes the medium alkaline.",
+      "keyConcept": "Bile emulsifies fats; it has no enzymes.",
+      "difficulty": 1
+    },
+    {
+      "id": "10-sci-mcq-05-004",
+      "chapterNo": 5,
+      "chapterTitle": "Life Processes",
+      "topicTitle": "Nutrition in humans",
+      "stem": "The enzyme in pancreatic juice that digests proteins in the small intestine is",
+      "options": [
+        {
+          "text": "lipase",
+          "distractorNote": "Lipase digests emulsified fats."
+        },
+        {
+          "text": "amylase",
+          "distractorNote": "Amylase digests starch."
+        },
+        {
+          "text": "pepsin",
+          "distractorNote": "Pepsin acts in the stomach, not the small intestine."
+        },
+        {
+          "text": "trypsin",
+          "distractorNote": ""
+        }
+      ],
+      "correctIndex": 3,
+      "explanation": "Trypsin digests proteins into peptides and amino acids in the small intestine.",
+      "keyConcept": "Pancreatic juice has trypsin, lipase and amylase.",
+      "difficulty": 1
+    },
+    {
+      "id": "10-sci-mcq-05-005",
+      "chapterNo": 5,
+      "chapterTitle": "Life Processes",
+      "topicTitle": "Nutrition in humans",
+      "stem": "The inner wall of the small intestine has finger-like villi to",
+      "options": [
+        {
+          "text": "increase the surface area for absorption",
+          "distractorNote": ""
+        },
+        {
+          "text": "secrete more bile",
+          "distractorNote": "Bile comes from the liver."
+        },
+        {
+          "text": "digest proteins in the stomach",
+          "distractorNote": "Villi absorb; they are not in the stomach."
+        },
+        {
+          "text": "store undigested food",
+          "distractorNote": "The intestine does not store food."
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": "Villi have a rich blood supply and increase the surface area for absorption of digested food.",
+      "keyConcept": "Villi increase absorption area.",
+      "difficulty": 1
+    },
+    {
+      "id": "10-sci-mcq-05-006",
+      "chapterNo": 5,
+      "chapterTitle": "Life Processes",
+      "topicTitle": "Respiration",
+      "stem": "When yeast ferments glucose in the absence of oxygen, the products are",
+      "options": [
+        {
+          "text": "lactic acid only",
+          "distractorNote": "This is the product in muscle cells."
+        },
+        {
+          "text": "ethanol and carbon dioxide",
+          "distractorNote": ""
+        },
+        {
+          "text": "water and carbon dioxide",
+          "distractorNote": "These are the products of aerobic respiration."
+        },
+        {
+          "text": "ethanol and oxygen",
+          "distractorNote": "Oxygen is not produced."
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": "Yeast breaks glucose to ethanol and CO₂ with a small release of energy.",
+      "keyConcept": "Anaerobic respiration in yeast gives ethanol + CO₂.",
+      "difficulty": 1
+    },
+    {
+      "id": "10-sci-mcq-05-007",
+      "chapterNo": 5,
+      "chapterTitle": "Life Processes",
+      "topicTitle": "Transportation",
+      "stem": "A person with a low haemoglobin level is likely to feel weak because",
+      "options": [
+        {
+          "text": "less carbon dioxide is produced by the cells",
+          "distractorNote": "Haemoglobin mainly carries oxygen, so cells receive less of it."
+        },
+        {
+          "text": "too much oxygen reaches the muscles",
+          "distractorNote": "Low haemoglobin carries less oxygen."
+        },
+        {
+          "text": "less oxygen is carried to the body cells",
+          "distractorNote": ""
+        },
+        {
+          "text": "the heart stops pumping",
+          "distractorNote": "The heart goes on pumping; it is the oxygen supply that falls."
+        }
+      ],
+      "correctIndex": 2,
+      "explanation": "Haemoglobin in red blood cells carries oxygen. Too little of it leaves tissues short of oxygen and energy.",
+      "keyConcept": "Haemoglobin carries oxygen.",
+      "difficulty": 1
+    },
+    {
+      "id": "10-sci-mcq-05-008",
+      "chapterNo": 5,
+      "chapterTitle": "Life Processes",
+      "topicTitle": "Transportation",
+      "stem": "In humans, during one complete circuit of the body, blood passes through the heart",
+      "options": [
+        {
+          "text": "once",
+          "distractorNote": "This would be true of fish, which have a single circulation."
+        },
+        {
+          "text": "three times",
+          "distractorNote": "Only two circuits, pulmonary and systemic."
+        },
+        {
+          "text": "four times",
+          "distractorNote": "Four chambers, but the blood passes through twice."
+        },
+        {
+          "text": "twice",
+          "distractorNote": ""
+        }
+      ],
+      "correctIndex": 3,
+      "explanation": "Blood goes heart → lungs → heart → body → heart. This is double circulation, which keeps oxygenated and deoxygenated blood separate.",
+      "keyConcept": "Humans have double circulation.",
+      "difficulty": 2
+    },
+    {
+      "id": "10-sci-mcq-05-009",
+      "chapterNo": 5,
+      "chapterTitle": "Life Processes",
+      "topicTitle": "Transportation in plants",
+      "stem": "The transport of sucrose in the phloem needs",
+      "options": [
+        {
+          "text": "energy from ATP",
+          "distractorNote": ""
+        },
+        {
+          "text": "no energy",
+          "distractorNote": "This is untrue; translocation needs energy."
+        },
+        {
+          "text": "only gravity",
+          "distractorNote": "Food moves up and down."
+        },
+        {
+          "text": "only transpiration pull",
+          "distractorNote": "Transpiration pull moves water in xylem."
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": "Sucrose is loaded into the phloem using ATP, which raises osmotic pressure, and water enters, moving the material to other tissues.",
+      "keyConcept": "Translocation is an active process.",
+      "difficulty": 2
+    },
+    {
+      "id": "10-sci-mcq-05-010",
+      "chapterNo": 5,
+      "chapterTitle": "Life Processes",
+      "topicTitle": "Transportation in plants",
+      "stem": "In a tall tree during the day, the main force that moves water up the xylem is",
+      "options": [
+        {
+          "text": "root pressure",
+          "distractorNote": "Root pressure is important at night and for small plants."
+        },
+        {
+          "text": "suction due to transpiration from the leaves",
+          "distractorNote": ""
+        },
+        {
+          "text": "pressure from the phloem",
+          "distractorNote": "Phloem carries food, not water."
+        },
+        {
+          "text": "capillary action alone",
+          "distractorNote": "It plays only a minor role."
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": "Water lost from stomata creates a pull that draws water up the xylem as a continuous column.",
+      "keyConcept": "Transpiration pull is the major force in tall plants by day.",
+      "difficulty": 3
+    },
+    {
+      "id": "10-sci-mcq-05-011",
+      "chapterNo": 5,
+      "chapterTitle": "Life Processes",
+      "topicTitle": "Excretion",
+      "stem": "Compared with blood in the renal artery, blood in the renal vein has",
+      "options": [
+        {
+          "text": "more urea",
+          "distractorNote": "Urea is filtered out in the kidney."
+        },
+        {
+          "text": "no urea at all",
+          "distractorNote": "Some urea remains in the blood."
+        },
+        {
+          "text": "less urea",
+          "distractorNote": ""
+        },
+        {
+          "text": "the same amount of urea",
+          "distractorNote": "The kidney has removed some."
+        }
+      ],
+      "correctIndex": 2,
+      "explanation": "The kidney filters urea out of the blood into urine, so blood leaving by the renal vein has less urea.",
+      "keyConcept": "Kidneys remove nitrogenous waste.",
+      "difficulty": 2
+    },
+    {
+      "id": "10-sci-mcq-05-012",
+      "chapterNo": 5,
+      "chapterTitle": "Life Processes",
+      "topicTitle": "Excretion",
+      "stem": "In dialysis with an artificial kidney, the patient's blood is passed through",
+      "options": [
+        {
+          "text": "a bag of filtered urine",
+          "distractorNote": "Urine is not used."
+        },
+        {
+          "text": "a lung machine",
+          "distractorNote": "The machine does not oxygenate here."
+        },
+        {
+          "text": "a chamber that adds urea",
+          "distractorNote": "This would harm the patient."
+        },
+        {
+          "text": "a tube bathed in a dialysing fluid that removes waste",
+          "distractorNote": ""
+        }
+      ],
+      "correctIndex": 3,
+      "explanation": "Nitrogenous wastes diffuse out of the blood into the dialysing fluid, which has the same osmotic concentration as normal blood.",
+      "keyConcept": "Dialysis is the function of artificial kidneys.",
+      "difficulty": 1
+    },
+    {
+      "id": "10-sci-mcq-05-013",
+      "chapterNo": 5,
+      "chapterTitle": "Life Processes",
+      "topicTitle": "Transportation",
+      "stem": "Consider the statements.\nI. The left ventricle has thick walls to pump blood to the whole body.\nII. The pulmonary artery carries deoxygenated blood.\nIII. The pulmonary vein carries oxygenated blood.\nIV. The right atrium receives blood from the lungs.\nWhich are correct?",
+      "options": [
+        {
+          "text": "I, II and III only",
+          "distractorNote": ""
+        },
+        {
+          "text": "I and IV only",
+          "distractorNote": "II and III are also correct."
+        },
+        {
+          "text": "II, III and IV only",
+          "distractorNote": "IV is wrong; the left atrium receives lung blood."
+        },
+        {
+          "text": "I, II, III and IV",
+          "distractorNote": "The right atrium gets deoxygenated blood from the body."
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": "The left ventricle pumps blood to the body. The pulmonary artery carries deoxygenated blood and the pulmonary vein oxygenated blood. The right atrium receives blood from the body.",
+      "keyConcept": "Pulmonary vessels are the exception: artery deoxygenated, vein oxygenated.",
+      "difficulty": 2
+    },
+    {
+      "id": "10-sci-mcq-05-014",
+      "chapterNo": 5,
+      "chapterTitle": "Life Processes",
+      "topicTitle": "Respiration",
+      "stem": "Assertion (A): Aquatic animals breathe faster than terrestrial animals.\nReason (R): The amount of oxygen dissolved in water is much less than in air.",
+      "options": [
+        {
+          "text": "Both A and R are true, and R is the correct explanation of A.",
+          "distractorNote": ""
+        },
+        {
+          "text": "Both A and R are true, but R is not the correct explanation of A.",
+          "distractorNote": "Here A is true and R is true, and R explains A."
+        },
+        {
+          "text": "A is true, but R is false.",
+          "distractorNote": "Here A is true and R is true, and R explains A."
+        },
+        {
+          "text": "A is false, but R is true.",
+          "distractorNote": "Here A is true and R is true, and R explains A."
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": "Water holds little dissolved oxygen, so aquatic animals must breathe faster to get enough.",
+      "keyConcept": "Low oxygen in water means a higher breathing rate.",
+      "difficulty": 2
+    },
+    {
+      "id": "10-sci-mcq-05-015",
+      "chapterNo": 5,
+      "chapterTitle": "Life Processes",
+      "topicTitle": "Respiration",
+      "stem": "Assertion (A): Some air always remains in the lungs after a full breath out.\nReason (R): This lets oxygen exchange with the blood continue between breaths.",
+      "options": [
+        {
+          "text": "Both A and R are true, and R is the correct explanation of A.",
+          "distractorNote": ""
+        },
+        {
+          "text": "Both A and R are true, but R is not the correct explanation of A.",
+          "distractorNote": "Here A is true and R is true, and R explains A."
+        },
+        {
+          "text": "A is true, but R is false.",
+          "distractorNote": "Here A is true and R is true, and R explains A."
+        },
+        {
+          "text": "A is false, but R is true.",
+          "distractorNote": "Here A is true and R is true, and R explains A."
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": "The residual air keeps gas exchange going while the lungs are not filling.",
+      "keyConcept": "Residual volume ensures a continuous supply of oxygen.",
+      "difficulty": 2
+    },
+    {
+      "id": "10-sci-mcq-06-001",
+      "chapterNo": 6,
+      "chapterTitle": "Control and Coordination",
+      "topicTitle": "Reflex action",
+      "stem": "The correct sequence of events in a reflex arc is",
+      "options": [
+        {
+          "text": "receptor → motor neuron → spinal cord → sensory neuron → effector",
+          "distractorNote": "Sensory and motor neurons are swapped."
+        },
+        {
+          "text": "receptor → sensory neuron → spinal cord → motor neuron → effector",
+          "distractorNote": ""
+        },
+        {
+          "text": "effector → sensory neuron → brain → motor neuron → receptor",
+          "distractorNote": "The path starts at the receptor, not the effector."
+        },
+        {
+          "text": "receptor → spinal cord → effector → sensory neuron → motor neuron",
+          "distractorNote": "The impulse must pass along neurons in order."
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": "The receptor senses the stimulus, a sensory neuron carries it to the spinal cord, a motor neuron takes the response to the effector (muscle or gland).",
+      "keyConcept": "A reflex arc is the pathway of a reflex action.",
+      "difficulty": 1
+    },
+    {
+      "id": "10-sci-mcq-06-002",
+      "chapterNo": 6,
+      "chapterTitle": "Control and Coordination",
+      "topicTitle": "Nervous system",
+      "stem": "An electrical impulse crosses the gap at a synapse by",
+      "options": [
+        {
+          "text": "flow of electrons across the gap",
+          "distractorNote": "Electrical current does not jump across the gap."
+        },
+        {
+          "text": "blood carrying the impulse",
+          "distractorNote": "Blood is not involved."
+        },
+        {
+          "text": "release of chemicals that diffuse across the gap",
+          "distractorNote": ""
+        },
+        {
+          "text": "movement of the cell body",
+          "distractorNote": "Cell bodies do not move."
+        }
+      ],
+      "correctIndex": 2,
+      "explanation": "At the end of an axon, chemicals are released, diffuse across the synapse and start a fresh impulse in the next neuron.",
+      "keyConcept": "Synapses use chemical messengers.",
+      "difficulty": 2
+    },
+    {
+      "id": "10-sci-mcq-06-003",
+      "chapterNo": 6,
+      "chapterTitle": "Control and Coordination",
+      "topicTitle": "Human brain",
+      "stem": "A person's ability to walk in a straight line and keep balance mainly depends on the",
+      "options": [
+        {
+          "text": "cerebrum",
+          "distractorNote": "The cerebrum controls thinking and voluntary actions."
+        },
+        {
+          "text": "medulla",
+          "distractorNote": "The medulla controls involuntary actions."
+        },
+        {
+          "text": "pituitary gland",
+          "distractorNote": "This is an endocrine gland, not for balance."
+        },
+        {
+          "text": "cerebellum",
+          "distractorNote": ""
+        }
+      ],
+      "correctIndex": 3,
+      "explanation": "The cerebellum in the hindbrain controls posture, balance and precision of voluntary actions.",
+      "keyConcept": "Cerebellum = balance and posture.",
+      "difficulty": 1
+    },
+    {
+      "id": "10-sci-mcq-06-004",
+      "chapterNo": 6,
+      "chapterTitle": "Control and Coordination",
+      "topicTitle": "Hormones in animals",
+      "stem": "Thyroxine from the thyroid gland regulates",
+      "options": [
+        {
+          "text": "the metabolism of carbohydrates, proteins and fats",
+          "distractorNote": ""
+        },
+        {
+          "text": "blood sugar level only",
+          "distractorNote": "Insulin and glucagon regulate blood sugar."
+        },
+        {
+          "text": "the growth of bones only",
+          "distractorNote": "Growth hormone affects growth."
+        },
+        {
+          "text": "water balance in kidneys only",
+          "distractorNote": "Another hormone, ADH, is involved."
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": "Thyroxine controls the rate of metabolism of carbohydrates, proteins and fats and needs iodine.",
+      "keyConcept": "Thyroxine requires iodine and controls metabolism.",
+      "difficulty": 2
+    },
+    {
+      "id": "10-sci-mcq-06-005",
+      "chapterNo": 6,
+      "chapterTitle": "Control and Coordination",
+      "topicTitle": "Hormones in animals",
+      "stem": "A deficiency of growth hormone in childhood leads to",
+      "options": [
+        {
+          "text": "diabetes",
+          "distractorNote": "Diabetes is due to insulin deficiency."
+        },
+        {
+          "text": "dwarfism",
+          "distractorNote": ""
+        },
+        {
+          "text": "goitre",
+          "distractorNote": "Goitre is due to iodine deficiency."
+        },
+        {
+          "text": "gigantism",
+          "distractorNote": "Gigantism is due to excess growth hormone."
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": "Growth hormone from the pituitary controls growth. Too little of it gives dwarfism.",
+      "keyConcept": "Pituitary: growth hormone; deficiency gives dwarfism.",
+      "difficulty": 1
+    },
+    {
+      "id": "10-sci-mcq-06-006",
+      "chapterNo": 6,
+      "chapterTitle": "Control and Coordination",
+      "topicTitle": "Hormones in animals",
+      "stem": "In a sudden frightening situation, the hormone released by the adrenal gland that raises heart rate and breathing rate is",
+      "options": [
+        {
+          "text": "insulin",
+          "distractorNote": "Insulin lowers blood glucose."
+        },
+        {
+          "text": "thyroxine",
+          "distractorNote": "Thyroxine acts slowly on metabolism."
+        },
+        {
+          "text": "adrenaline",
+          "distractorNote": ""
+        },
+        {
+          "text": "oestrogen",
+          "distractorNote": "This is a sex hormone."
+        }
+      ],
+      "correctIndex": 2,
+      "explanation": "Adrenaline prepares the body for fight or flight by speeding the heart, directing blood to muscles and increasing breathing.",
+      "keyConcept": "Adrenaline is the emergency hormone.",
+      "difficulty": 2
+    },
+    {
+      "id": "10-sci-mcq-06-007",
+      "chapterNo": 6,
+      "chapterTitle": "Control and Coordination",
+      "topicTitle": "Coordination in plants",
+      "stem": "In phototropism of a shoot, auxin is present in higher concentration on the",
+      "options": [
+        {
+          "text": "side facing light, making those cells grow longer",
+          "distractorNote": "Auxin collects away from light."
+        },
+        {
+          "text": "side away from light, making those cells shorter",
+          "distractorNote": "Auxin promotes longer cells, not shorter."
+        },
+        {
+          "text": "side facing light, making those cells divide",
+          "distractorNote": "Auxin helps elongation."
+        },
+        {
+          "text": "side away from light, making those cells grow longer",
+          "distractorNote": ""
+        }
+      ],
+      "correctIndex": 3,
+      "explanation": "Auxin moves to the shaded side and makes the cells there elongate, so the shoot bends towards the light.",
+      "keyConcept": "Auxin causes cell elongation on the shaded side.",
+      "difficulty": 2
+    },
+    {
+      "id": "10-sci-mcq-06-008",
+      "chapterNo": 6,
+      "chapterTitle": "Control and Coordination",
+      "topicTitle": "Coordination in plants",
+      "stem": "The growth of a root towards a source of water is called",
+      "options": [
+        {
+          "text": "hydrotropism",
+          "distractorNote": ""
+        },
+        {
+          "text": "phototropism",
+          "distractorNote": "Phototropism is the response to light."
+        },
+        {
+          "text": "geotropism",
+          "distractorNote": "Geotropism is the response to gravity."
+        },
+        {
+          "text": "chemotropism",
+          "distractorNote": "Chemotropism is the response to chemicals."
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": "Roots bending towards water show hydrotropism.",
+      "keyConcept": "Tropic movements are directional growth responses.",
+      "difficulty": 1
+    },
+    {
+      "id": "10-sci-mcq-06-009",
+      "chapterNo": 6,
+      "chapterTitle": "Control and Coordination",
+      "topicTitle": "Plant hormones",
+      "stem": "The plant hormone that promotes elongation of the stem is",
+      "options": [
+        {
+          "text": "abscisic acid",
+          "distractorNote": "ABA inhibits growth."
+        },
+        {
+          "text": "gibberellin",
+          "distractorNote": ""
+        },
+        {
+          "text": "ethylene",
+          "distractorNote": "Ethylene is for fruit ripening."
+        },
+        {
+          "text": "cytokinin",
+          "distractorNote": "Cytokinins promote cell division."
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": "Gibberellins help in growth of the stem and in seed germination.",
+      "keyConcept": "Gibberellin = stem growth.",
+      "difficulty": 2
+    },
+    {
+      "id": "10-sci-mcq-06-010",
+      "chapterNo": 6,
+      "chapterTitle": "Control and Coordination",
+      "topicTitle": "Plant hormones",
+      "stem": "During drought, the plant hormone that causes the stomata to close is",
+      "options": [
+        {
+          "text": "auxin",
+          "distractorNote": "Auxin promotes growth."
+        },
+        {
+          "text": "gibberellin",
+          "distractorNote": "Gibberellin promotes stem growth."
+        },
+        {
+          "text": "abscisic acid",
+          "distractorNote": ""
+        },
+        {
+          "text": "cytokinin",
+          "distractorNote": "Cytokinin promotes cell division."
+        }
+      ],
+      "correctIndex": 2,
+      "explanation": "Abscisic acid is a stress hormone that inhibits growth and closes stomata to reduce loss of water.",
+      "keyConcept": "ABA is the stress hormone.",
+      "difficulty": 3
+    },
+    {
+      "id": "10-sci-mcq-06-011",
+      "chapterNo": 6,
+      "chapterTitle": "Control and Coordination",
+      "topicTitle": "Coordination in plants",
+      "stem": "The leaves of the 'touch-me-not' plant droop when touched because",
+      "options": [
+        {
+          "text": "cells divide rapidly",
+          "distractorNote": "Movement is not due to division."
+        },
+        {
+          "text": "nerves carry the signal to the leaf",
+          "distractorNote": "Plants have no nerves."
+        },
+        {
+          "text": "cell walls break",
+          "distractorNote": "Walls stay intact."
+        },
+        {
+          "text": "cells lose water and change in size",
+          "distractorNote": ""
+        }
+      ],
+      "correctIndex": 3,
+      "explanation": "A touch makes the cells of the leaf stalk lose water and shrink, so the leaf droops. No growth is involved.",
+      "keyConcept": "Movement without growth is due to changes in cell water.",
+      "difficulty": 3
+    },
+    {
+      "id": "10-sci-mcq-06-012",
+      "chapterNo": 6,
+      "chapterTitle": "Control and Coordination",
+      "topicTitle": "Hormones in animals",
+      "stem": "Endocrine glands release their hormones directly into",
+      "options": [
+        {
+          "text": "the blood",
+          "distractorNote": ""
+        },
+        {
+          "text": "ducts opening into the gut",
+          "distractorNote": "This is how exocrine glands act."
+        },
+        {
+          "text": "nerve fibres",
+          "distractorNote": "Nerves carry impulses, not hormones."
+        },
+        {
+          "text": "lymph nodes only",
+          "distractorNote": "Hormones travel in blood."
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": "Endocrine glands are ductless. Hormones pass into the blood, which carries them to target organs.",
+      "keyConcept": "Endocrine glands are ductless.",
+      "difficulty": 1
+    },
+    {
+      "id": "10-sci-mcq-06-013",
+      "chapterNo": 6,
+      "chapterTitle": "Control and Coordination",
+      "topicTitle": "Human brain",
+      "stem": "Consider the statements.\nI. The medulla controls involuntary actions such as blood pressure and vomiting.\nII. The cerebrum is the main thinking part of the brain.\nIII. Reflex actions can be controlled by the spinal cord.\nIV. The cerebellum controls the heartbeat.\nWhich are correct?",
+      "options": [
+        {
+          "text": "I and IV only",
+          "distractorNote": "II and III also hold; IV is wrong."
+        },
+        {
+          "text": "I, II and III only",
+          "distractorNote": ""
+        },
+        {
+          "text": "II, III and IV only",
+          "distractorNote": "IV is wrong, since the heartbeat is controlled by the medulla."
+        },
+        {
+          "text": "I, II, III and IV",
+          "distractorNote": "The cerebellum controls balance, not heartbeat."
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": "The medulla controls involuntary actions, the cerebrum thinking and the spinal cord many reflexes. The cerebellum controls balance.",
+      "keyConcept": "Medulla = involuntary actions; cerebellum = balance.",
+      "difficulty": 2
+    },
+    {
+      "id": "10-sci-mcq-06-014",
+      "chapterNo": 6,
+      "chapterTitle": "Control and Coordination",
+      "topicTitle": "Coordination in plants",
+      "stem": "Assertion (A): Plants have no nervous system, yet they respond to stimuli such as light and gravity.\nReason (R): Plants use chemical substances called hormones to coordinate their responses.",
+      "options": [
+        {
+          "text": "Both A and R are true, and R is the correct explanation of A.",
+          "distractorNote": ""
+        },
+        {
+          "text": "Both A and R are true, but R is not the correct explanation of A.",
+          "distractorNote": "Here A is true and R is true, and R explains A."
+        },
+        {
+          "text": "A is true, but R is false.",
+          "distractorNote": "Here A is true and R is true, and R explains A."
+        },
+        {
+          "text": "A is false, but R is true.",
+          "distractorNote": "Here A is true and R is true, and R explains A."
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": "Plant hormones such as auxin carry chemical signals, which gives coordinated responses without nerves.",
+      "keyConcept": "Plants coordinate using hormones.",
+      "difficulty": 2
+    },
+    {
+      "id": "10-sci-mcq-06-015",
+      "chapterNo": 6,
+      "chapterTitle": "Control and Coordination",
+      "topicTitle": "Hormones in animals",
+      "stem": "Assertion (A): Adrenaline is secreted by the pancreas.\nReason (R): Adrenaline prepares the body to deal with an emergency.",
+      "options": [
+        {
+          "text": "Both A and R are true, and R is the correct explanation of A.",
+          "distractorNote": "Here A is false and R is true."
+        },
+        {
+          "text": "Both A and R are true, but R is not the correct explanation of A.",
+          "distractorNote": "Here A is false and R is true."
+        },
+        {
+          "text": "A is true, but R is false.",
+          "distractorNote": "Here A is false and R is true."
+        },
+        {
+          "text": "A is false, but R is true.",
+          "distractorNote": ""
+        }
+      ],
+      "correctIndex": 3,
+      "explanation": "Adrenaline is secreted by the adrenal glands, not the pancreas, so A is false. R is true.",
+      "keyConcept": "Adrenal glands sit on top of the kidneys.",
+      "difficulty": 2
+    },
+    {
+      "id": "10-sci-mcq-07-001",
+      "chapterNo": 7,
+      "chapterTitle": "How do Organisms Reproduce",
+      "topicTitle": "Asexual reproduction",
+      "stem": "Hydra reproduces asexually mainly by",
+      "options": [
+        {
+          "text": "binary fission in which the body splits into two equal halves",
+          "distractorNote": "This is typical of Amoeba."
+        },
+        {
+          "text": "spore formation inside a sporangium",
+          "distractorNote": "This is typical of Rhizopus."
+        },
+        {
+          "text": "budding, in which an outgrowth develops into a new individual",
+          "distractorNote": ""
+        },
+        {
+          "text": "multiple fission within a cyst",
+          "distractorNote": "This is typical of Plasmodium."
+        }
+      ],
+      "correctIndex": 2,
+      "explanation": "Under good conditions a bud grows out of Hydra, develops into a small Hydra and detaches.",
+      "keyConcept": "Hydra reproduces by budding.",
+      "difficulty": 1
+    },
+    {
+      "id": "10-sci-mcq-07-002",
+      "chapterNo": 7,
+      "chapterTitle": "How do Organisms Reproduce",
+      "topicTitle": "Asexual reproduction",
+      "stem": "When a Planaria is cut into several pieces, each piece grows into a complete worm. This process is called",
+      "options": [
+        {
+          "text": "binary fission",
+          "distractorNote": "This is simple splitting of one cell."
+        },
+        {
+          "text": "budding",
+          "distractorNote": "Budding forms an outgrowth, not a repair of cut pieces."
+        },
+        {
+          "text": "spore formation",
+          "distractorNote": "No spores are involved."
+        },
+        {
+          "text": "regeneration",
+          "distractorNote": ""
+        }
+      ],
+      "correctIndex": 3,
+      "explanation": "Specialised cells divide and form a new body part. This is regeneration.",
+      "keyConcept": "Regeneration rebuilds a whole body from a piece.",
+      "difficulty": 1
+    },
+    {
+      "id": "10-sci-mcq-07-003",
+      "chapterNo": 7,
+      "chapterTitle": "How do Organisms Reproduce",
+      "topicTitle": "Asexual reproduction",
+      "stem": "The tiny, thick-walled structures in a Rhizopus sporangium that grow into new individuals are",
+      "options": [
+        {
+          "text": "spores",
+          "distractorNote": ""
+        },
+        {
+          "text": "buds",
+          "distractorNote": "Buds are outgrowths seen in yeast and Hydra."
+        },
+        {
+          "text": "gametes",
+          "distractorNote": "Gametes are sexual reproductive cells."
+        },
+        {
+          "text": "zygotes",
+          "distractorNote": "A zygote is the product of fertilisation."
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": "Spores are released from the sporangium, and in favourable conditions each germinates into a new Rhizopus.",
+      "keyConcept": "Spores are protected by thick walls.",
+      "difficulty": 1
+    },
+    {
+      "id": "10-sci-mcq-07-004",
+      "chapterNo": 7,
+      "chapterTitle": "How do Organisms Reproduce",
+      "topicTitle": "Vegetative propagation",
+      "stem": "New potato plants arise from the",
+      "options": [
+        {
+          "text": "flowers of the potato plant",
+          "distractorNote": "Flowers lead to sexual reproduction."
+        },
+        {
+          "text": "buds (eyes) on the tuber",
+          "distractorNote": ""
+        },
+        {
+          "text": "roots of the potato plant",
+          "distractorNote": "The edible part is not a root."
+        },
+        {
+          "text": "seeds inside the fruit only",
+          "distractorNote": "The tuber is the common method of propagation."
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": "A potato tuber has buds in its 'eyes' that grow into new plants. This is vegetative propagation.",
+      "keyConcept": "Vegetative propagation uses stems, roots or leaves.",
+      "difficulty": 2
+    },
+    {
+      "id": "10-sci-mcq-07-005",
+      "chapterNo": 7,
+      "chapterTitle": "How do Organisms Reproduce",
+      "topicTitle": "Vegetative propagation",
+      "stem": "The main advantage of growing orchids and ornamental plants through tissue culture is that",
+      "options": [
+        {
+          "text": "the plants are obtained without any nutrients",
+          "distractorNote": "Tissue culture uses a nutrient medium."
+        },
+        {
+          "text": "plants are genetically different from the parent",
+          "distractorNote": "Tissue culture gives clones, genetically identical to the parent."
+        },
+        {
+          "text": "many identical plants are obtained from a small piece of tissue",
+          "distractorNote": ""
+        },
+        {
+          "text": "flowers and fruits are not formed",
+          "distractorNote": "They are formed as in any other plant."
+        }
+      ],
+      "correctIndex": 2,
+      "explanation": "A small part of the plant is grown on a nutrient medium and gives many genetically identical plants.",
+      "keyConcept": "Tissue culture gives clones.",
+      "difficulty": 2
+    },
+    {
+      "id": "10-sci-mcq-07-006",
+      "chapterNo": 7,
+      "chapterTitle": "How do Organisms Reproduce",
+      "topicTitle": "Sexual reproduction in plants",
+      "stem": "Transfer of pollen from the anther of one flower to the stigma of a flower on a different plant is called",
+      "options": [
+        {
+          "text": "self-pollination",
+          "distractorNote": "Self-pollination is within the same flower or plant."
+        },
+        {
+          "text": "fertilisation",
+          "distractorNote": "Fertilisation is the fusion of gametes."
+        },
+        {
+          "text": "germination",
+          "distractorNote": "This is the sprouting of a seed."
+        },
+        {
+          "text": "cross-pollination",
+          "distractorNote": ""
+        }
+      ],
+      "correctIndex": 3,
+      "explanation": "Cross-pollination needs agents such as wind, water or insects to carry pollen between plants.",
+      "keyConcept": "Cross-pollination involves two different plants.",
+      "difficulty": 1
+    },
+    {
+      "id": "10-sci-mcq-07-007",
+      "chapterNo": 7,
+      "chapterTitle": "How do Organisms Reproduce",
+      "topicTitle": "Sexual reproduction in plants",
+      "stem": "After fertilisation in a flower, the ovule develops into",
+      "options": [
+        {
+          "text": "a seed",
+          "distractorNote": ""
+        },
+        {
+          "text": "a fruit",
+          "distractorNote": "The ovary becomes the fruit."
+        },
+        {
+          "text": "a petal",
+          "distractorNote": "Petals wither."
+        },
+        {
+          "text": "an anther",
+          "distractorNote": "The anther is the male part and does not form from the ovule."
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": "The fertilised ovule becomes the seed, which holds the embryo, and the ovary ripens into the fruit.",
+      "keyConcept": "Ovule → seed; ovary → fruit.",
+      "difficulty": 1
+    },
+    {
+      "id": "10-sci-mcq-07-008",
+      "chapterNo": 7,
+      "chapterTitle": "How do Organisms Reproduce",
+      "topicTitle": "Human reproduction",
+      "stem": "The testes of a human male are located in the scrotum outside the abdominal cavity because sperm formation requires",
+      "options": [
+        {
+          "text": "a higher temperature than the abdomen",
+          "distractorNote": "Sperm production is damaged by heat."
+        },
+        {
+          "text": "a temperature lower than the normal body temperature",
+          "distractorNote": ""
+        },
+        {
+          "text": "more oxygen supply than the abdomen",
+          "distractorNote": "Oxygen is not the reason."
+        },
+        {
+          "text": "protection from gastric acid",
+          "distractorNote": "This has no connection with sperm formation."
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": "The scrotum keeps the testes slightly cooler than the body, which is needed for sperm production.",
+      "keyConcept": "Sperm formation needs a lower temperature.",
+      "difficulty": 2
+    },
+    {
+      "id": "10-sci-mcq-07-009",
+      "chapterNo": 7,
+      "chapterTitle": "How do Organisms Reproduce",
+      "topicTitle": "Human reproduction",
+      "stem": "In the human female, fertilisation normally takes place in the",
+      "options": [
+        {
+          "text": "uterus",
+          "distractorNote": "The embryo gets implanted in the uterus."
+        },
+        {
+          "text": "ovary",
+          "distractorNote": "The ovary releases the egg."
+        },
+        {
+          "text": "oviduct (fallopian tube)",
+          "distractorNote": ""
+        },
+        {
+          "text": "vagina",
+          "distractorNote": "Sperms enter here, but fertilisation occurs higher up."
+        }
+      ],
+      "correctIndex": 2,
+      "explanation": "The egg released from the ovary travels in the oviduct, where it meets a sperm and gets fertilised.",
+      "keyConcept": "Fertilisation occurs in the oviduct.",
+      "difficulty": 1
+    },
+    {
+      "id": "10-sci-mcq-07-010",
+      "chapterNo": 7,
+      "chapterTitle": "How do Organisms Reproduce",
+      "topicTitle": "Human reproduction",
+      "stem": "Menstruation occurs in a woman when",
+      "options": [
+        {
+          "text": "the egg is fertilised and implants",
+          "distractorNote": "In this case menstruation stops."
+        },
+        {
+          "text": "the ovary stops producing hormones",
+          "distractorNote": "It is the lack of pregnancy that causes it."
+        },
+        {
+          "text": "the uterus produces a new egg",
+          "distractorNote": "Eggs come from the ovary."
+        },
+        {
+          "text": "the egg is not fertilised and the uterine lining breaks down",
+          "distractorNote": ""
+        }
+      ],
+      "correctIndex": 3,
+      "explanation": "The thick, vascular lining of the uterus is prepared for the embryo. If no fertilisation occurs, it breaks down and is shed with blood and mucus.",
+      "keyConcept": "Menstruation signals that no pregnancy has started.",
+      "difficulty": 2
+    },
+    {
+      "id": "10-sci-mcq-07-011",
+      "chapterNo": 7,
+      "chapterTitle": "How do Organisms Reproduce",
+      "topicTitle": "Human reproduction",
+      "stem": "The placenta is a disc-like tissue embedded in the uterine wall. Its function is to",
+      "options": [
+        {
+          "text": "supply nutrients and oxygen to the embryo and remove its wastes",
+          "distractorNote": ""
+        },
+        {
+          "text": "produce eggs for the next pregnancy",
+          "distractorNote": "The ovary produces eggs."
+        },
+        {
+          "text": "store sperms for fertilisation",
+          "distractorNote": "Sperm are not stored here."
+        },
+        {
+          "text": "digest food for the mother",
+          "distractorNote": "It has no digestive role."
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": "Villi on the embryo's side of the placenta take in glucose and oxygen from the mother's blood and pass wastes back to it.",
+      "keyConcept": "The placenta links the mother and the embryo.",
+      "difficulty": 2
+    },
+    {
+      "id": "10-sci-mcq-07-012",
+      "chapterNo": 7,
+      "chapterTitle": "How do Organisms Reproduce",
+      "topicTitle": "Reproductive health",
+      "stem": "Which contraceptive method also helps to prevent the spread of sexually transmitted infections?",
+      "options": [
+        {
+          "text": "copper-T",
+          "distractorNote": "It prevents implantation but gives no protection from infections."
+        },
+        {
+          "text": "condom",
+          "distractorNote": ""
+        },
+        {
+          "text": "oral pills",
+          "distractorNote": "They change hormones and give no protection from infections."
+        },
+        {
+          "text": "surgical blocking of the vas deferens",
+          "distractorNote": "This prevents pregnancy only."
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": "A condom forms a barrier that stops sperms and also prevents the transfer of germs.",
+      "keyConcept": "Barrier methods give protection from infections.",
+      "difficulty": 1
+    },
+    {
+      "id": "10-sci-mcq-07-013",
+      "chapterNo": 7,
+      "chapterTitle": "How do Organisms Reproduce",
+      "topicTitle": "Human reproduction",
+      "stem": "Consider the statements.\nI. Sperms are produced in the testes.\nII. Fertilisation normally occurs in the uterus.\nIII. The embryo is implanted in the uterus.\nIV. The placenta provides nutrition to the embryo.\nWhich are correct?",
+      "options": [
+        {
+          "text": "I and II only",
+          "distractorNote": "II is wrong; fertilisation is in the oviduct."
+        },
+        {
+          "text": "II, III and IV only",
+          "distractorNote": "II is wrong."
+        },
+        {
+          "text": "I, III and IV only",
+          "distractorNote": ""
+        },
+        {
+          "text": "I, II, III and IV",
+          "distractorNote": "Fertilisation does not occur in the uterus."
+        }
+      ],
+      "correctIndex": 2,
+      "explanation": "Fertilisation takes place in the oviduct. The embryo then implants in the uterus, where the placenta helps it grow.",
+      "keyConcept": "Fertilisation: oviduct; implantation: uterus.",
+      "difficulty": 3
+    },
+    {
+      "id": "10-sci-mcq-07-014",
+      "chapterNo": 7,
+      "chapterTitle": "How do Organisms Reproduce",
+      "topicTitle": "Variation",
+      "stem": "Assertion (A): Sexual reproduction leads to more variation than asexual reproduction.\nReason (R): In sexual reproduction two different parents contribute gametes and DNA is exchanged during gamete formation.",
+      "options": [
+        {
+          "text": "Both A and R are true, and R is the correct explanation of A.",
+          "distractorNote": ""
+        },
+        {
+          "text": "Both A and R are true, but R is not the correct explanation of A.",
+          "distractorNote": "Here A is true and R is true, and R explains A."
+        },
+        {
+          "text": "A is true, but R is false.",
+          "distractorNote": "Here A is true and R is true, and R explains A."
+        },
+        {
+          "text": "A is false, but R is true.",
+          "distractorNote": "Here A is true and R is true, and R explains A."
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": "Mixing of DNA from two parents and crossing over during gamete formation gives variation.",
+      "keyConcept": "Variation is the basis for adaptation and evolution.",
+      "difficulty": 3
+    },
+    {
+      "id": "10-sci-mcq-07-015",
+      "chapterNo": 7,
+      "chapterTitle": "How do Organisms Reproduce",
+      "topicTitle": "Asexual reproduction",
+      "stem": "Assertion (A): Binary fission in Amoeba is a type of sexual reproduction.\nReason (R): In binary fission, an Amoeba divides into two daughter cells.",
+      "options": [
+        {
+          "text": "Both A and R are true, and R is the correct explanation of A.",
+          "distractorNote": "Here A is false and R is true."
+        },
+        {
+          "text": "Both A and R are true, but R is not the correct explanation of A.",
+          "distractorNote": "Here A is false and R is true."
+        },
+        {
+          "text": "A is true, but R is false.",
+          "distractorNote": "Here A is false and R is true."
+        },
+        {
+          "text": "A is false, but R is true.",
+          "distractorNote": ""
+        }
+      ],
+      "correctIndex": 3,
+      "explanation": "Binary fission involves one parent and no gametes, so it is asexual. A is false but R is true.",
+      "keyConcept": "Asexual reproduction needs only one parent.",
+      "difficulty": 1
+    },
+    {
+      "id": "10-sci-mcq-08-001",
+      "chapterNo": 8,
+      "chapterTitle": "Heredity",
+      "topicTitle": "Mendel's experiments",
+      "stem": "When F₁ tall pea plants (Tt) are self-pollinated, the phenotypic ratio of tall to dwarf plants in the F₂ generation is",
+      "options": [
+        {
+          "text": "1 : 1",
+          "distractorNote": "This is the test-cross ratio."
+        },
+        {
+          "text": "1 : 2 : 1",
+          "distractorNote": "This is the genotypic ratio, not the phenotypic one."
+        },
+        {
+          "text": "9 : 3 : 3 : 1",
+          "distractorNote": "This is the dihybrid cross ratio."
+        },
+        {
+          "text": "3 : 1",
+          "distractorNote": ""
+        }
+      ],
+      "correctIndex": 3,
+      "explanation": "Tt × Tt gives TT, Tt, Tt, tt. Three show tallness and one is dwarf, so 3 : 1.",
+      "keyConcept": "Monohybrid F₂ phenotypic ratio is 3 : 1.",
+      "difficulty": 1
+    },
+    {
+      "id": "10-sci-mcq-08-002",
+      "chapterNo": 8,
+      "chapterTitle": "Heredity",
+      "topicTitle": "Mendel's experiments",
+      "stem": "In a monohybrid cross between two heterozygous plants (Tt × Tt), the genotypic ratio TT : Tt : tt in the offspring is",
+      "options": [
+        {
+          "text": "1 : 2 : 1",
+          "distractorNote": ""
+        },
+        {
+          "text": "3 : 1",
+          "distractorNote": "This is the phenotypic ratio."
+        },
+        {
+          "text": "1 : 1 : 1",
+          "distractorNote": "Tt arises two ways, so it is twice as common."
+        },
+        {
+          "text": "2 : 1 : 1",
+          "distractorNote": "TT and tt appear equally often, Tt twice."
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": "Offspring genotypes are 1 TT : 2 Tt : 1 tt.",
+      "keyConcept": "Genotype ratio and phenotype ratio differ when dominance is complete.",
+      "difficulty": 2
+    },
+    {
+      "id": "10-sci-mcq-08-003",
+      "chapterNo": 8,
+      "chapterTitle": "Heredity",
+      "topicTitle": "Mendel's experiments",
+      "stem": "A tall pea plant of genotype Tt is crossed with a dwarf plant (tt). The fraction of dwarf offspring expected is",
+      "options": [
+        {
+          "text": "1/4",
+          "distractorNote": "One-quarter would result from Tt × Tt."
+        },
+        {
+          "text": "1/2",
+          "distractorNote": ""
+        },
+        {
+          "text": "3/4",
+          "distractorNote": "Three-quarters is the tall fraction in Tt × Tt."
+        },
+        {
+          "text": "0",
+          "distractorNote": "tt can only be produced if the tall parent has t in its gamete, which it does."
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": "Gametes of Tt are T and t; those of tt are only t. Offspring are Tt and tt in a 1 : 1 ratio, so 1/2 are dwarf.",
+      "keyConcept": "A test cross shows whether a dominant plant is heterozygous.",
+      "difficulty": 2
+    },
+    {
+      "id": "10-sci-mcq-08-004",
+      "chapterNo": 8,
+      "chapterTitle": "Heredity",
+      "topicTitle": "Mendel's experiments",
+      "stem": "In a dihybrid cross (RrYy × RrYy), a total of 160 F₂ seeds are obtained. The expected number of wrinkled green seeds (rryy) is",
+      "options": [
+        {
+          "text": "30",
+          "distractorNote": "This is the number for a 3/16 class."
+        },
+        {
+          "text": "20",
+          "distractorNote": "This is the number for 2/16."
+        },
+        {
+          "text": "10",
+          "distractorNote": ""
+        },
+        {
+          "text": "90",
+          "distractorNote": "This is the number for 9/16, the round yellow class."
+        }
+      ],
+      "correctIndex": 2,
+      "explanation": "The wrinkled green class is 1/16 of the F₂, so 160 × 1/16 = 10.",
+      "keyConcept": "The dihybrid F₂ ratio 9 : 3 : 3 : 1 sums to 16 parts.",
+      "difficulty": 3
+    },
+    {
+      "id": "10-sci-mcq-08-005",
+      "chapterNo": 8,
+      "chapterTitle": "Heredity",
+      "topicTitle": "Inheritance",
+      "stem": "Which of the following characters can be passed on to the next generation?",
+      "options": [
+        {
+          "text": "a scar from an injury",
+          "distractorNote": "Injuries are acquired traits."
+        },
+        {
+          "text": "a reduced body weight due to starvation",
+          "distractorNote": "This is acquired and not inherited."
+        },
+        {
+          "text": "a skill learnt in a sport",
+          "distractorNote": "Acquired skills are not inherited."
+        },
+        {
+          "text": "eye colour",
+          "distractorNote": ""
+        }
+      ],
+      "correctIndex": 3,
+      "explanation": "Only changes in the DNA of germ cells are inherited. Eye colour is genetically controlled.",
+      "keyConcept": "Acquired traits are not inherited.",
+      "difficulty": 1
+    },
+    {
+      "id": "10-sci-mcq-08-006",
+      "chapterNo": 8,
+      "chapterTitle": "Heredity",
+      "topicTitle": "Sex determination",
+      "stem": "The probability that a child born to a couple will be a boy is",
+      "options": [
+        {
+          "text": "50%",
+          "distractorNote": ""
+        },
+        {
+          "text": "25%",
+          "distractorNote": "Only boys or girls are possible, each equally likely."
+        },
+        {
+          "text": "75%",
+          "distractorNote": "Neither sex is more likely."
+        },
+        {
+          "text": "100%",
+          "distractorNote": "Girls are born with equal chance."
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": "The mother's egg always carries X. The father's sperm carries X or Y with equal chance, so half the babies are boys.",
+      "keyConcept": "The sex of a child depends on the sperm.",
+      "difficulty": 1
+    },
+    {
+      "id": "10-sci-mcq-08-007",
+      "chapterNo": 8,
+      "chapterTitle": "Heredity",
+      "topicTitle": "Sex determination",
+      "stem": "The number of autosomes in a normal human body cell is",
+      "options": [
+        {
+          "text": "46",
+          "distractorNote": "This is the total number of chromosomes."
+        },
+        {
+          "text": "44",
+          "distractorNote": ""
+        },
+        {
+          "text": "23",
+          "distractorNote": "This is the number in a gamete."
+        },
+        {
+          "text": "22",
+          "distractorNote": "This is the number of pairs of autosomes."
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": "A human cell has 46 chromosomes: 44 autosomes (22 pairs) and 2 sex chromosomes.",
+      "keyConcept": "Human body cells: 22 pairs of autosomes + 1 pair of sex chromosomes.",
+      "difficulty": 2
+    },
+    {
+      "id": "10-sci-mcq-08-008",
+      "chapterNo": 8,
+      "chapterTitle": "Heredity",
+      "topicTitle": "Traits and genes",
+      "stem": "A gene is a segment of DNA that carries the information for making",
+      "options": [
+        {
+          "text": "a vitamin",
+          "distractorNote": "Vitamins come from food or are formed by enzymes."
+        },
+        {
+          "text": "a hormone only",
+          "distractorNote": "A hormone is made using proteins, but a gene codes for proteins."
+        },
+        {
+          "text": "a protein",
+          "distractorNote": ""
+        },
+        {
+          "text": "a lipid only",
+          "distractorNote": "Lipids are made by enzyme action."
+        }
+      ],
+      "correctIndex": 2,
+      "explanation": "The information in DNA is copied to make proteins, which control body characters.",
+      "keyConcept": "DNA → protein → trait.",
+      "difficulty": 1
+    },
+    {
+      "id": "10-sci-mcq-08-009",
+      "chapterNo": 8,
+      "chapterTitle": "Heredity",
+      "topicTitle": "Variation",
+      "stem": "Variation in a population is useful for the species because",
+      "options": [
+        {
+          "text": "it makes all individuals identical",
+          "distractorNote": "Variation means differences."
+        },
+        {
+          "text": "it prevents all mutation",
+          "distractorNote": "Mutations are a source of variation."
+        },
+        {
+          "text": "it stops evolution",
+          "distractorNote": "Variation provides the raw material for evolution."
+        },
+        {
+          "text": "some individuals may survive if the environment changes",
+          "distractorNote": ""
+        }
+      ],
+      "correctIndex": 3,
+      "explanation": "A varied population has a better chance that some members can tolerate changes such as heat or disease.",
+      "keyConcept": "Variation helps species survive.",
+      "difficulty": 1
+    },
+    {
+      "id": "10-sci-mcq-08-010",
+      "chapterNo": 8,
+      "chapterTitle": "Heredity",
+      "topicTitle": "Mendel's experiments",
+      "stem": "All plants in the F₁ generation of a cross between pure tall and pure dwarf plants are tall because",
+      "options": [
+        {
+          "text": "the allele for dwarfness is recessive and masked",
+          "distractorNote": ""
+        },
+        {
+          "text": "the dwarf allele has been lost",
+          "distractorNote": "It is still present in the F₁."
+        },
+        {
+          "text": "tall plants have more chromosomes",
+          "distractorNote": "Both have the same number."
+        },
+        {
+          "text": "pollination always favours tall plants",
+          "distractorNote": "Pollination has no bias."
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": "The F₁ plants are Tt. T is dominant, so only the tall trait appears; t is hidden but not lost.",
+      "keyConcept": "A recessive trait is expressed only when both alleles are recessive.",
+      "difficulty": 1
+    },
+    {
+      "id": "10-sci-mcq-08-011",
+      "chapterNo": 8,
+      "chapterTitle": "Heredity",
+      "topicTitle": "Mendel's experiments",
+      "stem": "Mendel's dihybrid cross of round-yellow and wrinkled-green seeds showed that",
+      "options": [
+        {
+          "text": "traits are always inherited together",
+          "distractorNote": "In his results new combinations were seen."
+        },
+        {
+          "text": "traits are inherited independently of each other",
+          "distractorNote": ""
+        },
+        {
+          "text": "only dominant traits are passed on",
+          "distractorNote": "Recessive traits reappear in the F₂."
+        },
+        {
+          "text": "colour is always linked to shape",
+          "distractorNote": "The traits assort independently."
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": "New combinations such as round-green and wrinkled-yellow appeared in the F₂, so shape and colour are inherited independently.",
+      "keyConcept": "Independent inheritance of two traits.",
+      "difficulty": 2
+    },
+    {
+      "id": "10-sci-mcq-08-012",
+      "chapterNo": 8,
+      "chapterTitle": "Heredity",
+      "topicTitle": "Sex determination",
+      "stem": "Consider the statements.\nI. Traits are expressed through proteins made under the control of genes.\nII. A recessive trait is expressed only when both alleles are recessive.\nIII. A human female has two X chromosomes.\nIV. The sex of a child is decided by the mother's egg.\nWhich are correct?",
+      "options": [
+        {
+          "text": "I and IV only",
+          "distractorNote": "IV is wrong; it is the sperm that decides."
+        },
+        {
+          "text": "II, III and IV only",
+          "distractorNote": "IV is wrong."
+        },
+        {
+          "text": "I, II and III only",
+          "distractorNote": ""
+        },
+        {
+          "text": "I, II, III and IV",
+          "distractorNote": "The egg always carries an X chromosome."
+        }
+      ],
+      "correctIndex": 2,
+      "explanation": "The mother's egg always carries X, so the sperm decides the sex. Statements I, II and III are correct.",
+      "keyConcept": "The father's sperm determines sex.",
+      "difficulty": 2
+    },
+    {
+      "id": "10-sci-mcq-08-013",
+      "chapterNo": 8,
+      "chapterTitle": "Heredity",
+      "topicTitle": "Sex determination",
+      "stem": "Assertion (A): Half of the sperms of a human male carry the X chromosome and half carry the Y chromosome.\nReason (R): Sex chromosomes of a pair separate into different gametes during formation of the sperms.",
+      "options": [
+        {
+          "text": "Both A and R are true, and R is the correct explanation of A.",
+          "distractorNote": ""
+        },
+        {
+          "text": "Both A and R are true, but R is not the correct explanation of A.",
+          "distractorNote": "Here A is true and R is true, and R explains A."
+        },
+        {
+          "text": "A is true, but R is false.",
+          "distractorNote": "Here A is true and R is true, and R explains A."
+        },
+        {
+          "text": "A is false, but R is true.",
+          "distractorNote": "Here A is true and R is true, and R explains A."
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": "Meiosis separates X and Y, so equal numbers of X and Y sperms are formed.",
+      "keyConcept": "Gametes carry one of each pair of chromosomes.",
+      "difficulty": 2
+    },
+    {
+      "id": "10-sci-mcq-09-001",
+      "chapterNo": 9,
+      "chapterTitle": "Light Reflection and Refraction",
+      "topicTitle": "Image formation by mirrors",
+      "stem": "A convex mirror is used as a rear-view mirror in vehicles because it",
+      "options": [
+        {
+          "text": "gives a magnified image",
+          "distractorNote": "Convex mirrors always give diminished images."
+        },
+        {
+          "text": "forms real, inverted images",
+          "distractorNote": "Its images are always virtual and erect."
+        },
+        {
+          "text": "has a longer focal length",
+          "distractorNote": "Focal length does not matter for this use."
+        },
+        {
+          "text": "gives a wide field of view and an erect, diminished image",
+          "distractorNote": ""
+        }
+      ],
+      "correctIndex": 3,
+      "explanation": "A convex mirror curves outwards, so it covers a wide area and always forms a small, erect, virtual image.",
+      "keyConcept": "Convex mirrors give a wider field of view.",
+      "difficulty": 1
+    },
+    {
+      "id": "10-sci-mcq-09-002",
+      "chapterNo": 9,
+      "chapterTitle": "Light Reflection and Refraction",
+      "topicTitle": "Image formation by mirrors",
+      "stem": "A convex mirror has a radius of curvature of 30 cm. Its focal length is",
+      "options": [
+        {
+          "text": "+15 cm",
+          "distractorNote": ""
+        },
+        {
+          "text": "–15 cm",
+          "distractorNote": "The focal length of a convex mirror is positive."
+        },
+        {
+          "text": "+30 cm",
+          "distractorNote": "The focal length is half the radius, not equal to it."
+        },
+        {
+          "text": "–30 cm",
+          "distractorNote": "It is positive and half the radius of curvature."
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": "f = R/2 = 30/2 = 15 cm. By sign convention it is positive for a convex mirror.",
+      "keyConcept": "f = R/2; positive for convex, negative for concave.",
+      "difficulty": 1
+    },
+    {
+      "id": "10-sci-mcq-09-003",
+      "chapterNo": 9,
+      "chapterTitle": "Light Reflection and Refraction",
+      "topicTitle": "Mirror formula",
+      "stem": "An object is placed 15 cm in front of a concave mirror of focal length 10 cm. The image is formed",
+      "options": [
+        {
+          "text": "30 cm behind the mirror and is virtual",
+          "distractorNote": "The image is in front for an object beyond the focus."
+        },
+        {
+          "text": "30 cm in front of the mirror and is real, inverted and magnified",
+          "distractorNote": ""
+        },
+        {
+          "text": "6 cm in front of the mirror and is diminished",
+          "distractorNote": "Using 1/v + 1/u = 1/f, v is 30 cm, not 6 cm."
+        },
+        {
+          "text": "15 cm in front of the mirror and is of the same size",
+          "distractorNote": "The image is the same size only when the object is at C."
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": "u = –15 cm, f = –10 cm. 1/v = 1/f – 1/u = –1/10 + 1/15 = –1/30, so v = –30 cm and m = –v/u = –2.",
+      "keyConcept": "Object between F and C gives a real, inverted, magnified image beyond C.",
+      "difficulty": 2
+    },
+    {
+      "id": "10-sci-mcq-09-004",
+      "chapterNo": 9,
+      "chapterTitle": "Light Reflection and Refraction",
+      "topicTitle": "Power of a lens",
+      "stem": "A convex lens has a focal length of 25 cm. Its power is",
+      "options": [
+        {
+          "text": "+0.25 D",
+          "distractorNote": "The focal length must be in metres, so f = 0.25 m."
+        },
+        {
+          "text": "+25 D",
+          "distractorNote": "Power is 1/f with f in metres."
+        },
+        {
+          "text": "+4 D",
+          "distractorNote": ""
+        },
+        {
+          "text": "–4 D",
+          "distractorNote": "Convex lenses have positive power."
+        }
+      ],
+      "correctIndex": 2,
+      "explanation": "P = 1/f = 1/0.25 m = +4 D.",
+      "keyConcept": "Power (D) = 1/f (in metres).",
+      "difficulty": 2
+    },
+    {
+      "id": "10-sci-mcq-09-005",
+      "chapterNo": 9,
+      "chapterTitle": "Light Reflection and Refraction",
+      "topicTitle": "Power of a lens",
+      "stem": "Two thin lenses of powers +2 D and +3 D are placed in contact. The focal length of the combination is",
+      "options": [
+        {
+          "text": "50 cm",
+          "distractorNote": "This is far too long; add the powers, then take the reciprocal."
+        },
+        {
+          "text": "25 cm",
+          "distractorNote": "This is the value for a power of +4 D."
+        },
+        {
+          "text": "5 cm",
+          "distractorNote": "Power is 5 D, but focal length is 1/5 m = 20 cm."
+        },
+        {
+          "text": "20 cm",
+          "distractorNote": ""
+        }
+      ],
+      "correctIndex": 3,
+      "explanation": "Total power = 2 + 3 = 5 D, so f = 1/5 m = 0.2 m = 20 cm.",
+      "keyConcept": "Powers of lenses in contact add up.",
+      "difficulty": 2
+    },
+    {
+      "id": "10-sci-mcq-09-006",
+      "chapterNo": 9,
+      "chapterTitle": "Light Reflection and Refraction",
+      "topicTitle": "Refraction",
+      "stem": "A ray of light passes from air into glass. It",
+      "options": [
+        {
+          "text": "bends towards the normal",
+          "distractorNote": ""
+        },
+        {
+          "text": "bends away from the normal",
+          "distractorNote": "This happens when light goes from denser to rarer medium."
+        },
+        {
+          "text": "goes straight without bending",
+          "distractorNote": "It bends when entering at an angle."
+        },
+        {
+          "text": "is reflected back completely",
+          "distractorNote": "Only a small part is reflected."
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": "Glass is optically denser than air, so the ray bends towards the normal.",
+      "keyConcept": "Rarer to denser: bends towards the normal.",
+      "difficulty": 1
+    },
+    {
+      "id": "10-sci-mcq-09-007",
+      "chapterNo": 9,
+      "chapterTitle": "Light Reflection and Refraction",
+      "topicTitle": "Refractive index",
+      "stem": "A ray of light is incident on a glass slab at 60° and the angle of refraction is 30°. The refractive index of glass is about",
+      "options": [
+        {
+          "text": "0.58",
+          "distractorNote": "The index is sin i divided by sin r, not the reverse."
+        },
+        {
+          "text": "1.73",
+          "distractorNote": ""
+        },
+        {
+          "text": "1.50",
+          "distractorNote": "This is a common value for glass, but not from these angles."
+        },
+        {
+          "text": "2.00",
+          "distractorNote": "This is the ratio of angles, not of their sines."
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": "n = sin 60° / sin 30° = 0.866/0.5 ≈ 1.73.",
+      "keyConcept": "n = sin i / sin r.",
+      "difficulty": 2
+    },
+    {
+      "id": "10-sci-mcq-09-008",
+      "chapterNo": 9,
+      "chapterTitle": "Light Reflection and Refraction",
+      "topicTitle": "Refractive index",
+      "stem": "The refractive index of diamond is 2.4. If the speed of light in air is 3 × 10⁸ m/s, its speed in diamond is",
+      "options": [
+        {
+          "text": "7.2 × 10⁸ m/s",
+          "distractorNote": "This multiplies by n; light slows down in diamond."
+        },
+        {
+          "text": "2.4 × 10⁸ m/s",
+          "distractorNote": "Light is slower in diamond than in air; it is not faster than c/2."
+        },
+        {
+          "text": "1.25 × 10⁸ m/s",
+          "distractorNote": ""
+        },
+        {
+          "text": "0.8 × 10⁸ m/s",
+          "distractorNote": "This divides wrongly."
+        }
+      ],
+      "correctIndex": 2,
+      "explanation": "v = c/n = 3 × 10⁸ / 2.4 = 1.25 × 10⁸ m/s.",
+      "keyConcept": "n = c/v.",
+      "difficulty": 2
+    },
+    {
+      "id": "10-sci-mcq-09-009",
+      "chapterNo": 9,
+      "chapterTitle": "Light Reflection and Refraction",
+      "topicTitle": "Image formation by lenses",
+      "stem": "An object is placed 30 cm from a convex lens of focal length 20 cm. The image is formed at",
+      "options": [
+        {
+          "text": "12 cm on the same side, virtual",
+          "distractorNote": "The object is beyond the focus, so the image is real."
+        },
+        {
+          "text": "30 cm on the other side, same size",
+          "distractorNote": "The same size needs the object at 2F = 40 cm."
+        },
+        {
+          "text": "60 cm on the same side, upright",
+          "distractorNote": "Real images form on the opposite side."
+        },
+        {
+          "text": "60 cm on the other side, real and inverted",
+          "distractorNote": ""
+        }
+      ],
+      "correctIndex": 3,
+      "explanation": "u = –30, f = +20: 1/v = 1/20 – 1/30 = 1/60, so v = +60 cm. m = v/u = –2.",
+      "keyConcept": "Object between F and 2F gives a real, magnified image beyond 2F.",
+      "difficulty": 2
+    },
+    {
+      "id": "10-sci-mcq-09-010",
+      "chapterNo": 9,
+      "chapterTitle": "Light Reflection and Refraction",
+      "topicTitle": "Image formation by lenses",
+      "stem": "The image formed by a concave lens is always",
+      "options": [
+        {
+          "text": "virtual, erect and smaller than the object",
+          "distractorNote": ""
+        },
+        {
+          "text": "real and inverted",
+          "distractorNote": "A concave lens spreads rays, so no real image forms."
+        },
+        {
+          "text": "virtual and magnified",
+          "distractorNote": "Its images are diminished."
+        },
+        {
+          "text": "real and magnified",
+          "distractorNote": "It cannot form real images."
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": "A concave lens diverges light, so the image is formed where the rays appear to come from.",
+      "keyConcept": "Concave lens: virtual, erect, diminished.",
+      "difficulty": 1
+    },
+    {
+      "id": "10-sci-mcq-09-011",
+      "chapterNo": 9,
+      "chapterTitle": "Light Reflection and Refraction",
+      "topicTitle": "Mirror formula",
+      "stem": "An object is placed 20 cm from a convex mirror of focal length 20 cm. The image distance and magnification are",
+      "options": [
+        {
+          "text": "–10 cm and –0.5",
+          "distractorNote": "The image of a convex mirror is behind the mirror (positive v) and erect."
+        },
+        {
+          "text": "+10 cm and +0.5",
+          "distractorNote": ""
+        },
+        {
+          "text": "+40 cm and +2",
+          "distractorNote": "Convex mirrors never enlarge."
+        },
+        {
+          "text": "+20 cm and +1",
+          "distractorNote": "The image is smaller than the object."
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": "u = –20, f = +20: 1/v = 1/f – 1/u = 1/20 + 1/20 = 1/10, so v = +10 cm. m = –v/u = +0.5.",
+      "keyConcept": "A convex mirror always forms a smaller virtual image behind it.",
+      "difficulty": 3
+    },
+    {
+      "id": "10-sci-mcq-09-012",
+      "chapterNo": 9,
+      "chapterTitle": "Light Reflection and Refraction",
+      "topicTitle": "Image formation by mirrors",
+      "stem": "For a concave mirror, a real, enlarged and inverted image is obtained when the object is placed",
+      "options": [
+        {
+          "text": "beyond the centre of curvature",
+          "distractorNote": "The image is then diminished."
+        },
+        {
+          "text": "between the pole and the focus",
+          "distractorNote": "The image is virtual here."
+        },
+        {
+          "text": "between the focus and the centre of curvature",
+          "distractorNote": ""
+        },
+        {
+          "text": "at infinity",
+          "distractorNote": "The image is a point at the focus."
+        }
+      ],
+      "correctIndex": 2,
+      "explanation": "With the object between F and C, the image forms beyond C and is real, inverted and larger.",
+      "keyConcept": "Object between F and C gives a magnified real image.",
+      "difficulty": 2
+    },
+    {
+      "id": "10-sci-mcq-09-013",
+      "chapterNo": 9,
+      "chapterTitle": "Light Reflection and Refraction",
+      "topicTitle": "Lenses and mirrors",
+      "stem": "Consider the statements.\nI. A convex mirror always forms a virtual, erect and diminished image.\nII. A ray through the optical centre of a lens passes undeviated.\nIII. The SI unit of power of a lens is dioptre.\nIV. A concave lens has a positive power.\nWhich are correct?",
+      "options": [
+        {
+          "text": "I and IV only",
+          "distractorNote": "II and III also hold; IV is wrong."
+        },
+        {
+          "text": "II, III and IV only",
+          "distractorNote": "IV is wrong, so this set is not correct."
+        },
+        {
+          "text": "I, II, III and IV",
+          "distractorNote": "Concave lenses have negative power."
+        },
+        {
+          "text": "I, II and III only",
+          "distractorNote": ""
+        }
+      ],
+      "correctIndex": 3,
+      "explanation": "Convex mirrors only form virtual, diminished images. A ray through the optical centre is not deviated. Power is in dioptre, and a concave lens has negative power.",
+      "keyConcept": "Convex lens: positive power; concave lens: negative power.",
+      "difficulty": 2
+    },
+    {
+      "id": "10-sci-mcq-09-014",
+      "chapterNo": 9,
+      "chapterTitle": "Light Reflection and Refraction",
+      "topicTitle": "Refraction of light",
+      "stem": "Assertion (A): A ray of light passing through the optical centre of a thin lens goes straight without bending.\nReason (R): The optical centre is where the two surfaces of the lens are parallel to each other.",
+      "options": [
+        {
+          "text": "Both A and R are true, and R is the correct explanation of A.",
+          "distractorNote": ""
+        },
+        {
+          "text": "Both A and R are true, but R is not the correct explanation of A.",
+          "distractorNote": "Here A is true and R is true, and R explains A."
+        },
+        {
+          "text": "A is true, but R is false.",
+          "distractorNote": "Here A is true and R is true, and R explains A."
+        },
+        {
+          "text": "A is false, but R is true.",
+          "distractorNote": "Here A is true and R is true, and R explains A."
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": "At the optical centre the surfaces are effectively parallel like a glass slab, so there is no net bending.",
+      "keyConcept": "The optical centre does not deviate a ray.",
+      "difficulty": 2
+    },
+    {
+      "id": "10-sci-mcq-09-015",
+      "chapterNo": 9,
+      "chapterTitle": "Light Reflection and Refraction",
+      "topicTitle": "Refractive index",
+      "stem": "Assertion (A): Light travels faster in glass than in air.\nReason (R): Glass is optically denser than air.",
+      "options": [
+        {
+          "text": "Both A and R are true, and R is the correct explanation of A.",
+          "distractorNote": "Here A is false and R is true."
+        },
+        {
+          "text": "Both A and R are true, but R is not the correct explanation of A.",
+          "distractorNote": "Here A is false and R is true."
+        },
+        {
+          "text": "A is true, but R is false.",
+          "distractorNote": "Here A is false and R is true."
+        },
+        {
+          "text": "A is false, but R is true.",
+          "distractorNote": ""
+        }
+      ],
+      "correctIndex": 3,
+      "explanation": "Light is slower in glass, so A is false. R is true: glass has a higher refractive index.",
+      "keyConcept": "Higher refractive index means slower light.",
+      "difficulty": 2
+    },
+    {
+      "id": "10-sci-mcq-10-001",
+      "chapterNo": 10,
+      "chapterTitle": "Human Eye and the Colourful World",
+      "topicTitle": "The human eye",
+      "stem": "The ability of the eye lens to adjust its focal length to focus objects at different distances is called",
+      "options": [
+        {
+          "text": "accommodation",
+          "distractorNote": ""
+        },
+        {
+          "text": "adaptation",
+          "distractorNote": "Adaptation is the eye's response to changes in brightness."
+        },
+        {
+          "text": "persistence of vision",
+          "distractorNote": "This is the retaining of an image for about 1/16 s."
+        },
+        {
+          "text": "refraction",
+          "distractorNote": "Refraction is bending of light, not the adjustment of the lens."
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": "The ciliary muscles change the curvature of the lens, so its focal length changes and clear images form on the retina.",
+      "keyConcept": "Ciliary muscles control accommodation.",
+      "difficulty": 1
+    },
+    {
+      "id": "10-sci-mcq-10-002",
+      "chapterNo": 10,
+      "chapterTitle": "Human Eye and the Colourful World",
+      "topicTitle": "The human eye",
+      "stem": "The least distance of distinct vision (near point) of a normal human eye is about",
+      "options": [
+        {
+          "text": "10 cm",
+          "distractorNote": "At this distance an eye cannot focus comfortably."
+        },
+        {
+          "text": "25 cm",
+          "distractorNote": ""
+        },
+        {
+          "text": "50 cm",
+          "distractorNote": "This is a typical near point for a person with hypermetropia."
+        },
+        {
+          "text": "1 m",
+          "distractorNote": "This is too far for a normal near point."
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": "A normal eye can see objects clearly from about 25 cm to infinity.",
+      "keyConcept": "Near point 25 cm, far point infinity.",
+      "difficulty": 1
+    },
+    {
+      "id": "10-sci-mcq-10-003",
+      "chapterNo": 10,
+      "chapterTitle": "Human Eye and the Colourful World",
+      "topicTitle": "Defects of vision",
+      "stem": "A person with myopia has a far point at 80 cm. The power of the lens needed to see distant objects clearly is",
+      "options": [
+        {
+          "text": "+1.25 D",
+          "distractorNote": "The lens must be concave, so its power is negative."
+        },
+        {
+          "text": "–0.8 D",
+          "distractorNote": "This is the focal length in metres, not the power."
+        },
+        {
+          "text": "–1.25 D",
+          "distractorNote": ""
+        },
+        {
+          "text": "–80 D",
+          "distractorNote": "The focal length must be taken in metres."
+        }
+      ],
+      "correctIndex": 2,
+      "explanation": "The lens must form a virtual image of a distant object at 80 cm, so f = –80 cm = –0.8 m and P = 1/f = –1.25 D.",
+      "keyConcept": "Myopia is corrected by a concave lens of f = far point.",
+      "difficulty": 2
+    },
+    {
+      "id": "10-sci-mcq-10-004",
+      "chapterNo": 10,
+      "chapterTitle": "Human Eye and the Colourful World",
+      "topicTitle": "Defects of vision",
+      "stem": "A person cannot see objects closer than 50 cm clearly. To read at the normal near point of 25 cm, the lens power required is",
+      "options": [
+        {
+          "text": "–2 D",
+          "distractorNote": "A convex, not a concave, lens is needed."
+        },
+        {
+          "text": "+4 D",
+          "distractorNote": "This ignores that the eye already focuses from 50 cm."
+        },
+        {
+          "text": "+0.5 D",
+          "distractorNote": "Focal length must be converted to metres."
+        },
+        {
+          "text": "+2 D",
+          "distractorNote": ""
+        }
+      ],
+      "correctIndex": 3,
+      "explanation": "u = –25 cm, v = –50 cm: 1/f = 1/v – 1/u = –1/50 + 1/25 = 1/50, so f = +50 cm = 0.5 m and P = +2 D.",
+      "keyConcept": "Hypermetropia is corrected by a convex lens.",
+      "difficulty": 3
+    },
+    {
+      "id": "10-sci-mcq-10-005",
+      "chapterNo": 10,
+      "chapterTitle": "Human Eye and the Colourful World",
+      "topicTitle": "Defects of vision",
+      "stem": "In hypermetropia, the image of a nearby object is formed",
+      "options": [
+        {
+          "text": "behind the retina",
+          "distractorNote": ""
+        },
+        {
+          "text": "in front of the retina",
+          "distractorNote": "This happens in myopia."
+        },
+        {
+          "text": "on the retina",
+          "distractorNote": "This is normal vision."
+        },
+        {
+          "text": "at the blind spot",
+          "distractorNote": "The blind spot has no vision cells."
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": "The eyeball is too short, or the lens too weak, so the rays are focused behind the retina.",
+      "keyConcept": "Hypermetropia: image behind retina; convex lens corrects it.",
+      "difficulty": 2
+    },
+    {
+      "id": "10-sci-mcq-10-006",
+      "chapterNo": 10,
+      "chapterTitle": "Human Eye and the Colourful World",
+      "topicTitle": "Defects of vision",
+      "stem": "Presbyopia in old age is corrected by",
+      "options": [
+        {
+          "text": "a cylindrical lens",
+          "distractorNote": "This is used for astigmatism."
+        },
+        {
+          "text": "a bifocal lens, using concave and convex parts",
+          "distractorNote": ""
+        },
+        {
+          "text": "a plane glass",
+          "distractorNote": "This does not change focusing."
+        },
+        {
+          "text": "only a concave lens",
+          "distractorNote": "It cannot help with near vision."
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": "The ciliary muscles weaken, so both near and far vision may be affected. A bifocal lens corrects both.",
+      "keyConcept": "Presbyopia is corrected by bifocal lenses.",
+      "difficulty": 1
+    },
+    {
+      "id": "10-sci-mcq-10-007",
+      "chapterNo": 10,
+      "chapterTitle": "Human Eye and the Colourful World",
+      "topicTitle": "Defects of vision",
+      "stem": "A cataract is caused by",
+      "options": [
+        {
+          "text": "an elongated eyeball",
+          "distractorNote": "This leads to myopia."
+        },
+        {
+          "text": "a shortened eyeball",
+          "distractorNote": "This leads to hypermetropia."
+        },
+        {
+          "text": "the lens of the eye becoming cloudy",
+          "distractorNote": ""
+        },
+        {
+          "text": "a damaged iris muscle",
+          "distractorNote": "This does not cloud vision."
+        }
+      ],
+      "correctIndex": 2,
+      "explanation": "The crystalline lens becomes milky, giving blurred vision. It is cured by surgery that replaces the lens.",
+      "keyConcept": "Cataract means cloudy lens.",
+      "difficulty": 1
+    },
+    {
+      "id": "10-sci-mcq-10-008",
+      "chapterNo": 10,
+      "chapterTitle": "Human Eye and the Colourful World",
+      "topicTitle": "Dispersion",
+      "stem": "In glass, the colour of white light that travels with the highest speed is",
+      "options": [
+        {
+          "text": "violet",
+          "distractorNote": "Violet is slowest, so it bends most."
+        },
+        {
+          "text": "green",
+          "distractorNote": "Green has a speed between those of red and violet."
+        },
+        {
+          "text": "blue",
+          "distractorNote": "Blue is slower than red."
+        },
+        {
+          "text": "red",
+          "distractorNote": ""
+        }
+      ],
+      "correctIndex": 3,
+      "explanation": "Red has the longest wavelength, travels fastest in glass and bends the least.",
+      "keyConcept": "Red bends least; violet bends most.",
+      "difficulty": 2
+    },
+    {
+      "id": "10-sci-mcq-10-009",
+      "chapterNo": 10,
+      "chapterTitle": "Human Eye and the Colourful World",
+      "topicTitle": "Atmospheric refraction",
+      "stem": "A rainbow is seen when the Sun is",
+      "options": [
+        {
+          "text": "behind the observer, shining on raindrops in front",
+          "distractorNote": ""
+        },
+        {
+          "text": "in front of the observer, with rain behind",
+          "distractorNote": "The Sun must be on the opposite side from the rain."
+        },
+        {
+          "text": "directly overhead",
+          "distractorNote": "The Sun must be low and behind the observer."
+        },
+        {
+          "text": "behind the clouds, with no rain",
+          "distractorNote": "Water droplets are required."
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": "Raindrops disperse sunlight and reflect it internally. The light reaches the observer when the Sun is behind them.",
+      "keyConcept": "Rainbow = dispersion + internal reflection in raindrops.",
+      "difficulty": 2
+    },
+    {
+      "id": "10-sci-mcq-10-010",
+      "chapterNo": 10,
+      "chapterTitle": "Human Eye and the Colourful World",
+      "topicTitle": "Atmospheric refraction",
+      "stem": "The Sun can be seen about 2 minutes before it actually rises above the horizon due to",
+      "options": [
+        {
+          "text": "scattering of light",
+          "distractorNote": "This explains the blue sky and the red Sun."
+        },
+        {
+          "text": "atmospheric refraction",
+          "distractorNote": ""
+        },
+        {
+          "text": "dispersion of light by water vapour",
+          "distractorNote": "This explains the rainbow."
+        },
+        {
+          "text": "total reflection from clouds",
+          "distractorNote": "This does not apply."
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": "The atmosphere gets denser towards the ground, so sunlight bends towards the normal. The Sun appears raised above its real position.",
+      "keyConcept": "Atmospheric refraction advances sunrise and delays sunset.",
+      "difficulty": 2
+    },
+    {
+      "id": "10-sci-mcq-10-011",
+      "chapterNo": 10,
+      "chapterTitle": "Human Eye and the Colourful World",
+      "topicTitle": "Scattering of light",
+      "stem": "The Tyndall effect is shown when a beam of light passes through",
+      "options": [
+        {
+          "text": "pure water",
+          "distractorNote": "Pure water has no large particles to scatter light."
+        },
+        {
+          "text": "a clear glass slab",
+          "distractorNote": "It travels through without scattering."
+        },
+        {
+          "text": "a colloidal solution or smoky air",
+          "distractorNote": ""
+        },
+        {
+          "text": "a vacuum",
+          "distractorNote": "There are no particles to scatter."
+        }
+      ],
+      "correctIndex": 2,
+      "explanation": "Colloidal particles scatter the beam, making its path visible.",
+      "keyConcept": "Tyndall effect is scattering by colloidal particles.",
+      "difficulty": 1
+    },
+    {
+      "id": "10-sci-mcq-10-012",
+      "chapterNo": 10,
+      "chapterTitle": "Human Eye and the Colourful World",
+      "topicTitle": "Defects of vision",
+      "stem": "A person cannot see objects clearly beyond 50 cm. The power of the lens needed for distant vision is",
+      "options": [
+        {
+          "text": "+2 D",
+          "distractorNote": "A myopic eye needs a diverging lens."
+        },
+        {
+          "text": "–0.5 D",
+          "distractorNote": "The focal length is 0.5 m, so P = 2 D."
+        },
+        {
+          "text": "–50 D",
+          "distractorNote": "The focal length must be in metres."
+        },
+        {
+          "text": "–2 D",
+          "distractorNote": ""
+        }
+      ],
+      "correctIndex": 3,
+      "explanation": "The lens needs f = –50 cm = –0.5 m, so P = 1/(–0.5) = –2 D.",
+      "keyConcept": "Power in dioptre = 1/f in metres.",
+      "difficulty": 2
+    },
+    {
+      "id": "10-sci-mcq-10-013",
+      "chapterNo": 10,
+      "chapterTitle": "Human Eye and the Colourful World",
+      "topicTitle": "The human eye",
+      "stem": "Consider the statements.\nI. The retina forms a real and inverted image.\nII. The iris controls the size of the pupil.\nIII. Most of the bending of light takes place at the cornea.\nIV. A concave lens corrects hypermetropia.\nWhich are correct?",
+      "options": [
+        {
+          "text": "I, II and III only",
+          "distractorNote": ""
+        },
+        {
+          "text": "I and IV only",
+          "distractorNote": "II and III also hold; IV is wrong."
+        },
+        {
+          "text": "II, III and IV only",
+          "distractorNote": "IV is wrong; a convex lens corrects hypermetropia."
+        },
+        {
+          "text": "I, II, III and IV",
+          "distractorNote": "A concave lens corrects myopia."
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": "The cornea does most of the bending, the lens fine-tunes the focus and the retina gets a real inverted image. A convex lens corrects hypermetropia.",
+      "keyConcept": "Concave lens for myopia; convex for hypermetropia.",
+      "difficulty": 2
+    },
+    {
+      "id": "10-sci-mcq-10-014",
+      "chapterNo": 10,
+      "chapterTitle": "Human Eye and the Colourful World",
+      "topicTitle": "Scattering of light",
+      "stem": "Assertion (A): The Sun appears red at sunrise and sunset.\nReason (R): Blue light is scattered away more than red when sunlight travels a longer path through the atmosphere.",
+      "options": [
+        {
+          "text": "Both A and R are true, and R is the correct explanation of A.",
+          "distractorNote": ""
+        },
+        {
+          "text": "Both A and R are true, but R is not the correct explanation of A.",
+          "distractorNote": "Here A is true and R is true, and R explains A."
+        },
+        {
+          "text": "A is true, but R is false.",
+          "distractorNote": "Here A is true and R is true, and R explains A."
+        },
+        {
+          "text": "A is false, but R is true.",
+          "distractorNote": "Here A is true and R is true, and R explains A."
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": "At the horizon sunlight travels a long path, the blue is scattered out and red reaches the eye.",
+      "keyConcept": "Short wavelengths scatter more than long ones.",
+      "difficulty": 2
+    },
+    {
+      "id": "10-sci-mcq-10-015",
+      "chapterNo": 10,
+      "chapterTitle": "Human Eye and the Colourful World",
+      "topicTitle": "Atmospheric refraction",
+      "stem": "Assertion (A): Stars twinkle but planets do not.\nReason (R): Planets are much farther from the Earth than stars.",
+      "options": [
+        {
+          "text": "Both A and R are true, and R is the correct explanation of A.",
+          "distractorNote": "Here A is true and R is false."
+        },
+        {
+          "text": "Both A and R are true, but R is not the correct explanation of A.",
+          "distractorNote": "Here A is true and R is false."
+        },
+        {
+          "text": "A is true, but R is false.",
+          "distractorNote": ""
+        },
+        {
+          "text": "A is false, but R is true.",
+          "distractorNote": "Here A is true and R is false."
+        }
+      ],
+      "correctIndex": 2,
+      "explanation": "Planets are closer and act as extended sources, so the variation averages out. R is false.",
+      "keyConcept": "Twinkling is due to varying atmospheric refraction of a point source.",
+      "difficulty": 3
+    },
+    {
+      "id": "10-sci-mcq-11-001",
+      "chapterNo": 11,
+      "chapterTitle": "Electricity",
+      "topicTitle": "Ohm's law",
+      "stem": "A 12 V battery is connected across a 4 Ω resistor. The current through the resistor is",
+      "options": [
+        {
+          "text": "48 A",
+          "distractorNote": "This multiplies V and R instead of dividing."
+        },
+        {
+          "text": "3 A",
+          "distractorNote": ""
+        },
+        {
+          "text": "0.33 A",
+          "distractorNote": "This divides R by V, the inverse of the right ratio."
+        },
+        {
+          "text": "8 A",
+          "distractorNote": "This subtracts R from V."
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": "I = V/R = 12/4 = 3 A.",
+      "keyConcept": "Ohm's law: V = IR.",
+      "difficulty": 1
+    },
+    {
+      "id": "10-sci-mcq-11-002",
+      "chapterNo": 11,
+      "chapterTitle": "Electricity",
+      "topicTitle": "Resistors",
+      "stem": "Two resistors of 6 Ω and 3 Ω are connected in parallel. Their equivalent resistance is",
+      "options": [
+        {
+          "text": "9 Ω",
+          "distractorNote": "This is the series value."
+        },
+        {
+          "text": "4.5 Ω",
+          "distractorNote": "This is the average, which is not used for parallel resistors."
+        },
+        {
+          "text": "2 Ω",
+          "distractorNote": ""
+        },
+        {
+          "text": "18 Ω",
+          "distractorNote": "This is the product, not the product divided by the sum."
+        }
+      ],
+      "correctIndex": 2,
+      "explanation": "1/R = 1/6 + 1/3 = 3/6, so R = 2 Ω.",
+      "keyConcept": "Parallel resistance is less than the smallest resistor.",
+      "difficulty": 2
+    },
+    {
+      "id": "10-sci-mcq-11-003",
+      "chapterNo": 11,
+      "chapterTitle": "Electricity",
+      "topicTitle": "Electric power",
+      "stem": "A bulb has a resistance of 484 Ω when it is lit at 220 V. Its power is",
+      "options": [
+        {
+          "text": "0.45 W",
+          "distractorNote": "This is V/R, which is the current in amperes, not the power."
+        },
+        {
+          "text": "220 W",
+          "distractorNote": "It is not equal to the voltage."
+        },
+        {
+          "text": "10 W",
+          "distractorNote": "The power is V²/R, not V/R²."
+        },
+        {
+          "text": "100 W",
+          "distractorNote": ""
+        }
+      ],
+      "correctIndex": 3,
+      "explanation": "P = V²/R = 220 × 220 / 484 = 100 W.",
+      "keyConcept": "P = VI = I²R = V²/R.",
+      "difficulty": 2
+    },
+    {
+      "id": "10-sci-mcq-11-004",
+      "chapterNo": 11,
+      "chapterTitle": "Electricity",
+      "topicTitle": "Electric energy",
+      "stem": "A 2 kW heater is used for 3 hours. The electrical energy consumed is",
+      "options": [
+        {
+          "text": "6 kWh",
+          "distractorNote": ""
+        },
+        {
+          "text": "1.5 kWh",
+          "distractorNote": "This divides power by time."
+        },
+        {
+          "text": "5 kWh",
+          "distractorNote": "This adds power and time."
+        },
+        {
+          "text": "0.67 kWh",
+          "distractorNote": "This divides time by power."
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": "E = P × t = 2 kW × 3 h = 6 kWh (6 units).",
+      "keyConcept": "1 kWh is one unit of electrical energy.",
+      "difficulty": 1
+    },
+    {
+      "id": "10-sci-mcq-11-005",
+      "chapterNo": 11,
+      "chapterTitle": "Electricity",
+      "topicTitle": "Electric energy",
+      "stem": "Three 60 W bulbs burn for 5 hours daily for 30 days. The number of units of energy consumed is",
+      "options": [
+        {
+          "text": "9",
+          "distractorNote": "This is for a single bulb."
+        },
+        {
+          "text": "27",
+          "distractorNote": ""
+        },
+        {
+          "text": "27000",
+          "distractorNote": "This is the energy in watt-hours; units are kilowatt-hours."
+        },
+        {
+          "text": "2.7",
+          "distractorNote": "This is 10 times too small."
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": "Total power = 180 W = 0.18 kW. Energy = 0.18 × 5 × 30 = 27 kWh = 27 units.",
+      "keyConcept": "Convert watts to kilowatts for kWh.",
+      "difficulty": 2
+    },
+    {
+      "id": "10-sci-mcq-11-006",
+      "chapterNo": 11,
+      "chapterTitle": "Electricity",
+      "topicTitle": "Resistance and resistivity",
+      "stem": "The SI unit of electrical resistivity is",
+      "options": [
+        {
+          "text": "ohm (Ω)",
+          "distractorNote": "This is the unit of resistance."
+        },
+        {
+          "text": "ohm per metre (Ω/m)",
+          "distractorNote": "This is not the correct combination."
+        },
+        {
+          "text": "ohm metre (Ω m)",
+          "distractorNote": ""
+        },
+        {
+          "text": "siemens",
+          "distractorNote": "This is the unit of conductance."
+        }
+      ],
+      "correctIndex": 2,
+      "explanation": "ρ = RA/l, so its unit is Ω × m² / m = Ω m.",
+      "keyConcept": "Resistivity depends on the material, not on size.",
+      "difficulty": 1
+    },
+    {
+      "id": "10-sci-mcq-11-007",
+      "chapterNo": 11,
+      "chapterTitle": "Electricity",
+      "topicTitle": "Circuits",
+      "stem": "To measure the current through a resistor, an ammeter is connected",
+      "options": [
+        {
+          "text": "in parallel with the resistor",
+          "distractorNote": "This is the connection for a voltmeter."
+        },
+        {
+          "text": "across the battery only",
+          "distractorNote": "The current must pass through the meter."
+        },
+        {
+          "text": "in either way, without any change",
+          "distractorNote": "Wrong placement damages the meter or gives wrong readings."
+        },
+        {
+          "text": "in series with the resistor",
+          "distractorNote": ""
+        }
+      ],
+      "correctIndex": 3,
+      "explanation": "An ammeter has very low resistance and must carry the same current as the circuit, so it goes in series.",
+      "keyConcept": "Ammeter in series; voltmeter in parallel.",
+      "difficulty": 1
+    },
+    {
+      "id": "10-sci-mcq-11-008",
+      "chapterNo": 11,
+      "chapterTitle": "Electricity",
+      "topicTitle": "Heating effect",
+      "stem": "The current in a resistor is doubled while its resistance and the time stay the same. The heat produced becomes",
+      "options": [
+        {
+          "text": "four times",
+          "distractorNote": ""
+        },
+        {
+          "text": "two times",
+          "distractorNote": "Heat depends on the square of current."
+        },
+        {
+          "text": "half",
+          "distractorNote": "More current gives more heat."
+        },
+        {
+          "text": "unchanged",
+          "distractorNote": "The heat depends on the current."
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": "H = I²Rt, so doubling I multiplies the heat by 2² = 4.",
+      "keyConcept": "Heat ∝ I².",
+      "difficulty": 2
+    },
+    {
+      "id": "10-sci-mcq-11-009",
+      "chapterNo": 11,
+      "chapterTitle": "Electricity",
+      "topicTitle": "Heating effect",
+      "stem": "A fuse wire is connected in series in a circuit and is made of a material with",
+      "options": [
+        {
+          "text": "a high melting point",
+          "distractorNote": "It would not melt and protect the circuit."
+        },
+        {
+          "text": "a low melting point",
+          "distractorNote": ""
+        },
+        {
+          "text": "very high resistivity and high melting point",
+          "distractorNote": "It must melt easily."
+        },
+        {
+          "text": "very low resistance and high melting point",
+          "distractorNote": "It would not cut the circuit."
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": "When the current exceeds the safe limit the fuse wire melts and breaks the circuit.",
+      "keyConcept": "Fuses protect against overloading and short circuit.",
+      "difficulty": 1
+    },
+    {
+      "id": "10-sci-mcq-11-010",
+      "chapterNo": 11,
+      "chapterTitle": "Electricity",
+      "topicTitle": "Electric current",
+      "stem": "A current of 0.5 A flows through a bulb for 2 minutes. The charge that passes through it is",
+      "options": [
+        {
+          "text": "1 C",
+          "distractorNote": "This forgets that 2 minutes is 120 s."
+        },
+        {
+          "text": "0.25 C",
+          "distractorNote": "This divides the current by the time of 2."
+        },
+        {
+          "text": "60 C",
+          "distractorNote": ""
+        },
+        {
+          "text": "120 C",
+          "distractorNote": "This takes the current as 1 A."
+        }
+      ],
+      "correctIndex": 2,
+      "explanation": "Q = I t = 0.5 A × 120 s = 60 C.",
+      "keyConcept": "Charge = current × time (in seconds).",
+      "difficulty": 2
+    },
+    {
+      "id": "10-sci-mcq-11-011",
+      "chapterNo": 11,
+      "chapterTitle": "Electricity",
+      "topicTitle": "Circuits",
+      "stem": "Household appliances are connected in parallel because",
+      "options": [
+        {
+          "text": "the total resistance increases",
+          "distractorNote": "In parallel the resistance falls."
+        },
+        {
+          "text": "the current is the same in each appliance",
+          "distractorNote": "In parallel, the voltage is the same, not the current."
+        },
+        {
+          "text": "it saves electrical energy",
+          "distractorNote": "It does not reduce the energy used."
+        },
+        {
+          "text": "each appliance gets the same voltage and works independently",
+          "distractorNote": ""
+        }
+      ],
+      "correctIndex": 3,
+      "explanation": "In parallel, each appliance receives the full supply voltage, and switching one off does not affect the others.",
+      "keyConcept": "Parallel connection gives the same voltage across each device.",
+      "difficulty": 1
+    },
+    {
+      "id": "10-sci-mcq-11-012",
+      "chapterNo": 11,
+      "chapterTitle": "Electricity",
+      "topicTitle": "Resistors",
+      "stem": "A 12 V battery is connected to a 3 Ω resistor in series with two 4 Ω resistors that are in parallel. The current drawn from the battery is",
+      "options": [
+        {
+          "text": "2.4 A",
+          "distractorNote": ""
+        },
+        {
+          "text": "1 A",
+          "distractorNote": "This takes the total as 12 Ω."
+        },
+        {
+          "text": "1.2 A",
+          "distractorNote": "This halves the correct current."
+        },
+        {
+          "text": "4 A",
+          "distractorNote": "This ignores the parallel pair."
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": "The 4 Ω pair gives 2 Ω. Total R = 3 + 2 = 5 Ω, so I = 12/5 = 2.4 A.",
+      "keyConcept": "Reduce the parallel combination first, then add the series part.",
+      "difficulty": 3
+    },
+    {
+      "id": "10-sci-mcq-11-013",
+      "chapterNo": 11,
+      "chapterTitle": "Electricity",
+      "topicTitle": "Resistance and resistivity",
+      "stem": "Consider the statements.\nI. The resistance of a metallic wire increases as its temperature rises.\nII. Alloys generally have higher resistivity than their constituent metals.\nIII. Tungsten is used for bulb filaments because of its high melting point.\nIV. A fuse wire should have a high melting point.\nWhich are correct?",
+      "options": [
+        {
+          "text": "I and IV only",
+          "distractorNote": "II and III also hold, and IV is wrong."
+        },
+        {
+          "text": "I, II and III only",
+          "distractorNote": ""
+        },
+        {
+          "text": "II, III and IV only",
+          "distractorNote": "IV is wrong, and I is right."
+        },
+        {
+          "text": "I, II, III and IV",
+          "distractorNote": "A fuse wire melts easily."
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": "Resistance rises with temperature for metals, alloys have high resistivity, and tungsten does not melt when white hot. Fuse wires have a low melting point.",
+      "keyConcept": "Alloys and tungsten suit heating elements and filaments.",
+      "difficulty": 2
+    },
+    {
+      "id": "10-sci-mcq-11-014",
+      "chapterNo": 11,
+      "chapterTitle": "Electricity",
+      "topicTitle": "Resistance and resistivity",
+      "stem": "Assertion (A): Copper is used to make connecting wires.\nReason (R): Copper has a very low resistivity.",
+      "options": [
+        {
+          "text": "Both A and R are true, and R is the correct explanation of A.",
+          "distractorNote": ""
+        },
+        {
+          "text": "Both A and R are true, but R is not the correct explanation of A.",
+          "distractorNote": "Here A is true and R is true, and R explains A."
+        },
+        {
+          "text": "A is true, but R is false.",
+          "distractorNote": "Here A is true and R is true, and R explains A."
+        },
+        {
+          "text": "A is false, but R is true.",
+          "distractorNote": "Here A is true and R is true, and R explains A."
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": "Low resistivity means little energy loss as heat, so copper is a good conductor for wires.",
+      "keyConcept": "Good conductors have low resistivity.",
+      "difficulty": 1
+    },
+    {
+      "id": "10-sci-mcq-12-001",
+      "chapterNo": 12,
+      "chapterTitle": "Magnetic Effects of Electric Current",
+      "topicTitle": "Magnetic field of a current",
+      "stem": "In the right-hand thumb rule for a straight current-carrying wire, the thumb points along the current. The curled fingers show",
+      "options": [
+        {
+          "text": "the direction of the force on the wire",
+          "distractorNote": "This is given by Fleming's left-hand rule."
+        },
+        {
+          "text": "the direction of the induced current",
+          "distractorNote": "This comes from Fleming's right-hand rule."
+        },
+        {
+          "text": "the direction of the magnetic field lines around the wire",
+          "distractorNote": ""
+        },
+        {
+          "text": "the direction of flow of electrons",
+          "distractorNote": "Electrons flow opposite to the current and are not shown."
+        }
+      ],
+      "correctIndex": 2,
+      "explanation": "The rule says: hold the wire with the right hand, thumb along the current. The fingers curl in the direction of the field.",
+      "keyConcept": "Thumb: current; fingers: magnetic field.",
+      "difficulty": 1
+    },
+    {
+      "id": "10-sci-mcq-12-002",
+      "chapterNo": 12,
+      "chapterTitle": "Magnetic Effects of Electric Current",
+      "topicTitle": "Force on a current-carrying conductor",
+      "stem": "In Fleming's left-hand rule, the forefinger, the middle finger and the thumb stand for",
+      "options": [
+        {
+          "text": "current, field and force respectively",
+          "distractorNote": "The forefinger shows the field, the middle finger shows the current."
+        },
+        {
+          "text": "force, current and field respectively",
+          "distractorNote": "The thumb gives the force."
+        },
+        {
+          "text": "field, force and current respectively",
+          "distractorNote": "The middle finger shows the current."
+        },
+        {
+          "text": "magnetic field, current and force respectively",
+          "distractorNote": ""
+        }
+      ],
+      "correctIndex": 3,
+      "explanation": "Stretch the thumb, forefinger and middle finger of the left hand mutually perpendicular: forefinger = field, middle finger = current, thumb = force.",
+      "keyConcept": "Left-hand rule is used for motors.",
+      "difficulty": 1
+    },
+    {
+      "id": "10-sci-mcq-12-003",
+      "chapterNo": 12,
+      "chapterTitle": "Magnetic Effects of Electric Current",
+      "topicTitle": "Force on a current-carrying conductor",
+      "stem": "A straight conductor carries current from west to east. The magnetic field is vertically downwards. The force on the conductor is directed towards the",
+      "options": [
+        {
+          "text": "north",
+          "distractorNote": ""
+        },
+        {
+          "text": "south",
+          "distractorNote": "The direction is the opposite of this."
+        },
+        {
+          "text": "east",
+          "distractorNote": "The force is perpendicular to both the field and the current."
+        },
+        {
+          "text": "upwards",
+          "distractorNote": "The force is perpendicular to the field, so it cannot be up or down."
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": "Using Fleming's left-hand rule with current east and field down, the thumb points north.",
+      "keyConcept": "Force is perpendicular to both the field and the current.",
+      "difficulty": 3
+    },
+    {
+      "id": "10-sci-mcq-12-004",
+      "chapterNo": 12,
+      "chapterTitle": "Magnetic Effects of Electric Current",
+      "topicTitle": "Electric motor",
+      "stem": "In a DC motor, the split-ring commutator",
+      "options": [
+        {
+          "text": "produces a magnetic field",
+          "distractorNote": "The field comes from the magnet."
+        },
+        {
+          "text": "reverses the direction of the current in the coil after every half rotation",
+          "distractorNote": ""
+        },
+        {
+          "text": "increases the resistance of the coil",
+          "distractorNote": "Its purpose is to change the current's direction."
+        },
+        {
+          "text": "converts AC into DC",
+          "distractorNote": "The supply to a DC motor is already DC."
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": "Reversal of the current every half turn keeps the force on the coil acting in the same rotational direction.",
+      "keyConcept": "Commutator keeps a DC motor turning one way.",
+      "difficulty": 2
+    },
+    {
+      "id": "10-sci-mcq-12-005",
+      "chapterNo": 12,
+      "chapterTitle": "Magnetic Effects of Electric Current",
+      "topicTitle": "Electromagnetic induction",
+      "stem": "A bar magnet is held stationary inside a coil connected to a galvanometer. The galvanometer shows",
+      "options": [
+        {
+          "text": "a steady deflection",
+          "distractorNote": "A steady current would need a changing field."
+        },
+        {
+          "text": "a deflection that oscillates",
+          "distractorNote": "Oscillation needs a moving magnet."
+        },
+        {
+          "text": "no deflection",
+          "distractorNote": ""
+        },
+        {
+          "text": "maximum deflection",
+          "distractorNote": "Maximum deflection needs fast change of field."
+        }
+      ],
+      "correctIndex": 2,
+      "explanation": "A current is induced only when the magnetic field through the coil changes. A stationary magnet does not change it.",
+      "keyConcept": "Change of magnetic flux induces a current.",
+      "difficulty": 2
+    },
+    {
+      "id": "10-sci-mcq-12-006",
+      "chapterNo": 12,
+      "chapterTitle": "Magnetic Effects of Electric Current",
+      "topicTitle": "Electromagnetic induction",
+      "stem": "If a magnet is pushed into a coil faster, the induced current becomes",
+      "options": [
+        {
+          "text": "smaller",
+          "distractorNote": "Faster movement gives a larger induced current."
+        },
+        {
+          "text": "zero",
+          "distractorNote": "A current is still produced."
+        },
+        {
+          "text": "unchanged",
+          "distractorNote": "It depends on the speed of change."
+        },
+        {
+          "text": "larger",
+          "distractorNote": ""
+        }
+      ],
+      "correctIndex": 3,
+      "explanation": "A faster change in the magnetic field gives a larger induced current.",
+      "keyConcept": "Induced current increases with the rate of change of the field.",
+      "difficulty": 2
+    },
+    {
+      "id": "10-sci-mcq-12-007",
+      "chapterNo": 12,
+      "chapterTitle": "Magnetic Effects of Electric Current",
+      "topicTitle": "Domestic electric circuits",
+      "stem": "The alternating current supplied in India reverses its direction after every",
+      "options": [
+        {
+          "text": "1/100 second",
+          "distractorNote": ""
+        },
+        {
+          "text": "1/50 second",
+          "distractorNote": "This is the time of a full cycle."
+        },
+        {
+          "text": "1/25 second",
+          "distractorNote": "This is too long for 50 Hz."
+        },
+        {
+          "text": "1 second",
+          "distractorNote": "This is far too slow."
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": "The frequency is 50 Hz, so there are 50 cycles each second. The current reverses twice per cycle, i.e. every 1/100 s.",
+      "keyConcept": "Indian supply: 50 Hz.",
+      "difficulty": 2
+    },
+    {
+      "id": "10-sci-mcq-12-008",
+      "chapterNo": 12,
+      "chapterTitle": "Magnetic Effects of Electric Current",
+      "topicTitle": "Domestic electric circuits",
+      "stem": "In domestic wiring, the insulation on the earth wire is usually",
+      "options": [
+        {
+          "text": "red",
+          "distractorNote": "This is for the live wire."
+        },
+        {
+          "text": "green",
+          "distractorNote": ""
+        },
+        {
+          "text": "black",
+          "distractorNote": "This is for the neutral wire."
+        },
+        {
+          "text": "yellow",
+          "distractorNote": "It is not the standard colour."
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": "Live wires are red, neutral wires are black and the earth wire is green.",
+      "keyConcept": "Earth wire is green.",
+      "difficulty": 1
+    },
+    {
+      "id": "10-sci-mcq-12-009",
+      "chapterNo": 12,
+      "chapterTitle": "Magnetic Effects of Electric Current",
+      "topicTitle": "Domestic electric circuits",
+      "stem": "A short circuit occurs when",
+      "options": [
+        {
+          "text": "too many appliances are connected to a socket",
+          "distractorNote": "This is overloading."
+        },
+        {
+          "text": "the earth wire is connected to the metal body",
+          "distractorNote": "This is a safety measure."
+        },
+        {
+          "text": "the live wire and the neutral wire come into direct contact",
+          "distractorNote": ""
+        },
+        {
+          "text": "the fuse wire is thick",
+          "distractorNote": "This is not a short circuit."
+        }
+      ],
+      "correctIndex": 2,
+      "explanation": "The resistance falls very low, so the current becomes very large and may start a fire.",
+      "keyConcept": "Short circuit = live and neutral touching.",
+      "difficulty": 1
+    },
+    {
+      "id": "10-sci-mcq-12-010",
+      "chapterNo": 12,
+      "chapterTitle": "Magnetic Effects of Electric Current",
+      "topicTitle": "Magnetic field of a current",
+      "stem": "The number of turns in a circular coil is doubled with the same current. The magnetic field at the centre becomes",
+      "options": [
+        {
+          "text": "half as strong",
+          "distractorNote": "More turns increase the field."
+        },
+        {
+          "text": "four times as strong",
+          "distractorNote": "The field increases in proportion to the turns, not their square."
+        },
+        {
+          "text": "unchanged",
+          "distractorNote": "The field depends on the number of turns."
+        },
+        {
+          "text": "twice as strong",
+          "distractorNote": ""
+        }
+      ],
+      "correctIndex": 3,
+      "explanation": "Each turn adds to the field at the centre in the same direction, so the field is proportional to the number of turns.",
+      "keyConcept": "Field at centre ∝ number of turns.",
+      "difficulty": 2
+    },
+    {
+      "id": "10-sci-mcq-12-011",
+      "chapterNo": 12,
+      "chapterTitle": "Magnetic Effects of Electric Current",
+      "topicTitle": "Magnetic field lines",
+      "stem": "Inside a bar magnet, the magnetic field lines go from",
+      "options": [
+        {
+          "text": "the south pole to the north pole",
+          "distractorNote": ""
+        },
+        {
+          "text": "the north pole to the south pole",
+          "distractorNote": "This is the direction outside the magnet."
+        },
+        {
+          "text": "the centre to both poles",
+          "distractorNote": "Field lines form continuous closed curves."
+        },
+        {
+          "text": "one end to the same end",
+          "distractorNote": "Lines do not start and stop on one pole."
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": "Outside the magnet lines go from N to S, and they complete the loop inside from S to N.",
+      "keyConcept": "Field lines are closed curves.",
+      "difficulty": 2
+    },
+    {
+      "id": "10-sci-mcq-12-012",
+      "chapterNo": 12,
+      "chapterTitle": "Magnetic Effects of Electric Current",
+      "topicTitle": "Domestic electric circuits",
+      "stem": "Overloading of a household circuit can occur when",
+      "options": [
+        {
+          "text": "the live wire touches the neutral wire",
+          "distractorNote": "This is a short circuit."
+        },
+        {
+          "text": "too many appliances are connected to a single socket",
+          "distractorNote": ""
+        },
+        {
+          "text": "an earth wire is used",
+          "distractorNote": "Earthing prevents shocks."
+        },
+        {
+          "text": "a fuse is connected in series",
+          "distractorNote": "It prevents overloading."
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": "Many appliances draw a high total current, so the wires overheat.",
+      "keyConcept": "Overloading: excess current from too many appliances.",
+      "difficulty": 1
+    },
+    {
+      "id": "10-sci-mcq-12-013",
+      "chapterNo": 12,
+      "chapterTitle": "Magnetic Effects of Electric Current",
+      "topicTitle": "Magnetic field lines",
+      "stem": "Consider the statements.\nI. Magnetic field lines are closed curves.\nII. A conductor placed parallel to a magnetic field experiences the maximum force.\nIII. The field near a long straight current-carrying wire becomes weaker at larger distance.\nIV. A soft iron core inside a current-carrying solenoid makes it an electromagnet.\nWhich are correct?",
+      "options": [
+        {
+          "text": "I and II only",
+          "distractorNote": "II is wrong: the force is zero for a parallel conductor."
+        },
+        {
+          "text": "II, III and IV only",
+          "distractorNote": "II is wrong."
+        },
+        {
+          "text": "I, III and IV only",
+          "distractorNote": ""
+        },
+        {
+          "text": "I, II, III and IV",
+          "distractorNote": "The force is zero when the conductor is parallel to the field."
+        }
+      ],
+      "correctIndex": 2,
+      "explanation": "The force is maximum when the conductor is perpendicular to the field and zero when parallel. The other statements are correct.",
+      "keyConcept": "Maximum force when current ⟂ field.",
+      "difficulty": 3
+    },
+    {
+      "id": "10-sci-mcq-12-014",
+      "chapterNo": 12,
+      "chapterTitle": "Magnetic Effects of Electric Current",
+      "topicTitle": "Force on a current-carrying conductor",
+      "stem": "Assertion (A): A current-carrying conductor experiences the greatest force when placed perpendicular to a magnetic field.\nReason (R): The force on the conductor depends on the angle between the current and the field.",
+      "options": [
+        {
+          "text": "Both A and R are true, and R is the correct explanation of A.",
+          "distractorNote": ""
+        },
+        {
+          "text": "Both A and R are true, but R is not the correct explanation of A.",
+          "distractorNote": "Here A is true and R is true, and R explains A."
+        },
+        {
+          "text": "A is true, but R is false.",
+          "distractorNote": "Here A is true and R is true, and R explains A."
+        },
+        {
+          "text": "A is false, but R is true.",
+          "distractorNote": "Here A is true and R is true, and R explains A."
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": "The force is zero when parallel and greatest when perpendicular, which shows that it depends on the angle.",
+      "keyConcept": "Force is greatest at 90° to the field.",
+      "difficulty": 2
+    },
+    {
+      "id": "10-sci-mcq-12-015",
+      "chapterNo": 12,
+      "chapterTitle": "Magnetic Effects of Electric Current",
+      "topicTitle": "Electromagnetic induction",
+      "stem": "Assertion (A): A current is induced in a coil when a magnet is moved relative to it.\nReason (R): A current-carrying wire deflects a nearby compass needle.",
+      "options": [
+        {
+          "text": "Both A and R are true, and R is the correct explanation of A.",
+          "distractorNote": "Here A is true and R is true, but R does not explain A."
+        },
+        {
+          "text": "Both A and R are true, but R is not the correct explanation of A.",
+          "distractorNote": ""
+        },
+        {
+          "text": "A is true, but R is false.",
+          "distractorNote": "Here A is true and R is true, but R does not explain A."
+        },
+        {
+          "text": "A is false, but R is true.",
+          "distractorNote": "Here A is true and R is true, but R does not explain A."
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": "Both are true, but the second is about the magnetic effect of current, not the cause of induction.",
+      "keyConcept": "Moving field induces current; moving charge makes a field.",
+      "difficulty": 2
+    },
+    {
+      "id": "10-sci-mcq-13-001",
+      "chapterNo": 13,
+      "chapterTitle": "Our Environment",
+      "topicTitle": "Energy flow",
+      "stem": "Producers in a food chain fix 5000 J of energy. By the 10 per cent law, the energy available to the tertiary consumer is",
+      "options": [
+        {
+          "text": "50 J",
+          "distractorNote": "This is the energy at the secondary consumer."
+        },
+        {
+          "text": "500 J",
+          "distractorNote": "This is the energy at the primary consumer."
+        },
+        {
+          "text": "0.5 J",
+          "distractorNote": "This applies the law one step too many."
+        },
+        {
+          "text": "5 J",
+          "distractorNote": ""
+        }
+      ],
+      "correctIndex": 3,
+      "explanation": "Primary consumer 500 J, secondary consumer 50 J, tertiary consumer 5 J.",
+      "keyConcept": "About 10% of energy passes to the next trophic level.",
+      "difficulty": 2
+    },
+    {
+      "id": "10-sci-mcq-13-002",
+      "chapterNo": 13,
+      "chapterTitle": "Our Environment",
+      "topicTitle": "Ecosystem",
+      "stem": "The main role of decomposers in an ecosystem is to",
+      "options": [
+        {
+          "text": "break down dead organisms and return nutrients to the soil",
+          "distractorNote": ""
+        },
+        {
+          "text": "trap sunlight for making food",
+          "distractorNote": "This is the role of producers."
+        },
+        {
+          "text": "eat green plants",
+          "distractorNote": "This is the role of herbivores."
+        },
+        {
+          "text": "prey on herbivores",
+          "distractorNote": "This is the role of carnivores."
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": "Bacteria and fungi decompose dead plants and animals, and they recycle minerals for plants.",
+      "keyConcept": "Decomposers recycle nutrients.",
+      "difficulty": 1
+    },
+    {
+      "id": "10-sci-mcq-13-003",
+      "chapterNo": 13,
+      "chapterTitle": "Our Environment",
+      "topicTitle": "Ecosystem",
+      "stem": "In a pond ecosystem, the producers are",
+      "options": [
+        {
+          "text": "fish",
+          "distractorNote": "Fish are consumers."
+        },
+        {
+          "text": "algae and phytoplankton",
+          "distractorNote": ""
+        },
+        {
+          "text": "frogs",
+          "distractorNote": "Frogs are consumers."
+        },
+        {
+          "text": "bacteria in the mud",
+          "distractorNote": "These are decomposers."
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": "Algae and phytoplankton carry out photosynthesis and form the base of the food chain in the pond.",
+      "keyConcept": "Producers make their own food.",
+      "difficulty": 1
+    },
+    {
+      "id": "10-sci-mcq-13-004",
+      "chapterNo": 13,
+      "chapterTitle": "Our Environment",
+      "topicTitle": "Ozone layer",
+      "stem": "The chemicals mainly responsible for depletion of the ozone layer are",
+      "options": [
+        {
+          "text": "carbon monoxide",
+          "distractorNote": "CO is a pollutant but does not deplete ozone."
+        },
+        {
+          "text": "methane",
+          "distractorNote": "Methane is a greenhouse gas."
+        },
+        {
+          "text": "chlorofluorocarbons (CFCs)",
+          "distractorNote": ""
+        },
+        {
+          "text": "nitrogen",
+          "distractorNote": "Nitrogen is the most abundant gas in the air and is not harmful to ozone."
+        }
+      ],
+      "correctIndex": 2,
+      "explanation": "CFCs used in refrigerators and aerosols release chlorine in the stratosphere, which breaks down ozone.",
+      "keyConcept": "CFCs deplete the ozone layer.",
+      "difficulty": 1
+    },
+    {
+      "id": "10-sci-mcq-13-005",
+      "chapterNo": 13,
+      "chapterTitle": "Our Environment",
+      "topicTitle": "Ozone layer",
+      "stem": "Ozone is formed in the stratosphere when",
+      "options": [
+        {
+          "text": "O₂ and N₂ combine under heat",
+          "distractorNote": "Nitrogen does not form ozone."
+        },
+        {
+          "text": "CO₂ breaks down in sunlight",
+          "distractorNote": "CO₂ does not form ozone."
+        },
+        {
+          "text": "lightning splits water molecules",
+          "distractorNote": "This does not form stratospheric ozone."
+        },
+        {
+          "text": "UV radiation splits O₂ into oxygen atoms, which combine with O₂ molecules",
+          "distractorNote": ""
+        }
+      ],
+      "correctIndex": 3,
+      "explanation": "UV splits O₂ into atoms (O), and each atom joins an O₂ to give O₃.",
+      "keyConcept": "O₂ + O → O₃.",
+      "difficulty": 3
+    },
+    {
+      "id": "10-sci-mcq-13-006",
+      "chapterNo": 13,
+      "chapterTitle": "Our Environment",
+      "topicTitle": "Waste",
+      "stem": "Which of the following is biodegradable?",
+      "options": [
+        {
+          "text": "vegetable peels",
+          "distractorNote": ""
+        },
+        {
+          "text": "polythene bags",
+          "distractorNote": "Plastic is non-biodegradable."
+        },
+        {
+          "text": "glass bottles",
+          "distractorNote": "Glass does not decompose."
+        },
+        {
+          "text": "aluminium foil",
+          "distractorNote": "Metals are not broken down by microbes."
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": "Vegetable peels are decomposed by bacteria and fungi.",
+      "keyConcept": "Biodegradable waste is broken down by microbes.",
+      "difficulty": 1
+    },
+    {
+      "id": "10-sci-mcq-13-007",
+      "chapterNo": 13,
+      "chapterTitle": "Our Environment",
+      "topicTitle": "Food chains",
+      "stem": "In the food chain grass → deer → lion, the lion is at the",
+      "options": [
+        {
+          "text": "first trophic level",
+          "distractorNote": "The first is the producer, grass."
+        },
+        {
+          "text": "third trophic level",
+          "distractorNote": ""
+        },
+        {
+          "text": "second trophic level",
+          "distractorNote": "The second is the herbivore, deer."
+        },
+        {
+          "text": "fourth trophic level",
+          "distractorNote": "There are only three levels here."
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": "Grass is the first level, deer the second and lion the third.",
+      "keyConcept": "Trophic level = step in a food chain.",
+      "difficulty": 1
+    },
+    {
+      "id": "10-sci-mcq-13-008",
+      "chapterNo": 13,
+      "chapterTitle": "Our Environment",
+      "topicTitle": "Energy flow",
+      "stem": "Energy flow in an ecosystem is unidirectional because",
+      "options": [
+        {
+          "text": "energy goes back from consumers to the Sun",
+          "distractorNote": "Energy does not return to the Sun."
+        },
+        {
+          "text": "decomposers produce light energy",
+          "distractorNote": "Decomposers use energy; they do not produce light."
+        },
+        {
+          "text": "energy lost as heat cannot be reused by the producers",
+          "distractorNote": ""
+        },
+        {
+          "text": "producers do not need energy",
+          "distractorNote": "They need light to make food."
+        }
+      ],
+      "correctIndex": 2,
+      "explanation": "Sunlight enters through producers, passes to consumers and is lost as heat at each step. The lost heat cannot be used again.",
+      "keyConcept": "Energy flows in one direction; matter is recycled.",
+      "difficulty": 2
+    },
+    {
+      "id": "10-sci-mcq-13-009",
+      "chapterNo": 13,
+      "chapterTitle": "Our Environment",
+      "topicTitle": "Waste",
+      "stem": "Which practice reduces the amount of waste going to landfills most effectively?",
+      "options": [
+        {
+          "text": "burning all waste in the open",
+          "distractorNote": "This pollutes the air."
+        },
+        {
+          "text": "burying all plastics in the soil",
+          "distractorNote": "Plastics persist in the soil."
+        },
+        {
+          "text": "throwing waste into water bodies",
+          "distractorNote": "This harms aquatic life."
+        },
+        {
+          "text": "segregating waste and composting the biodegradable part",
+          "distractorNote": ""
+        }
+      ],
+      "correctIndex": 3,
+      "explanation": "Composting turns kitchen and garden waste into manure, so there is less to dump.",
+      "keyConcept": "Reduce, reuse, recycle and compost.",
+      "difficulty": 2
+    },
+    {
+      "id": "10-sci-mcq-13-010",
+      "chapterNo": 13,
+      "chapterTitle": "Our Environment",
+      "topicTitle": "Food chains",
+      "stem": "Consider the statements.\nI. Producers capture solar energy.\nII. Only about 10 per cent of energy passes to the next trophic level.\nIII. The number of trophic levels in a food chain is usually limited to four or five.\nIV. The concentration of harmful chemicals decreases at higher trophic levels.\nWhich are correct?",
+      "options": [
+        {
+          "text": "I, II and III only",
+          "distractorNote": ""
+        },
+        {
+          "text": "I and IV only",
+          "distractorNote": "II and III are also correct."
+        },
+        {
+          "text": "II, III and IV only",
+          "distractorNote": "IV is wrong; chemicals get concentrated."
+        },
+        {
+          "text": "I, II, III and IV",
+          "distractorNote": "Biomagnification increases concentration upwards."
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": "Energy is lost at every level so the chains are short. Harmful chemicals become more concentrated at higher levels.",
+      "keyConcept": "Biomagnification: concentration increases up the food chain.",
+      "difficulty": 3
+    },
+    {
+      "id": "10-sci-mcq-13-011",
+      "chapterNo": 13,
+      "chapterTitle": "Our Environment",
+      "topicTitle": "Waste",
+      "stem": "Assertion (A): Plastic bags dumped in the soil harm the environment for a very long time.\nReason (R): Plastics are non-biodegradable and cannot be broken down by microbes.",
+      "options": [
+        {
+          "text": "Both A and R are true, and R is the correct explanation of A.",
+          "distractorNote": ""
+        },
+        {
+          "text": "Both A and R are true, but R is not the correct explanation of A.",
+          "distractorNote": "Here A is true and R is true, and R explains A."
+        },
+        {
+          "text": "A is true, but R is false.",
+          "distractorNote": "Here A is true and R is true, and R explains A."
+        },
+        {
+          "text": "A is false, but R is true.",
+          "distractorNote": "Here A is true and R is true, and R explains A."
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": "Because microbes cannot decompose plastics, they remain in the soil for years and block water and air.",
+      "keyConcept": "Non-biodegradable waste persists.",
+      "difficulty": 1
+    }
+  ]
+}

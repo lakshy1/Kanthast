@@ -7,7 +7,7 @@ import DoubtsSections from "./DoubtsSections";
  * locked seamlessly across section switches.
  */
 export default function DoubtsShell({ classLabel = "", current, exact = true, count = null, action = null, children }) {
-  const showPeerControls = current !== "ask" && Boolean(count || action);
+  const showPeerControls = current !== "ask" && current !== "explain" && Boolean(count || action);
 
   return (
     <div className="db is-school doubts dbs is-workspace dash">

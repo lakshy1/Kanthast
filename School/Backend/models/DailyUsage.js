@@ -13,6 +13,9 @@ const dailyUsageSchema = new mongoose.Schema(
     checks: { type: Number, default: 0, min: 0 },
     // Failed chat sends whose AI message was given back. Capped, so failures cannot be repeated for free.
     refunds: { type: Number, default: 0, min: 0 },
+    // Lines voiced by the speech model for this user (cached lines are free), and Doubt Explainer sessions started.
+    speech: { type: Number, default: 0, min: 0 },
+    explainers: { type: Number, default: 0, min: 0 },
   },
   { timestamps: true }
 );

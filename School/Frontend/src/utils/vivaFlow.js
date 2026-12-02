@@ -9,7 +9,20 @@ const wait = (ms) => new Promise((done) => setTimeout(done, ms));
  * `submit(index, heard, attempt)` marks it. `ui` shows what is happening; `ui.hold(why)` resolves when the
  * student says they are ready again. Resolves "done" or "stopped".
  */
-export async function runViva({ script, count, say, listen, submit, ui, alive, filler = 650 }) {
+/**
+ * Waits for Elena's answer. A short "let me think" covers a slow one; a quick one is answered straight away.
+ * Her reply is voiced while she finishes the filler, instead of after it.
+ */
+async function reply({ marking, say, prepare, alive, filler, fillerLine }) {
+  const early = await Promise.race([marking.then(() => true, () => true), wait(filler).then(() => false)]);
+  const filling = !early && alive() ? say([fillerLine]) : null;
+  const result = await marking;
+  if (result.say) prepare?.(result.say);
+  await filling;
+  return result;
+}
+
+export async function runViva({ script, count, say, listen, submit, prepare, ui, alive, filler = 650 }) {
   const text = (lines) => lines.map((l) => l.text).join(" ");
   const speak = async (lines, kind = "system", score = null) => {
     ui.elena(text(lines), kind, score);
@@ -39,13 +52,9 @@ export async function runViva({ script, count, say, listen, submit, ui, alive, f
       }
 
       ui.phase("evaluating");
-      const marking = submit(index, heard, retries);
       let result;
       try {
-        // A short "let me think" covers a slow reply; a quick one is answered straight away.
-        const early = await Promise.race([marking.then(() => true, () => true), wait(filler).then(() => false)]);
-        if (!early && alive()) await say([script.fillers[(index + retries) % script.fillers.length]]);
-        result = await marking;
+        result = await reply({ marking: submit(index, heard, retries), say, prepare, alive, filler, fillerLine: script.fillers[(index + retries) % script.fillers.length] });
       } catch (error) {
         if (!alive()) return "stopped";
         retries += 1;
@@ -77,4 +86,61 @@ export async function runViva({ script, count, say, listen, submit, ui, alive, f
     await say(closing);
   }
   return "done";
+}
+
+/**
+ * The Doubt Explainer: Elena opens with the reply the server already wrote for the student's topic, then they
+ * talk until she has checked they understand (or 20 turns). Same contract as runViva; `ui.show` gets each reply's
+ * board and suggestions. "Skip" asks her to explain another way.
+ */
+export async function runExplain({ script, say, listen, submit, prepare, ui, alive, filler = 650 }) {
+  const text = (lines) => lines.map((l) => l.text).join(" ");
+  const speak = async (lines, kind = "feedback") => {
+    ui.elena(text(lines), kind);
+    ui.phase("elena_speaking");
+    await say(lines);
+  };
+  let last = script.opening;
+  let board = script.board || null; // a reply without a board leaves the last one up
+  ui.show({ board, chips: script.chips || [] });
+  await speak(last, "greeting");
+  let turn = 0;
+  let silences = 0;
+  let retries = 0;
+  while (alive()) {
+    ui.phase("listening_answer");
+    let heard = await listen();
+    if (!alive() || !heard) return "stopped";
+    if (heard.command === "repeat") { ui.phase("elena_speaking"); await say(last); continue; }
+    if (heard.command === "skip") heard = { text: "Can you explain that another way?", mode: "text" };
+    if (heard.silent) {
+      silences += 1;
+      if (silences === 1) await speak([script.nudge], "system");
+      else { silences = 0; await ui.hold("quiet"); }
+      continue;
+    }
+    silences = 0;
+    ui.phase("evaluating");
+    let result;
+    try {
+      result = await reply({ marking: submit(turn, heard, retries), say, prepare, alive, filler, fillerLine: script.fillers[turn % script.fillers.length] });
+    } catch (error) {
+      if (!alive()) return "stopped";
+      retries += 1;
+      if (error.code === "voice_unclear" && retries < 3) await speak([script.missed], "system");
+      else await ui.hold(error.message || "That did not send.");
+      continue;
+    }
+    if (!alive()) return "stopped";
+    retries = 0;
+    if (result.intent === "unclear") { await speak(result.say, "system"); continue; }
+    turn += 1;
+    ui.student(result.transcript || heard.text);
+    board = result.board || board;
+    ui.show({ board, chips: result.chips || [] });
+    last = result.say;
+    await speak(result.say);
+    if (result.done) return "done";
+  }
+  return "stopped";
 }

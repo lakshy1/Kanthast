@@ -10,6 +10,7 @@ import ParentApproval from "../components/doubts/ParentApproval";
 import DoubtThread from "../components/doubts/DoubtThread";
 import DoubtsShell from "../components/doubts/DoubtsShell";
 import Chatbot from "./Chatbot";
+import Explainer from "../components/doubts/Explainer";
 import { lookFor } from "../utils/subjectLooks";
 import {
   DOUBT_SUBJECTS,
@@ -1374,6 +1375,20 @@ export default function Doubts({ section = "class" }) {
         askDisabled={muted || (hasLeft && left === 0)}
         countText={count}
         statusBanner={statusBanner}
+      />
+    );
+  }
+
+  // the explainer is private to the student, like Ask AI, so it needs no class or parent approval
+  if (current === "explain") {
+    return (
+      <Explainer
+        shell={(node) => (
+          <DoubtsShell classLabel={classLabel} current="explain">
+            <Seo title="Doubt Explainer | Kanthast School" description="Talk a hard topic through with Elena, out loud." path="/doubts/explain" noindex />
+            {node}
+          </DoubtsShell>
+        )}
       />
     );
   }

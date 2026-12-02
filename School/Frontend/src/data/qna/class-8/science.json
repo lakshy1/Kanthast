@@ -1,0 +1,1615 @@
+{
+ "class": "8",
+ "subject": "Science",
+ "updated": "2026-12-03",
+ "sources": [
+  {
+   "id": "ncert-8-sci-02",
+   "kind": "ncert",
+   "year": 2025,
+   "label": "NCERT Curiosity (Science, Grade 8), Chapter 2, Keep the curiosity alive",
+   "url": "https://ncert.nic.in/textbook/pdf/hecu102.pdf"
+  },
+  {
+   "id": "ncert-8-sci-03",
+   "kind": "ncert",
+   "year": 2025,
+   "label": "NCERT Curiosity (Science, Grade 8), Chapter 3, Keep the curiosity alive",
+   "url": "https://ncert.nic.in/textbook/pdf/hecu103.pdf"
+  },
+  {
+   "id": "ncert-8-sci-04",
+   "kind": "ncert",
+   "year": 2025,
+   "label": "NCERT Curiosity (Science, Grade 8), Chapter 4, Keep the curiosity alive",
+   "url": "https://ncert.nic.in/textbook/pdf/hecu104.pdf"
+  },
+  {
+   "id": "ncert-8-sci-05",
+   "kind": "ncert",
+   "year": 2025,
+   "label": "NCERT Curiosity (Science, Grade 8), Chapter 5, Keep the curiosity alive",
+   "url": "https://ncert.nic.in/textbook/pdf/hecu105.pdf"
+  },
+  {
+   "id": "ncert-8-sci-06",
+   "kind": "ncert",
+   "year": 2025,
+   "label": "NCERT Curiosity (Science, Grade 8), Chapter 6, Keep the curiosity alive",
+   "url": "https://ncert.nic.in/textbook/pdf/hecu106.pdf"
+  },
+  {
+   "id": "ncert-8-sci-07",
+   "kind": "ncert",
+   "year": 2025,
+   "label": "NCERT Curiosity (Science, Grade 8), Chapter 7, Keep the curiosity alive",
+   "url": "https://ncert.nic.in/textbook/pdf/hecu107.pdf"
+  },
+  {
+   "id": "ncert-8-sci-08",
+   "kind": "ncert",
+   "year": 2025,
+   "label": "NCERT Curiosity (Science, Grade 8), Chapter 8, Keep the curiosity alive",
+   "url": "https://ncert.nic.in/textbook/pdf/hecu108.pdf"
+  },
+  {
+   "id": "ncert-8-sci-09",
+   "kind": "ncert",
+   "year": 2025,
+   "label": "NCERT Curiosity (Science, Grade 8), Chapter 9, Keep the curiosity alive",
+   "url": "https://ncert.nic.in/textbook/pdf/hecu109.pdf"
+  },
+  {
+   "id": "ncert-8-sci-10",
+   "kind": "ncert",
+   "year": 2025,
+   "label": "NCERT Curiosity (Science, Grade 8), Chapter 10, Keep the curiosity alive",
+   "url": "https://ncert.nic.in/textbook/pdf/hecu110.pdf"
+  },
+  {
+   "id": "ncert-8-sci-11",
+   "kind": "ncert",
+   "year": 2025,
+   "label": "NCERT Curiosity (Science, Grade 8), Chapter 11, Keep the curiosity alive",
+   "url": "https://ncert.nic.in/textbook/pdf/hecu111.pdf"
+  },
+  {
+   "id": "ncert-8-sci-12",
+   "kind": "ncert",
+   "year": 2025,
+   "label": "NCERT Curiosity (Science, Grade 8), Chapter 12, Keep the curiosity alive",
+   "url": "https://ncert.nic.in/textbook/pdf/hecu112.pdf"
+  },
+  {
+   "id": "ncert-8-sci-13",
+   "kind": "ncert",
+   "year": 2025,
+   "label": "NCERT Curiosity (Science, Grade 8), Chapter 13, Keep the curiosity alive",
+   "url": "https://ncert.nic.in/textbook/pdf/hecu113.pdf"
+  }
+ ],
+ "chapters": [
+  {
+   "no": 1,
+   "title": "Exploring the Investigative World of Science",
+   "questions": []
+  },
+  {
+   "no": 2,
+   "title": "The Invisible Living World: Beyond Our Naked Eye",
+   "questions": [
+    {
+     "id": "8-sci-02-001",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Aanandi took two test tubes, A and B, each with two spoonfuls of sugar solution. In test tube B she added a spoonful of yeast and attached an incompletely inflated balloon to the mouth of each tube. She kept the set-up in a warm place away from sunlight. After 3-4 days the balloon on test tube B was inflated. What can be a possible explanation?",
+     "options": [
+      "(a) Water evaporated in test tube B and filled the balloon with the water vapour.",
+      "(b) The warm atmosphere expanded the air inside the test tube B, which inflated the balloon.",
+      "(c) Yeast produced a gas inside the test tube B which inflated the balloon.",
+      "(d) Sugar reacted with warm air, which produced gas, eventually inflating the balloon."
+     ],
+     "answer": "(c) Yeast produced a gas inside the test tube B which inflated the balloon.\nYeast ferments sugar and releases carbon dioxide; test tube A, without yeast, shows no change.",
+     "sources": [
+      "ncert-8-sci-02"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-sci-02-002",
+     "marks": 4,
+     "type": "case-based",
+     "q": "Aanandi took two test tubes A and B and put two spoonfuls of sugar solution in each. In B she added a spoonful of yeast and attached incompletely inflated balloons to both tubes. She kept the set-up in a warm place. The balloon on B inflated. She then took another test tube, 1/4 filled with lime water, removed the balloon from B without letting the gas escape, attached it to the lime-water tube and shook it well.\n(i) What do you predict will happen after 3-4 days in tubes A and B?\n(ii) What do you think she wants to find out by shaking the gas with lime water?",
+     "answer": "(i) The balloon on B will inflate because yeast ferments the sugar and releases a gas; the balloon on A (no yeast) will stay as it is.\n(ii) She wants to test whether the gas produced is carbon dioxide.\nThe lime water will turn milky, which confirms that the gas is carbon dioxide.",
+     "sources": [
+      "ncert-8-sci-02"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-sci-02-003",
+     "marks": 3,
+     "type": "short",
+     "q": "A farmer was planting wheat in his field and added nitrogen-rich fertiliser to the soil. In the neighbouring field, another farmer was growing bean crops but preferred not to add nitrogen fertiliser. Can you think of the reasons?",
+     "answer": "Beans are legumes; bacteria (Rhizobium) live in their root nodules.\nThese bacteria trap nitrogen from the air and convert it into a form the plant can use, so the soil gains fertility.\nWheat has no such bacteria, so it needs nitrogen fertiliser added to the soil.",
+     "sources": [
+      "ncert-8-sci-02"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-sci-02-004",
+     "marks": 3,
+     "type": "short",
+     "q": "Snehal dug two pits, A and B, in her garden. In pit A she put fruit and vegetable peels mixed with dried leaves. In pit B she dumped the same kind of waste without mixing it with dried leaves. She covered both pits with soil and observed after 3 weeks. What is she trying to test?",
+     "answer": "She is testing whether mixing dry leaves with kitchen waste affects how fast the waste decomposes (compost forms).\nDry leaves let air into the pit and absorb extra moisture, which helps decomposer microorganisms grow.\nShe will probably find more decomposition in pit A than in pit B.",
+     "sources": [
+      "ncert-8-sci-02"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-sci-02-005",
+     "marks": 2,
+     "type": "very-short",
+     "q": "Identify the following microorganisms:\n(i) I live in every kind of environment, and inside your gut.\n(ii) I make bread and cakes soft and fluffy.\n(iii) I live in the roots of pulse crops and provide nutrients for their growth.",
+     "answer": "(i) Bacteria\n(ii) Yeast\n(iii) Rhizobium (nitrogen-fixing bacteria)",
+     "sources": [
+      "ncert-8-sci-02"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-sci-02-006",
+     "marks": 5,
+     "type": "long",
+     "q": "Devise an experiment to test that microorganisms need optimal temperature, air, and moisture for their growth.",
+     "answer": "Take four identical slices of bread and keep them in four different set-ups for 3-4 days.\n(1) Slice 1: moist, in a warm place, open to air. Control set-up.\n(2) Slice 2: moist, kept in a refrigerator (low temperature).\n(3) Slice 3: dry slice in a warm place (no moisture).\n(4) Slice 4: moist, warm, but sealed in an airtight bag after removing air (no air).\nObservation: mould grows well only on slice 1.\nConclusion: microorganisms need a suitable (warm) temperature, moisture and air to grow. Change only one factor at a time and keep the rest the same.",
+     "sources": [
+      "ncert-8-sci-02"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-sci-02-007",
+     "marks": 3,
+     "type": "short",
+     "q": "Take 2 slices of bread. Place one slice in a plate near the sink. Place the other slice in the refrigerator. Compare after three days. What will you observe? Give reasons for your observations.",
+     "answer": "The slice near the sink develops mould (fungal growth); the slice in the refrigerator stays almost unchanged.\nThe sink area is warm and moist, which suits the growth of fungal spores.\nThe low temperature in the refrigerator slows down the growth of microorganisms.",
+     "sources": [
+      "ncert-8-sci-02"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-sci-02-008",
+     "marks": 2,
+     "type": "very-short",
+     "q": "A student observes that when curd is left out for a day, it becomes more sour. What can be two possible explanations for this observation?",
+     "answer": "The Lactobacillus bacteria keep multiplying in the warm room and keep producing more lactic acid from the milk sugar.\nThe warm temperature speeds up their growth, so the curd becomes sourer.",
+     "sources": [
+      "ncert-8-sci-02"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-sci-02-009",
+     "marks": 4,
+     "type": "case-based",
+     "q": "Warm sugar solution with yeast is kept in flask A. A delivery tube from flask A leads into test tube B containing lime water. [Figure: flask A with warm sugar solution and yeast connected by a tube to test tube B with lime water.]\n(i) What happens to the sugar solution in flask A?\n(ii) What do you observe in test tube B after four hours? Why do you think this happened?\n(iii) What would happen if yeast was not added in flask A?",
+     "answer": "(i) Yeast ferments the sugar solution; bubbles of gas form and the solution froths.\n(ii) The lime water in B turns milky, because the carbon dioxide produced in fermentation reacts with lime water.\n(iii) Without yeast no fermentation would take place, no gas would form, and the lime water would stay clear.",
+     "sources": [
+      "ncert-8-sci-02"
+     ],
+     "asked": 1
+    }
+   ]
+  },
+  {
+   "no": 3,
+   "title": "Health: The Ultimate Treasure",
+   "questions": [
+    {
+     "id": "8-sci-03-001",
+     "marks": 2,
+     "type": "very-short",
+     "q": "Group the following diseases as communicable or non-communicable: cold and flu, typhoid, diabetes, asthma, chickenpox.",
+     "answer": "Communicable: cold and flu, typhoid, chickenpox.\nNon-communicable: diabetes, asthma.",
+     "sources": [
+      "ncert-8-sci-03"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-sci-03-002",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Diseases can be broadly grouped into communicable and non-communicable diseases. Identify the non-communicable diseases from: (i) Typhoid (ii) Asthma (iii) Diabetes (iv) Measles",
+     "options": [
+      "(a) (i) and (ii)",
+      "(b) (ii) and (iii)",
+      "(c) (i) and (iv)",
+      "(d) (ii) and (iv)"
+     ],
+     "answer": "(b) (ii) and (iii)\nAsthma and diabetes do not spread from person to person; typhoid and measles are caused by pathogens and spread.",
+     "sources": [
+      "ncert-8-sci-03"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-sci-03-003",
+     "marks": 5,
+     "type": "long",
+     "q": "There is a flu outbreak in your school. Several classmates are absent, while some are still coming to school coughing and sneezing.\n(i) What immediate actions should the school take to prevent further spread?\n(ii) If your classmate who shares the bench with you starts showing symptoms of the flu, how can you respond in a considerate way without being rude or hurtful?\n(iii) How can you protect yourself and others from getting infected in this situation?",
+     "answer": "(i) Ask sick students to stay home and rest; keep a check on attendance and symptoms; improve ventilation and cleaning of classrooms; promote handwashing and masks; inform parents and health authorities.\n(ii) Speak kindly, say you are worried about their health, suggest they rest, tell the teacher together, and keep a little distance politely.\n(iii) Wash hands often, wear a mask, cover the mouth while coughing or sneezing, do not share food or bottles, and eat healthy food and sleep well to keep immunity high.",
+     "sources": [
+      "ncert-8-sci-03"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-sci-03-004",
+     "marks": 5,
+     "type": "long",
+     "q": "Your family is planning to travel to another city where malaria is prevalent.\n(i) What precautions should you take before, during, and after the trip?\n(ii) How can you explain the importance of mosquito nets or repellents to your sibling?\n(iii) What could happen if travellers ignore health advisories in such areas?",
+     "answer": "(i) Before: consult a doctor, carry repellents, nets and medicines. During: sleep under a net, wear full-sleeved clothes, use repellents, avoid stagnant water. After: watch for fever and see a doctor at once if it occurs.\n(ii) Tell your sibling that malaria is spread by the bite of a female Anopheles mosquito, and nets or repellents stop the mosquito from biting.\n(iii) They may get infected, fall seriously ill, and also carry the infection back home, which can spread it further.",
+     "sources": [
+      "ncert-8-sci-03"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-sci-03-005",
+     "marks": 3,
+     "type": "short",
+     "q": "Your uncle has started smoking just to fit in with his friends, even though it is well known that smoking can seriously harm health. (i) What would you say to him to make him stop, without being rude? (ii) What would you do if your friend offers you a cigarette at a party? (iii) How can schools help prevent students from such harmful habits?",
+     "answer": "(i) Politely tell him that smoking damages the lungs and heart, can cause cancer, and harms the family around him; real friends will respect his health.\n(ii) Say a firm \"no\" without feeling pressured, walk away or change the topic, and tell a trusted adult if needed.\n(iii) Schools can hold awareness talks, health clubs and posters, teach life skills to resist peer pressure, and keep the campus tobacco-free.",
+     "sources": [
+      "ncert-8-sci-03"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-sci-03-006",
+     "marks": 3,
+     "type": "short",
+     "q": "Saniya claims to her friend Vinita that \"Antibiotics can cure any infection, so we don't need to worry about diseases.\" What question(s) can Vinita ask her to help Saniya understand that her statement is incorrect?",
+     "answer": "Do antibiotics work against viruses, such as those causing cold, flu or chickenpox? (They do not.)\nDoes taking antibiotics too often make bacteria resistant, so the medicine stops working?\nIs it not better to prevent disease through hygiene, vaccination and good food than to depend only on cures?",
+     "sources": [
+      "ncert-8-sci-03"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-sci-03-007",
+     "marks": 5,
+     "type": "long",
+     "q": "The table gives the number of dengue cases reported in a hospital in a year: January 10, February 12, March 15, April 18, May 22, June 40, July 65, August 65, September 65, October 30, November 30, December 20.\nMake a bar graph of cases (Y-axis) against month (X-axis) and answer:\n(i) In which three months were the dengue cases highest?\n(ii) In which month(s) were the cases lowest?\n(iii) What natural or environmental factors during the peak months might contribute to the increase in dengue cases?\n(iv) Suggest a few preventive steps that the community or government can take before the peak season.",
+     "answer": "(i) July, August and September (65 cases each).\n(ii) January (10 cases).\n(iii) Monsoon rain leaves stagnant water in containers, tyres and pits where Aedes mosquitoes breed; warm and humid weather helps the mosquitoes multiply.\n(iv) Remove stagnant water, keep coolers and tanks covered, spray insecticide and fogging, use nets and repellents, run awareness campaigns, and clean drains before the rains.\nGraph: draw months on the X-axis, cases on the Y-axis with a suitable scale (for example 1 cm = 10 cases), and a bar for each month.",
+     "sources": [
+      "ncert-8-sci-03"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-sci-03-008",
+     "marks": 3,
+     "type": "short",
+     "q": "Imagine you are in charge of a school health campaign. What key messages would you use to reduce communicable and non-communicable diseases?",
+     "answer": "Wash hands, keep food and water clean, and get vaccinated to prevent communicable diseases.\nEat a balanced diet, exercise daily, avoid junk food, tobacco and alcohol, and limit screen time to prevent non-communicable diseases.\nSleep well, keep surroundings clean, and go for regular health check-ups.",
+     "sources": [
+      "ncert-8-sci-03"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-sci-03-009",
+     "marks": 2,
+     "type": "very-short",
+     "q": "It is recommended that we should not take an antibiotic for a viral infection like a cold, a cough, or flu. Can you provide the possible reason for this recommendation?",
+     "answer": "Antibiotics kill bacteria; they do not work against viruses.\nUnnecessary use also makes bacteria resistant, so the antibiotic may fail when it is really needed.",
+     "sources": [
+      "ncert-8-sci-03"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-sci-03-010",
+     "marks": 2,
+     "type": "very-short",
+     "q": "Which disease(s) among the following may spread if drinking water gets contaminated by the excreta from an infected person? Hepatitis A, Tuberculosis, Poliomyelitis, Cholera, Chickenpox.",
+     "answer": "Hepatitis A, poliomyelitis and cholera.\nThese are spread through water or food contaminated with the excreta of an infected person; tuberculosis and chickenpox spread through air.",
+     "sources": [
+      "ncert-8-sci-03"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-sci-03-011",
+     "marks": 3,
+     "type": "short",
+     "q": "When our body encounters a pathogen for the first time, the immune response is generally low, but on exposure to the same pathogen again, the immune response is much more. Why is it so?",
+     "answer": "At the first exposure the body takes time to recognise the pathogen and make defence cells and antibodies.\nThe immune system remembers the pathogen (memory cells).\nOn the second exposure it responds quickly and strongly. Vaccines work on this principle.",
+     "sources": [
+      "ncert-8-sci-03"
+     ],
+     "asked": 1
+    }
+   ]
+  },
+  {
+   "no": 4,
+   "title": "Electricity: Magnetic and Heating Effects",
+   "questions": [
+    {
+     "id": "8-sci-04-001",
+     "marks": 2,
+     "type": "very-short",
+     "q": "Fill in the blanks:\n(i) The solution used in a Voltaic cell is called ________.\n(ii) A current carrying coil behaves like a _______.",
+     "answer": "(i) electrolyte\n(ii) magnet (an electromagnet, with a north and a south pole)",
+     "sources": [
+      "ncert-8-sci-04"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-sci-04-002",
+     "marks": 3,
+     "type": "short",
+     "q": "State True or False:\n(i) Dry cells are less portable compared to Voltaic cells.\n(ii) A coil becomes an electromagnet only when electric current flows through it.\n(iii) An electromagnet, using a single cell, attracts more iron paper clips than the same electromagnet with a battery of 2 cells.",
+     "answer": "(i) False. A dry cell has no liquid to spill, so it is more portable.\n(ii) True. The magnetic effect exists only while current flows.\n(iii) False. More cells give more current, so the electromagnet becomes stronger and attracts more clips.",
+     "sources": [
+      "ncert-8-sci-04"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-sci-04-003",
+     "marks": 1,
+     "type": "mcq",
+     "q": "An electric current flows through a nichrome wire for a short time. (i) The wire becomes warm. (ii) A magnetic compass placed below the wire is deflected. Choose the correct option.",
+     "options": [
+      "(a) Only (i) is correct",
+      "(b) Only (ii) is correct",
+      "(c) Both (i) and (ii) are correct",
+      "(d) Both (i) and (ii) are not correct"
+     ],
+     "answer": "(c) Both (i) and (ii) are correct\nA current-carrying wire shows both heating and magnetic effects.",
+     "sources": [
+      "ncert-8-sci-04"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-sci-04-004",
+     "marks": 3,
+     "type": "short",
+     "q": "Match Column A with Column B: (i) Voltaic cell (ii) Electric iron (iii) Nichrome wire (iv) Electromagnet with (a) best suited for electric heater (b) works on magnetic effect of electric current (c) works on heating effect of electric current (d) chemical reactions.",
+     "answer": "(i) Voltaic cell - (d) chemical reactions\n(ii) Electric iron - (c) works on heating effect of electric current\n(iii) Nichrome wire - (a) best suited for electric heater\n(iv) Electromagnet - (b) works on magnetic effect of electric current",
+     "sources": [
+      "ncert-8-sci-04"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-sci-04-005",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Nichrome wire is commonly used in electrical heating devices because it",
+     "options": [
+      "(i) is a good conductor of electricity.",
+      "(ii) generates more heat for a given current.",
+      "(iii) is cheaper than copper.",
+      "(iv) is an insulator of electricity."
+     ],
+     "answer": "(ii) generates more heat for a given current.\nIt has high resistance, so more heat is produced for the same current.",
+     "sources": [
+      "ncert-8-sci-04"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-sci-04-006",
+     "marks": 3,
+     "type": "short",
+     "q": "Electric heating devices (like an electric heater or a stove) are often considered more convenient than traditional heating methods (like burning firewood or charcoal). Give reason(s) to support this statement considering societal impact.",
+     "answer": "They produce no smoke inside the house, so indoor air stays clean and health improves, especially for women and children.\nThey save the time and effort of collecting fuel, and reduce cutting of trees.\nHeat is easy to switch on and control, and the risk of fire from open flames is smaller.",
+     "sources": [
+      "ncert-8-sci-04"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-sci-04-007",
+     "marks": 3,
+     "type": "short",
+     "q": "Suppose Sumana forgets to move the switch of her lifting electromagnet model to the OFF position. After some time, the iron nail no longer picks up the iron paper clips, but the wire wrapped around the nail is still warm. Why did the lifting electromagnet stop lifting the clips? Give possible reasons.",
+     "answer": "The cell has run down, so the current, and hence the magnetic effect, has become too weak to hold the clips.\nThe wire may have become hot and its resistance increased, reducing the current.\nThe wire is still warm because of the heating effect of the current that flowed for a long time.",
+     "sources": [
+      "ncert-8-sci-04"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-sci-04-008",
+     "marks": 3,
+     "type": "short",
+     "q": "Neha keeps the coil exactly the same as in Activity 4.4 but slides the iron nail out, leaving only the coiled wire. Will the coil still deflect the compass? If yes, will the deflection be more or less than before?",
+     "answer": "Yes, the coil still deflects the compass because a current-carrying coil behaves like a magnet.\nThe deflection will be less than before, because the iron core strengthens the magnetic field of the coil.",
+     "sources": [
+      "ncert-8-sci-04"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-sci-04-009",
+     "marks": 4,
+     "type": "mcq",
+     "q": "Four coils of similar shape and size are made from iron, copper, aluminium and nichrome, and connected to cells. [Figure: four circuits (a) iron, (b) copper, (c) aluminium, (d) nichrome, each with a compass needle placed near the coil.] When current is passed, compass needles near the coils will show deflection",
+     "options": [
+      "(i) Only in circuit (a)",
+      "(ii) Only in circuits (a) and (b)",
+      "(iii) Only in circuits (a), (b), and (c)",
+      "(iv) In all four circuits"
+     ],
+     "answer": "(iv) In all four circuits\nAny coil carrying current produces a magnetic field whatever the metal, so every compass needle is deflected.",
+     "sources": [
+      "ncert-8-sci-04"
+     ],
+     "asked": 1
+    }
+   ]
+  },
+  {
+   "no": 5,
+   "title": "Exploring Forces",
+   "questions": [
+    {
+     "id": "8-sci-05-001",
+     "marks": 3,
+     "type": "short",
+     "q": "State whether the following statements are True or False.\n(i) A force is always required to change the speed of motion of an object.\n(ii) Due to friction, the speed of the ball rolling on a flat ground increases.\n(iii) There is no force between two charged objects placed at a small distance apart.",
+     "answer": "(i) True. Only a force can change the speed (or direction) of an object.\n(ii) False. Friction opposes motion, so the ball slows down.\n(iii) False. Charged objects attract or repel each other (electrostatic force), strongly at small distances.",
+     "sources": [
+      "ncert-8-sci-05"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-sci-05-002",
+     "marks": 3,
+     "type": "short",
+     "q": "Two balloons rubbed with a woollen cloth are brought near each other. What would happen and why?",
+     "answer": "The balloons will repel each other.\nRubbing with wool gives both balloons the same kind of charge, and like charges repel (electrostatic force).",
+     "sources": [
+      "ncert-8-sci-05"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-sci-05-003",
+     "marks": 3,
+     "type": "short",
+     "q": "When you drop a coin in a glass of water, it sinks, but when you place a bigger wooden block in water, it floats. Explain.",
+     "answer": "The upthrust (buoyant force) of water acts upwards on every object.\nThe coin is denser than water and its weight is more than the upthrust, so it sinks.\nThe wooden block is less dense; the upthrust balances its weight, so it floats.",
+     "sources": [
+      "ncert-8-sci-05"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-sci-05-004",
+     "marks": 3,
+     "type": "short",
+     "q": "If a ball is thrown upwards, it slows down, stops momentarily, and then falls back to the ground. Name the forces acting on the ball and specify their directions (i) during its upward motion (ii) during its downward motion (iii) at its topmost position.",
+     "answer": "(i) Upward motion: gravity acts downwards and air resistance (friction) acts downwards.\n(ii) Downward motion: gravity acts downwards and air resistance acts upwards.\n(iii) Topmost position: only gravity acts, downwards (air resistance is zero as the ball is momentarily at rest).",
+     "sources": [
+      "ncert-8-sci-05"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-sci-05-005",
+     "marks": 3,
+     "type": "short",
+     "q": "A ball is released from point P on an inclined plane and moves along a horizontal surface, coming to rest at point A. Think of a way so that when the ball is released from the same point P, it stops (i) before the point A (ii) after crossing the point A.",
+     "answer": "(i) Increase friction, for example by making the surface rough or covering it with sand or cloth; the ball stops before A.\n(ii) Reduce friction, for example by making the surface smooth or by oiling or polishing it; the ball goes beyond A.",
+     "sources": [
+      "ncert-8-sci-05"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-sci-05-006",
+     "marks": 3,
+     "type": "short",
+     "q": "Why do we sometimes slip on smooth surfaces like ice or polished floors? Explain.",
+     "answer": "Friction between our feet and the surface depends on how rough the surfaces are.\nIce and polished floors are very smooth, so friction is very small.\nThere is not enough friction to grip the foot, so it slides and we slip.",
+     "sources": [
+      "ncert-8-sci-05"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-sci-05-007",
+     "marks": 2,
+     "type": "very-short",
+     "q": "Is any force being applied to an object in a non-uniform motion?",
+     "answer": "Yes. Non-uniform motion means the speed or direction is changing, and a change in speed or direction needs a net force.\nA body with no net force moves uniformly in a straight line or stays at rest.",
+     "sources": [
+      "ncert-8-sci-05"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-sci-05-008",
+     "marks": 3,
+     "type": "short",
+     "q": "The weight of an object on the Moon becomes one-sixth of its weight on the Earth. What causes this change? Does the mass of the object also become one-sixth of its mass on the Earth?",
+     "answer": "Weight is the gravitational pull of a planet or moon on an object. The Moon's gravity is about one-sixth of the Earth's, so the weight becomes one-sixth.\nNo, the mass does not change. Mass is the amount of matter in the object and is the same everywhere.",
+     "sources": [
+      "ncert-8-sci-05"
+     ],
+     "asked": 1
+    }
+   ]
+  },
+  {
+   "no": 6,
+   "title": "Pressure, Winds, Storms, and Cyclones",
+   "questions": [
+    {
+     "id": "8-sci-06-001",
+     "marks": 1,
+     "type": "mcq",
+     "q": "A rubber sucker (M) is pressed on a flat smooth surface and an identical sucker (N) is pressed on a rough surface. Which is correct?",
+     "options": [
+      "(a) Both M and N will stick to their surfaces.",
+      "(b) Both M and N will not stick to their surfaces.",
+      "(c) M will stick but N will not stick.",
+      "(d) M will not stick but N will stick."
+     ],
+     "answer": "(c) M will stick but N will not stick.\nOn a smooth surface the sucker pushes the air out and atmospheric pressure presses it on; on a rough surface air leaks in, so it does not stick.",
+     "sources": [
+      "ncert-8-sci-06"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-sci-06-002",
+     "marks": 1,
+     "type": "mcq",
+     "q": "A water tank is placed on the roof of a building at a height 'H'. To get water with more pressure on the ground floor, one has to",
+     "options": [
+      "(a) increase the height 'H' at which the tank is placed.",
+      "(b) decrease the height 'H' at which the tank is placed.",
+      "(c) replace the tank with another tank of the same height that can hold more water.",
+      "(d) replace the tank with another tank of the same height that can hold less water."
+     ],
+     "answer": "(a) increase the height 'H' at which the tank is placed.\nPressure in a liquid increases with the height (depth) of the liquid column, not with the amount of water.",
+     "sources": [
+      "ncert-8-sci-06"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-sci-06-003",
+     "marks": 3,
+     "type": "short",
+     "q": "State whether the following statements are True [T] or False [F].\n(i) Air flows from a region of higher pressure to a region of lower pressure.\n(ii) Liquids exert pressure only at the bottom of a container.\n(iii) Weather is stormy at the eye of a cyclone.\n(iv) During a thunderstorm, it is safer to be in a car.",
+     "answer": "(i) True.\n(ii) False. Liquids exert pressure on the bottom and on the walls of the container.\n(iii) False. The eye of a cyclone is calm; the surrounding region has strong winds and heavy rain.\n(iv) True. A closed car is comparatively safer from lightning.",
+     "sources": [
+      "ncert-8-sci-06"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-sci-06-004",
+     "marks": 3,
+     "type": "short",
+     "q": "A boy lies horizontally on a loose sand bed in one case and stands vertically on the sand in another. [Figure: (a) boy lying flat on sand, (b) boy standing on sand.] In which case does the boy sink more in the sand? Give reasons.",
+     "answer": "He sinks more when standing.\nHis weight (the force) is the same in both cases, but while standing he presses on a much smaller area (his feet).\nPressure = force / area, so the smaller area gives a larger pressure and he sinks deeper; lying down spreads the force over a larger area.",
+     "sources": [
+      "ncert-8-sci-06"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-sci-06-005",
+     "marks": 3,
+     "type": "short",
+     "q": "An elephant stands on four feet. If the area covered by one foot is 0.25 m², calculate the pressure exerted by the elephant on the ground if its weight is 20000 N.",
+     "answer": "Force = weight = 20000 N\nTotal area = 4 × 0.25 m² = 1 m²\nPressure = force / area = 20000 / 1 = 20000 N/m² (20000 Pa)",
+     "sources": [
+      "ncert-8-sci-06"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-sci-06-006",
+     "marks": 3,
+     "type": "short",
+     "q": "Boat A has a base area of 7 m² and 5 persons are seated in it. Boat B has a base area of 3.5 m² and 3 persons are seated in it. If each person weighs 700 N, find out which boat will experience more pressure on its base and by how much.",
+     "answer": "Boat A: force = 5 × 700 = 3500 N; pressure = 3500 / 7 = 500 N/m²\nBoat B: force = 3 × 700 = 2100 N; pressure = 2100 / 3.5 = 600 N/m²\nBoat B experiences more pressure, by 600 - 500 = 100 N/m² (100 Pa).",
+     "sources": [
+      "ncert-8-sci-06"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-sci-06-007",
+     "marks": 3,
+     "type": "short",
+     "q": "Would lightning occur if air and clouds were good conductors of electricity? Give reasons for your answer.",
+     "answer": "No, lightning would not occur.\nLightning needs a large build-up of opposite charges, which air normally prevents because it is an insulator.\nIf air and clouds conducted electricity, the charges would flow away continuously and no large charge separation or sudden discharge would happen.",
+     "sources": [
+      "ncert-8-sci-06"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-sci-06-008",
+     "marks": 5,
+     "type": "long",
+     "q": "Explain how a storm becomes a cyclone.",
+     "answer": "A cyclone forms over warm ocean water. The warm, moist air above it rises, creating a low-pressure area.\nAs the moist air rises, the water vapour condenses into raindrops and releases heat, which warms the air further so it rises higher and the pressure falls even more.\nAir from the surrounding high-pressure regions rushes in, and it also starts rising.\nThe rotation of the Earth makes this moving air spin.\nThe cycle repeats, giving a very low-pressure centre (the eye) with high-speed winds, clouds and rain revolving around it. This spinning system is a cyclone.",
+     "sources": [
+      "ncert-8-sci-06"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-sci-06-009",
+     "marks": 5,
+     "type": "long",
+     "q": "Describe an activity to show that air flows from a region of high pressure to a region of low pressure.",
+     "answer": "Take a balloon and inflate it; the air inside is at higher pressure than the air outside.\nTie its neck with a thread, then untie it, or release the mouth.\nThe air rushes out with a hissing sound and the balloon shrinks, as air flows from the high-pressure inside to the low-pressure outside.\nAnother way is to move a strip of paper in front of a blow of air: air moves from high to low pressure.\nThis shows that air always flows from a higher pressure region to a lower pressure region, which is how winds blow.",
+     "sources": [
+      "ncert-8-sci-06"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-sci-06-010",
+     "marks": 5,
+     "type": "long",
+     "q": "What is a thunderstorm? Explain the process of its formation.",
+     "answer": "A storm accompanied by lightning and thunder is called a thunderstorm.\nWhen land is heated, warm and moist air rises, forming a low-pressure area; cooler air flows in and rises in turn. The rising air cools and its moisture condenses into clouds and rain.\nIn hot, humid regions warm air rises very high, where water droplets turn into ice particles.\nStrong winds moving up and down make ice particles and droplets rub against each other, so charges develop. Lighter positive ice particles gather at the top of the cloud; heavier negative droplets stay at the bottom.\nThe discharge of these charges produces lightning, and the heated air expands suddenly producing thunder.",
+     "sources": [
+      "ncert-8-sci-06"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-sci-06-011",
+     "marks": 5,
+     "type": "long",
+     "q": "Explain the process that causes lightning.",
+     "answer": "Strong winds moving up and down in a cloud make ice particles and water droplets rub, so static charges develop.\nPositive charges collect at the top of the cloud and negative charges at the bottom; the negative base also induces positive charge on the ground, trees and buildings.\nAir is an insulator, but when the charge build-up becomes very large its insulation breaks down.\nA sudden flow of charge takes place between parts of a cloud, between clouds, or between cloud and ground, producing a bright flash called lightning.\nThe heated air expands and makes the sound called thunder.",
+     "sources": [
+      "ncert-8-sci-06"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-sci-06-012",
+     "marks": 2,
+     "type": "very-short",
+     "q": "Explain why holes are made in banners and hoardings.",
+     "answer": "Strong winds exert a large pressure on a solid banner and could tear it or blow it down.\nHoles let air pass through, so the pressure difference on the two sides becomes smaller and the banner stays safe.",
+     "sources": [
+      "ncert-8-sci-06"
+     ],
+     "asked": 1
+    }
+   ]
+  },
+  {
+   "no": 7,
+   "title": "Particulate Nature of Matter",
+   "questions": [
+    {
+     "id": "8-sci-07-001",
+     "marks": 1,
+     "type": "mcq",
+     "q": "The primary difference between solids and liquids is that the constituent particles are:",
+     "options": [
+      "(i) closely packed in solids, while they are stationary in liquids.",
+      "(ii) far apart in solids and have fixed position in liquids.",
+      "(iii) always moving in solids and have fixed position in liquids.",
+      "(iv) closely packed in solids and move past each other in liquids."
+     ],
+     "answer": "(iv) closely packed in solids and move past each other in liquids.\nIn solids particles only vibrate about fixed positions; in liquids they slide past one another.",
+     "sources": [
+      "ncert-8-sci-07"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-sci-07-002",
+     "marks": 4,
+     "type": "short",
+     "q": "Which of the following statements are true? Correct the false statements.\n(i) Melting ice into water is an example of the transformation of a solid into a liquid.\n(ii) Melting process involves a decrease in interparticle attractions during the transformation.\n(iii) Solids have a fixed shape and a fixed volume.\n(iv) The interparticle interactions in solids are very strong, and the interparticle spaces are very small.\n(v) When we heat camphor in one corner of a room, the fragrance reaches all corners of the room.\n(vi) On heating, we are adding energy to the camphor, and the energy is released as a smell.",
+     "answer": "(i) True.\n(ii) True. Heat weakens the attractions so particles can move.\n(iii) True.\n(iv) True.\n(v) True. Camphor turns to vapour and its particles spread through the room (diffusion).\n(vi) False. The heat energy makes camphor particles move faster and change to vapour; smell is not energy released, it is the vapour reaching our nose.",
+     "sources": [
+      "ncert-8-sci-07"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-sci-07-003",
+     "marks": 3,
+     "type": "short",
+     "q": "Choose the correct answer with justification. If we could remove all the constituent particles from a chair, what would happen?\n(i) Nothing will change.\n(ii) The chair will weigh less due to lost particles.\n(iii) Nothing of the chair will remain.",
+     "answer": "(iii) Nothing of the chair will remain.\nMatter is made of particles; a chair is just particles of wood or metal held together.\nIf all particles are removed there is no matter left, so nothing remains.",
+     "sources": [
+      "ncert-8-sci-07"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-sci-07-004",
+     "marks": 3,
+     "type": "short",
+     "q": "Why do gases mix easily, while solids do not?",
+     "answer": "In gases the interparticle attraction is negligible and there is a lot of space between the particles, so they move freely and spread and mix by diffusion.\nIn solids the particles are tightly packed, strongly attracted and can only vibrate in fixed positions, so they cannot move into each other.",
+     "sources": [
+      "ncert-8-sci-07"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-sci-07-005",
+     "marks": 3,
+     "type": "short",
+     "q": "When spilled on the table, milk in a glass tumbler flows and spreads out, but the glass tumbler stays in the same shape. Justify this statement.",
+     "answer": "Milk is a liquid: its particles have weaker attractions and can slide past each other, so milk flows and takes any shape.\nGlass is a solid: strong attractions hold its particles in fixed positions, so it keeps its shape.",
+     "sources": [
+      "ncert-8-sci-07"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-sci-07-006",
+     "marks": 3,
+     "type": "short",
+     "q": "Represent diagrammatically the changes in the arrangement of particles as ice melts and transforms into water vapour.",
+     "answer": "Draw three boxes in sequence: ice, water, water vapour.\nIce: particles close together in a regular pattern, only vibrating.\nWater: particles close but irregular and able to slide past each other, slightly more spaced.\nWater vapour: particles far apart, randomly placed, moving freely in all directions.\nMark arrows 'heat' (melting) and 'heat' (boiling) between boxes.",
+     "sources": [
+      "ncert-8-sci-07"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-sci-07-007",
+     "marks": 3,
+     "type": "short",
+     "q": "Draw a picture representing particles present in (i) aluminium foil (ii) glycerin (iii) methane gas.",
+     "answer": "(i) Aluminium foil (solid): particles tightly packed in a regular arrangement.\n(ii) Glycerin (liquid): particles close together but arranged randomly, free to slide.\n(iii) Methane (gas): particles widely separated and scattered randomly throughout the space.",
+     "sources": [
+      "ncert-8-sci-07"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-sci-07-008",
+     "marks": 3,
+     "type": "short",
+     "q": "Why does the water in the ocean taste salty, even though the salt is not visible? Explain.",
+     "answer": "Salt dissolves in water, and its particles are too small to see.\nThey spread uniformly through the water among the water particles, so every part of the water tastes salty.",
+     "sources": [
+      "ncert-8-sci-07"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-sci-07-009",
+     "marks": 3,
+     "type": "short",
+     "q": "Grains of rice and rice flour take the shape of the container when placed in different jars. Are they solids or liquids? Explain.",
+     "answer": "They are solids.\nEach grain or flour particle is itself a solid with a fixed shape and volume. They only seem to flow because many tiny solid pieces can slide over each other, leaving gaps between them; the particles of rice themselves are not free to move like a liquid.",
+     "sources": [
+      "ncert-8-sci-07"
+     ],
+     "asked": 1
+    }
+   ]
+  },
+  {
+   "no": 8,
+   "title": "Nature of Matter: Elements, Compounds, and Mixtures",
+   "questions": [
+    {
+     "id": "8-sci-08-001",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Two substances A and B combine to form a product C: A + B → C. Assume A and B cannot be broken down into simpler substances by chemical reactions. Which statement is correct?",
+     "options": [
+      "(i) A, B, and C are all compounds and only C has a fixed composition.",
+      "(ii) C is a compound, and A and B have a fixed composition.",
+      "(iii) A and B are compounds, and C has a fixed composition.",
+      "(iv) A and B are elements, C is a compound, and has a fixed composition."
+     ],
+     "answer": "(iv) A and B are elements, C is a compound, and has a fixed composition.\nSubstances that cannot be broken down are elements; combining elements chemically gives a compound.",
+     "sources": [
+      "ncert-8-sci-08"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-sci-08-002",
+     "marks": 1,
+     "type": "assertion-reason",
+     "q": "Assertion: Air is a mixture.\nReason: A mixture is formed when two or more substances are mixed, without undergoing any chemical change.",
+     "options": [
+      "(i) Both Assertion and Reason are true and Reason is the correct explanation for Assertion.",
+      "(ii) Both Assertion and Reason are true, but Reason is not the correct explanation for Assertion.",
+      "(iii) Assertion is true, but Reason is false.",
+      "(iv) Assertion is false, but Reason is true."
+     ],
+     "answer": "(i) Both Assertion and Reason are true and Reason is the correct explanation for Assertion.\nAir is nitrogen, oxygen and other gases mixed without any chemical change.",
+     "sources": [
+      "ncert-8-sci-08"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-sci-08-003",
+     "marks": 3,
+     "type": "short",
+     "q": "Water, a compound, has different properties compared to those of the elements oxygen and hydrogen from which it is formed. Justify this statement.",
+     "answer": "Hydrogen is a combustible gas and oxygen supports burning; both are gases.\nWater is a liquid that neither burns nor supports burning and can put out fire.\nWhen elements combine chemically, a new substance with different properties is formed.",
+     "sources": [
+      "ncert-8-sci-08"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-sci-08-004",
+     "marks": 3,
+     "type": "short",
+     "q": "In which of the following cases are all the examples correctly matched? Give reasons.\n(i) Elements - water, nitrogen, iron, air.\n(ii) Uniform mixtures - minerals, seawater, bronze, air.\n(iii) Pure substances - carbon dioxide, iron, oxygen, sugar.\n(iv) Non-uniform mixtures - air, sand, brass, muddy water.",
+     "answer": "(iii) is correct.\nCarbon dioxide and sugar are compounds, iron and oxygen are elements, all are pure substances.\n(i) is wrong as water is a compound and air a mixture.\n(ii) is wrong as minerals are not a uniform mixture.\n(iv) is wrong as air and brass are uniform mixtures.",
+     "sources": [
+      "ncert-8-sci-08"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-sci-08-005",
+     "marks": 3,
+     "type": "short",
+     "q": "Iron reacts with moist air to form iron oxide, and magnesium burns in oxygen to form magnesium oxide. Classify all the substances involved as elements, compounds or mixtures, with justification.",
+     "answer": "Elements: iron, oxygen, magnesium - each is made of one kind of atom.\nCompounds: iron oxide, magnesium oxide - formed by chemical combination of elements in fixed proportions.\nMixture: moist air - it contains oxygen, nitrogen, water vapour and other gases not chemically combined.",
+     "sources": [
+      "ncert-8-sci-08"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-sci-08-006",
+     "marks": 5,
+     "type": "long",
+     "q": "Classify the following as elements, compounds, or mixtures: carbon dioxide, sand, seawater, magnesium oxide, muddy water, aluminium, gold, oxygen, rust, iron sulfide, glucose, air, water, fruit juice, nitrogen, sodium chloride, sulfur, hydrogen, baking soda. Also list the pure substances.",
+     "answer": "Elements: aluminium, gold, oxygen, nitrogen, sulfur, hydrogen.\nCompounds: carbon dioxide, magnesium oxide, rust, iron sulfide, glucose, water, sodium chloride, baking soda.\nMixtures: sand, seawater, muddy water, air, fruit juice.\nPure substances: all the elements and compounds listed above.",
+     "sources": [
+      "ncert-8-sci-08"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-sci-08-007",
+     "marks": 3,
+     "type": "short",
+     "q": "What new substance is formed when a mixture of iron filings and sulfur powder is heated, and how is it different from the original mixture? Also write the word equation for the reaction.",
+     "answer": "Iron sulfide is formed.\nThe mixture can be separated with a magnet and keeps the properties of iron and sulfur; iron sulfide is a compound, is not attracted by a magnet and has new properties.\nWord equation: iron + sulfur → iron sulfide (on heating)",
+     "sources": [
+      "ncert-8-sci-08"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-sci-08-008",
+     "marks": 3,
+     "type": "short",
+     "q": "Is it possible for a substance to be classified as both an element and a compound? Explain why or why not.",
+     "answer": "No.\nAn element is made of only one kind of atom and cannot be broken down into simpler substances.\nA compound is made of two or more elements chemically combined and can be broken down. A substance cannot be both at once.",
+     "sources": [
+      "ncert-8-sci-08"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-sci-08-009",
+     "marks": 3,
+     "type": "short",
+     "q": "How would our daily lives be changed if water were not a compound but a mixture of hydrogen and oxygen?",
+     "answer": "Hydrogen burns and oxygen supports burning, so such water would be a fire hazard and could not be used to put out fires.\nIt would not behave as a liquid with its useful properties; we could not drink it, cook with it, wash or irrigate with it.\nIts composition could vary and life as we know it would not be possible.",
+     "sources": [
+      "ncert-8-sci-08"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-sci-08-010",
+     "marks": 3,
+     "type": "short",
+     "q": "Dilute hydrochloric acid is added to iron filings and a gas A is produced. [Figure: iron filings in a flask with dilute hydrochloric acid and a gas A collecting.] Identify gas A and write the word equation of the reaction.",
+     "answer": "Gas A is hydrogen. It burns with a pop sound.\nWord equation: iron + hydrochloric acid → iron chloride + hydrogen",
+     "sources": [
+      "ncert-8-sci-08"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-sci-08-011",
+     "marks": 2,
+     "type": "very-short",
+     "q": "Write the names of any two compounds made only from non-metals, and also mention two uses of each of them.",
+     "answer": "Carbon dioxide: used in fire extinguishers and in aerated drinks (also used by plants for photosynthesis).\nWater (hydrogen oxide): used for drinking and cooking, and as a solvent and for cleaning.\n(Other examples: glucose, ammonia.)",
+     "sources": [
+      "ncert-8-sci-08"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-sci-08-012",
+     "marks": 2,
+     "type": "very-short",
+     "q": "How can gold be classified as both a mineral and a metal?",
+     "answer": "Gold is a metal because it is shiny, malleable, ductile and a good conductor.\nIt is also a mineral because it is a naturally occurring substance found in the Earth's crust.",
+     "sources": [
+      "ncert-8-sci-08"
+     ],
+     "asked": 1
+    }
+   ]
+  },
+  {
+   "no": 9,
+   "title": "The Amazing World of Solutes, Solvents, and Solutions",
+   "questions": [
+    {
+     "id": "8-sci-09-001",
+     "marks": 3,
+     "type": "short",
+     "q": "State whether the statements are True or False. Correct the false statement(s).\n(i) Oxygen gas is more soluble in hot water rather than in cold water.\n(ii) A mixture of sand and water is a solution.\n(iii) The amount of space occupied by any object is called its mass.\n(iv) An unsaturated solution has more solute dissolved than a saturated solution.\n(v) The mixture of different gases in the atmosphere is also a solution.",
+     "answer": "(i) False. Oxygen is more soluble in cold water.\n(ii) False. Sand does not dissolve, so it makes a suspension, not a solution.\n(iii) False. The space occupied is volume; mass is the amount of matter.\n(iv) False. A saturated solution has more solute dissolved than an unsaturated one.\n(v) True.",
+     "sources": [
+      "ncert-8-sci-09"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-sci-09-002",
+     "marks": 3,
+     "type": "short",
+     "q": "Fill in the blanks.\n(i) The volume of a solid can be measured by the method of displacement, where the solid is __________ in water and the ____________ in water level is measured.\n(ii) The maximum amount of _______________ dissolved in _______________ at a particular temperature is called solubility at that temperature.\n(iii) Generally, the density ____________ with increase in temperature.\n(iv) The solution in which glucose has completely dissolved in water, and no more glucose can dissolve at a given temperature, is called a __________ solution of glucose.",
+     "answer": "(i) immersed (dipped); rise\n(ii) solute; solvent\n(iii) decreases\n(iv) saturated",
+     "sources": [
+      "ncert-8-sci-09"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-sci-09-003",
+     "marks": 1,
+     "type": "mcq",
+     "q": "You pour oil into a glass containing some water. The oil floats on top. What does this tell you?",
+     "options": [
+      "(i) Oil is denser than water",
+      "(ii) Water is denser than oil",
+      "(iii) Oil and water have the same density",
+      "(iv) Oil dissolves in water"
+     ],
+     "answer": "(ii) Water is denser than oil\nA less dense liquid floats on a denser one.",
+     "sources": [
+      "ncert-8-sci-09"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-sci-09-004",
+     "marks": 3,
+     "type": "short",
+     "q": "A stone sculpture weighs 225 g and has a volume of 90 cm³. Calculate its density and predict whether it will float or sink in water.",
+     "answer": "Density = mass / volume = 225 g / 90 cm³ = 2.5 g/cm³\nDensity of water = 1 g/cm³\nThe sculpture is denser than water, so it will sink.",
+     "sources": [
+      "ncert-8-sci-09"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-sci-09-005",
+     "marks": 3,
+     "type": "short",
+     "q": "Which one of the following is the most appropriate statement, and why are the other statements not appropriate?\n(i) A saturated solution can still dissolve more solute at a given temperature.\n(ii) An unsaturated solution has dissolved the maximum amount of solute possible at a given temperature.\n(iii) No more solute can be dissolved into the saturated solution at that temperature.\n(iv) A saturated solution forms only at high temperatures.",
+     "answer": "(iii) is correct: a saturated solution holds the maximum solute at that temperature.\n(i) is wrong because a saturated solution cannot dissolve more solute.\n(ii) is wrong because an unsaturated solution can still dissolve more solute.\n(iv) is wrong because saturation can occur at any temperature.",
+     "sources": [
+      "ncert-8-sci-09"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-sci-09-006",
+     "marks": 1,
+     "type": "very-short",
+     "q": "You have a bottle with a volume of 2 litres. You pour 500 mL of water into it. How much more water can the bottle hold?",
+     "answer": "2 litres = 2000 mL\nMore water = 2000 - 500 = 1500 mL (1.5 litres)",
+     "sources": [
+      "ncert-8-sci-09"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-sci-09-007",
+     "marks": 2,
+     "type": "very-short",
+     "q": "An object has a mass of 400 g and a volume of 40 cm³. What is its density?",
+     "answer": "Density = mass / volume = 400 / 40 = 10 g/cm³",
+     "sources": [
+      "ncert-8-sci-09"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-sci-09-008",
+     "marks": 3,
+     "type": "short",
+     "q": "An unpeeled orange floats in water while the same peeled orange sinks. Why does the unpeeled orange float, while the peeled one sinks? Explain.",
+     "answer": "The peel contains many tiny air pockets, which lower the overall density of the unpeeled orange to less than that of water, so it floats.\nOnce peeled, the orange loses these air pockets and its density becomes greater than that of water, so it sinks.",
+     "sources": [
+      "ncert-8-sci-09"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-sci-09-009",
+     "marks": 2,
+     "type": "very-short",
+     "q": "Object A has a mass of 200 g and a volume of 40 cm³. Object B has a mass of 240 g and a volume of 60 cm³. Which object is denser?",
+     "answer": "Density of A = 200 / 40 = 5 g/cm³\nDensity of B = 240 / 60 = 4 g/cm³\nObject A is denser.",
+     "sources": [
+      "ncert-8-sci-09"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-sci-09-010",
+     "marks": 2,
+     "type": "very-short",
+     "q": "Reema has a piece of modelling clay that weighs 120 g. She first moulds it into a compact cube that has a volume of 60 cm³. Later, she flattens it into a thin sheet. Predict what will happen to its density.",
+     "answer": "Density of the cube = 120 / 60 = 2 g/cm³.\nThe density will not change. Flattening changes the shape only; mass and volume of the clay stay the same.",
+     "sources": [
+      "ncert-8-sci-09"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-sci-09-011",
+     "marks": 2,
+     "type": "very-short",
+     "q": "A block of iron has a mass of 600 g and a density of 7.9 g/cm³. What is its volume?",
+     "answer": "Volume = mass / density = 600 / 7.9 ≈ 75.9 cm³",
+     "sources": [
+      "ncert-8-sci-09"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-sci-09-012",
+     "marks": 3,
+     "type": "short",
+     "q": "A test tube filled with water and fitted with a glass tube is placed in a beaker of hot water (about 70 °C), and the water level in the glass tube rises. How does it affect the density?",
+     "answer": "On heating, the water expands, so its volume increases while the mass stays the same.\nDensity = mass / volume, so the density of the water decreases.",
+     "sources": [
+      "ncert-8-sci-09"
+     ],
+     "asked": 1
+    }
+   ]
+  },
+  {
+   "no": 10,
+   "title": "Light: Mirrors and Lenses",
+   "questions": [
+    {
+     "id": "8-sci-10-001",
+     "marks": 1,
+     "type": "mcq",
+     "q": "A light ray is incident on a mirror and gets reflected. The angle made by the incident ray with the normal to the mirror is 40°. What is the angle made by the reflected ray with the mirror?",
+     "options": [
+      "(i) 40°",
+      "(ii) 50°",
+      "(iii) 45°",
+      "(iv) 60°"
+     ],
+     "answer": "(ii) 50°\nAngle of reflection = angle of incidence = 40° with the normal, so the angle with the mirror is 90° - 40° = 50°.",
+     "sources": [
+      "ncert-8-sci-10"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-sci-10-002",
+     "marks": 3,
+     "type": "short",
+     "q": "Three situations show a light ray falling on a mirror: (i) the ray falls along the normal; (ii) the mirror is tilted but the ray still falls along the normal to the tilted surface; (iii) the mirror is tilted and the ray falls at 20° from the normal. Draw the reflected ray in each case and state the angle of reflection.",
+     "answer": "(i) The ray is reflected back along itself; angle of reflection = 0°.\n(ii) The ray again falls along the normal, so it is reflected back along itself; angle of reflection = 0°.\n(iii) The angle of incidence is 20°, so the angle of reflection is 20° on the other side of the normal.\nIn each case the angle of reflection equals the angle of incidence.",
+     "sources": [
+      "ncert-8-sci-10"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-sci-10-003",
+     "marks": 1,
+     "type": "mcq",
+     "q": "When light is incident along the normal on a mirror, which of the following is true?",
+     "options": [
+      "(i) Angle of incidence is 90°",
+      "(ii) Angle of incidence is 0°",
+      "(iii) Angle of reflection is 90°",
+      "(iv) No reflection of light takes place in this case"
+     ],
+     "answer": "(ii) Angle of incidence is 0°\nThe angle is measured from the normal, so a ray along the normal makes 0°; it is reflected straight back with angle of reflection 0°.",
+     "sources": [
+      "ncert-8-sci-10"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-sci-10-004",
+     "marks": 1,
+     "type": "mcq",
+     "q": "In a museum, a woman walks towards a large convex mirror. She will see that:",
+     "options": [
+      "(i) her erect image keeps decreasing in size.",
+      "(ii) her inverted image keeps decreasing in size.",
+      "(iii) her inverted image keeps increasing in size and eventually it becomes erect and magnified.",
+      "(iv) her erect image keeps increasing in size."
+     ],
+     "answer": "(iv) her erect image keeps increasing in size.\nA convex mirror always forms an erect, diminished image, which becomes larger as the object comes closer.",
+     "sources": [
+      "ncert-8-sci-10"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-sci-10-005",
+     "marks": 3,
+     "type": "short",
+     "q": "Hold a magnifying glass over text and identify the distance where you can see the text bigger than it is written. Now move it away from the text. What do you notice? Which type of lens is a magnifying glass?",
+     "answer": "When the lens is close to the text, the letters appear erect and enlarged.\nAs the lens is moved away, the image becomes larger, then blurred and finally appears inverted.\nA magnifying glass is a convex lens.",
+     "sources": [
+      "ncert-8-sci-10"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-sci-10-006",
+     "marks": 3,
+     "type": "short",
+     "q": "Match the entries in Column I with those in Column II: (i) Concave mirror (ii) Convex mirror (iii) Convex lens (iv) Concave lens with (a) spherical mirror with a reflecting surface that curves inwards (b) forms an image which is always erect and diminished in size (c) object placed behind it may appear inverted at some distance (d) object placed behind it always appears diminished in size.",
+     "answer": "(i) Concave mirror - (a)\n(ii) Convex mirror - (b)\n(iii) Convex lens - (c)\n(iv) Concave lens - (d)",
+     "sources": [
+      "ncert-8-sci-10"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-sci-10-007",
+     "marks": 1,
+     "type": "assertion-reason",
+     "q": "Assertion: Convex mirrors are preferred for observing the traffic behind us.\nReason: Convex mirrors provide a significantly larger view area than plane mirrors.",
+     "options": [
+      "(i) Both Assertion and Reason are correct and Reason is the correct explanation for Assertion.",
+      "(ii) Both Assertion and Reason are correct but Reason is not the correct explanation for Assertion.",
+      "(iii) Assertion is correct but Reason is incorrect.",
+      "(iv) Both Assertion and Reason are incorrect."
+     ],
+     "answer": "(i) Both Assertion and Reason are correct and Reason is the correct explanation for Assertion.\nA convex mirror covers a wide field of view, so it shows more traffic behind.",
+     "sources": [
+      "ncert-8-sci-10"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-sci-10-008",
+     "marks": 3,
+     "type": "short",
+     "q": "Place a pencil behind a transparent glass tumbler. Now fill the tumbler halfway with water. How does the pencil appear when viewed through the water? Explain why its shape appears changed.",
+     "answer": "The pencil appears bent or broken at the water surface (and enlarged in the water part).\nLight from the pencil changes direction (refracts) when it passes from water to air, so the part in water seems to be at a different position from where it really is.",
+     "sources": [
+      "ncert-8-sci-10"
+     ],
+     "asked": 1
+    }
+   ]
+  },
+  {
+   "no": 11,
+   "title": "Keeping Time with the Skies",
+   "questions": [
+    {
+     "id": "8-sci-11-001",
+     "marks": 2,
+     "type": "very-short",
+     "q": "State whether the following statements are True or False.\n(i) We can only see that part of the Moon which reflects sunlight towards us.\n(ii) The shadow of Earth blocks sunlight from reaching the Moon causing phases.\n(iii) Calendars are based on various astronomical cycles which repeat in a predictable manner.\n(iv) The Moon can only be seen at night.",
+     "answer": "(i) True.\n(ii) False. Phases occur because we see different amounts of the sunlit half as the Moon revolves round the Earth; Earth's shadow causes only a lunar eclipse.\n(iii) True.\n(iv) False. The Moon is sometimes seen in the daytime too.",
+     "sources": [
+      "ncert-8-sci-11"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-sci-11-002",
+     "marks": 3,
+     "type": "short",
+     "q": "Amol was born on 6th of May on a full Moon day. Does his birthday fall on the full Moon day every year? Explain your answer.",
+     "answer": "No.\nThe Gregorian (solar) calendar year has 365 days, but 12 lunar months last only about 354 days, so full Moon dates shift about 11 days each year.\nThe same date will therefore fall on different Moon phases in different years; the Moon repeats a date after about 19 years.",
+     "sources": [
+      "ncert-8-sci-11"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-sci-11-003",
+     "marks": 3,
+     "type": "short",
+     "q": "Malini saw the Moon overhead in the sky at sunset. (i) Draw the phase of the Moon that Malini saw. (ii) Is the Moon in the waxing or the waning phase?",
+     "answer": "(i) A half-lit Moon (first quarter), with the right half bright, as seen from the northern hemisphere.\n(ii) It is waxing.\nThe Moon is 90° from the Sun, overhead at sunset, which is the first-quarter Moon about a week after new Moon.",
+     "sources": [
+      "ncert-8-sci-11"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-sci-11-004",
+     "marks": 3,
+     "type": "short",
+     "q": "Ravi said, \"I saw a crescent Moon, and it was rising in the East, when the Sun was setting.\" Kaushalya said, \"Once I saw the gibbous Moon during the afternoon in the East.\" Who out of the two is telling the truth?",
+     "answer": "Kaushalya is telling the truth.\nA Moon rising in the east at sunset is opposite the Sun and would be a full Moon, not a crescent, so Ravi cannot be right.\nA gibbous Moon (just after the first quarter) rises in the afternoon in the east, so Kaushalya's observation is possible.",
+     "sources": [
+      "ncert-8-sci-11"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-sci-11-005",
+     "marks": 2,
+     "type": "very-short",
+     "q": "Scientific studies show that the Moon is getting farther away from the Earth and slower in its revolution. Will luni-solar calendars need an intercalary month more often or less often?",
+     "answer": "Less often.\nIf the Moon's revolution gets slower, a lunar month becomes longer, so 12 lunar months fall short of the solar year by less, and the extra month is needed less frequently.",
+     "sources": [
+      "ncert-8-sci-11"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-sci-11-006",
+     "marks": 3,
+     "type": "short",
+     "q": "A total of 37 full Moons happen during 3 years in a solar calendar. Show that at least two of the 37 full Moons must happen during the same month of the solar calendar.",
+     "answer": "3 years have 3 × 12 = 36 months.\nThere are 37 full Moons but only 36 months.\nBy the pigeonhole principle, at least one month must contain at least two full Moons.",
+     "sources": [
+      "ncert-8-sci-11"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-sci-11-007",
+     "marks": 1,
+     "type": "very-short",
+     "q": "On a particular night, Vaishali saw the Moon in the sky from sunset to sunrise. What phase of the Moon would she have noticed?",
+     "answer": "Full Moon.\nA full Moon rises at sunset and sets at sunrise.",
+     "sources": [
+      "ncert-8-sci-11"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-sci-11-008",
+     "marks": 3,
+     "type": "short",
+     "q": "If we stopped having leap years, in approximately how many years would the Indian Independence day happen in winter?",
+     "answer": "Without leap years the calendar falls behind the seasons by about 1 day every 4 years (the year is about 365.25 days).\nTo move 15 August (monsoon) into winter, the shift must be about 4 to 5 months, roughly 120 to 150 days.\nThat takes about 120 × 4 to 150 × 4 years, so approximately 500 to 600 years.",
+     "sources": [
+      "ncert-8-sci-11"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-sci-11-009",
+     "marks": 2,
+     "type": "very-short",
+     "q": "What is the purpose of launching artificial satellites?",
+     "answer": "Artificial satellites are used for communication, weather forecasting, navigation (GPS), remote sensing and observing the Earth and space.\nThey also help in mapping, disaster warning and scientific research.",
+     "sources": [
+      "ncert-8-sci-11"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-sci-11-010",
+     "marks": 2,
+     "type": "very-short",
+     "q": "On which periodic phenomenon are the following measures of time based: (i) day (ii) month (iii) year?",
+     "answer": "(i) Day: the rotation of the Earth on its axis.\n(ii) Month: the revolution of the Moon around the Earth (cycle of Moon phases).\n(iii) Year: the revolution of the Earth around the Sun.",
+     "sources": [
+      "ncert-8-sci-11"
+     ],
+     "asked": 1
+    }
+   ]
+  },
+  {
+   "no": 12,
+   "title": "How Nature Works in Harmony",
+   "questions": [
+    {
+     "id": "8-sci-12-001",
+     "marks": 1,
+     "type": "very-short",
+     "q": "Refer to the diagram showing a population, a community and an ecosystem (population within community within ecosystem). Select the wrong statement: (i) A community is larger than a population. (ii) A community is smaller than an ecosystem. (iii) An ecosystem is part of a community.",
+     "answer": "(iii) An ecosystem is part of a community.\nThis is wrong: a community (all populations living together) is part of an ecosystem, which also includes the non-living environment.",
+     "sources": [
+      "ncert-8-sci-12"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-sci-12-002",
+     "marks": 3,
+     "type": "short",
+     "q": "A population is part of a community. If all decomposers suddenly disappear from a forest ecosystem, what changes do you think would occur? Explain why decomposers are essential.",
+     "answer": "Dead plants and animals and waste would pile up and not decay.\nNutrients would not return to the soil, so plants would grow poorly and producers, and then consumers, would decline.\nDecomposers break dead matter into simple substances and recycle nutrients, so they are essential.",
+     "sources": [
+      "ncert-8-sci-12"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-sci-12-003",
+     "marks": 3,
+     "type": "short",
+     "q": "Selvam from Cuddalore district, Tamil Nadu, shared that his village was less affected by the 2004 Tsunami compared to nearby villages due to the presence of mangrove forests. Can you help Sarita, Shabnam, and Shijo understand whether mangroves were protecting the village?",
+     "answer": "Yes, mangroves protected the village.\nTheir dense roots and trunks slow down and absorb the energy of strong waves and winds, acting like a natural barrier.\nThe roots also hold the soil and reduce erosion, so there was less damage in the village.",
+     "sources": [
+      "ncert-8-sci-12"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-sci-12-004",
+     "marks": 3,
+     "type": "short",
+     "q": "Look at the food chain: Grass → Grasshopper → Frog → Snake. If frogs disappear from this ecosystem, what will happen to the population of grasshoppers and snakes? Why?",
+     "answer": "Grasshoppers will increase because their predator, the frog, is gone, and they may overeat the grass.\nSnakes will decrease because they lose their food source, unless they can eat other animals.\nThis shows how organisms in a food chain depend on one another.",
+     "sources": [
+      "ncert-8-sci-12"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-sci-12-005",
+     "marks": 3,
+     "type": "short",
+     "q": "In a school garden, students noticed fewer butterflies the previous season. What could be the possible reasons? What steps can students take to have more butterflies on campus?",
+     "answer": "Possible reasons: fewer flowering plants and host plants, use of pesticides, loss of shelter, pollution or a change in weather.\nSteps: plant native flowering plants and host plants, avoid pesticides, provide water and shelter, and keep some wild patches in the garden.",
+     "sources": [
+      "ncert-8-sci-12"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-sci-12-006",
+     "marks": 3,
+     "type": "short",
+     "q": "Why is it not possible to have an ecosystem with only producers and no consumers or decomposers?",
+     "answer": "Producers need nutrients and carbon dioxide recycled back; without decomposers, dead matter would stay locked and nutrients would run out.\nWithout consumers, there would be no animals to help pollination and seed dispersal, and the energy flow and balance of the ecosystem would not exist.\nAn ecosystem needs all three groups, so the producers alone cannot sustain it.",
+     "sources": [
+      "ncert-8-sci-12"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-sci-12-007",
+     "marks": 5,
+     "type": "long",
+     "q": "Observe two different places near your home or school (for example, a park and a roadside). List the living and non-living components you see. How are the two ecosystems different?",
+     "answer": "Park: living components such as grass, trees, flowers, insects, birds and squirrels; non-living components such as soil, water, sunlight, air and stones.\nRoadside: a few weeds and trees, insects, stray animals and birds; non-living components such as tarmac, dust, vehicles and soil.\nDifference: the park has more diversity of plants and animals, more food chains and a cleaner environment, whereas the roadside has fewer species and more pollution and disturbance.\n(Your answer will depend on the places you observe; compare their living and non-living parts like this.)",
+     "sources": [
+      "ncert-8-sci-12"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-sci-12-008",
+     "marks": 5,
+     "type": "long",
+     "q": "'Human-made ecosystems like agricultural fields are necessary, but they must be made sustainable.' Comment on the statement.",
+     "answer": "Agricultural fields give us food, fibre and income, so they are necessary.\nThey are simple ecosystems with few species; heavy use of chemical fertilisers and pesticides harms soil, water and useful organisms.\nSustainable practices keep them productive: crop rotation, mixed cropping, organic manure, natural pest control, saving water and keeping some trees and hedges.\nThese protect soil and biodiversity so that future generations can also grow food.",
+     "sources": [
+      "ncert-8-sci-12"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-sci-12-009",
+     "marks": 3,
+     "type": "short",
+     "q": "If the Indian hare population (see the food web: Sun, Grass and plants, Hare, Fox, Deer, Eagle) drops because of a disease, how would it affect the number of other organisms?",
+     "answer": "Foxes and eagles that feed on hares will have less food, so their numbers may fall unless they eat other animals.\nGrass will grow more because fewer hares are eating it, and deer may also increase or face more competition.\nA change in one population affects the others through the food web.",
+     "sources": [
+      "ncert-8-sci-12"
+     ],
+     "asked": 1
+    }
+   ]
+  },
+  {
+   "no": 13,
+   "title": "Our Home: Earth, a Unique Life Sustaining Planet",
+   "questions": [
+    {
+     "id": "8-sci-13-001",
+     "marks": 1,
+     "type": "mcq",
+     "q": "What is one major reason Mars cannot currently support life like Earth?",
+     "options": [
+      "(i) It has too many volcanoes.",
+      "(ii) It is too close to the Sun.",
+      "(iii) It lacks a thick atmosphere and liquid water.",
+      "(iv) Its magnetic field is too strong."
+     ],
+     "answer": "(iii) It lacks a thick atmosphere and liquid water.\nLife as we know it needs liquid water and an atmosphere that gives air and protection.",
+     "sources": [
+      "ncert-8-sci-13"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-sci-13-002",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Which of these is an example of geodiversity?",
+     "options": [
+      "(i) Variety of bird chirping in a forest.",
+      "(ii) Different landforms like mountains, valleys, and deserts.",
+      "(iii) Changing weather during monsoons.",
+      "(iv) Number of different types of fish in a pond."
+     ],
+     "answer": "(ii) Different landforms like mountains, valleys, and deserts.\nGeodiversity is the variety of non-living features of the Earth such as landforms, rocks and soils.",
+     "sources": [
+      "ncert-8-sci-13"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-sci-13-003",
+     "marks": 1,
+     "type": "mcq",
+     "q": "If the Earth were smaller with the same density, what might happen to its atmosphere?",
+     "options": [
+      "(i) It would become thicker and hotter.",
+      "(ii) It would escape into space due to weaker gravity.",
+      "(iii) It would become frozen.",
+      "(iv) It would cause stronger winds."
+     ],
+     "answer": "(ii) It would escape into space due to weaker gravity.\nA smaller Earth would have less gravity and could not hold the gases around it.",
+     "sources": [
+      "ncert-8-sci-13"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-sci-13-004",
+     "marks": 1,
+     "type": "mcq",
+     "q": "In sexual reproduction, why are offspring different from their parents?",
+     "options": [
+      "(i) They grow in different climates.",
+      "(ii) They eat different food.",
+      "(iii) They acquire new instructions after birth.",
+      "(iv) They get mixed instructions (genes) from both parents."
+     ],
+     "answer": "(iv) They get mixed instructions (genes) from both parents.\nThe offspring gets a new combination of genes from the two parents.",
+     "sources": [
+      "ncert-8-sci-13"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-sci-13-005",
+     "marks": 3,
+     "type": "short",
+     "q": "You notice tiny green plants growing in cracks on your school wall after the monsoon. Where do you think the seeds came from? What conditions helped these plants grow there?",
+     "answer": "The seeds were carried by wind, water, birds or animals and lodged in the cracks (seed dispersal).\nMonsoon rain gave water and moisture; a little soil or dust in the cracks gave nutrients; the warm temperature and sunlight helped germination and growth.",
+     "sources": [
+      "ncert-8-sci-13"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-sci-13-006",
+     "marks": 5,
+     "type": "long",
+     "q": "A city has recently cut down a large patch of forest to build new roads and buildings. Discuss the possible effects this could have on the local climate and biodiversity. How might this affect water availability or quality in the area?",
+     "answer": "Climate: fewer trees means less shade and less transpiration, so the area becomes hotter, rainfall may fall, and more carbon dioxide remains in the air.\nBiodiversity: plants and animals lose their habitat and food, so many species decline or leave.\nWater: tree roots hold the soil and help rainwater seep in; without them there is more runoff, soil erosion, floods and a lower groundwater level, and the soil washed into rivers makes water dirty.",
+     "sources": [
+      "ncert-8-sci-13"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-sci-13-007",
+     "marks": 5,
+     "type": "long",
+     "q": "A friend says, \"The Earth has always had climate changes in the past, so today's global warming is nothing new.\" How would you respond using what you have learnt in this and other chapters of your science book?",
+     "answer": "The Earth's climate has changed naturally in the past, but those changes took thousands to millions of years.\nToday's warming is very fast and is mainly caused by human activities such as burning fossil fuels, cutting forests and industry, which add greenhouse gases like carbon dioxide.\nThe result is rising temperature, melting ice, sea level rise and unpredictable weather, giving living things too little time to adapt.\nSo it is new in speed and cause, and we need to reduce emissions and protect forests.",
+     "sources": [
+      "ncert-8-sci-13"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-sci-13-008",
+     "marks": 5,
+     "type": "long",
+     "q": "Imagine Earth's magnetic field suddenly disappeared. What kinds of problems could arise for life on Earth? Explain.",
+     "answer": "The magnetic field shields the Earth from harmful charged particles of the solar wind and cosmic rays.\nWithout it, these particles could strip away the atmosphere over time and reach the surface, harming living things and increasing radiation and cancer risk.\nSatellites, power grids and communication systems could be damaged.\nAnimals such as birds and turtles that use the magnetic field for navigation would get lost.",
+     "sources": [
+      "ncert-8-sci-13"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-sci-13-009",
+     "marks": 5,
+     "type": "long",
+     "q": "You are tasked with designing a new settlement for humans on Mars. Name three things you would need to recreate from Earth to support human life there. Which of these do you think is the hardest to replicate, and why?",
+     "answer": "Three needs: breathable air (oxygen and a pressurised atmosphere), liquid water, and food with a suitable temperature and shelter.\nThe hardest is a protective atmosphere (with a magnetic field), because Mars cannot hold a thick atmosphere and we would have to create sealed habitats, which is costly and difficult.\n(Another good answer is producing food and water, with reasons.)",
+     "sources": [
+      "ncert-8-sci-13"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-sci-13-010",
+     "marks": 3,
+     "type": "short",
+     "q": "In a village, the temperature has been increasing and rainfall has become unpredictable over the past few years. What could be causing this change? Suggest two ways the village could adapt to these new conditions.",
+     "answer": "The cause is global warming and climate change due to greenhouse gases from burning fossil fuels, deforestation and pollution.\nAdaptations: conserve water by rainwater harvesting and drip irrigation; grow drought-resistant crops and plant more trees.",
+     "sources": [
+      "ncert-8-sci-13"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-sci-13-011",
+     "marks": 5,
+     "type": "long",
+     "q": "If there were no atmosphere on the Earth, would it affect life, temperature, and water on the planet? Explain.",
+     "answer": "Life: there would be no air to breathe and no ozone layer to block harmful ultraviolet rays, so life could not survive.\nTemperature: the atmosphere traps heat and spreads it; without it days would be extremely hot and nights extremely cold.\nWater: with no air pressure and a thin cover, water would evaporate or freeze and there would be no rain or clouds, so liquid water could not stay on the surface.",
+     "sources": [
+      "ncert-8-sci-13"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-sci-13-012",
+     "marks": 5,
+     "type": "long",
+     "q": "Discuss five examples of vegetative propagation.",
+     "answer": "Vegetative propagation is the growth of a new plant from a part of a parent plant such as a stem, root or leaf, without seeds.\n1. Potato: new plants grow from the buds (eyes) on the tuber.\n2. Rose: a stem cutting grows roots and becomes a new plant.\n3. Bryophyllum: plantlets grow on the edges of the leaf.\n4. Grass or mint: runners (stems growing along the ground) form new plants at the nodes.\n5. Sweet potato or ginger: roots or rhizomes give new plants.\n(Sugarcane and banana are also examples.)",
+     "sources": [
+      "ncert-8-sci-13"
+     ],
+     "asked": 1
+    }
+   ]
+  }
+ ]
+}

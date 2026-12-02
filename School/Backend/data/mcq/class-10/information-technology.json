@@ -1,0 +1,1949 @@
+{
+ "class": "10",
+ "subject": "Information Technology",
+ "questions": [
+  {
+   "id": "10-it-mcq-01-001",
+   "chapterNo": 1,
+   "chapterTitle": "Employability Skills",
+   "topicTitle": "Communication",
+   "stem": "A technician explains a fault to a customer using heavy technical jargon, and the customer cannot follow. Which barrier to communication is this?",
+   "options": [
+    {
+     "text": "Linguistic barrier",
+     "distractorNote": ""
+    },
+    {
+     "text": "Physical barrier",
+     "distractorNote": "Physical barriers are noise, distance or poor equipment, not the choice of words."
+    },
+    {
+     "text": "Cultural barrier",
+     "distractorNote": "A cultural barrier comes from differing customs, not from technical vocabulary."
+    },
+    {
+     "text": "Emotional barrier",
+     "distractorNote": "Nothing in the situation involves feelings blocking the message."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Words the listener does not understand block the message; this is a language (linguistic) barrier.",
+   "keyConcept": "Use words the receiver understands.",
+   "difficulty": 1
+  },
+  {
+   "id": "10-it-mcq-01-002",
+   "chapterNo": 1,
+   "chapterTitle": "Employability Skills",
+   "topicTitle": "Communication",
+   "stem": "During an online meeting the audio keeps breaking up because of a poor network. This is an example of a",
+   "options": [
+    {
+     "text": "cultural barrier",
+     "distractorNote": "No difference in customs or etiquette is involved."
+    },
+    {
+     "text": "physical barrier",
+     "distractorNote": ""
+    },
+    {
+     "text": "linguistic barrier",
+     "distractorNote": "The language used is understood; the channel is the problem."
+    },
+    {
+     "text": "psychological barrier",
+     "distractorNote": "The problem is the medium, not anyone's state of mind."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Noise, a weak signal or faulty equipment interferes with the channel, which is a physical barrier.",
+   "keyConcept": "Physical barriers come from the environment or equipment.",
+   "difficulty": 1
+  },
+  {
+   "id": "10-it-mcq-01-003",
+   "chapterNo": 1,
+   "chapterTitle": "Employability Skills",
+   "topicTitle": "Communication",
+   "stem": "A message states the date, time, venue and contact person for an event so the receiver needs no further questions. Which 'C' of effective communication does it show?",
+   "options": [
+    {
+     "text": "Conciseness",
+     "distractorNote": "Conciseness means using few words, not including every needed detail."
+    },
+    {
+     "text": "Courtesy",
+     "distractorNote": "Courtesy is about respectful tone."
+    },
+    {
+     "text": "Completeness",
+     "distractorNote": ""
+    },
+    {
+     "text": "Correctness",
+     "distractorNote": "Correctness is about accurate facts and grammar."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "A complete message gives the receiver all the information needed to act on it.",
+   "keyConcept": "A complete message answers the receiver's likely questions.",
+   "difficulty": 2
+  },
+  {
+   "id": "10-it-mcq-01-004",
+   "chapterNo": 1,
+   "chapterTitle": "Employability Skills",
+   "topicTitle": "Communication",
+   "stem": "In the communication cycle, the receiver's reply or reaction to the sender's message is called",
+   "options": [
+    {
+     "text": "encoding",
+     "distractorNote": "Encoding is the sender turning the idea into a message."
+    },
+    {
+     "text": "channel",
+     "distractorNote": "The channel is the medium that carries the message."
+    },
+    {
+     "text": "noise",
+     "distractorNote": "Noise is anything that disturbs the message."
+    },
+    {
+     "text": "feedback",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Feedback is the response that tells the sender whether the message was understood.",
+   "keyConcept": "Feedback completes the communication cycle.",
+   "difficulty": 1
+  },
+  {
+   "id": "10-it-mcq-01-005",
+   "chapterNo": 1,
+   "chapterTitle": "Employability Skills",
+   "topicTitle": "Communication",
+   "stem": "Which of these shows active listening?",
+   "options": [
+    {
+     "text": "Paying full attention and then paraphrasing the speaker's main point",
+     "distractorNote": ""
+    },
+    {
+     "text": "Planning your reply while the speaker is still talking",
+     "distractorNote": "This divides attention, so you miss part of the message."
+    },
+    {
+     "text": "Checking your phone while nodding",
+     "distractorNote": "Nodding without attention is not listening."
+    },
+    {
+     "text": "Interrupting to correct small errors",
+     "distractorNote": "Interruptions break the speaker's flow and show impatience."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Active listening means attending fully and confirming understanding, for example by paraphrasing.",
+   "keyConcept": "Listen to understand, not just to reply.",
+   "difficulty": 1
+  },
+  {
+   "id": "10-it-mcq-01-006",
+   "chapterNo": 1,
+   "chapterTitle": "Employability Skills",
+   "topicTitle": "Communication",
+   "stem": "Maintaining eye contact, sitting upright and smiling while speaking are examples of",
+   "options": [
+    {
+     "text": "written communication",
+     "distractorNote": "Nothing is written down."
+    },
+    {
+     "text": "non-verbal communication",
+     "distractorNote": ""
+    },
+    {
+     "text": "verbal communication",
+     "distractorNote": "Verbal communication uses spoken or written words."
+    },
+    {
+     "text": "formal communication",
+     "distractorNote": "Formality is about the setting, not body language."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Body language, posture and facial expressions form non-verbal communication.",
+   "keyConcept": "Body language carries meaning without words.",
+   "difficulty": 1
+  },
+  {
+   "id": "10-it-mcq-01-007",
+   "chapterNo": 1,
+   "chapterTitle": "Employability Skills",
+   "topicTitle": "Communication",
+   "stem": "Expressing your opinion clearly and respectfully, without hurting or ignoring others, is called",
+   "options": [
+    {
+     "text": "aggressive communication",
+     "distractorNote": "Aggressive speech pushes your view by hurting others."
+    },
+    {
+     "text": "passive communication",
+     "distractorNote": "Passive speech avoids stating your opinion at all."
+    },
+    {
+     "text": "assertive communication",
+     "distractorNote": ""
+    },
+    {
+     "text": "informal communication",
+     "distractorNote": "Informal refers to a casual setting, not to respect for others."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "Assertiveness balances honesty about your view with respect for the other person.",
+   "keyConcept": "Be firm and respectful together.",
+   "difficulty": 2
+  },
+  {
+   "id": "10-it-mcq-01-008",
+   "chapterNo": 1,
+   "chapterTitle": "Employability Skills",
+   "topicTitle": "Self-management",
+   "stem": "Kiran writes a daily to-do list, ranks the tasks by urgency and finishes each before its deadline. Which skill is he showing?",
+   "options": [
+    {
+     "text": "Public speaking",
+     "distractorNote": "No speaking to an audience is involved."
+    },
+    {
+     "text": "Entrepreneurship",
+     "distractorNote": "He is not starting a business."
+    },
+    {
+     "text": "Conflict resolution",
+     "distractorNote": "No disagreement is being settled."
+    },
+    {
+     "text": "Time management",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Planning and prioritising tasks to meet deadlines is time management, a part of self-management.",
+   "keyConcept": "Plan, prioritise, then finish on time.",
+   "difficulty": 1
+  },
+  {
+   "id": "10-it-mcq-01-009",
+   "chapterNo": 1,
+   "chapterTitle": "Employability Skills",
+   "topicTitle": "Self-management",
+   "stem": "A student says 'I scored low in this test, but I will study the mistakes and try again.' This shows",
+   "options": [
+    {
+     "text": "a positive attitude",
+     "distractorNote": ""
+    },
+    {
+     "text": "self-reliance only",
+     "distractorNote": "Self-reliance is working independently; the key idea here is outlook toward failure."
+    },
+    {
+     "text": "stress",
+     "distractorNote": "The student is responding calmly, not showing stress symptoms."
+    },
+    {
+     "text": "a linguistic barrier",
+     "distractorNote": "The statement has nothing to do with language."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Treating failure as a chance to learn reflects a positive attitude.",
+   "keyConcept": "A positive attitude turns setbacks into lessons.",
+   "difficulty": 1
+  },
+  {
+   "id": "10-it-mcq-01-010",
+   "chapterNo": 1,
+   "chapterTitle": "Employability Skills",
+   "topicTitle": "Self-management",
+   "stem": "Knowing your own strengths, weaknesses, values and emotions is called",
+   "options": [
+    {
+     "text": "self-reliance",
+     "distractorNote": "Self-reliance is the ability to work independently."
+    },
+    {
+     "text": "self-awareness",
+     "distractorNote": ""
+    },
+    {
+     "text": "self-motivation",
+     "distractorNote": "Self-motivation is the inner drive to act toward goals."
+    },
+    {
+     "text": "self-discipline",
+     "distractorNote": "Self-discipline is controlling actions to stay on course."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Self-awareness is understanding yourself, the first step toward managing yourself.",
+   "keyConcept": "Know yourself first.",
+   "difficulty": 2
+  },
+  {
+   "id": "10-it-mcq-01-011",
+   "chapterNo": 1,
+   "chapterTitle": "Employability Skills",
+   "topicTitle": "Self-management",
+   "stem": "A student studies hard because she enjoys learning and finds the subject interesting, not for rewards or fear of marks. Her motivation is",
+   "options": [
+    {
+     "text": "extrinsic (external)",
+     "distractorNote": "Extrinsic motivation comes from rewards or pressure."
+    },
+    {
+     "text": "compulsory",
+     "distractorNote": "Nothing forces her to study."
+    },
+    {
+     "text": "intrinsic (internal)",
+     "distractorNote": ""
+    },
+    {
+     "text": "temporary",
+     "distractorNote": "Nothing in the case suggests the drive will fade."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "Intrinsic motivation comes from within, from interest and enjoyment.",
+   "keyConcept": "Intrinsic motivation comes from inside.",
+   "difficulty": 2
+  },
+  {
+   "id": "10-it-mcq-01-012",
+   "chapterNo": 1,
+   "chapterTitle": "Employability Skills",
+   "topicTitle": "Self-management",
+   "stem": "Which of these is a healthy way to handle stress?",
+   "options": [
+    {
+     "text": "Skipping meals to save time",
+     "distractorNote": "This harms health and raises stress."
+    },
+    {
+     "text": "Staying awake all night to finish work",
+     "distractorNote": "Lack of sleep increases stress."
+    },
+    {
+     "text": "Avoiding all friends and family",
+     "distractorNote": "Isolation usually worsens stress."
+    },
+    {
+     "text": "Regular exercise, enough sleep and talking to someone you trust",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Exercise, rest and sharing worries help the body and mind recover from stress.",
+   "keyConcept": "Rest and support reduce stress.",
+   "difficulty": 1
+  },
+  {
+   "id": "10-it-mcq-01-013",
+   "chapterNo": 1,
+   "chapterTitle": "Employability Skills",
+   "topicTitle": "Entrepreneurship",
+   "stem": "Which of these is a benefit of entrepreneurship for society?",
+   "options": [
+    {
+     "text": "It creates jobs and new products and services",
+     "distractorNote": ""
+    },
+    {
+     "text": "It reduces the choice available to consumers",
+     "distractorNote": "Entrepreneurs usually add choice."
+    },
+    {
+     "text": "It increases unemployment",
+     "distractorNote": "Businesses hire people, so employment goes up."
+    },
+    {
+     "text": "It discourages innovation",
+     "distractorNote": "Entrepreneurship rewards new ideas."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "New businesses employ people, offer new goods and services and add to the economy.",
+   "keyConcept": "Entrepreneurs create jobs and value.",
+   "difficulty": 1
+  },
+  {
+   "id": "10-it-mcq-01-014",
+   "chapterNo": 1,
+   "chapterTitle": "Employability Skills",
+   "topicTitle": "Entrepreneurship",
+   "stem": "Priya spots a need no one has met and builds a new service around it. Which entrepreneurial quality is most visible?",
+   "options": [
+    {
+     "text": "Following existing routines exactly",
+     "distractorNote": "Routine copying is not creating something new."
+    },
+    {
+     "text": "Innovation and creativity",
+     "distractorNote": ""
+    },
+    {
+     "text": "Avoiding all risk",
+     "distractorNote": "Entrepreneurs take calculated risks."
+    },
+    {
+     "text": "Depending on others for every decision",
+     "distractorNote": "Entrepreneurs show initiative and self-reliance."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Seeing a gap and creating a new solution is innovation.",
+   "keyConcept": "Entrepreneurs turn gaps into opportunities.",
+   "difficulty": 2
+  },
+  {
+   "id": "10-it-mcq-01-015",
+   "chapterNo": 1,
+   "chapterTitle": "Employability Skills",
+   "topicTitle": "Entrepreneurship",
+   "stem": "Running your own tailoring shop, rather than working for a company, is an example of",
+   "options": [
+    {
+     "text": "wage employment",
+     "distractorNote": "Wage employment means working for a salary under an employer."
+    },
+    {
+     "text": "unemployment",
+     "distractorNote": "A shop owner is working."
+    },
+    {
+     "text": "self-employment",
+     "distractorNote": ""
+    },
+    {
+     "text": "part-time internship",
+     "distractorNote": "An internship is a short training placement."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "Working for yourself in your own business is self-employment.",
+   "keyConcept": "Self-employed people are their own bosses.",
+   "difficulty": 1
+  },
+  {
+   "id": "10-it-mcq-01-016",
+   "chapterNo": 1,
+   "chapterTitle": "Employability Skills",
+   "topicTitle": "Sustainable development",
+   "stem": "Sustainable development means meeting the needs of the present",
+   "options": [
+    {
+     "text": "by using up all resources quickly",
+     "distractorNote": "Using up resources leaves nothing for the future."
+    },
+    {
+     "text": "only in rich countries",
+     "distractorNote": "Sustainable development is a global aim."
+    },
+    {
+     "text": "by stopping all economic growth",
+     "distractorNote": "It balances growth with the environment, not a halt."
+    },
+    {
+     "text": "without compromising the ability of future generations to meet theirs",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "The standard definition links today's needs to the future generations' needs.",
+   "keyConcept": "Use resources so the future is not harmed.",
+   "difficulty": 2
+  },
+  {
+   "id": "10-it-mcq-01-017",
+   "chapterNo": 1,
+   "chapterTitle": "Employability Skills",
+   "topicTitle": "Sustainable development",
+   "stem": "Among the UN Sustainable Development Goals, Goal 5 is",
+   "options": [
+    {
+     "text": "Gender Equality",
+     "distractorNote": ""
+    },
+    {
+     "text": "Zero Hunger",
+     "distractorNote": "Zero Hunger is Goal 2."
+    },
+    {
+     "text": "Quality Education",
+     "distractorNote": "Quality Education is Goal 4."
+    },
+    {
+     "text": "Reduced Inequalities",
+     "distractorNote": "Reduced Inequalities is Goal 10."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "SDG 5 aims to achieve gender equality and empower women and girls.",
+   "keyConcept": "SDG 5 is Gender Equality.",
+   "difficulty": 3
+  },
+  {
+   "id": "10-it-mcq-01-018",
+   "chapterNo": 1,
+   "chapterTitle": "Employability Skills",
+   "topicTitle": "Communication",
+   "stem": "Which of these is an example of written communication?",
+   "options": [
+    {
+     "text": "Giving a talk at a school assembly",
+     "distractorNote": "A talk is spoken, so it is verbal and oral."
+    },
+    {
+     "text": "Sending a formal email with a clear subject line",
+     "distractorNote": ""
+    },
+    {
+     "text": "Nodding in agreement during a discussion",
+     "distractorNote": "A nod is a gesture, which is non-verbal."
+    },
+    {
+     "text": "Explaining a task over a phone call",
+     "distractorNote": "A phone call is spoken communication."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Emails, letters and reports use written words, so they are written communication.",
+   "keyConcept": "Written communication uses written words.",
+   "difficulty": 1
+  },
+  {
+   "id": "10-it-mcq-02-001",
+   "chapterNo": 2,
+   "chapterTitle": "Digital Documentation Advanced",
+   "topicTitle": "Styles",
+   "stem": "Which function key opens the Styles sidebar deck in LibreOffice Writer?",
+   "options": [
+    {
+     "text": "F5",
+     "distractorNote": "F5 opens the Navigator."
+    },
+    {
+     "text": "F7",
+     "distractorNote": "F7 starts spelling check."
+    },
+    {
+     "text": "F11",
+     "distractorNote": ""
+    },
+    {
+     "text": "F12",
+     "distractorNote": "F12 applies numbering."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "F11 opens the Styles deck, where paragraph, character and page styles are listed.",
+   "keyConcept": "F11 opens the Styles deck.",
+   "difficulty": 1
+  },
+  {
+   "id": "10-it-mcq-02-002",
+   "chapterNo": 2,
+   "chapterTitle": "Digital Documentation Advanced",
+   "topicTitle": "Styles",
+   "stem": "A style that is applied to a few selected words inside a paragraph, such as making them bold and red, is a",
+   "options": [
+    {
+     "text": "paragraph style",
+     "distractorNote": "A paragraph style formats the whole paragraph."
+    },
+    {
+     "text": "page style",
+     "distractorNote": "A page style controls margins, headers and footers."
+    },
+    {
+     "text": "frame style",
+     "distractorNote": "A frame style formats frames and objects."
+    },
+    {
+     "text": "character style",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Character styles format selected text within a paragraph.",
+   "keyConcept": "Character style = selected text; paragraph style = whole paragraph.",
+   "difficulty": 1
+  },
+  {
+   "id": "10-it-mcq-02-003",
+   "chapterNo": 2,
+   "chapterTitle": "Digital Documentation Advanced",
+   "topicTitle": "Templates",
+   "stem": "The file extension of a LibreOffice Writer template is",
+   "options": [
+    {
+     "text": "*.ott",
+     "distractorNote": ""
+    },
+    {
+     "text": "*.odt",
+     "distractorNote": "*.odt is an ordinary Writer document."
+    },
+    {
+     "text": "*.ots",
+     "distractorNote": "*.ots is a Calc template."
+    },
+    {
+     "text": "*.otp",
+     "distractorNote": "*.otp is an Impress template."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Writer templates are saved as .ott; spreadsheet templates are .ots and presentation templates .otp.",
+   "keyConcept": "Writer template = .ott.",
+   "difficulty": 2
+  },
+  {
+   "id": "10-it-mcq-02-004",
+   "chapterNo": 2,
+   "chapterTitle": "Digital Documentation Advanced",
+   "topicTitle": "Table of Contents",
+   "stem": "To insert a table of contents, the Writer menu used is",
+   "options": [
+    {
+     "text": "Format",
+     "distractorNote": "Format is for formatting text, paragraphs and styles."
+    },
+    {
+     "text": "Insert",
+     "distractorNote": ""
+    },
+    {
+     "text": "Tools",
+     "distractorNote": "Tools holds spelling, macros and options."
+    },
+    {
+     "text": "View",
+     "distractorNote": "View controls how the document is displayed."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "The command is Insert > Table of Contents and Index > Table of Contents, Index or Bibliography.",
+   "keyConcept": "ToC lives under the Insert menu.",
+   "difficulty": 1
+  },
+  {
+   "id": "10-it-mcq-02-005",
+   "chapterNo": 2,
+   "chapterTitle": "Digital Documentation Advanced",
+   "topicTitle": "Table of Contents",
+   "stem": "A new Heading 1 section is added after the ToC was created. How can the ToC be refreshed?",
+   "options": [
+    {
+     "text": "Press F11",
+     "distractorNote": "F11 only opens the Styles deck."
+    },
+    {
+     "text": "Choose Format > Clear Direct Formatting",
+     "distractorNote": "This removes manual formatting, not ToC entries."
+    },
+    {
+     "text": "Right-click the ToC and choose Update Index",
+     "distractorNote": ""
+    },
+    {
+     "text": "Choose Tools > Word Count",
+     "distractorNote": "Word Count only shows statistics."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "The ToC does not update itself; Update Index (or Tools > Update > All Indexes and Tables) rebuilds it.",
+   "keyConcept": "Update the ToC after changing headings.",
+   "difficulty": 2
+  },
+  {
+   "id": "10-it-mcq-02-006",
+   "chapterNo": 2,
+   "chapterTitle": "Digital Documentation Advanced",
+   "topicTitle": "Mail Merge",
+   "stem": "A school wants to print one invitation letter, each addressed to a different parent from a list. Which feature should it use?",
+   "options": [
+    {
+     "text": "Fill Format",
+     "distractorNote": "Fill Format copies formatting, not data."
+    },
+    {
+     "text": "Track Changes",
+     "distractorNote": "Track Changes records edits."
+    },
+    {
+     "text": "Table of Contents",
+     "distractorNote": "A ToC lists headings."
+    },
+    {
+     "text": "Mail Merge",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Mail Merge combines one letter with a data source to produce a personalised copy for each record.",
+   "keyConcept": "Mail merge = one letter + a list of records.",
+   "difficulty": 1
+  },
+  {
+   "id": "10-it-mcq-02-007",
+   "chapterNo": 2,
+   "chapterTitle": "Digital Documentation Advanced",
+   "topicTitle": "Mail Merge",
+   "stem": "Which menu path starts the Mail Merge Wizard in Writer?",
+   "options": [
+    {
+     "text": "Tools > Mail Merge Wizard",
+     "distractorNote": ""
+    },
+    {
+     "text": "Format > Mail Merge",
+     "distractorNote": "Format has no such option."
+    },
+    {
+     "text": "Insert > Mail Merge",
+     "distractorNote": "Insert has fields and objects, but not the wizard."
+    },
+    {
+     "text": "File > Print Merge",
+     "distractorNote": "No such command exists."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "The wizard is opened from the Tools menu.",
+   "keyConcept": "Mail Merge Wizard is in Tools.",
+   "difficulty": 2
+  },
+  {
+   "id": "10-it-mcq-02-008",
+   "chapterNo": 2,
+   "chapterTitle": "Digital Documentation Advanced",
+   "topicTitle": "Mail Merge",
+   "stem": "In a mail merge, the file holding the names and addresses of the recipients is called the",
+   "options": [
+    {
+     "text": "main document",
+     "distractorNote": "The main document is the letter with the merge fields."
+    },
+    {
+     "text": "data source",
+     "distractorNote": ""
+    },
+    {
+     "text": "template",
+     "distractorNote": "A template provides a ready-made layout."
+    },
+    {
+     "text": "style sheet",
+     "distractorNote": "A style sheet is a set of formats."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "The data source supplies the values that fill the merge fields in the main document.",
+   "keyConcept": "Main document + data source.",
+   "difficulty": 2
+  },
+  {
+   "id": "10-it-mcq-02-009",
+   "chapterNo": 2,
+   "chapterTitle": "Digital Documentation Advanced",
+   "topicTitle": "Images and objects",
+   "stem": "Which Anchor setting makes an image move with the text as if it were one character of that line?",
+   "options": [
+    {
+     "text": "To page",
+     "distractorNote": "The image stays fixed on the page."
+    },
+    {
+     "text": "To paragraph",
+     "distractorNote": "The image stays with the paragraph but not inline with the text."
+    },
+    {
+     "text": "As character",
+     "distractorNote": ""
+    },
+    {
+     "text": "To frame",
+     "distractorNote": "The image attaches to a frame."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "As character places the image inline, so it moves like a letter when text is added.",
+   "keyConcept": "Anchor 'As character' = inline image.",
+   "difficulty": 3
+  },
+  {
+   "id": "10-it-mcq-02-010",
+   "chapterNo": 2,
+   "chapterTitle": "Digital Documentation Advanced",
+   "topicTitle": "Images and objects",
+   "stem": "Which Image toolbar Colour mode turns a coloured picture into shades of grey?",
+   "options": [
+    {
+     "text": "Watermark",
+     "distractorNote": "Watermark makes the image faint and washed out."
+    },
+    {
+     "text": "Black/White",
+     "distractorNote": "Black/White gives only two tones."
+    },
+    {
+     "text": "Standard",
+     "distractorNote": "Standard keeps the original colours."
+    },
+    {
+     "text": "Greyscale",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Greyscale maps all colours to shades of grey.",
+   "keyConcept": "Greyscale = grey tones.",
+   "difficulty": 1
+  },
+  {
+   "id": "10-it-mcq-02-011",
+   "chapterNo": 2,
+   "chapterTitle": "Digital Documentation Advanced",
+   "topicTitle": "Images and objects",
+   "stem": "A group of shapes has been drawn. Which key enters the group so one shape can be edited without ungrouping?",
+   "options": [
+    {
+     "text": "F3",
+     "distractorNote": ""
+    },
+    {
+     "text": "F2",
+     "distractorNote": "F2 opens the formula bar in Writer tables."
+    },
+    {
+     "text": "F4",
+     "distractorNote": "F4 opens the Data Sources panel; it does not enter a group."
+    },
+    {
+     "text": "F6",
+     "distractorNote": "F6 moves focus between window areas."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "F3 enters the selected group; Ctrl+F3 exits it.",
+   "keyConcept": "F3 enters a group.",
+   "difficulty": 3
+  },
+  {
+   "id": "10-it-mcq-02-012",
+   "chapterNo": 2,
+   "chapterTitle": "Digital Documentation Advanced",
+   "topicTitle": "Track changes",
+   "stem": "Which Writer command records every edit made to a document so a reviewer can accept or reject it later?",
+   "options": [
+    {
+     "text": "Edit > Track Changes > Show",
+     "distractorNote": "Show only displays changes already recorded."
+    },
+    {
+     "text": "Edit > Track Changes > Record Changes",
+     "distractorNote": ""
+    },
+    {
+     "text": "Tools > Word Count",
+     "distractorNote": "Word Count only shows statistics."
+    },
+    {
+     "text": "View > Styles",
+     "distractorNote": "This opens the styles list."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Record Changes (Ctrl+Shift+C) tracks edits; Manage then accepts or rejects them.",
+   "keyConcept": "Record changes before editing a shared document.",
+   "difficulty": 2
+  },
+  {
+   "id": "10-it-mcq-03-001",
+   "chapterNo": 3,
+   "chapterTitle": "Electronic Spreadsheet",
+   "topicTitle": "Consolidate",
+   "stem": "Which menu path opens the Consolidate dialog in LibreOffice Calc?",
+   "options": [
+    {
+     "text": "Tools > Consolidate",
+     "distractorNote": "Tools has Goal Seek and Scenarios, not Consolidate."
+    },
+    {
+     "text": "Sheet > Consolidate",
+     "distractorNote": "The Sheet menu manages sheets."
+    },
+    {
+     "text": "Data > Consolidate",
+     "distractorNote": ""
+    },
+    {
+     "text": "Insert > Consolidate",
+     "distractorNote": "Insert adds objects, not data operations."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "Consolidate combines data from several ranges and is found in the Data menu.",
+   "keyConcept": "Consolidate = Data menu.",
+   "difficulty": 1
+  },
+  {
+   "id": "10-it-mcq-03-002",
+   "chapterNo": 3,
+   "chapterTitle": "Electronic Spreadsheet",
+   "topicTitle": "Consolidate",
+   "stem": "Three branches keep their monthly sales in identical ranges on three sheets. To get the total for each product on a fourth sheet, the Function chosen in Consolidate should be",
+   "options": [
+    {
+     "text": "Count",
+     "distractorNote": "Count would give how many entries, not the total."
+    },
+    {
+     "text": "Average",
+     "distractorNote": "Average gives the mean, not the total."
+    },
+    {
+     "text": "Max",
+     "distractorNote": "Max gives only the highest figure."
+    },
+    {
+     "text": "Sum",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Choosing Sum adds the corresponding cells of all source ranges.",
+   "keyConcept": "The Function box decides how ranges are combined.",
+   "difficulty": 2
+  },
+  {
+   "id": "10-it-mcq-03-003",
+   "chapterNo": 3,
+   "chapterTitle": "Electronic Spreadsheet",
+   "topicTitle": "Subtotals",
+   "stem": "Before applying Data > Subtotals to group sales by 'Department', the best step is to",
+   "options": [
+    {
+     "text": "sort the data by the Department column",
+     "distractorNote": ""
+    },
+    {
+     "text": "merge all the Department cells",
+     "distractorNote": "Merged cells break the data range."
+    },
+    {
+     "text": "delete the header row",
+     "distractorNote": "Headers help Calc name the groups."
+    },
+    {
+     "text": "convert the sheet to text",
+     "distractorNote": "This is not needed and removes formulas."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Sorting brings equal values together so each group gets one subtotal.",
+   "keyConcept": "Sort first, then subtotal.",
+   "difficulty": 2
+  },
+  {
+   "id": "10-it-mcq-03-004",
+   "chapterNo": 3,
+   "chapterTitle": "Electronic Spreadsheet",
+   "topicTitle": "Goal Seek",
+   "stem": "In Goal Seek, the cell whose value Calc changes to reach the target is called the",
+   "options": [
+    {
+     "text": "formula cell",
+     "distractorNote": "The formula cell holds the formula whose result you want to reach."
+    },
+    {
+     "text": "variable cell",
+     "distractorNote": ""
+    },
+    {
+     "text": "target cell",
+     "distractorNote": "The target value is the number you want, not the cell that changes."
+    },
+    {
+     "text": "result cell",
+     "distractorNote": "This is not a Goal Seek field."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Goal Seek asks for Formula cell, Target value and Variable cell; only the variable cell is changed.",
+   "keyConcept": "Goal Seek changes one input to hit a target.",
+   "difficulty": 2
+  },
+  {
+   "id": "10-it-mcq-03-005",
+   "chapterNo": 3,
+   "chapterTitle": "Electronic Spreadsheet",
+   "topicTitle": "Goal Seek",
+   "stem": "Cell B1 contains =4*A1+10 and A1 holds 5. Goal Seek is run with B1 as formula cell, target value 50 and A1 as variable cell. What value will A1 take?",
+   "options": [
+    {
+     "text": "8",
+     "distractorNote": "4×8+10 = 42, not 50."
+    },
+    {
+     "text": "12",
+     "distractorNote": "4×12+10 = 58, not 50."
+    },
+    {
+     "text": "10",
+     "distractorNote": ""
+    },
+    {
+     "text": "15",
+     "distractorNote": "4×15+10 = 70, not 50."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "4×A1+10 = 50 gives 4×A1 = 40, so A1 = 10.",
+   "keyConcept": "Goal Seek solves a formula backwards for one input.",
+   "difficulty": 2
+  },
+  {
+   "id": "10-it-mcq-03-006",
+   "chapterNo": 3,
+   "chapterTitle": "Electronic Spreadsheet",
+   "topicTitle": "What-if analysis",
+   "stem": "The Scenarios command in Calc is found at",
+   "options": [
+    {
+     "text": "Data > Scenarios",
+     "distractorNote": "The Data menu has Consolidate and Subtotals, not Scenarios."
+    },
+    {
+     "text": "Sheet > Scenarios",
+     "distractorNote": "The Sheet menu manages sheets."
+    },
+    {
+     "text": "Insert > Scenarios",
+     "distractorNote": "Insert adds objects and cells."
+    },
+    {
+     "text": "Tools > Scenarios",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Select the changing cells, then use Tools > Scenarios to create a named scenario.",
+   "keyConcept": "Scenarios are in the Tools menu.",
+   "difficulty": 1
+  },
+  {
+   "id": "10-it-mcq-03-007",
+   "chapterNo": 3,
+   "chapterTitle": "Electronic Spreadsheet",
+   "topicTitle": "What-if analysis",
+   "stem": "A manager wants to compare best-case, expected and worst-case sales by changing the same input cells on one sheet. The most suitable tool is",
+   "options": [
+    {
+     "text": "Scenarios",
+     "distractorNote": ""
+    },
+    {
+     "text": "Goal Seek",
+     "distractorNote": "Goal Seek finds one input for one target."
+    },
+    {
+     "text": "Consolidate",
+     "distractorNote": "Consolidate combines data from ranges."
+    },
+    {
+     "text": "Subtotals",
+     "distractorNote": "Subtotals group and total sorted data."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Each scenario stores a different set of values for the same cells and can be switched on demand.",
+   "keyConcept": "Scenarios store alternative sets of input values.",
+   "difficulty": 2
+  },
+  {
+   "id": "10-it-mcq-03-008",
+   "chapterNo": 3,
+   "chapterTitle": "Electronic Spreadsheet",
+   "topicTitle": "What-if analysis",
+   "stem": "Which tool shows the result of a formula for many different input values at once, such as EMI at several interest rates?",
+   "options": [
+    {
+     "text": "Tools > Goal Seek",
+     "distractorNote": "Goal Seek answers for one target only."
+    },
+    {
+     "text": "Data > Multiple Operations",
+     "distractorNote": ""
+    },
+    {
+     "text": "Data > Subtotals",
+     "distractorNote": "Subtotals group sorted rows."
+    },
+    {
+     "text": "Tools > Track Changes",
+     "distractorNote": "Track Changes records edits."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Multiple Operations fills a table with formula results for a range of input values.",
+   "keyConcept": "Multiple Operations = many inputs in one table.",
+   "difficulty": 3
+  },
+  {
+   "id": "10-it-mcq-03-009",
+   "chapterNo": 3,
+   "chapterTitle": "Electronic Spreadsheet",
+   "topicTitle": "What-if analysis",
+   "stem": "A problem has several variable cells and conditions that must be met, such as a budget limit. Which tool is suited to it?",
+   "options": [
+    {
+     "text": "Goal Seek",
+     "distractorNote": "Goal Seek changes only one variable cell."
+    },
+    {
+     "text": "Subtotals",
+     "distractorNote": "Subtotals do not optimise values."
+    },
+    {
+     "text": "Solver",
+     "distractorNote": ""
+    },
+    {
+     "text": "Consolidate",
+     "distractorNote": "Consolidate only combines data."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "Solver handles several variables and constraints; Goal Seek handles one.",
+   "keyConcept": "Solver is the multi-variable Goal Seek.",
+   "difficulty": 3
+  },
+  {
+   "id": "10-it-mcq-03-010",
+   "chapterNo": 3,
+   "chapterTitle": "Electronic Spreadsheet",
+   "topicTitle": "Macros",
+   "stem": "Macro security in LibreOffice is set at",
+   "options": [
+    {
+     "text": "File > Properties > Security",
+     "distractorNote": "File Properties shows document details."
+    },
+    {
+     "text": "Data > Validity > Security",
+     "distractorNote": "Validity limits cell entries."
+    },
+    {
+     "text": "Sheet > Protect Macros",
+     "distractorNote": "The Sheet menu has no such command."
+    },
+    {
+     "text": "Tools > Options > LibreOffice > Security > Macro Security",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "The Macro Security button in Options controls whether macros from untrusted sources can run.",
+   "keyConcept": "Set macro security in Tools > Options.",
+   "difficulty": 3
+  },
+  {
+   "id": "10-it-mcq-03-011",
+   "chapterNo": 3,
+   "chapterTitle": "Electronic Spreadsheet",
+   "topicTitle": "Macros",
+   "stem": "Which statement best describes a macro?",
+   "options": [
+    {
+     "text": "A saved set of actions that can be replayed with one command",
+     "distractorNote": ""
+    },
+    {
+     "text": "A formula that returns text",
+     "distractorNote": "Formulas are cell functions, not saved actions."
+    },
+    {
+     "text": "A chart type in Calc",
+     "distractorNote": "Charts display data."
+    },
+    {
+     "text": "A way to protect a sheet with a password",
+     "distractorNote": "This is sheet protection."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "A macro stores a sequence of commands and runs it again whenever needed.",
+   "keyConcept": "Macros automate repetitive work.",
+   "difficulty": 1
+  },
+  {
+   "id": "10-it-mcq-03-012",
+   "chapterNo": 3,
+   "chapterTitle": "Electronic Spreadsheet",
+   "topicTitle": "Sharing and track changes",
+   "stem": "Which Calc command starts recording the edits made by each user?",
+   "options": [
+    {
+     "text": "Edit > Track Changes > Show",
+     "distractorNote": "Show only displays changes already recorded."
+    },
+    {
+     "text": "Edit > Track Changes > Record Changes",
+     "distractorNote": ""
+    },
+    {
+     "text": "Edit > Track Changes > Manage",
+     "distractorNote": "Manage lets you accept or reject recorded changes."
+    },
+    {
+     "text": "Edit > Track Changes > Comment",
+     "distractorNote": "This adds a note to a change."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Record Changes begins tracking; Manage then handles accepting or rejecting.",
+   "keyConcept": "Record, then manage.",
+   "difficulty": 2
+  },
+  {
+   "id": "10-it-mcq-03-013",
+   "chapterNo": 3,
+   "chapterTitle": "Electronic Spreadsheet",
+   "topicTitle": "Sharing and track changes",
+   "stem": "Meera has the report and the data sheet in the same folder. She wants links between the files to keep working after she moves the whole folder to another computer. Which hyperlink type should she use?",
+   "options": [
+    {
+     "text": "Absolute hyperlink",
+     "distractorNote": "An absolute path breaks if the folder location changes."
+    },
+    {
+     "text": "External web hyperlink",
+     "distractorNote": "This points to a web address."
+    },
+    {
+     "text": "Relative hyperlink",
+     "distractorNote": ""
+    },
+    {
+     "text": "Mail hyperlink",
+     "distractorNote": "This opens an email message."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "A relative link records the path from the current file, so it works wherever the folder is moved.",
+   "keyConcept": "Relative links survive moving a folder.",
+   "difficulty": 2
+  },
+  {
+   "id": "10-it-mcq-03-014",
+   "chapterNo": 3,
+   "chapterTitle": "Electronic Spreadsheet",
+   "topicTitle": "Consolidate",
+   "stem": "Which statements about Consolidate in Calc are correct? I. It is opened from the Data menu. II. It can combine ranges from different sheets. III. 'Link to source data' keeps the result updated. IV. It works only on text data.",
+   "options": [
+    {
+     "text": "I and IV only",
+     "distractorNote": "IV is false; Consolidate works on numeric data using a function such as Sum."
+    },
+    {
+     "text": "II and IV only",
+     "distractorNote": "I and III are also true."
+    },
+    {
+     "text": "I, II, III and IV",
+     "distractorNote": "IV is false."
+    },
+    {
+     "text": "I, II and III only",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Consolidate is in the Data menu, combines ranges (even from other sheets) and, with linking, updates when the sources change; it works on numbers.",
+   "keyConcept": "Consolidate: numeric ranges, Data menu, optional link.",
+   "difficulty": 3
+  },
+  {
+   "id": "10-it-mcq-03-015",
+   "chapterNo": 3,
+   "chapterTitle": "Electronic Spreadsheet",
+   "topicTitle": "What-if analysis",
+   "stem": "Assertion (A): Scenarios let a Calc user store several sets of input values for the same cells.\nReason (R): Each scenario can be switched on to show its own results in the sheet.",
+   "options": [
+    {
+     "text": "Both A and R are true and R is the correct explanation of A",
+     "distractorNote": ""
+    },
+    {
+     "text": "Both A and R are true but R is not the correct explanation of A",
+     "distractorNote": "R describes how the stored sets are used, which is the explanation of A."
+    },
+    {
+     "text": "A is true but R is false",
+     "distractorNote": "R is true: a scenario can be applied to show its values."
+    },
+    {
+     "text": "A is false but R is true",
+     "distractorNote": "A is true: multiple value sets can be stored."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "A scenario stores a named set of values for the same cells; switching it on shows that set's results, which is why several sets can be kept.",
+   "keyConcept": "A scenario = a named set of values.",
+   "difficulty": 3
+  },
+  {
+   "id": "10-it-mcq-04-001",
+   "chapterNo": 4,
+   "chapterTitle": "Database Management",
+   "topicTitle": "Keys",
+   "stem": "Which field is the best choice for the primary key of a Student table?",
+   "options": [
+    {
+     "text": "Student name",
+     "distractorNote": "Two students can share a name."
+    },
+    {
+     "text": "Admission number",
+     "distractorNote": ""
+    },
+    {
+     "text": "Class",
+     "distractorNote": "Many students are in the same class."
+    },
+    {
+     "text": "City",
+     "distractorNote": "Many students live in the same city."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "A primary key must be unique for every record; the admission number is.",
+   "keyConcept": "A primary key is unique and never repeated.",
+   "difficulty": 1
+  },
+  {
+   "id": "10-it-mcq-04-002",
+   "chapterNo": 4,
+   "chapterTitle": "Database Management",
+   "topicTitle": "Keys",
+   "stem": "A field in one table that refers to the primary key of another table is called a",
+   "options": [
+    {
+     "text": "composite key",
+     "distractorNote": "A composite key combines several fields in one table."
+    },
+    {
+     "text": "alternate key",
+     "distractorNote": "An alternate key is a candidate key not chosen as primary key."
+    },
+    {
+     "text": "foreign key",
+     "distractorNote": ""
+    },
+    {
+     "text": "index key",
+     "distractorNote": "An index only speeds up searching."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "A foreign key links a record to a record in another table.",
+   "keyConcept": "Foreign key = reference to another table's primary key.",
+   "difficulty": 2
+  },
+  {
+   "id": "10-it-mcq-04-003",
+   "chapterNo": 4,
+   "chapterTitle": "Database Management",
+   "topicTitle": "Relationships",
+   "stem": "In LibreOffice Base, relationships between tables are defined using",
+   "options": [
+    {
+     "text": "Insert > Relationships",
+     "distractorNote": "Insert is not used for this in Base."
+    },
+    {
+     "text": "Edit > Relationships",
+     "distractorNote": "Edit manages objects, not relationships."
+    },
+    {
+     "text": "View > Relationships",
+     "distractorNote": "View changes the display only."
+    },
+    {
+     "text": "Tools > Relationships",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Tools > Relationships opens the window where tables are added and joined.",
+   "keyConcept": "Relationships live in the Tools menu.",
+   "difficulty": 2
+  },
+  {
+   "id": "10-it-mcq-04-004",
+   "chapterNo": 4,
+   "chapterTitle": "Database Management",
+   "topicTitle": "Relationships",
+   "stem": "One class has many students, and each student belongs to one class. This relationship is",
+   "options": [
+    {
+     "text": "one-to-many",
+     "distractorNote": ""
+    },
+    {
+     "text": "one-to-one",
+     "distractorNote": "One-to-one would mean each class has just one student."
+    },
+    {
+     "text": "many-to-many",
+     "distractorNote": "Each student belongs to only one class."
+    },
+    {
+     "text": "many-to-one only for classes",
+     "distractorNote": "The relationship is one class to many students."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "A single record on one side matches many records on the other.",
+   "keyConcept": "Class to students is one-to-many.",
+   "difficulty": 2
+  },
+  {
+   "id": "10-it-mcq-04-005",
+   "chapterNo": 4,
+   "chapterTitle": "Database Management",
+   "topicTitle": "Data types",
+   "stem": "Which Base field type suits a column holding fees with decimals, such as 1250.50?",
+   "options": [
+    {
+     "text": "Text [VARCHAR]",
+     "distractorNote": "Text cannot be used for calculations."
+    },
+    {
+     "text": "Decimal [DECIMAL]",
+     "distractorNote": ""
+    },
+    {
+     "text": "Boolean [BOOLEAN]",
+     "distractorNote": "Boolean stores only Yes or No."
+    },
+    {
+     "text": "Date [DATE]",
+     "distractorNote": "Date stores calendar dates."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Decimal stores numbers with fractional parts.",
+   "keyConcept": "Choose the type to match the data.",
+   "difficulty": 2
+  },
+  {
+   "id": "10-it-mcq-04-006",
+   "chapterNo": 4,
+   "chapterTitle": "Database Management",
+   "topicTitle": "Queries and SQL",
+   "stem": "To write an SQL statement directly in LibreOffice Base, the user chooses",
+   "options": [
+    {
+     "text": "Create Query in Design View",
+     "distractorNote": "Design View uses a graphical grid."
+    },
+    {
+     "text": "Use Wizard to Create Query",
+     "distractorNote": "The wizard builds a query by steps."
+    },
+    {
+     "text": "Create Query in SQL View",
+     "distractorNote": ""
+    },
+    {
+     "text": "Create Report in Design View",
+     "distractorNote": "This is for reports."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "SQL View accepts typed SQL statements.",
+   "keyConcept": "SQL View = type your own SQL.",
+   "difficulty": 1
+  },
+  {
+   "id": "10-it-mcq-04-007",
+   "chapterNo": 4,
+   "chapterTitle": "Database Management",
+   "topicTitle": "Queries and SQL",
+   "stem": "Which SQL clause limits the rows returned to those meeting a condition?",
+   "options": [
+    {
+     "text": "ORDER BY",
+     "distractorNote": "ORDER BY sorts rows."
+    },
+    {
+     "text": "FROM",
+     "distractorNote": "FROM names the table."
+    },
+    {
+     "text": "INSERT",
+     "distractorNote": "INSERT adds new rows."
+    },
+    {
+     "text": "WHERE",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "WHERE filters records, e.g. SELECT * FROM Student WHERE Class = '10'.",
+   "keyConcept": "WHERE filters; ORDER BY sorts.",
+   "difficulty": 1
+  },
+  {
+   "id": "10-it-mcq-04-008",
+   "chapterNo": 4,
+   "chapterTitle": "Database Management",
+   "topicTitle": "Queries and SQL",
+   "stem": "What does SELECT Name FROM Student ORDER BY Marks DESC; return?",
+   "options": [
+    {
+     "text": "Student names, from highest marks to lowest",
+     "distractorNote": ""
+    },
+    {
+     "text": "Student names, from lowest marks to highest",
+     "distractorNote": "ASC gives that order; DESC reverses it."
+    },
+    {
+     "text": "Marks only, sorted by name",
+     "distractorNote": "Name is the column selected, not Marks."
+    },
+    {
+     "text": "Only the student with the highest marks",
+     "distractorNote": "There is no limit on rows."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "DESC sorts in descending order of Marks.",
+   "keyConcept": "DESC = high to low.",
+   "difficulty": 2
+  },
+  {
+   "id": "10-it-mcq-04-009",
+   "chapterNo": 4,
+   "chapterTitle": "Database Management",
+   "topicTitle": "Queries and SQL",
+   "stem": "In an SQL query, WHERE Name LIKE 'A%' returns the records whose Name",
+   "options": [
+    {
+     "text": "ends with the letter A",
+     "distractorNote": "'A%' puts A at the start; '%A' would end with it."
+    },
+    {
+     "text": "starts with the letter A",
+     "distractorNote": ""
+    },
+    {
+     "text": "contains only the letter A",
+     "distractorNote": "% stands for any characters after A."
+    },
+    {
+     "text": "is exactly A",
+     "distractorNote": "That would need Name = 'A'."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "% is a wildcard standing for any run of characters.",
+   "keyConcept": "% = any characters.",
+   "difficulty": 2
+  },
+  {
+   "id": "10-it-mcq-04-010",
+   "chapterNo": 4,
+   "chapterTitle": "Database Management",
+   "topicTitle": "Reports",
+   "stem": "Which Base object presents selected data in a neat, printable layout, with headings and groups?",
+   "options": [
+    {
+     "text": "Table",
+     "distractorNote": "A table stores the data."
+    },
+    {
+     "text": "Form",
+     "distractorNote": "A form is for entering and viewing records."
+    },
+    {
+     "text": "Report",
+     "distractorNote": ""
+    },
+    {
+     "text": "Query",
+     "distractorNote": "A query selects data but is not a formatted printout."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "A report formats data for printing or viewing.",
+   "keyConcept": "Report = formatted output.",
+   "difficulty": 1
+  },
+  {
+   "id": "10-it-mcq-04-011",
+   "chapterNo": 4,
+   "chapterTitle": "Database Management",
+   "topicTitle": "Database basics",
+   "stem": "Which statements are correct? I. A table stores data in rows and columns. II. A row is a record and a column is a field. III. A query stores the data permanently. IV. A form can be used to enter data into a table.",
+   "options": [
+    {
+     "text": "I and III only",
+     "distractorNote": "III is false; a query only retrieves data."
+    },
+    {
+     "text": "II, III and IV only",
+     "distractorNote": "I is also true, and III is false."
+    },
+    {
+     "text": "I, II, III and IV",
+     "distractorNote": "III is false."
+    },
+    {
+     "text": "I, II and IV only",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Tables hold the data, a query only retrieves it and a form lets users enter it.",
+   "keyConcept": "Tables store; queries retrieve; forms enter data.",
+   "difficulty": 2
+  },
+  {
+   "id": "10-it-mcq-04-012",
+   "chapterNo": 4,
+   "chapterTitle": "Database Management",
+   "topicTitle": "Keys",
+   "stem": "Assertion (A): A primary key field cannot hold duplicate values.\nReason (R): A primary key uniquely identifies each record in a table.",
+   "options": [
+    {
+     "text": "Both A and R are true and R is the correct explanation of A",
+     "distractorNote": ""
+    },
+    {
+     "text": "Both A and R are true but R is not the correct explanation of A",
+     "distractorNote": "Duplicates would defeat the purpose in R."
+    },
+    {
+     "text": "A is true but R is false",
+     "distractorNote": "R is true."
+    },
+    {
+     "text": "A is false but R is true",
+     "distractorNote": "A is true."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Since the key must identify each record uniquely, no two records may share a value.",
+   "keyConcept": "Primary key = unique identifier.",
+   "difficulty": 3
+  },
+  {
+   "id": "10-it-mcq-05-001",
+   "chapterNo": 5,
+   "chapterTitle": "Maintain Healthy, Safe and Secure Working Environment",
+   "topicTitle": "Network security",
+   "stem": "A firewall is a security system that",
+   "options": [
+    {
+     "text": "increases the speed of the internet",
+     "distractorNote": "Speed depends on bandwidth."
+    },
+    {
+     "text": "monitors and filters incoming and outgoing network traffic",
+     "distractorNote": ""
+    },
+    {
+     "text": "stores backup copies of files",
+     "distractorNote": "Backups are separate."
+    },
+    {
+     "text": "repairs damaged files automatically",
+     "distractorNote": "A firewall does not repair files."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "A firewall allows or blocks traffic using security rules.",
+   "keyConcept": "Firewall = traffic filter.",
+   "difficulty": 1
+  },
+  {
+   "id": "10-it-mcq-05-002",
+   "chapterNo": 5,
+   "chapterTitle": "Maintain Healthy, Safe and Secure Working Environment",
+   "topicTitle": "Internet security",
+   "stem": "An email that looks like it is from a bank asks you to click a link and enter your password. This attack is called",
+   "options": [
+    {
+     "text": "spamming",
+     "distractorNote": "Spam is unwanted bulk email; here, the aim is stealing information."
+    },
+    {
+     "text": "cyberbullying",
+     "distractorNote": "Bullying aims to harass a person."
+    },
+    {
+     "text": "phishing",
+     "distractorNote": ""
+    },
+    {
+     "text": "encryption",
+     "distractorNote": "Encryption protects data."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "Phishing uses fake messages or sites to steal passwords and other private data.",
+   "keyConcept": "Never share credentials via links in email.",
+   "difficulty": 1
+  },
+  {
+   "id": "10-it-mcq-05-003",
+   "chapterNo": 5,
+   "chapterTitle": "Maintain Healthy, Safe and Secure Working Environment",
+   "topicTitle": "Internet security",
+   "stem": "Which of these is the strongest password?",
+   "options": [
+    {
+     "text": "rahul2010",
+     "distractorNote": "A name and birth year are easy to guess."
+    },
+    {
+     "text": "12345678",
+     "distractorNote": "Common numeric sequences are cracked quickly."
+    },
+    {
+     "text": "password",
+     "distractorNote": "It is the most common password."
+    },
+    {
+     "text": "Tr#9kP!2vQ",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "A strong password mixes upper and lower case letters, digits and symbols and has no personal information.",
+   "keyConcept": "Mix character types; avoid personal details.",
+   "difficulty": 2
+  },
+  {
+   "id": "10-it-mcq-05-004",
+   "chapterNo": 5,
+   "chapterTitle": "Maintain Healthy, Safe and Secure Working Environment",
+   "topicTitle": "Internet security",
+   "stem": "A program that attaches itself to a legitimate file and spreads when that file is run is a",
+   "options": [
+    {
+     "text": "virus",
+     "distractorNote": ""
+    },
+    {
+     "text": "firewall",
+     "distractorNote": "A firewall protects, not harms."
+    },
+    {
+     "text": "browser",
+     "distractorNote": "A browser is for web access."
+    },
+    {
+     "text": "router",
+     "distractorNote": "A router forwards network data."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "A virus needs a host program or file to spread.",
+   "keyConcept": "Virus = harmful program that attaches to files.",
+   "difficulty": 1
+  },
+  {
+   "id": "10-it-mcq-05-005",
+   "chapterNo": 5,
+   "chapterTitle": "Maintain Healthy, Safe and Secure Working Environment",
+   "topicTitle": "Networking",
+   "stem": "A network that connects computers within a single school building is a",
+   "options": [
+    {
+     "text": "WAN",
+     "distractorNote": "A WAN covers wide areas such as countries."
+    },
+    {
+     "text": "LAN",
+     "distractorNote": ""
+    },
+    {
+     "text": "MAN",
+     "distractorNote": "A MAN covers a city."
+    },
+    {
+     "text": "VPN",
+     "distractorNote": "A VPN is a private connection over the internet."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "A LAN covers a small area such as a building or campus.",
+   "keyConcept": "LAN = small area.",
+   "difficulty": 1
+  },
+  {
+   "id": "10-it-mcq-05-006",
+   "chapterNo": 5,
+   "chapterTitle": "Maintain Healthy, Safe and Secure Working Environment",
+   "topicTitle": "Networking",
+   "stem": "For a home Wi-Fi network, which option gives the best protection?",
+   "options": [
+    {
+     "text": "Leaving it open with no password",
+     "distractorNote": "Anyone could use it and see traffic."
+    },
+    {
+     "text": "Using WEP with a short key",
+     "distractorNote": "WEP is outdated and easy to break."
+    },
+    {
+     "text": "WPA2 encryption with a strong password",
+     "distractorNote": ""
+    },
+    {
+     "text": "Hiding the router in a cupboard",
+     "distractorNote": "Physical hiding does not stop access."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "WPA2 encrypts traffic and, with a strong passphrase, keeps strangers out.",
+   "keyConcept": "Secure Wi-Fi with WPA2.",
+   "difficulty": 2
+  },
+  {
+   "id": "10-it-mcq-05-007",
+   "chapterNo": 5,
+   "chapterTitle": "Maintain Healthy, Safe and Secure Working Environment",
+   "topicTitle": "Internet safety",
+   "stem": "Repeatedly sending hurtful messages to a classmate on social media is called",
+   "options": [
+    {
+     "text": "netiquette",
+     "distractorNote": "Netiquette means polite online behaviour."
+    },
+    {
+     "text": "blogging",
+     "distractorNote": "Blogging is writing online posts."
+    },
+    {
+     "text": "spamming",
+     "distractorNote": "Spam is unwanted bulk messages."
+    },
+    {
+     "text": "cyberbullying",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Using digital media to harass someone is cyberbullying, a punishable offence.",
+   "keyConcept": "Be respectful online.",
+   "difficulty": 1
+  },
+  {
+   "id": "10-it-mcq-05-008",
+   "chapterNo": 5,
+   "chapterTitle": "Maintain Healthy, Safe and Secure Working Environment",
+   "topicTitle": "Internet safety",
+   "stem": "Which website address shows that the connection is encrypted?",
+   "options": [
+    {
+     "text": "https://",
+     "distractorNote": ""
+    },
+    {
+     "text": "http://",
+     "distractorNote": "HTTP sends data unencrypted."
+    },
+    {
+     "text": "ftp://",
+     "distractorNote": "FTP is for file transfer."
+    },
+    {
+     "text": "www.",
+     "distractorNote": "www is not a security indicator."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "HTTPS uses encryption, usually shown by a padlock icon.",
+   "keyConcept": "HTTPS = encrypted.",
+   "difficulty": 2
+  },
+  {
+   "id": "10-it-mcq-05-009",
+   "chapterNo": 5,
+   "chapterTitle": "Maintain Healthy, Safe and Secure Working Environment",
+   "topicTitle": "Safe workplace",
+   "stem": "An electrical fire breaks out in a computer lab. Which extinguisher is safe to use?",
+   "options": [
+    {
+     "text": "Water extinguisher",
+     "distractorNote": "Water conducts electricity and can cause shock."
+    },
+    {
+     "text": "Carbon dioxide (CO₂) extinguisher",
+     "distractorNote": ""
+    },
+    {
+     "text": "Foam extinguisher",
+     "distractorNote": "Foam contains water and can conduct electricity."
+    },
+    {
+     "text": "Wet cloth",
+     "distractorNote": "This is unsafe near live equipment."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "CO₂ does not conduct electricity and leaves no residue.",
+   "keyConcept": "Never use water on electrical fires.",
+   "difficulty": 2
+  },
+  {
+   "id": "10-it-mcq-05-010",
+   "chapterNo": 5,
+   "chapterTitle": "Maintain Healthy, Safe and Secure Working Environment",
+   "topicTitle": "Internet safety",
+   "stem": "Unwanted bulk email sent to many people, often advertisements, is called",
+   "options": [
+    {
+     "text": "phishing",
+     "distractorNote": "Phishing aims to steal information."
+    },
+    {
+     "text": "malware",
+     "distractorNote": "Malware is harmful software."
+    },
+    {
+     "text": "spam",
+     "distractorNote": ""
+    },
+    {
+     "text": "firewall",
+     "distractorNote": "A firewall is a protective tool."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "Spam is unsolicited bulk email.",
+   "keyConcept": "Spam = unwanted bulk email.",
+   "difficulty": 1
+  }
+ ]
+}

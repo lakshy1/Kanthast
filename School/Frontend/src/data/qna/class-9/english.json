@@ -1,0 +1,3012 @@
+{
+ "class": "9",
+ "subject": "English",
+ "updated": "2026-12-03",
+ "sources": [
+  {
+   "id": "ncert-beehive-9",
+   "kind": "ncert",
+   "year": 2025,
+   "label": "NCERT Beehive, Class IX (Thinking about the text/poem/language, Writing)",
+   "url": "https://ncert.nic.in/textbook.php?iebe1=0-9"
+  },
+  {
+   "id": "ncert-moments-9",
+   "kind": "ncert",
+   "year": 2025,
+   "label": "NCERT Moments, Class IX (Think about it)",
+   "url": "https://ncert.nic.in/textbook.php?iemo1=0-9"
+  }
+ ],
+ "chapters": [
+  {
+   "no": 1,
+   "title": "Grammar",
+   "questions": [
+    {
+     "id": "9-eng-01-001",
+     "marks": 1,
+     "type": "very-short",
+     "q": "Fill in the blank with the most suitable adverb from the box (awfully, sorrowfully, completely, loftily, carefully, differently, quickly, nonchalantly): The report must be read ______ so that performance can be improved.",
+     "answer": "carefully\nThe sentence asks for close, attentive reading, so \"carefully\" fits.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-01-002",
+     "marks": 1,
+     "type": "very-short",
+     "q": "Fill in the blank with the most suitable adverb from the box (awfully, sorrowfully, completely, loftily, carefully, differently, quickly, nonchalantly): At the interview, Sameer answered our questions ______, shrugging his shoulders.",
+     "answer": "nonchalantly\nShrugging the shoulders shows a casual, unconcerned manner.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-01-003",
+     "marks": 1,
+     "type": "very-short",
+     "q": "Fill in the blank with the most suitable adverb from the box (awfully, sorrowfully, completely, loftily, carefully, differently, quickly, nonchalantly): The teacher shook her head ______ when Ravi lied to her.",
+     "answer": "sorrowfully\nShaking the head in sadness shows she was sad, not angry.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-01-004",
+     "marks": 2,
+     "type": "very-short",
+     "q": "Make adverbs from these adjectives: angry, happy, merry, sleepy, easy, noisy, tidy, gloomy.",
+     "answer": "angrily, happily, merrily, sleepily, easily, noisily, tidily, gloomily\nRule: when an adjective ends in -y, change y to i and add -ly.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-01-005",
+     "marks": 2,
+     "type": "very-short",
+     "q": "Complete the following conditional sentences using the correct form of the verb: (a) If I don't go to Anu's party tonight, ______. (b) Unless that little bird flies away quickly, the cat ______.",
+     "answer": "(a) If I don't go to Anu's party tonight, she will feel hurt. (The if-not clause takes the present tense; the result takes the future.)\n(b) Unless that little bird flies away quickly, the cat will catch it.\nAny logical result clause in the future tense is accepted.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-01-006",
+     "marks": 2,
+     "type": "very-short",
+     "q": "Complete each sentence beginning with a to-verb: (a) The school sports team hopes ______. (What does it hope to do?) (b) The authorities permitted us ______. (What did the authorities permit us to do?)",
+     "answer": "(a) The school sports team hopes to win the inter-school trophy.\n(b) The authorities permitted us to use the playground after school.\nEach answer begins with a to-verb (to win, to use) that tells us what is hoped or permitted.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-01-007",
+     "marks": 2,
+     "type": "very-short",
+     "q": "Underline the verbs of reporting in these sentences. (a) Father mentioned that he was going on a holiday. (b) Ratan apologised for coming late to the party. (c) I wondered why he was screaming.",
+     "answer": "(a) mentioned\n(b) apologised\n(c) wondered\nA reporting verb tells us how something was said or thought: to state, apologise, wonder, advise and so on.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-01-008",
+     "marks": 3,
+     "type": "short",
+     "q": "Choose the correct reporting verbs from the box (shouted, replied, remarked, ordered, suggested, were complaining) to fill the blanks: (a) \"I am not afraid,\" ______ the woman. (b) \"Leave me alone,\" my mother ______. (c) The children ______ that the roads were crowded and noisy.",
+     "answer": "(a) replied\n(b) shouted\n(c) were complaining\nThe verb must match the manner of speaking: a calm answer, a loud demand, and a grumble.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-01-009",
+     "marks": 3,
+     "type": "short",
+     "q": "Report these questions using if/whether or why/when/where/how: (a) Meena asked her friend, \"Do you think your teacher will come today?\" (b) David asked his colleague, \"Where will you go this summer?\" (c) She asked me, \"When are we going to leave?\"",
+     "answer": "(a) Meena asked her friend whether/if she thought her teacher would come that day.\n(b) David asked his colleague where he would go that summer.\n(c) She asked me when we were going to leave.\nRules: present tense changes to past, 'today' changes to 'that day', pronouns change as needed.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-01-010",
+     "marks": 3,
+     "type": "short",
+     "q": "Rewrite the sentences, changing the verbs in brackets into the passive form: (a) In yesterday's competition the prizes (give away) by the Principal. (b) Second-hand books (buy and sell) on the pavement every Saturday. (c) Elections to the Lok Sabha (hold) every five years.",
+     "answer": "(a) were given away\n(b) are bought and sold\n(c) are held\nThe passive is formed with a form of 'be' plus the past participle; the tense of 'be' follows the time of the sentence.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-01-011",
+     "marks": 3,
+     "type": "short",
+     "q": "Complete the sentences by filling in a suitable participial phrase using the information in brackets: (a) ______, the firefighters finally put out the fire. (They worked round the clock.) (b) ______, I found myself in Bangalore, instead of Benaras. (I had taken the wrong train.)",
+     "answer": "(a) Working round the clock, the firefighters finally put out the fire.\n(b) Having taken the wrong train, I found myself in Bangalore, instead of Benaras.\nA participial phrase begins with an -ing verb (or 'having' + past participle) and adds information about the subject.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-01-012",
+     "marks": 3,
+     "type": "short",
+     "q": "Rewrite each pair of sentences as one sentence: (a) You have nothing. That makes you very determined. (b) I never thought of quitting. I knew what I wanted.",
+     "answer": "(a) When you have nothing, it makes you very determined.\n(b) I never thought of quitting because I knew what I wanted.\nUse a linking word (when, because) to join the two clauses; the second sentence becomes the clause giving the time or reason.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-01-013",
+     "marks": 3,
+     "type": "short",
+     "q": "Match the phrasal verbs with their meanings: (i) break out (ii) break down (iii) break away (iv) break up (v) break into. Meanings: (a) end a relationship (b) escape from someone's grip (c) stop working (d) start suddenly, usually a fight, war or disease (e) enter illegally.",
+     "answer": "(i) break out - (d) start suddenly\n(ii) break down - (c) stop working\n(iii) break away - (b) escape from someone's grip\n(iv) break up - (a) end a relationship\n(v) break into - (e) enter illegally",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-01-014",
+     "marks": 3,
+     "type": "short",
+     "q": "Form the opposites of these words by adding un-, in-, il-, im- or ir-: adequate, patriotic, logical, legal, regular, possible, responsible, tolerant.",
+     "answer": "inadequate, unpatriotic, illogical, illegal, irregular, impossible, irresponsible, intolerant\nBefore l the prefix is il-, before r it is ir-, before p it is im-.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-01-015",
+     "marks": 3,
+     "type": "short",
+     "q": "Choose the correct word from the pairs in brackets: (a) The (site, cite) of the accident was (ghastly/ghostly). (b) Our college (principle/principal) is very strict. (c) The fog had an adverse (affect/effect) on the traffic.",
+     "answer": "(a) site, ghastly\n(b) principal (the head of an institution; 'principle' is a rule)\n(c) effect (a noun meaning result; 'affect' is a verb)",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-01-016",
+     "marks": 5,
+     "type": "long",
+     "q": "Rewrite the paragraph using the correct form of the verbs given in brackets (simple present passive):\nOil from Seeds: Vegetable oils (make) from seeds and fruits of many plants growing all over the world. Oil (produce) from cotton seeds, groundnuts, soya beans and sunflower seeds. Olive oil (use) for cooking. Olives (shake) from the trees and (gather) up, usually by hand. The olives (ground) to a thick paste.",
+     "answer": "Vegetable oils are made from seeds and fruits of many plants growing all over the world. Oil is produced from cotton seeds, groundnuts, soya beans and sunflower seeds. Olive oil is used for cooking. Olives are shaken from the trees and gathered up, usually by hand. The olives are ground to a thick paste.\nThe process is described in the passive because what is done matters, not who does it.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-01-017",
+     "marks": 5,
+     "type": "long",
+     "q": "Use capital letters, full stops, question marks, commas and inverted commas wherever necessary in the following paragraph:\nan arrogant lion was wandering through the jungle one day he asked the tiger who is stronger than you you O lion replied the tiger who is more fierce than a leopard asked the lion you sir replied the leopard he marched upto an elephant and asked the same question the elephant picked him up in his trunk swung him in the air and threw him down look said the lion there is no need to get mad just because you don't know the answer",
+     "answer": "An arrogant lion was wandering through the jungle one day. He asked the tiger, \"Who is stronger than you?\" \"You, O lion,\" replied the tiger. \"Who is more fierce than a leopard?\" asked the lion. \"You, sir,\" replied the leopard. He marched up to an elephant and asked the same question. The elephant picked him up in his trunk, swung him in the air and threw him down. \"Look,\" said the lion, \"there is no need to get mad just because you don't know the answer.\"\nChecks: capitals at sentence starts, question marks inside quotes, commas before and after reporting clauses.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "title": "Writing Skills",
+   "questions": [
+    {
+     "id": "9-eng-02-001",
+     "marks": 5,
+     "type": "long",
+     "q": "A new revised volume of Isaac Asimov's short stories has just been released. Write a letter to the publisher, Mindfame Private Limited, 1632 Asaf Ali Road, New Delhi, requesting that a set be sent to you by Value Payable Post (VPP), and giving your address.",
+     "answer": "[Sender's address]\n[Date]\nThe Manager\nMindfame Private Limited\n1632 Asaf Ali Road, New Delhi\nDear Sir/Madam,\nI have learnt that a new revised volume of Isaac Asimov's short stories has been released. I would like to order one set. Kindly send it to me by Value Payable Post (VPP) at the address given above, and let me know the amount to be paid on delivery. I shall be grateful for a prompt despatch.\nYours sincerely,\n[Signature and name]\nMarking: correct formal format (addresses, date, salutation, closing), no contractions, clear request for VPP, address given.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-02-002",
+     "marks": 5,
+     "type": "long",
+     "q": "Here are some notes: 21 August 2005 - original handwritten manuscript of Albert Einstein unearthed - by student Rowdy Boeynik in the University of the Netherlands - 16-page document dated 1924 - Einstein's work on behaviour of atoms at low temperature, now known as the Bose-Einstein condensation - to be kept at Leyden University where Einstein got the Nobel Prize. Write a newspaper report in four paragraphs: what was unearthed, who unearthed it and when, what the document contained, where it will be kept.",
+     "answer": "Student Unearths Einstein Manuscript\n21 AUGUST 2005. An original handwritten Albert Einstein manuscript has been unearthed at a university in the Netherlands.\nThe discovery was made by student Rowdy Boeynik while he was researching papers belonging to an old friend of Einstein. Einstein's fingerprints were found on them.\nThe 16-page document, dated 1924, contains Einstein's work on the behaviour of atoms at low temperature, now known as the Bose-Einstein condensation.\nThe manuscript will be kept at Leyden University, where Einstein received the Nobel Prize.\nMarking: headline, dateline, four paragraphs, past tense and passive, facts only.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-02-003",
+     "marks": 5,
+     "type": "long",
+     "q": "\"If you work hard and know where you're going, you'll get there,\" says Evelyn Glennie. Do you think that Evelyn Glennie and Ustad Bismillah Khan both worked hard? Where did they want to go? Answer in two paragraphs, one on each of the two musicians.",
+     "answer": "Evelyn Glennie worked very hard. Though she lost her hearing, she was determined to live a normal life and become a musician. She learnt to feel vibrations through her body, practised for long hours and entered the Royal Academy of Music, aiming to be a solo percussionist.\nUstad Bismillah Khan also worked hard. He practised for hours, even on the banks of the Ganga, and wanted to take the shehnai from temples and weddings to the classical stage. His goal was to master the instrument and make it respected, and he reached it by winning the Bharat Ratna.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-02-004",
+     "marks": 5,
+     "type": "long",
+     "q": "Which of these words would you use to describe Santosh Yadav: contented, determined, resourceful, weak-willed, fearful, independent, polite, adventurous, pessimistic, patient, considerate, persevering? Find reasons in the text and write a couple of paragraphs describing Santosh's character.",
+     "answer": "Santosh Yadav was determined, independent, adventurous and persevering. She chose shorts when other girls wore traditional dresses, and told her parents she would not marry at sixteen. She left home for Delhi to study, which shows courage and independence.\nShe was also considerate and resourceful. On Everest she cared for a dying climber and saved Mohan Singh by sharing her oxygen with him. She scaled Everest twice, which shows her persistence and earned her the Padmashri.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-02-005",
+     "marks": 5,
+     "type": "long",
+     "q": "Has your life been different from or similar to that of Kezia when you were a child? Has your perception about your parents changed now? Write three or four paragraphs (150-200 words) discussing these issues from your own experience.",
+     "answer": "Model answer (opinion-based; any well-organised personal answer earns marks):\nPara 1: As a child I was a little afraid of my father's strictness, as Kezia was, but my parents were affectionate and let me speak freely.\nPara 2: Now I see that their strictness came from concern. I understand the effort they put in every day.\nPara 3: They have become more understanding too; they listen to my views and discuss things with me.\nPara 4: To build a relationship based on understanding, I will talk openly, help at home and share my feelings.\nMarking: relevant content, clear paragraphs, correct grammar, word limit.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-02-006",
+     "marks": 5,
+     "type": "long",
+     "q": "Try to rewrite 'The Snake and the Mirror' without its humour, merely as a frightening incident. What details or parts of the story would you leave out?",
+     "answer": "Leave out: the doctor's vanity before the mirror (shaving, moustache, smile), his plan to marry a fat woman doctor, the joke about the snake admiring itself, the 'thief left my vest' ending and the remarks about the fat wife.\nKeep: the hot night, the rats' sounds, the thud, the cobra landing on his shoulder, its coil around his left arm, his frozen terror and the slow pain, the prayer to God, the snake leaving for the mirror and his escape.\nTone: short sentences, dark description, no jokes.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-02-007",
+     "marks": 3,
+     "type": "short",
+     "q": "Read this description of a newspaper photograph: 'THE FAIREST OF THEM ALL - A monkey preens itself using a piece of mirror, in the Delhi ridge.' Make up a story about what the monkey is thinking, and write a paragraph about it.",
+     "answer": "Model answer: The monkey turned the shiny piece of glass in its hands and saw a face staring back. 'Who is this handsome fellow?' it thought. It smoothed its fur, bared its teeth and admired its bright eyes. 'I am surely the finest monkey on the ridge,' it decided, and sat preening proudly while the others looked on.\nMarking: imaginative, in a humorous tone, in one paragraph.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-02-008",
+     "marks": 3,
+     "type": "short",
+     "q": "Use the sentences 'I was turned to stone' and 'I looked into the mirror and smiled' from 'The Snake and the Mirror'. Say which of them shows that the author (a) was afraid of the snake and (b) was proud of his appearance.",
+     "answer": "(a) 'I was turned to stone' shows fear: he was too terrified to move while the cobra was on his arm.\n(b) 'I looked into the mirror and smiled. It was an attractive smile.' shows pride in his looks; he was admiring himself.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-02-009",
+     "marks": 2,
+     "type": "very-short",
+     "q": "What are the four parts of a formal letter shown in the NCERT format?",
+     "answer": "1. The addresses of the sender and the receiver, with the date\n2. The salutation (e.g. Dear Sir/Madam)\n3. The body of the letter\n4. The closing phrase and signature (Yours sincerely/faithfully)\nA formal letter uses no contractions like 'I've' or 'can't'.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    }
+   ]
+  },
+  {
+   "no": 3,
+   "title": "The Fun They Had",
+   "questions": [
+    {
+     "id": "9-eng-03-001",
+     "marks": 1,
+     "type": "very-short",
+     "q": "How old are Margie and Tommy in 'The Fun They Had'?",
+     "answer": "Margie is eleven years old and Tommy is thirteen.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-03-002",
+     "marks": 1,
+     "type": "very-short",
+     "q": "Had Margie ever seen a book before Tommy found one?",
+     "answer": "No. She had only seen telebooks, whose words move on a screen. Tommy's printed book with still, yellow, crinkly pages was new to her.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-03-003",
+     "marks": 2,
+     "type": "very-short",
+     "q": "What did Margie write in her diary on 17 May 2157?",
+     "answer": "She wrote, \"Today Tommy found a real book!\"\nIt was a very old printed book that Tommy found in his attic.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-03-004",
+     "marks": 2,
+     "type": "very-short",
+     "q": "What subjects did Margie and Tommy learn, and what did Margie's mechanical teacher test her on?",
+     "answer": "They learnt geography, history and arithmetic (adding proper fractions).\nMargie was given test after test in geography and kept doing worse.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-03-005",
+     "marks": 4,
+     "type": "extract",
+     "q": "\"I wouldn't throw it away.\"\n(i) Who says these words?\n(ii) What does 'it' refer to?\n(iii) What is it being compared with by the speaker?",
+     "answer": "(i) Tommy says these words.\n(ii) 'It' refers to the book (a printed paper book).\n(iii) The book is compared with the telebook, which Tommy calls better because one television screen holds a million books and need not be thrown away.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-03-006",
+     "marks": 4,
+     "type": "extract",
+     "q": "\"Sure they had a teacher, but it wasn't a regular teacher. It was a man.\"\n(i) Who does 'they' refer to?\n(ii) What does 'regular' mean here?\n(iii) What is it contrasted with?",
+     "answer": "(i) 'They' refers to the children of the old schools described in the book.\n(ii) 'Regular' means normal or of the usual kind.\n(iii) A human teacher is contrasted with the mechanical teacher, the only kind Margie knew.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-03-007",
+     "marks": 3,
+     "type": "short",
+     "q": "What kind of teachers did Margie and Tommy have?",
+     "answer": "They had mechanical teachers, large black machines with a big screen. Lessons were shown and questions asked on the screen. Homework and tests were fed into a slot in a punch code, and the machine checked the marks quickly.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-03-008",
+     "marks": 3,
+     "type": "short",
+     "q": "Why did Margie's mother send for the County Inspector? What did he do?",
+     "answer": "Margie was doing worse and worse in geography tests, so her mother called the Inspector. He took the teacher apart, put it together again and slowed the geography sector to a ten-year-old's level. He also gave her an apple.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-03-009",
+     "marks": 3,
+     "type": "short",
+     "q": "Did Margie have regular days and hours for school? If so, why?",
+     "answer": "Yes. She had school every day at the same hour except Saturday and Sunday. Her mother believed that little girls learned better if they learned at regular hours, so the mechanical teacher was switched on at a fixed time.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-03-010",
+     "marks": 3,
+     "type": "short",
+     "q": "How does Tommy describe the old kind of school and the old kind of teachers?",
+     "answer": "Tommy says the old school was a special building where all the children of the same age went and learned the same things together. The teachers were men who told them things, gave homework and asked questions; they did not live in the house.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-03-011",
+     "marks": 5,
+     "type": "long",
+     "q": "What are the main features of the mechanical teachers and the schoolrooms that Margie and Tommy have in the story?",
+     "answer": "The mechanical teacher is a large, black, ugly machine with a big screen. It shows lessons and asks questions, and it is placed in a room beside Margie's bedroom.\nHomework and tests are written in a punch code and put into a slot, and the machine marks them at once.\nIt is switched on at fixed hours on weekdays. Each machine is adjusted to the mind of its pupil, and a County Inspector repairs it when it goes wrong. Children learn alone at home, with no classmates or human teacher. Since each child learns alone at home, there are no classmates, so schooling is isolated.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-03-012",
+     "marks": 5,
+     "type": "long",
+     "q": "Why did Margie hate school? Why did she think the old kind of school must have been fun?",
+     "answer": "Margie hated school because her mechanical teacher gave her test after test and she did badly in geography. She had to write homework in a punch code and study alone at fixed hours.\nShe thought the old schools must have been fun because children of the neighbourhood came together, laughed and shouted in the schoolyard and sat in one room. They learned the same things and helped one another with homework. Their teachers were people. She longed for company and said she was 'thinking about the fun they had'. She felt that being with other children and human teachers made learning fun, which is why she kept thinking about the fun they had.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-03-013",
+     "marks": 5,
+     "type": "long",
+     "q": "Do you agree with Margie that schools today are more fun than the school in the story? Give reasons for your answer.",
+     "answer": "Yes, schools today are far more fun than Margie's. Students meet classmates every day, play, laugh and share lunch and homework, which Margie never did.\nTeachers are real people who understand moods, praise, correct and encourage children; a machine cannot do this.\nWe also learn teamwork, sports and cultural activities, which teach life skills.\nTechnology helps today, but it supports, not replaces, the teacher. So school today gives both learning and happiness, as Margie imagined the old school did. In a school like Margie's, students would miss friendship, games and laughter, so I prefer today's schools. Education is joyful when it involves people.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    }
+   ]
+  },
+  {
+   "no": 4,
+   "title": "The Sound of Music",
+   "questions": [
+    {
+     "id": "9-eng-04-001",
+     "marks": 1,
+     "type": "very-short",
+     "q": "How old was Evelyn when she went to the Royal Academy of Music?",
+     "answer": "She was seventeen years old.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-04-002",
+     "marks": 2,
+     "type": "very-short",
+     "q": "When was Evelyn Glennie's deafness first noticed and when was it confirmed?",
+     "answer": "It was first noticed when she was eight and did not respond when her name was called while waiting to play the piano. It was confirmed at eleven, when a specialist found severe nerve damage.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-04-003",
+     "marks": 2,
+     "type": "very-short",
+     "q": "Name the various places and causes for which Evelyn performs.",
+     "answer": "She performs at regular concerts and gives free concerts in prisons and hospitals. She also teaches young musicians and inspires deaf children (the Beethoven Fund for Deaf Children).",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-04-004",
+     "marks": 1,
+     "type": "very-short",
+     "q": "Tick the right answer: The (shehnai, pungi) was a 'reeded noisemaker'.",
+     "answer": "The pungi. Aurangzeb banned it for its shrill sound; the shehnai was a later, improved instrument.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-04-005",
+     "marks": 3,
+     "type": "short",
+     "q": "Who helped Evelyn to continue with music? What did he do and say?",
+     "answer": "Percussionist Ron Forbes spotted her potential. He tuned two large drums to different notes and told her, \"Don't listen through your ears, try to sense it some other way.\" She learnt to feel the sounds in different parts of her body.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-04-006",
+     "marks": 3,
+     "type": "short",
+     "q": "Why did Aurangzeb ban the playing of the pungi?",
+     "answer": "Emperor Aurangzeb banned the pungi in the royal residence because it made a shrill, unpleasant sound. Later a barber improved it, making a pipe with seven holes, and it was named the shehnai because a nai (barber) played it in the Shah's chambers.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-04-007",
+     "marks": 3,
+     "type": "short",
+     "q": "Where was the shehnai played traditionally? How did Bismillah Khan change this?",
+     "answer": "The shehnai was played only in temples and at weddings, and was part of the royal naubat. Bismillah Khan brought it onto the classical stage and into concert halls, and made it a respected solo instrument.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-04-008",
+     "marks": 3,
+     "type": "short",
+     "q": "When and how did Bismillah Khan get his big break?",
+     "answer": "His big break came in 1938 with the opening of All India Radio in Lucknow. He soon became an often-heard shehnai player on radio. Earlier, at fourteen, Ustad Faiyaz Khan had encouraged him at the Allahabad Music Conference.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-04-009",
+     "marks": 3,
+     "type": "short",
+     "q": "Where did Bismillah Khan play the shehnai on 15 August 1947? Why was the event historic?",
+     "answer": "He played Raag Kafi at the Red Fort, Delhi. It was historic because he became the first Indian to greet the free nation with his shehnai, before an audience including Pandit Nehru.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-04-010",
+     "marks": 3,
+     "type": "short",
+     "q": "Why did Bismillah Khan refuse to start a shehnai school in the U.S.A.?",
+     "answer": "A student offered to recreate the temples of Benaras there. Khan asked if he could also transport the River Ganga. He loved Benaras and Dumraon, and could not live away from the Ganga and his homeland.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-04-011",
+     "marks": 5,
+     "type": "long",
+     "q": "How does Evelyn hear music?",
+     "answer": "Evelyn Glennie is profoundly deaf, so she hears music through her whole body. She says that it 'pours in through every part of my body.' It tingles in her skin, cheekbones and hair.\nWhen she plays the xylophone, she feels the sound pass up the stick to her fingertips. She leans against the drums to feel the vibrations flow into her body. On a wooden platform she removes her shoes, so that the vibrations rise through her bare feet and legs.\nRon Forbes taught her this: she can feel the higher drum from the waist up and the lower one from the waist down.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-04-012",
+     "marks": 5,
+     "type": "long",
+     "q": "Find at least two instances in the text which tell you that Bismillah Khan loves India and Benaras. Describe his love for his country in your own words.",
+     "answer": "Bismillah Khan loved Benaras and Dumraon. He said they were the most wonderful towns in the world. Abroad he yearned for Hindustan, in Mumbai he thought only of Benaras and the Ganga, and in Benaras he missed the mattha of Dumraon.\nHe refused to head a shehnai school in the U.S.A., since the Ganga could not be transported.\nHe also said, \"Teach your children music, this is Hindustan's richest tradition.\" He greeted free India from the Red Fort. His love of home and music inspired his art. His devotion to music and to his homeland makes him an inspiration to all.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    }
+   ]
+  },
+  {
+   "no": 5,
+   "title": "The Little Girl",
+   "questions": [
+    {
+     "id": "9-eng-05-001",
+     "marks": 1,
+     "type": "very-short",
+     "q": "Why did the child in 'The Little Girl' stutter in front of her father?",
+     "answer": "Kezia was afraid of her father. She tried so hard to say the words properly that she stuttered only with him, never with others.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-05-002",
+     "marks": 2,
+     "type": "very-short",
+     "q": "Who were the people in Kezia's family?",
+     "answer": "Kezia lived with her father, her mother and her grandmother (Grannie), and there was a cook, Alice, in the house.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-05-003",
+     "marks": 2,
+     "type": "very-short",
+     "q": "What was Kezia's father's routine on Sundays?",
+     "answer": "After lunch on Sundays, he lay stretched on the sofa with a handkerchief over his face and his feet on a cushion, sleeping and snoring. Kezia was sent to have a 'nice talk' with him but could only watch him.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-05-004",
+     "marks": 3,
+     "type": "short",
+     "q": "Why was Kezia afraid of her father?",
+     "answer": "To Kezia he was a figure to be feared and avoided. He was very big, looked at her over his spectacles, scolded her for stuttering and gave only a casual morning kiss. Thinking about him alone was like thinking about a giant.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-05-005",
+     "marks": 3,
+     "type": "short",
+     "q": "In what ways did Kezia's grandmother encourage her to get to know her father better?",
+     "answer": "On Sunday afternoons the grandmother sent her down for a 'nice talk' with her parents. She also suggested making a pin-cushion for his birthday, to bring them closer, and later comforted her when he beat her.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-05-006",
+     "marks": 3,
+     "type": "short",
+     "q": "What was Kezia's father's routine before going to his office and after coming back?",
+     "answer": "Every morning before going to work he gave Kezia a casual kiss and left in his carriage. In the evening he called loudly for tea, his paper and slippers, and had Kezia pull off his boots, asking if she had been good.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-05-007",
+     "marks": 5,
+     "type": "long",
+     "q": "Kezia's efforts to please her father resulted in displeasing him very much. How did this happen?",
+     "answer": "Kezia wanted to give her father a birthday surprise. On her grandmother's advice she stitched a pin-cushion from yellow silk. For stuffing she tore up some sheets of fine paper from her mother's bed-table.\nThose were her father's great speech for the Port Authority. When he learnt of it, he was furious. He dragged her to the dining-room, beat her palms with a ruler and said she must not touch what did not belong to her.\nHer good intention only angered him, as he never listened to her explanation. The story shows how a child's love can be misunderstood by a stern parent.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-05-008",
+     "marks": 5,
+     "type": "long",
+     "q": "Kezia decides that there are 'different kinds of fathers'. What kind of father was Mr Macdonald, and how was he different from Kezia's father?",
+     "answer": "Kezia saw Mr Macdonald, the neighbour, through a gap in the fence. He played tag with his five children, carried baby Mao on his shoulders and allowed his children to hang on to his coat pockets and turn the hose on him. He laughed with them all the time.\nHe was cheerful, playful and affectionate. Kezia's father was strict, distant and stern. He sat reading the paper, scolded her and beat her. This made her decide there were different sorts of fathers. Kezia thus learns that fathers can be warm and playful, and she wishes hers were so. This contrast stirs her longing.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-05-009",
+     "marks": 5,
+     "type": "long",
+     "q": "How does Kezia begin to see her father as a human being who needs her sympathy?",
+     "answer": "When her mother and grandmother go to hospital, Kezia has a nightmare of a butcher. Her father hears her cry, takes her in his arms to his bed and tucks her in. He tells her to rub her feet against his legs to warm them.\nTired from work, he sleeps first. She feels he is 'not so big after all', with no one to look after him. She remembers that she tore up his speech and feels sorry. She feels his heart beating and says, \"What a big heart you've got, Father dear.\" The nightmare thus brings father and daughter close for the first time.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-05-010",
+     "marks": 3,
+     "type": "short",
+     "q": "\"What did God make fathers for?\"\n(i) Who asks this question and why?\n(ii) Who is she speaking to?\n(iii) What does the question show about her feelings?",
+     "answer": "(i) Kezia asks it, sobbing, after her father beat her.\n(ii) She asks her grandmother, who is comforting her.\n(iii) It shows her hurt, fear and bewilderment: she cannot see why fathers are made if they are harsh.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    }
+   ]
+  },
+  {
+   "no": 6,
+   "title": "A Truly Beautiful Mind",
+   "questions": [
+    {
+     "id": "9-eng-06-001",
+     "marks": 1,
+     "type": "very-short",
+     "q": "When and where was Albert Einstein born?",
+     "answer": "Einstein was born on 14 March 1879 in the German city of Ulm.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-06-002",
+     "marks": 2,
+     "type": "very-short",
+     "q": "What did Einstein jokingly call his desk drawer at the patent office? Why?",
+     "answer": "He called it the 'bureau of theoretical physics'. At the Bern patent office he was supposed to assess other people's inventions, but he secretly developed his own ideas and kept his papers in that drawer.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-06-003",
+     "marks": 2,
+     "type": "very-short",
+     "q": "Why did Einstein write a letter to Franklin Roosevelt?",
+     "answer": "The discovery of nuclear fission in Berlin had American physicists afraid that the Nazis could build an atomic bomb. At a colleague's urging, Einstein wrote on 2 August 1939 warning that one such bomb could destroy a whole port.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-06-004",
+     "marks": 3,
+     "type": "short",
+     "q": "How did Einstein react to the bombing of Hiroshima and Nagasaki?",
+     "answer": "He was deeply shaken by the destruction. He wrote a public letter to the United Nations proposing a world government. Over the next decade he campaigned for an end to the arms build-up and for peace and democracy.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-06-005",
+     "marks": 3,
+     "type": "short",
+     "q": "Why does the world remember Einstein as a 'world citizen'?",
+     "answer": "Einstein left Germany when the Nazis came to power and emigrated to the U.S. He proposed a world government and used his popularity to campaign for peace and democracy. He was celebrated as a visionary and world citizen as much as a genius.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-06-006",
+     "marks": 3,
+     "type": "short",
+     "q": "Explain why Einstein left the school in Munich for good.",
+     "answer": "Einstein hated the school's regimentation, the extreme order and discipline, and often clashed with his teachers. At fifteen he felt so stifled that he left the school for good.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-06-007",
+     "marks": 3,
+     "type": "short",
+     "q": "Why did Einstein want to study in Switzerland rather than in Munich?",
+     "answer": "His parents had moved to Milan, leaving him with relatives. He disliked German regimentation, so after prolonged discussion he got his wish to study in German-speaking Switzerland, in a city more liberal than Munich.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-06-008",
+     "marks": 3,
+     "type": "short",
+     "q": "Why did Einstein see in Mileva an ally?",
+     "answer": "Mileva Maric, a clever Serb fellow student in Zurich, shared his love of science. Einstein saw in her an ally against the 'philistines', the people in his family and at the university with whom he was constantly at odds.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-06-009",
+     "marks": 5,
+     "type": "long",
+     "q": "Describe Einstein's childhood and school days. What do they tell you about him?",
+     "answer": "Einstein was born in Ulm in 1879. His mother thought him a freak because his head seemed too large. At two and a half he was still not talking; he spoke late, repeating everything twice. His playmates called him 'Brother Boring' and he played alone, loving mechanical toys.\nA headmaster told his father he would 'never make a success at anything'. At school in Munich he scored good marks but hated regimentation and left at fifteen.\nThey show that he was unusual, an independent thinker who learnt in his own way. His late speech and his unusual mind show a boy who thought in his own way.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-06-010",
+     "marks": 5,
+     "type": "long",
+     "q": "Explain the contribution of Einstein to science and the world, referring to the text 'A Truly Beautiful Mind'.",
+     "answer": "Einstein worked at the patent office in Bern. In 1905 he published his Special Theory of Relativity and the formula E = mc². In 1915 his General Theory of Relativity gave a new interpretation of gravity, proved by an eclipse in 1919. He received the Nobel Prize for Physics in 1921.\nWhen the Nazis came to power he emigrated to the U.S. and warned President Roosevelt about an atomic bomb. After Hiroshima he proposed a world government and campaigned for peace. He died in 1955, celebrated as a visionary and world citizen. His life shows that genius and humanity can go together.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    }
+   ]
+  },
+  {
+   "no": 7,
+   "title": "The Snake and the Mirror",
+   "questions": [
+    {
+     "id": "9-eng-07-001",
+     "marks": 1,
+     "type": "very-short",
+     "q": "What sound did the doctor hear when he opened the door of his room?",
+     "answer": "He heard the familiar sound of rats running about on the beam above, since he and the rats 'shared the room'.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-07-002",
+     "marks": 2,
+     "type": "very-short",
+     "q": "What kind of person is the doctor, in terms of money and possessions?",
+     "answer": "He is a poor young doctor who had just set up practice. He lived in a small rented room without electricity, with sixty rupees, a few clothes and one black coat.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-07-003",
+     "marks": 2,
+     "type": "very-short",
+     "q": "What did the snake do after it looked into the mirror, and how did the doctor escape?",
+     "answer": "The snake unwound itself from his arm and slithered into his lap, then crept onto the table towards the mirror, perhaps to enjoy its reflection at closer quarters. The doctor rose quietly, went out through the veranda, leapt into the yard and ran.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-07-004",
+     "marks": 3,
+     "type": "short",
+     "q": "What did the doctor think of himself when he first smiled and when he smiled again?",
+     "answer": "At first he smiled and thought it an attractive smile, believing himself handsome and important as a bachelor and doctor. Later, trapped by the snake, he saw himself as a poor, foolish, stupid doctor and smiled feebly, forgetting his danger.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-07-005",
+     "marks": 3,
+     "type": "short",
+     "q": "The story is narrated in a humorous way. What contrast does the author present in the kind of person the doctor wants to be and the person he is?",
+     "answer": "The doctor is poor and has hardly any belongings. Yet he dreams of looking handsome, growing a moustache and marrying a rich, fat woman doctor. This contrast between his vain dreams and his real state creates humour.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-07-006",
+     "marks": 3,
+     "type": "short",
+     "q": "Whom does the doctor want to marry, and whom does he actually marry?",
+     "answer": "He wished to marry a rich, fat woman doctor with a good practice, who could not run after him if he made a mistake. He actually married a thin, reedy woman with 'the gift of a sprinter'.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-07-007",
+     "marks": 3,
+     "type": "short",
+     "q": "What humorous thought comes to the doctor's mind about the snake and the mirror?",
+     "answer": "He wonders if the snake is admiring its own beauty, or deciding whether to grow a moustache, use eye shadow and mascara, or wear a vermilion spot on its forehead. This shows his sense of humour even in fear.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-07-008",
+     "marks": 5,
+     "type": "long",
+     "q": "How does the author show the doctor's fear in the story? Which expressions tell you he was frightened?",
+     "answer": "The doctor describes his fear in strong images. 'I was turned to stone' and 'a stone image in the flesh' show that he could not move. The snake's head is 'three or four inches from my face', and the pain in his arm is like a rod of molten fire.\nHe prays, 'O God', and thinks of death four inches away. He does not tremble or cry out, as he has no time.\nHumorous thoughts, such as the snake being vain, relieve the tension. The author thus makes the fear vivid and funny at once. The doctor's stillness even helps him survive, since a movement would have made the snake strike.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-07-009",
+     "marks": 5,
+     "type": "long",
+     "q": "What makes the story 'The Snake and the Mirror' humorous? Give some contrasts between dreams and reality.",
+     "answer": "The story presents a frightening incident humorously. The doctor is a poor man with sixty rupees, yet he fancies himself handsome. He plans a moustache, a smile and a fat, rich wife, but marries a thin, fast-running woman.\nWhile the cobra coils round his arm, he thinks of medicine and the snake admiring its looks in the mirror. After he flees, the thief takes everything but leaves his dirty vest as 'a final insult'.\nThese contrasts between vanity and danger make the story humorous. The contrast between what he dreams and what he really is runs through the story and makes it humorous.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    }
+   ]
+  },
+  {
+   "no": 8,
+   "title": "My Childhood",
+   "questions": [
+    {
+     "id": "9-eng-08-001",
+     "marks": 1,
+     "type": "very-short",
+     "q": "Where was Abdul Kalam's house?",
+     "answer": "His ancestral house, a fairly large pucca house of limestone and brick, was on Mosque Street in the island town of Rameswaram, in the erstwhile Madras State.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-08-002",
+     "marks": 1,
+     "type": "very-short",
+     "q": "How did Abdul Kalam earn his first wages?",
+     "answer": "During the Second World War the train halt at Rameswaram was suspended, so newspaper bundles were thrown from the moving train. Kalam helped his cousin Samsuddin catch them, and earned his first wages.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-08-003",
+     "marks": 2,
+     "type": "very-short",
+     "q": "Who were Abdul Kalam's school friends? What did they later become?",
+     "answer": "His friends were Ramanadha Sastry, Aravindan and Sivaprakasan. Ramanadha Sastry became the priest of the Rameswaram temple, Aravindan went into the business of arranging transport for pilgrims and Sivaprakasan became a catering contractor for the Southern Railways.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-08-004",
+     "marks": 2,
+     "type": "very-short",
+     "q": "Had Kalam earned any money before he got his first wages from the newspapers? In what way?",
+     "answer": "Yes. When the war broke out in 1939 there was a sudden demand for tamarind seeds. He collected them and sold them to a provision shop on Mosque Street, and a day's collection fetched one anna.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-08-005",
+     "marks": 3,
+     "type": "short",
+     "q": "How does the author describe his father, his mother and himself?",
+     "answer": "His father, Jainulabdeen, had little education or wealth but great innate wisdom and true generosity; he was austere and avoided inessential comforts. His mother, Ashiamma, fed more outsiders daily than family. Kalam calls himself a short boy of undistinguished looks, born to tall, handsome parents.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-08-006",
+     "marks": 3,
+     "type": "short",
+     "q": "What characteristics does Kalam say he inherited from his parents?",
+     "answer": "Kalam says he inherited honesty and self-discipline from his father. From his mother he inherited faith in goodness and deep kindness. He adds that every child is born with some inherited traits and is trained by figures of authority such as parents.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-08-007",
+     "marks": 3,
+     "type": "short",
+     "q": "Why did Abdul Kalam want to leave Rameswaram? What did his father say to this?",
+     "answer": "With the war over and freedom near, Kalam wished to study at Ramanathapuram. His father said he knew Kalam had to go away to grow, like a seagull that flies alone across the sun, and quoted Gibran: 'Your children are not your children.'",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-08-008",
+     "marks": 3,
+     "type": "short",
+     "q": "What incident shows how differences can be created and how they can be resolved?",
+     "answer": "A new teacher could not stomach a Hindu priest's son sitting beside a Muslim boy and sent Kalam to the back bench. Lakshmana Sastry told him not to spread social inequality. The teacher regretted it and was reformed.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-08-009",
+     "marks": 5,
+     "type": "long",
+     "q": "'On the whole, the small society of Rameswaram was very rigid in terms of the segregation of different social groups.' Which social groups does the author mention? Were they aware only of differences, or did they share friendships too?",
+     "answer": "The author mentions Muslims and orthodox Hindu Brahmin families. They were identifiable by dress: Kalam wore a cap that marked him as a Muslim, while Ramanadha Sastry wore the sacred thread.\nYet children shared friendships: Kalam's three close friends were Hindu Brahmin boys, and nobody felt any difference. His mother and grandmother told bedtime stories from the Ramayana and the life of the Prophet, and the family arranged boats for the Sita Rama Kalyanam at the Rama Tirtha pond.\nPeople like Lakshmana Sastry and the science teacher Sivasubramania Iyer worked to bridge differences. The incident shows that tolerance is learnt and attitudes can change.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-08-010",
+     "marks": 5,
+     "type": "long",
+     "q": "How does the author describe the small society of Rameswaram? Narrate two incidents that show how differences can be created and how they can be resolved.",
+     "answer": "Rameswaram was a small, rigid society where people kept to their social groups. Muslims, Hindu priests and others lived side by side with distinct customs.\nIncident 1: A new teacher disliked a Muslim boy sitting beside a Brahmin priest's son, and sent Kalam to the back bench. Both boys were deeply hurt.\nIncident 2: Lakshmana Sastry told the teacher not to spread 'the poison of social inequality and communal intolerance' and asked him to apologise or quit. The teacher regretted it and was reformed. Later Sivasubramania Iyer served Kalam food with his own hands, and his wife then also served him in her kitchen.\nThis shows attitudes can change.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-08-011",
+     "marks": 5,
+     "type": "long",
+     "q": "Describe Kalam's parents and his home as portrayed in 'My Childhood'. What does he say he learnt from them?",
+     "answer": "Kalam's father, Jainulabdeen, had neither much formal education nor wealth, but he had great innate wisdom and true generosity of spirit. He was austere and avoided inessential comforts, yet provided every necessity of food, medicine and clothes.\nHis mother, Ashiamma, was an ideal helpmate who fed far more outsiders every day than the family itself.\nThe family lived in a large pucca house of limestone and brick on Mosque Street. Kalam says his childhood was materially and emotionally secure.\nFrom his father he inherited honesty and self-discipline, and from his mother faith in goodness and deep kindness.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    }
+   ]
+  },
+  {
+   "no": 9,
+   "title": "Reach for the Top",
+   "questions": [
+    {
+     "id": "9-eng-09-001",
+     "marks": 1,
+     "type": "very-short",
+     "q": "Who was the only woman in the world to have scaled Mt Everest twice, according to the lesson?",
+     "answer": "Santosh Yadav. She scaled Mt Everest in 1992 and again in 1993, born in Joniyawas, Rewari district, Haryana.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-09-002",
+     "marks": 2,
+     "type": "very-short",
+     "q": "Why was the 'holy man' who gave Santosh's mother his blessings surprised?",
+     "answer": "He assumed the mother wanted a son and blessed her. But the unborn child's grandmother told him that they did not want a son, which surprised him.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-09-003",
+     "marks": 2,
+     "type": "very-short",
+     "q": "When did Santosh leave home for Delhi, and why?",
+     "answer": "She left at sixteen, when girls in her village were married. She wanted a proper education and threatened that she would never marry if she did not get it.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-09-004",
+     "marks": 3,
+     "type": "short",
+     "q": "How did Santosh begin to climb mountains?",
+     "answer": "At Kasturba Hostel in Jaipur, she saw villagers climb a hill in the Aravallis and vanish. She went to find out and met a group of mountaineers who let her join them. They motivated her to take to climbing.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-09-005",
+     "marks": 3,
+     "type": "short",
+     "q": "What incidents during the Everest expedition show Santosh's concern for her team-mates?",
+     "answer": "In 1992, she gave special care to a climber who lay dying at the South Col. She also saved Mohan Singh by sharing her oxygen with him. These showed her concern and team spirit.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-09-006",
+     "marks": 3,
+     "type": "short",
+     "q": "How does Santosh describe her feelings at the summit of Everest?",
+     "answer": "She says it took time for the enormity of the moment to sink in. She unfurled the Indian tricolour and held it aloft on the roof of the world. The feeling was indescribable and she felt great pride.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-09-007",
+     "marks": 3,
+     "type": "short",
+     "q": "Why was Maria Sharapova sent to the United States? Why didn't her mother go with her?",
+     "answer": "She was sent at nine to train in tennis in Florida. Her mother, Yelena, could not go because of visa restrictions and stayed back in Siberia, so Maria was separated from her for two years.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-09-008",
+     "marks": 3,
+     "type": "short",
+     "q": "What motivates Maria Sharapova to keep going?",
+     "answer": "Maria wants to be number one in the world. She works hard and says, 'It's my job.' She also admits money is a motivation, but the dream of being number one is what kept her going through loneliness and hardship.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-09-009",
+     "marks": 5,
+     "type": "long",
+     "q": "Santosh Yadav got into the record books both times she scaled Mt Everest. What were the reasons for this?",
+     "answer": "In 1992 Santosh scaled Everest at barely twenty, becoming the youngest woman in the world to do so.\nIn 1993, within twelve months, she scaled it again as a member of an Indo-Nepalese Women's Expedition. She thus became the only woman in the world to climb Everest twice.\nShe achieved this with an iron will, physical endurance and mental toughness, and with care for others. For her achievements the Government of India awarded her the Padmashri. She showed iron will and endurance, and she cared for others. Her success made her a role model for young girls.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-09-010",
+     "marks": 5,
+     "type": "long",
+     "q": "Compare Santosh Yadav and Maria Sharapova on their humble beginnings, will power and mental toughness.",
+     "answer": "Santosh was born in a village in Haryana, to a family that preferred sons. Maria was born in Siberia and grew up with little money, living far from home.\nSantosh fought for education, left home and earned fees. Maria left her mother at nine for training in the U.S. and lived lonely and poor.\nBoth showed strong will power. Santosh climbed Everest twice, helping others. Maria, mentally tough and hungry to win, became world number one at eighteen.\nBoth were patriotic: Santosh unfurled the tricolour, and Maria proudly kept her Russian citizenship. Both are role models for young girls.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    }
+   ]
+  },
+  {
+   "no": 10,
+   "title": "Kathmandu",
+   "questions": [
+    {
+     "id": "9-eng-10-001",
+     "marks": 1,
+     "type": "very-short",
+     "q": "Name the two temples the author visited in Kathmandu.",
+     "answer": "Pashupatinath temple (sacred to Hindus) and the Baudhnath stupa (the Buddhist shrine).",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-10-002",
+     "marks": 1,
+     "type": "very-short",
+     "q": "What does Vikram Seth compare to the quills of a porcupine?",
+     "answer": "The fifty or sixty bansuris (bamboo flutes) sticking out in all directions from the pole held by the flute seller.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-10-003",
+     "marks": 2,
+     "type": "very-short",
+     "q": "The writer says, \"All this I wash down with Coca Cola.\" What does 'all this' refer to?",
+     "answer": "It refers to the marzipan bar, the roasted corn-on-the-cob rubbed with salt, chilli powder and lemon, the love-story comics and Reader's Digest, with which he indulged himself.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-10-004",
+     "marks": 2,
+     "type": "very-short",
+     "q": "What is the belief at Pashupatinath about the end of Kaliyug?",
+     "answer": "A small shrine half protrudes from the stone platform on the river bank. When it emerges fully, the goddess inside will escape and the evil period of Kaliyug will end on earth.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-10-005",
+     "marks": 3,
+     "type": "short",
+     "q": "What difference does the author note between the flute seller and the other hawkers?",
+     "answer": "The other hawkers shout and push their wares. The flute seller plays slowly and meditatively, and does not shout. He sells casually, as if the sale were incidental, and talks to the fruit seller.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-10-006",
+     "marks": 3,
+     "type": "short",
+     "q": "Pick out three examples of the atmosphere of 'febrile confusion' outside the temple of Pashupatinath.",
+     "answer": "1. Priests, hawkers, devotees, tourists, cows, monkeys, pigeons and dogs roam the grounds.\n2. Worshippers elbow aside those trying to get the priest's attention.\n3. A fight breaks out between two monkeys, and Westerners struggle to enter.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-10-007",
+     "marks": 3,
+     "type": "short",
+     "q": "How does the author describe Kathmandu's busiest streets?",
+     "answer": "The streets are vivid, mercenary and religious. There are small shrines, fruit and flute sellers, shops selling cosmetics, film rolls, chocolate, copper utensils and antiques. Film songs blare, car horns sound, bicycle bells ring and cows low.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-10-008",
+     "marks": 5,
+     "type": "long",
+     "q": "Compare and contrast the atmosphere in and around the Baudhnath shrine with the Pashupatinath temple.",
+     "answer": "Pashupatinath is crowded and noisy. Priests, hawkers, tourists and animals roam the grounds. Worshippers push forward, a fight breaks out between monkeys, and a policeman stops the Westerners from entering. By the river, a corpse is cremated while washerwomen work and children bathe.\nBaudhnath, the Buddhist shrine, is calm. Its large white dome is ringed by a road with small shops, many owned by Tibetan immigrants. There are no crowds, and it is a haven of quietness amid the busy streets. The writer thus shows two sides of Kathmandu: the busy, noisy outer life and the calm of Buddhist stillness.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-10-009",
+     "marks": 5,
+     "type": "long",
+     "q": "\"To hear any flute is to be drawn into the commonality of all mankind.\" Why does the author say this?",
+     "answer": "Vikram Seth says every culture has its flute: the reed neh, the recorder, the Japanese shakuhachi, the Indian bansuri, and South American and Chinese flutes. Each has its own fingering and range and its own associations.\nYet any flute is close to the human voice in its phrases and sentences. It is moved by living breath and must pause to breathe, as we do.\nThe sound is at once universal and particular, so it unites people across cultures. Seth is surprised that a few familiar phrases on the bansuri affect him so much after his return from abroad, though he had never noticed such details before.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    }
+   ]
+  },
+  {
+   "no": 11,
+   "title": "If I Were You",
+   "questions": [
+    {
+     "id": "9-eng-11-001",
+     "marks": 4,
+     "type": "extract",
+     "q": "\"At last a sympathetic audience.\"\n(i) Who says this?\n(ii) Why does he say it?\n(iii) Is he sarcastic or serious?",
+     "answer": "(i) Gerrard says this to the intruder.\n(ii) The intruder had come to question him and kill him, and Gerrard pretends to be glad to have someone to listen to the story of his life.\n(iii) He is sarcastic. He hides his fear and shows his wit.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-11-002",
+     "marks": 4,
+     "type": "extract",
+     "q": "\"I said it with bullets.\"\n(i) Who says this?\n(ii) What does it mean?\n(iii) Is it the truth? What is the speaker's reason for saying this?",
+     "answer": "(i) Gerrard says this.\n(ii) It means he settled a quarrel by shooting, and is thus a dangerous criminal.\n(iii) It is not true. Gerrard is lying to persuade the intruder that he is also a criminal, so that the intruder will not kill him but come along with him.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-11-003",
+     "marks": 4,
+     "type": "extract",
+     "q": "\"You'll soon stop being smart.\"\n(i) Who says this?\n(ii) Why does the speaker say it?\n(iii) What, according to the speaker, will stop Gerrard from being smart?",
+     "answer": "(i) The intruder says this.\n(ii) He is annoyed by Gerrard's cool, witty remarks and wants to frighten him.\n(iii) He says fear and pain, caused by the intruder's gun and threats, will make Gerrard crawl and stop being smart.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-11-004",
+     "marks": 3,
+     "type": "short",
+     "q": "\"They can't hang me twice.\" Who says this and why?",
+     "answer": "The intruder says this. He is already wanted for killing a policeman, so he thinks a second murder will not increase his punishment. This is why he is ready to kill Gerrard to take his identity.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-11-005",
+     "marks": 3,
+     "type": "short",
+     "q": "\"A mystery I propose to explain.\" What is the mystery the speaker proposes to explain?",
+     "answer": "Gerrard says this. The intruder had heard that Gerrard was 'a mystery man': he phones orders, goes away suddenly, comes back unchanged, and never sees tradespeople. Gerrard proposes to explain it by pretending to be a criminal.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-11-006",
+     "marks": 3,
+     "type": "short",
+     "q": "\"This is your big surprise.\" Where has this been said in the play and what is the surprise?",
+     "answer": "The intruder says it to Gerrard, saying he will kill him. Gerrard also says it later to the intruder. The surprise is that Gerrard claims to be a crook too and will not be killed.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-11-007",
+     "marks": 3,
+     "type": "short",
+     "q": "Why does the intruder choose Gerrard as the man whose identity he wants to take on?",
+     "answer": "The intruder resembles Gerrard in build and needs only specs to look like him. He heard people call Gerrard a mystery man who goes away and returns suddenly, and thought his way of life would suit a man on the run.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-11-008",
+     "marks": 3,
+     "type": "short",
+     "q": "What is Gerrard's profession? Quote the parts of the play that support your answer.",
+     "answer": "Gerrard is a playwright. On the phone he says he cannot send the props in time for rehearsal and adds, 'I think I'll put it in my next play.' He also calls the intruder's behaviour melodramatic, as in a play.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-11-009",
+     "marks": 5,
+     "type": "long",
+     "q": "How does Gerrard outwit the intruder? Describe how his calm, wit and irony help him.",
+     "answer": "Gerrard stays calm and answers the intruder's threats with irony, like 'At last a sympathetic audience!' This hides his fear and gains time.\nHe then tells the intruder that he would not kill him, for if he shoots he will hang. Gerrard claims to be a crook too, in hiding: 'I said it with bullets'. He shows the bag with false moustaches and says he can use the intruder.\nThe intruder is tricked. When he leans forward to check the door, Gerrard pushes him into the cupboard, knocks the revolver from his hand and locks him in. He then phones and asks for the Sergeant.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-11-010",
+     "marks": 5,
+     "type": "long",
+     "q": "The play has many examples of wit and irony. Give three examples of irony used by Gerrard and say what he really means.",
+     "answer": "1. \"Why, this is a surprise, Mr - er -\" Gerrard pretends the armed intruder is a welcome visitor, hiding his fear.\n2. \"At last a sympathetic audience!\" He pretends the intruder wants to listen, though the intruder only wants information to use.\n3. \"You're not particularly decorative.\" He mocks the intruder's looks and the claim that he can pass for Gerrard.\nIrony means saying one thing and meaning the opposite. In each case the opposite of the words is meant: Gerrard is afraid but hides it, and uses wit to gain time. Irony thus makes him seem confident and keeps the intruder off balance.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    }
+   ]
+  },
+  {
+   "no": 12,
+   "title": "The Road Not Taken by Robert Frost",
+   "questions": [
+    {
+     "id": "9-eng-12-001",
+     "marks": 1,
+     "type": "very-short",
+     "q": "What does the word 'diverged' mean in 'Two roads diverged in a yellow wood'?",
+     "answer": "Diverged means separated and took a different direction. Here, the road split into two paths.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-12-002",
+     "marks": 2,
+     "type": "very-short",
+     "q": "Where does the traveller find himself in 'The Road Not Taken'? What problem does he face?",
+     "answer": "The traveller is in a yellow autumn wood where a road divides into two. He is sorry he cannot travel both and must choose one, so he stands long, looking down one as far as he can.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-12-003",
+     "marks": 4,
+     "type": "extract",
+     "q": "Then took the other, just as fair,\nAnd having perhaps the better claim,\nBecause it was grassy and wanted wear;\nThough as for that the passing there\nHad worn them really about the same.\n\nWhat do these phrases mean to you? (i) a yellow wood (ii) it was grassy and wanted wear (iii) the passing there (iv) leaves no step had trodden black (v) how way leads on to way",
+     "answer": "(i) A yellow wood is a forest in autumn, with leaves turned yellow.\n(ii) It had grass and was not much used; few travellers had walked on it.\n(iii) The passing there means the traffic of travellers on the road.\n(iv) Leaves no step had trodden black means the fallen leaves were fresh, as no one had walked on them.\n(v) One path leads to another, so once we choose a path there is rarely a chance to return.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-12-004",
+     "marks": 3,
+     "type": "short",
+     "q": "Is there any difference between the two roads as the poet describes them (i) in stanzas two and three, (ii) in the last two lines of the poem?",
+     "answer": "(i) In stanza two the second road seems grassy and less worn, but the poet adds that both are worn about the same; in stanza three both lie equally in unspoiled leaves.\n(ii) In the last lines he calls his road 'the one less travelled by'.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-12-005",
+     "marks": 3,
+     "type": "short",
+     "q": "What do you think the last two lines of the poem mean? Looking back, does the poet regret his choice or accept it?",
+     "answer": "The last two lines mean that choosing the less travelled road, an uncommon path, changed his life. The poet accepts his choice. He may say it 'with a sigh', but he is not sorry; the choice made 'all the difference' to who he became.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-12-006",
+     "marks": 5,
+     "type": "long",
+     "q": "Have you ever had to make a difficult choice, or do you think you will have difficult choices to make? How will you make the choice? After making a choice, do you always think about what might have been, or do you accept the reality?",
+     "answer": "Model answer (personal opinion):\nYes, we all face difficult choices, such as choosing a stream after Class 10 or whether to follow a friend or a passion. I would list the advantages and disadvantages, ask my parents and teachers and think about my interests and long-term goals.\nOnce I have chosen, I try to accept it. Thinking about what might have been wastes time. Like the poet, I should take responsibility for the road I chose and learn from it, because every choice leads to another and cannot be undone. I would then focus on the future, not the past.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-12-007",
+     "marks": 5,
+     "type": "long",
+     "q": "What is the message of the poem 'The Road Not Taken'? Explain with reference to the poem.",
+     "answer": "The poem is about the choices that shape our lives. The poet stands at a fork in a yellow wood and must choose one of two roads. Both are 'just as fair', and neither has been trodden black, so the choice is not easy.\nHe takes the road that seems grassy and less worn. He knows 'how way leads on to way', so he can never return to try the other.\nYears later he will say, with a sigh, that he took the road less travelled by, and that has made all the difference. The message is that we should make our own choices thoughtfully, and accept their consequences.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    }
+   ]
+  },
+  {
+   "no": 13,
+   "title": "Wind by Subramania Bharati",
+   "questions": [
+    {
+     "id": "9-eng-13-001",
+     "marks": 1,
+     "type": "very-short",
+     "q": "What does 'winnow' mean in the poem 'Wind'?",
+     "answer": "To winnow is to blow grain free of chaff, that is, to separate grain from husk by blowing on it.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-13-002",
+     "marks": 2,
+     "type": "very-short",
+     "q": "What does the poet say the wind god winnows?",
+     "answer": "He says the wind god winnows and crushes weak things: frail crumbling houses, doors, rafters, wood, bodies, lives and hearts. Only the strong survive.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-13-003",
+     "marks": 3,
+     "type": "short",
+     "q": "What are the things the wind does in the first stanza of 'Wind'?",
+     "answer": "The wind breaks the shutters of the windows, scatters the papers and throws down the books on the shelf. It also tears the pages of the books and brings rain again. The poet pleads with it to come softly.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-13-004",
+     "marks": 3,
+     "type": "short",
+     "q": "What should we do to make friends with the wind?",
+     "answer": "We should build strong homes, joint the doors firmly, practise to make the body firm and make the heart steadfast. When we are strong in this way, the wind can no longer harm us and will be our friend.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-13-005",
+     "marks": 3,
+     "type": "short",
+     "q": "How does the poet speak to the wind: in anger or with humour? What is your response to the wind 'crumbling lives'?",
+     "answer": "The poet speaks with humour, pleading with the wind and teasing it as 'clever at poking fun at weaklings', not in anger. Winds and storms do crumble weak homes and lives; my response is sympathy, and we should prepare.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-13-006",
+     "marks": 4,
+     "type": "extract",
+     "q": "The wind blows out weak fires.\nHe makes strong fires roar and flourish.\nHis friendship is good.\nWe praise him every day.\n\nWhat do the last four lines of the poem mean to you?",
+     "answer": "The wind puts out weak fires but makes strong fires burn brighter. In the same way, difficulties destroy weak people but make strong people stronger.\nIf we make ourselves strong in body and heart, the wind becomes a friend and helps us. So we should praise the wind every day.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-13-007",
+     "marks": 3,
+     "type": "short",
+     "q": "Frail crumbling houses, crumbling doors, crumbling rafters,\ncrumbling wood, crumbling bodies, crumbling lives,\ncrumbling hearts -\nthe wind god winnows and crushes them all.\n\n(i) What does the repeated word 'crumbling' suggest?\n(ii) What does the wind do to such things?\n(iii) How can we protect ourselves?",
+     "answer": "(i) 'Crumbling' suggests weakness, decay and fragility, in buildings and in people.\n(ii) The wind god winnows and crushes them all; it destroys the weak.\n(iii) We should build strong houses, joint the doors firmly, strengthen the body and make the heart steadfast.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-13-008",
+     "marks": 5,
+     "type": "long",
+     "q": "Describe the poet's attitude to the wind. What lesson does the poem 'Wind' by Subramania Bharati teach?",
+     "answer": "The poet addresses the wind as a powerful god. At first he begs it to come softly, as it breaks shutters, scatters papers and tears the pages of books. He teases it for being clever at making fun of weaklings and crushing frail houses, bodies and hearts.\nThen he changes his tone and suggests a remedy: let us build strong homes, fix our doors firmly, keep our bodies fit and make our hearts steadfast. The wind will then be our friend, as it blows out weak fires but makes strong fires roar.\nThe lesson is that strength, courage and preparation help us face nature and difficulty.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    }
+   ]
+  },
+  {
+   "no": 14,
+   "title": "Rain on the Roof by Coates Kinney",
+   "questions": [
+    {
+     "id": "9-eng-14-001",
+     "marks": 1,
+     "type": "very-short",
+     "q": "What does 'shingles' mean in the poem 'Rain on the Roof'?",
+     "answer": "Shingles are rectangular wooden tiles used on roofs. The rain patters on them.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-14-002",
+     "marks": 2,
+     "type": "very-short",
+     "q": "What does the poet like to do when it rains?",
+     "answer": "He likes to lie on the pillow of his cottage-chamber bed and listen to the patter of the soft rain overhead. He calls it a bliss.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-14-003",
+     "marks": 2,
+     "type": "very-short",
+     "q": "Is the poet now a child? Is his mother still alive?",
+     "answer": "No, the poet is no longer a child; he recalls his childhood 'in years agone'. His mother is probably no longer alive: she comes only in memory, and he feels her fond look on him.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-14-004",
+     "marks": 3,
+     "type": "short",
+     "q": "What is the single major memory that comes to the poet? Who are the 'darling dreamers' he refers to?",
+     "answer": "The single major memory is of his mother. She used to look at her sleeping children before she left them till the dawn. The 'darling dreamers' are the poet and his brothers and sisters, the children who lay dreaming.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-14-005",
+     "marks": 4,
+     "type": "extract",
+     "q": "When the humid shadows hover\nOver all the starry spheres\nAnd the melancholy darkness\nGently weeps in rainy tears,\nWhat a bliss to press the pillow\nOf a cottage-chamber bed\nAnd lie listening to the patter\nOf the soft rain overhead!\n\nWhat do the phrases 'humid shadows' and 'starry spheres' mean to you? What is the 'bliss' the poet speaks of?",
+     "answer": "'Humid shadows' are the damp, dark shadows of the clouds that hover over the sky when it is about to rain. 'Starry spheres' are the stars and heavens, which the clouds cover.\nThe poet describes the darkness as melancholy, weeping rainy tears. The 'bliss' is to lie cosily in bed and listen to the soft rain on the roof.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-14-006",
+     "marks": 4,
+     "type": "extract",
+     "q": "Every tinkle on the shingles\nHas an echo in the heart;\nAnd a thousand dreamy fancies\nInto busy being start,\nAnd a thousand recollections\nWeave their air-threads into woof,\nAs I listen to the patter\nOf the rain upon the roof.\n\nWhat do the following phrases mean? (i) a thousand dreamy fancies into busy being start (ii) a thousand recollections weave their air-threads into woof",
+     "answer": "(i) Each sound of the rain starts many dreamy thoughts and imaginations in the poet's mind. They 'come alive' and keep his mind busy.\n(ii) Many memories of the past join, like threads woven into cloth on a loom, to form a fabric of remembrance. The weft (woof) is the thread running across the warp, so memories are woven together.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-14-007",
+     "marks": 3,
+     "type": "short",
+     "q": "Do you like rain? What do you do when it rains steadily or heavily as described in the poem? Does everybody have a cosy bed to lie in when it rains?",
+     "answer": "Yes, I like rain; I sit by the window and listen to it. But not everybody has a cosy bed. Poor people, workers and animals get wet and seek shelter under trees, bridges and sheds.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-14-008",
+     "marks": 5,
+     "type": "long",
+     "q": "Describe the poet's mood and the thoughts that come to him as he listens to the rain on the roof, as described in the poem.",
+     "answer": "The poet begins in a peaceful mood. When dark clouds cover the sky and it rains, he feels it is a bliss to lie in his cottage bed and listen to the soft patter.\nEvery tinkle on the shingles has an echo in his heart. A thousand dreamy fancies and recollections start in his mind, woven like threads on a loom.\nThen comes his mother's memory. He recalls how she used to look at her 'darling dreamers' before she left them till dawn, and he feels her fond look on him again. His mood becomes tender and nostalgic. The rain thus brings back the love of childhood.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    }
+   ]
+  },
+  {
+   "no": 15,
+   "title": "The Lake Isle of Innisfree by W. B. Yeats",
+   "questions": [
+    {
+     "id": "9-eng-15-001",
+     "marks": 1,
+     "type": "very-short",
+     "q": "What is a 'linnet'?",
+     "answer": "A linnet is a small brown and grey bird with a short beak. In the poem it flies at evening.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-15-002",
+     "marks": 2,
+     "type": "very-short",
+     "q": "What three things does the poet want to do when he goes back to Innisfree (stanza one)?",
+     "answer": "He wants to build a small cabin of clay and wattles, to grow nine bean-rows, and to keep a hive for the honeybee and live alone in the bee-loud glade.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-15-003",
+     "marks": 2,
+     "type": "very-short",
+     "q": "What does the poet hear in his 'heart's core' even when he is far away from Innisfree?",
+     "answer": "He hears the sound of the lake water lapping with low sounds by the shore, day and night, while he stands on the roadway or on the grey pavements of the city.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-15-004",
+     "marks": 3,
+     "type": "short",
+     "q": "What does the poet hear and see at Innisfree (stanza two), and what is its effect on him?",
+     "answer": "He sees midnight glimmering, noon a purple glow, and evenings full of the linnet's wings, and he hears the cricket sing. The effect is peace; it comes dropping slow from the veils of the morning, bringing him calm.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-15-005",
+     "marks": 3,
+     "type": "short",
+     "q": "How does the poet contrast Innisfree with where he now stands?",
+     "answer": "Innisfree is a simple, natural place with a lake, birds and peace. The poet now stands on a roadway or on grey pavements, in a noisy, dull, crowded city. This dreariness makes him long for the calm, beautiful life at Innisfree.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-15-006",
+     "marks": 4,
+     "type": "extract",
+     "q": "And I shall have some peace there, for peace comes dropping slow\nDropping from the veils of the morning to where the cricket sings;\n\nWhat do these words mean to you? What do you think 'comes dropping slow... from the veils of the morning' means? What does 'to where the cricket sings' mean?",
+     "answer": "Peace comes slowly and softly, like dew drops or soft light descending, from the 'veils of the morning', the mist and early light that cover the dawn. 'To where the cricket sings' means peace spreads to the grass where crickets chirp, bringing quietness to all of nature.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-15-007",
+     "marks": 4,
+     "type": "extract",
+     "q": "Nine bean-rows will I have there, a hive for the honeybee,\nAnd live alone in the bee-loud glade.\n...\nThere midnight's all a glimmer, and noon a purple glow,\nAnd evenings full of the linnet's wings.\n\nWhat pictures do the words (i) bee-loud glade, (ii) evenings full of the linnet's wings, (iii) lake water lapping with low sounds create in your mind?",
+     "answer": "(i) A clearing in the woods humming with bees.\n(ii) The sky at evening filled with the fluttering wings of the small birds flying home.\n(iii) A gentle lake whose water laps softly on the shore with low, soothing sounds.\nAll three pictures are peaceful and beautiful.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-15-008",
+     "marks": 5,
+     "type": "long",
+     "q": "Do you think Innisfree is only a place, or a state of mind? Does the poet actually miss the place of his boyhood days?",
+     "answer": "Innisfree is both a place and a state of mind. It is a real island lake where Yeats spent his boyhood. For the poet it stands for peace, simplicity and nature.\nThe poet is now standing on the roadway or on pavements grey, amid the noise of a city. He longs to go back to the cabin, the bean-rows and the bees. He hears the lake water 'in the deep heart's core', so Innisfree lives within him.\nThus the poet does miss the place of his boyhood, but it also represents inner peace, a state of mind he seeks.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-15-009",
+     "marks": 5,
+     "type": "long",
+     "q": "What kind of place is Innisfree? Describe it with reference to the three stanzas.",
+     "answer": "In stanza one, Innisfree is a quiet island with a lake, where the poet wants to build a small cabin of clay and wattles, grow nine rows of beans and keep a beehive, living alone in the bee-loud glade.\nIn stanza two it is a place of peace, where peace 'comes dropping slow' from the morning veils to where the cricket sings. Midnight glimmers, noon is purple and evening is full of the linnet's wings.\nIn stanza three, the poet hears the lake water lapping even while standing on grey city pavements. Innisfree is a simple, natural place of beauty and peace.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    }
+   ]
+  },
+  {
+   "no": 16,
+   "title": "A Legend of the Northland by Phoebe Cary",
+   "questions": [
+    {
+     "id": "9-eng-16-001",
+     "marks": 2,
+     "type": "very-short",
+     "q": "Which country or countries do you think 'the Northland' refers to?",
+     "answer": "The Northland refers to the cold countries of the far north such as Norway, Sweden, Finland and Iceland (Scandinavia), where the days are short and the winter nights long, and reindeer pull sledges.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-16-002",
+     "marks": 2,
+     "type": "very-short",
+     "q": "How does the woodpecker get her food?",
+     "answer": "She bores into the hard, dry wood of trees all day, 'boring, boring, boring' to get her scanty food. This was Saint Peter's punishment.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-16-003",
+     "marks": 3,
+     "type": "short",
+     "q": "What did Saint Peter ask the old lady for? What was the lady's reaction?",
+     "answer": "Saint Peter, faint with fasting, asked for a single cake from her store. She made a very little cake, but thought it too large to give away. She tried again and again, making ever smaller cakes, and finally refused to part with any.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-16-004",
+     "marks": 3,
+     "type": "short",
+     "q": "How did Saint Peter punish the old lady?",
+     "answer": "Saint Peter was angry at her selfishness. He said she was too selfish to dwell in a human form with food and fire. He turned her into a woodpecker, condemned to build her nest in trees and bore for food in dry wood.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-16-005",
+     "marks": 3,
+     "type": "short",
+     "q": "Do you think the old lady would have been so ungenerous if she had known who Saint Peter really was? What would she have done then?",
+     "answer": "No. If she had known he was a saint, she would have been generous out of respect or fear and given him the biggest cake. Her kindness would have been for show. True generosity means giving even to an unknown stranger in need.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-16-006",
+     "marks": 3,
+     "type": "short",
+     "q": "What is a legend? Why is this poem called a legend?",
+     "answer": "A legend is an old traditional story handed down by word of mouth. The poem is called a legend because it tells the Northland's traditional story of Saint Peter and the woodpecker, though the poet says, 'I don't believe 'tis true'.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-16-007",
+     "marks": 3,
+     "type": "short",
+     "q": "Is this a true story? Which part of the poem do you feel is the most important?",
+     "answer": "It is not a true story; the poet says 'I don't believe 'tis true', but 'you may learn a lesson'. The most important part is Saint Peter's punishment of the woman's selfishness, which teaches us to be generous.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-16-008",
+     "marks": 3,
+     "type": "short",
+     "q": "So she made a very little cake,\nBut as it baking lay,\nShe looked at it, and thought it seemed\nToo large to give away.\nTherefore she kneaded another,\nAnd still a smaller one;\nBut it looked, when she turned it over,\nAs large as the first had done.\n\n(i) Who is 'she'?\n(ii) Why did she make a smaller cake each time?\n(iii) What does this show about her?",
+     "answer": "(i) 'She' is the old lady making cakes.\n(ii) She was unwilling to give even a small cake to Saint Peter.\n(iii) It shows she was selfish, greedy and mean.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-16-009",
+     "marks": 5,
+     "type": "long",
+     "q": "Write the story of 'A Legend of the Northland' in about ten sentences.",
+     "answer": "In the Northland the days are short and winter nights long. People tell a story of Saint Peter, who once walked on earth preaching. One day he came to a cottage where a little woman was baking cakes. Faint with hunger, he asked her for a single cake. She made a very small one, but found it too large to give away. She made a smaller one, and then a tiny thin one, but could not part with any. Saint Peter grew angry at her selfishness. He turned her into a woodpecker, doomed to bore in dry wood for her food. She flew up the chimney with a scarlet cap and black clothes, and lives in the trees till today.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-16-010",
+     "marks": 2,
+     "type": "very-short",
+     "q": "Find some more rhyming words from the poem to go with 'snows/clothes' and 'true/you'.",
+     "answer": "From the poem: few/through, earth/hearth, done/one, faint/saint, flat/that, myself/shelf, lay/away. Rhyming words end with the same sound.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    }
+   ]
+  },
+  {
+   "no": 17,
+   "title": "No Men Are Foreign by James Kirkup",
+   "questions": [
+    {
+     "id": "9-eng-17-001",
+     "marks": 1,
+     "type": "very-short",
+     "q": "Who is the poet of 'No Men Are Foreign'?",
+     "answer": "James Kirkup.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-17-002",
+     "marks": 1,
+     "type": "very-short",
+     "q": "What does 'defile' mean in the poem?",
+     "answer": "To defile means to make dirty or to pollute.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-17-003",
+     "marks": 4,
+     "type": "extract",
+     "q": "Remember, no men are strange, no countries foreign\nBeneath all uniforms, a single body breathes\nLike ours: the land our brothers walk upon\nIs earth like this, in which we all shall lie.\n\n(i) 'Beneath all uniforms...' What uniforms do you think the poet is speaking about?\n(ii) How does the poet suggest that all people on earth are the same?",
+     "answer": "(i) The uniforms of soldiers, the armed forces of different countries, who are made to fight one another. They may also stand for any outer difference of nationality or status.\n(ii) Beneath the uniforms, all have the same body that breathes, they walk on the same earth, and all of us shall lie in the same earth after death.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-17-004",
+     "marks": 3,
+     "type": "short",
+     "q": "In stanza 1, find five ways in which we all are alike. Pick out the words.",
+     "answer": "1. A single body breathes beneath all uniforms.\n2. We walk on the same earth where we shall all lie.\n3. All depend on sun, air and water.\n4. We are fed by peaceful harvests and starved by war.\n5. Their hands and labour are like ours.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-17-005",
+     "marks": 3,
+     "type": "short",
+     "q": "How many common features can you find in stanza 2? Pick out the words.",
+     "answer": "1. 'They have eyes like ours that wake or sleep.'\n2. Their strength can be won by love.\n3. 'In every land is common life that all can recognise and understand.'\nThese show that people everywhere are alike in feeling and in need of love.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-17-006",
+     "marks": 5,
+     "type": "long",
+     "q": "'...whenever we are told to hate our brothers...' When do you think this happens? Why? Who 'tells' us? Should we do as we are told at such times? What does the poet say?",
+     "answer": "This happens at the time of war, communal quarrel or political conflict. Rulers, leaders, politicians and sometimes the media tell us to hate people of another country, religion or community, to serve their own interests.\nWe should not obey. The poet says that when we hate our brothers it is ourselves 'that we shall dispossess, betray, condemn'. We harm our own humanity.\nTaking arms against each other 'defiles' the human earth, and our hells of fire and dust outrage the innocence of the air, which is everywhere our own. So we should reject hatred and remember that no men are foreign.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-17-007",
+     "marks": 3,
+     "type": "short",
+     "q": "What does the poet mean by 'Our hells of fire and dust outrage the innocence of air that is everywhere our own'?",
+     "answer": "The 'hells of fire and dust' are wars with bombs and fires, which fill the sky with smoke and dust. They pollute and violate the pure air that belongs to all of us equally. The poet warns that war harms nature and all humanity.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-17-008",
+     "marks": 5,
+     "type": "long",
+     "q": "What is the central idea of the poem 'No Men Are Foreign'? Explain.",
+     "answer": "The poet reminds us that no men are strange and no countries foreign. Under all uniforms, one body breathes like ours. All walk on earth, depend on sun, air and water, eat the harvest, work with hands like ours, and will lie in the same earth.\nIn every land there is a common life that all can understand, and the strength of people can be won by love. So when we are told to hate our brothers, it is ourselves we betray and harm.\nWar defiles the human earth. The poem's message is human unity, universal brotherhood and peace.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    }
+   ]
+  },
+  {
+   "no": 18,
+   "title": "On Killing a Tree by Gieve Patel",
+   "questions": [
+    {
+     "id": "9-eng-18-001",
+     "marks": 2,
+     "type": "very-short",
+     "q": "What is the meaning of 'bleeding bark'? What makes it bleed?",
+     "answer": "The bleeding bark is the bark of the tree, cut open by hacking and chopping, from which sap oozes like blood. The blows of the axe make it bleed, but it heals.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-18-002",
+     "marks": 2,
+     "type": "very-short",
+     "q": "What is the meaning of 'anchoring earth' and 'earth cave'?",
+     "answer": "'Anchoring earth' is the soil that holds the roots of the tree firm, like an anchor. 'Earth cave' is the hollow in the ground in which the roots lie hidden.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-18-003",
+     "marks": 2,
+     "type": "very-short",
+     "q": "What finally kills the tree?",
+     "answer": "The tree dies when its roots are pulled out of the earth, exposed to sun and air, and scorched and choked, till they turn brown, hard, twisted and withered.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-18-004",
+     "marks": 3,
+     "type": "short",
+     "q": "Can a 'simple jab of the knife' kill a tree? Why not?",
+     "answer": "No. A tree has grown slowly over years, consuming earth, absorbing sunlight, air and water. A simple jab or even hacking and chopping cannot kill it; the bleeding bark will heal and new green twigs will rise from near the ground.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-18-005",
+     "marks": 3,
+     "type": "short",
+     "q": "How has the tree grown to its full size? List the words suggestive of its life and activity.",
+     "answer": "The tree has grown slowly, 'consuming the earth', rising out of it, feeding upon its crust, and absorbing years of sunlight, air and water. Words suggesting life: 'growing', 'consuming', 'rising', 'feeding', 'absorbing', 'sprouting'.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-18-006",
+     "marks": 3,
+     "type": "short",
+     "q": "The poet says 'No' in the beginning of the third stanza. What does he mean by this?",
+     "answer": "He means that hacking and chopping alone cannot kill the tree, as it will sprout again. 'No' rejects the idea that cutting can destroy it; the real way is to pull out the roots, the source of its strength.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-18-007",
+     "marks": 2,
+     "type": "very-short",
+     "q": "What does the poet mean by 'the strength of the tree exposed'?",
+     "answer": "When the roots are pulled out, the source of the tree's life and strength, 'white and wet', 'the most sensitive, hidden for years inside the earth', is exposed to the open air and killed.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-18-008",
+     "marks": 3,
+     "type": "short",
+     "q": "It takes much time to kill a tree,\nNot a simple jab of the knife\nWill do it. It has grown\nSlowly consuming the earth,\nRising out of it, feeding\nUpon its crust, absorbing\nYears of sunlight, air, water,\nAnd out of its leprous hide\nSprouting leaves.\n\n(i) Why does it take much time to kill a tree? (ii) What does 'leprous hide' mean?",
+     "answer": "(i) The tree grew slowly over years by feeding on earth and absorbing sunlight, air and water, so a single blow cannot kill it.\n(ii) 'Leprous hide' is the rough, discoloured bark, which looks diseased yet sprouts leaves.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-18-009",
+     "marks": 5,
+     "type": "long",
+     "q": "Describe in your own words how a tree is killed according to the poem. What is the poet's message?",
+     "answer": "The poet says it takes much time to kill a tree. A simple jab of a knife or hacking and chopping will not do, as the bark heals and green twigs rise to expand the tree to its former size.\nThe root has to be pulled out of the anchoring earth, roped, tied and snapped out entirely. Then the source of its strength, 'white and wet', is exposed. It is then scorched and choked in sun and air, browning, hardening, twisting and withering till it is dead.\nThe poem shows the tree's great vitality and the cruelty needed to kill it. It makes us value trees and nature.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    }
+   ]
+  },
+  {
+   "no": 19,
+   "title": "A Slumber Did My Spirit Seal by William Wordsworth",
+   "questions": [
+    {
+     "id": "9-eng-19-001",
+     "marks": 1,
+     "type": "very-short",
+     "q": "What does 'diurnal' mean in 'Rolled round in earth's diurnal course'?",
+     "answer": "Diurnal means daily. 'Earth's diurnal course' is the earth's daily rotation on its axis.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-19-002",
+     "marks": 2,
+     "type": "very-short",
+     "q": "The passing of time will no longer affect her, says the poet. Which lines of the poem say this?",
+     "answer": "'She seemed a thing that could not feel / The touch of earthly years.' She no longer feels the effects of time; she is beyond ageing.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-19-003",
+     "marks": 3,
+     "type": "short",
+     "q": "'A slumber did my spirit seal.' How does the poet react to his loved one's death? Does he feel bitter grief or a great peace?",
+     "answer": "The poet feels a great peace rather than bitter grief. His spirit was sealed in a slumber, he 'had no human tears', and he accepts that she is now part of nature and beyond pain and the passing of years.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-19-004",
+     "marks": 3,
+     "type": "short",
+     "q": "How does the poet imagine her to be after death? Does he think of her in a 'heaven' or as a part of nature? Which lines tell you this?",
+     "answer": "The poet does not imagine a heaven; he sees her as part of nature, motionless and unfeeling, rolled round with the earth's daily course 'with rocks and stones and trees'. The lines 'No motion has she now, no force; she neither hears nor sees' say this.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-19-005",
+     "marks": 3,
+     "type": "short",
+     "q": "A slumber did my spirit seal-\nI had no human tears.\nShe seemed a thing that could not feel\nThe touch of earthly years.\n\n(i) What is meant by 'a slumber did my spirit seal'?\n(ii) What did the poet think about her then?",
+     "answer": "(i) A deep sleep closed off the poet's spirit; he was unaware that she could die.\n(ii) He thought she could not feel the touch of earthly years, that is, that she would never age or die.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-19-006",
+     "marks": 3,
+     "type": "short",
+     "q": "No motion has she now, no force-\nShe neither hears nor sees,\nRolled round in earth's diurnal course\nWith rocks and stones and trees.\n\n(i) What does the poet say about her now? (ii) What is the poet's mood in these lines?",
+     "answer": "(i) She is now motionless, cannot hear or see, and is part of the earth's daily rotation with rocks, stones and trees.\n(ii) The mood is calm acceptance and peace, not grief.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-19-007",
+     "marks": 5,
+     "type": "long",
+     "q": "What is the central idea of the poem 'A Slumber Did My Spirit Seal'? Explain how the two stanzas differ.",
+     "answer": "The poem is about the death of a loved one. In the first stanza the poet says that a slumber sealed his spirit. He had no human tears because he thought she could not feel the touch of earthly years, as if she were beyond time and death.\nIn the second stanza, he realises that she is dead: she has no motion or force and neither hears nor sees. She is rolled round with the earth, with rocks, stones and trees.\nThe first stanza shows his illusion of her immortality, the second the reality of death. The poem expresses calm acceptance, and a sense that the dead become part of nature.",
+     "sources": [
+      "ncert-beehive-9"
+     ],
+     "asked": 1
+    }
+   ]
+  },
+  {
+   "no": 20,
+   "title": "The Lost Child",
+   "questions": [
+    {
+     "id": "9-eng-20-001",
+     "marks": 1,
+     "type": "very-short",
+     "q": "Why does the child lag behind his parents on the way to the fair?",
+     "answer": "He is fascinated by the toys in the shops, the flowers, dragon-flies, insects and doves on the way, so he keeps stopping to look at them.",
+     "sources": [
+      "ncert-moments-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-20-002",
+     "marks": 2,
+     "type": "very-short",
+     "q": "What are the things the child sees on his way to the fair?",
+     "answer": "He sees toys in the shops, a flowering mustard-field, dragon-flies, a black bee or butterfly, insects and worms on the footpath, a shower of young flowers in a grove, doves and a banyan tree.",
+     "sources": [
+      "ncert-moments-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-20-003",
+     "marks": 2,
+     "type": "very-short",
+     "q": "In the fair he wants many things. What are they?",
+     "answer": "He wants burfi (his favourite sweet), a garland of gulmohur flowers, balloons and a ride on the roundabout. He also wanted a toy on the way.",
+     "sources": [
+      "ncert-moments-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-20-004",
+     "marks": 3,
+     "type": "short",
+     "q": "Why does the child move on without waiting for an answer when he asks for things in the fair?",
+     "answer": "He knows what his parents will say. They would call him greedy about the burfi, say the flowers are cheap, and say that he was too old for balloons. Their cold refusal is familiar, so he moves on without waiting.",
+     "sources": [
+      "ncert-moments-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-20-005",
+     "marks": 3,
+     "type": "short",
+     "q": "When does the child realise that he has lost his way? How are his anxiety and insecurity described?",
+     "answer": "He realises it when he asks to go on the roundabout and gets no reply: his parents are no longer there. He runs in all directions crying 'Mother, Father'; tears roll down his face, his turban comes untied and his clothes become muddy.",
+     "sources": [
+      "ncert-moments-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-20-006",
+     "marks": 3,
+     "type": "short",
+     "q": "Why does the lost child lose interest in the things that he had wanted earlier?",
+     "answer": "Now the child is frightened and wants only his parents' love and security. A kind man offers him a horse ride, balloons, flowers and sweets, but he turns away and keeps sobbing, 'I want my mother, I want my father!'",
+     "sources": [
+      "ncert-moments-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-20-007",
+     "marks": 3,
+     "type": "short",
+     "q": "What do you think happens in the end? Does the child find his parents?",
+     "answer": "The story ends with the child sobbing for his parents. Probably the kind man helps him and he is reunited with his parents, who must be searching anxiously, since he is dearer to them than anything.",
+     "sources": [
+      "ncert-moments-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-20-008",
+     "marks": 5,
+     "type": "long",
+     "q": "How does the author describe the child's behaviour at the fair and on the way to it? What does this tell us about the child and his parents?",
+     "answer": "On the way, the child runs ahead and lags behind, charmed by toys, flowers, dragon-flies, insects and doves. His parents call 'Come, child, come' to keep him with them.\nIn the fair he wants burfi, a garland, balloons and a roundabout ride, but moves on without waiting, as he expects refusal.\nHe is lively, curious and imaginative, while his parents are stern, cautious and unresponsive to his small joys. When he loses them, he forgets every desire and wants only them. This shows that love and security matter more than toys and sweets. It shows that a parent's love and company are what a child needs most.",
+     "sources": [
+      "ncert-moments-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-20-009",
+     "marks": 5,
+     "type": "long",
+     "q": "The lost child refuses everything the kind man offers. Describe the incident and what it shows about a child's emotional needs.",
+     "answer": "A man in the crowd lifts the weeping child and asks whose baby he is. To soothe him he offers a ride on the horse of the roundabout, the music of the snake-charmer, rainbow-coloured balloons, a garland of flowers and sweets. The child refuses each one, shutting his ears, turning his face and nose away, and repeats, 'I want my mother, I want my father!'\nThe very things he wanted earlier now mean nothing. This shows that a child's deepest need is the security of parents. Material things cannot replace love, protection and belonging. It is a moving picture of a child's fear.",
+     "sources": [
+      "ncert-moments-9"
+     ],
+     "asked": 1
+    }
+   ]
+  },
+  {
+   "no": 21,
+   "title": "The Adventures of Toto",
+   "questions": [
+    {
+     "id": "9-eng-21-001",
+     "marks": 1,
+     "type": "very-short",
+     "q": "For how much did Grandfather buy Toto, and from whom?",
+     "answer": "He bought Toto from a tonga-driver for five rupees, and added him to his private zoo.",
+     "sources": [
+      "ncert-moments-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-21-002",
+     "marks": 2,
+     "type": "very-short",
+     "q": "In what sense was Toto 'pretty'?",
+     "answer": "Toto had bright, mischievous eyes under deep-set eyebrows, pearly white teeth often displayed in a smile, and a tail that added to his good looks and acted as a third hand. His hands, however, looked dried-up.",
+     "sources": [
+      "ncert-moments-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-21-003",
+     "marks": 2,
+     "type": "very-short",
+     "q": "Why does the ticket collector insist on calling Toto a dog?",
+     "answer": "Toto poked his head out of the bag at Saharanpur and grinned. The ticket collector, taken aback, said a monkey was a dog for the ticket. Grandfather had to pay three rupees as the fare.",
+     "sources": [
+      "ncert-moments-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-21-004",
+     "marks": 3,
+     "type": "short",
+     "q": "Why does Grandfather take Toto to Saharanpur and how?",
+     "answer": "Toto kept the other animals awake at night, so Grandfather decided to take him along to Saharanpur, where he went to collect his pension. Toto travelled by train in a big black canvas kit-bag with straw at the bottom.",
+     "sources": [
+      "ncert-moments-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-21-005",
+     "marks": 3,
+     "type": "short",
+     "q": "How does Toto take a bath? Where has he learnt to do this?",
+     "answer": "Toto tests the temperature of a bowl of warm water, steps in one foot at a time up to his neck, and rubs himself with soap. He learnt it by watching the narrator (the grandson) taking baths.",
+     "sources": [
+      "ncert-moments-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-21-006",
+     "marks": 3,
+     "type": "short",
+     "q": "How does Toto almost boil himself alive?",
+     "answer": "A kettle of water was left on the fire for tea. Toto removed the lid, found the water warm and got in with his head sticking out. When the water began to boil he hopped up and down till Grandmother hauled him out, half-boiled.",
+     "sources": [
+      "ncert-moments-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-21-007",
+     "marks": 3,
+     "type": "short",
+     "q": "Why does the author say, 'Toto was not the sort of pet we could keep for long'?",
+     "answer": "Toto was too mischievous and destructive. He tore clothes and wallpaper, broke dishes and threw plates, such as the pullao dish. The family was not well-off and could not afford the losses, so Grandfather sold him back to the tonga-driver for three rupees.",
+     "sources": [
+      "ncert-moments-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-21-008",
+     "marks": 5,
+     "type": "long",
+     "q": "Describe the mischief Toto caused in Grandfather's house. Why was it not possible to keep him for long?",
+     "answer": "Toto was put in a closet with a peg in the wall. When they returned they found he had torn the wallpaper, pulled out the peg and shredded the narrator's school blazer. Later he kept the other pets awake and bit Nana the donkey's ears.\nAt lunch he stuffed himself with pullao, threw a plate at Grandmother, splashed water in an aunt's face and escaped with the dish to the jackfruit tree, where he threw it down to spite Grandmother.\nHe tore dresses, curtains and wallpaper. As the family could not afford such losses, Grandfather sold him back to the tonga-driver for three rupees.",
+     "sources": [
+      "ncert-moments-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-21-009",
+     "marks": 5,
+     "type": "long",
+     "q": "What does the story 'The Adventures of Toto' tell us about Toto's character and about Grandfather? Give examples.",
+     "answer": "Toto is clever, curious, playful and mischievous. He escapes by tearing the wall, imitates the narrator's bath and tests the water with his hand, and even climbs into the kettle. He is also stubborn and takes offence if laughed at.\nGrandfather loves animals, so he keeps a private zoo of a tortoise, rabbits, a squirrel and a goat. He is humorous and affectionate, pleased at Toto's cleverness and amused by the ticket collector. He argues, then pays three rupees for the 'dog' and gets back at the collector with his tortoise. He is practical enough to sell Toto back when needed.",
+     "sources": [
+      "ncert-moments-9"
+     ],
+     "asked": 1
+    }
+   ]
+  },
+  {
+   "no": 22,
+   "title": "Iswaran the Storyteller",
+   "questions": [
+    {
+     "id": "9-eng-22-001",
+     "marks": 1,
+     "type": "very-short",
+     "q": "Who narrated the story of Mahendra to Ganesh in 'Iswaran the Storyteller'?",
+     "answer": "The story was narrated to Ganesh by Mahendra himself, a junior supervisor in a construction firm. He is the young man about whom the story is told.",
+     "sources": [
+      "ncert-moments-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-22-002",
+     "marks": 2,
+     "type": "very-short",
+     "q": "In what way is Iswaran an asset to Mahendra?",
+     "answer": "Iswaran was a cook who followed Mahendra everywhere uncomplainingly. He cooked, washed clothes, produced vegetables even in a desolate place, and entertained his master with endless stories at night.",
+     "sources": [
+      "ncert-moments-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-22-003",
+     "marks": 3,
+     "type": "short",
+     "q": "How does Iswaran describe the uprooted tree on the highway? What effect does he want to create in his listeners?",
+     "answer": "He says that the road was deserted when he saw an enormous bushy beast sprawled across it, and was half inclined to go back; then he found it was a fallen tree with dry branches. He wants suspense and surprise, with a dramatic effect.",
+     "sources": [
+      "ncert-moments-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-22-004",
+     "marks": 3,
+     "type": "short",
+     "q": "How does Iswaran narrate the story of the tusker? Does it appear to be plausible?",
+     "answer": "Iswaran says a mad tusker rampaged through town and he, a schoolboy, whacked its third toenail with a cane so that it collapsed; he calls it karate. It is not plausible; it is exaggerated, though entertaining.",
+     "sources": [
+      "ncert-moments-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-22-005",
+     "marks": 3,
+     "type": "short",
+     "q": "Why does the author say that Iswaran seemed to more than make up for the absence of a TV in Mahendra's living quarters?",
+     "answer": "Iswaran told thrilling stories full of adventure, horror and suspense every day, with gestures and drama. Mahendra enjoyed them so much that he did not miss TV, even if the stories were not credible.",
+     "sources": [
+      "ncert-moments-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-22-006",
+     "marks": 3,
+     "type": "short",
+     "q": "Mahendra calls ghosts or spirits a figment of the imagination. What happens to him on a full-moon night?",
+     "answer": "Mahendra hears a low moan near his window one full-moon night, looks out and sees a dark cloudy form clutching a bundle. He breaks into a cold sweat. Next morning Iswaran says it was the ghost, and Mahendra resigns in fear.",
+     "sources": [
+      "ncert-moments-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-22-007",
+     "marks": 5,
+     "type": "long",
+     "q": "Describe how Iswaran's story-telling affects Mahendra. How does the story end and what is ironical about it?",
+     "answer": "Iswaran loves suspense and surprise. He narrates every small incident dramatically, and tells of a mad elephant, but leaves it unfinished to light the gas, keeping Mahendra hanging.\nOne day he tells a ghost story about the factory area being a burial ground and a ghost of a woman with a foetus. Mahendra scoffs at it. Yet he sleeps uneasily, and one full-moon night sees a dark form clutching a bundle and hears moaning.\nNext morning Iswaran says, 'You saw her yourself.' Mahendra hands in his papers. The irony is that the rationalist falls prey to the same fear, and Iswaran's story comes true.",
+     "sources": [
+      "ncert-moments-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-22-008",
+     "marks": 5,
+     "type": "long",
+     "q": "Can you think of some other ending for the story? Write a short alternative ending and say why you chose it.",
+     "answer": "Model answer: When Mahendra tells Iswaran about the dark form, Iswaran laughs and says, 'Sir, it was only me carrying a bundle of washing in the moonlight, because the cat was moaning outside your window!' Mahendra, relieved and embarrassed, laughs with him, and learns not to mock stories. He stays on, and the stories continue.\nThis ending keeps the humour, shows the power of imagination, and shows that fear is often made by the mind.\nAny logical, original ending is acceptable. The ending also turns a horror story into a comedy, and any other original, logical ending would also be acceptable.",
+     "sources": [
+      "ncert-moments-9"
+     ],
+     "asked": 1
+    }
+   ]
+  },
+  {
+   "no": 23,
+   "title": "In the Kingdom of Fools",
+   "questions": [
+    {
+     "id": "9-eng-23-001",
+     "marks": 1,
+     "type": "very-short",
+     "q": "Who are the people in 'In the Kingdom of Fools' who rule the kingdom?",
+     "answer": "The king and his minister, both idiots, who made everyone sleep by day and work by night.",
+     "sources": [
+      "ncert-moments-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-23-002",
+     "marks": 2,
+     "type": "very-short",
+     "q": "What are the two strange things the guru and his disciple find in the Kingdom of Fools?",
+     "answer": "1. Everyone sleeps in the daytime and wakes up at night, as the king ordered night to be turned into day.\n2. Everything costs the same, a single duddu: rice or bananas.",
+     "sources": [
+      "ncert-moments-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-23-003",
+     "marks": 2,
+     "type": "very-short",
+     "q": "Why does the disciple decide to stay in the Kingdom of Fools? Is it a good idea?",
+     "answer": "He loves good, cheap food: everything costs a duddu. It is not a good idea, as the guru warns that fools cannot be trusted and you cannot tell what they will do next; he almost loses his life.",
+     "sources": [
+      "ncert-moments-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-23-004",
+     "marks": 3,
+     "type": "short",
+     "q": "Name all the people who are tried in the king's court, and give the reasons for their trial.",
+     "answer": "The rich merchant, the bricklayer, the dancing girl, the goldsmith and, again, the merchant. Each was blamed in turn because a wall fell and killed a burglar. The merchant was finally tried for his dead father's guilt.",
+     "sources": [
+      "ncert-moments-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-23-005",
+     "marks": 3,
+     "type": "short",
+     "q": "Who is the real culprit according to the king? Why does he escape punishment?",
+     "answer": "The king says the rich merchant's father, who ordered the jewellery, is the real culprit. He escapes because he is dead; so the king decides to punish the merchant's son in his place for inheriting his father's sins.",
+     "sources": [
+      "ncert-moments-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-23-006",
+     "marks": 3,
+     "type": "short",
+     "q": "What are the Guru's words of wisdom? When does the disciple remember them?",
+     "answer": "The guru said, 'This is a city of fools. You don't know what they will do next.' The disciple remembers them when he is seized by the king's servants to be impaled on the stake, because he is fat enough to fit it.",
+     "sources": [
+      "ncert-moments-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-23-007",
+     "marks": 3,
+     "type": "short",
+     "q": "How does the guru manage to save his disciple's life?",
+     "answer": "The guru whispers a secret to the disciple and asks to be executed first, claiming the stake makes the first man king and the second minister in the next life. Both quarrel to go first, and the greedy king and minister go themselves.",
+     "sources": [
+      "ncert-moments-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-23-008",
+     "marks": 5,
+     "type": "long",
+     "q": "Describe the chain of events that leads to the trial of the merchant and then to the disciple being sentenced to death.",
+     "answer": "A thief broke into a rich merchant's house, but the old wall fell and killed him. His brother complained to the king, who summoned the merchant, then blamed the bricklayer who built the wall, then the dancing girl who had distracted him, then the goldsmith who delayed her jewellery, and finally the rich merchant's dead father.\nSince he was dead, the king ordered the merchant executed in his place on the stake. As he was too thin to fit it, the servants searched for a fat man and found the disciple who had grown fat on cheap food. He was carried to the stake though innocent.",
+     "sources": [
+      "ncert-moments-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-23-009",
+     "marks": 5,
+     "type": "long",
+     "q": "What lesson does 'In the Kingdom of Fools' teach? Give examples of foolish and wise behaviour from the story.",
+     "answer": "The story shows that foolish rulers make foolish laws, and that greed and thoughtlessness can bring danger. The king ordered night to be day and charged the same price for everything. He punished one person after another and executed the wrong man.\nThe disciple's greed for cheap food nearly cost him his life, while the guru, who wisely left, saved him with a clever trick.\nThe greedy king and minister took the stake, believing they would be reborn as king and minister, and so died. The lesson is that wise advice should be followed and greed leads to ruin.",
+     "sources": [
+      "ncert-moments-9"
+     ],
+     "asked": 1
+    }
+   ]
+  },
+  {
+   "no": 24,
+   "title": "The Happy Prince",
+   "questions": [
+    {
+     "id": "9-eng-24-001",
+     "marks": 2,
+     "type": "very-short",
+     "q": "Why do the courtiers call the prince 'the Happy Prince'? Is he really happy?",
+     "answer": "The courtiers called him happy because he lived in a palace where sorrow could not enter. He was not truly happy: as a statue on a tall column, he sees the misery and ugliness of the city and weeps.",
+     "sources": [
+      "ncert-moments-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-24-002",
+     "marks": 2,
+     "type": "very-short",
+     "q": "Why does the Happy Prince send a ruby for the seamstress? What does the swallow do in her house?",
+     "answer": "Her little boy was ill with fever and wanted oranges; she was poor and had only river water. The swallow lays the ruby beside the woman's thimble and fans the boy's forehead with his wings to cool him.",
+     "sources": [
+      "ncert-moments-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-24-003",
+     "marks": 3,
+     "type": "short",
+     "q": "For whom does the Prince send the sapphires and why?",
+     "answer": "He sends one sapphire (his eye) to a young playwright in a garret, who was too cold and hungry to finish his play. The other goes to a little matchgirl, whose matches fell in the gutter and who feared her father's beating.",
+     "sources": [
+      "ncert-moments-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-24-004",
+     "marks": 3,
+     "type": "short",
+     "q": "What does the swallow see when it flies over the city?",
+     "answer": "He sees the rich making merry in beautiful houses while beggars sit at the gates. In dark lanes there are starving children with white faces. Two little boys lie in each other's arms under a bridge to keep warm, and a watchman drives them away.",
+     "sources": [
+      "ncert-moments-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-24-005",
+     "marks": 3,
+     "type": "short",
+     "q": "Why did the swallow not leave the Prince and go to Egypt?",
+     "answer": "The swallow had grown to love the Prince. When the Prince became blind after giving both eyes, the swallow said, 'I will stay with you always.' He remained and carried the gold leaves to the poor, and died of the cold at his feet.",
+     "sources": [
+      "ncert-moments-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-24-006",
+     "marks": 3,
+     "type": "short",
+     "q": "What are the precious things mentioned in the story? Why are they precious?",
+     "answer": "The gold leaves, ruby, sapphires, the Prince's lead heart and the swallow. The gold and jewels are precious as they buy food and fuel for the poor; the heart and the bird are most precious to God for love and sacrifice.",
+     "sources": [
+      "ncert-moments-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-24-007",
+     "marks": 3,
+     "type": "short",
+     "q": "What happens to the Happy Prince's statue and the dead swallow at the end of the story?",
+     "answer": "The Mayor has the shabby statue melted, but the lead heart will not melt and is thrown on the dust heap beside the dead swallow. God asks an Angel for the two most precious things, and takes them to Paradise.",
+     "sources": [
+      "ncert-moments-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-24-008",
+     "marks": 5,
+     "type": "long",
+     "q": "Describe how the Happy Prince helps the poor with the help of the swallow. What does this tell us about the two characters?",
+     "answer": "The Prince has the swallow take his ruby to a sick child's mother, a sapphire to a freezing playwright and another to a matchgirl. When he is blind, he asks the swallow to peel off his gold leaf by leaf and give it to the poor, who then have bread and laugh.\nThe Prince is selfless and compassionate; though he is a statue he feels the suffering of the city. The swallow is at first selfish, longing for Egypt, but learns to love and sacrifice, staying through the winter and dying. Together they show the value of kindness and selfless service.",
+     "sources": [
+      "ncert-moments-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-24-009",
+     "marks": 5,
+     "type": "long",
+     "q": "The story ends with God saying, 'You have rightly chosen.' Explain what the two most precious things are and why the ending is significant.",
+     "answer": "The Mayor and councillors judge the statue by appearance: it is shabby and useless. They melt it, but the leaden heart will not melt, so it is thrown on the dust heap where the swallow lies.\nGod asks his Angel for the two most precious things in the city, and the Angel brings the leaden heart and the dead bird. God says the bird will sing for ever in Paradise and the Prince will praise him in the city of gold.\nThe ending shows that real worth lies in love, kindness and sacrifice, not in wealth or beauty. Their goodness is rewarded.",
+     "sources": [
+      "ncert-moments-9"
+     ],
+     "asked": 1
+    }
+   ]
+  },
+  {
+   "no": 25,
+   "title": "The Last Leaf",
+   "questions": [
+    {
+     "id": "9-eng-25-001",
+     "marks": 1,
+     "type": "very-short",
+     "q": "What illness does Johnsy have in 'The Last Leaf'?",
+     "answer": "Johnsy has pneumonia. She fell seriously ill in November.",
+     "sources": [
+      "ncert-moments-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-25-002",
+     "marks": 2,
+     "type": "very-short",
+     "q": "What is Johnsy's illness? What can cure her, the medicine or the willingness to live?",
+     "answer": "Johnsy has pneumonia. The doctor says that if she does not want to live, medicines will not help. Her willingness to live can cure her, more than the medicine.",
+     "sources": [
+      "ncert-moments-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-25-003",
+     "marks": 2,
+     "type": "very-short",
+     "q": "Behrman has a dream. What is it? Does it come true?",
+     "answer": "Behrman, a sixty-year-old painter, dreamed all his life of painting a masterpiece. It does come true in a way: he paints the ivy leaf on the wall that saves Johnsy's life.",
+     "sources": [
+      "ncert-moments-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-25-004",
+     "marks": 3,
+     "type": "short",
+     "q": "Why does Johnsy think she will die when the last leaf falls? How does Sue try to help her?",
+     "answer": "Johnsy, depressed in her illness, counted the ivy leaves falling from the creeper outside her window and thought her life was tied to them. Sue talked about clothes, whistled while painting, asked her not to look out of the window, and told Behrman.",
+     "sources": [
+      "ncert-moments-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-25-005",
+     "marks": 3,
+     "type": "short",
+     "q": "What is Behrman's masterpiece? What makes Sue say so?",
+     "answer": "His masterpiece is the last leaf, which he painted on the brick wall in the stormy night. Sue says so because it never flutters in the wind, and because it saved Johnsy's life, though it cost him his own.",
+     "sources": [
+      "ncert-moments-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-25-006",
+     "marks": 3,
+     "type": "short",
+     "q": "Do you think the feeling of depression Johnsy has is common among teenagers? How can one overcome it?",
+     "answer": "Yes, many teenagers feel depressed because of worry, loneliness, illness or failure. One can overcome it by sharing feelings with friends and elders, keeping busy with hobbies, staying active, and remembering that people love them, as Sue did for Johnsy.",
+     "sources": [
+      "ncert-moments-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-25-007",
+     "marks": 3,
+     "type": "short",
+     "q": "How does Johnsy change after seeing the last leaf still on the creeper?",
+     "answer": "Johnsy sees the leaf cling on through a storm and decides it is a sin to want to die. She admits she has been a bad girl, takes hot soup, combs her hair and smiles. The doctor says she now has the will to live.",
+     "sources": [
+      "ncert-moments-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-25-008",
+     "marks": 5,
+     "type": "long",
+     "q": "How did Behrman's sacrifice save Johnsy? Describe what happened on the stormy night and what the story shows about him.",
+     "answer": "Johnsy believed she would die when the last ivy leaf fell. In the icy, stormy night the last leaf did not fall, and she took heart. Behrman had gone out and painted a leaf on the brick wall with green and yellow paint, using a ladder and lantern.\nHe caught pneumonia from the cold and rain and died in two days. A janitor found his clothes and shoes wet, and a ladder, lantern and brushes lay by his bed.\nHis sacrifice shows him as kind, selfless and caring. His painted leaf, never fluttering in the wind, was the masterpiece he always wished to paint, and it saved a life.",
+     "sources": [
+      "ncert-moments-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-25-009",
+     "marks": 5,
+     "type": "long",
+     "q": "What is the message of 'The Last Leaf'? How does the story show the power of the will to live, hope and friendship?",
+     "answer": "The story shows that hope and the will to live matter as much as medicine. Johnsy is ill with pneumonia and gives up hope, so medicines are no help. When she sees that the last leaf has not fallen, her mind changes, and she recovers.\nSue's patient friendship, her soup, her cheerful whistling and her plan to keep Johnsy hopeful, keep Johnsy going.\nBehrman's act of love, painting the leaf, shows that sacrifice can create a masterpiece. The story teaches us to value friends, never lose hope and help others in need. Hope can heal.",
+     "sources": [
+      "ncert-moments-9"
+     ],
+     "asked": 1
+    }
+   ]
+  },
+  {
+   "no": 26,
+   "title": "A House Is Not a Home",
+   "questions": [
+    {
+     "id": "9-eng-26-001",
+     "marks": 1,
+     "type": "very-short",
+     "q": "What did the author's mother carry out of the burning house first?",
+     "answer": "She carried out a small metal box full of important documents and dropped it on the lawn. Then she ran back in for his dead father's pictures and letters.",
+     "sources": [
+      "ncert-moments-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-26-002",
+     "marks": 2,
+     "type": "very-short",
+     "q": "What does the author notice one Sunday afternoon? What is his mother's reaction?",
+     "answer": "While doing homework, he smells something strange and sees smoke pouring in through the seams of the ceiling. His mother runs out, then returns into the burning house to rescue his father's pictures and letters.",
+     "sources": [
+      "ncert-moments-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-26-003",
+     "marks": 3,
+     "type": "short",
+     "q": "Why does he break down in tears after the fire?",
+     "answer": "After five hours he realised his cat was missing. The new school, the fire, the loss of the house and the cat, all came together. He felt he was 'suffering loss, big time', and broke down and cried and cried.",
+     "sources": [
+      "ncert-moments-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-26-004",
+     "marks": 3,
+     "type": "short",
+     "q": "Why is the author deeply embarrassed the next day in school? Which words show his fear and insecurity?",
+     "answer": "He wore church clothes and borrowed tennis shoes, and had no books, homework or backpack. He felt like an outcast: 'I just wanted to curl up and die', and he walked around school 'like a zombie'.",
+     "sources": [
+      "ncert-moments-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-26-005",
+     "marks": 3,
+     "type": "short",
+     "q": "The cat and the author are very fond of each other. How has this been shown in the story? Where was the cat after the fire? Who brings it back and how?",
+     "answer": "The cat lay on his homework, followed him and slept in his pocket. After the fire she ran over a mile away. A woman who found her traced the owner and brought her back a month later.",
+     "sources": [
+      "ncert-moments-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-26-006",
+     "marks": 3,
+     "type": "short",
+     "q": "What actions of the schoolmates change the author's understanding of life and people?",
+     "answer": "His schoolmates collected money for school supplies and clothes and set them on a table in the gym. People who had never spoken to him introduced themselves and invited him home. Their concern comforted him and he made friends.",
+     "sources": [
+      "ncert-moments-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-26-007",
+     "marks": 3,
+     "type": "short",
+     "q": "What is the meaning of 'My cat was back and so was I'? Had the author gone anywhere?",
+     "answer": "The author had not gone anywhere physically. 'So was I' means that he had come back emotionally, from loneliness, insecurity and grief, to a feeling of belonging. He felt gratitude for his friends, the kind stranger and his cat.",
+     "sources": [
+      "ncert-moments-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-26-008",
+     "marks": 5,
+     "type": "long",
+     "q": "How does the fire change the author's life? Describe how he moves from loneliness to being a part of his new school.",
+     "answer": "The author feels isolated at his big new school, missing his old friends and teachers. The fire burns his house and he thinks his cat is dead. The next day he feels like an outcast.\nBut his schoolmates collect money, buy him supplies and clothes and invite him home. 'People who had never spoken to me before' introduce themselves. He makes friends and stops focusing on his insecurity.\nA month later, with two new friends, he watches his house rebuilt and a woman brings back his cat. The house is rebuilt, and so is his life.",
+     "sources": [
+      "ncert-moments-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-26-009",
+     "marks": 5,
+     "type": "long",
+     "q": "'A house is not a home.' Explain this title in the light of the story.",
+     "answer": "A house is only walls and a roof, but a home is made by love, friends, family and belonging. The author's house burns down, yet his mother, his cat and his father's pictures survive.\nBefore the fire, he felt like an outsider in school. After, his classmates' kindness and his friends gave him a sense of belonging, so he learned that people make a home, not buildings.\nThe house is rebuilt only in the end, but he already feels at home. The title shows that care and companionship matter more than a building. Home is wherever we feel loved.",
+     "sources": [
+      "ncert-moments-9"
+     ],
+     "asked": 1
+    }
+   ]
+  },
+  {
+   "no": 27,
+   "title": "The Beggar",
+   "questions": [
+    {
+     "id": "9-eng-27-001",
+     "marks": 1,
+     "type": "very-short",
+     "q": "What does Lushkoff say he was before he became a beggar?",
+     "answer": "He first tells Sergei that he was a village schoolteacher for eight years and lost his place through intrigues. Later he admits that this is false, and that he was once a singer in a Russian choir, dismissed for drunkenness.",
+     "sources": [
+      "ncert-moments-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-27-002",
+     "marks": 2,
+     "type": "very-short",
+     "q": "Has Lushkoff become a beggar by circumstance or by choice?",
+     "answer": "By choice, in the end. He had been dismissed from a choir for drunkenness and found lying more profitable than working. He admits he cannot get along without lying and tells different false stories to get money.",
+     "sources": [
+      "ncert-moments-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-27-003",
+     "marks": 2,
+     "type": "very-short",
+     "q": "What reasons does he give to Sergei for his telling lies?",
+     "answer": "He says he cannot get along without lying: no one will give him anything when he tells the truth. So he tells people he is a student or a schoolteacher who has lost his job.",
+     "sources": [
+      "ncert-moments-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-27-004",
+     "marks": 3,
+     "type": "short",
+     "q": "Is Lushkoff a willing worker? Why, then, does he agree to chop wood for Sergei?",
+     "answer": "No, he is not willing. He agrees only from pride and shame, because he is trapped by his own words. He is weak from drinking and has no inclination for toil, which is clear from the way he feebly taps the logs.",
+     "sources": [
+      "ncert-moments-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-27-005",
+     "marks": 3,
+     "type": "short",
+     "q": "Sergei says, 'I am happy that my words have taken effect.' Why does he say so? Is he right in saying this?",
+     "answer": "Sergei thinks his stern advice made Lushkoff give up begging and drinking and work. He is only partly right. As Lushkoff later reveals, it was Olga the cook's scolding that changed him, not Sergei's words.",
+     "sources": [
+      "ncert-moments-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-27-006",
+     "marks": 3,
+     "type": "short",
+     "q": "How has Olga saved Lushkoff?",
+     "answer": "Olga scolded him as a sot, sat opposite and wept for him, and, above all, chopped the wood for him herself. Her sorrow and noble deeds changed his heart and made him stop drinking.",
+     "sources": [
+      "ncert-moments-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-27-007",
+     "marks": 3,
+     "type": "short",
+     "q": "Lushkoff is earning thirty-five roubles a month. How is he obliged to Sergei for this?",
+     "answer": "Sergei gave him work chopping wood, shovelling snow and packing, paid him small sums, and finally gave him a letter to a friend for copying work. This helped him become a notary on thirty-five roubles a month, so he is grateful.",
+     "sources": [
+      "ncert-moments-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-27-008",
+     "marks": 5,
+     "type": "long",
+     "q": "Describe the meeting of Sergei and Lushkoff and how Sergei tried to reform the beggar. Was he successful?",
+     "answer": "Lushkoff begs from the advocate Sergei, claiming to be a village schoolteacher. Sergei recognises him as the 'student' he met two days earlier, so Lushkoff admits it was all lies. Sergei angrily tells him to work and gives him wood to chop.\nLushkoff, weak and reluctant, taps the wood feebly while the cook Olga scolds him. Sergei feels sorry and pays him half a rouble. Later he gives him other work and then a letter to a friend for copying work.\nAfter two years Lushkoff is a notary earning thirty-five roubles. Sergei thinks his words did it, but the real change came from Olga.",
+     "sources": [
+      "ncert-moments-9"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-eng-27-009",
+     "marks": 5,
+     "type": "long",
+     "q": "What is the message of the story 'The Beggar'? Who is responsible for the change in Lushkoff and how?",
+     "answer": "The story shows that real change comes from within, with the help of kindness and honest work, not from lectures. Sergei lectured Lushkoff and gave him work, but the cook Olga's tears, scolding and kindness in chopping the wood for him moved his heart.\nLushkoff gave up lying and drinking and became a notary. Sergei believed his advice worked, but Lushkoff gives the credit to Olga, whose sorrow and noble deeds set him right.\nThe message is that we should help the needy to work rather than beg, and that people can change. Kindness works better than anger.",
+     "sources": [
+      "ncert-moments-9"
+     ],
+     "asked": 1
+    }
+   ]
+  }
+ ]
+}

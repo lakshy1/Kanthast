@@ -1,0 +1,3302 @@
+{
+ "class": "10",
+ "subject": "Mathematics",
+ "questions": [
+  {
+   "id": "10-math-01-001-mcq",
+   "chapterNo": 1,
+   "chapterTitle": "Real Numbers",
+   "stem": "If the sum of two numbers is 1215 and their HCF is 81, then the possible number of pairs of such numbers is",
+   "options": [
+    {
+     "text": "2",
+     "distractorNote": ""
+    },
+    {
+     "text": "3",
+     "distractorNote": ""
+    },
+    {
+     "text": "4",
+     "distractorNote": ""
+    },
+    {
+     "text": "5",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "The numbers are 81x and 81y, so 81(x + y) = 1215 and x + y = 15.\nCo-prime pairs (x, y): (1, 14), (2, 13), (4, 11), (7, 8). That gives 4 pairs.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Sample Paper 2025"
+   ]
+  },
+  {
+   "id": "10-math-01-003-mcq",
+   "chapterNo": 1,
+   "chapterTitle": "Real Numbers",
+   "stem": "If HCF(98, 28) = m and LCM(98, 28) = n, then the value of n − 7m is",
+   "options": [
+    {
+     "text": "0",
+     "distractorNote": ""
+    },
+    {
+     "text": "28",
+     "distractorNote": ""
+    },
+    {
+     "text": "98",
+     "distractorNote": ""
+    },
+    {
+     "text": "198",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "HCF = 14 = m and LCM = 98 × 28/14 = 196 = n.\nn − 7m = 196 − 98 = 98.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Board 2025"
+   ]
+  },
+  {
+   "id": "10-math-01-004-mcq",
+   "chapterNo": 1,
+   "chapterTitle": "Real Numbers",
+   "stem": "If (−1)ⁿ + (−1)⁸ = 0, then n is",
+   "options": [
+    {
+     "text": "any positive integer",
+     "distractorNote": ""
+    },
+    {
+     "text": "any negative integer",
+     "distractorNote": ""
+    },
+    {
+     "text": "any odd number",
+     "distractorNote": ""
+    },
+    {
+     "text": "any even number",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "(−1)⁸ = 1, so (−1)ⁿ must be −1, which happens only when n is odd.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Board 2025"
+   ]
+  },
+  {
+   "id": "10-math-01-005-mcq",
+   "chapterNo": 1,
+   "chapterTitle": "Real Numbers",
+   "stem": "Which of the following is a rational number between √3 and √5?",
+   "options": [
+    {
+     "text": "1.4142387954012...",
+     "distractorNote": ""
+    },
+    {
+     "text": "2.326 (with a bar over 6)",
+     "distractorNote": ""
+    },
+    {
+     "text": "π",
+     "distractorNote": ""
+    },
+    {
+     "text": "1.857142",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "√3 ≈ 1.732 and √5 ≈ 2.236. 1.857142 lies between them and is a terminating decimal, so it is rational.\n(A) and (C) are irrational; (B) is rational but is more than √5.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Board 2025"
+   ]
+  },
+  {
+   "id": "10-math-01-006-mcq",
+   "chapterNo": 1,
+   "chapterTitle": "Real Numbers",
+   "stem": "The sum of the exponents of prime factors in the prime factorisation of 4004 is",
+   "options": [
+    {
+     "text": "5",
+     "distractorNote": ""
+    },
+    {
+     "text": "4",
+     "distractorNote": ""
+    },
+    {
+     "text": "3",
+     "distractorNote": ""
+    },
+    {
+     "text": "2",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "4004 = 2² × 7 × 11 × 13.\nSum of exponents = 2 + 1 + 1 + 1 = 5.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Board 2025"
+   ]
+  },
+  {
+   "id": "10-math-01-007-mcq",
+   "chapterNo": 1,
+   "chapterTitle": "Real Numbers",
+   "stem": "The HCF of 40, 110 and 360 is",
+   "options": [
+    {
+     "text": "40",
+     "distractorNote": ""
+    },
+    {
+     "text": "110",
+     "distractorNote": ""
+    },
+    {
+     "text": "360",
+     "distractorNote": ""
+    },
+    {
+     "text": "10",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "40 = 2³×5, 110 = 2×5×11, 360 = 2³×3²×5.\nCommon factors: 2 × 5 = 10.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Board 2025"
+   ]
+  },
+  {
+   "id": "10-math-01-008-mcq",
+   "chapterNo": 1,
+   "chapterTitle": "Real Numbers",
+   "stem": "If x is the LCM of 4, 6, 8 and y is the LCM of 3, 5, 7 and p is the LCM of x and y, then which of the following is true?",
+   "options": [
+    {
+     "text": "p = 35x",
+     "distractorNote": ""
+    },
+    {
+     "text": "p = 4y",
+     "distractorNote": ""
+    },
+    {
+     "text": "p = 8x",
+     "distractorNote": ""
+    },
+    {
+     "text": "p = 16y",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "x = LCM(4, 6, 8) = 24 and y = LCM(3, 5, 7) = 105.\np = LCM(24, 105) = 840 = 35 × 24, so p = 35x.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Board 2025"
+   ]
+  },
+  {
+   "id": "10-math-02-001-mcq",
+   "chapterNo": 2,
+   "chapterTitle": "Polynomials",
+   "stem": "The graph of a quadratic polynomial p(x) passes through the points (−6, 0), (0, −30), (4, −20) and (6, 0). The zeroes of the polynomial are",
+   "options": [
+    {
+     "text": "−6, 0",
+     "distractorNote": ""
+    },
+    {
+     "text": "4, 6",
+     "distractorNote": ""
+    },
+    {
+     "text": "−30, −20",
+     "distractorNote": ""
+    },
+    {
+     "text": "−6, 6",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Zeroes are the x-coordinates where the graph meets the x-axis, i.e. at the points (−6, 0) and (6, 0).",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Sample Paper 2024"
+   ]
+  },
+  {
+   "id": "10-math-02-002-mcq",
+   "chapterNo": 2,
+   "chapterTitle": "Polynomials",
+   "stem": "If α and β are the zeros of the polynomial f(x) = px² − 2x + 3p and α + β = αβ, then p is",
+   "options": [
+    {
+     "text": "−2/3",
+     "distractorNote": ""
+    },
+    {
+     "text": "2/3",
+     "distractorNote": ""
+    },
+    {
+     "text": "1/3",
+     "distractorNote": ""
+    },
+    {
+     "text": "−1/3",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "α + β = 2/p and αβ = 3p/p = 3.\n2/p = 3 gives p = 2/3.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Sample Paper 2022"
+   ]
+  },
+  {
+   "id": "10-math-02-003-mcq",
+   "chapterNo": 2,
+   "chapterTitle": "Polynomials",
+   "stem": "If 2 and 1/2 are the zeros of px² + 5x + r, then",
+   "options": [
+    {
+     "text": "p = r = 2",
+     "distractorNote": ""
+    },
+    {
+     "text": "p = r = −2",
+     "distractorNote": ""
+    },
+    {
+     "text": "p = 2, r = −2",
+     "distractorNote": ""
+    },
+    {
+     "text": "p = −2, r = 2",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Sum of zeroes = 5/2 = −5/p, so p = −2.\nProduct of zeroes = 1 = r/p, so r = p = −2.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Sample Paper 2021"
+   ]
+  },
+  {
+   "id": "10-math-02-004-mcq",
+   "chapterNo": 2,
+   "chapterTitle": "Polynomials",
+   "stem": "If α and β are the zeroes of the polynomial 3x² + 6x + k such that α + β + αβ = −2/3, then the value of k is",
+   "options": [
+    {
+     "text": "−8",
+     "distractorNote": ""
+    },
+    {
+     "text": "8",
+     "distractorNote": ""
+    },
+    {
+     "text": "−4",
+     "distractorNote": ""
+    },
+    {
+     "text": "4",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "α + β = −6/3 = −2 and αβ = k/3.\n−2 + k/3 = −2/3, so k/3 = 4/3 and k = 4.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Board 2025"
+   ]
+  },
+  {
+   "id": "10-math-02-005-mcq",
+   "chapterNo": 2,
+   "chapterTitle": "Polynomials",
+   "stem": "Two polynomials are shown in the graph below. The number of distinct zeroes of both the polynomials is  [Figure: one parabola opening upwards and one opening downwards, both cutting the x-axis at the same two points.]",
+   "options": [
+    {
+     "text": "3",
+     "distractorNote": ""
+    },
+    {
+     "text": "5",
+     "distractorNote": ""
+    },
+    {
+     "text": "2",
+     "distractorNote": ""
+    },
+    {
+     "text": "4",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "Both curves cut the x-axis at the same two points, so together they have only 2 distinct zeroes.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Board 2025"
+   ]
+  },
+  {
+   "id": "10-math-02-006-mcq",
+   "chapterNo": 2,
+   "chapterTitle": "Polynomials",
+   "stem": "The quadratic equation whose roots are 7 and 1/7 is",
+   "options": [
+    {
+     "text": "7x² − 50x + 7 = 0",
+     "distractorNote": ""
+    },
+    {
+     "text": "7x² − 50x + 1 = 0",
+     "distractorNote": ""
+    },
+    {
+     "text": "7x² + 50x − 7 = 0",
+     "distractorNote": ""
+    },
+    {
+     "text": "7x² + 50x − 1 = 0",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Sum of roots = 7 + 1/7 = 50/7 and product = 7 × 1/7 = 1.\nx² − (50/7)x + 1 = 0, i.e. 7x² − 50x + 7 = 0.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Board 2025"
+   ]
+  },
+  {
+   "id": "10-math-02-007-mcq",
+   "chapterNo": 2,
+   "chapterTitle": "Polynomials",
+   "stem": "Zeroes of the polynomial p(x) = x² − 3√2 x + 4 are",
+   "options": [
+    {
+     "text": "2, √2",
+     "distractorNote": ""
+    },
+    {
+     "text": "2√2, √2",
+     "distractorNote": ""
+    },
+    {
+     "text": "4√2, −√2",
+     "distractorNote": ""
+    },
+    {
+     "text": "√2, 2",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Sum of zeroes = 3√2 and product = 4.\n2√2 + √2 = 3√2 and 2√2 × √2 = 4, so the zeroes are 2√2 and √2.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Board 2025"
+   ]
+  },
+  {
+   "id": "10-math-02-008-mcq",
+   "chapterNo": 2,
+   "chapterTitle": "Polynomials",
+   "stem": "If α and β are zeroes of the polynomial 5x² + 3x − 7, the value of 1/α + 1/β is",
+   "options": [
+    {
+     "text": "−3/7",
+     "distractorNote": ""
+    },
+    {
+     "text": "3/5",
+     "distractorNote": ""
+    },
+    {
+     "text": "3/7",
+     "distractorNote": ""
+    },
+    {
+     "text": "−5/7",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "α + β = −3/5 and αβ = −7/5.\n1/α + 1/β = (α + β)/αβ = (−3/5)/(−7/5) = 3/7.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Board 2024"
+   ]
+  },
+  {
+   "id": "10-math-03-001-mcq",
+   "chapterNo": 3,
+   "chapterTitle": "Pair of Linear Equations in Two Variables",
+   "stem": "If the lines given by 3x + 2ky = 2 and 2x + 5y + 1 = 0 are not parallel, then k has to be",
+   "options": [
+    {
+     "text": "15/4",
+     "distractorNote": ""
+    },
+    {
+     "text": "≠ 15/4",
+     "distractorNote": ""
+    },
+    {
+     "text": "any rational number",
+     "distractorNote": ""
+    },
+    {
+     "text": "any rational number having 4 as denominator",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "The lines are parallel when 3/2 = 2k/5, i.e. k = 15/4. So for non-parallel lines k ≠ 15/4.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Sample Paper 2025"
+   ]
+  },
+  {
+   "id": "10-math-03-002-mcq",
+   "chapterNo": 3,
+   "chapterTitle": "Pair of Linear Equations in Two Variables",
+   "stem": "The value of k for which the system of equations 3x − ky = 7 and 6x + 10y = 3 is inconsistent, is",
+   "options": [
+    {
+     "text": "−10",
+     "distractorNote": ""
+    },
+    {
+     "text": "−5",
+     "distractorNote": ""
+    },
+    {
+     "text": "5",
+     "distractorNote": ""
+    },
+    {
+     "text": "7",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Inconsistent means a₁/a₂ = b₁/b₂ ≠ c₁/c₂.\n3/6 = −k/10, so k = −5. Also 1/2 ≠ 7/3, so the lines are parallel and have no solution.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Sample Paper 2024"
+   ]
+  },
+  {
+   "id": "10-math-03-003-mcq",
+   "chapterNo": 3,
+   "chapterTitle": "Pair of Linear Equations in Two Variables",
+   "stem": "The lines representing the given pair of linear equations are non-intersecting. Which of the following statements is true?",
+   "options": [
+    {
+     "text": "a₁/a₂ = b₁/b₂ = c₁/c₂",
+     "distractorNote": ""
+    },
+    {
+     "text": "a₁/a₂ = b₁/b₂ ≠ c₁/c₂",
+     "distractorNote": ""
+    },
+    {
+     "text": "a₁/a₂ ≠ b₁/b₂ = c₁/c₂",
+     "distractorNote": ""
+    },
+    {
+     "text": "a₁/a₂ ≠ b₁/b₂ ≠ c₁/c₂",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Non-intersecting lines are parallel, which needs equal ratios of x- and y-coefficients but a different ratio of constants.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Sample Paper 2023"
+   ]
+  },
+  {
+   "id": "10-math-03-004-mcq",
+   "chapterNo": 3,
+   "chapterTitle": "Pair of Linear Equations in Two Variables",
+   "stem": "If the system of equations 3x + y = 1 and (2k − 1)x + (k − 1)y = 2k + 1 is inconsistent, then k =",
+   "options": [
+    {
+     "text": "−1",
+     "distractorNote": ""
+    },
+    {
+     "text": "0",
+     "distractorNote": ""
+    },
+    {
+     "text": "1",
+     "distractorNote": ""
+    },
+    {
+     "text": "2",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "For no solution 3/(2k − 1) = 1/(k − 1), so 3k − 3 = 2k − 1 and k = 2.\nCheck: the constants' ratio is 1/(2k + 1) = 1/5 ≠ 1/1, so the lines are indeed parallel.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Sample Paper 2022"
+   ]
+  },
+  {
+   "id": "10-math-03-005-mcq",
+   "chapterNo": 3,
+   "chapterTitle": "Pair of Linear Equations in Two Variables",
+   "stem": "The value of k for which the lines 5x + 7y = 3 and 15x + 21y = k coincide is",
+   "options": [
+    {
+     "text": "9",
+     "distractorNote": ""
+    },
+    {
+     "text": "5",
+     "distractorNote": ""
+    },
+    {
+     "text": "7",
+     "distractorNote": ""
+    },
+    {
+     "text": "18",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Coincident lines need 5/15 = 7/21 = 3/k. So 3/k = 1/3 and k = 9.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Sample Paper 2021"
+   ]
+  },
+  {
+   "id": "10-math-03-006-mcq",
+   "chapterNo": 3,
+   "chapterTitle": "Pair of Linear Equations in Two Variables",
+   "stem": "If 217x + 131y = 913 and 131x + 217y = 827, then x + y is",
+   "options": [
+    {
+     "text": "5",
+     "distractorNote": ""
+    },
+    {
+     "text": "6",
+     "distractorNote": ""
+    },
+    {
+     "text": "7",
+     "distractorNote": ""
+    },
+    {
+     "text": "8",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Adding the equations: 348(x + y) = 1740, so x + y = 5.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Sample Paper 2021"
+   ]
+  },
+  {
+   "id": "10-math-03-007-mcq",
+   "chapterNo": 3,
+   "chapterTitle": "Pair of Linear Equations in Two Variables",
+   "stem": "If x = 1 and y = 2 is a solution of the pair of linear equations 2x − 3y + a = 0 and 2x + 3y − b = 0, then",
+   "options": [
+    {
+     "text": "a = 2b",
+     "distractorNote": ""
+    },
+    {
+     "text": "2a = b",
+     "distractorNote": ""
+    },
+    {
+     "text": "a + 2b = 0",
+     "distractorNote": ""
+    },
+    {
+     "text": "2a + b = 0",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "2 − 6 + a = 0 gives a = 4. 2 + 6 − b = 0 gives b = 8.\nSo b = 2a.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Board 2025"
+   ]
+  },
+  {
+   "id": "10-math-03-008-mcq",
+   "chapterNo": 3,
+   "chapterTitle": "Pair of Linear Equations in Two Variables",
+   "stem": "The value of k for which the system of equations 3x − y + 8 = 0 and 6x − ky + 16 = 0 has infinitely many solutions, is",
+   "options": [
+    {
+     "text": "−2",
+     "distractorNote": ""
+    },
+    {
+     "text": "2",
+     "distractorNote": ""
+    },
+    {
+     "text": "1/2",
+     "distractorNote": ""
+    },
+    {
+     "text": "−1/2",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Infinitely many solutions need a₁/a₂ = b₁/b₂ = c₁/c₂.\n3/6 = −1/(−k) = 8/16, so 1/2 = 1/k and k = 2.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Board 2024"
+   ]
+  },
+  {
+   "id": "10-math-04-001-mcq",
+   "chapterNo": 4,
+   "chapterTitle": "Quadratic Equations",
+   "stem": "Which one of the following is not a quadratic equation?",
+   "options": [
+    {
+     "text": "(x + 2)² = 2(x + 3)",
+     "distractorNote": ""
+    },
+    {
+     "text": "x² + 3x = (−1)(1 − 3x)²",
+     "distractorNote": ""
+    },
+    {
+     "text": "x³ − x² + 2x + 1 = (x + 1)³",
+     "distractorNote": ""
+    },
+    {
+     "text": "(x + 2)(x + 1) = x² + 2x + 3",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "(x + 2)(x + 1) = x² + 3x + 2. Setting it equal to x² + 2x + 3 gives x − 1 = 0, which is linear. The x² terms cancel, so it is not quadratic.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Sample Paper 2025"
+   ]
+  },
+  {
+   "id": "10-math-04-002-mcq",
+   "chapterNo": 4,
+   "chapterTitle": "Quadratic Equations",
+   "stem": "If the zeroes of the quadratic polynomial ax² + bx + c (a, c ≠ 0) are equal, then",
+   "options": [
+    {
+     "text": "c and b must have opposite signs",
+     "distractorNote": ""
+    },
+    {
+     "text": "c and a must have opposite signs",
+     "distractorNote": ""
+    },
+    {
+     "text": "c and b must have same signs",
+     "distractorNote": ""
+    },
+    {
+     "text": "c and a must have same signs",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Equal zeroes need b² = 4ac, so ac = b²/4 > 0 (b ≠ 0 as c ≠ 0). Hence a and c have the same sign.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Sample Paper 2025"
+   ]
+  },
+  {
+   "id": "10-math-04-003-mcq",
+   "chapterNo": 4,
+   "chapterTitle": "Quadratic Equations",
+   "stem": "The roots of the quadratic equation x² + x − 1 = 0 are",
+   "options": [
+    {
+     "text": "irrational and distinct",
+     "distractorNote": ""
+    },
+    {
+     "text": "not real",
+     "distractorNote": ""
+    },
+    {
+     "text": "rational and distinct",
+     "distractorNote": ""
+    },
+    {
+     "text": "real and equal",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "D = b² − 4ac = 1 + 4 = 5 > 0, so two distinct real roots. Since 5 is not a perfect square, the roots (−1 ± √5)/2 are irrational.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Sample Paper 2024"
+   ]
+  },
+  {
+   "id": "10-math-04-004-mcq",
+   "chapterNo": 4,
+   "chapterTitle": "Quadratic Equations",
+   "stem": "The nature of roots of the quadratic equation 9x² − 6x − 2 = 0 is",
+   "options": [
+    {
+     "text": "no real roots",
+     "distractorNote": ""
+    },
+    {
+     "text": "2 equal real roots",
+     "distractorNote": ""
+    },
+    {
+     "text": "2 distinct real roots",
+     "distractorNote": ""
+    },
+    {
+     "text": "more than 2 real roots",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "D = (−6)² − 4(9)(−2) = 36 + 72 = 108 > 0.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Sample Paper 2023"
+   ]
+  },
+  {
+   "id": "10-math-04-005-mcq",
+   "chapterNo": 4,
+   "chapterTitle": "Quadratic Equations",
+   "stem": "Let p be a prime number. The quadratic equation having its roots as factors of p is",
+   "options": [
+    {
+     "text": "x² − px + p = 0",
+     "distractorNote": ""
+    },
+    {
+     "text": "x² − (p + 1)x + p = 0",
+     "distractorNote": ""
+    },
+    {
+     "text": "x² + (p + 1)x + p = 0",
+     "distractorNote": ""
+    },
+    {
+     "text": "x² − px + p + 1 = 0",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "The factors of a prime p are 1 and p. Sum = p + 1 and product = p, so the equation is x² − (p + 1)x + p = 0.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Sample Paper 2022"
+   ]
+  },
+  {
+   "id": "10-math-04-006-mcq",
+   "chapterNo": 4,
+   "chapterTitle": "Quadratic Equations",
+   "stem": "The values of k for which the equation 4x² + kx + 9 = 0 has real and equal roots are",
+   "options": [
+    {
+     "text": "±11",
+     "distractorNote": ""
+    },
+    {
+     "text": "±12",
+     "distractorNote": ""
+    },
+    {
+     "text": "±6",
+     "distractorNote": ""
+    },
+    {
+     "text": "±3",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Equal roots need D = 0: k² − 4(4)(9) = 0, so k² = 144 and k = ±12.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Compartment 2023"
+   ]
+  },
+  {
+   "id": "10-math-04-008-mcq",
+   "chapterNo": 4,
+   "chapterTitle": "Quadratic Equations",
+   "stem": "The quadratic equation x² + x + 1 = 0 has ______ roots.",
+   "options": [
+    {
+     "text": "real and equal",
+     "distractorNote": ""
+    },
+    {
+     "text": "irrational",
+     "distractorNote": ""
+    },
+    {
+     "text": "real and distinct",
+     "distractorNote": ""
+    },
+    {
+     "text": "not-real",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "D = 1 − 4 = −3 < 0, so the roots are not real.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Board 2024"
+   ]
+  },
+  {
+   "id": "10-math-05-001-mcq",
+   "chapterNo": 5,
+   "chapterTitle": "Arithmetic Progressions",
+   "stem": "If the nth term of an A.P. is 7n − 4, then the common difference of the A.P. is",
+   "options": [
+    {
+     "text": "7",
+     "distractorNote": ""
+    },
+    {
+     "text": "7n",
+     "distractorNote": ""
+    },
+    {
+     "text": "−4",
+     "distractorNote": ""
+    },
+    {
+     "text": "4",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "d = aₙ₊₁ − aₙ = [7(n + 1) − 4] − (7n − 4) = 7.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Sample Paper 2024"
+   ]
+  },
+  {
+   "id": "10-math-05-002-mcq",
+   "chapterNo": 5,
+   "chapterTitle": "Arithmetic Progressions",
+   "stem": "If the sum of the first n terms of an AP is 2n² + 5n, then its common difference is",
+   "options": [
+    {
+     "text": "2",
+     "distractorNote": ""
+    },
+    {
+     "text": "4",
+     "distractorNote": ""
+    },
+    {
+     "text": "5",
+     "distractorNote": ""
+    },
+    {
+     "text": "7",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "S₁ = 7 so a₁ = 7. S₂ = 8 + 10 = 18 so a₂ = 11.\nd = 11 − 7 = 4.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Compartment 2025"
+   ]
+  },
+  {
+   "id": "10-math-05-003-mcq",
+   "chapterNo": 5,
+   "chapterTitle": "Arithmetic Progressions",
+   "stem": "If x, 2x + 9, 4x + 3 are three consecutive terms of an A.P., then the value of x is",
+   "options": [
+    {
+     "text": "3",
+     "distractorNote": ""
+    },
+    {
+     "text": "10",
+     "distractorNote": ""
+    },
+    {
+     "text": "13",
+     "distractorNote": ""
+    },
+    {
+     "text": "15",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "2(2x + 9) = x + (4x + 3)\n4x + 18 = 5x + 3\nx = 15",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Compartment 2023"
+   ]
+  },
+  {
+   "id": "10-math-05-004-mcq",
+   "chapterNo": 5,
+   "chapterTitle": "Arithmetic Progressions",
+   "stem": "The 6th term of the AP √27, √75, √147, ... is",
+   "options": [
+    {
+     "text": "√243",
+     "distractorNote": ""
+    },
+    {
+     "text": "√363",
+     "distractorNote": ""
+    },
+    {
+     "text": "√300",
+     "distractorNote": ""
+    },
+    {
+     "text": "√507",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "The terms are 3√3, 5√3, 7√3, so a = 3√3 and d = 2√3.\na₆ = 3√3 + 5(2√3) = 13√3 = √507.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Compartment 2025"
+   ]
+  },
+  {
+   "id": "10-math-05-005-mcq",
+   "chapterNo": 5,
+   "chapterTitle": "Arithmetic Progressions",
+   "stem": "If the sum of first m terms of an AP is 2m² + 3m, then its second term is",
+   "options": [
+    {
+     "text": "10",
+     "distractorNote": ""
+    },
+    {
+     "text": "9",
+     "distractorNote": ""
+    },
+    {
+     "text": "12",
+     "distractorNote": ""
+    },
+    {
+     "text": "4",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "S₁ = 5 and S₂ = 8 + 6 = 14.\nSecond term = S₂ − S₁ = 14 − 5 = 9.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Board 2025"
+   ]
+  },
+  {
+   "id": "10-math-05-007-mcq",
+   "chapterNo": 5,
+   "chapterTitle": "Arithmetic Progressions",
+   "stem": "The common difference of an A.P. in which a₁₅ − a₁₁ = 48 is",
+   "options": [
+    {
+     "text": "12",
+     "distractorNote": ""
+    },
+    {
+     "text": "16",
+     "distractorNote": ""
+    },
+    {
+     "text": "−12",
+     "distractorNote": ""
+    },
+    {
+     "text": "−16",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "a₁₅ − a₁₁ = (a + 14d) − (a + 10d) = 4d = 48, so d = 12.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Board 2024"
+   ]
+  },
+  {
+   "id": "10-math-05-008-mcq",
+   "chapterNo": 5,
+   "chapterTitle": "Arithmetic Progressions",
+   "stem": "Which term of the A.P. −29, −26, −23, ..., 61 is 16?",
+   "options": [
+    {
+     "text": "11th",
+     "distractorNote": ""
+    },
+    {
+     "text": "16th",
+     "distractorNote": ""
+    },
+    {
+     "text": "10th",
+     "distractorNote": ""
+    },
+    {
+     "text": "31st",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "a = −29 and d = 3.\n−29 + (n − 1)3 = 16, so n − 1 = 15 and n = 16.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Board 2024"
+   ]
+  },
+  {
+   "id": "10-math-06-001-mcq",
+   "chapterNo": 6,
+   "chapterTitle": "Triangles",
+   "stem": "If ∆ABC ~ ∆DEF, AB = 6 cm, DE = 9 cm, EF = 6 cm and FD = 12 cm, then the perimeter of ∆ABC is",
+   "options": [
+    {
+     "text": "28 cm",
+     "distractorNote": ""
+    },
+    {
+     "text": "28.5 cm",
+     "distractorNote": ""
+    },
+    {
+     "text": "18 cm",
+     "distractorNote": ""
+    },
+    {
+     "text": "23 cm",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "Perimeter of ∆DEF = 9 + 6 + 12 = 27 cm.\nRatio of similarity AB/DE = 6/9 = 2/3, so perimeter of ∆ABC = (2/3) × 27 = 18 cm.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Sample Paper 2025"
+   ]
+  },
+  {
+   "id": "10-math-06-002-mcq",
+   "chapterNo": 6,
+   "chapterTitle": "Triangles",
+   "stem": "∆ABC ~ ∆PQR. If AM and PN are altitudes of ∆ABC and ∆PQR respectively and AB² : PQ² = 4 : 9, then AM : PN =",
+   "options": [
+    {
+     "text": "3:2",
+     "distractorNote": ""
+    },
+    {
+     "text": "16:81",
+     "distractorNote": ""
+    },
+    {
+     "text": "4:9",
+     "distractorNote": ""
+    },
+    {
+     "text": "2:3",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "AB/PQ = 2/3. In similar triangles corresponding altitudes are in the same ratio as the sides, so AM : PN = 2 : 3.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Sample Paper 2022"
+   ]
+  },
+  {
+   "id": "10-math-06-003-mcq",
+   "chapterNo": 6,
+   "chapterTitle": "Triangles",
+   "stem": "Raina is 1.5 m tall. At an instant, her shadow is 1.8 m long. At the same instant, the shadow of a pole is 9 m long. How tall is the pole?",
+   "options": [
+    {
+     "text": "6.5 m",
+     "distractorNote": ""
+    },
+    {
+     "text": "7.5 m",
+     "distractorNote": ""
+    },
+    {
+     "text": "8.5 m",
+     "distractorNote": ""
+    },
+    {
+     "text": "6.2 m",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "The triangles are similar, so pole/9 = 1.5/1.8.\nPole = 9 × 1.5/1.8 = 7.5 m.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Compartment 2025"
+   ]
+  },
+  {
+   "id": "10-math-06-004-mcq",
+   "chapterNo": 6,
+   "chapterTitle": "Triangles",
+   "stem": "In triangles ABC and DEF, ∠B = ∠E, ∠F = ∠C and AB = 3DE. Then, the two triangles are",
+   "options": [
+    {
+     "text": "congruent but not similar",
+     "distractorNote": ""
+    },
+    {
+     "text": "congruent as well as similar",
+     "distractorNote": ""
+    },
+    {
+     "text": "neither congruent nor similar",
+     "distractorNote": ""
+    },
+    {
+     "text": "similar but not congruent",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Two pairs of equal angles give similarity by AA.\nThe corresponding sides AB and DE are in the ratio 3:1, so the triangles are not the same size and not congruent.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Board 2025"
+   ]
+  },
+  {
+   "id": "10-math-06-005-mcq",
+   "chapterNo": 6,
+   "chapterTitle": "Triangles",
+   "stem": "Which of the following statements is incorrect?",
+   "options": [
+    {
+     "text": "Two congruent figures are always similar.",
+     "distractorNote": ""
+    },
+    {
+     "text": "A square and a rhombus of the same area are always similar.",
+     "distractorNote": ""
+    },
+    {
+     "text": "Two equilateral triangles are always similar.",
+     "distractorNote": ""
+    },
+    {
+     "text": "Two similar triangles need not be congruent.",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "A rhombus need not have right angles, so it is not similar to a square even if the areas are equal. The other statements are true.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Board 2025"
+   ]
+  },
+  {
+   "id": "10-math-06-007-mcq",
+   "chapterNo": 6,
+   "chapterTitle": "Triangles",
+   "stem": "The perimeters of two similar triangles ABC and PQR are 56 cm and 48 cm respectively. PQ/AB is equal to",
+   "options": [
+    {
+     "text": "7/8",
+     "distractorNote": ""
+    },
+    {
+     "text": "6/7",
+     "distractorNote": ""
+    },
+    {
+     "text": "7/6",
+     "distractorNote": ""
+    },
+    {
+     "text": "8/7",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "In similar triangles the ratio of corresponding sides equals the ratio of perimeters.\nPQ/AB = 48/56 = 6/7.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Board 2024"
+   ]
+  },
+  {
+   "id": "10-math-06-008-mcq",
+   "chapterNo": 6,
+   "chapterTitle": "Triangles",
+   "stem": "AB and CD are two chords of a circle intersecting at P. Choose the correct statement from the following:",
+   "options": [
+    {
+     "text": "∆ADP ~ ∆CBA",
+     "distractorNote": ""
+    },
+    {
+     "text": "∆ADP ~ ∆BPC",
+     "distractorNote": ""
+    },
+    {
+     "text": "∆ADP ~ ∆BCP",
+     "distractorNote": ""
+    },
+    {
+     "text": "∆ADP ~ ∆CBP",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "∠DAP = ∠DAB = ∠DCB = ∠PCB (angles in the same segment).\n∠ADP = ∠ADC = ∠ABC = ∠PBC (angles in the same segment).\nSo ∆ADP ~ ∆CBP by AA, with A ↔ C, D ↔ B, P ↔ P.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Board 2024"
+   ]
+  },
+  {
+   "id": "10-math-07-001-mcq",
+   "chapterNo": 7,
+   "chapterTitle": "Coordinate Geometry",
+   "stem": "The shortest distance (in units) of the point (2, 3) from the y-axis is",
+   "options": [
+    {
+     "text": "2",
+     "distractorNote": ""
+    },
+    {
+     "text": "3",
+     "distractorNote": ""
+    },
+    {
+     "text": "5",
+     "distractorNote": ""
+    },
+    {
+     "text": "1",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "The distance of a point from the y-axis is the absolute value of its x-coordinate, which is 2.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Sample Paper 2025"
+   ]
+  },
+  {
+   "id": "10-math-07-002-mcq",
+   "chapterNo": 7,
+   "chapterTitle": "Coordinate Geometry",
+   "stem": "The points A(9, 0), B(9, −6), C(−9, 0) and D(−9, 6) are the vertices of a",
+   "options": [
+    {
+     "text": "square",
+     "distractorNote": ""
+    },
+    {
+     "text": "rectangle",
+     "distractorNote": ""
+    },
+    {
+     "text": "parallelogram",
+     "distractorNote": ""
+    },
+    {
+     "text": "trapezium",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "AB = √(0 + 36) = 6 and CD = √(0 + 36) = 6. BC = √(324 + 36) = √360 and DA = √(324 + 36) = √360.\nBoth pairs of opposite sides are equal. The diagonals AC = 18 and BD = √(324 + 144) = √468 are unequal, so it is not a rectangle. Hence a parallelogram.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Sample Paper 2025"
+   ]
+  },
+  {
+   "id": "10-math-07-003-mcq",
+   "chapterNo": 7,
+   "chapterTitle": "Coordinate Geometry",
+   "stem": "The point on the x-axis nearest to the point (−4, −5) is",
+   "options": [
+    {
+     "text": "(0, 0)",
+     "distractorNote": ""
+    },
+    {
+     "text": "(−4, 0)",
+     "distractorNote": ""
+    },
+    {
+     "text": "(−5, 0)",
+     "distractorNote": ""
+    },
+    {
+     "text": "(√41, 0)",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "The nearest point on the x-axis is the foot of the perpendicular from (−4, −5), which has the same x-coordinate and y = 0.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Sample Paper 2024"
+   ]
+  },
+  {
+   "id": "10-math-07-004-mcq",
+   "chapterNo": 7,
+   "chapterTitle": "Coordinate Geometry",
+   "stem": "A point on the x-axis divides the line segment joining the points A(2, −3) and B(5, 6) in the ratio 1:2. The point is",
+   "options": [
+    {
+     "text": "(4, 0)",
+     "distractorNote": ""
+    },
+    {
+     "text": "(7/2, 3/2)",
+     "distractorNote": ""
+    },
+    {
+     "text": "(3, 0)",
+     "distractorNote": ""
+    },
+    {
+     "text": "(0, 3)",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "Point = ((1×5 + 2×2)/3, (1×6 + 2×(−3))/3) = (9/3, 0) = (3, 0).",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Sample Paper 2024"
+   ]
+  },
+  {
+   "id": "10-math-07-005-mcq",
+   "chapterNo": 7,
+   "chapterTitle": "Coordinate Geometry",
+   "stem": "A(−4, 5) and C(8, 2) are two opposite vertices of a parallelogram ABCD. Its diagonals intersect at P(a, b). The relation between a and b is",
+   "options": [
+    {
+     "text": "b = a − 1.5",
+     "distractorNote": ""
+    },
+    {
+     "text": "b = a + 1.5",
+     "distractorNote": ""
+    },
+    {
+     "text": "b = a − 4.5",
+     "distractorNote": ""
+    },
+    {
+     "text": "b = a + 4.5",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "P is the mid-point of AC = ((−4 + 8)/2, (5 + 2)/2) = (2, 3.5).\nSo a = 2 and b = 3.5 = a + 1.5.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Compartment 2025"
+   ]
+  },
+  {
+   "id": "10-math-07-006-mcq",
+   "chapterNo": 7,
+   "chapterTitle": "Coordinate Geometry",
+   "stem": "The mid-point of the line segment joining the points P(−4, 5) and Q(4, 6) lies on",
+   "options": [
+    {
+     "text": "x-axis",
+     "distractorNote": ""
+    },
+    {
+     "text": "y-axis",
+     "distractorNote": ""
+    },
+    {
+     "text": "origin",
+     "distractorNote": ""
+    },
+    {
+     "text": "neither x-axis nor y-axis",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Mid-point = ((−4 + 4)/2, (5 + 6)/2) = (0, 5.5). Its x-coordinate is 0, so it lies on the y-axis.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Board 2025"
+   ]
+  },
+  {
+   "id": "10-math-07-007-mcq",
+   "chapterNo": 7,
+   "chapterTitle": "Coordinate Geometry",
+   "stem": "The coordinates of the end points of a diameter of a circle are (5, −2) and (5, 2). The length of the radius of the circle is",
+   "options": [
+    {
+     "text": "± 2",
+     "distractorNote": ""
+    },
+    {
+     "text": "± 4",
+     "distractorNote": ""
+    },
+    {
+     "text": "4",
+     "distractorNote": ""
+    },
+    {
+     "text": "2",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Diameter = distance between the points = √(0 + 16) = 4.\nRadius = 4/2 = 2 (a length cannot be negative).",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Board 2025"
+   ]
+  },
+  {
+   "id": "10-math-07-008-mcq",
+   "chapterNo": 7,
+   "chapterTitle": "Coordinate Geometry",
+   "stem": "The points (−5, 0), (5, 0) and (0, 4) are the vertices of a triangle which is a/an",
+   "options": [
+    {
+     "text": "right-angled triangle",
+     "distractorNote": ""
+    },
+    {
+     "text": "isosceles triangle",
+     "distractorNote": ""
+    },
+    {
+     "text": "equilateral triangle",
+     "distractorNote": ""
+    },
+    {
+     "text": "scalene triangle",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Sides: √(100) = 10, √(25 + 16) = √41 and √(25 + 16) = √41.\nTwo sides are equal. It is not equilateral, and 41 + 41 ≠ 100 so it is not right-angled.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Board 2025"
+   ]
+  },
+  {
+   "id": "10-math-07-009-mcq",
+   "chapterNo": 7,
+   "chapterTitle": "Coordinate Geometry",
+   "stem": "The equation of a line parallel to the x-axis and at a distance of 3 units below the x-axis is",
+   "options": [
+    {
+     "text": "x = 3",
+     "distractorNote": ""
+    },
+    {
+     "text": "x = −3",
+     "distractorNote": ""
+    },
+    {
+     "text": "y = 3",
+     "distractorNote": ""
+    },
+    {
+     "text": "y = −3",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "A line parallel to the x-axis has the form y = constant. Below the x-axis the y-values are negative, so y = −3.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Board 2025"
+   ]
+  },
+  {
+   "id": "10-math-07-010-mcq",
+   "chapterNo": 7,
+   "chapterTitle": "Coordinate Geometry",
+   "stem": "AOBC is a rectangle whose three vertices are A(0, 2), O(0, 0) and B(4, 0). The square of the length of its diagonal is equal to",
+   "options": [
+    {
+     "text": "36",
+     "distractorNote": ""
+    },
+    {
+     "text": "20",
+     "distractorNote": ""
+    },
+    {
+     "text": "16",
+     "distractorNote": ""
+    },
+    {
+     "text": "4",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "The diagonal AB has length √(4² + 2²) = √20.\nIts square is 20.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Board 2025"
+   ]
+  },
+  {
+   "id": "10-math-07-011-mcq",
+   "chapterNo": 7,
+   "chapterTitle": "Coordinate Geometry",
+   "stem": "Point P divides the line segment joining the points A(4, −5) and B(1, 2) in the ratio 5:2. The co-ordinates of point P are",
+   "options": [
+    {
+     "text": "(5/2, −3/2)",
+     "distractorNote": ""
+    },
+    {
+     "text": "(11/7, 0)",
+     "distractorNote": ""
+    },
+    {
+     "text": "(13/7, 0)",
+     "distractorNote": ""
+    },
+    {
+     "text": "(0, 13/7)",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "x = (5×1 + 2×4)/7 = 13/7 and y = (5×2 + 2×(−5))/7 = 0.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Board 2024"
+   ]
+  },
+  {
+   "id": "10-math-09-001-mcq",
+   "chapterNo": 9,
+   "chapterTitle": "Applications of Trigonometry",
+   "stem": "If a pole 6 m high casts a shadow 2√3 m long on the ground, then the Sun's elevation is",
+   "options": [
+    {
+     "text": "60°",
+     "distractorNote": ""
+    },
+    {
+     "text": "45°",
+     "distractorNote": ""
+    },
+    {
+     "text": "30°",
+     "distractorNote": ""
+    },
+    {
+     "text": "90°",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "tan θ = height/shadow = 6/(2√3) = √3, so θ = 60°.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Sample Paper 2023"
+   ]
+  },
+  {
+   "id": "10-math-09-002-mcq",
+   "chapterNo": 9,
+   "chapterTitle": "Applications of Trigonometry",
+   "stem": "The length of the string of a kite flying 50 m above the ground with an elevation of 60° is",
+   "options": [
+    {
+     "text": "100/√3 m",
+     "distractorNote": ""
+    },
+    {
+     "text": "100√3 m",
+     "distractorNote": ""
+    },
+    {
+     "text": "150 m",
+     "distractorNote": ""
+    },
+    {
+     "text": "50√3 m",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "sin 60° = 50/L, so L = 50/(√3/2) = 100/√3 m.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Compartment 2025"
+   ]
+  },
+  {
+   "id": "10-math-09-003-mcq",
+   "chapterNo": 9,
+   "chapterTitle": "Applications of Trigonometry",
+   "stem": "A kite is flying at a height of 150 m from the ground. It is attached to a string inclined at an angle of 30° to the horizontal. The length of the string is",
+   "options": [
+    {
+     "text": "100√3 m",
+     "distractorNote": ""
+    },
+    {
+     "text": "300 m",
+     "distractorNote": ""
+    },
+    {
+     "text": "150√2 m",
+     "distractorNote": ""
+    },
+    {
+     "text": "150√3 m",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "sin 30° = 150/L, so L = 150/(1/2) = 300 m.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Board 2025"
+   ]
+  },
+  {
+   "id": "10-math-10-001-mcq",
+   "chapterNo": 10,
+   "chapterTitle": "Circles",
+   "stem": "A circle inscribed in ∆ABC touches AB, BC and CA at X, Z and Y respectively. If AB = 12 cm, AY = 8 cm and CY = 6 cm, then the length of BC is",
+   "options": [
+    {
+     "text": "14 cm",
+     "distractorNote": ""
+    },
+    {
+     "text": "12 cm",
+     "distractorNote": ""
+    },
+    {
+     "text": "10 cm",
+     "distractorNote": ""
+    },
+    {
+     "text": "8 cm",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "AX = AY = 8, so BX = 12 − 8 = 4 and BZ = BX = 4.\nCZ = CY = 6.\nBC = BZ + CZ = 4 + 6 = 10 cm.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Compartment 2025"
+   ]
+  },
+  {
+   "id": "10-math-10-002-mcq",
+   "chapterNo": 10,
+   "chapterTitle": "Circles",
+   "stem": "The tangents drawn at the extremities of the diameter of a circle are always",
+   "options": [
+    {
+     "text": "parallel",
+     "distractorNote": ""
+    },
+    {
+     "text": "perpendicular",
+     "distractorNote": ""
+    },
+    {
+     "text": "equal",
+     "distractorNote": ""
+    },
+    {
+     "text": "intersecting",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Each tangent is perpendicular to the diameter, so the two tangents are parallel to each other.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Board 2025"
+   ]
+  },
+  {
+   "id": "10-math-10-003-mcq",
+   "chapterNo": 10,
+   "chapterTitle": "Circles",
+   "stem": "PA is a tangent from an external point P to a circle with centre O, and AB is the diameter through A. If ∠POB = 115°, then ∠APO is equal to",
+   "options": [
+    {
+     "text": "25°",
+     "distractorNote": ""
+    },
+    {
+     "text": "65°",
+     "distractorNote": ""
+    },
+    {
+     "text": "90°",
+     "distractorNote": ""
+    },
+    {
+     "text": "35°",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "∠POA = 180° − 115° = 65° (linear pair on diameter AB).\n∠OAP = 90°, so ∠APO = 90° − 65° = 25°.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Board 2025"
+   ]
+  },
+  {
+   "id": "10-math-10-004-mcq",
+   "chapterNo": 10,
+   "chapterTitle": "Circles",
+   "stem": "Tangents PA and PB are drawn from an external point P to the circle with centre O and are inclined to each other at an angle of 80°. The measure of ∠POA is",
+   "options": [
+    {
+     "text": "40°",
+     "distractorNote": ""
+    },
+    {
+     "text": "50°",
+     "distractorNote": ""
+    },
+    {
+     "text": "60°",
+     "distractorNote": ""
+    },
+    {
+     "text": "80°",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "In quadrilateral OAPB, ∠OAP = ∠OBP = 90°, so ∠AOB = 360° − 180° − 80° = 100°.\nOP bisects ∠AOB, so ∠POA = 50°.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Board 2025"
+   ]
+  },
+  {
+   "id": "10-math-11-001-mcq",
+   "chapterNo": 11,
+   "chapterTitle": "Areas Related to Circles",
+   "stem": "Five congruent circles of radius 1 cm each intersect so that the chord formed by joining the points of intersection of two circles is also of length 1 cm (the Olympic rings). The total area of all the dotted (overlapping) regions, assuming the thickness of the rings to be negligible, is  [Figure: Olympic rings, with the 8 overlapping regions dotted.]",
+   "options": [
+    {
+     "text": "4[π/12 − √3/4] cm²",
+     "distractorNote": ""
+    },
+    {
+     "text": "[π/6 − √3/4] cm²",
+     "distractorNote": ""
+    },
+    {
+     "text": "4[π/6 − √3/4] cm²",
+     "distractorNote": ""
+    },
+    {
+     "text": "8[π/6 − √3/4] cm²",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Each overlap is made of 2 equal segments (chord = radius = 1 cm, so θ = 60°).\nSegment area = (60/360)π(1)² − (√3/4)(1)² = π/6 − √3/4.\nThere are 4 overlaps, so 8 segments. Total = 8[π/6 − √3/4] cm².",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Sample Paper 2025"
+   ]
+  },
+  {
+   "id": "10-math-11-002-mcq",
+   "chapterNo": 11,
+   "chapterTitle": "Areas Related to Circles",
+   "stem": "The area (in cm²) of a sector of a circle of radius 21 cm cut off by an arc of length 22 cm is",
+   "options": [
+    {
+     "text": "441",
+     "distractorNote": ""
+    },
+    {
+     "text": "321",
+     "distractorNote": ""
+    },
+    {
+     "text": "231",
+     "distractorNote": ""
+    },
+    {
+     "text": "221",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "Area of sector = ½ × l × r = ½ × 22 × 21 = 231 cm².",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Sample Paper 2025"
+   ]
+  },
+  {
+   "id": "10-math-11-003-mcq",
+   "chapterNo": 11,
+   "chapterTitle": "Areas Related to Circles",
+   "stem": "The area of the circle that can be inscribed in a square of side 6 cm is",
+   "options": [
+    {
+     "text": "36π cm²",
+     "distractorNote": ""
+    },
+    {
+     "text": "18π cm²",
+     "distractorNote": ""
+    },
+    {
+     "text": "12π cm²",
+     "distractorNote": ""
+    },
+    {
+     "text": "9π cm²",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "The diameter of the inscribed circle equals the side 6 cm, so r = 3 cm and area = π × 3² = 9π cm².",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Sample Paper 2025"
+   ]
+  },
+  {
+   "id": "10-math-11-004-mcq",
+   "chapterNo": 11,
+   "chapterTitle": "Areas Related to Circles",
+   "stem": "If a bicycle wheel makes 5000 revolutions in moving 11 km, then the diameter of the wheel is",
+   "options": [
+    {
+     "text": "65 cm",
+     "distractorNote": ""
+    },
+    {
+     "text": "35 cm",
+     "distractorNote": ""
+    },
+    {
+     "text": "70 cm",
+     "distractorNote": ""
+    },
+    {
+     "text": "50 cm",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "Circumference = 1100000 cm ÷ 5000 = 220 cm.\nπd = 220, so d = 220 × 7/22 = 70 cm.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Compartment 2023"
+   ]
+  },
+  {
+   "id": "10-math-11-005-mcq",
+   "chapterNo": 11,
+   "chapterTitle": "Areas Related to Circles",
+   "stem": "OACB is a quadrant of a circle with centre O and radius 7 cm, where ACB is the arc. Then the perimeter of the quadrant is",
+   "options": [
+    {
+     "text": "15 cm",
+     "distractorNote": ""
+    },
+    {
+     "text": "50 cm",
+     "distractorNote": ""
+    },
+    {
+     "text": "25 cm",
+     "distractorNote": ""
+    },
+    {
+     "text": "44 cm",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "Perimeter = 2r + (πr/2) = 14 + (22/7)(7)/2 = 14 + 11 = 25 cm.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Compartment 2023"
+   ]
+  },
+  {
+   "id": "10-math-11-006-mcq",
+   "chapterNo": 11,
+   "chapterTitle": "Areas Related to Circles",
+   "stem": "If the perimeter of a square is equal to that of a circle, then the ratio of their areas (square : circle) is",
+   "options": [
+    {
+     "text": "7 : 22",
+     "distractorNote": ""
+    },
+    {
+     "text": "11 : 14",
+     "distractorNote": ""
+    },
+    {
+     "text": "22 : 7",
+     "distractorNote": ""
+    },
+    {
+     "text": "14 : 11",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "4a = 2πr, so a = πr/2.\nSquare area : circle area = (π²r²/4) : πr² = π/4 = 22/28 = 11 : 14.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Compartment 2025"
+   ]
+  },
+  {
+   "id": "10-math-11-007-mcq",
+   "chapterNo": 11,
+   "chapterTitle": "Areas Related to Circles",
+   "stem": "If a sector of a circle has an area of 40π sq. units and a central angle of 72°, the radius of the circle is",
+   "options": [
+    {
+     "text": "200 units",
+     "distractorNote": ""
+    },
+    {
+     "text": "100 units",
+     "distractorNote": ""
+    },
+    {
+     "text": "20 units",
+     "distractorNote": ""
+    },
+    {
+     "text": "10√2 units",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "(72/360)πr² = 40π, so r²/5 = 40 and r² = 200.\nr = 10√2 units.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Board 2025"
+   ]
+  },
+  {
+   "id": "10-math-11-008-mcq",
+   "chapterNo": 11,
+   "chapterTitle": "Areas Related to Circles",
+   "stem": "A piece of wire 20 cm long is bent into the form of an arc of a circle of radius 60/π cm. The angle subtended by the arc at the centre of the circle is",
+   "options": [
+    {
+     "text": "30°",
+     "distractorNote": ""
+    },
+    {
+     "text": "60°",
+     "distractorNote": ""
+    },
+    {
+     "text": "90°",
+     "distractorNote": ""
+    },
+    {
+     "text": "50°",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Arc length = (θ/360) × 2π × (60/π) = θ/3 = 20.\nθ = 60°.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Board 2025"
+   ]
+  },
+  {
+   "id": "10-math-11-009-mcq",
+   "chapterNo": 11,
+   "chapterTitle": "Areas Related to Circles",
+   "stem": "If a large circular pizza is divided into 5 equal sectors, then the central angle of each sector will be",
+   "options": [
+    {
+     "text": "60°",
+     "distractorNote": ""
+    },
+    {
+     "text": "90°",
+     "distractorNote": ""
+    },
+    {
+     "text": "45°",
+     "distractorNote": ""
+    },
+    {
+     "text": "72°",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "360° ÷ 5 = 72°.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Board 2025"
+   ]
+  },
+  {
+   "id": "10-math-11-010-mcq",
+   "chapterNo": 11,
+   "chapterTitle": "Areas Related to Circles",
+   "stem": "If the area of a sector of a circle of radius 36 cm is 54π cm², then the length of the corresponding arc of the sector is",
+   "options": [
+    {
+     "text": "8π cm",
+     "distractorNote": ""
+    },
+    {
+     "text": "6π cm",
+     "distractorNote": ""
+    },
+    {
+     "text": "4π cm",
+     "distractorNote": ""
+    },
+    {
+     "text": "3π cm",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Area = ½ × l × r, so 54π = ½ × l × 36 and l = 3π cm.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Board 2025"
+   ]
+  },
+  {
+   "id": "10-math-12-001-mcq",
+   "chapterNo": 12,
+   "chapterTitle": "Surface Areas and Volumes",
+   "stem": "If the area of the base of a right circular cone is 51 cm² and its volume is 85 cm³, then the height of the cone is",
+   "options": [
+    {
+     "text": "5/6 cm",
+     "distractorNote": ""
+    },
+    {
+     "text": "5/3 cm",
+     "distractorNote": ""
+    },
+    {
+     "text": "5/2 cm",
+     "distractorNote": ""
+    },
+    {
+     "text": "5 cm",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "V = (1/3) × (base area) × h, so 85 = (1/3) × 51 × h = 17h.\nh = 5 cm.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Sample Paper 2025"
+   ]
+  },
+  {
+   "id": "10-math-12-002-mcq",
+   "chapterNo": 12,
+   "chapterTitle": "Surface Areas and Volumes",
+   "stem": "The radius of the base of a right circular cone and the radius of a sphere are each 5 cm. If the volume of the cone is equal to the volume of the sphere, then the height of the cone is",
+   "options": [
+    {
+     "text": "5 cm",
+     "distractorNote": ""
+    },
+    {
+     "text": "20 cm",
+     "distractorNote": ""
+    },
+    {
+     "text": "10 cm",
+     "distractorNote": ""
+    },
+    {
+     "text": "4 cm",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "(1/3)π(5²)h = (4/3)π(5³)\nh = 4 × 5 = 20 cm.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Sample Paper 2024"
+   ]
+  },
+  {
+   "id": "10-math-12-003-mcq",
+   "chapterNo": 12,
+   "chapterTitle": "Surface Areas and Volumes",
+   "stem": "The volume of a solid hemisphere is 396/7 cm³. The total surface area of the solid hemisphere (in cm²) is",
+   "options": [
+    {
+     "text": "396/7",
+     "distractorNote": ""
+    },
+    {
+     "text": "594/7",
+     "distractorNote": ""
+    },
+    {
+     "text": "549/7",
+     "distractorNote": ""
+    },
+    {
+     "text": "604/7",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "(2/3)πr³ = 396/7 gives (2/3)(22/7)r³ = 396/7, so r³ = 27 and r = 3 cm.\nTSA = 3πr² = 3 × (22/7) × 9 = 594/7 cm².",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Sample Paper 2024"
+   ]
+  },
+  {
+   "id": "10-math-12-004-mcq",
+   "chapterNo": 12,
+   "chapterTitle": "Surface Areas and Volumes",
+   "stem": "The sum of the length, breadth and height of a cuboid is 6√3 cm and the length of its diagonal is 2√3 cm. The total surface area of the cuboid is",
+   "options": [
+    {
+     "text": "48 cm²",
+     "distractorNote": ""
+    },
+    {
+     "text": "72 cm²",
+     "distractorNote": ""
+    },
+    {
+     "text": "96 cm²",
+     "distractorNote": ""
+    },
+    {
+     "text": "108 cm²",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "(l + b + h)² = l² + b² + h² + 2(lb + bh + hl), so TSA = (l + b + h)² − (diagonal)².\nTSA = (6√3)² − (2√3)² = 108 − 12 = 96 cm².",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Sample Paper 2022"
+   ]
+  },
+  {
+   "id": "10-math-12-008-mcq",
+   "chapterNo": 12,
+   "chapterTitle": "Surface Areas and Volumes",
+   "stem": "If the volumes of two cubes are in the ratio 8 : 125, then the ratio of their surface areas is",
+   "options": [
+    {
+     "text": "8 : 125",
+     "distractorNote": ""
+    },
+    {
+     "text": "4 : 25",
+     "distractorNote": ""
+    },
+    {
+     "text": "2 : 5",
+     "distractorNote": ""
+    },
+    {
+     "text": "16 : 25",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Volumes are in the ratio a³ : b³ = 8 : 125, so the sides are in the ratio 2 : 5.\nSurface areas (6a²) are in the ratio 2² : 5² = 4 : 25.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Board 2025"
+   ]
+  },
+  {
+   "id": "10-math-13-001-mcq",
+   "chapterNo": 13,
+   "chapterTitle": "Statistics",
+   "stem": "The median of a set of 9 distinct observations is 20.5. If each of the observations of the set is increased by 2, then the median of the new set",
+   "options": [
+    {
+     "text": "is increased by 2",
+     "distractorNote": ""
+    },
+    {
+     "text": "is decreased by 2",
+     "distractorNote": ""
+    },
+    {
+     "text": "is two times the original number",
+     "distractorNote": ""
+    },
+    {
+     "text": "remains the same as that of the original observations",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Adding a constant to every observation shifts the middle value by the same constant, so the new median is 22.5.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Sample Paper 2025"
+   ]
+  },
+  {
+   "id": "10-math-13-002-mcq",
+   "chapterNo": 13,
+   "chapterTitle": "Statistics",
+   "stem": "Consider the frequency distribution of 45 observations: class 0–10 (5), 10–20 (9), 20–30 (15), 30–40 (10), 40–50 (6). The upper limit of the median class is",
+   "options": [
+    {
+     "text": "20",
+     "distractorNote": ""
+    },
+    {
+     "text": "10",
+     "distractorNote": ""
+    },
+    {
+     "text": "30",
+     "distractorNote": ""
+    },
+    {
+     "text": "40",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "N/2 = 22.5. Cumulative frequencies: 5, 14, 29, ... The first class with cf ≥ 22.5 is 20–30, so the upper limit is 30.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Sample Paper 2024"
+   ]
+  },
+  {
+   "id": "10-math-13-003-mcq",
+   "chapterNo": 13,
+   "chapterTitle": "Statistics",
+   "stem": "Which of the following gives the middle-most observation of the data?",
+   "options": [
+    {
+     "text": "Median",
+     "distractorNote": ""
+    },
+    {
+     "text": "Mean",
+     "distractorNote": ""
+    },
+    {
+     "text": "Range",
+     "distractorNote": ""
+    },
+    {
+     "text": "Mode",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "The median is the middle value of data arranged in order.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Sample Paper 2024"
+   ]
+  },
+  {
+   "id": "10-math-13-004-mcq",
+   "chapterNo": 13,
+   "chapterTitle": "Statistics",
+   "stem": "If the difference of the mode and the median of a data is 24, then the difference of the median and the mean is",
+   "options": [
+    {
+     "text": "8",
+     "distractorNote": ""
+    },
+    {
+     "text": "12",
+     "distractorNote": ""
+    },
+    {
+     "text": "24",
+     "distractorNote": ""
+    },
+    {
+     "text": "36",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Mode = 3 Median − 2 Mean, so Mode − Median = 2(Median − Mean) = 24.\nMedian − Mean = 12.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Sample Paper 2022"
+   ]
+  },
+  {
+   "id": "10-math-13-005-mcq",
+   "chapterNo": 13,
+   "chapterTitle": "Statistics",
+   "stem": "Using the empirical relationship, the mode of a distribution whose mean is 7.2 and median is 7.1 is",
+   "options": [
+    {
+     "text": "6.2",
+     "distractorNote": ""
+    },
+    {
+     "text": "6.3",
+     "distractorNote": ""
+    },
+    {
+     "text": "6.5",
+     "distractorNote": ""
+    },
+    {
+     "text": "6.9",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Mode = 3 Median − 2 Mean = 3(7.1) − 2(7.2) = 21.3 − 14.4 = 6.9.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Compartment 2023"
+   ]
+  },
+  {
+   "id": "10-math-13-006-mcq",
+   "chapterNo": 13,
+   "chapterTitle": "Statistics",
+   "stem": "Mode and Mean of a data are 15x and 18x, respectively. Then the median of the data is",
+   "options": [
+    {
+     "text": "x",
+     "distractorNote": ""
+    },
+    {
+     "text": "11x",
+     "distractorNote": ""
+    },
+    {
+     "text": "17x",
+     "distractorNote": ""
+    },
+    {
+     "text": "34x",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "Mode = 3 Median − 2 Mean, so 15x = 3 Median − 36x.\n3 Median = 51x, so Median = 17x.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Board 2025"
+   ]
+  },
+  {
+   "id": "10-math-13-007-mcq",
+   "chapterNo": 13,
+   "chapterTitle": "Statistics",
+   "stem": "If the mean of 2, 9, x + 6, 2x + 3, 5, 10, 5 is 7, then the value of x is",
+   "options": [
+    {
+     "text": "9",
+     "distractorNote": ""
+    },
+    {
+     "text": "6",
+     "distractorNote": ""
+    },
+    {
+     "text": "5",
+     "distractorNote": ""
+    },
+    {
+     "text": "3",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Sum = 2 + 9 + (x + 6) + (2x + 3) + 5 + 10 + 5 = 40 + 3x.\nMean = (40 + 3x)/7 = 7, so 3x = 9 and x = 3.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Board 2025"
+   ]
+  },
+  {
+   "id": "10-math-13-008-mcq",
+   "chapterNo": 13,
+   "chapterTitle": "Statistics",
+   "stem": "After an examination, a teacher wants to know the marks obtained by the maximum number of the students in her class. She requires to calculate ______ of marks.",
+   "options": [
+    {
+     "text": "median",
+     "distractorNote": ""
+    },
+    {
+     "text": "mode",
+     "distractorNote": ""
+    },
+    {
+     "text": "mean",
+     "distractorNote": ""
+    },
+    {
+     "text": "range",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "The mode is the value that occurs most often.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Board 2024"
+   ]
+  },
+  {
+   "id": "10-math-14-001-mcq",
+   "chapterNo": 14,
+   "chapterTitle": "Probability",
+   "stem": "A pair of dice is tossed. The probability of not getting the sum eight is",
+   "options": [
+    {
+     "text": "5/36",
+     "distractorNote": ""
+    },
+    {
+     "text": "31/36",
+     "distractorNote": ""
+    },
+    {
+     "text": "5/18",
+     "distractorNote": ""
+    },
+    {
+     "text": "5/9",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Sum 8 occurs in 5 ways: (2,6), (3,5), (4,4), (5,3), (6,2). P(sum 8) = 5/36.\nP(not sum 8) = 1 − 5/36 = 31/36.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Sample Paper 2025"
+   ]
+  },
+  {
+   "id": "10-math-14-002-mcq",
+   "chapterNo": 14,
+   "chapterTitle": "Probability",
+   "stem": "If the probability of a letter chosen at random from the letters of the word \"Mathematics\" to be a vowel is 2/(2x + 1), then x is equal to",
+   "options": [
+    {
+     "text": "4/11",
+     "distractorNote": ""
+    },
+    {
+     "text": "9/4",
+     "distractorNote": ""
+    },
+    {
+     "text": "11/4",
+     "distractorNote": ""
+    },
+    {
+     "text": "4/9",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "\"Mathematics\" has 11 letters, with vowels a, e, a, i (4 of them). P(vowel) = 4/11.\n2/(2x + 1) = 4/11, so 22 = 4(2x + 1) = 8x + 4, giving x = 18/8 = 9/4.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Sample Paper 2025"
+   ]
+  },
+  {
+   "id": "10-math-14-003-mcq",
+   "chapterNo": 14,
+   "chapterTitle": "Probability",
+   "stem": "In a bag containing 24 balls, 4 are blue, 11 are green and the rest are white. One ball is drawn at random. The probability that the drawn ball is white is",
+   "options": [
+    {
+     "text": "1/6",
+     "distractorNote": ""
+    },
+    {
+     "text": "3/8",
+     "distractorNote": ""
+    },
+    {
+     "text": "11/24",
+     "distractorNote": ""
+    },
+    {
+     "text": "5/8",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "White balls = 24 − 4 − 11 = 9.\nP(white) = 9/24 = 3/8.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Sample Paper 2024"
+   ]
+  },
+  {
+   "id": "10-math-14-004-mcq",
+   "chapterNo": 14,
+   "chapterTitle": "Probability",
+   "stem": "A card is drawn from a well shuffled deck of playing cards. The probability of getting a red face card is",
+   "options": [
+    {
+     "text": "3/13",
+     "distractorNote": ""
+    },
+    {
+     "text": "2",
+     "distractorNote": ""
+    },
+    {
+     "text": "3/52",
+     "distractorNote": ""
+    },
+    {
+     "text": "3/26",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Red face cards: jack, queen, king in hearts and diamonds = 6.\nP = 6/52 = 3/26.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Board 2025"
+   ]
+  },
+  {
+   "id": "10-math-14-005-mcq",
+   "chapterNo": 14,
+   "chapterTitle": "Probability",
+   "stem": "There is a square board of side 2a units circumscribing a red circle. Jayadev is asked to keep a dot on the board. The probability that he keeps the dot on the shaded region is  [Figure: the shaded region is the part of the square outside the red circle.]",
+   "options": [
+    {
+     "text": "π/4",
+     "distractorNote": ""
+    },
+    {
+     "text": "(4 − π)/4",
+     "distractorNote": ""
+    },
+    {
+     "text": "(π − 4)/4",
+     "distractorNote": ""
+    },
+    {
+     "text": "4/π",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Square area = (2a)² = 4a². Circle radius = a, so circle area = πa².\nShaded area = 4a² − πa².\nP = (4a² − πa²)/4a² = (4 − π)/4.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Sample Paper 2023"
+   ]
+  },
+  {
+   "id": "10-math-14-006-mcq",
+   "chapterNo": 14,
+   "chapterTitle": "Probability",
+   "stem": "2 cards of hearts and 4 cards of spades are missing from a pack of 52 cards. A card is drawn at random from the remaining pack. What is the probability of getting a black card?",
+   "options": [
+    {
+     "text": "22/52",
+     "distractorNote": ""
+    },
+    {
+     "text": "22/46",
+     "distractorNote": ""
+    },
+    {
+     "text": "24/52",
+     "distractorNote": ""
+    },
+    {
+     "text": "24/46",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Remaining cards = 52 − 6 = 46. Black cards = 26 − 4 = 22 (the 4 missing spades are black).\nP = 22/46.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Sample Paper 2023"
+   ]
+  },
+  {
+   "id": "10-math-14-007-mcq",
+   "chapterNo": 14,
+   "chapterTitle": "Probability",
+   "stem": "Two dice are rolled simultaneously. What is the probability that 6 will come up at least once?",
+   "options": [
+    {
+     "text": "1/6",
+     "distractorNote": ""
+    },
+    {
+     "text": "7/36",
+     "distractorNote": ""
+    },
+    {
+     "text": "11/36",
+     "distractorNote": ""
+    },
+    {
+     "text": "13/36",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "P(no 6) = (5/6)(5/6) = 25/36.\nP(at least one 6) = 1 − 25/36 = 11/36. (The same working gives 11/36 for \"5 at least once\".)",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Sample Paper 2022"
+   ]
+  },
+  {
+   "id": "10-math-14-008-mcq",
+   "chapterNo": 14,
+   "chapterTitle": "Probability",
+   "stem": "Two fair coins are tossed. What is the probability of getting at most one head?",
+   "options": [
+    {
+     "text": "3/4",
+     "distractorNote": ""
+    },
+    {
+     "text": "1/4",
+     "distractorNote": ""
+    },
+    {
+     "text": "1/2",
+     "distractorNote": ""
+    },
+    {
+     "text": "3/8",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Outcomes: HH, HT, TH, TT. At most one head: HT, TH, TT = 3.\nP = 3/4.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Compartment 2023"
+   ]
+  },
+  {
+   "id": "10-math-14-009-mcq",
+   "chapterNo": 14,
+   "chapterTitle": "Probability",
+   "stem": "Cards numbered 10, 11, 12, ..., 30 are kept in a box and shuffled thoroughly. Rohit draws a card at random. The probability that the number on the card is a multiple of 4 or 5 is",
+   "options": [
+    {
+     "text": "9/20",
+     "distractorNote": ""
+    },
+    {
+     "text": "9/21",
+     "distractorNote": ""
+    },
+    {
+     "text": "10/20",
+     "distractorNote": ""
+    },
+    {
+     "text": "10/21",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Total cards = 21. Multiples of 4: 12, 16, 20, 24, 28. Multiples of 5: 10, 15, 20, 25, 30.\n20 is counted twice, so favourable = 5 + 5 − 1 = 9.\nP = 9/21.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Compartment 2025"
+   ]
+  },
+  {
+   "id": "10-math-14-010-mcq",
+   "chapterNo": 14,
+   "chapterTitle": "Probability",
+   "stem": "Two dice are thrown simultaneously and the product of the numbers appearing on the tops is noted. The probability of the product to be less than 6 is",
+   "options": [
+    {
+     "text": "1/6",
+     "distractorNote": ""
+    },
+    {
+     "text": "1/4",
+     "distractorNote": ""
+    },
+    {
+     "text": "5/18",
+     "distractorNote": ""
+    },
+    {
+     "text": "7/18",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "Products below 6: product 1: (1,1); 2: (1,2), (2,1); 3: (1,3), (3,1); 4: (1,4), (4,1), (2,2); 5: (1,5), (5,1).\nFavourable = 1 + 2 + 2 + 3 + 2 = 10.\nP = 10/36 = 5/18.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Compartment 2025"
+   ]
+  },
+  {
+   "id": "10-math-14-011-mcq",
+   "chapterNo": 14,
+   "chapterTitle": "Probability",
+   "stem": "There is a square lawn of side 8 m inside a circular park of radius 20 m. Mr. Joseph wants to plant a sapling in the park. The probability that he can plant it outside the lawn is",
+   "options": [
+    {
+     "text": "32/(400π)",
+     "distractorNote": ""
+    },
+    {
+     "text": "64/(400π)",
+     "distractorNote": ""
+    },
+    {
+     "text": "(400π − 32)/(400π)",
+     "distractorNote": ""
+    },
+    {
+     "text": "(400π − 64)/(400π)",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Area of park = π × 20² = 400π m². Area of lawn = 8² = 64 m².\nP(outside lawn) = (400π − 64)/(400π).",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Compartment 2025"
+   ]
+  },
+  {
+   "id": "10-math-14-012-mcq",
+   "chapterNo": 14,
+   "chapterTitle": "Probability",
+   "stem": "In a family of two children, the probability of having at least one girl is",
+   "options": [
+    {
+     "text": "1/2",
+     "distractorNote": ""
+    },
+    {
+     "text": "2/5",
+     "distractorNote": ""
+    },
+    {
+     "text": "3/4",
+     "distractorNote": ""
+    },
+    {
+     "text": "1/4",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "Outcomes: GG, GB, BG, BB. At least one girl: 3.\nP = 3/4.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Compartment 2023"
+   ]
+  },
+  {
+   "id": "10-math-14-013-mcq",
+   "chapterNo": 14,
+   "chapterTitle": "Probability",
+   "stem": "A number is chosen from the numbers 1, 2, 3 and denoted as x, and a number is chosen from the numbers 1, 4, 9 and denoted as y. Then P(xy < 9) is",
+   "options": [
+    {
+     "text": "1/9",
+     "distractorNote": ""
+    },
+    {
+     "text": "3/9",
+     "distractorNote": ""
+    },
+    {
+     "text": "5/9",
+     "distractorNote": ""
+    },
+    {
+     "text": "7/9",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "Total pairs = 9. Pairs with xy < 9: (1,1), (1,4), (2,1), (2,4), (3,1).\n(1,9), (2,9), (3,4), (3,9) give products of 9 or more.\nP = 5/9.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Compartment 2023"
+   ]
+  },
+  {
+   "id": "10-math-14-014-mcq",
+   "chapterNo": 14,
+   "chapterTitle": "Probability",
+   "stem": "The probability of drawing an even prime number out of the numbers from 1 to 30 is",
+   "options": [
+    {
+     "text": "1/30",
+     "distractorNote": ""
+    },
+    {
+     "text": "4/15",
+     "distractorNote": ""
+    },
+    {
+     "text": "7/30",
+     "distractorNote": ""
+    },
+    {
+     "text": "0",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "The only even prime number is 2, so there is 1 favourable outcome out of 30.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Board 2025"
+   ]
+  },
+  {
+   "id": "10-math-14-015-mcq",
+   "chapterNo": 14,
+   "chapterTitle": "Probability",
+   "stem": "In a cricket match, a batsman hits the boundary 7 times out of the 42 balls he plays. The probability of his not hitting a boundary is",
+   "options": [
+    {
+     "text": "1/7",
+     "distractorNote": ""
+    },
+    {
+     "text": "2/7",
+     "distractorNote": ""
+    },
+    {
+     "text": "5/6",
+     "distractorNote": ""
+    },
+    {
+     "text": "1/6",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "Balls without a boundary = 42 − 7 = 35.\nP = 35/42 = 5/6.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Board 2025"
+   ]
+  },
+  {
+   "id": "10-math-14-016-mcq",
+   "chapterNo": 14,
+   "chapterTitle": "Probability",
+   "stem": "A die is thrown once. The probability of getting a number which is not a factor of 36 is",
+   "options": [
+    {
+     "text": "1/2",
+     "distractorNote": ""
+    },
+    {
+     "text": "2/3",
+     "distractorNote": ""
+    },
+    {
+     "text": "1/6",
+     "distractorNote": ""
+    },
+    {
+     "text": "5/6",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "Factors of 36 among 1 to 6: 1, 2, 3, 4, 6. Only 5 is not a factor.\nP = 1/6.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Board 2025"
+   ]
+  },
+  {
+   "id": "10-math-14-017-mcq",
+   "chapterNo": 14,
+   "chapterTitle": "Probability",
+   "stem": "Two dice are rolled together. The probability of getting the sum of the two numbers to be more than 10 is",
+   "options": [
+    {
+     "text": "1/9",
+     "distractorNote": ""
+    },
+    {
+     "text": "1/6",
+     "distractorNote": ""
+    },
+    {
+     "text": "7/12",
+     "distractorNote": ""
+    },
+    {
+     "text": "1/12",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Sum more than 10: (5,6), (6,5), (6,6) = 3 outcomes.\nP = 3/36 = 1/12.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Board 2024"
+   ]
+  },
+  {
+   "id": "10-math-14-018-mcq",
+   "chapterNo": 14,
+   "chapterTitle": "Probability",
+   "stem": "A box contains cards numbered 6 to 55. A card is drawn at random from the box. The probability that the drawn card has a number which is a perfect square is",
+   "options": [
+    {
+     "text": "7/50",
+     "distractorNote": ""
+    },
+    {
+     "text": "7/55",
+     "distractorNote": ""
+    },
+    {
+     "text": "1/10",
+     "distractorNote": ""
+    },
+    {
+     "text": "5/49",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "Total cards = 55 − 6 + 1 = 50.\nPerfect squares from 6 to 55: 9, 16, 25, 36, 49 = 5.\nP = 5/50 = 1/10.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "CBSE Board 2024"
+   ]
+  }
+ ]
+}

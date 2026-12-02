@@ -62,7 +62,7 @@ export const CLASS_10_MCQ_QUESTIONS = [
   // Chapter 2: Acids, Bases and Salts
   {
     schoolClass: "10", subject: "Science", chapterNo: 2,
-    chapterTitle: "Acids, Bases and Salts",
+    chapterTitle: "Acids Bases and Salts",
     topicNo: 5, topicTitle: "The pH Scale and pH in Everyday Life",
     stem: "A solution has pH = 3. Another solution has pH = 6. Which statement is correct?",
     options: [
@@ -79,7 +79,7 @@ export const CLASS_10_MCQ_QUESTIONS = [
   },
   {
     schoolClass: "10", subject: "Science", chapterNo: 2,
-    chapterTitle: "Acids, Bases and Salts",
+    chapterTitle: "Acids Bases and Salts",
     topicNo: 1, topicTitle: "Acids, Bases and Indicators",
     stem: "When an acid reacts with a base, the products are:",
     options: [
@@ -170,7 +170,7 @@ export const CLASS_10_MCQ_QUESTIONS = [
   // Chapter 9: Light
   {
     schoolClass: "10", subject: "Science", chapterNo: 9,
-    chapterTitle: "Light: Reflection and Refraction",
+    chapterTitle: "Light Reflection and Refraction",
     topicNo: 7, topicTitle: "Refractive Index",
     stem: "The speed of light in glass is 2 × 10⁸ m/s. If the speed of light in vacuum is 3 × 10⁸ m/s, the refractive index of glass is:",
     options: [
@@ -392,7 +392,7 @@ export const CLASS_10_MCQ_QUESTIONS = [
   // Chapter 2: Nationalism in India (History)
   {
     schoolClass: "10", subject: "Social Science", chapterNo: 2,
-    chapterTitle: "History: Nationalism in India",
+    chapterTitle: "Nationalism in India",
     topicNo: 1, topicTitle: "The First World War, Satyagraha and the Rowlatt Act",
     stem: "The Rowlatt Act (1919) was opposed by Indians because:",
     options: [
@@ -409,7 +409,7 @@ export const CLASS_10_MCQ_QUESTIONS = [
   },
   {
     schoolClass: "10", subject: "Social Science", chapterNo: 2,
-    chapterTitle: "History: Nationalism in India",
+    chapterTitle: "Nationalism in India",
     topicNo: 3, topicTitle: "Towards Civil Disobedience: The Salt March",
     stem: "Gandhi began the Civil Disobedience Movement by:",
     options: [
@@ -428,7 +428,7 @@ export const CLASS_10_MCQ_QUESTIONS = [
   // Chapter 1: The Rise of Nationalism in Europe (History)
   {
     schoolClass: "10", subject: "Social Science", chapterNo: 1,
-    chapterTitle: "History: The Rise of Nationalism in Europe",
+    chapterTitle: "The Rise of Nationalism in Europe",
     topicNo: 2, topicTitle: "The Making of Nationalism in Europe",
     stem: "Who was called the 'Chief Minister of Sardinia' who played a key role in the unification of Italy?",
     options: [
@@ -447,7 +447,7 @@ export const CLASS_10_MCQ_QUESTIONS = [
   // Chapter 13: Power Sharing (Political Science)
   {
     schoolClass: "10", subject: "Social Science", chapterNo: 13,
-    chapterTitle: "Political Science: Power Sharing",
+    chapterTitle: "Power Sharing",
     topicNo: 4, topicTitle: "Forms of Power Sharing",
     stem: "Which of the following is an example of horizontal power sharing?",
     options: [
@@ -466,7 +466,7 @@ export const CLASS_10_MCQ_QUESTIONS = [
   // Chapter 6: Resources and Development (Geography)
   {
     schoolClass: "10", subject: "Social Science", chapterNo: 6,
-    chapterTitle: "Geography: Resources and Development",
+    chapterTitle: "Resources and Development",
     topicNo: 1, topicTitle: "Resources, Sustainable Development and Resource Planning",
     stem: "Which of the following best defines 'sustainable development'?",
     options: [
@@ -485,7 +485,7 @@ export const CLASS_10_MCQ_QUESTIONS = [
   // Economics: Chapter on Money and Credit
   {
     schoolClass: "10", subject: "Social Science", chapterNo: 20,
-    chapterTitle: "Economics: Money and Credit",
+    chapterTitle: "Money and Credit",
     topicNo: 1, topicTitle: "Money as a Medium of Exchange",
     stem: "The main function of money is to act as:",
     options: [

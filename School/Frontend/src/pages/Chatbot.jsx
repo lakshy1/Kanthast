@@ -29,6 +29,7 @@ import {
   uploadChatFile,
 } from "../utils/authApi";
 import { DRAFT_KEY, draftFromChat, getAiQuota } from "../utils/doubtsApi";
+import { deviceVoice } from "../utils/voiceEngine";
 import {
   STALE_MS,
   dedupeRequest,
@@ -798,6 +799,8 @@ export default function Chatbot({ onDraftReady }) {
       .trim();
     if (!plain) return;
     const utterance = new SpeechSynthesisUtterance(plain);
+    const voice = deviceVoice(); // the same voice Voice Practice falls back to
+    if (voice) { utterance.voice = voice; utterance.lang = voice.lang; }
     utterance.rate = 1;
     utterance.onend = () => setSpeakingIdx((curr) => (curr === idx ? null : curr));
     utterance.onerror = () => setSpeakingIdx((curr) => (curr === idx ? null : curr));

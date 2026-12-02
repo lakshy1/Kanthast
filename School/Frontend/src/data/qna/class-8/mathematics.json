@@ -1,0 +1,3060 @@
+{
+ "class": "8",
+ "subject": "Mathematics",
+ "updated": "2026-12-03",
+ "sources": [
+  {
+   "id": "ncert-8-math-01",
+   "kind": "ncert",
+   "year": 2025,
+   "label": "NCERT Ganita Prakash Grade 8 Mathematics, Chapter 1: A Square and A Cube (Figure it Out and chapter questions)",
+   "url": "https://ncert.nic.in/textbook/pdf/hegp101.pdf"
+  },
+  {
+   "id": "ncert-8-math-02",
+   "kind": "ncert",
+   "year": 2025,
+   "label": "NCERT Ganita Prakash Grade 8 Mathematics, Chapter 2: Power Play (Figure it Out and chapter questions)",
+   "url": "https://ncert.nic.in/textbook/pdf/hegp102.pdf"
+  },
+  {
+   "id": "ncert-8-math-03",
+   "kind": "ncert",
+   "year": 2025,
+   "label": "NCERT Ganita Prakash Grade 8 Mathematics, Chapter 3: A Story of Numbers (Figure it Out and chapter questions)",
+   "url": "https://ncert.nic.in/textbook/pdf/hegp103.pdf"
+  },
+  {
+   "id": "ncert-8-math-04",
+   "kind": "ncert",
+   "year": 2025,
+   "label": "NCERT Ganita Prakash Grade 8 Mathematics, Chapter 4: Quadrilaterals (Figure it Out and chapter questions)",
+   "url": "https://ncert.nic.in/textbook/pdf/hegp104.pdf"
+  },
+  {
+   "id": "ncert-8-math-05",
+   "kind": "ncert",
+   "year": 2025,
+   "label": "NCERT Ganita Prakash Grade 8 Mathematics, Chapter 5: Number Play (Figure it Out and chapter questions)",
+   "url": "https://ncert.nic.in/textbook/pdf/hegp105.pdf"
+  },
+  {
+   "id": "ncert-8-math-06",
+   "kind": "ncert",
+   "year": 2025,
+   "label": "NCERT Ganita Prakash Grade 8 Mathematics, Chapter 6: We Distribute, Yet Things Multiply (Figure it Out and chapter questions)",
+   "url": "https://ncert.nic.in/textbook/pdf/hegp106.pdf"
+  },
+  {
+   "id": "ncert-8-math-07",
+   "kind": "ncert",
+   "year": 2025,
+   "label": "NCERT Ganita Prakash Grade 8 Mathematics, Chapter 7: Proportional Reasoning-1 (Figure it Out and chapter questions)",
+   "url": "https://ncert.nic.in/textbook/pdf/hegp107.pdf"
+  },
+  {
+   "id": "ncert-8-math-08",
+   "kind": "ncert",
+   "year": 2025,
+   "label": "NCERT Ganita Prakash Grade 8 Mathematics, Chapter 8: Fractions in Disguise (Figure it Out and chapter questions)",
+   "url": "https://ncert.nic.in/textbook/pdf/hegp201.pdf"
+  },
+  {
+   "id": "ncert-8-math-09",
+   "kind": "ncert",
+   "year": 2025,
+   "label": "NCERT Ganita Prakash Grade 8 Mathematics, Chapter 9: The Baudhayana-Pythagoras Theorem (Figure it Out and chapter questions)",
+   "url": "https://ncert.nic.in/textbook/pdf/hegp202.pdf"
+  },
+  {
+   "id": "ncert-8-math-10",
+   "kind": "ncert",
+   "year": 2025,
+   "label": "NCERT Ganita Prakash Grade 8 Mathematics, Chapter 10: Proportional Reasoning-2 (Figure it Out and chapter questions)",
+   "url": "https://ncert.nic.in/textbook/pdf/hegp203.pdf"
+  },
+  {
+   "id": "ncert-8-math-11",
+   "kind": "ncert",
+   "year": 2025,
+   "label": "NCERT Ganita Prakash Grade 8 Mathematics, Chapter 11: Exploring Some Geometric Themes (Figure it Out and chapter questions)",
+   "url": "https://ncert.nic.in/textbook/pdf/hegp204.pdf"
+  },
+  {
+   "id": "ncert-8-math-12",
+   "kind": "ncert",
+   "year": 2025,
+   "label": "NCERT Ganita Prakash Grade 8 Mathematics, Chapter 12: Tales by Dots and Lines (Figure it Out and chapter questions)",
+   "url": "https://ncert.nic.in/textbook/pdf/hegp205.pdf"
+  },
+  {
+   "id": "ncert-8-math-13",
+   "kind": "ncert",
+   "year": 2025,
+   "label": "NCERT Ganita Prakash Grade 8 Mathematics, Chapter 13: Algebra Play (Figure it Out and chapter questions)",
+   "url": "https://ncert.nic.in/textbook/pdf/hegp206.pdf"
+  },
+  {
+   "id": "ncert-8-math-14",
+   "kind": "ncert",
+   "year": 2025,
+   "label": "NCERT Ganita Prakash Grade 8 Mathematics, Chapter 14: Area (Figure it Out and chapter questions)",
+   "url": "https://ncert.nic.in/textbook/pdf/hegp207.pdf"
+  }
+ ],
+ "chapters": [
+  {
+   "no": 1,
+   "title": "A Square and A Cube",
+   "questions": [
+    {
+     "id": "8-math-01-001",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Given 125² = 15625, what is the value of 126²?",
+     "options": [
+      "(a) 15625 + 126",
+      "(b) 15625 + 262",
+      "(c) 15625 + 253",
+      "(d) 15625 + 251"
+     ],
+     "answer": "(d) 15625 + 251\nThe next square is obtained by adding the next odd number: 126² = 125² + (125 + 126) = 15625 + 251.",
+     "sources": [
+      "ncert-8-math-01"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-01-002",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Which of the following numbers is NOT a perfect square?",
+     "options": [
+      "(a) 1089",
+      "(b) 2048",
+      "(c) 1296",
+      "(d) 441"
+     ],
+     "answer": "(b) 2048\n45² = 2025 and 46² = 2116, so 2048 lies between two consecutive squares.",
+     "sources": [
+      "ncert-8-math-01"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-01-003",
+     "marks": 2,
+     "type": "very-short",
+     "q": "Which of the following numbers are not perfect squares? (i) 2032  (ii) 2048  (iii) 1027  (iv) 1089",
+     "answer": "2032, 2048 and 1027 are not perfect squares.\n45² = 2025 and 46² = 2116, so 2032 and 2048 lie between consecutive squares.\n32² = 1024 and 33² = 1089, so 1027 lies between them.\n1089 = 33², so it is a perfect square.",
+     "sources": [
+      "ncert-8-math-01"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-01-004",
+     "marks": 2,
+     "type": "very-short",
+     "q": "Which of 64², 108², 292², 36² have 4 as the last digit?",
+     "answer": "The last digit of a square depends only on the last digit of the number.\n64² ends in 6 (4² = 16) and 36² ends in 6 (6² = 36).\n108² ends in 4 (8² = 64) and 292² ends in 4 (2² = 4).\nSo 108² and 292² end in 4.",
+     "sources": [
+      "ncert-8-math-01"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-01-005",
+     "marks": 2,
+     "type": "very-short",
+     "q": "Find the length of the side of a square whose area is 441 m².",
+     "answer": "Side = √441.\n441 = 3 × 3 × 7 × 7 = (3 × 7)² = 21².\nSo the side is 21 m.",
+     "sources": [
+      "ncert-8-math-01"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-01-006",
+     "marks": 3,
+     "type": "short",
+     "q": "Find the smallest square number that is divisible by each of the numbers 4, 9 and 10.",
+     "answer": "LCM of 4, 9, 10 = 2² × 3² × 5 = 180.\nFor a square, every prime must appear an even number of times; 5 appears once.\nMultiply 180 by 5: 900 = 2² × 3² × 5² = 30².\nThe smallest such square is 900.",
+     "sources": [
+      "ncert-8-math-01"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-01-007",
+     "marks": 3,
+     "type": "short",
+     "q": "Find the smallest number by which 9408 must be multiplied so that the product is a perfect square. Find the square root of the product.",
+     "answer": "9408 = 2 × 2 × 2 × 2 × 2 × 2 × 3 × 7 × 7 = 2⁶ × 3 × 7².\nThe prime 3 appears only once, so it has no partner.\nMultiply by 3: 9408 × 3 = 28224 = 2⁶ × 3² × 7².\n√28224 = 2³ × 3 × 7 = 168.\nSmallest multiplier = 3; square root = 168.",
+     "sources": [
+      "ncert-8-math-01"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-01-008",
+     "marks": 2,
+     "type": "very-short",
+     "q": "How many numbers lie between the squares of (i) 16 and 17  (ii) 99 and 100?",
+     "answer": "Between n² and (n+1)² there are 2n numbers.\n(i) 16² = 256 and 17² = 289, so 2 × 16 = 32 numbers lie between them.\n(ii) 99² = 9801 and 100² = 10000, so 2 × 99 = 198 numbers lie between them.",
+     "sources": [
+      "ncert-8-math-01"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-01-009",
+     "marks": 3,
+     "type": "short",
+     "q": "Fill in the missing numbers in the pattern:\n1² + 2² + 2² = 3²\n2² + 3² + 6² = 7²\n3² + 4² + 12² = 13²\n4² + 5² + 20² = (___)²\n9² + 10² + (___)² = (___)²",
+     "answer": "The pattern is n² + (n+1)² + [n(n+1)]² = [n(n+1) + 1]².\nFor n = 4: 16 + 25 + 400 = 441 = 21², so the blank is 21.\nFor n = 9: n(n+1) = 90 and 90 + 1 = 91.\nCheck: 81 + 100 + 8100 = 8281 = 91².\nSo 9² + 10² + 90² = 91².",
+     "sources": [
+      "ncert-8-math-01"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-01-010",
+     "marks": 3,
+     "type": "short",
+     "q": "Using the fact that the sum of the first n odd numbers is n², find 36² given that 35² = 1225.",
+     "answer": "35² = 1225 is the sum of the first 35 odd numbers.\n36² is obtained by adding the 36th odd number.\nThe nth odd number is 2n − 1, so the 36th is 2 × 36 − 1 = 71.\n36² = 1225 + 71 = 1296.",
+     "sources": [
+      "ncert-8-math-01"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-01-011",
+     "marks": 3,
+     "type": "short",
+     "q": "Estimate √250 and say between which two whole numbers it lies. Which whole number is it closest to?",
+     "answer": "15² = 225 and 16² = 256, so 15 < √250 < 16.\n250 is much closer to 256 than to 225.\nSo √250 is slightly less than 16, and is approximately 16 (about 15.8).",
+     "sources": [
+      "ncert-8-math-01"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-01-012",
+     "marks": 3,
+     "type": "short",
+     "q": "Find the cube roots of 27000 and 10648.",
+     "answer": "27000 = 27 × 1000 = 3³ × 10³ = 30³, so ∛27000 = 30.\n10648 = 2 × 2 × 2 × 11 × 11 × 11 = 2³ × 11³ = 22³.\nSo ∛10648 = 22.",
+     "sources": [
+      "ncert-8-math-01"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-01-013",
+     "marks": 2,
+     "type": "very-short",
+     "q": "What number should 1323 be multiplied by to make it a perfect cube?",
+     "answer": "1323 = 3 × 3 × 3 × 7 × 7 = 3³ × 7².\nThe prime 7 appears only twice; a cube needs it three times.\nMultiply by 7: 1323 × 7 = 9261 = 3³ × 7³ = 21³.\nThe required number is 7.",
+     "sources": [
+      "ncert-8-math-01"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-01-014",
+     "marks": 5,
+     "type": "long",
+     "q": "State true or false and explain your reasoning.\n(i) The cube of any odd number is even.\n(ii) There is no perfect cube that ends with 8.\n(iii) The cube of a 2-digit number may be a 3-digit number.\n(iv) The cube of a 2-digit number may have seven or more digits.\n(v) Cube numbers have an odd number of factors.",
+     "answer": "(i) False. An odd number times an odd number is odd, so 3³ = 27 is odd.\n(ii) False. 12³ = 1728 ends with 8 (any number ending in 2 has a cube ending in 8).\n(iii) False. The smallest 2-digit number is 10 and 10³ = 1000, which has 4 digits.\n(iv) False. The largest 2-digit number is 99 and 99³ = 970299, which has 6 digits.\n(v) False. 8 = 2³ has factors 1, 2, 4, 8 (four, an even number). Only squares always have an odd number of factors.",
+     "sources": [
+      "ncert-8-math-01"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-01-015",
+     "marks": 3,
+     "type": "short",
+     "q": "1331 is a perfect cube. Guess its cube root without factorisation. Similarly guess the cube roots of 4913, 12167 and 32768.",
+     "answer": "The last digit of the cube tells the last digit of the root, and the size of the cube tells the tens digit.\n1331: ends in 1, and 10³ = 1000 < 1331 < 8000, so ∛1331 = 11.\n4913: ends in 3, so the root ends in 7; 16³ = 4096 < 4913 < 5832, so root = 17.\n12167: ends in 7, so the root ends in 3; 20³ = 8000 < 12167 < 27000, so root = 23.\n32768: ends in 8, so the root ends in 2; 30³ = 27000 < 32768 < 64000, so root = 32.",
+     "sources": [
+      "ncert-8-math-01"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-01-016",
+     "marks": 3,
+     "type": "short",
+     "q": "Which of the following is the greatest? Explain.\n(i) 67³ − 66³  (ii) 43³ − 42³  (iii) 67² − 66²  (iv) 43² − 42²",
+     "answer": "Use a³ − b³ = (a − b)(a² + ab + b²) and a² − b² = (a − b)(a + b), with a − b = 1.\n(i) 67³ − 66³ = 67² + 67 × 66 + 66² = 13267.\n(ii) 43³ − 42³ = 43² + 43 × 42 + 42² = 5419.\n(iii) 67² − 66² = 133.\n(iv) 43² − 42² = 85.\nThe greatest is (i) 67³ − 66³, because cubes of larger numbers differ far more.",
+     "sources": [
+      "ncert-8-math-01"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-01-017",
+     "marks": 5,
+     "type": "long",
+     "q": "100 lockers are numbered 1 to 100. Person 1 opens every locker, Person 2 toggles every 2nd locker, Person 3 every 3rd locker, and so on up to Person 100. Which lockers remain open at the end? Explain why.",
+     "answer": "A locker is toggled once by each person whose number is a factor of the locker number.\nSo locker k is toggled as many times as k has factors.\nIt ends open only if it is toggled an odd number of times, i.e. it has an odd number of factors.\nFactors come in partner pairs (a, b) with a × b = k, so the count is even unless some factor is paired with itself, i.e. k = a × a.\nHence only square numbers have an odd number of factors.\nThe lockers that remain open are 1, 4, 9, 16, 25, 36, 49, 64, 81 and 100.",
+     "sources": [
+      "ncert-8-math-01"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-01-018",
+     "marks": 3,
+     "type": "short",
+     "q": "Express 4104 as the sum of two positive cubes in two different ways (it is a taxicab number).",
+     "answer": "4104 = 2³ + 16³ = 8 + 4096.\n4104 = 9³ + 15³ = 729 + 3375.\nBoth sums equal 4104, so it can be written as a sum of two cubes in two ways.",
+     "sources": [
+      "ncert-8-math-01"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-01-019",
+     "marks": 3,
+     "type": "short",
+     "q": "Is 1156 a perfect square? Is 2800? Use prime factorisation and find the square root where it exists.",
+     "answer": "1156 = 2 × 2 × 17 × 17 = (2 × 17)² = 34², so it is a perfect square and √1156 = 34.\n2800 = 2 × 2 × 2 × 2 × 5 × 5 × 7 = 2⁴ × 5² × 7.\nThe factor 7 has no partner, so 2800 is not a perfect square.",
+     "sources": [
+      "ncert-8-math-01"
+     ],
+     "asked": 1
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "title": "Power Play",
+   "questions": [
+    {
+     "id": "8-math-02-001",
+     "marks": 1,
+     "type": "mcq",
+     "q": "The worldwide population of sheep (2024) is about 10⁹, and that of goats is also about the same. What is the total population of sheep and goats?",
+     "options": [
+      "(a) 20⁹",
+      "(b) 10¹¹",
+      "(c) 10¹⁸",
+      "(d) 2 × 10⁹"
+     ],
+     "answer": "(d) 2 × 10⁹\nTotal = 10⁹ + 10⁹ = 2 × 10⁹; it is not 20⁹ or 10¹⁸, because adding equal powers only doubles the number.",
+     "sources": [
+      "ncert-8-math-02"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-02-002",
+     "marks": 2,
+     "type": "very-short",
+     "q": "Express 6 × 6 × 6 × 6 and 5 × 5 × 7 × 7 × 7 in exponential form.",
+     "answer": "6 × 6 × 6 × 6 = 6⁴.\n5 × 5 × 7 × 7 × 7 = 5² × 7³.",
+     "sources": [
+      "ncert-8-math-02"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-02-003",
+     "marks": 3,
+     "type": "short",
+     "q": "Express each of the following as a product of powers of its prime factors: (i) 648  (ii) 405  (iii) 540  (iv) 3600",
+     "answer": "(i) 648 = 2 × 2 × 2 × 3 × 3 × 3 × 3 = 2³ × 3⁴.\n(ii) 405 = 3 × 3 × 3 × 3 × 5 = 3⁴ × 5.\n(iii) 540 = 2 × 2 × 3 × 3 × 3 × 5 = 2² × 3³ × 5.\n(iv) 3600 = 2⁴ × 3² × 5² (since 3600 = 36 × 100 = 2² × 3² × 2² × 5²).",
+     "sources": [
+      "ncert-8-math-02"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-02-004",
+     "marks": 3,
+     "type": "short",
+     "q": "Write the numerical value of: (i) 2 × 10³  (ii) 7² × 2³  (iii) 3 × 4⁴  (iv) (−3)² × (−5)²  (v) 3² × 10⁴  (vi) (−2)⁵ × (−10)⁶",
+     "answer": "(i) 2 × 1000 = 2000.\n(ii) 49 × 8 = 392.\n(iii) 3 × 256 = 768.\n(iv) 9 × 25 = 225.\n(v) 9 × 10000 = 90000.\n(vi) (−2)⁵ = −32 (odd power keeps the sign) and (−10)⁶ = 1000000, so the product is −32000000.",
+     "sources": [
+      "ncert-8-math-02"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-02-005",
+     "marks": 2,
+     "type": "very-short",
+     "q": "Write 2⁹ as a product of two smaller powers and use it to compute its value.",
+     "answer": "Use aᵐ × aⁿ = aᵐ⁺ⁿ.\n2⁹ = 2⁴ × 2⁵ = 16 × 32 = 512.",
+     "sources": [
+      "ncert-8-math-02"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-02-006",
+     "marks": 2,
+     "type": "very-short",
+     "q": "Write 8⁶ as a power of a power in at least two different ways.",
+     "answer": "Use (aᵐ)ⁿ = aᵐⁿ.\n8⁶ = (8²)³.\n8⁶ = (2³)⁶ = 2¹⁸.",
+     "sources": [
+      "ncert-8-math-02"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-02-007",
+     "marks": 3,
+     "type": "short",
+     "q": "Find the units digit in the value of 2²²⁴ ÷ 4³². [Hint: 4 = 2²]",
+     "answer": "4³² = (2²)³² = 2⁶⁴.\n2²²⁴ ÷ 2⁶⁴ = 2²²⁴⁻⁶⁴ = 2¹⁶⁰.\nUnits digits of powers of 2 repeat 2, 4, 8, 6 with period 4.\n160 is a multiple of 4, so the units digit of 2¹⁶⁰ is 6.",
+     "sources": [
+      "ncert-8-math-02"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-02-008",
+     "marks": 2,
+     "type": "very-short",
+     "q": "There are 5 bottles in a container. Every day a new container is brought in. How many bottles will there be after 40 days? Give the answer in exponential form.",
+     "answer": "Number of bottles = 5 × 40 = 200.\n200 = 2 × 10², which is 2 × 10² bottles.",
+     "sources": [
+      "ncert-8-math-02"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-02-009",
+     "marks": 3,
+     "type": "short",
+     "q": "Write 64³ as a product of two or more powers in three different ways (the powers can be any integers).",
+     "answer": "64³ = (2⁶)³ = 2¹⁸.\nWays: 2¹⁰ × 2⁸;  4⁵ × 4⁴ (since 4⁹ = 2¹⁸);  8³ × 8³ (since 8⁶ = 2¹⁸).\nAny split with exponents adding to 18 works, e.g. 2²⁰ × 2⁻².",
+     "sources": [
+      "ncert-8-math-02"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-02-010",
+     "marks": 5,
+     "type": "long",
+     "q": "Examine each statement and decide if it is Always True, Only Sometimes True, or Never True. Explain.\n(i) Cube numbers are also square numbers.\n(ii) Fourth powers are also square numbers.\n(iii) The fifth power of a number is divisible by the cube of that number.\n(iv) The product of two cube numbers is a cube number.\n(v) q⁴⁶ is both a 4th power and a 6th power (q is a prime number).",
+     "answer": "(i) Only sometimes true. n³ is a square only when n is itself a square (e.g. 8 is a cube but not a square; 64 is both).\n(ii) Always true. n⁴ = (n²)².\n(iii) Always true. n⁵ ÷ n³ = n², a whole number.\n(iv) Always true. a³ × b³ = (ab)³.\n(v) Never true. For q⁴⁶ to be a 4th power, 46 must be divisible by 4, and for a 6th power by 6; it is divisible by neither.",
+     "sources": [
+      "ncert-8-math-02"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-02-011",
+     "marks": 5,
+     "type": "long",
+     "q": "Simplify and write in exponential form:\n(i) 10⁻² × 10⁻⁵\n(ii) 5⁷ ÷ 5⁴\n(iii) 9⁻⁷ ÷ 9⁴\n(iv) (13⁻²)⁻³\n(v) m⁵n¹²(mn)⁹",
+     "answer": "(i) 10⁻²⁻⁵ = 10⁻⁷ (or 1/10⁷).\n(ii) 5⁷⁻⁴ = 5³.\n(iii) 9⁻⁷⁻⁴ = 9⁻¹¹ (or 1/9¹¹).\n(iv) 13⁽⁻²⁾×⁽⁻³⁾ = 13⁶.\n(v) m⁵n¹² × m⁹n⁹ = m⁵⁺⁹ n¹²⁺⁹ = m¹⁴n²¹.",
+     "sources": [
+      "ncert-8-math-02"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-02-012",
+     "marks": 3,
+     "type": "short",
+     "q": "If 12² = 144, find (i) (1.2)²  (ii) (0.12)²  (iii) (0.012)²  (iv) 120².",
+     "answer": "Each shift of the decimal point by one place changes the square by two places.\n(i) (1.2)² = 1.44.\n(ii) (0.12)² = 0.0144.\n(iii) (0.012)² = 0.000144.\n(iv) 120² = 14400.",
+     "sources": [
+      "ncert-8-math-02"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-02-013",
+     "marks": 3,
+     "type": "short",
+     "q": "Which of the following numbers are the same? 2⁴ × 3⁶, 6⁴ × 3², 6¹⁰, 18² × 6², 6²⁴",
+     "answer": "Write each in prime factors.\n2⁴ × 3⁶ stays 2⁴ × 3⁶.\n6⁴ × 3² = 2⁴ × 3⁴ × 3² = 2⁴ × 3⁶.\n18² × 6² = (2 × 3²)² × (2 × 3)² = 2² × 3⁴ × 2² × 3² = 2⁴ × 3⁶.\n6¹⁰ = 2¹⁰ × 3¹⁰ and 6²⁴ = 2²⁴ × 3²⁴ are different.\nSo 2⁴ × 3⁶, 6⁴ × 3² and 18² × 6² are equal.",
+     "sources": [
+      "ncert-8-math-02"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-02-014",
+     "marks": 3,
+     "type": "short",
+     "q": "Identify the greater number in each: (i) 4³ or 3⁴  (ii) 2⁸ or 8²  (iii) 100² or 2¹⁰⁰",
+     "answer": "(i) 4³ = 64 and 3⁴ = 81, so 3⁴ is greater.\n(ii) 2⁸ = 256 and 8² = 64, so 2⁸ is greater.\n(iii) 100² = 10000, while 2¹⁰⁰ = (2¹⁰)¹⁰ = 1024¹⁰, which is far larger. So 2¹⁰⁰ is greater.",
+     "sources": [
+      "ncert-8-math-02"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-02-015",
+     "marks": 3,
+     "type": "short",
+     "q": "A dairy plans to produce 8.5 billion packets of milk in a year and wants a unique ID code for each packet using the digits 0 to 9. How many digits must the code have?",
+     "answer": "An n-digit code can take 10ⁿ different values.\nWe need 10ⁿ ≥ 8,500,000,000.\n10⁹ = 1,000,000,000 is less than 8.5 billion, while 10¹⁰ is more.\nSo n = 10: the code needs at least 10 digits.",
+     "sources": [
+      "ncert-8-math-02"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-02-016",
+     "marks": 3,
+     "type": "short",
+     "q": "64 is both a square (8²) and a cube (4³). Are there other numbers that are both? How can such numbers be described in general?",
+     "answer": "Yes, there are infinitely many.\nA number that is both a square and a cube is a 6th power, since n⁶ = (n²)³ = (n³)².\nExamples: 1⁶ = 1, 2⁶ = 64, 3⁶ = 729, 4⁶ = 4096.",
+     "sources": [
+      "ncert-8-math-02"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-02-017",
+     "marks": 2,
+     "type": "very-short",
+     "q": "A digital locker has an alphanumeric passcode of length 5 (digits and capital letters, e.g. G89P0). How many such codes are possible?",
+     "answer": "There are 26 letters and 10 digits, so 36 choices for each position.\nTotal codes = 36 × 36 × 36 × 36 × 36 = 36⁵ (= 60,466,176).",
+     "sources": [
+      "ncert-8-math-02"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-02-018",
+     "marks": 5,
+     "type": "long",
+     "q": "Calculate and write the answer in scientific notation, taking the world population as 8.2 × 10⁹:\n(i) If each person had 30 pieces of clothing, find the total number of pieces.\n(ii) There are about 100 million bee colonies in the world with about 50,000 bees each. Find the number of honeybees.\n(iii) The human body has about 38 trillion bacterial cells. Find the bacterial population in all humans.",
+     "answer": "(i) 8.2 × 10⁹ × 30 = 246 × 10⁹ = 2.46 × 10¹¹ pieces.\n(ii) 100 million = 10⁸ and 50,000 = 5 × 10⁴.\nBees = 5 × 10⁴ × 10⁸ = 5.0 × 10¹².\n(iii) 38 trillion = 38 × 10¹².\nTotal = 38 × 10¹² × 8.2 × 10⁹ = 311.6 × 10²¹ = 3.116 × 10²³ cells.",
+     "sources": [
+      "ncert-8-math-02"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-02-019",
+     "marks": 3,
+     "type": "short",
+     "q": "Roughly how many days and years is 1 billion seconds?",
+     "answer": "1 billion = 10⁹ seconds.\nSeconds in a day = 24 × 60 × 60 = 86400.\n10⁹ ÷ 86400 ≈ 11574 days.\n11574 ÷ 365 ≈ 31.7 years, so a billion seconds is about 31.7 years.",
+     "sources": [
+      "ncert-8-math-02"
+     ],
+     "asked": 1
+    }
+   ]
+  },
+  {
+   "no": 3,
+   "title": "A Story of Numbers",
+   "questions": [
+    {
+     "id": "8-math-03-001",
+     "marks": 1,
+     "type": "mcq",
+     "q": "In the Roman number system, which numeral represents 715?",
+     "options": [
+      "(a) CCCXV",
+      "(b) DCCXV",
+      "(c) DCCLV",
+      "(d) DCXV"
+     ],
+     "answer": "(b) DCCXV\nD = 500, CC = 200, X = 10, V = 5, so 500 + 200 + 10 + 5 = 715.",
+     "sources": [
+      "ncert-8-math-03"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-03-002",
+     "marks": 1,
+     "type": "mcq",
+     "q": "What is the base of the Egyptian number system?",
+     "options": [
+      "(a) 5",
+      "(b) 60",
+      "(c) 10",
+      "(d) 2"
+     ],
+     "answer": "(c) 10\nEach landmark number is 10 times the previous one: 1, 10, 100, 1000, ...",
+     "sources": [
+      "ncert-8-math-03"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-03-003",
+     "marks": 3,
+     "type": "short",
+     "q": "Represent the following numbers in the Roman system: (i) 1222  (ii) 2999  (iii) 302  (iv) 715",
+     "answer": "(i) 1222 = 1000 + 200 + 20 + 2 = MCCXXII.\n(ii) 2999 = 2000 + 900 + 90 + 9 = MM CM XC IX = MMCMXCIX.\n(iii) 302 = 300 + 2 = CCCII.\n(iv) 715 = 500 + 200 + 10 + 5 = DCCXV.",
+     "sources": [
+      "ncert-8-math-03"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-03-004",
+     "marks": 3,
+     "type": "short",
+     "q": "Add the Roman numerals without converting to Hindu numerals, then give the result in Roman form: (a) CCXXXII + CCCCXIII  (b) LXXXVII + LXXVIII",
+     "answer": "(a) Count the symbols: C appears 2 + 4 = 6 times, X appears 3 + 1 = 4 times and I appears 2 + 3 = 5 times.\n5 I make V, and 5 C make D, so 6 C = D + C.\nSum = D C XXXX V = DCXLV (645).\n(b) L appears 1 + 1 = 2 times (= C), X appears 3 + 2 = 5 times (= L), V appears 1 + 1 = 2 times (= X), I appears 2 + 3 = 5 times (= V).\nRegroup: C + L + X + V = CLXV (165).",
+     "sources": [
+      "ncert-8-math-03"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-03-005",
+     "marks": 3,
+     "type": "short",
+     "q": "Find the following products of landmark numbers in the Roman system: V × L, V × D, VII × IX.",
+     "answer": "V × L = 5 × 50 = 250 = CCL.\nV × D = 5 × 500 = 2500 = MMD.\nVII × IX = 7 × 9 = 63 = LXIII.",
+     "sources": [
+      "ncert-8-math-03"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-03-006",
+     "marks": 3,
+     "type": "short",
+     "q": "Identify the features of the Hindu number system that make it more efficient than the Roman number system.",
+     "answer": "1. It is a place value system: the position of a digit decides its value, so ten symbols (0 to 9) can write every number.\n2. It has a symbol for zero, a placeholder that removes ambiguity (e.g. 305 versus 35).\n3. Arithmetic (adding, subtracting, multiplying and dividing) is easy and uses fixed column methods, while Roman numerals have no zero, fixed symbol values and need ever new symbols for large numbers.",
+     "sources": [
+      "ncert-8-math-03"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-03-007",
+     "marks": 3,
+     "type": "short",
+     "q": "Express 143 in the base-5 system by writing it as a sum of landmark numbers.",
+     "answer": "The landmark numbers of base 5 are 1, 5, 25, 125, 625, ... (powers of 5).\nThe largest landmark number not above 143 is 125.\n143 − 125 = 18 = 5 + 5 + 5 + 1 + 1 + 1.\nSo 143 = 125 + 5 + 5 + 5 + 1 + 1 + 1.",
+     "sources": [
+      "ncert-8-math-03"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-03-008",
+     "marks": 3,
+     "type": "short",
+     "q": "Write 137 and 651 as sums of landmark numbers of the base-5 system (landmark numbers 1, 5, 25, 125, 625).",
+     "answer": "137 = 125 + 12 = 125 + 5 + 5 + 1 + 1.\n651 = 625 + 26 = 625 + 25 + 1.",
+     "sources": [
+      "ncert-8-math-03"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-03-009",
+     "marks": 2,
+     "type": "very-short",
+     "q": "Compute the landmark numbers of a base-7 system. What are the landmark numbers of a base-n system?",
+     "answer": "Base-7 landmark numbers are powers of 7: 7⁰ = 1, 7¹ = 7, 7² = 49, 7³ = 343, ...\nIn a base-n system they are n⁰ = 1, n, n², n³, ... (each is n times the previous).",
+     "sources": [
+      "ncert-8-math-03"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-03-010",
+     "marks": 2,
+     "type": "very-short",
+     "q": "Is there a number that cannot be represented in the base-5 system with only landmark symbols and no zero? Why?",
+     "answer": "Yes, zero cannot be represented.\nThere is no symbol for 'nothing', since the system only groups objects using landmark numbers.\nA place value system needs zero as a placeholder.",
+     "sources": [
+      "ncert-8-math-03"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-03-011",
+     "marks": 3,
+     "type": "short",
+     "q": "Represent the numbers 1 to 8 in a base-4 system using landmark numbers 1, 4, 16, ... (write each as a sum of landmark numbers).",
+     "answer": "1 = 1, 2 = 1 + 1, 3 = 1 + 1 + 1.\n4 = 4 (one landmark 4).\n5 = 4 + 1, 6 = 4 + 1 + 1, 7 = 4 + 1 + 1 + 1.\n8 = 4 + 4.\nAt most three copies of one landmark number appear, since four make the next landmark.",
+     "sources": [
+      "ncert-8-math-03"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-03-012",
+     "marks": 5,
+     "type": "long",
+     "q": "The ancient Indians likely used base 10 because humans have 10 fingers. If we had only 8 fingers and used base 8, how would 25 be written? Write 25 in base 8, base 5 and base 2.",
+     "answer": "Base 8: 25 = 3 × 8 + 1, so it is written 31 (digits 3 and 1).\nBase 5: 25 = 1 × 25 + 0 × 5 + 0 = 100.\nBase 2: 25 = 16 + 8 + 1 = 1 × 16 + 1 × 8 + 0 × 4 + 0 × 2 + 1 = 11001.\nCheck base 8: 3 × 8 + 1 = 25. Yes, 25 can be written in base 2 as 11001.",
+     "sources": [
+      "ncert-8-math-03"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-03-013",
+     "marks": 3,
+     "type": "short",
+     "q": "Why is zero indispensable in a place value system? Give an example of the ambiguity that results without it.",
+     "answer": "In a place value system the value of a digit depends on its position, and an empty position must be marked.\nWithout a placeholder, the numbers 3 and 30 (or 305 and 35) would look alike unless the gap is measured, which is unreliable.\nThe later Mesopotamians therefore introduced a placeholder symbol, which acts like our 0.",
+     "sources": [
+      "ncert-8-math-03"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-03-014",
+     "marks": 3,
+     "type": "short",
+     "q": "Why do you think a group of people in a Pacific island use different number names for counting different kinds of objects? Give one such system you have studied.",
+     "answer": "Each object type (e.g. canoes, coconuts) was counted with its own sequence of names because they did not think of numbers as abstract; numbers were tied to what was counted.\nThis makes arithmetic hard because the same number has many names.\nAn abstract number system with one set of names for all objects is far more efficient.",
+     "sources": [
+      "ncert-8-math-03"
+     ],
+     "asked": 1
+    }
+   ]
+  },
+  {
+   "no": 4,
+   "title": "Quadrilaterals",
+   "questions": [
+    {
+     "id": "8-math-04-001",
+     "marks": 1,
+     "type": "mcq",
+     "q": "The sum of all the angles of any quadrilateral is",
+     "options": [
+      "(a) 180°",
+      "(b) 270°",
+      "(c) 360°",
+      "(d) 540°"
+     ],
+     "answer": "(c) 360°\nA diagonal splits the quadrilateral into two triangles, each with angle sum 180°, so the total is 2 × 180° = 360°.",
+     "sources": [
+      "ncert-8-math-04"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-04-002",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Consider a circle with centre O. PL and AM are two perpendicular diameters. The figure APML is a",
+     "options": [
+      "(a) rhombus that is not a square",
+      "(b) rectangle that is not a square",
+      "(c) kite",
+      "(d) square"
+     ],
+     "answer": "(d) square\nThe diameters are equal and bisect each other (so the figure is a rectangle), and they are perpendicular (so all sides are equal).",
+     "sources": [
+      "ncert-8-math-04"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-04-003",
+     "marks": 2,
+     "type": "very-short",
+     "q": "Is it possible to construct a quadrilateral with three angles of 90° and the fourth angle not 90°? Give a reason.",
+     "answer": "No, it is not possible.\nThe angles of a quadrilateral add up to 360°.\nThe fourth angle = 360° − 3 × 90° = 90°, so it must also be a right angle.",
+     "sources": [
+      "ncert-8-math-04"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-04-004",
+     "marks": 5,
+     "type": "long",
+     "q": "Show that the sum of the angles of a quadrilateral SOME is 360°.",
+     "answer": "Draw the diagonal SM, which divides SOME into two triangles, ΔSEM and ΔSOM.\nIn ΔSEM: ∠1 + ∠2 + ∠3 = 180°.\nIn ΔSOM: ∠4 + ∠5 + ∠6 = 180°.\nAdding: ∠1 + ∠2 + ∠3 + ∠4 + ∠5 + ∠6 = 360°.\nGroup them: (∠1 + ∠4) and (∠3 + ∠6) are two angles of the quadrilateral at S and M, and ∠2, ∠5 are the other two angles.\nHence the sum of all angles of the quadrilateral is 360°.",
+     "sources": [
+      "ncert-8-math-04"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-04-005",
+     "marks": 3,
+     "type": "short",
+     "q": "Can 'opposite sides are parallel and equal' be used as a definition of a rectangle? Is every quadrilateral with opposite sides parallel and equal a rectangle?",
+     "answer": "No. A quadrilateral with opposite sides parallel and equal is a parallelogram.\nA general parallelogram (e.g. a rhombus or a slanted one) need not have right angles.\nSo this property does not define a rectangle; the definition needs all four angles equal to 90°.",
+     "sources": [
+      "ncert-8-math-04"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-04-006",
+     "marks": 3,
+     "type": "short",
+     "q": "Two sticks of equal length and a thread are available. How can you make an exact 90° angle?",
+     "answer": "Place the sticks AB and CD so that their midpoints coincide at O (they cross each other).\nThe diagonals of a rectangle are equal and bisect each other, so tie the thread around the four ends A, C, B, D to form ACBD.\nSince ACBD has equal diagonals that bisect each other, it is a rectangle, so each corner (e.g. ∠ACB) is exactly 90°.",
+     "sources": [
+      "ncert-8-math-04"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-04-007",
+     "marks": 3,
+     "type": "short",
+     "q": "What type of quadrilateral is one in which the opposite sides are equal? Justify your answer.",
+     "answer": "It is a parallelogram.\nLet ABCD have AB = CD and BC = AD. Draw diagonal AC.\nIn ΔABC and ΔCDA: AB = CD, BC = DA and AC is common, so ΔABC ≅ ΔCDA (SSS).\nHence ∠BAC = ∠DCA, so AB ∥ CD (alternate angles), and ∠BCA = ∠DAC, so BC ∥ AD.\nBoth pairs of opposite sides are parallel, so ABCD is a parallelogram.",
+     "sources": [
+      "ncert-8-math-04"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-04-008",
+     "marks": 3,
+     "type": "short",
+     "q": "If a quadrilateral has four equal sides and one angle of 90°, will it be a square? Justify.",
+     "answer": "Yes.\nA quadrilateral with four equal sides is a rhombus, and in a rhombus opposite angles are equal and adjacent angles add up to 180°.\nOne angle is 90°, so the opposite angle is 90° and each adjacent angle is 180° − 90° = 90°.\nAll angles are 90° and all sides are equal, so it is a square.",
+     "sources": [
+      "ncert-8-math-04"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-04-009",
+     "marks": 5,
+     "type": "long",
+     "q": "State whether each statement is true or false and justify.\n(i) A quadrilateral whose diagonals are equal and bisect each other must be a square.\n(ii) A quadrilateral having three right angles must be a rectangle.\n(iii) A quadrilateral whose diagonals bisect each other must be a parallelogram.\n(iv) A quadrilateral whose diagonals are perpendicular must be a rhombus.\n(v) A quadrilateral in which all the angles are equal is a rectangle.\n(vi) Isosceles trapeziums are parallelograms.",
+     "answer": "(i) False. Equal diagonals that bisect each other give a rectangle, which need not be a square.\n(ii) True. The fourth angle is 360° − 270° = 90°, so all angles are right angles.\n(iii) True. Diagonals that bisect each other make a parallelogram.\n(iv) False. A kite also has perpendicular diagonals but is not a rhombus.\n(v) True. Each angle is 360° ÷ 4 = 90°, so it is a rectangle.\n(vi) False. An isosceles trapezium has only one pair of parallel sides, so it is not a parallelogram.",
+     "sources": [
+      "ncert-8-math-04"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-04-010",
+     "marks": 3,
+     "type": "short",
+     "q": "CASE is a square and U, V, W, X are the midpoints of its sides. What type of quadrilateral is UVWX? Justify.",
+     "answer": "UVWX is a square.\nLet the side of CASE be 2x. At each corner, the two segments from the corner to the midpoints are each x and meet at 90°.\nSo each side of UVWX = √(x² + x²) = x√2; all four sides are equal.\nIn each corner triangle the base angles are 45°, so the angle of UVWX at each midpoint is 180° − 45° − 45° = 90°.\nEqual sides and right angles make UVWX a square.",
+     "sources": [
+      "ncert-8-math-04"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-04-011",
+     "marks": 3,
+     "type": "short",
+     "q": "Find all the sides and angles of the quadrilateral obtained by joining two equilateral triangles of side 4 cm along a common side.",
+     "answer": "Joining two equilateral triangles of side 4 cm along a side gives a rhombus.\nAll four sides = 4 cm.\nAt the two vertices where the triangles meet end to end, the angle is 60° + 60° = 120°.\nThe other two angles are 60° each.\nAngles: 60°, 120°, 60°, 120°.",
+     "sources": [
+      "ncert-8-math-04"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-04-012",
+     "marks": 3,
+     "type": "short",
+     "q": "Draw a Venn diagram idea of parallelograms, kites, rhombuses, rectangles and squares and answer: (i) which quadrilateral is both a kite and a parallelogram? (ii) Can a quadrilateral be both a kite and a rectangle? (iii) Is every kite a rhombus?",
+     "answer": "(i) A rhombus (including the square) is both a kite and a parallelogram.\n(ii) Yes, a square, which is both a rectangle and a kite (a rectangle that is not a square is not a kite).\n(iii) No. A rhombus is a special kite, but a kite need not have all four sides equal.",
+     "sources": [
+      "ncert-8-math-04"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-04-013",
+     "marks": 3,
+     "type": "short",
+     "q": "Construct a rhombus whose diagonals are 4 cm and 5 cm. Write the steps.",
+     "answer": "1. Draw AB = 5 cm and mark its midpoint O.\n2. Draw the perpendicular bisector of AB through O.\n3. On it mark C and D on opposite sides of O with OC = OD = 2 cm.\n4. Join AC, CB, BD and DA.\nACBD is the rhombus (its diagonals bisect each other at 90°).",
+     "sources": [
+      "ncert-8-math-04"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-04-014",
+     "marks": 3,
+     "type": "short",
+     "q": "Construct a square with diagonal 6 cm without using a protractor. Write the steps.",
+     "answer": "1. Draw AB = 6 cm and find its midpoint O.\n2. With a compass draw the perpendicular bisector of AB through O.\n3. Mark C and D on it on either side of O with OC = OD = 3 cm.\n4. Join AC, CB, BD, DA.\nThe diagonals are equal, bisect each other and meet at 90°, so ACBD is a square.",
+     "sources": [
+      "ncert-8-math-04"
+     ],
+     "asked": 1
+    }
+   ]
+  },
+  {
+   "no": 5,
+   "title": "Number Play",
+   "questions": [
+    {
+     "id": "8-math-05-001",
+     "marks": 1,
+     "type": "mcq",
+     "q": "The sum of four consecutive numbers is 34. The numbers are",
+     "options": [
+      "(a) 6, 7, 8, 9",
+      "(b) 7, 8, 9, 10",
+      "(c) 8, 9, 10, 11",
+      "(d) 5, 6, 7, 8"
+     ],
+     "answer": "(b) 7, 8, 9, 10\nLet the numbers be n, n+1, n+2, n+3; then 4n + 6 = 34, so n = 7.",
+     "sources": [
+      "ncert-8-math-05"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-05-002",
+     "marks": 2,
+     "type": "very-short",
+     "q": "Which of the numbers 123, 405, 8888, 93547, 358095 are divisible by 9? Use the digit-sum test.",
+     "answer": "A number is divisible by 9 if and only if its digit sum is divisible by 9.\n123: 1 + 2 + 3 = 6, no.\n405: 4 + 0 + 5 = 9, yes.\n8888: 32, no.\n93547: 9 + 3 + 5 + 4 + 7 = 28, no.\n358095: 3 + 5 + 8 + 0 + 9 + 5 = 30, no.\nOnly 405 is divisible by 9.",
+     "sources": [
+      "ncert-8-math-05"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-05-003",
+     "marks": 3,
+     "type": "short",
+     "q": "Find (i) the multiple of 9 closest to 6000 and (ii) the number of multiples of 9 between 4300 and 4400.",
+     "answer": "(i) Digit sum of 6000 is 6, so 6000 is 6 more than a multiple of 9: 5994 is 6 below 6000. The next multiple, 6003, is 3 above 6000.\nThe closest multiple of 9 is 6003.\n(ii) 4300 has digit sum 7, so the first multiple of 9 after it is 4302.\n4400 has digit sum 8, so the last multiple below it is 4392.\nNumber of multiples = (4392 − 4302) ÷ 9 + 1 = 11.",
+     "sources": [
+      "ncert-8-math-05"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-05-004",
+     "marks": 3,
+     "type": "short",
+     "q": "Find the smallest multiple of 9 with no odd digits.",
+     "answer": "The digit sum of a multiple of 9 is a multiple of 9. With only even digits the sum is even, so it must be at least 18.\nThe smallest number with even digits adding to 18 uses three digits (two digits would need 9 + 9, which are odd): 2 + 8 + 8.\nThe smallest is 288 = 9 × 32.",
+     "sources": [
+      "ncert-8-math-05"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-05-005",
+     "marks": 3,
+     "type": "short",
+     "q": "If 31z5 is a multiple of 9, where z is a digit, find z. Explain why there are two answers.",
+     "answer": "Digit sum = 3 + 1 + z + 5 = 9 + z, which must be divisible by 9.\nSo z = 0 or z = 9, giving 3105 and 3195.\nBoth 0 and 9 are multiples of 9, so adding either keeps the digit sum a multiple of 9.",
+     "sources": [
+      "ncert-8-math-05"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-05-006",
+     "marks": 5,
+     "type": "long",
+     "q": "For each statement, say whether it is always true, sometimes true, or never true, with examples and algebra.\n(i) The sum of two even numbers is a multiple of 3.\n(ii) If a number is not divisible by 18, then it is not divisible by 9.\n(iii) If two numbers are not divisible by 6, then their sum is not divisible by 6.\n(iv) The sum of a multiple of 6 and a multiple of 9 is a multiple of 3.\n(v) The sum of a multiple of 6 and a multiple of 3 is a multiple of 9.",
+     "answer": "(i) Sometimes true. 2 + 4 = 6 is a multiple of 3; 2 + 2 = 4 is not.\n(ii) Sometimes true. 5 is neither; but 9 is not divisible by 18 yet is divisible by 9.\n(iii) Sometimes true. 1 + 2 = 3 is not divisible by 6; but 2 + 4 = 6 is.\n(iv) Always true. 6a + 9b = 3(2a + 3b).\n(v) Sometimes true. 6a + 3b = 3(2a + b); 6 + 3 = 9 works but 6 + 6 = 12 does not.",
+     "sources": [
+      "ncert-8-math-05"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-05-007",
+     "marks": 3,
+     "type": "short",
+     "q": "Find a few numbers that leave remainder 2 when divided by 3 and remainder 2 when divided by 4. Write an algebraic expression for all such numbers.",
+     "answer": "If the remainder is 2 for both 3 and 4, then the number minus 2 is divisible by both, i.e. by their LCM 12.\nSo the numbers are 12k + 2: 2, 14, 26, 38, 50, ...\nAll such numbers are given by 12k + 2, k = 0, 1, 2, ...",
+     "sources": [
+      "ncert-8-math-05"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-05-008",
+     "marks": 3,
+     "type": "short",
+     "q": "Solve the riddle: a number of pebbles (at most 100) leaves remainder 1 when grouped in 3s, leaves 1 when paired, leaves 1 when grouped by 5, and groups perfectly by 7. How many pebbles?",
+     "answer": "The number is 1 more than a multiple of 3, 2 and 5, i.e. of their LCM 30: 1, 31, 61, 91 (the next is above 100).\nThe number must be divisible by 7: 91 = 7 × 13; 31 and 61 are not.\nThe number of pebbles is 91.",
+     "sources": [
+      "ncert-8-math-05"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-05-009",
+     "marks": 3,
+     "type": "short",
+     "q": "Tathagat says that if you add any three numbers that each leave a remainder of 2 when divided by 6, the sum is always a multiple of 6. Is the claim true?",
+     "answer": "Such numbers are 6a + 2, 6b + 2 and 6c + 2.\nTheir sum = 6a + 6b + 6c + 6 = 6(a + b + c + 1).\nThis has 6 as a factor, so the claim is true.\nExample: 2 + 8 + 14 = 24.",
+     "sources": [
+      "ncert-8-math-05"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-05-010",
+     "marks": 3,
+     "type": "short",
+     "q": "661 leaves a remainder of 3 and 4779 leaves a remainder of 5 on division by 7. Without calculating, find the remainder when (i) 4779 + 661 and (ii) 4779 − 661 are divided by 7.",
+     "answer": "Write 4779 = 7m + 5 and 661 = 7n + 3.\n(i) Sum = 7(m + n) + 8 = 7(m + n + 1) + 1, so the remainder is 1.\n(ii) Difference = 7(m − n) + 2, so the remainder is 2.",
+     "sources": [
+      "ncert-8-math-05"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-05-011",
+     "marks": 3,
+     "type": "short",
+     "q": "Find the smallest number that leaves remainder 2 when divided by 3, remainder 3 when divided by 4 and remainder 4 when divided by 5. Explain why it is the smallest.",
+     "answer": "In each case the remainder is 1 less than the divisor, so the number + 1 is divisible by 3, 4 and 5.\nThe smallest such number is their LCM, 60, so the number is 60 − 1 = 59.\nCheck: 59 = 3 × 19 + 2 = 4 × 14 + 3 = 5 × 11 + 4.\nAny smaller number + 1 would be a smaller common multiple than the LCM, which is impossible.",
+     "sources": [
+      "ncert-8-math-05"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-05-012",
+     "marks": 3,
+     "type": "short",
+     "q": "The digital root of an 8-digit number is 5. What is the digital root of the number that is 10 more? What is the digital root of 9a + 36b + 13?",
+     "answer": "The digital root equals the remainder on division by 9 (with 9 for a multiple of 9).\n10 leaves remainder 1, so adding 10 adds 1 to the remainder: the new digital root is 5 + 1 = 6.\n9a + 36b is a multiple of 9, so the digital root of 9a + 36b + 13 equals that of 13, which is 1 + 3 = 4.",
+     "sources": [
+      "ncert-8-math-05"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-05-013",
+     "marks": 5,
+     "type": "long",
+     "q": "If 48a23b is a multiple of 18, list all possible pairs of values of a and b.",
+     "answer": "A multiple of 18 is divisible by 2 and by 9.\nDivisible by 2: b must be even (0, 2, 4, 6, 8).\nDivisible by 9: 4 + 8 + a + 2 + 3 + b = 17 + a + b must be a multiple of 9, so a + b = 1 or 10 (a + b ≤ 18).\na + b = 1 with b even gives (a, b) = (1, 0).\na + b = 10 with b even gives (2, 8), (4, 6), (6, 4), (8, 2).\nPossible pairs (a, b): (1, 0), (2, 8), (4, 6), (6, 4), (8, 2).",
+     "sources": [
+      "ncert-8-math-05"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-05-014",
+     "marks": 5,
+     "type": "long",
+     "q": "If 3p7q8 is divisible by 44, list all possible pairs of values of p and q.",
+     "answer": "44 = 4 × 11, so the number must be divisible by 4 and by 11.\nBy 4: the last two digits q8 = 10q + 8 must be divisible by 4, so q is even (0, 2, 4, 6, 8).\nBy 11: (sum of digits in odd places) − (sum in even places) = (3 + 7 + 8) − (p + q) = 18 − (p + q) must be a multiple of 11, so p + q = 7 or 18.\np + q = 18 is impossible with q even (only 9 + 9).\np + q = 7 with q even gives (p, q) = (7, 0), (5, 2), (3, 4), (1, 6).\nCheck: 37708 = 44 × 857.",
+     "sources": [
+      "ncert-8-math-05"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-05-015",
+     "marks": 3,
+     "type": "short",
+     "q": "Find three consecutive numbers such that the first is a multiple of 2, the second a multiple of 3 and the third a multiple of 4. How often do such triples occur?",
+     "answer": "Let the first number be n. Then n + 1 is a multiple of 3 and n + 2 a multiple of 4, so n ≡ 2 (mod 3) and n ≡ 2 (mod 4), i.e. n = 12k + 2 (n is then also even).\nExamples: 2, 3, 4 and 14, 15, 16 and 26, 27, 28.\nSuch triples occur once in every 12 numbers (LCM of 3 and 4).",
+     "sources": [
+      "ncert-8-math-05"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-05-016",
+     "marks": 3,
+     "type": "short",
+     "q": "Deepak claims that some multiples of 11 stay multiples of 11 when doubled, but others do not. Is he right?",
+     "answer": "No. Every multiple of 11 has the form 11k, and doubling gives 22k = 11 × (2k), which is also a multiple of 11.\nSo doubling always keeps it a multiple of 11; his claim is false.",
+     "sources": [
+      "ncert-8-math-05"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-05-017",
+     "marks": 5,
+     "type": "long",
+     "q": "Say whether each statement is always, sometimes, or never true, and explain.\n(i) The product of a multiple of 6 and a multiple of 3 is a multiple of 9.\n(ii) The sum of three consecutive even numbers is divisible by 6.\n(iii) If abcdef is a multiple of 6, then badcef is a multiple of 6.\n(iv) 8(7b − 3) − 4(11b + 1) is a multiple of 12.",
+     "answer": "(i) Always true. 6a × 3b = 18ab = 9 × 2ab.\n(ii) Always true. For even numbers 2m, 2m + 2, 2m + 4 the sum is 6m + 6 = 6(m + 1).\n(iii) Always true. Swapping digits keeps the digit sum, so divisibility by 3 is unchanged, and the units digit f is unchanged, so it stays even.\n(iv) Never true. 8(7b − 3) − 4(11b + 1) = 56b − 24 − 44b − 4 = 12b − 28 = 12(b − 3) + 8, which leaves remainder 8 on division by 12.",
+     "sources": [
+      "ncert-8-math-05"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-05-018",
+     "marks": 3,
+     "type": "short",
+     "q": "Is the product of two consecutive integers always a multiple of 2? Is the product of three consecutive integers always a multiple of 6? What about four and five consecutive integers?",
+     "answer": "Of any two consecutive integers one is even, so their product is always a multiple of 2.\nAmong three consecutive integers one is a multiple of 3 and at least one is even, so the product is a multiple of 6 (e.g. 4 × 5 × 6 = 120).\nFor four consecutive integers the product is a multiple of 24, and for five a multiple of 120.",
+     "sources": [
+      "ncert-8-math-05"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-05-019",
+     "marks": 3,
+     "type": "short",
+     "q": "Solve the cryptarithm: PQ × 8 = RS (each letter a different digit). Also solve GH × H = 9K from the options 11 × 9 = 99, 12 × 8 = 96, 46 × 2 = 92, 24 × 4 = 96, 47 × 2 = 94, 31 × 3 = 93, 16 × 6 = 96.",
+     "answer": "PQ × 8 = RS: a 2-digit number times 8 must be 2-digit, so PQ ≤ 12. 10 and 11 repeat digits (10 × 8 = 80, 11 × 8 = 88), so PQ = 12: 12 × 8 = 96 (P = 1, Q = 2, R = 9, S = 6).\nGH × H = 9K: the second factor must equal the units digit H of GH. Only 24 × 4 = 96 (G = 2, H = 4, K = 6) and 16 × 6 = 96 (H = 6 = K, which repeats a digit) fit.\nSo the solution is 24 × 4 = 96.",
+     "sources": [
+      "ncert-8-math-05"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-05-020",
+     "marks": 3,
+     "type": "short",
+     "q": "Solve the cryptarithms: (i) A1 + 1B = B0   (ii) AB + 37 = 6A   (iii) WOW × 5 = MEOW",
+     "answer": "(i) 10A + 1 + 10 + B = 10B gives 10A + 11 = 9B, so B = 9, A = 7: 71 + 19 = 90.\n(ii) 10A + B + 37 = 60 + A gives 9A + B = 23, so A = 2, B = 5: 25 + 37 = 62.\n(iii) The units digit of 5 × W is W, so W = 5 (W = 0 would not give a leading digit). WOW × 5 = (505 + 10O) × 5 = 2525 + 50O, a number M E O W = M E O 5; only O = 7 gives a number ending in 75 with tens digit O = 7: 575 × 5 = 2875, so M = 2, E = 8.",
+     "sources": [
+      "ncert-8-math-05"
+     ],
+     "asked": 1
+    }
+   ]
+  },
+  {
+   "no": 6,
+   "title": "We Distribute, Yet Things Multiply",
+   "questions": [
+    {
+     "id": "8-math-06-001",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Which of the following is equal to (a − b)(a + b)?",
+     "options": [
+      "(a) a² + b²",
+      "(b) a² − b²",
+      "(c) a² − 2ab + b²",
+      "(d) (a − b)²"
+     ],
+     "answer": "(b) a² − b²\nExpanding: a² + ab − ab − b² = a² − b².",
+     "sources": [
+      "ncert-8-math-06"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-06-002",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Which is greater: (a − b)² or (b − a)²?",
+     "options": [
+      "(a) (a − b)²",
+      "(b) (b − a)²",
+      "(c) They are equal",
+      "(d) It depends on a and b only"
+     ],
+     "answer": "(c) They are equal\nb − a = −(a − b), and the square of a number and of its negative are the same.",
+     "sources": [
+      "ncert-8-math-06"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-06-003",
+     "marks": 2,
+     "type": "very-short",
+     "q": "Expand (3 + u)(v − 3) and (3 − x)(x − 6).",
+     "answer": "(3 + u)(v − 3) = 3v − 9 + uv − 3u.\n(3 − x)(x − 6) = 3x − 18 − x² + 6x = −x² + 9x − 18.",
+     "sources": [
+      "ncert-8-math-06"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-06-004",
+     "marks": 3,
+     "type": "short",
+     "q": "Expand (10a + b)(10c + d) and (−5a + b)(c + d).",
+     "answer": "(10a + b)(10c + d) = 100ac + 10ad + 10bc + bd.\n(−5a + b)(c + d) = −5ac − 5ad + bc + bd.",
+     "sources": [
+      "ncert-8-math-06"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-06-005",
+     "marks": 3,
+     "type": "short",
+     "q": "Find 3 examples where the product of two numbers remains unchanged when one of them is increased by 2 and the other is decreased by 4.",
+     "answer": "Let the numbers be a and b. We need (a + 2)(b − 4) = ab.\nab − 4a + 2b − 8 = ab gives 2b = 4a + 8, so b = 2a + 4.\nTake a = 1, b = 6: 1 × 6 = 6 and 3 × 2 = 6.\nTake a = 2, b = 8: 2 × 8 = 16 and 4 × 4 = 16.\nTake a = 3, b = 10: 3 × 10 = 30 and 5 × 6 = 30.",
+     "sources": [
+      "ncert-8-math-06"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-06-006",
+     "marks": 3,
+     "type": "short",
+     "q": "Expand (a + ab − 3b²)(4 + b) and (4y + 7)(y + 11z − 3).",
+     "answer": "(a + ab − 3b²)(4 + b) = 4a + ab + 4ab + ab² − 12b² − 3b³ = 4a + 5ab + ab² − 12b² − 3b³.\n(4y + 7)(y + 11z − 3) = 4y² + 44yz − 12y + 7y + 77z − 21 = 4y² + 44yz − 5y + 77z − 21.",
+     "sources": [
+      "ncert-8-math-06"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-06-007",
+     "marks": 5,
+     "type": "long",
+     "q": "Expand (i) (a − b)(a + b), (ii) (a − b)(a² + ab + b²), (iii) (a − b)(a³ + a²b + ab² + b³). Do you see a pattern? What is the next identity, and check it by expanding.",
+     "answer": "(i) a² + ab − ab − b² = a² − b².\n(ii) a³ + a²b + ab² − a²b − ab² − b³ = a³ − b³.\n(iii) a⁴ + a³b + a²b² + ab³ − a³b − a²b² − ab³ − b⁴ = a⁴ − b⁴.\nPattern: (a − b) times the sum a^(n−1) + a^(n−2)b + ... + b^(n−1) gives aⁿ − bⁿ.\nNext: (a − b)(a⁴ + a³b + a²b² + ab³ + b⁴) = a⁵ − b⁵, because every middle term cancels in pairs.",
+     "sources": [
+      "ncert-8-math-06"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-06-008",
+     "marks": 3,
+     "type": "short",
+     "q": "Use Identity (a + b)(a − b) = a² − b² to calculate 98 × 102 and 45 × 55.",
+     "answer": "98 × 102 = (100 − 2)(100 + 2) = 100² − 2² = 10000 − 4 = 9996.\n45 × 55 = (50 − 5)(50 + 5) = 50² − 5² = 2500 − 25 = 2475.",
+     "sources": [
+      "ncert-8-math-06"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-06-009",
+     "marks": 2,
+     "type": "very-short",
+     "q": "Express 100 as the difference of two squares.",
+     "answer": "a² − b² = (a − b)(a + b). Take a − b = 2 and a + b = 50.\nThen a = 26 and b = 24.\n100 = 26² − 24² = 676 − 576.",
+     "sources": [
+      "ncert-8-math-06"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-06-010",
+     "marks": 5,
+     "type": "long",
+     "q": "Find 406², 72², 145², 1097² and 124² using identities.",
+     "answer": "406² = (400 + 6)² = 160000 + 4800 + 36 = 164836.\n72² = (70 + 2)² = 4900 + 280 + 4 = 5184.\n145² = (140 + 5)² = 19600 + 1400 + 25 = 21025.\n1097² = (1100 − 3)² = 1210000 − 6600 + 9 = 1203409.\n124² = (120 + 4)² = 14400 + 960 + 16 = 15376.",
+     "sources": [
+      "ncert-8-math-06"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-06-011",
+     "marks": 3,
+     "type": "short",
+     "q": "Using Sridharacharya's method a² = (a + b)(a − b) + b², find 31² and 197².",
+     "answer": "The identity holds because (a + b)(a − b) = a² − b², so adding b² gives a².\n31² = (31 + 1)(31 − 1) + 1² = 32 × 30 + 1 = 961.\n197² = (197 + 3)(197 − 3) + 3² = 200 × 194 + 9 = 38809.",
+     "sources": [
+      "ncert-8-math-06"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-06-012",
+     "marks": 3,
+     "type": "short",
+     "q": "Find the mistake in each simplification and write the correct expression.\n(i) −3p(−5p + 2q) = −3p + 5p − 2q = p − 2q\n(ii) 2(x − 1) + 3(x + 4) = 2x − 1 + 3x + 4 = 5x + 3\n(iii) y + 2(y + 2) = (y + 2)² = y² + 4y + 4",
+     "answer": "(i) The −3p was not multiplied into each term. Correct: −3p × (−5p) + (−3p) × 2q = 15p² − 6pq.\n(ii) 2 was not multiplied into −1 and 3 not into 4. Correct: 2x − 2 + 3x + 12 = 5x + 10.\n(iii) y + 2(y + 2) is not (y + 2)². Correct: y + 2y + 4 = 3y + 4.",
+     "sources": [
+      "ncert-8-math-06"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-06-013",
+     "marks": 3,
+     "type": "short",
+     "q": "Compute using suitable identities: (i) 46²  (ii) 397 × 403  (iii) 91²  (iv) 43 × 45",
+     "answer": "(i) 46² = (40 + 6)² = 1600 + 480 + 36 = 2116.\n(ii) 397 × 403 = (400 − 3)(400 + 3) = 160000 − 9 = 159991.\n(iii) 91² = (90 + 1)² = 8100 + 180 + 1 = 8281.\n(iv) 43 × 45 = (44 − 1)(44 + 1) = 1936 − 1 = 1935.",
+     "sources": [
+      "ncert-8-math-06"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-06-014",
+     "marks": 5,
+     "type": "long",
+     "q": "Find each product: (i) (p − 1)(p + 11)  (ii) (3a − 9b)(3a + 9b)  (iii) −(2y + 5)(3y + 4)  (iv) (6x + 5y)²  (v) (7p) × (3r) × (p + 2)",
+     "answer": "(i) p² + 11p − p − 11 = p² + 10p − 11.\n(ii) (3a)² − (9b)² = 9a² − 81b².\n(iii) (2y + 5)(3y + 4) = 6y² + 8y + 15y + 20 = 6y² + 23y + 20, so the product is −6y² − 23y − 20.\n(iv) (6x)² + 2 × 6x × 5y + (5y)² = 36x² + 60xy + 25y².\n(v) (7p)(3r) = 21pr, and 21pr(p + 2) = 21p²r + 42pr.",
+     "sources": [
+      "ncert-8-math-06"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-06-015",
+     "marks": 3,
+     "type": "short",
+     "q": "Choose any 2 by 2 square of dates in a calendar, labelled a, a + 1 in the top row and a + 7, a + 8 in the bottom row. Compare the products along the two diagonals and explain.",
+     "answer": "Diagonal products: a(a + 8) = a² + 8a and (a + 1)(a + 7) = a² + 8a + 7.\nTheir difference is always 7, whatever a is.\nExample: 4 × 12 = 48 and 5 × 11 = 55, difference 7.",
+     "sources": [
+      "ncert-8-math-06"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-06-016",
+     "marks": 5,
+     "type": "long",
+     "q": "Verify which statements are true.\n(i) (k + 1)(k + 2) − (k + 3) is always 2.\n(ii) (2q + 1)(2q − 3) is a multiple of 4.\n(iii) Squares of even numbers are multiples of 4, and squares of odd numbers are 1 more than multiples of 8.",
+     "answer": "(i) False. (k + 1)(k + 2) − (k + 3) = k² + 3k + 2 − k − 3 = k² + 2k − 1, which changes with k (k = 1 gives 2, k = 2 gives 7).\n(ii) False. (2q + 1)(2q − 3) = 4q² − 4q − 3 = 4(q² − q − 1) + 1, which leaves remainder 1 on division by 4.\n(iii) True. (2n)² = 4n², a multiple of 4. (2n + 1)² = 4n² + 4n + 1 = 4n(n + 1) + 1, and n(n + 1) is even, so 4n(n + 1) is a multiple of 8; the square is 1 more than a multiple of 8.",
+     "sources": [
+      "ncert-8-math-06"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-06-017",
+     "marks": 3,
+     "type": "short",
+     "q": "A number leaves remainder 3 on division by 7 and another leaves remainder 5. What is the remainder when their sum, difference (larger minus smaller) and product are divided by 7?",
+     "answer": "Let the numbers be 7m + 3 and 7n + 5.\nSum = 7(m + n) + 8 = 7(m + n + 1) + 1, remainder 1.\nDifference (7n + 5) − (7m + 3) = 7(n − m) + 2, remainder 2.\nProduct = 49mn + 35m + 21n + 15 = 7(7mn + 5m + 3n + 2) + 1, remainder 1.",
+     "sources": [
+      "ncert-8-math-06"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-06-018",
+     "marks": 3,
+     "type": "short",
+     "q": "Choose three consecutive numbers, square the middle one and subtract the product of the other two. What pattern do you notice? Prove it.",
+     "answer": "Example: 4, 5, 6 gives 5² − 4 × 6 = 25 − 24 = 1; 9, 10, 11 gives 100 − 99 = 1.\nThe result is always 1.\nProof: n² − (n − 1)(n + 1) = n² − (n² − 1) = 1.",
+     "sources": [
+      "ncert-8-math-06"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-06-019",
+     "marks": 3,
+     "type": "short",
+     "q": "Which is larger, without fully computing? (i) 14 × 26 or 16 × 24  (ii) 25 × 75 or 26 × 74",
+     "answer": "(i) 14 × 26 = (20 − 6)(20 + 6) = 400 − 36 = 364 and 16 × 24 = (20 − 4)(20 + 4) = 400 − 16 = 384. So 16 × 24 is larger.\n(ii) 25 × 75 = 50² − 25² = 1875 and 26 × 74 = 50² − 24² = 1924. So 26 × 74 is larger.\nWhen the sum is fixed, the product is larger when the numbers are closer together.",
+     "sources": [
+      "ncert-8-math-06"
+     ],
+     "asked": 1
+    }
+   ]
+  },
+  {
+   "no": 7,
+   "title": "Proportional Reasoning-1",
+   "questions": [
+    {
+     "id": "8-math-07-001",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Which of the following statements of proportion is true?",
+     "options": [
+      "(a) 8 : 3 :: 24 : 6",
+      "(b) 7 : 12 :: 12 : 7",
+      "(c) 24 : 8 :: 9 : 3",
+      "(d) 12 : 18 :: 28 : 12"
+     ],
+     "answer": "(c) 24 : 8 :: 9 : 3\nTwo ratios a : b and c : d are proportional if ad = bc. Here 24 × 3 = 72 and 8 × 9 = 72.",
+     "sources": [
+      "ncert-8-math-07"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-07-002",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Two ratios a : b and c : d are proportional if",
+     "options": [
+      "(a) a + d = b + c",
+      "(b) ad = bc",
+      "(c) ab = cd",
+      "(d) a − b = c − d"
+     ],
+     "answer": "(b) ad = bc\nThe terms change by the same factor, which means a/b = c/d, i.e. ad = bc.",
+     "sources": [
+      "ncert-8-math-07"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-07-003",
+     "marks": 2,
+     "type": "very-short",
+     "q": "Circle the true statements of proportion: (i) 4 : 7 :: 12 : 21  (ii) 8 : 3 :: 24 : 6  (iii) 7 : 12 :: 12 : 7  (iv) 21 : 6 :: 35 : 10  (v) 12 : 18 :: 28 : 12  (vi) 24 : 8 :: 9 : 3",
+     "answer": "Check ad = bc for each.\n(i) 4 × 21 = 84 = 7 × 12, true.\n(ii) 8 × 6 = 48 but 3 × 24 = 72, false.\n(iii) 7 × 7 = 49 but 12 × 12 = 144, false.\n(iv) 21 × 10 = 210 = 6 × 35, true.\n(v) 12 × 12 = 144 but 18 × 28 = 504, false.\n(vi) 24 × 3 = 72 = 8 × 9, true.\nTrue statements: (i), (iv), (vi).",
+     "sources": [
+      "ncert-8-math-07"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-07-004",
+     "marks": 2,
+     "type": "very-short",
+     "q": "Fill in the missing numbers for ratios proportional to 18 : 24: 3 : __, 12 : __, 20 : __, 27 : __",
+     "answer": "18 : 24 simplifies to 3 : 4.\n3 : 4;  12 : 16 (factor 4);  20 : 80/3 (since 24 ÷ 18 = 4/3 and 20 × 4/3 = 80/3, about 26.67, not a whole number);  27 : 36 (factor 1.5).",
+     "sources": [
+      "ncert-8-math-07"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-07-005",
+     "marks": 3,
+     "type": "short",
+     "q": "Compare images A (60 mm wide, 40 mm high), B (40 mm × 20 mm), C (30 mm × 20 mm), D (90 mm × 60 mm). Which look similar to A and why?",
+     "answer": "Compare the factors by which width and height change from A.\nC: 30 ÷ 60 = ½ and 20 ÷ 40 = ½, the same factor.\nD: 90 ÷ 60 = 3/2 and 60 ÷ 40 = 3/2, the same factor.\nB: 40 ÷ 60 = 2/3 but 20 ÷ 40 = ½, different factors.\nSo C and D are similar to A (width : height = 3 : 2 in all); B is distorted. Changing both measures by the same difference (subtraction) does not keep the shape; they must change by the same factor.",
+     "sources": [
+      "ncert-8-math-07"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-07-006",
+     "marks": 3,
+     "type": "short",
+     "q": "The Earth travels about 940 million km around the Sun in a year. How many kilometres does it travel in a week? (1 year ≈ 52 weeks)",
+     "answer": "Distance in 52 weeks = 940,000,000 km.\nDistance in one week = 940,000,000 ÷ 52 ≈ 18,076,923 km.\nThe Earth travels about 1.8 × 10⁷ km in a week.",
+     "sources": [
+      "ncert-8-math-07"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-07-007",
+     "marks": 3,
+     "type": "short",
+     "q": "A mason needs about 1450 bricks to build a wall 10 ft long. The walls of a house (outer and inner) have a total length of 108 ft. How many bricks are needed, if all walls have the same height and thickness?",
+     "answer": "Bricks are proportional to wall length: 10 : 1450 :: 108 : x.\nx = 1450 × 108 ÷ 10 = 15660.\nAbout 15,660 bricks are needed.",
+     "sources": [
+      "ncert-8-math-07"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-07-008",
+     "marks": 3,
+     "type": "short",
+     "q": "Puneeth's father rides from Lucknow to Kanpur in 2 hours at 50 km/h. How long will it take at 75 km/h? Can this be solved by the Rule of Three as 50 : 2 :: 75 : __ ?",
+     "answer": "No, it cannot. When the speed increases, the time decreases, so speed and time are not in direct proportion (the product speed × time stays constant).\nDistance = 50 × 2 = 100 km.\nTime at 75 km/h = 100 ÷ 75 = 4/3 hours = 1 hour 20 minutes.",
+     "sources": [
+      "ncert-8-math-07"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-07-009",
+     "marks": 2,
+     "type": "very-short",
+     "q": "Divide ₹4,500 into two parts in the ratio 2 : 3.",
+     "answer": "Total parts = 2 + 3 = 5.\nFirst part = 2/5 × 4500 = ₹1800.\nSecond part = 3/5 × 4500 = ₹2700.",
+     "sources": [
+      "ncert-8-math-07"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-07-010",
+     "marks": 3,
+     "type": "short",
+     "q": "Acid and water are mixed in the ratio 1 : 5 to make a solution. How much acid and water are in a bottle of 240 mL solution?",
+     "answer": "Total parts = 1 + 5 = 6.\nAcid = 1/6 × 240 = 40 mL.\nWater = 5/6 × 240 = 200 mL.",
+     "sources": [
+      "ncert-8-math-07"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-07-011",
+     "marks": 3,
+     "type": "short",
+     "q": "Blue and yellow paints are mixed in the ratio 3 : 5 to make 40 mL of green paint. How much of each colour is needed? If 20 mL of yellow is then added, what is the new ratio of blue to yellow?",
+     "answer": "Total parts = 8.\nBlue = 3/8 × 40 = 15 mL; yellow = 5/8 × 40 = 25 mL.\nAfter adding 20 mL yellow: yellow = 45 mL, blue = 15 mL.\nNew ratio blue : yellow = 15 : 45 = 1 : 3.",
+     "sources": [
+      "ncert-8-math-07"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-07-012",
+     "marks": 3,
+     "type": "short",
+     "q": "Orange paint is made by mixing red and yellow in the ratio 3 : 5 in one bucket. Another bucket of yellow paint is added. What is the new ratio of red to yellow?",
+     "answer": "In the first bucket, red = 3/8 and yellow = 5/8 of the bucket.\nAdding one full bucket of yellow: yellow = 5/8 + 1 = 13/8, red = 3/8.\nNew ratio red : yellow = 3/8 : 13/8 = 3 : 13.",
+     "sources": [
+      "ncert-8-math-07"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-07-013",
+     "marks": 3,
+     "type": "short",
+     "q": "Last year 3 buses were hired for a school trip, all full, carrying 162 students and teachers. This year there are 204. How many buses are needed? Will all be full?",
+     "answer": "Capacity of one bus = 162 ÷ 3 = 54.\nBuses needed = 204 ÷ 54 ≈ 3.78, so 4 buses (3 buses seat only 162).\nSeats in 4 buses = 4 × 54 = 216, so 216 − 204 = 12 seats remain empty; not all buses will be full.",
+     "sources": [
+      "ncert-8-math-07"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-07-014",
+     "marks": 3,
+     "type": "short",
+     "q": "The area of Delhi is 1,484 sq. km and its population is about 30 million. Mumbai has area 550 sq. km and population 20 million. Which city is more crowded? Why?",
+     "answer": "Compare population per sq. km (density).\nDelhi: 30,000,000 ÷ 1484 ≈ 20,216 people per sq. km.\nMumbai: 20,000,000 ÷ 550 ≈ 36,364 people per sq. km.\nMumbai has more people for each sq. km, so Mumbai is more crowded.",
+     "sources": [
+      "ncert-8-math-07"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-07-015",
+     "marks": 3,
+     "type": "short",
+     "q": "Harmain is 1 year old and her brother is 5. After how many years, and at what age of Harmain, will the ratio of her age to her brother's be 1 : 2?",
+     "answer": "After x years the ages are 1 + x and 5 + x.\n(1 + x) : (5 + x) = 1 : 2 gives 2(1 + x) = 5 + x, i.e. 2 + 2x = 5 + x, so x = 3.\nHarmain will be 4 years old (her brother 8).",
+     "sources": [
+      "ncert-8-math-07"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-07-016",
+     "marks": 3,
+     "type": "short",
+     "q": "The mass of equal volumes of gold and water are in the ratio 37 : 2. If 1 litre of water has a mass of 1 kg, what is the mass of 1 litre of gold?",
+     "answer": "Let the mass of 1 litre of gold be x kg.\n37 : 2 :: x : 1, so x = 37 × 1 ÷ 2 = 18.5.\nThe mass of 1 litre of gold is 18.5 kg.",
+     "sources": [
+      "ncert-8-math-07"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-07-017",
+     "marks": 5,
+     "type": "long",
+     "q": "Good farming practice is to apply 10 tonnes of cow manure per acre. A farmer has a plot of 200 ft by 500 ft. How much manure should he buy? (1 acre = 43,560 sq ft)",
+     "answer": "Area of plot = 200 × 500 = 100,000 sq ft.\nManure is proportional to area: x : 100,000 :: 10 tonnes : 43,560.\nx = 100,000 × 10 ÷ 43,560 ≈ 22.96 tonnes.\nHe should buy about 23 tonnes (22,957 kg) of manure.",
+     "sources": [
+      "ncert-8-math-07"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-07-018",
+     "marks": 3,
+     "type": "short",
+     "q": "One acre of land costs ₹15,00,000. What is the cost of 2,400 square feet of the same land? (1 acre = 43,560 sq ft)",
+     "answer": "Cost is proportional to area.\nCost of 2400 sq ft = 15,00,000 × 2400 ÷ 43,560 ≈ ₹82,645.",
+     "sources": [
+      "ncert-8-math-07"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-07-019",
+     "marks": 3,
+     "type": "short",
+     "q": "A tractor ploughs a field 4 times faster than a pair of oxen. A pair of oxen takes 6 hours to plough an acre. How long will it take to plough 20 acres with (i) oxen (ii) a tractor?",
+     "answer": "(i) Oxen: 20 × 6 = 120 hours.\n(ii) The tractor takes 6 ÷ 4 = 1.5 hours per acre, so 20 × 1.5 = 30 hours.",
+     "sources": [
+      "ncert-8-math-07"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-07-020",
+     "marks": 5,
+     "type": "long",
+     "q": "The ₹10 coin is an alloy of copper and nickel in the ratio 3 : 1 with a mass of 7.74 g. Copper costs ₹906 per kg and nickel ₹1,341 per kg. Find the cost of the metals in one coin.",
+     "answer": "Total parts = 4.\nCopper mass = 3/4 × 7.74 = 5.805 g; nickel mass = 1/4 × 7.74 = 1.935 g.\nCopper cost = 5.805 × 906 ÷ 1000 ≈ ₹5.26.\nNickel cost = 1.935 × 1341 ÷ 1000 ≈ ₹2.59.\nTotal cost of metals ≈ ₹7.85.",
+     "sources": [
+      "ncert-8-math-07"
+     ],
+     "asked": 1
+    }
+   ]
+  },
+  {
+   "no": 8,
+   "title": "Fractions in Disguise",
+   "questions": [
+    {
+     "id": "8-math-08-001",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Nandini has 25 marbles, of which 15 are white. What percentage of her marbles are white?",
+     "options": [
+      "(a) 10%",
+      "(b) 15%",
+      "(c) 40%",
+      "(d) 60%"
+     ],
+     "answer": "(d) 60%\n15/25 = 60/100 = 60%.",
+     "sources": [
+      "ncert-8-math-08"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-08-002",
+     "marks": 1,
+     "type": "mcq",
+     "q": "The population of elephants in a national park increased by 5% in the last decade. If the population last decade was p, the population now is",
+     "options": [
+      "(a) p × 0.05",
+      "(b) p × 1.5",
+      "(c) p × 1.05",
+      "(d) p + 1.50"
+     ],
+     "answer": "(c) p × 1.05\nA 5% increase gives p + 0.05p = 1.05p.",
+     "sources": [
+      "ncert-8-math-08"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-08-003",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Which statement means the same as 'The demand for cameras has fallen by 85% in the last decade'?",
+     "options": [
+      "(a) The demand now is 85% of the demand a decade ago.",
+      "(b) The demand now is 15% of the demand a decade ago.",
+      "(c) The demand a decade ago was 85% of the demand now.",
+      "(d) The demand a decade ago was 15% of the demand now."
+     ],
+     "answer": "(b) The demand now is 15% of the demand a decade ago.\nA fall of 85% leaves 100% − 85% = 15% of the earlier demand.",
+     "sources": [
+      "ncert-8-math-08"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-08-004",
+     "marks": 2,
+     "type": "very-short",
+     "q": "Express as percentages: (i) 3/5  (ii) 7/14  (iii) 9/20  (iv) 72/150  (v) 1/3  (vi) 5/11",
+     "answer": "(i) 3/5 = 60/100 = 60%.\n(ii) 7/14 = 1/2 = 50%.\n(iii) 9/20 = 45/100 = 45%.\n(iv) 72/150 = 48/100 = 48%.\n(v) 1/3 = 33.33...%.\n(vi) 5/11 = 45.45...%.",
+     "sources": [
+      "ncert-8-math-08"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-08-005",
+     "marks": 2,
+     "type": "very-short",
+     "q": "In a school, 15 of the 80 students come to school by walking. What percentage walk?",
+     "answer": "Percentage = 15/80 × 100 = 18.75%.\nSo 18.75% of the students come by walking.",
+     "sources": [
+      "ncert-8-math-08"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-08-006",
+     "marks": 2,
+     "type": "very-short",
+     "q": "Fill in >, < or = without long calculation: (i) 50% __ 5%  (ii) 5/10 __ 50%  (iii) 3/11 __ 61%  (iv) 30% __ 1/3",
+     "answer": "(i) 50% > 5%.\n(ii) 5/10 = 1/2 = 50%, so they are equal (=).\n(iii) 3/11 is about 27%, so 3/11 < 61%.\n(iv) 1/3 = 33.3%, so 30% < 1/3.",
+     "sources": [
+      "ncert-8-math-08"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-08-007",
+     "marks": 3,
+     "type": "short",
+     "q": "Find: (i) 25% of 160  (ii) 16% of 250  (iii) 62% of 360  (iv) 140% of 40  (v) 1% of 1 hour  (vi) 7% of 10 kg",
+     "answer": "(i) 160 ÷ 4 = 40.\n(ii) 16/100 × 250 = 40.\n(iii) 62/100 × 360 = 223.2.\n(iv) 140/100 × 40 = 56.\n(v) 1% of 60 minutes = 0.6 minute = 36 seconds.\n(vi) 7/100 × 10 kg = 0.7 kg (700 g).",
+     "sources": [
+      "ncert-8-math-08"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-08-008",
+     "marks": 3,
+     "type": "short",
+     "q": "Surya made 60 mL of deep orange paint. How much red paint did he use if red made up 3/4 of the paint? Write the red paint as a percentage of the mixture.",
+     "answer": "Red paint = 3/4 × 60 = 45 mL.\n3/4 = 75%, so red is 75% of the mixture (the remaining 15 mL is the other colour).",
+     "sources": [
+      "ncert-8-math-08"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-08-009",
+     "marks": 3,
+     "type": "short",
+     "q": "Fill in the blanks: (i) 30% of k is 70, so 60% of k is __, 90% of k is __, 120% of k is __. (ii) 100% of m is 215, so 10% of m is __, 1% of m is __, 6% of m is __.",
+     "answer": "(i) 60% is double 30%, so 140; 90% is triple, so 210; 120% is four times 30%, so 280.\n(ii) 10% of m = 21.5; 1% of m = 2.15; 6% of m = 6 × 2.15 = 12.9.",
+     "sources": [
+      "ncert-8-math-08"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-08-010",
+     "marks": 3,
+     "type": "short",
+     "q": "A shopkeeper buys a geometry box for ₹75 and sells it for ₹110. What is his profit margin with respect to the cost?",
+     "answer": "Profit = 110 − 75 = ₹35.\nProfit margin = 35/75 × 100 = 46.67% of the cost (about 46⅔%).",
+     "sources": [
+      "ncert-8-math-08"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-08-011",
+     "marks": 3,
+     "type": "short",
+     "q": "A shirt originally priced at ₹300 has a 25% discount. How much will Anwar pay? Also, the price of petrol rose from ₹60 in 2015 to ₹100 in 2025: find the percentage increase.",
+     "answer": "Discount = 25% of 300 = ₹75, so he pays 300 − 75 = ₹225.\nPetrol: increase = 100 − 60 = ₹40, so percentage increase = 40/60 × 100 = 66.67%.",
+     "sources": [
+      "ncert-8-math-08"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-08-012",
+     "marks": 3,
+     "type": "short",
+     "q": "Samson bought a car for ₹4,40,000 after getting a 15% discount. What was the original price?",
+     "answer": "He paid 100% − 15% = 85% of the original price.\nOriginal price = 4,40,000 ÷ 0.85 ≈ ₹5,17,647.",
+     "sources": [
+      "ncert-8-math-08"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-08-013",
+     "marks": 3,
+     "type": "short",
+     "q": "1600 people voted in an election and the winner got 500 votes. What percent of the votes did the winner get? What is the minimum number of candidates?",
+     "answer": "Percentage = 500/1600 × 100 = 31.25%.\nA winner with less than 50% means the other votes were split among others, so there must be at least 3 candidates (with 2 candidates the winner needs more than 50%).",
+     "sources": [
+      "ncert-8-math-08"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-08-014",
+     "marks": 3,
+     "type": "short",
+     "q": "A number increased by 20% becomes 90. Find the number. Also find the rate of inflation if rice cost ₹38 per kg in 2024 and ₹42 in 2025.",
+     "answer": "Number × 1.20 = 90, so number = 90 ÷ 1.2 = 75.\nInflation = (42 − 38)/38 × 100 = 4/38 × 100 ≈ 10.5%.",
+     "sources": [
+      "ncert-8-math-08"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-08-015",
+     "marks": 5,
+     "type": "long",
+     "q": "A milkman sold two buffaloes for ₹80,000 each. On one he made a profit of 5% and on the other a loss of 10%. Find his overall profit or loss.",
+     "answer": "Buffalo 1 (profit 5%): CP = 80,000 ÷ 1.05 ≈ ₹76,190.\nBuffalo 2 (loss 10%): CP = 80,000 ÷ 0.90 ≈ ₹88,889.\nTotal CP ≈ ₹1,65,079; total SP = ₹1,60,000.\nLoss ≈ 1,65,079 − 1,60,000 ≈ ₹5,079, about 3.1% of the cost price.\nSo he has an overall loss of about ₹5,079.",
+     "sources": [
+      "ncert-8-math-08"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-08-016",
+     "marks": 5,
+     "type": "long",
+     "q": "Bank of Yahapur offers 10% p.a. Compare the amount received on ₹20,000 deposited for 2 years with and without compounding.",
+     "answer": "Without compounding: interest = 20,000 × 0.10 × 2 = ₹4,000, amount = ₹24,000.\nWith compounding: amount = 20,000 × 1.1 × 1.1 = 20,000 × 1.21 = ₹24,200.\nCompounding gives ₹200 more, because interest from year 1 also earns interest in year 2.",
+     "sources": [
+      "ncert-8-math-08"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-08-017",
+     "marks": 5,
+     "type": "long",
+     "q": "The post office offers 7% p.a. How much interest does ₹50,000 earn in 3 years without compounding? How much more is earned if compounded annually?",
+     "answer": "Without compounding: 50,000 × 0.07 × 3 = ₹10,500.\nWith compounding: amount = 50,000 × (1.07)³ = 50,000 × 1.225043 ≈ ₹61,252, so interest ≈ ₹11,252.\nExtra interest from compounding ≈ 11,252 − 10,500 ≈ ₹752.",
+     "sources": [
+      "ncert-8-math-08"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-08-018",
+     "marks": 5,
+     "type": "long",
+     "q": "Giridhar borrows ₹12,500 at 12% p.a. for 3 years without compounding; Raghava borrows the same amount for the same time at 10% p.a. compounded annually. Who pays more interest and by how much?",
+     "answer": "Giridhar: interest = 12,500 × 0.12 × 3 = ₹4,500.\nRaghava: amount = 12,500 × (1.1)³ = 12,500 × 1.331 = ₹16,637.50, so interest = ₹4,137.50.\nGiridhar pays more, by 4,500 − 4,137.50 = ₹362.50.",
+     "sources": [
+      "ncert-8-math-08"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-08-019",
+     "marks": 3,
+     "type": "short",
+     "q": "The price of a mobile phone is ₹8,250 and GST of 18% is added. What is the final price? Write the expression.",
+     "answer": "GST = 18% of 8250 = ₹1485.\nFinal price = 8250 + 8250 × 0.18 = 8250 × 1.18 = ₹9,735.",
+     "sources": [
+      "ncert-8-math-08"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-08-020",
+     "marks": 3,
+     "type": "short",
+     "q": "A shopkeeper sets a price with a 35% profit margin, then offers a 30% discount on the selling price. Will he make a profit or a loss?",
+     "answer": "Let the cost price be 100. Marked price = 135.\nAfter a 30% discount: 135 × 0.70 = 94.5.\nSelling price 94.5 is less than cost 100, so he makes a loss of 5.5%.",
+     "sources": [
+      "ncert-8-math-08"
+     ],
+     "asked": 1
+    }
+   ]
+  },
+  {
+   "no": 9,
+   "title": "The Baudhayana-Pythagoras Theorem",
+   "questions": [
+    {
+     "id": "8-math-09-001",
+     "marks": 1,
+     "type": "mcq",
+     "q": "If a right-angled triangle has shorter sides 5 cm and 12 cm, its hypotenuse is",
+     "options": [
+      "(a) 11 cm",
+      "(b) 12.5 cm",
+      "(c) 13 cm",
+      "(d) 17 cm"
+     ],
+     "answer": "(c) 13 cm\nc² = 5² + 12² = 25 + 144 = 169, so c = 13.",
+     "sources": [
+      "ncert-8-math-09"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-09-002",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Which of the following is a Baudhāyana (Pythagorean) triple?",
+     "options": [
+      "(a) (6, 8, 12)",
+      "(b) (8, 15, 17)",
+      "(c) (5, 10, 12)",
+      "(d) (7, 12, 15)"
+     ],
+     "answer": "(b) (8, 15, 17)\n8² + 15² = 64 + 225 = 289 = 17².",
+     "sources": [
+      "ncert-8-math-09"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-09-003",
+     "marks": 1,
+     "type": "mcq",
+     "q": "In a right triangle the hypotenuse is",
+     "options": [
+      "(a) the longest side",
+      "(b) the shortest side",
+      "(c) equal to the sum of the other two sides",
+      "(d) the side opposite the smallest angle"
+     ],
+     "answer": "(a) the longest side\nc² = a² + b² is greater than a² and than b², so c is longer than each of the other two sides.",
+     "sources": [
+      "ncert-8-math-09"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-09-004",
+     "marks": 2,
+     "type": "very-short",
+     "q": "State Baudhāyana's (Pythagoras) theorem.",
+     "answer": "In a right-angled triangle, the area of the square on the hypotenuse equals the sum of the areas of the squares on the other two sides.\nIf the sides are a, b and the hypotenuse is c, then a² + b² = c².",
+     "sources": [
+      "ncert-8-math-09"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-09-005",
+     "marks": 3,
+     "type": "short",
+     "q": "The two equal sides of an isosceles right triangle have length 3, 4, 6, 8 and 9. Find the hypotenuse in each case, giving bounds with one decimal digit.",
+     "answer": "For equal sides a, the hypotenuse c satisfies c² = 2a².\na = 3: c² = 18, 4.2 < c < 4.3 (c ≈ 4.24).\na = 4: c² = 32, 5.6 < c < 5.7 (c ≈ 5.66).\na = 6: c² = 72, 8.4 < c < 8.5 (c ≈ 8.49).\na = 8: c² = 128, 11.3 < c < 11.4 (c ≈ 11.31).\na = 9: c² = 162, 12.7 < c < 12.8 (c ≈ 12.73).",
+     "sources": [
+      "ncert-8-math-09"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-09-006",
+     "marks": 3,
+     "type": "short",
+     "q": "The hypotenuse of an isosceles right triangle is 10. Find the lengths of its other two sides.",
+     "answer": "c² = 2a², so 100 = 2a² and a² = 50.\na = √50 = 5√2 ≈ 7.07.\nEach of the equal sides is about 7.07 units.",
+     "sources": [
+      "ncert-8-math-09"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-09-007",
+     "marks": 3,
+     "type": "short",
+     "q": "A right triangle has a short side of 8 cm and a hypotenuse of 17 cm. Find the third side.",
+     "answer": "Third side² = 17² − 8² = 289 − 64 = 225.\nThird side = √225 = 15 cm.",
+     "sources": [
+      "ncert-8-math-09"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-09-008",
+     "marks": 3,
+     "type": "short",
+     "q": "Let a, b be the shorter sides and c the hypotenuse of a right triangle. Find the missing side: (i) a = 5, b = 7  (ii) a = 9, c = 15  (iii) a = 1.5, b = 3.5",
+     "answer": "(i) c² = 25 + 49 = 74, so c = √74 ≈ 8.6.\n(ii) b² = 225 − 81 = 144, so b = 12.\n(iii) c² = 2.25 + 12.25 = 14.5, so c = √14.5 ≈ 3.8.",
+     "sources": [
+      "ncert-8-math-09"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-09-009",
+     "marks": 2,
+     "type": "very-short",
+     "q": "Find the diagonal of a square with side 5 cm.",
+     "answer": "The diagonal is the hypotenuse of a right triangle with both sides 5 cm.\nd² = 5² + 5² = 50.\nd = √50 = 5√2 ≈ 7.07 cm.",
+     "sources": [
+      "ncert-8-math-09"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-09-010",
+     "marks": 3,
+     "type": "short",
+     "q": "Find the side of a rhombus whose diagonals are of length 24 units and 70 units.",
+     "answer": "The diagonals of a rhombus bisect each other at right angles, forming four right triangles with legs 12 and 35.\nSide² = 12² + 35² = 144 + 1225 = 1369.\nSide = √1369 = 37 units.",
+     "sources": [
+      "ncert-8-math-09"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-09-011",
+     "marks": 3,
+     "type": "short",
+     "q": "Is the hypotenuse the longest side of a right triangle? Justify your answer.",
+     "answer": "Yes.\nc² = a² + b². Since b² > 0, c² > a², so c > a; similarly c > b.\nAlso the hypotenuse is opposite the right angle, the largest angle of the triangle, and the longest side lies opposite the largest angle.",
+     "sources": [
+      "ncert-8-math-09"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-09-012",
+     "marks": 3,
+     "type": "short",
+     "q": "Give 5 examples of rectangles whose sides and diagonals are all integers.",
+     "answer": "Use Baudhāyana triples: the two shorter numbers are the sides and the largest is the diagonal.\n(3, 4) with diagonal 5.\n(6, 8) with diagonal 10.\n(5, 12) with diagonal 13.\n(8, 15) with diagonal 17.\n(9, 12) with diagonal 15 (also (7, 24) with diagonal 25).",
+     "sources": [
+      "ncert-8-math-09"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-09-013",
+     "marks": 3,
+     "type": "short",
+     "q": "Is (30, 40, 50) a Baudhāyana triple? Is (300, 400, 500)? What does this tell us about the number of such triples?",
+     "answer": "30² + 40² = 900 + 1600 = 2500 = 50², so yes.\n300² + 400² = 90000 + 160000 = 250000 = 500², so yes.\nMultiplying a triple by any number gives another triple, so there are infinitely many Baudhāyana triples.",
+     "sources": [
+      "ncert-8-math-09"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-09-014",
+     "marks": 3,
+     "type": "short",
+     "q": "Using the idea that the sum of the first m odd numbers is a square, find 5 more Baudhāyana triples where the hypotenuse is one more than a side. (Example: 5² + 12² = 13².)",
+     "answer": "For an odd number m, m² + ((m² − 1)/2)² = ((m² + 1)/2)².\nm = 7: (7, 24, 25).\nm = 9: (9, 40, 41).\nm = 11: (11, 60, 61).\nm = 13: (13, 84, 85).\nm = 15: (15, 112, 113).",
+     "sources": [
+      "ncert-8-math-09"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-09-015",
+     "marks": 3,
+     "type": "short",
+     "q": "List all Baudhāyana triples with all numbers less than or equal to 20.",
+     "answer": "We need a² + b² = c² with all numbers at most 20.\nPrimitive triples: (3, 4, 5), (5, 12, 13), (8, 15, 17).\nMultiples of (3, 4, 5): (6, 8, 10), (9, 12, 15), (12, 16, 20).\nSo the triples are (3, 4, 5), (6, 8, 10), (5, 12, 13), (9, 12, 15), (8, 15, 17), (12, 16, 20).",
+     "sources": [
+      "ncert-8-math-09"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-09-016",
+     "marks": 3,
+     "type": "short",
+     "q": "How would you construct a square whose area is three times the area of a given square of side a? Five times?",
+     "answer": "Triple: make a right triangle with legs a and a√2 (the diagonal of the square). Its hypotenuse is √(a² + 2a²) = a√3, so the square on it has area 3a².\nFive times: make a right triangle with legs a and 2a (twice the side). Its hypotenuse is √(a² + 4a²) = a√5, so the square on it has area 5a².",
+     "sources": [
+      "ncert-8-math-09"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-09-017",
+     "marks": 3,
+     "type": "short",
+     "q": "Construct a square whose area equals the difference of the areas of squares of sides 5 units and 7 units. Explain.",
+     "answer": "Draw a right triangle with hypotenuse 7 units and one leg 5 units.\nThe other leg x satisfies x² = 7² − 5² = 49 − 25 = 24.\nThe square on the other leg (side √24 ≈ 4.9 units) has area 24 = 49 − 25, as required.",
+     "sources": [
+      "ncert-8-math-09"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-09-018",
+     "marks": 5,
+     "type": "long",
+     "q": "Prove Baudhāyana's theorem a² + b² = c² for a right triangle with legs a, b and hypotenuse c using areas of squares.",
+     "answer": "Take four copies of the right triangle and arrange them inside a square of side (a + b), so that the hypotenuses form a tilted inner quadrilateral.\nThe inner quadrilateral has four equal sides c and its angles are 90°, so it is a square of area c².\nArea of the big square = (a + b)² = a² + 2ab + b².\nAlso it equals the inner square plus four triangles: c² + 4 × (½ab) = c² + 2ab.\nEquating: a² + 2ab + b² = c² + 2ab, so a² + b² = c².",
+     "sources": [
+      "ncert-8-math-09"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-09-019",
+     "marks": 5,
+     "type": "long",
+     "q": "Using grid dots as vertices, can you create a square of area (a) 2, (b) 3, (c) 4, (d) 5 square units? Which integer areas are possible on an infinite grid?",
+     "answer": "A square with side vector (p, q) on the grid has side² = p² + q², which is its area.\n(a) Area 2: yes, side vector (1, 1), a tilted square.\n(b) Area 3: no, since 3 is not a sum of two squares (1 + 1 = 2, 1 + 4 = 5).\n(c) Area 4: yes, a 2 × 2 square.\n(d) Area 5: yes, side vector (1, 2).\nPossible integer areas are exactly the numbers p² + q² with integers p, q, e.g. 1, 2, 4, 5, 8, 9, 10, 13, ...",
+     "sources": [
+      "ncert-8-math-09"
+     ],
+     "asked": 1
+    }
+   ]
+  },
+  {
+   "no": 10,
+   "title": "Proportional Reasoning-2",
+   "questions": [
+    {
+     "id": "8-math-10-001",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Two quantities x and y are in inverse proportion. If x is doubled, y becomes",
+     "options": [
+      "(a) double",
+      "(b) half",
+      "(c) the same",
+      "(d) four times"
+     ],
+     "answer": "(b) half\nIn inverse proportion x × y is constant, so when x changes by a factor n, y changes by the factor 1/n.",
+     "sources": [
+      "ncert-8-math-10"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-10-002",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Which pair of quantities is in inverse proportion?",
+     "options": [
+      "(a) The length of cloth bought and the price paid at a fixed rate per metre",
+      "(b) The number of pages in a book and the time to read it at a fixed speed",
+      "(c) The number of painters hired and the days needed to paint a wall of fixed size",
+      "(d) The distance a car travels and the petrol used"
+     ],
+     "answer": "(c) The number of painters hired and the days needed to paint a wall of fixed size.\nMore painters finish the same job in fewer days; the product painters × days stays constant.",
+     "sources": [
+      "ncert-8-math-10"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-10-003",
+     "marks": 2,
+     "type": "very-short",
+     "q": "Which of these pairs of quantities are in inverse proportion? (i) number of taps filling a tank and time to fill it  (ii) the length of cloth bought and the price at a fixed rate  (iii) the speed of a cyclist and the time to cover a fixed route  (iv) the number of pages in a book and time to read it at fixed speed",
+     "answer": "(i) Inverse: more taps, less time.\n(ii) Direct: more cloth costs more.\n(iii) Inverse: higher speed takes less time over a fixed route.\n(iv) Direct: more pages take more time.\nSo (i) and (iii) are inverse proportions.",
+     "sources": [
+      "ncert-8-math-10"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-10-004",
+     "marks": 3,
+     "type": "short",
+     "q": "Which of these tables show x and y in inverse proportion? (i) x: 40, 80, 25, 16; y: 20, 10, 32, 50.  (ii) x: 40, 80, 25, 16; y: 20, 10, 12.5, 8.",
+     "answer": "For inverse proportion x × y must be constant.\n(i) 40 × 20 = 800, 80 × 10 = 800, 25 × 32 = 800, 16 × 50 = 800. The product is constant, so inverse proportion.\n(ii) 40 × 20 = 800, 80 × 10 = 800, but 25 × 12.5 = 312.5 and 16 × 8 = 128. Not constant, so not inverse proportion.",
+     "sources": [
+      "ncert-8-math-10"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-10-005",
+     "marks": 3,
+     "type": "short",
+     "q": "A cricket coach schedules a 150-minute session with warm-up/cool-down : batting : bowling : fielding in the ratio 3 : 4 : 3 : 5. How much time is spent on each?",
+     "answer": "Total parts = 3 + 4 + 3 + 5 = 15.\nOne part = 150 ÷ 15 = 10 minutes.\nWarm-up/cool-down = 30 min, batting = 40 min, bowling = 30 min, fielding = 50 min.",
+     "sources": [
+      "ncert-8-math-10"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-10-006",
+     "marks": 3,
+     "type": "short",
+     "q": "A school library has Odiya, Hindi and English books in the ratio 3 : 2 : 1. If it has 288 Odiya books, how many Hindi and English books does it have?",
+     "answer": "3 parts = 288, so 1 part = 96.\nHindi books = 2 × 96 = 192.\nEnglish books = 1 × 96 = 96.",
+     "sources": [
+      "ncert-8-math-10"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-10-007",
+     "marks": 3,
+     "type": "short",
+     "q": "I have 100 coins in the ratio ₹10 coins : ₹5 coins : ₹2 coins : ₹1 coins = 4 : 3 : 2 : 1. How much money do I have?",
+     "answer": "Total parts = 10, so 1 part = 10 coins.\n₹10 coins: 40, worth ₹400.\n₹5 coins: 30, worth ₹150.\n₹2 coins: 20, worth ₹40.\n₹1 coins: 10, worth ₹10.\nTotal = ₹600.",
+     "sources": [
+      "ncert-8-math-10"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-10-008",
+     "marks": 3,
+     "type": "short",
+     "q": "Will all triangles with sides in the ratio 3 : 4 : 5 be congruent? Can a triangle be constructed with sides in the ratio 1 : 3 : 5?",
+     "answer": "No. Triangles with sides in the ratio 3 : 4 : 5 are similar (same shape), but congruent only if the actual lengths are equal; e.g. 3, 4, 5 cm and 6, 8, 10 cm are not congruent.\nNo triangle has sides in the ratio 1 : 3 : 5, since 1 + 3 = 4 is less than 5; the sum of two sides must exceed the third (triangle inequality).",
+     "sources": [
+      "ncert-8-math-10"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-10-009",
+     "marks": 3,
+     "type": "short",
+     "q": "360 people voted for their favourite season: 90 liked summer, 120 liked rainy, and the rest liked winter. Find the angle of each sector for a pie chart.",
+     "answer": "Winter = 360 − 90 − 120 = 150 people.\nAngle = (number ÷ 360) × 360° = the number itself, since the total is 360.\nSummer = 90°, rainy = 120°, winter = 150°.",
+     "sources": [
+      "ncert-8-math-10"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-10-010",
+     "marks": 3,
+     "type": "short",
+     "q": "Viewers' favourite TV channels: Entertainment 50%, Sports 25%, News 15%, Information 10%. Find the central angle for each sector of a pie chart.",
+     "answer": "Angle = percentage × 360° ÷ 100.\nEntertainment = 180°.\nSports = 90°.\nNews = 54°.\nInformation = 36°.\nCheck: 180 + 90 + 54 + 36 = 360.",
+     "sources": [
+      "ncert-8-math-10"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-10-011",
+     "marks": 3,
+     "type": "short",
+     "q": "20 workers take 4 days to lay a road. How many days will 10 workers take? Why is this inverse proportion?",
+     "answer": "Fewer workers means more days, so the quantities are inversely proportional and the product is constant.\n20 × 4 = 10 × y, so y = 80 ÷ 10 = 8.\n10 workers take 8 days (halving workers doubles the days).",
+     "sources": [
+      "ncert-8-math-10"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-10-012",
+     "marks": 3,
+     "type": "short",
+     "q": "A school has food provisions to feed 80 students for 15 days. If 20 more students join, for how many days will the provisions last?",
+     "answer": "More students means fewer days: inverse proportion.\n80 × 15 = 100 × x.\nx = 1200 ÷ 100 = 12.\nThe provisions will last 12 days.",
+     "sources": [
+      "ncert-8-math-10"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-10-013",
+     "marks": 3,
+     "type": "short",
+     "q": "A tank has enough water to supply 20 families for 6 days. If 10 more families move in, how long will the water last? What assumptions are needed?",
+     "answer": "Families increase from 20 to 30; days decrease: inverse proportion.\n20 × 6 = 30 × x, so x = 120 ÷ 30 = 4 days.\nAssumptions: every family uses the same amount of water each day, and the same amount of water is available (no refilling or wastage).",
+     "sources": [
+      "ncert-8-math-10"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-10-014",
+     "marks": 3,
+     "type": "short",
+     "q": "Three workers can paint a fence in 4 days. If one more worker joins, how many days will it take? State the assumptions.",
+     "answer": "Workers 3 → 4; inverse proportion.\n3 × 4 = 4 × x, so x = 12 ÷ 4 = 3 days.\nAssumptions: all workers work at the same rate, and the work can be shared equally.",
+     "sources": [
+      "ncert-8-math-10"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-10-015",
+     "marks": 3,
+     "type": "short",
+     "q": "It takes 6 hours to fill 2 tanks of the same size with a pump. How long will it take to fill 5 such tanks? Also, 25 rows of 12 chairs are rearranged into rows of 20: how many rows?",
+     "answer": "Tanks: 2 tanks take 6 h (direct proportion), so 1 tank takes 3 h and 5 tanks take 15 hours.\nChairs: total = 25 × 12 = 300. More chairs per row means fewer rows (inverse): 300 ÷ 20 = 15 rows.",
+     "sources": [
+      "ncert-8-math-10"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-10-016",
+     "marks": 3,
+     "type": "short",
+     "q": "A school has 8 periods a day, each of 45 minutes. If it has 9 periods a day, and the total school time stays the same, how long is each period?",
+     "answer": "Total time = 8 × 45 = 360 minutes.\nMore periods means shorter periods (inverse proportion).\nLength of each period = 360 ÷ 9 = 40 minutes.",
+     "sources": [
+      "ncert-8-math-10"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-10-017",
+     "marks": 5,
+     "type": "long",
+     "q": "A small pump can fill a tank in 3 hours, while a large pump can fill the same tank in 2 hours. If both pumps are used together, how long will the tank take to fill?",
+     "answer": "Small pump fills 1/3 of the tank in one hour.\nLarge pump fills 1/2 of the tank in one hour.\nTogether in 1 hour: 1/3 + 1/2 = 5/6 of the tank.\nTime to fill the whole tank = 1 ÷ (5/6) = 6/5 hours = 1.2 hours = 1 hour 12 minutes.",
+     "sources": [
+      "ncert-8-math-10"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-10-018",
+     "marks": 3,
+     "type": "short",
+     "q": "A factory needs 42 machines to produce a given number of toys in 63 days. How many machines are needed to produce them in 54 days?",
+     "answer": "Fewer days needs more machines: inverse proportion.\n42 × 63 = x × 54.\nx = 2646 ÷ 54 = 49.\n49 machines are required.",
+     "sources": [
+      "ncert-8-math-10"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-10-019",
+     "marks": 2,
+     "type": "very-short",
+     "q": "A car takes 2 hours to reach a destination at 60 km/h. How long will it take at 80 km/h?",
+     "answer": "Distance = 60 × 2 = 120 km (fixed), so speed and time are inversely proportional.\nTime = 120 ÷ 80 = 1.5 hours = 1 hour 30 minutes.",
+     "sources": [
+      "ncert-8-math-10"
+     ],
+     "asked": 1
+    }
+   ]
+  },
+  {
+   "no": 11,
+   "title": "Exploring Some Geometric Themes",
+   "questions": [
+    {
+     "id": "8-math-11-001",
+     "marks": 1,
+     "type": "mcq",
+     "q": "How many different nets does a cube have (counting nets that are rotations or flips of each other as the same)?",
+     "options": [
+      "(a) 6",
+      "(b) 8",
+      "(c) 11",
+      "(d) 14"
+     ],
+     "answer": "(c) 11\nA cube has 11 distinct net structures.",
+     "sources": [
+      "ncert-8-math-11"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-11-002",
+     "marks": 1,
+     "type": "mcq",
+     "q": "The net of a cylinder, when cut along its height, consists of two circles and a rectangle. The length of the rectangle is",
+     "options": [
+      "(a) the radius of the base",
+      "(b) the circumference of the base circle",
+      "(c) the diameter of the base",
+      "(d) the area of the base"
+     ],
+     "answer": "(b) the circumference of the base circle\nThe curved surface unrolls into a rectangle whose length equals the circumference 2πr of the base and whose width equals the height.",
+     "sources": [
+      "ncert-8-math-11"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-11-003",
+     "marks": 2,
+     "type": "very-short",
+     "q": "What is a fractal? Name any two mathematical fractals.",
+     "answer": "A fractal is a self-similar shape: it shows the same or a similar pattern over and over again at smaller and smaller scales.\nExamples: the Sierpinski Carpet, the Sierpinski Gasket (Triangle) and the Koch Snowflake.",
+     "sources": [
+      "ncert-8-math-11"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-11-004",
+     "marks": 3,
+     "type": "short",
+     "q": "The Sierpinski Carpet is made by dividing a square into 9 equal squares and removing the central one, then repeating on the remaining squares. Find the number of squares remaining at Step n and the number of holes at Steps 1, 2 and 3.",
+     "answer": "Each remaining square gives 8 remaining squares at the next step, so Rₙ₊₁ = 8Rₙ, with R₀ = 1.\nHence Rₙ = 8ⁿ.\nEvery remaining square gives one new hole and old holes stay, so Hₙ₊₁ = Hₙ + Rₙ.\nH₁ = 1, H₂ = 1 + 8 = 9, H₃ = 1 + 8 + 8² = 73.\nIn general Hₙ = 1 + 8 + ... + 8ⁿ⁻¹ = (8ⁿ − 1)/7.",
+     "sources": [
+      "ncert-8-math-11"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-11-005",
+     "marks": 3,
+     "type": "short",
+     "q": "Find the area of the region remaining at the nth step of the Sierpinski Carpet, taking the starting square to have area 1 sq. unit.",
+     "answer": "At each step, each remaining square keeps 8 of its 9 equal parts, so the remaining area is multiplied by 8/9.\nStep 0: 1; Step 1: 8/9; Step 2: (8/9)².\nArea at Step n = (8/9)ⁿ sq. units.\nIt becomes smaller and smaller as n grows.",
+     "sources": [
+      "ncert-8-math-11"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-11-006",
+     "marks": 5,
+     "type": "long",
+     "q": "The Sierpinski Gasket starts with an equilateral triangle of area 1 sq. unit. It is split into 4 equal triangles by joining midpoints, the central one is removed, and the process repeats on each remaining triangle. Find, at Step n, (i) the number of triangles remaining, (ii) the number of holes, (iii) the area remaining.",
+     "answer": "(i) Each triangle gives 3 triangles at the next step, so the number remaining is 3ⁿ (1, 3, 9, 27, ...).\n(ii) Each remaining triangle creates one new hole at the next step, so Hₙ₊₁ = Hₙ + 3ⁿ with H₀ = 0.\nHₙ = 1 + 3 + ... + 3ⁿ⁻¹ = (3ⁿ − 1)/2: 0, 1, 4, 13, ...\n(iii) Each triangle keeps 3 of its 4 equal parts, so the area is multiplied by 3/4 at each step.\nArea at Step n = (3/4)ⁿ sq. units.",
+     "sources": [
+      "ncert-8-math-11"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-11-007",
+     "marks": 5,
+     "type": "long",
+     "q": "The Koch Snowflake starts with an equilateral triangle of side 1 unit. Each side is divided into 3 equal parts, an equilateral triangle is raised on the middle part, and the middle part is removed. Find the number of sides and the perimeter at Step n.",
+     "answer": "Each side is replaced by 4 sides, each one-third as long.\nNumber of sides: Step 0 has 3, Step 1 has 3 × 4 = 12, Step 2 has 3 × 4² = 48, so Step n has 3 × 4ⁿ sides.\nEach side at Step n has length (1/3)ⁿ.\nPerimeter = 3 × 4ⁿ × (1/3)ⁿ = 3 × (4/3)ⁿ units.\nSince 4/3 > 1, the perimeter keeps increasing (Step 1: 4, Step 2: 16/3).",
+     "sources": [
+      "ncert-8-math-11"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-11-008",
+     "marks": 3,
+     "type": "short",
+     "q": "What is the net of a regular tetrahedron? How many different nets does it have? Describe one.",
+     "answer": "A regular tetrahedron has 4 faces, each an equilateral triangle, so its net is made of 4 connected equilateral triangles.\nIt has only 2 possible nets.\nOne net is a large equilateral triangle made of 4 small ones (the central triangle with a flap on each side, folded up to meet at a point). The other is a strip of 4 equilateral triangles in a row.",
+     "sources": [
+      "ncert-8-math-11"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-11-009",
+     "marks": 3,
+     "type": "short",
+     "q": "Draw (describe) a net of a cuboid with sides 5 cm, 3 cm and 1 cm. List the rectangles in it and find the total area of the net.",
+     "answer": "A cuboid has 6 rectangular faces in three equal pairs.\nTwo faces 5 cm × 3 cm, two faces 5 cm × 1 cm and two faces 3 cm × 1 cm.\nA net: a row of four rectangles 5 × 1, 3 × 1, 5 × 1, 3 × 1 joined side by side (these form the 'belt'), with a 5 × 3 rectangle attached above and below the first 5 × 1 face.\nArea = 2(15 + 5 + 3) = 46 sq. cm.",
+     "sources": [
+      "ncert-8-math-11"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-11-010",
+     "marks": 3,
+     "type": "short",
+     "q": "What is the net of a cylinder of radius r and height h? What are the sides of the rectangle in it?",
+     "answer": "The net is two circles (the top and bottom faces) of radius r and one rectangle (the curved surface cut along the height).\nThe rectangle has length equal to the circumference of the base, 2πr, and width equal to the height h.\nSo the curved surface area = 2πr × h.",
+     "sources": [
+      "ncert-8-math-11"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-11-011",
+     "marks": 3,
+     "type": "short",
+     "q": "An ant on a cuboid wants to reach a laddu at another point on the surface. How can the shortest path be found, and why?",
+     "answer": "On a plane, the shortest path between two points is a straight line.\nUnfold (open out) the cuboid into a net that contains both points on connected faces, then join the two points with a straight line on the net.\nFolding the net back gives the path on the cuboid.\nTry different nets (different ways of unfolding); the shortest straight line among them is the shortest path, because every path on the cuboid corresponds to a path on some net.",
+     "sources": [
+      "ncert-8-math-11"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-11-012",
+     "marks": 3,
+     "type": "short",
+     "q": "What is the projection of a point or an object on a plane? What are the front, top and side views of a cube kept on the ground?",
+     "answer": "The projection of a point P on a plane is the foot O of the perpendicular from P to the plane (so ∠POX = 90° for any X on the plane); the projections of all points of an object together form its projection.\nFor a cube, each view (front, top and side) is a square of the same size as a face of the cube.",
+     "sources": [
+      "ncert-8-math-11"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-11-013",
+     "marks": 3,
+     "type": "short",
+     "q": "Why are shadows cast by sunlight on a plane perpendicular to the rays almost the same as projections?",
+     "answer": "A projection uses rays perpendicular to the plane, all parallel to each other.\nThe Sun is so far away that its rays reach the Earth as parallel rays.\nWhen sunlight falls perpendicular to a plane, the shadow is therefore the same shape and size as the projection. A nearby torch spreads rays out, so its shadow is scaled up or distorted.",
+     "sources": [
+      "ncert-8-math-11"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-11-014",
+     "marks": 2,
+     "type": "very-short",
+     "q": "Name some solids that can be obtained by folding suitable nets.",
+     "answer": "Cuboids and cubes, tetrahedrons, cylinders, cones, prisms, pyramids and octahedrons can all be made by folding suitable nets.",
+     "sources": [
+      "ncert-8-math-11"
+     ],
+     "asked": 1
+    }
+   ]
+  },
+  {
+   "no": 12,
+   "title": "Tales by Dots and Lines",
+   "questions": [
+    {
+     "id": "8-math-12-001",
+     "marks": 1,
+     "type": "mcq",
+     "q": "The average height of 24 students, measured with uniform shoes that add 1 cm to each height, is 150.2 cm. The correct average height is",
+     "options": [
+      "(a) 174.2 cm",
+      "(b) 126.2 cm",
+      "(c) 150.2 cm",
+      "(d) 149.2 cm"
+     ],
+     "answer": "(d) 149.2 cm\nEvery height is 1 cm too large, so the mean is 1 cm too large; subtract 1 from the mean. No remeasuring is needed.",
+     "sources": [
+      "ncert-8-math-12"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-12-002",
+     "marks": 1,
+     "type": "mcq",
+     "q": "The median of 8, 10, 19, 23, 26, 34, 40, 41, 41, 48, 51, 55, 70, 84, 91, 92 is",
+     "options": [
+      "(a) 40",
+      "(b) 41",
+      "(c) 44.5",
+      "(d) 48"
+     ],
+     "answer": "(b) 41\nThere are 16 values; the median is the mean of the 8th and 9th values, (41 + 41)/2 = 41.",
+     "sources": [
+      "ncert-8-math-12"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-12-003",
+     "marks": 2,
+     "type": "very-short",
+     "q": "What is the mean and what is the median of a data set? How do they differ?",
+     "answer": "The mean (average) is the sum of all values divided by the number of values; it is the balancing point of a dot plot.\nThe median is the middle value when the data is arranged in order (the mean of the two middle values if the count is even).\nThe mean is affected by extreme values, while the median is not.",
+     "sources": [
+      "ncert-8-math-12"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-12-004",
+     "marks": 3,
+     "type": "short",
+     "q": "Find the mean of (i) the first 50 natural numbers, (ii) the first 50 odd numbers, (iii) the first 50 multiples of 4. What do you observe?",
+     "answer": "(i) Sum = 50 × 51/2 = 1275, mean = 1275 ÷ 50 = 25.5.\n(ii) Sum = 50² = 2500, mean = 2500 ÷ 50 = 50.\n(iii) Sum = 4 × 1275 = 5100, mean = 5100 ÷ 50 = 102.\nObservation: for such evenly spaced lists the mean equals the average of the first and last terms, e.g. (1 + 50)/2 = 25.5, (1 + 99)/2 = 50, (4 + 200)/2 = 102.",
+     "sources": [
+      "ncert-8-math-12"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-12-005",
+     "marks": 3,
+     "type": "short",
+     "q": "Shreyas finds the average height of 24 students to be 150.2 cm, but the shoes added 1 cm to each. Should the teacher re-measure everyone? What is the correct average?",
+     "answer": "No. Each height is 1 cm too high, so the total is 24 cm too high and the mean is exactly 1 cm too high.\nCorrect average = 150.2 − 1 = 149.2 cm.\nA simple adjustment avoids measuring again.",
+     "sources": [
+      "ncert-8-math-12"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-12-006",
+     "marks": 5,
+     "type": "long",
+     "q": "Find the median of 8, 10, 19, 23, 26, 34, 40, 41, 41, 48, 51, 55, 70, 84, 91, 92.\n(i) What one value can be added without changing the median?\n(ii) What two values can be added without changing the median?\n(iii) What one value can be removed without changing the median?",
+     "answer": "The data has 16 values in order. The 8th and 9th values are 41 and 41, so the median = (41 + 41)/2 = 41.\n(i) Add 41. The data then has 17 values and the 9th (middle) value is 41.\n(ii) Add one value less than or equal to 41 and one value greater than or equal to 41 (for example 30 and 60); the middle two stay 41 and 41.\n(iii) Remove one of the 41s. The 15 values left have the 8th value 41 as the median.",
+     "sources": [
+      "ncert-8-math-12"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-12-007",
+     "marks": 3,
+     "type": "short",
+     "q": "Give two examples of data that satisfy: (i) 3 numbers with mean 8  (ii) 4 numbers with median 15.5  (iii) 5 numbers with mean 13.6",
+     "answer": "(i) 6, 8, 10 and 7, 8, 9 (sum 24, mean 8).\n(ii) 4 numbers: the mean of the middle two must be 15.5, e.g. 10, 15, 16, 20 and 3, 15, 16, 40.\n(iii) The sum must be 5 × 13.6 = 68, e.g. 10, 12, 14, 15, 17 and 13, 13, 14, 14, 14.",
+     "sources": [
+      "ncert-8-math-12"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-12-008",
+     "marks": 3,
+     "type": "short",
+     "q": "Give two examples each of 6 numbers whose (i) mean equals the median, (ii) mean is greater than the median.",
+     "answer": "(i) 2, 4, 6, 6, 8, 10: sum 36, mean 6; median = (6 + 6)/2 = 6. Another: 1, 2, 3, 4, 5, 6 has mean 3.5 and median 3.5.\n(ii) 1, 2, 3, 4, 5, 30: mean 7.5, median 3.5, so mean > median. Another: 1, 1, 2, 2, 3, 20.\nA very large value pulls the mean up but does not change the median.",
+     "sources": [
+      "ncert-8-math-12"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-12-009",
+     "marks": 3,
+     "type": "short",
+     "q": "Fill the blanks so that the mean of 3, 11, __, __, 15, 6 is 6.5. How many possibilities exist if only counting numbers are allowed?",
+     "answer": "Six numbers with mean 6.5 have sum 39.\nKnown numbers add to 3 + 11 + 15 + 6 = 35, so the two blanks add to 4.\nWith counting numbers the pairs (in order) are (1, 3), (2, 2), (3, 1): 3 possibilities (2 if order does not matter).",
+     "sources": [
+      "ncert-8-math-12"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-12-010",
+     "marks": 3,
+     "type": "short",
+     "q": "Fill the blanks so that the median of 5, 21, 14, __, __, __ is 13. Give one example.",
+     "answer": "There are 6 numbers, so the median is the mean of the 3rd and 4th numbers in order.\nTry 10, 12, 16: ordered data 5, 10, 12, 14, 16, 21.\nThe 3rd and 4th are 12 and 14, so the median = (12 + 14)/2 = 13.\nOther choices work as long as the 3rd and 4th values average 13.",
+     "sources": [
+      "ncert-8-math-12"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-12-011",
+     "marks": 5,
+     "type": "long",
+     "q": "Check whether each statement is true and justify with algebra if needed.\n(i) The average of two even numbers is even.\n(ii) The average of any two multiples of 5 is a multiple of 5.\n(iii) The average of any 5 multiples of 5 is a multiple of 5.",
+     "answer": "(i) False. Let the numbers be 2a and 2b; their average is (2a + 2b)/2 = a + b, which can be odd. Example: 2 and 4 have average 3.\n(ii) False. 5a and 5b have average 5(a + b)/2, which is not a whole multiple of 5 when a + b is odd. Example: 5 and 10 have average 7.5.\n(iii) False. The average of 5a, 5b, 5c, 5d, 5e is 5(a + b + c + d + e)/5 = a + b + c + d + e, which need not be a multiple of 5. Example: 5, 5, 5, 5, 10 have average 6.",
+     "sources": [
+      "ncert-8-math-12"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-12-012",
+     "marks": 3,
+     "type": "short",
+     "q": "The class average height is 150.2 cm for 24 students. Two new students join with heights 149 cm and 152 cm. Will the average increase, decrease or stay the same? Find the new average.",
+     "answer": "Old total = 24 × 150.2 = 3604.8 cm.\nNew total = 3604.8 + 149 + 152 = 3905.8 cm for 26 students.\nNew average = 3905.8 ÷ 26 ≈ 150.22 cm.\nThe two new heights average 150.5, which is above 150.2, so the class average increases slightly. Only the two new heights are needed to find it.",
+     "sources": [
+      "ncert-8-math-12"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-12-013",
+     "marks": 3,
+     "type": "short",
+     "q": "The average number of rainy days per year: use the monthly data of Port Blair (2.4, 1.3, 0.9, 3.3, 15.5, 18.7, 17.3, 18.8, 16.8, 14.1, 11.3, 5.4) and Rameswaram (2.6, 1.3, 1.9, 3.4, 2.5, 0.4, 1, 1, 1.9, 8.1, 10.4, 7.8). Which has more rainy days in a year, and when is the rainy season in Rameswaram?",
+     "answer": "Port Blair total = 125.8 days.\nRameswaram total = 42.3 days.\nPort Blair has far more rainy days per year.\nRameswaram's rain falls mostly in October to December (8.1, 10.4 and 7.8 days), so its rainy season is the north-east monsoon, Oct to Dec.",
+     "sources": [
+      "ncert-8-math-12"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-12-014",
+     "marks": 3,
+     "type": "short",
+     "q": "A shop's average daily visitors are: Mon 16, Tue 19, Wed 10, Thu 14, Fri 20, Sat 22, Sun 35, and average purchasers: 10, 8, 7, 11, 12, 16, 26. Which day is busiest? On which day do the smallest and the largest shares of visitors buy?",
+     "answer": "The busiest day is Sunday, with 35 visitors.\nFraction buying: Mon 10/16 = 62.5%, Tue 8/19 ≈ 42%, Wed 7/10 = 70%, Thu 11/14 ≈ 79%, Fri 12/20 = 60%, Sat 16/22 ≈ 73%, Sun 26/35 ≈ 74%.\nThe smallest share buys on Tuesday (about 42%) and the largest on Thursday (about 79%).\nA line graph makes the two series easy to compare.",
+     "sources": [
+      "ncert-8-math-12"
+     ],
+     "asked": 1
+    }
+   ]
+  },
+  {
+   "no": 13,
+   "title": "Algebra Play",
+   "questions": [
+    {
+     "id": "8-math-13-001",
+     "marks": 1,
+     "type": "mcq",
+     "q": "In Mukta's trick, a 2-digit number ab is reversed to give ba, and the difference is divided by 9. If b > a, the quotient is",
+     "options": [
+      "(a) a + b",
+      "(b) b − a",
+      "(c) 11",
+      "(d) ab"
+     ],
+     "answer": "(b) b − a\n(10b + a) − (10a + b) = 9b − 9a = 9(b − a).",
+     "sources": [
+      "ncert-8-math-13"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-13-002",
+     "marks": 1,
+     "type": "mcq",
+     "q": "The sum of a 2-digit number and the number formed by reversing its digits is always divisible by",
+     "options": [
+      "(a) 9",
+      "(b) 10",
+      "(c) 11",
+      "(d) 7"
+     ],
+     "answer": "(c) 11\n(10a + b) + (10b + a) = 11a + 11b = 11(a + b).",
+     "sources": [
+      "ncert-8-math-13"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-13-003",
+     "marks": 3,
+     "type": "short",
+     "q": "Choose a 2-digit number with different digits, reverse the digits, subtract the smaller from the larger and divide by 9. Show with algebra that there is no remainder, and say what the quotient is.",
+     "answer": "Let the number be ab = 10a + b and its reverse ba = 10b + a, with b > a.\nDifference = (10b + a) − (10a + b) = 9b − 9a = 9(b − a).\nDividing by 9 gives b − a, with no remainder.\nIf a > b the difference is 9(a − b), again divisible by 9.\nExample: 74 − 47 = 27 and 27 ÷ 9 = 3 = 7 − 4.",
+     "sources": [
+      "ncert-8-math-13"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-13-004",
+     "marks": 3,
+     "type": "short",
+     "q": "Add a 2-digit number and the number with its digits reversed, e.g. 31 + 13 = 44, 28 + 82 = 110. Show that the sum is always divisible by 11.",
+     "answer": "Let the number be 10a + b. Its reverse is 10b + a.\nSum = 10a + b + 10b + a = 11a + 11b = 11(a + b).\nSo it is always a multiple of 11, and the quotient is the sum of the digits a + b.",
+     "sources": [
+      "ncert-8-math-13"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-13-005",
+     "marks": 5,
+     "type": "long",
+     "q": "Take any 3-digit number abc and form two more by cycling the digits: bca and cab. Show using algebra that the sum of the three numbers is divisible by 37. Is it also always divisible by 3?",
+     "answer": "abc = 100a + 10b + c; bca = 100b + 10c + a; cab = 100c + 10a + b.\nSum = (100a + 10a + a) + (100b + 10b + b) + (100c + 10c + c) = 111a + 111b + 111c = 111(a + b + c).\nBut 111 = 3 × 37, so the sum = 37 × 3(a + b + c), always divisible by 37.\nIt also has the factor 3, so it is always divisible by 3 (and by 111).",
+     "sources": [
+      "ncert-8-math-13"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-13-006",
+     "marks": 3,
+     "type": "short",
+     "q": "Take any 3-digit number abc, write it twice to form the 6-digit number abcabc, and divide it by 7, then 11, then 13. What do you get? Why?",
+     "answer": "You get back the original 3-digit number abc.\nabcabc = 1000 × abc + abc = 1001 × abc.\nBut 1001 = 7 × 11 × 13, so abcabc ÷ 7 ÷ 11 ÷ 13 = abc, with no remainders.",
+     "sources": [
+      "ncert-8-math-13"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-13-007",
+     "marks": 3,
+     "type": "short",
+     "q": "In a calendar, a friend picks a 2 × 2 grid and tells you the sum of the 4 numbers. How can you find the numbers? The sum is 40; find them.",
+     "answer": "Let the top-left number be a. The grid is a, a + 1, a + 7, a + 8.\nSum = 4a + 16.\nSo a = (sum − 16) ÷ 4. For sum 40: a = 24 ÷ 4 = 6.\nThe numbers are 6, 7, 13, 14.",
+     "sources": [
+      "ncert-8-math-13"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-13-008",
+     "marks": 5,
+     "type": "long",
+     "q": "There are 3 shrines, each with a magical pond in front that doubles the flowers dipped in it. A person dips all his flowers in the first pond and places some in shrine 1, dips the rest in the second pond and places the same number in shrine 2, and dips the rest in the third pond and places all of them in shrine 3. If he placed an equal number in each shrine, how many did he start with and how many were placed in each shrine?",
+     "answer": "Let him start with x flowers and place y in each shrine.\nAfter pond 1: 2x; after placing y: 2x − y.\nAfter pond 2: 4x − 2y; after placing y: 4x − 3y.\nAfter pond 3: 8x − 6y, all placed in shrine 3, so 8x − 6y = y, i.e. 8x = 7y.\nSmallest whole-number solution: x = 7, y = 8.\nCheck: 7 → 14, place 8, 6 left → 12, place 8, 4 left → 8, place 8. He started with 7 flowers (placing 8 in each shrine).",
+     "sources": [
+      "ncert-8-math-13"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-13-009",
+     "marks": 3,
+     "type": "short",
+     "q": "A farm has horses and hens. The total number of heads is 55 and the total number of legs is 150. How many horses and hens are there?",
+     "answer": "If all 55 animals were hens, legs = 55 × 2 = 110.\nThe extra legs = 150 − 110 = 40.\nEach horse instead of a hen adds 2 legs, so horses = 40 ÷ 2 = 20.\nHens = 55 − 20 = 35.\nCheck: 20 × 4 + 35 × 2 = 80 + 70 = 150.",
+     "sources": [
+      "ncert-8-math-13"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-13-010",
+     "marks": 3,
+     "type": "short",
+     "q": "A mother is 5 times her daughter's age. In 6 years' time she will be 3 times her daughter's age. How old is the daughter now?",
+     "answer": "Let the daughter be d years old; the mother is 5d.\nIn 6 years: 5d + 6 = 3(d + 6).\n5d + 6 = 3d + 18, so 2d = 12 and d = 6.\nThe daughter is 6 years old (the mother is 30).",
+     "sources": [
+      "ncert-8-math-13"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-13-011",
+     "marks": 3,
+     "type": "short",
+     "q": "Gauri tells Naina, 'You have twice as many cows as I do.' Naina says, 'True, but if I gave you three of my cows we would each have the same number.' How many cows does each have?",
+     "answer": "Let Gauri have g cows; Naina has 2g.\nAfter Naina gives 3: 2g − 3 = g + 3.\ng = 6, so Gauri has 6 cows and Naina has 12.\nCheck: 12 − 3 = 9 = 6 + 3.",
+     "sources": [
+      "ncert-8-math-13"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-13-012",
+     "marks": 5,
+     "type": "long",
+     "q": "A dosa cart has rent ₹5000 per day and a cost of ₹10 per dosa.\n(i) If 100 dosas are sold a day, what selling price gives a profit of ₹2000?\n(ii) If customers will pay only ₹50 per dosa, how many dosas must be sold a day to make a profit of ₹2000?",
+     "answer": "(i) Total cost = 5000 + 100 × 10 = ₹6000.\nRevenue needed = 6000 + 2000 = ₹8000, so price = 8000 ÷ 100 = ₹80 per dosa.\n(ii) Profit per dosa after the ingredient cost = 50 − 10 = ₹40.\nLet n dosas be sold: 40n − 5000 = 2000, so 40n = 7000 and n = 175.\nHe must sell 175 dosas a day.",
+     "sources": [
+      "ncert-8-math-13"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-13-013",
+     "marks": 3,
+     "type": "short",
+     "q": "Evaluate 1/3, (1 + 3)/(5 + 7), (1 + 3 + 5)/(7 + 9 + 11). What do you observe and why?",
+     "answer": "1/3 = 1/3.\n(1 + 3)/(5 + 7) = 4/12 = 1/3.\n(1 + 3 + 5)/(7 + 9 + 11) = 9/27 = 1/3.\nEvery value is 1/3.\nReason: the sum of the first n odd numbers is n². The next n odd numbers have sum (2n)² − n² = 3n². So the ratio is n²/3n² = 1/3.",
+     "sources": [
+      "ncert-8-math-13"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-13-014",
+     "marks": 5,
+     "type": "long",
+     "q": "Karim goes around a banyan tree three times. Each time, the money in his pocket doubles and then he gives the genie 8 coins. After the third round he has exactly 8 coins (before paying) and is left with nothing. (i) How many coins did he start with? (ii) For what cost per round should he agree to the deal, if he wants to increase his coins?",
+     "answer": "(i) Let Karim start with x coins.\nRound 1: 2x − 8. Round 2: 2(2x − 8) − 8 = 4x − 24.\nBefore paying in round 3 he has 2(4x − 24) = 8x − 48, which equals 8, so 8x = 56 and x = 7.\nHe started with 7 coins.\n(ii) If the cost per round is c, after three rounds he has 8x − 7c coins. This exceeds x only if 7x > 7c, i.e. c < x.\nSo he gains only if the cost per round is less than the number of coins he starts with.",
+     "sources": [
+      "ncert-8-math-13"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-13-015",
+     "marks": 3,
+     "type": "short",
+     "q": "Write an expression for the top number of a 4-row number pyramid (each number is the sum of the two below it) in terms of the bottom row a, b, c, d.",
+     "answer": "Row 3: a + b, b + c, c + d.\nRow 2: (a + b) + (b + c) = a + 2b + c and (b + c) + (c + d) = b + 2c + d.\nTop: (a + 2b + c) + (b + 2c + d) = a + 3b + 3c + d.",
+     "sources": [
+      "ncert-8-math-13"
+     ],
+     "asked": 1
+    }
+   ]
+  },
+  {
+   "no": 14,
+   "title": "Area",
+   "questions": [
+    {
+     "id": "8-math-14-001",
+     "marks": 1,
+     "type": "mcq",
+     "q": "The area of a rhombus with diagonals 20 cm and 15 cm is",
+     "options": [
+      "(a) 300 cm²",
+      "(b) 150 cm²",
+      "(c) 35 cm²",
+      "(d) 75 cm²"
+     ],
+     "answer": "(b) 150 cm²\nArea = ½ × d₁ × d₂ = ½ × 20 × 15 = 150 cm².",
+     "sources": [
+      "ncert-8-math-14"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-14-002",
+     "marks": 1,
+     "type": "mcq",
+     "q": "The area of a trapezium with parallel sides a and b and height h is",
+     "options": [
+      "(a) a × b × h",
+      "(b) ½ × a × b",
+      "(c) ½ × h × (a + b)",
+      "(d) h × (a + b)"
+     ],
+     "answer": "(c) ½ × h × (a + b)\nIt equals the area of a rectangle of width (a + b)/2 and height h.",
+     "sources": [
+      "ncert-8-math-14"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-14-003",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Two parallelograms stand on the same base and between the same two parallel lines. Which is true?",
+     "options": [
+      "(a) They have equal areas.",
+      "(b) They have equal perimeters.",
+      "(c) They are congruent.",
+      "(d) The slanted one has more area."
+     ],
+     "answer": "(a) They have equal areas.\nArea = base × height, and both have the same base and the same height. Their perimeters can differ.",
+     "sources": [
+      "ncert-8-math-14"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-14-004",
+     "marks": 2,
+     "type": "very-short",
+     "q": "What is the area of an A4 sheet of sides 21 cm and 29.7 cm? How many cm² is 1 in²? (1 in = 2.54 cm)",
+     "answer": "Area of A4 = 21 × 29.7 = 623.7 cm².\n1 in² = 2.54 × 2.54 cm² = 6.4516 cm².",
+     "sources": [
+      "ncert-8-math-14"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-14-005",
+     "marks": 2,
+     "type": "very-short",
+     "q": "Convert: (i) 5 in and 7.4 in to centimetres; (ii) 5.08 cm and 11.43 cm to inches; (iii) 161.29 cm² to square inches. (1 in = 2.54 cm)",
+     "answer": "(i) 5 × 2.54 = 12.7 cm; 7.4 × 2.54 = 18.796 cm.\n(ii) 5.08 ÷ 2.54 = 2 in; 11.43 ÷ 2.54 = 4.5 in.\n(iii) 161.29 ÷ 6.4516 = 25 in².",
+     "sources": [
+      "ncert-8-math-14"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-14-006",
+     "marks": 2,
+     "type": "very-short",
+     "q": "How many in² make 1 ft²? How many m² make 1 km²?",
+     "answer": "1 ft = 12 in, so 1 ft² = 12 × 12 = 144 in².\n1 km = 1000 m, so 1 km² = 1000 × 1000 = 1,000,000 m² (10⁶ m²).",
+     "sources": [
+      "ncert-8-math-14"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-14-007",
+     "marks": 3,
+     "type": "short",
+     "q": "Show that the area of a triangle is ½ × base × height.",
+     "answer": "Take a triangle with base b and height h. Make a copy and rotate it by 180° about the midpoint of one side, then join it to the original.\nThe two triangles form a parallelogram with base b and height h.\nArea of the parallelogram = b × h, and it is made of two equal triangles.\nSo the area of a triangle = ½ × b × h.",
+     "sources": [
+      "ncert-8-math-14"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-14-008",
+     "marks": 3,
+     "type": "short",
+     "q": "Quadrilateral ABCD has diagonal AC = 22 cm. The perpendiculars BM and DN from B and D to AC are each 3 cm. Find the area of ABCD.",
+     "answer": "The diagonal AC divides ABCD into ΔABC and ΔADC.\nArea of ΔABC = ½ × AC × BM = ½ × 22 × 3 = 33 cm².\nArea of ΔADC = ½ × AC × DN = ½ × 22 × 3 = 33 cm².\nArea of ABCD = 33 + 33 = 66 cm².",
+     "sources": [
+      "ncert-8-math-14"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-14-009",
+     "marks": 3,
+     "type": "short",
+     "q": "ΔSUB is isosceles with SU = SB, SE is perpendicular to UB and the area of ΔSEB is 24 sq. units. Find the area of ΔSUB.",
+     "answer": "In an isosceles triangle the altitude from the apex bisects the base, so E is the midpoint of UB and ΔSEU ≅ ΔSEB.\nArea of ΔSUB = 2 × area of ΔSEB = 2 × 24 = 48 sq. units.",
+     "sources": [
+      "ncert-8-math-14"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-14-010",
+     "marks": 3,
+     "type": "short",
+     "q": "Two triangles stand on the same base BC, and their third vertices lie on a line l parallel to BC. What can you say about their areas? Why?",
+     "answer": "Their areas are equal.\nThe height of each triangle is the distance between the parallel lines l and BC, so the heights are equal.\nSince the bases are equal, area = ½ × base × height is the same for both.",
+     "sources": [
+      "ncert-8-math-14"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-14-011",
+     "marks": 3,
+     "type": "short",
+     "q": "Give a method to convert a parallelogram into a rectangle of equal area, and hence write the formula for its area.",
+     "answer": "Draw a perpendicular from one vertex of the top side to the base, forming a right triangle at one end.\nCut off this triangle and place it at the other end of the parallelogram (its slanted side fits the opposite slanted side).\nThis gives a rectangle with the same base b and height h.\nArea of the parallelogram = b × h.",
+     "sources": [
+      "ncert-8-math-14"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-14-012",
+     "marks": 3,
+     "type": "short",
+     "q": "Consider a rectangle and a parallelogram with the same side lengths 5 cm and 4 cm. Which has the greater area? Explain.",
+     "answer": "Place both on the same base of 5 cm.\nThe rectangle's height is 4 cm (the full side).\nThe parallelogram's slanted side is 4 cm, so its perpendicular height is less than 4 cm.\nArea = base × height, so the rectangle (5 × 4 = 20 cm²) has the greater area.",
+     "sources": [
+      "ncert-8-math-14"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-14-013",
+     "marks": 3,
+     "type": "short",
+     "q": "Give a method to obtain a rectangle whose area is twice that of a given triangle.",
+     "answer": "Let the triangle have base b and height h, so its area is ½bh.\nMethod 1: draw a rectangle with the same base b and the same height h; its area bh is twice the triangle's.\nMethod 2: take a rectangle of sides 2b and h/2 (or b/2 and 2h); the area is again bh.\nThe triangle also fits exactly half of its enclosing rectangle.",
+     "sources": [
+      "ncert-8-math-14"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-14-014",
+     "marks": 3,
+     "type": "short",
+     "q": "Find the area of a rhombus whose diagonals are 20 cm and 15 cm. Give a method to convert a rectangle into a rhombus of equal area by dissection.",
+     "answer": "Area = ½ × 20 × 15 = 150 cm².\nTake the rhombus with diagonals d₁ and d₂ and cut it along the diagonal d₁ into two triangles, each with base d₁ and height d₂/2.\nCut the upper triangle along its altitude into two right triangles with legs d₁/2 and d₂/2.\nPlace them on the two sides of the lower triangle: they fill the two corner gaps and form a rectangle d₁ by d₂/2.\nArea of this rectangle = d₁ × d₂/2 = ½d₁d₂, the same as the rhombus. Reversing the steps turns the rectangle into the rhombus.",
+     "sources": [
+      "ncert-8-math-14"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-14-015",
+     "marks": 5,
+     "type": "long",
+     "q": "Derive the formula for the area of a trapezium with parallel sides a and b (a > b) and height h by converting it into a rectangle.",
+     "answer": "Let ABCD be the trapezium with AB ∥ DC.\nMark the midpoints I and J of the slant sides AD and BC and join them; the line IJ is parallel to the bases and has length (a + b)/2.\nDrop perpendiculars from I and J to AB and DC (heights h/2 above and below IJ) and cut off the small triangles at the slanted ends.\nThe triangle cut at A fits the triangle at D (ΔAHI ≅ ΔDGI, since I is the midpoint of AD), and similarly at B and C.\nRearranging gives a rectangle EFGH of length (a + b)/2 and height h.\nArea of the trapezium = (a + b)/2 × h = ½ × h × (a + b).",
+     "sources": [
+      "ncert-8-math-14"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-14-016",
+     "marks": 3,
+     "type": "short",
+     "q": "Construct (give the dimensions of) a trapezium of area 144 cm².",
+     "answer": "Area = ½ × h × (a + b) = 144 gives h × (a + b) = 288.\nChoose h = 12 cm and a + b = 24 cm, e.g. parallel sides 10 cm and 14 cm.\nCheck: ½ × 12 × 24 = 144 cm².\n(Equivalently, a rectangle of 12 cm by 12 cm has area 144 cm² and can be turned into such a trapezium.)",
+     "sources": [
+      "ncert-8-math-14"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-14-017",
+     "marks": 3,
+     "type": "short",
+     "q": "A regular hexagon is divided into a trapezium, an equilateral triangle and a rhombus. Find the ratio of their areas.",
+     "answer": "A regular hexagon is made of 6 equal equilateral triangles.\nThe equilateral triangle in the division is 1 of these triangles, the rhombus is 2 of them, and the trapezium is 3 of them.\nRatio of areas (triangle : rhombus : trapezium) = 1 : 2 : 3, i.e. trapezium : triangle : rhombus = 3 : 1 : 2.",
+     "sources": [
+      "ncert-8-math-14"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-14-018",
+     "marks": 5,
+     "type": "long",
+     "q": "A path of uniform width w surrounds a rectangular park EFGH of length l and breadth b. Find the area of the path as a formula and evaluate it for l = 20 m, b = 12 m, w = 2 m.",
+     "answer": "The outer rectangle ABCD has length l + 2w and breadth b + 2w.\nArea of the path = area of ABCD − area of EFGH = (l + 2w)(b + 2w) − lb.\nExpand: lb + 2wl + 2wb + 4w² − lb = 2w(l + b) + 4w².\nFor l = 20, b = 12, w = 2: outer = 24 × 16 = 384 m², park = 240 m², path = 144 m².\nCheck: 2 × 2 × 32 + 4 × 4 = 128 + 16 = 144 m².",
+     "sources": [
+      "ncert-8-math-14"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "8-math-14-019",
+     "marks": 3,
+     "type": "short",
+     "q": "What measurements do you need to find the area of a regular hexagon? Find the area of one with side 4 cm in terms of triangles.",
+     "answer": "A regular hexagon splits into 6 identical equilateral triangles, so you need the side length s (or the perimeter and the perpendicular distance from the centre to a side).\nTriangle of side s has base s and height (√3/2)s, so area = (√3/4)s².\nHexagon area = 6 × (√3/4)s² = (3√3/2)s².\nFor s = 4 cm: area = (3√3/2) × 16 = 24√3 ≈ 41.57 cm².",
+     "sources": [
+      "ncert-8-math-14"
+     ],
+     "asked": 1
+    }
+   ]
+  }
+ ]
+}

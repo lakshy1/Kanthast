@@ -1,0 +1,4431 @@
+{
+ "class": "10",
+ "subject": "Mathematics",
+ "updated": "2026-12-03",
+ "sources": [
+  {
+   "id": "sqp-2021-22-t1",
+   "kind": "sqp",
+   "year": 2021,
+   "label": "CBSE Sample Paper 2021-22 (Term 1), Mathematics Standard",
+   "url": "https://cbseacademic.nic.in/web_material/SQP/ClassX_2021_22/MathsStandard-SQP.pdf"
+  },
+  {
+   "id": "sqp-2021-22-t2",
+   "kind": "sqp",
+   "year": 2021,
+   "label": "CBSE Sample Paper 2021-22 (Term 2), Mathematics Standard",
+   "url": "https://cbseacademic.nic.in/web_material/SQP/ClassX_2021_22/MathsStandard-SQP_Term2.pdf"
+  },
+  {
+   "id": "sqp-2022-23",
+   "kind": "sqp",
+   "year": 2022,
+   "label": "CBSE Sample Paper 2022-23, Mathematics Standard",
+   "url": "https://cbseacademic.nic.in/web_material/SQP/ClassX_2022_23/MathsStandard-SQP.pdf"
+  },
+  {
+   "id": "sqp-2023-24",
+   "kind": "sqp",
+   "year": 2023,
+   "label": "CBSE Sample Paper 2023-24, Mathematics Standard",
+   "url": "https://cbseacademic.nic.in/web_material/SQP/ClassX_2023_24/MathsStandard-SQP.pdf"
+  },
+  {
+   "id": "sqp-2024-25",
+   "kind": "sqp",
+   "year": 2024,
+   "label": "CBSE Sample Paper 2024-25, Mathematics Standard",
+   "url": "https://cbseacademic.nic.in/web_material/SQP/ClassX_2024_25/MathsStandard-SQP.pdf"
+  },
+  {
+   "id": "sqp-2025-26",
+   "kind": "sqp",
+   "year": 2025,
+   "label": "CBSE Sample Paper 2025-26, Mathematics Standard",
+   "url": "https://cbseacademic.nic.in/web_material/SQP/ClassX_2025_26/MathsStandard-SQP.pdf"
+  },
+  {
+   "id": "comp-2023-30-c-1",
+   "kind": "compartment",
+   "year": 2023,
+   "label": "CBSE Compartment 2023, Mathematics Standard, Set 30/C/1",
+   "url": "https://www.cbse.gov.in/cbsenew/question-paper/2023-COMPTT/X/Maths_Standard.zip"
+  },
+  {
+   "id": "comp-2025-30-s-1",
+   "kind": "compartment",
+   "year": 2025,
+   "label": "CBSE Compartment 2025, Mathematics Standard, Set 30/S/1",
+   "url": "https://www.cbse.gov.in/cbsenew/question-paper/2025-COMPTT/X/Maths_Standard.zip"
+  },
+  {
+   "id": "pyq-2025-30-1-1",
+   "kind": "pyq",
+   "year": 2025,
+   "label": "CBSE Board 2025, Mathematics Standard, Set 30/1/1",
+   "url": "https://www.cbse.gov.in/cbsenew/question-paper/2025/X/041_Mathematics_Standard.zip"
+  },
+  {
+   "id": "pyq-2025-30-2-1",
+   "kind": "pyq",
+   "year": 2025,
+   "label": "CBSE Board 2025, Mathematics Standard, Set 30/2/1",
+   "url": "https://www.cbse.gov.in/cbsenew/question-paper/2025/X/041_Mathematics_Standard.zip"
+  },
+  {
+   "id": "pyq-2025-30-3-1",
+   "kind": "pyq",
+   "year": 2025,
+   "label": "CBSE Board 2025, Mathematics Standard, Set 30/3/1",
+   "url": "https://www.cbse.gov.in/cbsenew/question-paper/2025/X/041_Mathematics_Standard.zip"
+  },
+  {
+   "id": "pyq-2024-30-2-1",
+   "kind": "pyq",
+   "year": 2024,
+   "label": "CBSE Board 2024, Mathematics Standard, Set 30/2/1",
+   "url": "https://www.cbse.gov.in/cbsenew/question-paper/2024/X/MATHEMATICS_STANDARD.zip"
+  }
+ ],
+ "chapters": [
+  {
+   "no": 1,
+   "title": "Real Numbers",
+   "questions": [
+    {
+     "id": "10-math-01-001",
+     "marks": 1,
+     "type": "mcq",
+     "q": "If the sum of two numbers is 1215 and their HCF is 81, then the possible number of pairs of such numbers is",
+     "options": [
+      "(A) 2",
+      "(B) 3",
+      "(C) 4",
+      "(D) 5"
+     ],
+     "answer": "(C) 4\nThe numbers are 81x and 81y, so 81(x + y) = 1215 and x + y = 15.\nCo-prime pairs (x, y): (1, 14), (2, 13), (4, 11), (7, 8). That gives 4 pairs.",
+     "sources": [
+      "sqp-2021-22-t1",
+      "sqp-2025-26"
+     ],
+     "asked": 2
+    },
+    {
+     "id": "10-math-01-002",
+     "marks": 1,
+     "type": "assertion-reason",
+     "q": "Assertion (A): The number 5ⁿ cannot end with the digit 0, where n is a natural number.\nReason (R): A number ends with 0 if its prime factorisation contains both 2 and 5.\n(A) Both A and R are true and R is the correct explanation of A.\n(B) Both A and R are true but R is not the correct explanation of A.\n(C) A is true but R is false.\n(D) A is false but R is true.",
+     "answer": "(A)\n5ⁿ has only 5 as a prime factor, so 2 is missing and it cannot end in 0. Reason (R) states exactly this condition, so it explains A.",
+     "sources": [
+      "sqp-2025-26"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-01-003",
+     "marks": 1,
+     "type": "mcq",
+     "q": "If HCF(98, 28) = m and LCM(98, 28) = n, then the value of n − 7m is",
+     "options": [
+      "(A) 0",
+      "(B) 28",
+      "(C) 98",
+      "(D) 198"
+     ],
+     "answer": "(C) 98\nHCF = 14 = m and LCM = 98 × 28/14 = 196 = n.\nn − 7m = 196 − 98 = 98.",
+     "sources": [
+      "pyq-2025-30-1-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-01-004",
+     "marks": 1,
+     "type": "mcq",
+     "q": "If (−1)ⁿ + (−1)⁸ = 0, then n is",
+     "options": [
+      "(A) any positive integer",
+      "(B) any negative integer",
+      "(C) any odd number",
+      "(D) any even number"
+     ],
+     "answer": "(C) any odd number\n(−1)⁸ = 1, so (−1)ⁿ must be −1, which happens only when n is odd.",
+     "sources": [
+      "pyq-2025-30-1-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-01-005",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Which of the following is a rational number between √3 and √5?",
+     "options": [
+      "(A) 1.4142387954012...",
+      "(B) 2.326 (with a bar over 6)",
+      "(C) π",
+      "(D) 1.857142"
+     ],
+     "answer": "(D) 1.857142\n√3 ≈ 1.732 and √5 ≈ 2.236. 1.857142 lies between them and is a terminating decimal, so it is rational.\n(A) and (C) are irrational; (B) is rational but is more than √5.",
+     "sources": [
+      "pyq-2025-30-1-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-01-006",
+     "marks": 1,
+     "type": "mcq",
+     "q": "The sum of the exponents of prime factors in the prime factorisation of 4004 is",
+     "options": [
+      "(A) 5",
+      "(B) 4",
+      "(C) 3",
+      "(D) 2"
+     ],
+     "answer": "(A) 5\n4004 = 2² × 7 × 11 × 13.\nSum of exponents = 2 + 1 + 1 + 1 = 5.",
+     "sources": [
+      "pyq-2025-30-2-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-01-007",
+     "marks": 1,
+     "type": "mcq",
+     "q": "The HCF of 40, 110 and 360 is",
+     "options": [
+      "(A) 40",
+      "(B) 110",
+      "(C) 360",
+      "(D) 10"
+     ],
+     "answer": "(D) 10\n40 = 2³×5, 110 = 2×5×11, 360 = 2³×3²×5.\nCommon factors: 2 × 5 = 10.",
+     "sources": [
+      "pyq-2025-30-2-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-01-008",
+     "marks": 1,
+     "type": "mcq",
+     "q": "If x is the LCM of 4, 6, 8 and y is the LCM of 3, 5, 7 and p is the LCM of x and y, then which of the following is true?",
+     "options": [
+      "(A) p = 35x",
+      "(B) p = 4y",
+      "(C) p = 8x",
+      "(D) p = 16y"
+     ],
+     "answer": "(A) p = 35x\nx = LCM(4, 6, 8) = 24 and y = LCM(3, 5, 7) = 105.\np = LCM(24, 105) = 840 = 35 × 24, so p = 35x.",
+     "sources": [
+      "pyq-2025-30-3-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-01-009",
+     "marks": 2,
+     "type": "very-short",
+     "q": "Find the HCF and LCM of 480 and 720 using the prime factorisation method.",
+     "answer": "480 = 2⁵ × 3 × 5\n720 = 2⁴ × 3² × 5\nHCF = 2⁴ × 3 × 5 = 240\nLCM = 2⁵ × 3² × 5 = 1440",
+     "sources": [
+      "sqp-2024-25"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-01-010",
+     "marks": 2,
+     "type": "very-short",
+     "q": "The HCF of 85 and 238 is expressible in the form 85m − 238. Find the value of m.",
+     "answer": "85 = 5 × 17 and 238 = 2 × 7 × 17, so HCF = 17.\n85m − 238 = 17\n85m = 255\nm = 3",
+     "sources": [
+      "sqp-2024-25"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-01-011",
+     "marks": 2,
+     "type": "very-short",
+     "q": "If the LCM of 51 and 85 can be expressed in the form 6z − 9, then find the value of z.",
+     "answer": "51 = 3 × 17 and 85 = 5 × 17.\nLCM = 3 × 5 × 17 = 255.\n6z − 9 = 255\n6z = 264\nz = 44",
+     "sources": [
+      "comp-2025-30-s-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-01-012",
+     "marks": 2,
+     "type": "very-short",
+     "q": "Prove that √2 is an irrational number.",
+     "answer": "Assume √2 is rational: √2 = a/b with a, b co-prime integers, b ≠ 0.\nThen a² = 2b², so 2 divides a² and hence 2 divides a. Write a = 2c.\nThen 4c² = 2b², so b² = 2c², hence 2 divides b.\nSo 2 is a common factor of a and b, which contradicts that they are co-prime.\nTherefore √2 is irrational.",
+     "sources": [
+      "sqp-2023-24"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-01-013",
+     "marks": 2,
+     "type": "very-short",
+     "q": "If √2 is given as an irrational number, then prove that (5 − 2√2) is an irrational number.",
+     "answer": "Assume 5 − 2√2 is rational, say = r.\nThen 2√2 = 5 − r, so √2 = (5 − r)/2, which is rational (as r is rational).\nThis contradicts the fact that √2 is irrational.\nHence 5 − 2√2 is irrational.",
+     "sources": [
+      "comp-2023-30-c-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-01-014",
+     "marks": 2,
+     "type": "very-short",
+     "q": "Check whether 6ⁿ can end with the digit 0 for any natural number n.",
+     "answer": "6ⁿ = (2 × 3)ⁿ = 2ⁿ × 3ⁿ.\nIts only prime factors are 2 and 3; the prime 5 does not occur.\nA number ends in 0 only if it is divisible by both 2 and 5.\nSo 6ⁿ can never end with the digit 0.",
+     "sources": [
+      "comp-2023-30-c-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-01-015",
+     "marks": 2,
+     "type": "very-short",
+     "q": "Find the smallest number which is divisible by both 644 and 462.",
+     "answer": "The required number is the LCM.\n644 = 2² × 7 × 23 and 462 = 2 × 3 × 7 × 11.\nLCM = 2² × 3 × 7 × 11 × 23 = 21252.",
+     "sources": [
+      "pyq-2025-30-3-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-01-016",
+     "marks": 2,
+     "type": "very-short",
+     "q": "Two numbers are in the ratio 4 : 5 and their HCF is 11. Find the LCM of these numbers.",
+     "answer": "The numbers are 4 × 11 = 44 and 5 × 11 = 55.\nLCM = 11 × 4 × 5 = 220.",
+     "sources": [
+      "pyq-2025-30-3-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-01-017",
+     "marks": 2,
+     "type": "very-short",
+     "q": "Can the number (15)ⁿ, n being a natural number, end with the digit 0? Give reasons.",
+     "answer": "15ⁿ = (3 × 5)ⁿ = 3ⁿ × 5ⁿ, so its only prime factors are 3 and 5.\nA number ends with 0 only if it is divisible by both 2 and 5.\n2 is not a factor, so 15ⁿ cannot end with the digit 0.",
+     "sources": [
+      "pyq-2024-30-2-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-01-018",
+     "marks": 3,
+     "type": "short",
+     "q": "Prove that √3 is an irrational number.",
+     "answer": "Assume √3 is rational: √3 = a/b with a, b co-prime, b ≠ 0.\nThen a² = 3b², so 3 divides a² and hence 3 divides a. Write a = 3c.\nThen 9c² = 3b², so b² = 3c² and 3 divides b.\nThus 3 is a common factor of a and b, contradicting that they are co-prime.\nHence √3 is irrational.",
+     "sources": [
+      "sqp-2024-25",
+      "pyq-2025-30-2-1"
+     ],
+     "asked": 2
+    },
+    {
+     "id": "10-math-01-019",
+     "marks": 3,
+     "type": "short",
+     "q": "Given that √3 is irrational, prove that 5 + 2√3 is irrational.",
+     "answer": "Assume 5 + 2√3 is rational, say = r.\nThen 2√3 = r − 5, so √3 = (r − 5)/2, which is rational.\nThis contradicts that √3 is irrational.\nHence 5 + 2√3 is irrational.",
+     "sources": [
+      "sqp-2022-23"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-01-020",
+     "marks": 3,
+     "type": "short",
+     "q": "In a workshop, the number of teachers of English, Hindi and Science are 36, 60 and 84 respectively. Find the minimum number of rooms required, if in each room the same number of teachers are to be seated and all of them being of the same subject.",
+     "answer": "Each room should hold the HCF of 36, 60 and 84.\n36 = 2²×3², 60 = 2²×3×5, 84 = 2²×3×7, so HCF = 12.\nRooms = 36/12 + 60/12 + 84/12 = 3 + 5 + 7 = 15.",
+     "sources": [
+      "sqp-2025-26"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-01-021",
+     "marks": 3,
+     "type": "short",
+     "q": "National Art convention got registrations from students from all parts of the country, of which 60 are interested in music, 84 are interested in dance and 108 students are interested in handicrafts. For optimum cultural exchange, organisers wish to keep them in the minimum number of groups such that each group consists of students interested in the same artform and the number of students in each group is the same. Find the number of students in each group. Find the number of groups in each art form. How many rooms are required if each group will be allotted a room?",
+     "answer": "The group size is the HCF of 60, 84 and 108.\n60 = 2²×3×5, 84 = 2²×3×7, 108 = 2²×3³, so HCF = 12 students per group.\nMusic: 60/12 = 5 groups; Dance: 84/12 = 7 groups; Handicrafts: 108/12 = 9 groups.\nRooms required = 5 + 7 + 9 = 21.",
+     "sources": [
+      "sqp-2023-24"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-01-022",
+     "marks": 3,
+     "type": "short",
+     "q": "Ranjita, Neha and Salma start weaving sweaters at the same time for the children of an orphan home. They need 15, 18 and 20 days, respectively, to complete a sweater. After how many days will all of them start making a new sweater again? By that time how many sweaters will have been completed by them?",
+     "answer": "They restart together after the LCM of 15, 18 and 20 days.\n15 = 3×5, 18 = 2×3², 20 = 2²×5, so LCM = 2²×3²×5 = 180 days.\nSweaters: Ranjita 180/15 = 12, Neha 180/18 = 10, Salma 180/20 = 9.\nTotal = 12 + 10 + 9 = 31 sweaters.",
+     "sources": [
+      "comp-2025-30-s-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-01-023",
+     "marks": 3,
+     "type": "short",
+     "q": "Prove that 1/√5 is an irrational number.",
+     "answer": "Assume 1/√5 is rational, say 1/√5 = p/q with p, q integers, q ≠ 0.\nThen √5 = q/p, which is rational.\nBut √5 is irrational (proved by the usual method: if 5 divides a², then 5 divides a, giving a common factor in a/b).\nThis is a contradiction, so 1/√5 is irrational.",
+     "sources": [
+      "pyq-2025-30-1-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-01-024",
+     "marks": 3,
+     "type": "short",
+     "q": "Prove that 5√3 + 2/3 is an irrational number, given that √3 is an irrational number.",
+     "answer": "Assume 5√3 + 2/3 is rational, say = r.\nThen 5√3 = r − 2/3, so √3 = (r − 2/3)/5 = (3r − 2)/15, which is rational.\nThis contradicts the fact that √3 is irrational.\nHence 5√3 + 2/3 is irrational.",
+     "sources": [
+      "pyq-2025-30-3-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-01-025",
+     "marks": 3,
+     "type": "short",
+     "q": "Prove that √5 is an irrational number.",
+     "answer": "Assume √5 = a/b with a, b co-prime integers, b ≠ 0.\nThen a² = 5b², so 5 divides a² and hence 5 divides a. Write a = 5c.\nThen 25c² = 5b², so b² = 5c² and 5 divides b.\nSo 5 is a common factor of a and b, contradicting that they are co-prime.\nHence √5 is irrational.",
+     "sources": [
+      "pyq-2024-30-2-1"
+     ],
+     "asked": 1
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "title": "Polynomials",
+   "questions": [
+    {
+     "id": "10-math-02-001",
+     "marks": 1,
+     "type": "mcq",
+     "q": "The graph of a quadratic polynomial p(x) passes through the points (−6, 0), (0, −30), (4, −20) and (6, 0). The zeroes of the polynomial are",
+     "options": [
+      "(A) −6, 0",
+      "(B) 4, 6",
+      "(C) −30, −20",
+      "(D) −6, 6"
+     ],
+     "answer": "(D) −6, 6\nZeroes are the x-coordinates where the graph meets the x-axis, i.e. at the points (−6, 0) and (6, 0).",
+     "sources": [
+      "sqp-2024-25"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-02-002",
+     "marks": 1,
+     "type": "mcq",
+     "q": "If α and β are the zeros of the polynomial f(x) = px² − 2x + 3p and α + β = αβ, then p is",
+     "options": [
+      "(a) −2/3",
+      "(b) 2/3",
+      "(c) 1/3",
+      "(d) −1/3"
+     ],
+     "answer": "(b) 2/3\nα + β = 2/p and αβ = 3p/p = 3.\n2/p = 3 gives p = 2/3.",
+     "sources": [
+      "sqp-2022-23"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-02-003",
+     "marks": 1,
+     "type": "mcq",
+     "q": "If 2 and 1/2 are the zeros of px² + 5x + r, then",
+     "options": [
+      "(a) p = r = 2",
+      "(b) p = r = −2",
+      "(c) p = 2, r = −2",
+      "(d) p = −2, r = 2"
+     ],
+     "answer": "(b) p = r = −2\nSum of zeroes = 5/2 = −5/p, so p = −2.\nProduct of zeroes = 1 = r/p, so r = p = −2.",
+     "sources": [
+      "sqp-2021-22-t1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-02-004",
+     "marks": 1,
+     "type": "mcq",
+     "q": "If α and β are the zeroes of the polynomial 3x² + 6x + k such that α + β + αβ = −2/3, then the value of k is",
+     "options": [
+      "(A) −8",
+      "(B) 8",
+      "(C) −4",
+      "(D) 4"
+     ],
+     "answer": "(D) 4\nα + β = −6/3 = −2 and αβ = k/3.\n−2 + k/3 = −2/3, so k/3 = 4/3 and k = 4.",
+     "sources": [
+      "pyq-2025-30-1-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-02-005",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Two polynomials are shown in the graph below. The number of distinct zeroes of both the polynomials is  [Figure: one parabola opening upwards and one opening downwards, both cutting the x-axis at the same two points.]",
+     "options": [
+      "(A) 3",
+      "(B) 5",
+      "(C) 2",
+      "(D) 4"
+     ],
+     "answer": "(C) 2\nBoth curves cut the x-axis at the same two points, so together they have only 2 distinct zeroes.",
+     "sources": [
+      "pyq-2025-30-1-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-02-006",
+     "marks": 1,
+     "type": "mcq",
+     "q": "The quadratic equation whose roots are 7 and 1/7 is",
+     "options": [
+      "(A) 7x² − 50x + 7 = 0",
+      "(B) 7x² − 50x + 1 = 0",
+      "(C) 7x² + 50x − 7 = 0",
+      "(D) 7x² + 50x − 1 = 0"
+     ],
+     "answer": "(A) 7x² − 50x + 7 = 0\nSum of roots = 7 + 1/7 = 50/7 and product = 7 × 1/7 = 1.\nx² − (50/7)x + 1 = 0, i.e. 7x² − 50x + 7 = 0.",
+     "sources": [
+      "pyq-2025-30-2-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-02-007",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Zeroes of the polynomial p(x) = x² − 3√2 x + 4 are",
+     "options": [
+      "(A) 2, √2",
+      "(B) 2√2, √2",
+      "(C) 4√2, −√2",
+      "(D) √2, 2"
+     ],
+     "answer": "(B) 2√2, √2\nSum of zeroes = 3√2 and product = 4.\n2√2 + √2 = 3√2 and 2√2 × √2 = 4, so the zeroes are 2√2 and √2.",
+     "sources": [
+      "pyq-2025-30-3-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-02-008",
+     "marks": 1,
+     "type": "mcq",
+     "q": "If α and β are zeroes of the polynomial 5x² + 3x − 7, the value of 1/α + 1/β is",
+     "options": [
+      "(A) −3/7",
+      "(B) 3/5",
+      "(C) 3/7",
+      "(D) −5/7"
+     ],
+     "answer": "(C) 3/7\nα + β = −3/5 and αβ = −7/5.\n1/α + 1/β = (α + β)/αβ = (−3/5)/(−7/5) = 3/7.",
+     "sources": [
+      "pyq-2024-30-2-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-02-009",
+     "marks": 2,
+     "type": "very-short",
+     "q": "Find the zeroes of the polynomial p(x) = x² + (4/3)x − 4/3.",
+     "answer": "Multiply by 3: 3x² + 4x − 4 = 3x² + 6x − 2x − 4 = 3x(x + 2) − 2(x + 2) = (3x − 2)(x + 2).\nThe zeroes are x = 2/3 and x = −2.",
+     "sources": [
+      "pyq-2025-30-1-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-02-010",
+     "marks": 2,
+     "type": "very-short",
+     "q": "If p and q are the zeroes of the polynomial p(y) = 21y² − y − 2, then find the value of (1 − p)(1 − q).",
+     "answer": "p + q = 1/21 and pq = −2/21.\n(1 − p)(1 − q) = 1 − (p + q) + pq = 1 − 1/21 − 2/21 = 18/21 = 6/7.",
+     "sources": [
+      "pyq-2025-30-2-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-02-011",
+     "marks": 2,
+     "type": "very-short",
+     "q": "If α and β are the zeroes of the polynomial p(y) = y² − 5y + 3, then find the value of α⁴β³ + α³β⁴.",
+     "answer": "α + β = 5 and αβ = 3.\nα⁴β³ + α³β⁴ = α³β³(α + β) = (αβ)³(α + β) = 27 × 5 = 135.",
+     "sources": [
+      "pyq-2025-30-3-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-02-012",
+     "marks": 3,
+     "type": "short",
+     "q": "Find the zeroes of the quadratic polynomial 2x² − (1 + 2√2)x + √2 and verify the relationship between the zeroes and the coefficients of the polynomial.",
+     "answer": "2x² − x − 2√2x + √2 = x(2x − 1) − √2(2x − 1) = (2x − 1)(x − √2).\nZeroes: 1/2 and √2.\nSum of zeroes = 1/2 + √2 = (1 + 2√2)/2 = −b/a ✓\nProduct of zeroes = √2/2 = c/a ✓",
+     "sources": [
+      "sqp-2025-26"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-02-013",
+     "marks": 3,
+     "type": "short",
+     "q": "If α and β are zeroes of the polynomial 6x² − 5x + 1, then form a quadratic polynomial whose zeroes are α² and β².",
+     "answer": "α + β = 5/6 and αβ = 1/6.\nα² + β² = (α + β)² − 2αβ = 25/36 − 1/3 = 13/36.\nα²β² = (αβ)² = 1/36.\nPolynomial: x² − (13/36)x + 1/36, or 36x² − 13x + 1.",
+     "sources": [
+      "sqp-2024-25"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-02-014",
+     "marks": 3,
+     "type": "short",
+     "q": "If α, β are zeroes of the quadratic polynomial 5x² + 5x + 1, find the value of (i) α² + β²  (ii) α⁻¹ + β⁻¹.",
+     "answer": "α + β = −5/5 = −1 and αβ = 1/5.\n(i) α² + β² = (α + β)² − 2αβ = 1 − 2/5 = 3/5.\n(ii) α⁻¹ + β⁻¹ = (α + β)/αβ = (−1)/(1/5) = −5.",
+     "sources": [
+      "sqp-2023-24"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-02-015",
+     "marks": 3,
+     "type": "short",
+     "q": "If the zeroes of the polynomial x² + px + q are double in value to the zeroes of the polynomial 2x² − 5x − 3, then find the values of p and q.",
+     "answer": "2x² − 5x − 3 = (2x + 1)(x − 3), so its zeroes are −1/2 and 3.\nThe zeroes of x² + px + q are −1 and 6.\nSum = 5 = −p, so p = −5.\nProduct = −6 = q.\nHence p = −5 and q = −6.",
+     "sources": [
+      "sqp-2022-23"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-02-016",
+     "marks": 3,
+     "type": "short",
+     "q": "α and β are the zeroes of the quadratic polynomial p(x) = x² − 4x + k such that α − β = 8. Find the value of k.",
+     "answer": "α + β = 4 and α − β = 8.\nAdding: 2α = 12, so α = 6 and β = −2.\nk = αβ = 6 × (−2) = −12.",
+     "sources": [
+      "comp-2025-30-s-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-02-017",
+     "marks": 4,
+     "type": "case-based",
+     "q": "A ball is thrown in the air so that t seconds after it is thrown, its height h metres above its starting point is given by the polynomial h = 25t − 5t².\n(i) Write the zeroes of the given polynomial.\n(ii) Find the maximum height achieved by the ball.\n(iii) After throwing upward, how much time did the ball take to reach a height of 30 m?",
+     "answer": "(i) 25t − 5t² = 5t(5 − t) = 0, so the zeroes are t = 0 and t = 5.\n(ii) The maximum is at the mid-point of the zeroes, t = 2.5 s.\nh = 25(2.5) − 5(2.5)² = 62.5 − 31.25 = 31.25 m.\n(iii) 25t − 5t² = 30 gives t² − 5t + 6 = 0, so (t − 2)(t − 3) = 0.\nThe ball first reaches 30 m at t = 2 s (it is there again at t = 3 s on the way down).\n(Alternative part: for h = 20, t² − 5t + 4 = 0, so t = 1 s and t = 4 s.)",
+     "sources": [
+      "pyq-2024-30-2-1"
+     ],
+     "asked": 1
+    }
+   ]
+  },
+  {
+   "no": 3,
+   "title": "Pair of Linear Equations in Two Variables",
+   "questions": [
+    {
+     "id": "10-math-03-001",
+     "marks": 1,
+     "type": "mcq",
+     "q": "If the lines given by 3x + 2ky = 2 and 2x + 5y + 1 = 0 are not parallel, then k has to be",
+     "options": [
+      "(A) 15/4",
+      "(B) ≠ 15/4",
+      "(C) any rational number",
+      "(D) any rational number having 4 as denominator"
+     ],
+     "answer": "(B) ≠ 15/4\nThe lines are parallel when 3/2 = 2k/5, i.e. k = 15/4. So for non-parallel lines k ≠ 15/4.",
+     "sources": [
+      "sqp-2025-26"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-03-002",
+     "marks": 1,
+     "type": "mcq",
+     "q": "The value of k for which the system of equations 3x − ky = 7 and 6x + 10y = 3 is inconsistent, is",
+     "options": [
+      "A) −10",
+      "B) −5",
+      "C) 5",
+      "D) 7"
+     ],
+     "answer": "B) −5\nInconsistent means a₁/a₂ = b₁/b₂ ≠ c₁/c₂.\n3/6 = −k/10, so k = −5. Also 1/2 ≠ 7/3, so the lines are parallel and have no solution.",
+     "sources": [
+      "sqp-2024-25"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-03-003",
+     "marks": 1,
+     "type": "mcq",
+     "q": "The lines representing the given pair of linear equations are non-intersecting. Which of the following statements is true?",
+     "options": [
+      "(a) a₁/a₂ = b₁/b₂ = c₁/c₂",
+      "(b) a₁/a₂ = b₁/b₂ ≠ c₁/c₂",
+      "(c) a₁/a₂ ≠ b₁/b₂ = c₁/c₂",
+      "(d) a₁/a₂ ≠ b₁/b₂ ≠ c₁/c₂"
+     ],
+     "answer": "(b)\nNon-intersecting lines are parallel, which needs equal ratios of x- and y-coefficients but a different ratio of constants.",
+     "sources": [
+      "sqp-2023-24"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-03-004",
+     "marks": 1,
+     "type": "mcq",
+     "q": "If the system of equations 3x + y = 1 and (2k − 1)x + (k − 1)y = 2k + 1 is inconsistent, then k =",
+     "options": [
+      "(a) −1",
+      "(b) 0",
+      "(c) 1",
+      "(d) 2"
+     ],
+     "answer": "(d) 2\nFor no solution 3/(2k − 1) = 1/(k − 1), so 3k − 3 = 2k − 1 and k = 2.\nCheck: the constants' ratio is 1/(2k + 1) = 1/5 ≠ 1/1, so the lines are indeed parallel.",
+     "sources": [
+      "sqp-2022-23"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-03-005",
+     "marks": 1,
+     "type": "mcq",
+     "q": "The value of k for which the lines 5x + 7y = 3 and 15x + 21y = k coincide is",
+     "options": [
+      "(a) 9",
+      "(b) 5",
+      "(c) 7",
+      "(d) 18"
+     ],
+     "answer": "(a) 9\nCoincident lines need 5/15 = 7/21 = 3/k. So 3/k = 1/3 and k = 9.",
+     "sources": [
+      "sqp-2021-22-t1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-03-006",
+     "marks": 1,
+     "type": "mcq",
+     "q": "If 217x + 131y = 913 and 131x + 217y = 827, then x + y is",
+     "options": [
+      "(a) 5",
+      "(b) 6",
+      "(c) 7",
+      "(d) 8"
+     ],
+     "answer": "(a) 5\nAdding the equations: 348(x + y) = 1740, so x + y = 5.",
+     "sources": [
+      "sqp-2021-22-t1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-03-007",
+     "marks": 1,
+     "type": "mcq",
+     "q": "If x = 1 and y = 2 is a solution of the pair of linear equations 2x − 3y + a = 0 and 2x + 3y − b = 0, then",
+     "options": [
+      "(A) a = 2b",
+      "(B) 2a = b",
+      "(C) a + 2b = 0",
+      "(D) 2a + b = 0"
+     ],
+     "answer": "(B) 2a = b\n2 − 6 + a = 0 gives a = 4. 2 + 6 − b = 0 gives b = 8.\nSo b = 2a.",
+     "sources": [
+      "pyq-2025-30-1-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-03-008",
+     "marks": 1,
+     "type": "mcq",
+     "q": "The value of k for which the system of equations 3x − y + 8 = 0 and 6x − ky + 16 = 0 has infinitely many solutions, is",
+     "options": [
+      "(A) −2",
+      "(B) 2",
+      "(C) 1/2",
+      "(D) −1/2"
+     ],
+     "answer": "(B) 2\nInfinitely many solutions need a₁/a₂ = b₁/b₂ = c₁/c₂.\n3/6 = −1/(−k) = 8/16, so 1/2 = 1/k and k = 2.",
+     "sources": [
+      "pyq-2024-30-2-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-03-009",
+     "marks": 2,
+     "type": "very-short",
+     "q": "If 49x + 51y = 499 and 51x + 49y = 501, then find the values of x and y.",
+     "answer": "Add: 100x + 100y = 1000, so x + y = 10.\nSubtract (second − first): 2x − 2y = 2, so x − y = 1.\nSolving: x = 11/2 and y = 9/2.",
+     "sources": [
+      "sqp-2022-23"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-03-010",
+     "marks": 3,
+     "type": "short",
+     "q": "The monthly incomes of Aryan and Babban are in the ratio 3:4 and their monthly expenditures are in the ratio 5:7. If each saves ₹15,000 per month, find their monthly incomes.",
+     "answer": "Let incomes be 3x and 4x, expenditures 5y and 7y.\n3x − 5y = 15000 ... (i)\n4x − 7y = 15000 ... (ii)\nMultiply (i) by 7 and (ii) by 5: 21x − 35y = 105000 and 20x − 35y = 75000.\nSubtract: x = 30000.\nIncomes: Aryan ₹90,000 and Babban ₹1,20,000.",
+     "sources": [
+      "sqp-2025-26"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-03-011",
+     "marks": 3,
+     "type": "short",
+     "q": "Solve the following system of equations graphically: 2x + y = 6, 2x − y − 2 = 0. Find the area of the triangle formed by the two lines and the x-axis.",
+     "answer": "2x + y = 6: points (0, 6), (3, 0), (2, 2).\n2x − y = 2: points (0, −2), (1, 0), (2, 2).\nThe lines meet at (2, 2), so x = 2, y = 2.\nThe triangle has vertices (1, 0), (3, 0), (2, 2): base = 2 units, height = 2 units.\nArea = ½ × 2 × 2 = 2 square units.",
+     "sources": [
+      "sqp-2025-26"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-03-012",
+     "marks": 3,
+     "type": "short",
+     "q": "The sum of a two-digit number and the number obtained by reversing the digits is 66. If the digits of the number differ by 2, find the number. How many such numbers are there?",
+     "answer": "Let the number be 10x + y. Then (10x + y) + (10y + x) = 66, so 11(x + y) = 66 and x + y = 6.\nx − y = ±2.\nIf x − y = 2: x = 4, y = 2, number 42.\nIf y − x = 2: x = 2, y = 4, number 24.\nThere are 2 such numbers: 42 and 24.",
+     "sources": [
+      "sqp-2023-24"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-03-013",
+     "marks": 3,
+     "type": "short",
+     "q": "Solve: 2/√x + 3/√y = 2 ; 4/√x − 9/√y = −1, where x, y > 0.",
+     "answer": "Let u = 1/√x and v = 1/√y.\n2u + 3v = 2 ... (i)\n4u − 9v = −1 ... (ii)\n3 × (i): 6u + 9v = 6. Add to (ii): 10u = 5, so u = 1/2.\nFrom (i): 3v = 2 − 1 = 1, so v = 1/3.\nx = 1/u² = 4 and y = 1/v² = 9.",
+     "sources": [
+      "sqp-2023-24"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-03-014",
+     "marks": 3,
+     "type": "short",
+     "q": "A train covered a certain distance at a uniform speed. If the train would have been 6 km/h faster, it would have taken 4 hours less than the scheduled time. And, if the train were slower by 6 km/h, it would have taken 6 hours more than the scheduled time. Find the length of the journey.",
+     "answer": "Let speed = x km/h, scheduled time = t hours, distance = xt.\n(x + 6)(t − 4) = xt gives 6t − 4x = 24, i.e. 3t = 2x + 12.\n(x − 6)(t + 6) = xt gives 6x − 6t = 36, i.e. t = x − 6.\n3(x − 6) = 2x + 12, so x = 30 and t = 24.\nDistance = 30 × 24 = 720 km.",
+     "sources": [
+      "sqp-2022-23"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-03-015",
+     "marks": 3,
+     "type": "short",
+     "q": "Anuj had some chocolates and divided them into two lots A and B. He sold the first lot at the rate of ₹2 for 3 chocolates and the second lot at ₹1 per chocolate, and got a total of ₹400. If he had sold the first lot at ₹1 per chocolate and the second lot at the rate of ₹4 for 5 chocolates, his total collection would have been ₹460. Find the total number of chocolates he had.",
+     "answer": "Let lot A have a chocolates and lot B have b chocolates.\n(2/3)a + b = 400, i.e. 2a + 3b = 1200 ... (i)\na + (4/5)b = 460, i.e. 5a + 4b = 2300 ... (ii)\n(i) × 4 gives 8a + 12b = 4800; (ii) × 3 gives 15a + 12b = 6900.\nSubtract: 7a = 2100, so a = 300. Then b = (1200 − 600)/3 = 200.\nTotal chocolates = 300 + 200 = 500.",
+     "sources": [
+      "sqp-2022-23"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-03-016",
+     "marks": 3,
+     "type": "short",
+     "q": "The age of the father is twice the sum of the ages of his two children. After 20 years, his age will be equal to the sum of the ages of his children. Find the present age of the father.",
+     "answer": "Let the father's age be F and the sum of the children's ages be S.\nF = 2S ... (i)\nAfter 20 years each child is 20 years older: F + 20 = S + 40 ... (ii)\nSubstitute: 2S + 20 = S + 40, so S = 20.\nF = 2 × 20 = 40 years.",
+     "sources": [
+      "comp-2023-30-c-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-03-017",
+     "marks": 3,
+     "type": "short",
+     "q": "Check graphically whether the pair of linear equations 2x + 3y = 12 and 5x − 3y = 9 is consistent. If so, solve it graphically.",
+     "answer": "2x + 3y = 12: points (0, 4), (6, 0), (3, 2).\n5x − 3y = 9: points (0, −3), (3, 2), (1.8, 0).\nThe lines intersect at the single point (3, 2), so the pair is consistent.\nSolution: x = 3, y = 2.",
+     "sources": [
+      "comp-2025-30-s-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-03-018",
+     "marks": 3,
+     "type": "short",
+     "q": "A 2-digit number is obtained by either multiplying the sum of the digits by 7 and then adding 3, or by multiplying the difference of the digits by 19 and then subtracting 1. It is given that the digit at the ten's place is greater than that at the unit's place. Find the 2-digit number.",
+     "answer": "Let the number be 10x + y with x > y.\n10x + y = 7(x + y) + 3 gives 3x − 6y = 3, i.e. x − 2y = 1.\n10x + y = 19(x − y) − 1 gives 9x − 20y = 1.\nFrom the first, x = 2y + 1. Then 9(2y + 1) − 20y = 1, so −2y = −8 and y = 4, x = 9.\nThe number is 94. Check: 7 × 13 + 3 = 94 and 19 × 5 − 1 = 94.",
+     "sources": [
+      "comp-2025-30-s-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-03-019",
+     "marks": 4,
+     "type": "case-based",
+     "q": "A school plans to rent chairs and tables for a cultural event. The rent for each chair is ₹50 and for each table is ₹200. The school spends ₹30,000 for renting the chairs and tables, and the total number of items rented is 300.\n(i) Write down the pair of linear equations representing the given information.\n(ii) Find the number of chairs and the number of tables rented.\n(iii) What is the maximum number of tables that can be rented in ₹30,000 if no chairs are rented?",
+     "answer": "(i) Let x = chairs and y = tables.\nx + y = 300 and 50x + 200y = 30000 (i.e. x + 4y = 600).\n(ii) Subtract: 3y = 300, so y = 100 and x = 200.\nChairs = 200 and tables = 100.\n(iii) 30000 ÷ 200 = 150 tables.\n(Alternative part: for a spend of ₹27,000, x + 4y = 540, so 3y = 240, giving 80 tables and 220 chairs.)",
+     "sources": [
+      "pyq-2025-30-2-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-03-020",
+     "marks": 5,
+     "type": "long",
+     "q": "Places A and B are 180 km apart on a highway. One car starts from A and another from B at the same time. If the cars travel in the same direction at different speeds, they meet in 9 hours. If they travel towards each other with the same speeds as before, they meet in 1 hour. What are the speeds of the two cars?",
+     "answer": "Let the speeds be x and y km/h with x > y.\nSame direction: the faster car gains 180 km in 9 h, so x − y = 180/9 = 20 ... (i)\nTowards each other: x + y = 180/1 = 180 ... (ii)\nAdding: 2x = 200, so x = 100. Then y = 80.\nSpeeds: 100 km/h and 80 km/h.",
+     "sources": [
+      "sqp-2024-25"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-03-021",
+     "marks": 5,
+     "type": "long",
+     "q": "Solve the following system of linear equations graphically: x + 2y = 3, 2x − 3y + 8 = 0.",
+     "answer": "x + 2y = 3: (−1, 2), (1, 1), (3, 0).\n2x − 3y = −8: (−4, 0), (−1, 2), (2, 4).\nPlot both lines on the same graph paper (scale 1 cm = 1 unit).\nThey intersect at (−1, 2).\nCheck: −1 + 4 = 3 ✓ and −2 − 6 + 8 = 0 ✓.\nSolution: x = −1, y = 2.",
+     "sources": [
+      "sqp-2024-25"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-03-022",
+     "marks": 5,
+     "type": "long",
+     "q": "Vijay invested certain amounts of money in two schemes A and B, which offer interest at the rate of 8% per annum and 9% per annum, respectively. He received ₹1,860 as the total annual interest. However, had he interchanged the amounts of investments in the two schemes, he would have received ₹20 more as annual interest. How much money did he invest in each scheme?",
+     "answer": "Let the amounts in A and B be ₹x and ₹y.\n0.08x + 0.09y = 1860, i.e. 8x + 9y = 186000 ... (i)\n0.09x + 0.08y = 1880, i.e. 9x + 8y = 188000 ... (ii)\nAdd: 17(x + y) = 374000, so x + y = 22000.\nSubtract (ii) − (i): x − y = 2000.\nx = 12000 and y = 10000.\nHe invested ₹12,000 in scheme A and ₹10,000 in scheme B.",
+     "sources": [
+      "pyq-2025-30-1-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-03-023",
+     "marks": 5,
+     "type": "long",
+     "q": "Using the graphical method, solve the following system of equations: 3x + y + 4 = 0 and 3x − y + 2 = 0.",
+     "answer": "3x + y + 4 = 0: points (0, −4), (−1, −1), (−2, 2).\n3x − y + 2 = 0: points (0, 2), (−1, −1), (−2, −4).\nPlot both lines; they meet at (−1, −1).\nCheck: −3 − 1 + 4 = 0 ✓ and −3 + 1 + 2 = 0 ✓.\nSolution: x = −1, y = −1.",
+     "sources": [
+      "pyq-2024-30-2-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-03-024",
+     "marks": 5,
+     "type": "long",
+     "q": "Tara scored 40 marks in a test, getting 3 marks for each right answer and losing 1 mark for each wrong answer. Had 4 marks been awarded for each correct answer and 2 marks been deducted for each wrong answer, then Tara would have scored 50 marks. Assuming that Tara attempted all questions, find the total number of questions in the test.",
+     "answer": "Let right answers = x and wrong answers = y.\n3x − y = 40 ... (i)\n4x − 2y = 50, i.e. 2x − y = 25 ... (ii)\nSubtract (ii) from (i): x = 15. Then y = 3(15) − 40 = 5.\nTotal questions = 15 + 5 = 20.",
+     "sources": [
+      "pyq-2024-30-2-1"
+     ],
+     "asked": 1
+    }
+   ]
+  },
+  {
+   "no": 4,
+   "title": "Quadratic Equations",
+   "questions": [
+    {
+     "id": "10-math-04-001",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Which one of the following is not a quadratic equation?",
+     "options": [
+      "(A) (x + 2)² = 2(x + 3)",
+      "(B) x² + 3x = (−1)(1 − 3x)²",
+      "(C) x³ − x² + 2x + 1 = (x + 1)³",
+      "(D) (x + 2)(x + 1) = x² + 2x + 3"
+     ],
+     "answer": "(D)\n(x + 2)(x + 1) = x² + 3x + 2. Setting it equal to x² + 2x + 3 gives x − 1 = 0, which is linear. The x² terms cancel, so it is not quadratic.",
+     "sources": [
+      "sqp-2025-26"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-04-002",
+     "marks": 1,
+     "type": "mcq",
+     "q": "If the zeroes of the quadratic polynomial ax² + bx + c (a, c ≠ 0) are equal, then",
+     "options": [
+      "(A) c and b must have opposite signs",
+      "(B) c and a must have opposite signs",
+      "(C) c and b must have same signs",
+      "(D) c and a must have same signs"
+     ],
+     "answer": "(D)\nEqual zeroes need b² = 4ac, so ac = b²/4 > 0 (b ≠ 0 as c ≠ 0). Hence a and c have the same sign.",
+     "sources": [
+      "sqp-2025-26"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-04-003",
+     "marks": 1,
+     "type": "mcq",
+     "q": "The roots of the quadratic equation x² + x − 1 = 0 are",
+     "options": [
+      "A) irrational and distinct",
+      "B) not real",
+      "C) rational and distinct",
+      "D) real and equal"
+     ],
+     "answer": "A) irrational and distinct\nD = b² − 4ac = 1 + 4 = 5 > 0, so two distinct real roots. Since 5 is not a perfect square, the roots (−1 ± √5)/2 are irrational.",
+     "sources": [
+      "sqp-2024-25"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-04-004",
+     "marks": 1,
+     "type": "mcq",
+     "q": "The nature of roots of the quadratic equation 9x² − 6x − 2 = 0 is",
+     "options": [
+      "(a) no real roots",
+      "(b) 2 equal real roots",
+      "(c) 2 distinct real roots",
+      "(d) more than 2 real roots"
+     ],
+     "answer": "(c) 2 distinct real roots\nD = (−6)² − 4(9)(−2) = 36 + 72 = 108 > 0.",
+     "sources": [
+      "sqp-2023-24"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-04-005",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Let p be a prime number. The quadratic equation having its roots as factors of p is",
+     "options": [
+      "(a) x² − px + p = 0",
+      "(b) x² − (p + 1)x + p = 0",
+      "(c) x² + (p + 1)x + p = 0",
+      "(d) x² − px + p + 1 = 0"
+     ],
+     "answer": "(b)\nThe factors of a prime p are 1 and p. Sum = p + 1 and product = p, so the equation is x² − (p + 1)x + p = 0.",
+     "sources": [
+      "sqp-2022-23"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-04-006",
+     "marks": 1,
+     "type": "mcq",
+     "q": "The values of k for which the equation 4x² + kx + 9 = 0 has real and equal roots are",
+     "options": [
+      "(a) ±11",
+      "(b) ±12",
+      "(c) ±6",
+      "(d) ±3"
+     ],
+     "answer": "(b) ±12\nEqual roots need D = 0: k² − 4(4)(9) = 0, so k² = 144 and k = ±12.",
+     "sources": [
+      "comp-2023-30-c-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-04-007",
+     "marks": 1,
+     "type": "assertion-reason",
+     "q": "Assertion (A): The quadratic equation x² + 4x + 5 = 0 has real roots.\nReason (R): The quadratic equation ax² + bx + c = 0, a ≠ 0, has real roots if b² − 4ac ≥ 0.\n(A) Both A and R are true and R is the correct explanation of A.\n(B) Both A and R are true but R is not the correct explanation of A.\n(C) A is true but R is false.\n(D) A is false but R is true.",
+     "answer": "(D)\nFor x² + 4x + 5 = 0, D = 16 − 20 = −4 < 0, so there are no real roots and A is false. R is the correct condition, so R is true.",
+     "sources": [
+      "comp-2025-30-s-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-04-008",
+     "marks": 1,
+     "type": "mcq",
+     "q": "The quadratic equation x² + x + 1 = 0 has ______ roots.",
+     "options": [
+      "(A) real and equal",
+      "(B) irrational",
+      "(C) real and distinct",
+      "(D) not-real"
+     ],
+     "answer": "(D) not-real\nD = 1 − 4 = −3 < 0, so the roots are not real.",
+     "sources": [
+      "pyq-2024-30-2-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-04-009",
+     "marks": 2,
+     "type": "very-short",
+     "q": "If Ritu were younger by 5 years than what she really is, then the square of her age would have been 11 more than five times her present age. What is her present age?",
+     "answer": "Let her present age be x years.\n(x − 5)² = 5x + 11\nx² − 10x + 25 = 5x + 11\nx² − 15x + 14 = 0\n(x − 14)(x − 1) = 0, so x = 14 or x = 1.\nx = 1 is rejected because her age 5 years ago would be negative.\nPresent age = 14 years.",
+     "sources": [
+      "sqp-2021-22-t2"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-04-010",
+     "marks": 2,
+     "type": "very-short",
+     "q": "Solve for x: 9x² − 6px + (p² − q²) = 0.",
+     "answer": "9x² − 6px + p² = q²\n(3x − p)² = q²\n3x − p = ±q\nx = (p + q)/3 or x = (p − q)/3.",
+     "sources": [
+      "sqp-2021-22-t2"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-04-011",
+     "marks": 2,
+     "type": "very-short",
+     "q": "Find the value of m so that the quadratic equation mx(5x − 6) + 9 = 0 has two equal roots.",
+     "answer": "5mx² − 6mx + 9 = 0.\nEqual roots need b² − 4ac = 0: 36m² − 4(5m)(9) = 0.\n36m(m − 5) = 0, so m = 0 or m = 5.\nm = 0 makes the equation non-quadratic, so m = 5.",
+     "sources": [
+      "sqp-2021-22-t2"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-04-012",
+     "marks": 2,
+     "type": "very-short",
+     "q": "Find the value(s) of k so that the quadratic equation 4x² + kx + 1 = 0 has real and equal roots.",
+     "answer": "For equal roots, b² − 4ac = 0.\nk² − 4(4)(1) = 0, so k² = 16.\nk = ±4.",
+     "sources": [
+      "pyq-2025-30-3-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-04-013",
+     "marks": 3,
+     "type": "short",
+     "q": "The sum of two numbers is 18 and the sum of their reciprocals is 9/40. Find the numbers.",
+     "answer": "Let the numbers be x and 18 − x.\n1/x + 1/(18 − x) = 9/40, so 18/(x(18 − x)) = 9/40.\nx(18 − x) = 80, so x² − 18x + 80 = 0.\n(x − 8)(x − 10) = 0, so x = 8 or 10.\nThe numbers are 8 and 10.",
+     "sources": [
+      "sqp-2024-25"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-04-014",
+     "marks": 3,
+     "type": "short",
+     "q": "Two water taps together can fill a tank in 3⅓ hours. The tap of larger diameter takes 5 hours less than the smaller one to fill the tank separately. Find the time in which each tap can fill the tank separately.",
+     "answer": "Let the smaller tap take x hours and the larger x − 5 hours.\n1/x + 1/(x − 5) = 3/10\n10(2x − 5) = 3x(x − 5)\n3x² − 35x + 50 = 0\n(3x − 5)(x − 10) = 0, so x = 10 (x = 5/3 would make x − 5 negative).\nSmaller tap: 10 hours; larger tap: 5 hours.",
+     "sources": [
+      "comp-2023-30-c-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-04-015",
+     "marks": 3,
+     "type": "short",
+     "q": "In a 2-digit number, the digit at the unit's place is 5 less than the digit at the ten's place. The product of the digits is 36. Find the number.",
+     "answer": "Let the ten's digit be x, so the unit's digit is x − 5.\nx(x − 5) = 36, so x² − 5x − 36 = 0.\n(x − 9)(x + 4) = 0, so x = 9 (a digit cannot be negative).\nUnit's digit = 4.\nThe number is 94.",
+     "sources": [
+      "pyq-2024-30-2-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-04-016",
+     "marks": 4,
+     "type": "case-based",
+     "q": "A garden designer plans a rectangular lawn surrounded by a uniform walkway. The total area of the lawn and the walkway is 360 m². The width of the walkway is the same on all sides. The lawn itself is 12 m by 10 m.\n(i) Formulate the quadratic equation representing the total area of the lawn and walkway, taking the width of the walkway as x m.\n(ii) Solve the quadratic equation to find the width of the walkway.\n(iii) Find the perimeter of the lawn.",
+     "answer": "(i) The outer rectangle is (12 + 2x) by (10 + 2x): (12 + 2x)(10 + 2x) = 360.\n(ii) 120 + 44x + 4x² = 360, so x² + 11x − 60 = 0.\n(x + 15)(x − 4) = 0, so x = 4 m (width cannot be negative).\n(iii) Perimeter of the lawn = 2(12 + 10) = 44 m.\n(Alternative part: if paving costs ₹50 per m² and totals ₹12,000, the walkway area is 12000/50 = 240 m².)",
+     "sources": [
+      "pyq-2025-30-3-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-04-017",
+     "marks": 5,
+     "type": "long",
+     "q": "A train travels at a certain average speed for a distance of 63 km and then travels a distance of 72 km at an average speed of 6 km/h more than its original speed. If it takes 3 hours to complete the total journey, what is the original average speed?",
+     "answer": "Let the original speed be x km/h.\n63/x + 72/(x + 6) = 3\n63(x + 6) + 72x = 3x(x + 6)\n135x + 378 = 3x² + 18x\n3x² − 117x − 378 = 0, i.e. x² − 39x − 126 = 0\n(x − 42)(x + 3) = 0, so x = 42 (speed cannot be negative).\nOriginal speed = 42 km/h.",
+     "sources": [
+      "sqp-2025-26"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-04-018",
+     "marks": 5,
+     "type": "long",
+     "q": "A motor boat whose speed is 18 km/h in still water takes 1 hour more to go 24 km upstream than to return downstream to the same spot. Find the speed of the stream.",
+     "answer": "Let the speed of the stream be x km/h.\n24/(18 − x) − 24/(18 + x) = 1\n24 × 2x = (18 − x)(18 + x) = 324 − x²\nx² + 48x − 324 = 0\n(x + 54)(x − 6) = 0, so x = 6.\nSpeed of the stream = 6 km/h.",
+     "sources": [
+      "sqp-2023-24"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-04-019",
+     "marks": 5,
+     "type": "long",
+     "q": "Two water taps together can fill a tank in 9⅜ hours. The tap of larger diameter takes 10 hours less than the smaller one to fill the tank separately. Find the time in which each tap can separately fill the tank.",
+     "answer": "9⅜ = 75/8 hours. Let the larger tap take x hours and the smaller x + 10 hours.\n1/x + 1/(x + 10) = 8/75\n75(2x + 10) = 8x(x + 10)\n8x² − 70x − 750 = 0, i.e. 4x² − 35x − 375 = 0\nD = 1225 + 6000 = 7225 = 85², so x = (35 + 85)/8 = 15 (the other root is negative).\nLarger tap: 15 hours; smaller tap: 25 hours.",
+     "sources": [
+      "sqp-2023-24"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-04-020",
+     "marks": 5,
+     "type": "long",
+     "q": "To fill a swimming pool two pipes are used. If the pipe of larger diameter is used for 4 hours and the pipe of smaller diameter for 9 hours, only half of the pool can be filled. Find how long it would take for each pipe to fill the pool separately, if the pipe of smaller diameter takes 10 hours more than the pipe of larger diameter to fill the pool.",
+     "answer": "Let the larger pipe take x hours and the smaller x + 10 hours.\n4/x + 9/(x + 10) = 1/2\n8(x + 10) + 18x = x(x + 10)\nx² − 16x − 80 = 0\n(x − 20)(x + 4) = 0, so x = 20.\nLarger pipe: 20 hours; smaller pipe: 30 hours.",
+     "sources": [
+      "sqp-2022-23"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-04-021",
+     "marks": 5,
+     "type": "long",
+     "q": "In a flight of 600 km, an aircraft was slowed down due to bad weather. Its average speed for the trip was reduced by 200 km/h and the time of the flight increased by 30 minutes. Find the scheduled duration of the flight.",
+     "answer": "Let the usual speed be x km/h.\n600/(x − 200) − 600/x = 1/2\n1200 × 200 = x(x − 200)\nx² − 200x − 240000 = 0\n(x − 600)(x + 400) = 0, so x = 600 km/h.\nScheduled duration = 600/600 = 1 hour.",
+     "sources": [
+      "sqp-2022-23"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-04-022",
+     "marks": 5,
+     "type": "long",
+     "q": "The denominator of a fraction is 2 more than its numerator. If 2 is added to both its numerator and denominator, then the sum of the new fraction and the original fraction is 46/35. Find the original fraction.",
+     "answer": "Original fraction x/(x + 2); new fraction (x + 2)/(x + 4).\nx/(x + 2) + (x + 2)/(x + 4) = 46/35\n35[x(x + 4) + (x + 2)²] = 46(x + 2)(x + 4)\n35(2x² + 8x + 4) = 46(x² + 6x + 8)\n24x² + 4x − 228 = 0, i.e. 6x² + x − 57 = 0\nD = 1 + 1368 = 1369 = 37², so x = (−1 + 37)/12 = 3.\nOriginal fraction = 3/5.",
+     "sources": [
+      "comp-2025-30-s-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-04-023",
+     "marks": 5,
+     "type": "long",
+     "q": "The perimeter of a right triangle is 60 cm and its hypotenuse is 25 cm. Find the lengths of the other two sides of the triangle.",
+     "answer": "Let the other two sides be a and b.\na + b = 60 − 25 = 35 and a² + b² = 25² = 625.\n2ab = 35² − 625 = 600, so ab = 300.\nSo a and b are roots of t² − 35t + 300 = 0, i.e. (t − 15)(t − 20) = 0.\nThe sides are 15 cm and 20 cm.",
+     "sources": [
+      "pyq-2025-30-1-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-04-024",
+     "marks": 5,
+     "type": "long",
+     "q": "A train travels a distance of 480 km at a uniform speed. If the speed had been 8 km/h less, then it would have taken 3 hours more to cover the same distance. Find the speed of the train.",
+     "answer": "Let the speed be x km/h.\n480/(x − 8) − 480/x = 3\n480 × 8 = 3x(x − 8)\nx² − 8x − 1280 = 0\n(x − 40)(x + 32) = 0, so x = 40 (speed cannot be negative).\nSpeed of the train = 40 km/h.",
+     "sources": [
+      "pyq-2025-30-1-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-04-025",
+     "marks": 5,
+     "type": "long",
+     "q": "The sum of the areas of two squares is 52 cm² and the difference of their perimeters is 8 cm. Find the lengths of the sides of the two squares.",
+     "answer": "Let the sides be x and y (x > y).\nx² + y² = 52 and 4x − 4y = 8, so x = y + 2.\n(y + 2)² + y² = 52\n2y² + 4y − 48 = 0, i.e. y² + 2y − 24 = 0\n(y + 6)(y − 4) = 0, so y = 4 and x = 6.\nThe sides are 6 cm and 4 cm.",
+     "sources": [
+      "pyq-2025-30-2-1"
+     ],
+     "asked": 1
+    }
+   ]
+  },
+  {
+   "no": 5,
+   "title": "Arithmetic Progressions",
+   "questions": [
+    {
+     "id": "10-math-05-001",
+     "marks": 1,
+     "type": "mcq",
+     "q": "If the nth term of an A.P. is 7n − 4, then the common difference of the A.P. is",
+     "options": [
+      "A) 7",
+      "B) 7n",
+      "C) −4",
+      "D) 4"
+     ],
+     "answer": "A) 7\nd = aₙ₊₁ − aₙ = [7(n + 1) − 4] − (7n − 4) = 7.",
+     "sources": [
+      "sqp-2024-25"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-05-002",
+     "marks": 1,
+     "type": "mcq",
+     "q": "If the sum of the first n terms of an AP is 2n² + 5n, then its common difference is",
+     "options": [
+      "(A) 2",
+      "(B) 4",
+      "(C) 5",
+      "(D) 7"
+     ],
+     "answer": "(B) 4\nS₁ = 7 so a₁ = 7. S₂ = 8 + 10 = 18 so a₂ = 11.\nd = 11 − 7 = 4.",
+     "sources": [
+      "comp-2025-30-s-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-05-003",
+     "marks": 1,
+     "type": "mcq",
+     "q": "If x, 2x + 9, 4x + 3 are three consecutive terms of an A.P., then the value of x is",
+     "options": [
+      "(a) 3",
+      "(b) 10",
+      "(c) 13",
+      "(d) 15"
+     ],
+     "answer": "(d) 15\n2(2x + 9) = x + (4x + 3)\n4x + 18 = 5x + 3\nx = 15",
+     "sources": [
+      "comp-2023-30-c-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-05-004",
+     "marks": 1,
+     "type": "mcq",
+     "q": "The 6th term of the AP √27, √75, √147, ... is",
+     "options": [
+      "(A) √243",
+      "(B) √363",
+      "(C) √300",
+      "(D) √507"
+     ],
+     "answer": "(D) √507\nThe terms are 3√3, 5√3, 7√3, so a = 3√3 and d = 2√3.\na₆ = 3√3 + 5(2√3) = 13√3 = √507.",
+     "sources": [
+      "comp-2025-30-s-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-05-005",
+     "marks": 1,
+     "type": "mcq",
+     "q": "If the sum of first m terms of an AP is 2m² + 3m, then its second term is",
+     "options": [
+      "(A) 10",
+      "(B) 9",
+      "(C) 12",
+      "(D) 4"
+     ],
+     "answer": "(B) 9\nS₁ = 5 and S₂ = 8 + 6 = 14.\nSecond term = S₂ − S₁ = 14 − 5 = 9.",
+     "sources": [
+      "pyq-2025-30-1-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-05-006",
+     "marks": 1,
+     "type": "assertion-reason",
+     "q": "Assertion (A): Common difference of the AP : 5, 1, −3, −7, ... is 4.\nReason (R): Common difference of the AP : a₁, a₂, a₃, ..., aₙ is obtained by d = aₙ − aₙ₋₁.\n(A) Both A and R are true and R is the correct explanation of A.\n(B) Both A and R are true but R is not the correct explanation of A.\n(C) A is true but R is false.\n(D) A is false but R is true.",
+     "answer": "(D)\nd = 1 − 5 = −4, not 4, so A is false. R gives the correct formula, so R is true.",
+     "sources": [
+      "pyq-2025-30-2-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-05-007",
+     "marks": 1,
+     "type": "mcq",
+     "q": "The common difference of an A.P. in which a₁₅ − a₁₁ = 48 is",
+     "options": [
+      "(A) 12",
+      "(B) 16",
+      "(C) −12",
+      "(D) −16"
+     ],
+     "answer": "(A) 12\na₁₅ − a₁₁ = (a + 14d) − (a + 10d) = 4d = 48, so d = 12.",
+     "sources": [
+      "pyq-2024-30-2-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-05-008",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Which term of the A.P. −29, −26, −23, ..., 61 is 16?",
+     "options": [
+      "(A) 11th",
+      "(B) 16th",
+      "(C) 10th",
+      "(D) 31st"
+     ],
+     "answer": "(B) 16th\na = −29 and d = 3.\n−29 + (n − 1)3 = 16, so n − 1 = 15 and n = 16.",
+     "sources": [
+      "pyq-2024-30-2-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-05-009",
+     "marks": 2,
+     "type": "very-short",
+     "q": "The A.P. 8, 10, 12, ... has 60 terms. Find the sum of the last 10 terms.",
+     "answer": "a = 8, d = 2, n = 60.\na₆₀ = 8 + 59(2) = 126 and a₅₁ = 8 + 50(2) = 108.\nSum of last 10 terms = (10/2)(108 + 126) = 5 × 234 = 1170.",
+     "sources": [
+      "sqp-2025-26"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-05-010",
+     "marks": 2,
+     "type": "very-short",
+     "q": "Find the middle term of the A.P. 6, 13, 20, ..., 230.",
+     "answer": "230 = 6 + (n − 1)7, so n − 1 = 32 and n = 33.\nMiddle term is the 17th term: a₁₇ = 6 + 16 × 7 = 118.",
+     "sources": [
+      "sqp-2025-26"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-05-011",
+     "marks": 2,
+     "type": "very-short",
+     "q": "Find the value of a₂₅ − a₁₅ for the AP 6, 9, 12, 15, ...",
+     "answer": "a₂₅ − a₁₅ = (a + 24d) − (a + 14d) = 10d = 10 × 3 = 30.",
+     "sources": [
+      "sqp-2021-22-t2"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-05-012",
+     "marks": 2,
+     "type": "very-short",
+     "q": "If 7 times the seventh term of an AP is equal to 5 times the fifth term, find its 12th term.",
+     "answer": "7(a + 6d) = 5(a + 4d)\n7a + 42d = 5a + 20d\n2a + 22d = 0, so a + 11d = 0.\nThus a₁₂ = a + 11d = 0.",
+     "sources": [
+      "sqp-2021-22-t2"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-05-013",
+     "marks": 3,
+     "type": "short",
+     "q": "Find the sum of all integers between 50 and 500 which are divisible by 7.",
+     "answer": "The numbers are 56, 63, ..., 497. a = 56, d = 7, l = 497.\n497 = 56 + (n − 1)7, so n = 64.\nS = (64/2)(56 + 497) = 32 × 553 = 17696.",
+     "sources": [
+      "comp-2023-30-c-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-05-014",
+     "marks": 3,
+     "type": "short",
+     "q": "How many numbers lie between 10 and 300 which, when divided by 4, leave a remainder 3? Also find their sum.",
+     "answer": "The numbers are 11, 15, 19, ..., 299. a = 11, d = 4, l = 299.\n299 = 11 + (n − 1)4, so n = 73.\nSum = (73/2)(11 + 299) = 73 × 155 = 11315.",
+     "sources": [
+      "comp-2023-30-c-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-05-015",
+     "marks": 3,
+     "type": "short",
+     "q": "A sum of ₹2,000 is invested at 7% per annum simple interest. Calculate the interests at the end of the 1st, 2nd and 3rd year. Do these interests form an AP? If so, find the interest at the end of the 27th year.",
+     "answer": "Interest per year = 7% of 2000 = ₹140, so the interest at the end of 1, 2 and 3 years is ₹140, ₹280 and ₹420.\nThe common difference is 140 each time, so they form an AP with a = 140, d = 140.\nInterest at the end of the 27th year = 140 + 26 × 140 = 140 × 27 = ₹3780.",
+     "sources": [
+      "pyq-2025-30-2-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-05-016",
+     "marks": 3,
+     "type": "short",
+     "q": "If the sum of the first m terms of an A.P. is the same as the sum of its first n terms (m ≠ n), then show that the sum of its first (m + n) terms is zero.",
+     "answer": "Sₘ = Sₙ: (m/2)[2a + (m − 1)d] = (n/2)[2a + (n − 1)d]\n2a(m − n) + d(m² − m − n² + n) = 0\n(m − n)[2a + d(m + n − 1)] = 0.\nSince m ≠ n, 2a + (m + n − 1)d = 0.\nS₍ₘ₊ₙ₎ = ((m + n)/2)[2a + (m + n − 1)d] = 0.",
+     "sources": [
+      "pyq-2024-30-2-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-05-017",
+     "marks": 3,
+     "type": "short",
+     "q": "In an A.P., the sum of three consecutive terms is 24 and the sum of their squares is 194. Find the numbers.",
+     "answer": "Let the terms be a − d, a, a + d.\nSum = 3a = 24, so a = 8.\n(8 − d)² + 8² + (8 + d)² = 194\n2d² + 128 + 64 = 194, so d² = 1 and d = ±1.\nThe numbers are 7, 8, 9 (or 9, 8, 7).",
+     "sources": [
+      "pyq-2024-30-2-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-05-018",
+     "marks": 4,
+     "type": "case-based",
+     "q": "In a class, the teacher asks every student to write an example of an A.P. Two boys Aryan and Roshan write the progressions −5, −2, 1, 4, ... and 187, 184, 181, ... respectively.\n(i) Find the sum of the common differences of the two progressions.\n(ii) Find the 34th term of the progression written by Roshan.\n(iii) Find the sum of the first 10 terms of the progression written by Aryan.",
+     "answer": "(i) Aryan: d = 3. Roshan: d = −3. Sum of common differences = 3 + (−3) = 0.\n(ii) a₃₄ = 187 + 33(−3) = 187 − 99 = 88.\n(iii) S₁₀ = (10/2)[2(−5) + 9(3)] = 5 × 17 = 85.\n(Alternative part: the term with the same value in both: −5 + (n − 1)3 = 187 − (n − 1)3 gives 6(n − 1) = 192, n = 33.)",
+     "sources": [
+      "sqp-2025-26"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-05-019",
+     "marks": 4,
+     "type": "case-based",
+     "q": "Ms. Sheela visited a store near her house and found that glass jars are arranged one above the other in a pattern. On the top layer there are 3 jars, in the next layer 6 jars, in the 3rd layer 9 jars and so on till the 8th layer.\n(i) Write an A.P. whose terms represent the number of jars in different layers starting from the top. Also find the common difference.\n(ii) Is it possible to arrange 34 jars in a layer if this pattern is continued? Justify.\n(iii) Find the expression for the total number of jars in n layers. Hence find S₈.",
+     "answer": "(i) AP: 3, 6, 9, ..., 24. Common difference d = 3.\n(ii) The layers hold multiples of 3 only. 34 is not a multiple of 3, so a layer of 34 jars is not possible.\n(iii) Sₙ = (n/2)[2(3) + (n − 1)3] = 3n(n + 1)/2.\nS₈ = 3 × 8 × 9/2 = 108 jars.",
+     "sources": [
+      "sqp-2024-25"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-05-020",
+     "marks": 4,
+     "type": "case-based",
+     "q": "Sanjitha is a school athlete practising shot-put. Initially her throw reached 7.56 m only. She regularly practised and improved her distance by 9 cm every week. During a special camp of 15 days, she started with 40 throws and every day increased the number of throws by 12.\n(i) How many throws did Sanjitha practise on the 11th day of the camp?\n(ii) What would be Sanjitha's throw distance at the end of 6 weeks?\n(iii) How many throws did she do during the entire camp of 15 days?",
+     "answer": "(i) a = 40, d = 12. a₁₁ = 40 + 10 × 12 = 160 throws.\n(ii) Distance = 7.56 + 6 × 0.09 = 7.56 + 0.54 = 8.1 m.\n(iii) S₁₅ = (15/2)[2(40) + 14(12)] = (15/2)(248) = 1860 throws.",
+     "sources": [
+      "sqp-2023-24"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-05-021",
+     "marks": 4,
+     "type": "case-based",
+     "q": "The school auditorium was to be constructed to accommodate at least 1500 people. The chairs are to be placed in concentric circular arrangement such that each succeeding circular row has 10 seats more than the previous one.\n(i) If the first circular row has 30 seats, how many seats will there be in the 10th row?\n(ii) For 1500 seats in the auditorium, how many rows need to be there?\n(iii) If there were 17 rows in the auditorium, how many seats will there be in the middle row?",
+     "answer": "(i) a = 30, d = 10. a₁₀ = 30 + 9 × 10 = 120 seats.\n(ii) Sₙ = (n/2)[60 + (n − 1)10] = n(25 + 5n) = 1500\n5n² + 25n − 1500 = 0, i.e. n² + 5n − 300 = 0\n(n + 20)(n − 15) = 0, so n = 15 rows.\n(iii) The middle row of 17 rows is the 9th row: a₉ = 30 + 8 × 10 = 110 seats.",
+     "sources": [
+      "sqp-2022-23"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-05-022",
+     "marks": 4,
+     "type": "case-based",
+     "q": "Nitesh can currently make 3000 push-ups in one hour. He wants to reach 3900 push-ups in one hour. With each day of practice he can make 5 more push-ups than the previous day. On the first day of practice he makes 3000 push-ups.\n(i) Form an A.P. representing the number of push-ups per day and find the minimum number of days he needs to practise before the day his goal is accomplished.\n(ii) Find the total number of push-ups performed by Nitesh up to the day his goal is achieved.",
+     "answer": "(i) AP: 3000, 3005, 3010, ..., 3900. a = 3000, d = 5.\n3900 = 3000 + (n − 1)5, so n − 1 = 180 and n = 181.\nThe goal is reached on the 181st day, so he practises 180 days before that day.\n(ii) S₁₈₁ = (181/2)(3000 + 3900) = 181 × 3450 = 624450 push-ups.",
+     "sources": [
+      "sqp-2021-22-t2"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-05-023",
+     "marks": 4,
+     "type": "case-based",
+     "q": "A school is organising a charity run. The run is planned as a series of rounds around a track, with the first round being 300 metres. The distance of each subsequent round is increased by 50 metres (second round 350 m, third round 400 m and so on). The total number of rounds planned is 10.\n(i) Write the fourth, fifth and sixth terms of the Arithmetic Progression so formed.\n(ii) Determine the distance of the 8th round.\n(iii) Find the total distance run after completing all 10 rounds.",
+     "answer": "The AP is 300, 350, 400, ... with a = 300 and d = 50.\n(i) a₄ = 450, a₅ = 500, a₆ = 550.\n(ii) a₈ = 300 + 7 × 50 = 650 m.\n(iii) S₁₀ = (10/2)[2(300) + 9(50)] = 5 × 1050 = 5250 m.\n(Alternative part: first 6 rounds: S₆ = 3[600 + 250] = 2550 m.)",
+     "sources": [
+      "pyq-2025-30-1-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-05-024",
+     "marks": 5,
+     "type": "long",
+     "q": "The sum of the third term and the seventh term of an AP is 6 and their product is 8. Find the sum of the first sixteen terms of the AP.",
+     "answer": "a₃ + a₇ = 6 and a₃a₇ = 8, so a₃ and a₇ are the roots of t² − 6t + 8 = 0, i.e. 2 and 4.\nCase 1: a₃ = 2, a₇ = 4. 4d = 2, so d = 1/2 and a = 2 − 2(1/2) = 1. S₁₆ = 8[2(1) + 15(1/2)] = 8 × 9.5 = 76.\nCase 2: a₃ = 4, a₇ = 2. 4d = −2, so d = −1/2 and a = 5. S₁₆ = 8[10 + 15(−1/2)] = 8 × 2.5 = 20.\nThe sum is 76 or 20.",
+     "sources": [
+      "pyq-2025-30-3-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-05-025",
+     "marks": 5,
+     "type": "long",
+     "q": "The minimum age of children eligible to participate in a painting competition is 8 years. The age of the youngest boy was 8 years and the ages of the participants, when seated in order of age, have a common difference of 4 months. If the sum of the ages of all the participants is 168 years, find the age of the eldest participant.",
+     "answer": "a = 8 years, d = 4 months = 1/3 year, Sₙ = 168.\n(n/2)[16 + (n − 1)/3] = 168\nn(48 + n − 1)/6 = 168, so n² + 47n − 1008 = 0.\nD = 2209 + 4032 = 6241 = 79², so n = (−47 + 79)/2 = 16.\nEldest age = a + 15d = 8 + 15/3 = 13 years.",
+     "sources": [
+      "pyq-2025-30-3-1"
+     ],
+     "asked": 1
+    }
+   ]
+  },
+  {
+   "no": 6,
+   "title": "Triangles",
+   "questions": [
+    {
+     "id": "10-math-06-001",
+     "marks": 1,
+     "type": "mcq",
+     "q": "If ∆ABC ~ ∆DEF, AB = 6 cm, DE = 9 cm, EF = 6 cm and FD = 12 cm, then the perimeter of ∆ABC is",
+     "options": [
+      "(A) 28 cm",
+      "(B) 28.5 cm",
+      "(C) 18 cm",
+      "(D) 23 cm"
+     ],
+     "answer": "(C) 18 cm\nPerimeter of ∆DEF = 9 + 6 + 12 = 27 cm.\nRatio of similarity AB/DE = 6/9 = 2/3, so perimeter of ∆ABC = (2/3) × 27 = 18 cm.",
+     "sources": [
+      "sqp-2025-26"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-06-002",
+     "marks": 1,
+     "type": "mcq",
+     "q": "∆ABC ~ ∆PQR. If AM and PN are altitudes of ∆ABC and ∆PQR respectively and AB² : PQ² = 4 : 9, then AM : PN =",
+     "options": [
+      "(a) 3:2",
+      "(b) 16:81",
+      "(c) 4:9",
+      "(d) 2:3"
+     ],
+     "answer": "(d) 2:3\nAB/PQ = 2/3. In similar triangles corresponding altitudes are in the same ratio as the sides, so AM : PN = 2 : 3.",
+     "sources": [
+      "sqp-2021-22-t1",
+      "sqp-2022-23"
+     ],
+     "asked": 2
+    },
+    {
+     "id": "10-math-06-003",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Raina is 1.5 m tall. At an instant, her shadow is 1.8 m long. At the same instant, the shadow of a pole is 9 m long. How tall is the pole?",
+     "options": [
+      "(A) 6.5 m",
+      "(B) 7.5 m",
+      "(C) 8.5 m",
+      "(D) 6.2 m"
+     ],
+     "answer": "(B) 7.5 m\nThe triangles are similar, so pole/9 = 1.5/1.8.\nPole = 9 × 1.5/1.8 = 7.5 m.",
+     "sources": [
+      "comp-2025-30-s-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-06-004",
+     "marks": 1,
+     "type": "mcq",
+     "q": "In triangles ABC and DEF, ∠B = ∠E, ∠F = ∠C and AB = 3DE. Then, the two triangles are",
+     "options": [
+      "(A) congruent but not similar",
+      "(B) congruent as well as similar",
+      "(C) neither congruent nor similar",
+      "(D) similar but not congruent"
+     ],
+     "answer": "(D) similar but not congruent\nTwo pairs of equal angles give similarity by AA.\nThe corresponding sides AB and DE are in the ratio 3:1, so the triangles are not the same size and not congruent.",
+     "sources": [
+      "pyq-2025-30-1-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-06-005",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Which of the following statements is incorrect?",
+     "options": [
+      "(A) Two congruent figures are always similar.",
+      "(B) A square and a rhombus of the same area are always similar.",
+      "(C) Two equilateral triangles are always similar.",
+      "(D) Two similar triangles need not be congruent."
+     ],
+     "answer": "(B)\nA rhombus need not have right angles, so it is not similar to a square even if the areas are equal. The other statements are true.",
+     "sources": [
+      "pyq-2025-30-2-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-06-006",
+     "marks": 1,
+     "type": "assertion-reason",
+     "q": "Assertion (A): A ladder leaning against a wall stands at a horizontal distance of 6 m from the wall. If the height of the wall up to which the ladder reaches is 8 m, then the length of the ladder is 10 m.\nReason (R): The ladder makes an angle of 60° with the ground.\n(A) Both A and R are true and R is the correct explanation of A.\n(B) Both A and R are true but R is not the correct explanation of A.\n(C) A is true but R is false.\n(D) A is false but R is true.",
+     "answer": "(C)\nLength = √(6² + 8²) = 10 m, so A is true. tan θ = 8/6 gives θ ≈ 53°, not 60°, so R is false.",
+     "sources": [
+      "pyq-2025-30-3-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-06-007",
+     "marks": 1,
+     "type": "mcq",
+     "q": "The perimeters of two similar triangles ABC and PQR are 56 cm and 48 cm respectively. PQ/AB is equal to",
+     "options": [
+      "(A) 7/8",
+      "(B) 6/7",
+      "(C) 7/6",
+      "(D) 8/7"
+     ],
+     "answer": "(B) 6/7\nIn similar triangles the ratio of corresponding sides equals the ratio of perimeters.\nPQ/AB = 48/56 = 6/7.",
+     "sources": [
+      "pyq-2024-30-2-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-06-008",
+     "marks": 1,
+     "type": "mcq",
+     "q": "AB and CD are two chords of a circle intersecting at P. Choose the correct statement from the following:",
+     "options": [
+      "(A) ∆ADP ~ ∆CBA",
+      "(B) ∆ADP ~ ∆BPC",
+      "(C) ∆ADP ~ ∆BCP",
+      "(D) ∆ADP ~ ∆CBP"
+     ],
+     "answer": "(D) ∆ADP ~ ∆CBP\n∠DAP = ∠DAB = ∠DCB = ∠PCB (angles in the same segment).\n∠ADP = ∠ADC = ∠ABC = ∠PBC (angles in the same segment).\nSo ∆ADP ~ ∆CBP by AA, with A ↔ C, D ↔ B, P ↔ P.",
+     "sources": [
+      "pyq-2024-30-2-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-06-009",
+     "marks": 2,
+     "type": "very-short",
+     "q": "If AP and DQ are medians of triangles ABC and DEF respectively, where ∆ABC ~ ∆DEF, prove that AB/DE = AP/DQ.",
+     "answer": "∆ABC ~ ∆DEF, so AB/DE = BC/EF and ∠B = ∠E.\nP and Q are mid-points of BC and EF, so BP/EQ = (BC/2)/(EF/2) = BC/EF = AB/DE.\nIn ∆ABP and ∆DEQ: AB/DE = BP/EQ and ∠B = ∠E, so ∆ABP ~ ∆DEQ (SAS).\nHence AB/DE = AP/DQ.",
+     "sources": [
+      "sqp-2025-26"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-06-010",
+     "marks": 2,
+     "type": "very-short",
+     "q": "In ∆ABC with AB = AC, E is a point on side CB produced. If AD ⊥ BC and EF ⊥ AC, prove that ∆ABD ~ ∆ECF. [Figure: D is the foot of the perpendicular from A on BC, F is the foot of the perpendicular from E on AC.]",
+     "answer": "AB = AC, so ∠ABD = ∠ACB = ∠ECF.\n∠ADB = ∠EFC = 90°.\nBy AA similarity, ∆ABD ~ ∆ECF.",
+     "sources": [
+      "comp-2023-30-c-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-06-011",
+     "marks": 2,
+     "type": "very-short",
+     "q": "ABCD is a parallelogram. Point P divides AB in the ratio 2:3 and point Q divides DC in the ratio 4:1. Prove that OC is half of OA. [Figure: O is the point where AC meets PQ.]",
+     "answer": "AB = DC = a. AP = (2/5)a. DQ : QC = 4 : 1 so QC = (1/5)a.\nAP ∥ QC (AB ∥ DC), so ∆APO ~ ∆CQO (AA).\nAO/OC = AP/CQ = (2a/5)/(a/5) = 2.\nSo OC = OA/2.",
+     "sources": [
+      "sqp-2023-24"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-06-012",
+     "marks": 2,
+     "type": "very-short",
+     "q": "If ∆ABC ~ ∆PQR in which AB = 6 cm, BC = 4 cm, AC = 8 cm and PR = 6 cm, then find the length of (PQ + QR).",
+     "answer": "∆ABC ~ ∆PQR, so AB/PQ = BC/QR = AC/PR = 8/6 = 4/3.\nPQ = 6 × 3/4 = 4.5 cm and QR = 4 × 3/4 = 3 cm.\nPQ + QR = 7.5 cm.",
+     "sources": [
+      "pyq-2025-30-1-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-06-013",
+     "marks": 2,
+     "type": "very-short",
+     "q": "D is a point on the side BC of ∆ABC such that ∠ADC = ∠BAC. Show that CA² = CD · CB.",
+     "answer": "In ∆CAD and ∆CBA: ∠C is common and ∠ADC = ∠BAC (given).\nSo ∆CDA ~ ∆CAB (AA).\nCA/CB = CD/CA\nHence CA² = CD · CB.",
+     "sources": [
+      "pyq-2025-30-2-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-06-014",
+     "marks": 2,
+     "type": "very-short",
+     "q": "Lines AB and CD intersect at O and OA · OB = OC · OD. Show that ∠A = ∠C and ∠B = ∠D.",
+     "answer": "OA · OB = OC · OD gives OA/OC = OD/OB, i.e. OA/OD = OC/OB.\n∠AOD = ∠COB (vertically opposite angles).\nSo ∆AOD ~ ∆COB (SAS).\nHence ∠A = ∠C and ∠D = ∠B.",
+     "sources": [
+      "pyq-2025-30-2-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-06-015",
+     "marks": 3,
+     "type": "short",
+     "q": "In ∆ABC, D, E and F are the mid-points of BC, CA and AB respectively. Prove that ∆FBD ~ ∆DEF and ∆DEF ~ ∆ABC.",
+     "answer": "By the mid-point theorem EF ∥ BC, DF ∥ AC and DE ∥ AB.\nSo BDEF is a parallelogram: ∠B = ∠FED and ∠BFD = ∠FDE.\nHence ∆FBD ~ ∆DEF (AA).\nAlso DCEF is a parallelogram, so ∠C = ∠DFE, and AFDE is a parallelogram, so ∠A = ∠FDE.\nHence ∆DEF ~ ∆ABC (AA).",
+     "sources": [
+      "sqp-2024-25"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-06-016",
+     "marks": 3,
+     "type": "short",
+     "q": "In ∆ABC, P and Q are points on AB and AC respectively such that PQ ∥ BC. Prove that the median AD drawn from A to BC bisects PQ.",
+     "answer": "Let AD meet PQ at R.\nPR ∥ BD, so ∆APR ~ ∆ABD and PR/BD = AR/AD ... (i)\nRQ ∥ DC, so ∆ARQ ~ ∆ADC and RQ/DC = AR/AD ... (ii)\nFrom (i) and (ii): PR/BD = RQ/DC. Since BD = DC (AD is a median), PR = RQ.\nHence AD bisects PQ.",
+     "sources": [
+      "sqp-2024-25"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-06-017",
+     "marks": 3,
+     "type": "short",
+     "q": "State and prove the Basic Proportionality Theorem.",
+     "answer": "Theorem: If a line is drawn parallel to one side of a triangle to intersect the other two sides in distinct points, it divides the two sides in the same ratio.\nGiven: ∆ABC with DE ∥ BC, D on AB and E on AC. To prove: AD/DB = AE/EC.\nJoin BE and CD. Draw EM ⊥ AB and DN ⊥ AC.\nar(ADE)/ar(BDE) = (½·AD·EM)/(½·DB·EM) = AD/DB.\nar(ADE)/ar(CDE) = (½·AE·DN)/(½·EC·DN) = AE/EC.\n∆BDE and ∆CDE are on the same base DE between the same parallels DE and BC, so ar(BDE) = ar(CDE).\nHence AD/DB = AE/EC.",
+     "sources": [
+      "comp-2023-30-c-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-06-018",
+     "marks": 4,
+     "type": "case-based",
+     "q": "A cabinet is designed with triangles. The largest triangle is ∆ABC and the smallest one with the shelf is ∆DEF. Point P lies on DE and Q lies on DF, with PQ ∥ EF.\n(i) Show that ∆DPQ ~ ∆DEF.\n(ii) If DP = 50 cm and PE = 70 cm, find PQ/EF.\n(iii) If 2AB = 5DE and ∆ABC ~ ∆DEF, show that perimeter of ∆ABC / perimeter of ∆DEF is constant.",
+     "answer": "(i) PQ ∥ EF, so ∠DPQ = ∠DEF (corresponding angles) and ∠D is common. By AA, ∆DPQ ~ ∆DEF.\n(ii) PQ/EF = DP/DE = 50/(50 + 70) = 50/120 = 5/12.\n(iii) The ratio of perimeters of similar triangles equals the ratio of corresponding sides.\nPerimeter ABC / perimeter DEF = AB/DE = 5/2 (from 2AB = 5DE), which is a constant.\n(Alternative part: with medians AM and DN, ∠B = ∠E and AB/DE = BM/EN, so ∆ABM ~ ∆DEN by SAS.)",
+     "sources": [
+      "sqp-2024-25"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-06-019",
+     "marks": 5,
+     "type": "long",
+     "q": "Prove that if a line is drawn parallel to one side of a triangle to intersect the other two sides in distinct points, the other two sides are divided in the same ratio. Hence, in ∆PQR, a line ℓ intersects the sides PQ and PR at L and M respectively such that LM ∥ QR. If PL = 5.7 cm, PQ = 15.2 cm and MR = 5.5 cm, find the length of PM.",
+     "answer": "Proof (BPT): In ∆ABC let DE ∥ BC. Join BE and CD, and draw EM ⊥ AB, DN ⊥ AC.\nar(ADE)/ar(BDE) = AD/DB and ar(ADE)/ar(CDE) = AE/EC.\nar(BDE) = ar(CDE) (same base DE, between parallels DE and BC).\nSo AD/DB = AE/EC.\nApplication: LM ∥ QR, so PL/PQ = PM/PR. Let PM = x, so PR = x + 5.5.\n5.7/15.2 = x/(x + 5.5)\n5.7(x + 5.5) = 15.2x\n31.35 = 9.5x, so x = 3.3.\nPM = 3.3 cm.",
+     "sources": [
+      "sqp-2025-26"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-06-020",
+     "marks": 5,
+     "type": "long",
+     "q": "Prove that if a line is drawn parallel to one side of a triangle intersecting the other two sides in distinct points, then the other two sides are divided in the same ratio. Using this theorem, prove that a line through the point of intersection of the diagonals and parallel to the base of a trapezium divides the non-parallel sides in the same ratio.",
+     "answer": "BPT: In ∆ABC, DE ∥ BC. Join BE, CD; draw EM ⊥ AB, DN ⊥ AC.\nar(ADE)/ar(BDE) = AD/DB, ar(ADE)/ar(CDE) = AE/EC, and ar(BDE) = ar(CDE) (same base, same parallels).\nTherefore AD/DB = AE/EC.\nTrapezium ABCD with AB ∥ DC; diagonals meet at O; EF ∥ AB through O with E on AD and F on BC.\nIn ∆ADC, EO ∥ DC, so AE/ED = AO/OC ... (i)\nIn ∆ABC, OF ∥ AB, so BF/FC = AO/OC ... (ii)\nFrom (i) and (ii): AE/ED = BF/FC.\nSo the line divides the non-parallel sides in the same ratio.",
+     "sources": [
+      "sqp-2022-23"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-06-021",
+     "marks": 5,
+     "type": "long",
+     "q": "In the figure, MNOP is a trapezium with MN ∥ PO and PO = 2MN. A line segment FE drawn parallel to MN intersects MP at F and NO at E such that NE/EO = 3/4. Diagonal PN intersects FE at X. Prove that 7FE = 10MN.",
+     "answer": "FE ∥ MN ∥ PO.\nIn ∆NPO, XE ∥ PO, so NX/NP = NE/NO = 3/7 and XE/PO = 3/7.\nXE = (3/7)PO = (3/7)(2MN) = (6/7)MN.\nIn ∆PNM, FX ∥ MN, so PX/PN = 1 − 3/7 = 4/7 and FX/MN = 4/7.\nFX = (4/7)MN.\nFE = FX + XE = (4/7 + 6/7)MN = (10/7)MN.\nHence 7FE = 10MN.",
+     "sources": [
+      "comp-2025-30-s-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-06-022",
+     "marks": 5,
+     "type": "long",
+     "q": "The diagonal BD of a parallelogram ABCD intersects the line segment AE at the point F, where E is any point on the side BC. Prove that DF × EF = FB × FA.",
+     "answer": "AD ∥ BE (opposite sides of the parallelogram), so ∠FAD = ∠FEB and ∠FDA = ∠FBE (alternate angles).\nHence ∆AFD ~ ∆EFB (AA).\nAF/EF = DF/FB\nSo AF × FB = DF × EF, i.e. DF × EF = FB × FA.",
+     "sources": [
+      "pyq-2025-30-1-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-06-023",
+     "marks": 5,
+     "type": "long",
+     "q": "In ∆ABC, if AD ⊥ BC and AD² = BD × DC, then prove that ∠BAC = 90°.",
+     "answer": "AD² = BD × DC gives BD/AD = AD/DC.\nIn ∆ADB and ∆CDA: ∠ADB = ∠CDA = 90° and BD/AD = AD/DC, so ∆ADB ~ ∆CDA (SAS).\nTherefore ∠BAD = ∠ACD.\nIn right ∆ADC, ∠DAC + ∠ACD = 90°.\n∠BAC = ∠BAD + ∠DAC = ∠ACD + ∠DAC = 90°.",
+     "sources": [
+      "pyq-2025-30-1-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-06-024",
+     "marks": 5,
+     "type": "long",
+     "q": "Sides AB and AC and median AD of ∆ABC are respectively proportional to sides PQ and PR and median PM of another triangle PQR. Show that ∆ABC ~ ∆PQR.",
+     "answer": "Given AB/PQ = AC/PR = AD/PM.\nProduce AD to E so that AD = DE, and produce PM to N so that PM = MN. Join BE, CE, QN, RN.\nThe diagonals of ABEC bisect each other, so ABEC is a parallelogram and BE = AC. Similarly QN = PR.\nAB/PQ = BE/QN = AE/PN (since AE = 2AD and PN = 2PM).\nSo ∆ABE ~ ∆PQN (SSS), giving ∠BAE = ∠QPN.\nSimilarly ∆ACE ~ ∆PRN, giving ∠CAE = ∠RPN.\nAdding: ∠BAC = ∠QPR.\nWith AB/PQ = AC/PR, ∆ABC ~ ∆PQR (SAS).",
+     "sources": [
+      "pyq-2024-30-2-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-06-025",
+     "marks": 5,
+     "type": "long",
+     "q": "Prove that if a line is drawn parallel to one side of a triangle to intersect the other two sides in distinct points, then the other two sides are divided in the same ratio.",
+     "answer": "Given: ∆ABC with DE ∥ BC, D on AB and E on AC. To prove: AD/DB = AE/EC.\nJoin BE and CD. Draw EM ⊥ AB and DN ⊥ AC.\nar(ADE)/ar(BDE) = (½·AD·EM)/(½·DB·EM) = AD/DB.\nar(ADE)/ar(CDE) = (½·AE·DN)/(½·EC·DN) = AE/EC.\n∆BDE and ∆CDE are on the same base DE and between the same parallels DE and BC, so ar(BDE) = ar(CDE).\nTherefore AD/DB = AE/EC.",
+     "sources": [
+      "pyq-2024-30-2-1"
+     ],
+     "asked": 1
+    }
+   ]
+  },
+  {
+   "no": 7,
+   "title": "Coordinate Geometry",
+   "questions": [
+    {
+     "id": "10-math-07-001",
+     "marks": 1,
+     "type": "mcq",
+     "q": "The shortest distance (in units) of the point (2, 3) from the y-axis is",
+     "options": [
+      "(A) 2",
+      "(B) 3",
+      "(C) 5",
+      "(D) 1"
+     ],
+     "answer": "(A) 2\nThe distance of a point from the y-axis is the absolute value of its x-coordinate, which is 2.",
+     "sources": [
+      "sqp-2025-26"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-07-002",
+     "marks": 1,
+     "type": "mcq",
+     "q": "The points A(9, 0), B(9, −6), C(−9, 0) and D(−9, 6) are the vertices of a",
+     "options": [
+      "(A) square",
+      "(B) rectangle",
+      "(C) parallelogram",
+      "(D) trapezium"
+     ],
+     "answer": "(C) parallelogram\nAB = √(0 + 36) = 6 and CD = √(0 + 36) = 6. BC = √(324 + 36) = √360 and DA = √(324 + 36) = √360.\nBoth pairs of opposite sides are equal. The diagonals AC = 18 and BD = √(324 + 144) = √468 are unequal, so it is not a rectangle. Hence a parallelogram.",
+     "sources": [
+      "sqp-2025-26"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-07-003",
+     "marks": 1,
+     "type": "mcq",
+     "q": "The point on the x-axis nearest to the point (−4, −5) is",
+     "options": [
+      "A) (0, 0)",
+      "B) (−4, 0)",
+      "C) (−5, 0)",
+      "D) (√41, 0)"
+     ],
+     "answer": "B) (−4, 0)\nThe nearest point on the x-axis is the foot of the perpendicular from (−4, −5), which has the same x-coordinate and y = 0.",
+     "sources": [
+      "sqp-2024-25"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-07-004",
+     "marks": 1,
+     "type": "mcq",
+     "q": "A point on the x-axis divides the line segment joining the points A(2, −3) and B(5, 6) in the ratio 1:2. The point is",
+     "options": [
+      "A) (4, 0)",
+      "B) (7/2, 3/2)",
+      "C) (3, 0)",
+      "D) (0, 3)"
+     ],
+     "answer": "C) (3, 0)\nPoint = ((1×5 + 2×2)/3, (1×6 + 2×(−3))/3) = (9/3, 0) = (3, 0).",
+     "sources": [
+      "sqp-2024-25"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-07-005",
+     "marks": 1,
+     "type": "mcq",
+     "q": "A(−4, 5) and C(8, 2) are two opposite vertices of a parallelogram ABCD. Its diagonals intersect at P(a, b). The relation between a and b is",
+     "options": [
+      "(A) b = a − 1.5",
+      "(B) b = a + 1.5",
+      "(C) b = a − 4.5",
+      "(D) b = a + 4.5"
+     ],
+     "answer": "(B) b = a + 1.5\nP is the mid-point of AC = ((−4 + 8)/2, (5 + 2)/2) = (2, 3.5).\nSo a = 2 and b = 3.5 = a + 1.5.",
+     "sources": [
+      "comp-2025-30-s-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-07-006",
+     "marks": 1,
+     "type": "mcq",
+     "q": "The mid-point of the line segment joining the points P(−4, 5) and Q(4, 6) lies on",
+     "options": [
+      "(A) x-axis",
+      "(B) y-axis",
+      "(C) origin",
+      "(D) neither x-axis nor y-axis"
+     ],
+     "answer": "(B) y-axis\nMid-point = ((−4 + 4)/2, (5 + 6)/2) = (0, 5.5). Its x-coordinate is 0, so it lies on the y-axis.",
+     "sources": [
+      "pyq-2025-30-1-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-07-007",
+     "marks": 1,
+     "type": "mcq",
+     "q": "The coordinates of the end points of a diameter of a circle are (5, −2) and (5, 2). The length of the radius of the circle is",
+     "options": [
+      "(A) ± 2",
+      "(B) ± 4",
+      "(C) 4",
+      "(D) 2"
+     ],
+     "answer": "(D) 2\nDiameter = distance between the points = √(0 + 16) = 4.\nRadius = 4/2 = 2 (a length cannot be negative).",
+     "sources": [
+      "pyq-2025-30-2-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-07-008",
+     "marks": 1,
+     "type": "mcq",
+     "q": "The points (−5, 0), (5, 0) and (0, 4) are the vertices of a triangle which is a/an",
+     "options": [
+      "(A) right-angled triangle",
+      "(B) isosceles triangle",
+      "(C) equilateral triangle",
+      "(D) scalene triangle"
+     ],
+     "answer": "(B) isosceles triangle\nSides: √(100) = 10, √(25 + 16) = √41 and √(25 + 16) = √41.\nTwo sides are equal. It is not equilateral, and 41 + 41 ≠ 100 so it is not right-angled.",
+     "sources": [
+      "pyq-2025-30-2-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-07-009",
+     "marks": 1,
+     "type": "mcq",
+     "q": "The equation of a line parallel to the x-axis and at a distance of 3 units below the x-axis is",
+     "options": [
+      "(A) x = 3",
+      "(B) x = −3",
+      "(C) y = 3",
+      "(D) y = −3"
+     ],
+     "answer": "(D) y = −3\nA line parallel to the x-axis has the form y = constant. Below the x-axis the y-values are negative, so y = −3.",
+     "sources": [
+      "pyq-2025-30-2-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-07-010",
+     "marks": 1,
+     "type": "mcq",
+     "q": "AOBC is a rectangle whose three vertices are A(0, 2), O(0, 0) and B(4, 0). The square of the length of its diagonal is equal to",
+     "options": [
+      "(A) 36",
+      "(B) 20",
+      "(C) 16",
+      "(D) 4"
+     ],
+     "answer": "(B) 20\nThe diagonal AB has length √(4² + 2²) = √20.\nIts square is 20.",
+     "sources": [
+      "pyq-2025-30-3-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-07-011",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Point P divides the line segment joining the points A(4, −5) and B(1, 2) in the ratio 5:2. The co-ordinates of point P are",
+     "options": [
+      "(A) (5/2, −3/2)",
+      "(B) (11/7, 0)",
+      "(C) (13/7, 0)",
+      "(D) (0, 13/7)"
+     ],
+     "answer": "(C) (13/7, 0)\nx = (5×1 + 2×4)/7 = 13/7 and y = (5×2 + 2×(−5))/7 = 0.",
+     "sources": [
+      "pyq-2024-30-2-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-07-012",
+     "marks": 2,
+     "type": "very-short",
+     "q": "Find the point(s) on the x-axis which is at a distance of √41 units from the point (8, −5).",
+     "answer": "Let the point be (x, 0).\n√((8 − x)² + 25) = √41\n(8 − x)² = 16, so 8 − x = ±4.\nx = 4 or x = 12.\nThe points are (4, 0) and (12, 0).",
+     "sources": [
+      "sqp-2024-25"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-07-013",
+     "marks": 2,
+     "type": "very-short",
+     "q": "Show that the points A(−5, 6), B(3, 0) and C(9, 8) are the vertices of an isosceles triangle.",
+     "answer": "AB = √((3 + 5)² + (0 − 6)²) = √100 = 10\nBC = √((9 − 3)² + (8 − 0)²) = √100 = 10\nAC = √((9 + 5)² + (8 − 6)²) = √200 = 10√2\nAB = BC, so ∆ABC is isosceles.",
+     "sources": [
+      "sqp-2024-25"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-07-014",
+     "marks": 2,
+     "type": "very-short",
+     "q": "Prove that A(4, 3), B(6, 4), C(5, 6), D(3, 5) are the vertices of a square ABCD.",
+     "answer": "AB = √(4 + 1) = √5, BC = √(1 + 4) = √5, CD = √(4 + 1) = √5, DA = √(1 + 4) = √5.\nAll four sides are equal.\nDiagonals: AC = √(1 + 9) = √10 and BD = √(9 + 1) = √10, so the diagonals are equal.\nA quadrilateral with equal sides and equal diagonals is a square.",
+     "sources": [
+      "comp-2023-30-c-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-07-015",
+     "marks": 2,
+     "type": "very-short",
+     "q": "Find the ratio in which the point (−1, k) divides the line segment joining the points (−3, 10) and (6, −8). Hence find the value of k.",
+     "answer": "Let the ratio be m : n.\nx-coordinate: (6m − 3n)/(m + n) = −1, so 6m − 3n = −m − n and 7m = 2n, giving m : n = 2 : 7.\nk = (m(−8) + n(10))/(m + n) = (−16 + 70)/9 = 6.\nRatio = 2 : 7 and k = 6.",
+     "sources": [
+      "comp-2023-30-c-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-07-016",
+     "marks": 2,
+     "type": "very-short",
+     "q": "M is a point on the y-axis at a distance of 4 units from the x-axis and lies below the x-axis. Find the distance of M from the point Q(5, 1).",
+     "answer": "M = (0, −4).\nMQ = √((5 − 0)² + (1 + 4)²) = √(25 + 25) = √50 = 5√2 units.",
+     "sources": [
+      "comp-2025-30-s-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-07-017",
+     "marks": 2,
+     "type": "very-short",
+     "q": "The coordinates of the centre of a circle are (2a, a − 7). Find the value(s) of a if the circle passes through the point (11, −9) and has diameter 10√2 units.",
+     "answer": "Radius = 5√2, so r² = 50.\n(11 − 2a)² + (−9 − a + 7)² = 50\n(11 − 2a)² + (a + 2)² = 50\n121 − 44a + 4a² + a² + 4a + 4 = 50\n5a² − 40a + 75 = 0, so a² − 8a + 15 = 0.\n(a − 3)(a − 5) = 0, so a = 3 or a = 5.",
+     "sources": [
+      "pyq-2025-30-1-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-07-018",
+     "marks": 2,
+     "type": "very-short",
+     "q": "Find the type of triangle ABC formed whose vertices are A(1, 0), B(−5, 0) and C(−2, 5).",
+     "answer": "AB = √(36 + 0) = 6\nBC = √((−2 + 5)² + 5²) = √34\nAC = √((−2 − 1)² + 5²) = √34\nBC = AC, so ∆ABC is an isosceles triangle.",
+     "sources": [
+      "pyq-2024-30-2-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-07-019",
+     "marks": 2,
+     "type": "very-short",
+     "q": "In what ratio is the line segment joining the points (3, −5) and (−1, 6) divided by the line y = x?",
+     "answer": "Let the ratio be k : 1. The point is ((−k + 3)/(k + 1), (6k − 5)/(k + 1)).\nIt lies on y = x: 3 − k = 6k − 5, so 7k = 8 and k = 8/7.\nThe ratio is 8 : 7.",
+     "sources": [
+      "pyq-2024-30-2-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-07-020",
+     "marks": 2,
+     "type": "very-short",
+     "q": "A(3, 0), B(6, 4) and C(−1, 3) are vertices of a triangle ABC. Find the length of its median BE.",
+     "answer": "E is the mid-point of AC = ((3 − 1)/2, (0 + 3)/2) = (1, 3/2).\nBE = √((6 − 1)² + (4 − 3/2)²) = √(25 + 25/4) = √(125/4) = 5√5/2 units.",
+     "sources": [
+      "pyq-2024-30-2-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-07-021",
+     "marks": 3,
+     "type": "short",
+     "q": "Find the ratio in which the y-axis divides the line segment joining the points (5, −6) and (−1, −4). Also find the point of intersection.",
+     "answer": "On the y-axis x = 0. Let the ratio be k : 1.\nx = (k(−1) + 1(5))/(k + 1) = 0, so k = 5. The ratio is 5 : 1.\ny = (5(−4) + 1(−6))/6 = −26/6 = −13/3.\nThe point of intersection is (0, −13/3).",
+     "sources": [
+      "pyq-2025-30-1-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-07-022",
+     "marks": 3,
+     "type": "short",
+     "q": "If the mid-point of the line segment joining the points A(3, 4) and B(k, 6) is P(x, y) and x + y − 10 = 0, then find the value of k.",
+     "answer": "P = ((3 + k)/2, (4 + 6)/2) = ((3 + k)/2, 5).\nx + y − 10 = 0 gives (3 + k)/2 + 5 − 10 = 0.\n(3 + k)/2 = 5, so 3 + k = 10 and k = 7.",
+     "sources": [
+      "pyq-2025-30-2-1",
+      "pyq-2025-30-3-1"
+     ],
+     "asked": 2
+    },
+    {
+     "id": "10-math-07-023",
+     "marks": 3,
+     "type": "short",
+     "q": "Find the coordinates of the points which divide the line segment joining A(−2, 2) and B(2, 8) into four equal parts.",
+     "answer": "Let the points be P, Q, R from A. Q is the mid-point of AB: Q = (0, 5).\nP is the mid-point of AQ: P = ((−2 + 0)/2, (2 + 5)/2) = (−1, 7/2).\nR is the mid-point of QB: R = ((0 + 2)/2, (5 + 8)/2) = (1, 13/2).\nThe points are (−1, 7/2), (0, 5) and (1, 13/2).",
+     "sources": [
+      "pyq-2025-30-3-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-07-024",
+     "marks": 4,
+     "type": "case-based",
+     "q": "A group of class X students goes on a picnic. The positions of three friends Aman, Kirti and Chahat are P(2, 5), Q(4, 4) and R(8, 3).\n(i) Find the distance between P and R.\n(ii) Is Q the mid-point of PR? Justify by finding the mid-point of PR.\n(iii) Find the point on the x-axis which is equidistant from P and Q.",
+     "answer": "(i) PR = √((8 − 2)² + (3 − 5)²) = √(36 + 4) = 2√10 units.\n(ii) Mid-point of PR = ((2 + 8)/2, (5 + 3)/2) = (5, 4). Q = (4, 4) ≠ (5, 4), so Q is not the mid-point of PR.\n(iii) Let the point be (x, 0). √((2 − x)² + 25) = √((4 − x)² + 16)\n4 − 4x + x² + 25 = 16 − 8x + x² + 16, so 4x = 3 and x = 3/4.\nThe point is (3/4, 0).\n(Alternative part: S dividing PQ in the ratio 2:3 is ((2×4 + 3×2)/5, (2×4 + 3×5)/5) = (14/5, 23/5).)",
+     "sources": [
+      "sqp-2025-26"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-07-025",
+     "marks": 4,
+     "type": "case-based",
+     "q": "Tharunya's father represents the positions of football players as points on a coordinate plane.\n(i) At an instance, the midfielders and forward formed a parallelogram. Find the position of the central midfielder D if the other players forming the parallelogram are A(1, 2), B(4, 3) and C(6, 6).\n(ii) Check if the Goal keeper G(−3, 5), Sweeper H(3, 1) and Wing-back K(0, 3) fall on the same straight line.\n(iii) If Defensive midfielder A(1, 4), Attacking midfielder B(2, −3) and Striker E(a, b) lie on the same straight line and B is equidistant from A and E, find the position of E.",
+     "answer": "(i) Diagonals AC and BD bisect each other: mid-point of AC = (7/2, 4) = ((4 + a)/2, (3 + b)/2).\n4 + a = 7 and 3 + b = 8, so D = (3, 5).\n(ii) GH = √(36 + 16) = 2√13, GK = √(9 + 4) = √13, HK = √(9 + 4) = √13.\nGK + HK = GH, so G, K, H are collinear (K is the mid-point of GH).\n(iii) B is equidistant from A and E and the three are collinear, so B is the mid-point of AE.\n(1 + a)/2 = 2 gives a = 3; (4 + b)/2 = −3 gives b = −10.\nE = (3, −10).",
+     "sources": [
+      "sqp-2023-24"
+     ],
+     "asked": 1
+    }
+   ]
+  },
+  {
+   "no": 8,
+   "title": "Introduction to Trigonometry",
+   "questions": [
+    {
+     "id": "10-math-08-001",
+     "marks": 2,
+     "type": "very-short",
+     "q": "If sin(A + B) = 1 and cos(A − B) = √3/2, 0° < A, B < 90°, find the measure of angles A and B.",
+     "answer": "sin(A + B) = 1 = sin 90°, so A + B = 90°.\ncos(A − B) = √3/2 = cos 30°, so A − B = 30°.\nAdding: 2A = 120°, so A = 60° and B = 30°.",
+     "sources": [
+      "sqp-2025-26",
+      "sqp-2022-23"
+     ],
+     "asked": 2
+    },
+    {
+     "id": "10-math-08-002",
+     "marks": 2,
+     "type": "very-short",
+     "q": "Evaluate: (2 sin²60° − tan²30°)/sec²45°",
+     "answer": "sin 60° = √3/2, tan 30° = 1/√3, sec 45° = √2.\nNumerator = 2 × 3/4 − 1/3 = 3/2 − 1/3 = 7/6.\nDenominator = (√2)² = 2.\nValue = (7/6)/2 = 7/12.",
+     "sources": [
+      "sqp-2024-25"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-08-003",
+     "marks": 2,
+     "type": "very-short",
+     "q": "If tan(A + B) = √3 and tan(A − B) = 1/√3, 0° < A + B < 90°, A > B, find A and B.",
+     "answer": "tan(A + B) = √3 gives A + B = 60°.\ntan(A − B) = 1/√3 gives A − B = 30°.\nAdding: 2A = 90°, so A = 45°. Then B = 15°.",
+     "sources": [
+      "sqp-2023-24"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-08-004",
+     "marks": 2,
+     "type": "very-short",
+     "q": "Find the value of x if 2 cosec²30° + x sin²60° − (3/4) tan²30° = 10.",
+     "answer": "cosec 30° = 2, sin 60° = √3/2, tan 30° = 1/√3.\n2(4) + x(3/4) − (3/4)(1/3) = 10\n8 + 3x/4 − 1/4 = 10\n3x/4 = 9/4, so x = 3.",
+     "sources": [
+      "sqp-2023-24"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-08-005",
+     "marks": 2,
+     "type": "very-short",
+     "q": "Find an acute angle θ when (cos θ − sin θ)/(cos θ + sin θ) = (1 − √3)/(1 + √3).",
+     "answer": "Divide the numerator and denominator on the left by cos θ: (1 − tan θ)/(1 + tan θ) = (1 − √3)/(1 + √3).\nComparing, tan θ = √3.\nHence θ = 60°.",
+     "sources": [
+      "sqp-2022-23"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-08-006",
+     "marks": 2,
+     "type": "very-short",
+     "q": "If sin(2A + 3B) = 1 and cos(2A − 3B) = √3/2, 0° < 2A + 3B ≤ 90°, A > B, then find A and B.",
+     "answer": "sin(2A + 3B) = 1 gives 2A + 3B = 90°.\ncos(2A − 3B) = √3/2 gives 2A − 3B = 30°.\nAdding: 4A = 120°, so A = 30°.\nThen 3B = 90° − 60° = 30°, so B = 10°.",
+     "sources": [
+      "comp-2025-30-s-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-08-007",
+     "marks": 2,
+     "type": "very-short",
+     "q": "If x cos 60° + y cos 0° + sin 30° − cot 45° = 5, then find the value of x + 2y.",
+     "answer": "x(1/2) + y(1) + 1/2 − 1 = 5\nx/2 + y = 5.5\nMultiply by 2: x + 2y = 11.",
+     "sources": [
+      "pyq-2025-30-1-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-08-008",
+     "marks": 2,
+     "type": "very-short",
+     "q": "Evaluate: tan²60°/(sin²60° + cos²30°)",
+     "answer": "tan²60° = 3, sin²60° = 3/4 and cos²30° = 3/4.\nDenominator = 3/4 + 3/4 = 3/2.\nValue = 3 ÷ (3/2) = 2.",
+     "sources": [
+      "pyq-2025-30-1-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-08-009",
+     "marks": 2,
+     "type": "very-short",
+     "q": "If tan A = √3, where A is an acute angle, then find the value of sin²A/(1 + cos²A).",
+     "answer": "tan A = √3 gives A = 60°.\nsin²60° = 3/4 and cos²60° = 1/4.\nValue = (3/4)/(1 + 1/4) = (3/4)/(5/4) = 3/5.",
+     "sources": [
+      "pyq-2025-30-2-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-08-010",
+     "marks": 2,
+     "type": "very-short",
+     "q": "If 4k = tan²60° − 2 cosec²30° − 2 tan²30°, then find the value of k.",
+     "answer": "tan 60° = √3, cosec 30° = 2, tan 30° = 1/√3.\n4k = 3 − 2(4) − 2(1/3) = 3 − 8 − 2/3 = −17/3.\nk = −17/12.",
+     "sources": [
+      "pyq-2025-30-3-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-08-011",
+     "marks": 2,
+     "type": "very-short",
+     "q": "Evaluate: 2 sin²30° sec 60° + tan²60°.",
+     "answer": "sin 30° = 1/2, sec 60° = 2, tan 60° = √3.\n2 × (1/4) × 2 + 3 = 1 + 3 = 4.",
+     "sources": [
+      "pyq-2024-30-2-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-08-012",
+     "marks": 2,
+     "type": "very-short",
+     "q": "If 2 sin(A + B) = √3 and cos(A − B) = 1, then find the measures of angles A and B. (0° ≤ A, B, (A + B) ≤ 90°)",
+     "answer": "sin(A + B) = √3/2, so A + B = 60°.\ncos(A − B) = 1, so A − B = 0°.\nHence A = B = 30°.",
+     "sources": [
+      "pyq-2024-30-2-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-08-013",
+     "marks": 3,
+     "type": "short",
+     "q": "If sin θ + cos θ = √3, then prove that tan θ + cot θ = 1.",
+     "answer": "(sin θ + cos θ)² = 3\n1 + 2 sin θ cos θ = 3, so sin θ cos θ = 1.\ntan θ + cot θ = (sin²θ + cos²θ)/(sin θ cos θ) = 1/1 = 1.",
+     "sources": [
+      "sqp-2025-26"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-08-014",
+     "marks": 3,
+     "type": "short",
+     "q": "Prove that (cos A − sin A + 1)/(cos A + sin A − 1) = cosec A + cot A.",
+     "answer": "Multiply numerator and denominator by (cos A + sin A + 1).\nNumerator: (cos A + 1 − sin A)(cos A + 1 + sin A) = (cos A + 1)² − sin²A = cos²A + 2cos A + 1 − sin²A = 2cos²A + 2cos A = 2cos A(cos A + 1).\nDenominator: (cos A + sin A)² − 1 = 2 sin A cos A.\nRatio = 2cos A(1 + cos A)/(2 sin A cos A) = (1 + cos A)/sin A = cosec A + cot A.",
+     "sources": [
+      "sqp-2025-26"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-08-015",
+     "marks": 3,
+     "type": "short",
+     "q": "If cos θ + sin θ = 1, then prove that cos θ − sin θ = ±1.",
+     "answer": "Square: cos²θ + sin²θ + 2 sin θ cos θ = 1, so 2 sin θ cos θ = 0.\n(cos θ − sin θ)² = 1 − 2 sin θ cos θ = 1.\nHence cos θ − sin θ = ±1.",
+     "sources": [
+      "sqp-2024-25"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-08-016",
+     "marks": 3,
+     "type": "short",
+     "q": "If 1 + sin²θ = 3 sin θ cos θ, then prove that tan θ = 1 or 1/2.",
+     "answer": "Divide by cos²θ: sec²θ + tan²θ = 3 tan θ.\n1 + tan²θ + tan²θ = 3 tan θ\n2tan²θ − 3 tan θ + 1 = 0\n(2 tan θ − 1)(tan θ − 1) = 0\nSo tan θ = 1 or 1/2.",
+     "sources": [
+      "sqp-2023-24"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-08-017",
+     "marks": 3,
+     "type": "short",
+     "q": "Prove that tan³θ/(1 + tan²θ) + cot³θ/(1 + cot²θ) = sec θ cosec θ − 2 sin θ cos θ.",
+     "answer": "1 + tan²θ = sec²θ and 1 + cot²θ = cosec²θ.\nLHS = tan³θ cos²θ + cot³θ sin²θ = sin³θ/cos θ + cos³θ/sin θ\n= (sin⁴θ + cos⁴θ)/(sin θ cos θ)\n= (1 − 2 sin²θ cos²θ)/(sin θ cos θ)\n= 1/(sin θ cos θ) − 2 sin θ cos θ\n= sec θ cosec θ − 2 sin θ cos θ = RHS.",
+     "sources": [
+      "sqp-2022-23"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-08-018",
+     "marks": 3,
+     "type": "short",
+     "q": "Prove that: tan θ/(1 − cot θ) + cot θ/(1 − tan θ) = 1 + sec θ cosec θ",
+     "answer": "tan θ/(1 − cot θ) = tan²θ/(tan θ − 1), since 1 − cot θ = (tan θ − 1)/tan θ.\ncot θ/(1 − tan θ) = 1/(tan θ(1 − tan θ)) = −1/(tan θ(tan θ − 1)).\nSum = (tan³θ − 1)/(tan θ(tan θ − 1)) = (tan²θ + tan θ + 1)/tan θ = tan θ + 1 + cot θ.\ntan θ + cot θ = 1/(sin θ cos θ) = sec θ cosec θ.\nSo LHS = 1 + sec θ cosec θ.",
+     "sources": [
+      "pyq-2025-30-1-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-08-019",
+     "marks": 3,
+     "type": "short",
+     "q": "Prove that: (sin A + cos A)/(sin A − cos A) + (sin A − cos A)/(sin A + cos A) = 2/(2 sin²A − 1)",
+     "answer": "LHS = [(sin A + cos A)² + (sin A − cos A)²]/(sin²A − cos²A)\n= [2 sin²A + 2 cos²A]/(sin²A − cos²A) = 2/(sin²A − cos²A).\nsin²A − cos²A = sin²A − (1 − sin²A) = 2 sin²A − 1.\nSo LHS = 2/(2 sin²A − 1) = RHS.",
+     "sources": [
+      "pyq-2025-30-1-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-08-020",
+     "marks": 3,
+     "type": "short",
+     "q": "Prove that: (1 + 1/tan²θ)(1 + 1/cot²θ) = 1/(sin²θ − sin⁴θ)",
+     "answer": "LHS = (1 + cot²θ)(1 + tan²θ) = cosec²θ × sec²θ = 1/(sin²θ cos²θ).\nRHS: sin²θ − sin⁴θ = sin²θ(1 − sin²θ) = sin²θ cos²θ, so RHS = 1/(sin²θ cos²θ).\nLHS = RHS.",
+     "sources": [
+      "pyq-2025-30-2-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-08-021",
+     "marks": 3,
+     "type": "short",
+     "q": "Prove that: √((cosec θ − 1)/(cosec θ + 1)) + √((cosec θ + 1)/(cosec θ − 1)) = 2 sec θ",
+     "answer": "Combine over a common root: LHS = [(cosec θ − 1) + (cosec θ + 1)]/√((cosec θ + 1)(cosec θ − 1))\n= 2 cosec θ/√(cosec²θ − 1) = 2 cosec θ/cot θ.\n2 cosec θ/cot θ = 2 × (1/sin θ) × (sin θ/cos θ) = 2/cos θ = 2 sec θ.",
+     "sources": [
+      "pyq-2025-30-2-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-08-022",
+     "marks": 3,
+     "type": "short",
+     "q": "Prove that: √((sec A − 1)/(sec A + 1)) + √((sec A + 1)/(sec A − 1)) = 2 cosec A",
+     "answer": "LHS = [(sec A − 1) + (sec A + 1)]/√((sec A + 1)(sec A − 1)) = 2 sec A/√(sec²A − 1) = 2 sec A/tan A.\n2 sec A/tan A = 2 × (1/cos A) × (cos A/sin A) = 2/sin A = 2 cosec A.",
+     "sources": [
+      "pyq-2025-30-3-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-08-023",
+     "marks": 3,
+     "type": "short",
+     "q": "Prove that: (1/cos A − cos A)(1/sin A − sin A) = 1/(tan A + cot A)",
+     "answer": "1/cos A − cos A = (1 − cos²A)/cos A = sin²A/cos A.\n1/sin A − sin A = cos²A/sin A.\nLHS = (sin²A/cos A)(cos²A/sin A) = sin A cos A.\nRHS: tan A + cot A = 1/(sin A cos A), so 1/(tan A + cot A) = sin A cos A.\nLHS = RHS.",
+     "sources": [
+      "pyq-2025-30-3-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-08-024",
+     "marks": 3,
+     "type": "short",
+     "q": "Prove that: (1 + sec θ − tan θ)/(1 + sec θ + tan θ) = (1 − sin θ)/cos θ",
+     "answer": "LHS = (cos θ + 1 − sin θ)/(cos θ + 1 + sin θ) (multiplying numerator and denominator by cos θ).\nMultiply the numerator and denominator by (1 + cos θ − sin θ):\nNumerator = (1 + cos θ − sin θ)² = 1 + cos²θ + sin²θ + 2cos θ − 2 sin θ − 2 sin θ cos θ = 2(1 + cos θ)(1 − sin θ).\nDenominator = (1 + cos θ)² − sin²θ = 2cos θ(1 + cos θ).\nRatio = 2(1 + cos θ)(1 − sin θ)/(2cos θ(1 + cos θ)) = (1 − sin θ)/cos θ.",
+     "sources": [
+      "pyq-2024-30-2-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-08-025",
+     "marks": 5,
+     "type": "long",
+     "q": "If x sin³θ + y cos³θ = sin θ cos θ and x sin θ = y cos θ, prove that x² + y² = 1.",
+     "answer": "From x sin θ = y cos θ, let x = k cos θ and y = k sin θ (so x/cos θ = y/sin θ = k).\nSubstitute in the first equation: k cos θ sin³θ + k sin θ cos³θ = sin θ cos θ.\nk sin θ cos θ (sin²θ + cos²θ) = sin θ cos θ\nk sin θ cos θ = sin θ cos θ, so k = 1.\nTherefore x = cos θ and y = sin θ, and x² + y² = cos²θ + sin²θ = 1.",
+     "sources": [
+      "comp-2023-30-c-1"
+     ],
+     "asked": 1
+    }
+   ]
+  },
+  {
+   "no": 9,
+   "title": "Applications of Trigonometry",
+   "questions": [
+    {
+     "id": "10-math-09-001",
+     "marks": 1,
+     "type": "mcq",
+     "q": "If a pole 6 m high casts a shadow 2√3 m long on the ground, then the Sun's elevation is",
+     "options": [
+      "(a) 60°",
+      "(b) 45°",
+      "(c) 30°",
+      "(d) 90°"
+     ],
+     "answer": "(a) 60°\ntan θ = height/shadow = 6/(2√3) = √3, so θ = 60°.",
+     "sources": [
+      "sqp-2023-24"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-09-002",
+     "marks": 1,
+     "type": "mcq",
+     "q": "The length of the string of a kite flying 50 m above the ground with an elevation of 60° is",
+     "options": [
+      "(A) 100/√3 m",
+      "(B) 100√3 m",
+      "(C) 150 m",
+      "(D) 50√3 m"
+     ],
+     "answer": "(A) 100/√3 m\nsin 60° = 50/L, so L = 50/(√3/2) = 100/√3 m.",
+     "sources": [
+      "comp-2025-30-s-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-09-003",
+     "marks": 1,
+     "type": "mcq",
+     "q": "A kite is flying at a height of 150 m from the ground. It is attached to a string inclined at an angle of 30° to the horizontal. The length of the string is",
+     "options": [
+      "(A) 100√3 m",
+      "(B) 300 m",
+      "(C) 150√2 m",
+      "(D) 150√3 m"
+     ],
+     "answer": "(B) 300 m\nsin 30° = 150/L, so L = 150/(1/2) = 300 m.",
+     "sources": [
+      "pyq-2025-30-1-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-09-004",
+     "marks": 2,
+     "type": "very-short",
+     "q": "Two vertical poles of different heights are standing 20 m away from each other on level ground. The angle of elevation of the top of the first pole from the foot of the second pole is 60° and the angle of elevation of the top of the second pole from the foot of the first pole is 30°. Find the difference between the heights of the two poles. (Take √3 = 1.73)",
+     "answer": "Height of first pole: tan 60° = h₁/20, so h₁ = 20√3 m.\nHeight of second pole: tan 30° = h₂/20, so h₂ = 20/√3 m.\nDifference = 20√3 − 20/√3 = 20(3 − 1)/√3 = 40/√3 = 40√3/3 = 23.07 m (approx.).",
+     "sources": [
+      "sqp-2021-22-t2"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-09-005",
+     "marks": 2,
+     "type": "very-short",
+     "q": "A boy 1.7 m tall is standing on a horizontal ground, 50 m away from a building. The angle of elevation of the top of the building from his eye is 60°. Calculate the height of the building. (Take √3 = 1.73)",
+     "answer": "Height of the building above the boy's eye = 50 tan 60° = 50√3 = 86.5 m.\nTotal height = 86.5 + 1.7 = 88.2 m.",
+     "sources": [
+      "sqp-2021-22-t2"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-09-006",
+     "marks": 4,
+     "type": "case-based",
+     "q": "India Gate is a 42 m tall structure. A student Shreya of height 1 m visited it.\n(i) What is the angle of elevation from Shreya's eye to the top of India Gate if she stands 41 m away from the Gate?\n(ii) If the angle of elevation from her eye to the top is 60°, how far is she standing from the base of the Gate?\n(iii) If the angle of elevation from her eye changes from 45° to 30° when she moves some distance back from the original position, find the distance she moves back.",
+     "answer": "The top is 42 − 1 = 41 m above her eye.\n(i) tan θ = 41/41 = 1, so θ = 45°.\n(ii) tan 60° = 41/d, so d = 41/√3 = 41√3/3 ≈ 23.7 m.\n(iii) At 45° the distance is 41 m. At 30° the distance is 41/tan 30° = 41√3 m.\nDistance moved back = 41√3 − 41 = 41(√3 − 1) ≈ 30 m.\n(Alternative part: at a distance 41/√3 the angle satisfies tan θ = 41/(41/√3) = √3, so θ = 60°.)",
+     "sources": [
+      "sqp-2025-26"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-09-007",
+     "marks": 4,
+     "type": "case-based",
+     "q": "Kaushik was in a park. A bird sat on a nearby tree of height 80 m and he saw it at an angle of elevation of 45°. When a sixer was hit, the ball flew through the tree and frightened the bird. In 2 seconds he observed the bird flying at the same height at an angle of elevation of 30°.\n(i) At what distance from the foot of the tree was he observing the bird sitting on the tree?\n(ii) How far did the bird fly in the mentioned time?\n(iii) What is the speed of the bird in m/min if it had flown 20(√3 + 1) m?",
+     "answer": "(i) tan 45° = 80/d, so d = 80 m.\n(ii) At 30°: tan 30° = 80/d′, so d′ = 80√3 m. Distance flown = 80√3 − 80 = 80(√3 − 1) m.\n(iii) Speed = 20(√3 + 1)/2 m/s = 10(√3 + 1) m/s = 600(√3 + 1) m/min.",
+     "sources": [
+      "sqp-2023-24"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-09-008",
+     "marks": 4,
+     "type": "case-based",
+     "q": "At a given instant, an Air Traffic Control finds that the angle of elevation of an airplane from a point on the ground is 60°. After a flight of 30 seconds, the angle of elevation changes to 30°. The height of the plane remains constant at 3000√3 m.\n(i) What is the distance travelled by the plane in 30 seconds?\n(ii) What is the speed of the plane in km/h?",
+     "answer": "Let the horizontal distances be x₁ at 60° and x₂ at 30°.\n(i) tan 60° = 3000√3/x₁, so x₁ = 3000 m. tan 30° = 3000√3/x₂, so x₂ = 9000 m.\nDistance travelled = 9000 − 3000 = 6000 m.\n(ii) Speed = 6000/30 = 200 m/s = 200 × 18/5 = 720 km/h.\n(Alternative part: with an angle of 45°, x = 3000√3, so distance = 3000√3 − 3000 = 3000(√3 − 1) m.)",
+     "sources": [
+      "sqp-2022-23"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-09-009",
+     "marks": 4,
+     "type": "case-based",
+     "q": "A guard, stationed at the top of a 240 m tower, observed a boat coming towards the tower. The guard measured the angle of depression of the boat to be 30°.\n(i) Make a labelled figure and calculate the distance of the boat from the foot of the tower.\n(ii) After 10 minutes the boat's distance from the tower is reduced by 240(√3 − 1) m. What is the new angle of depression of the boat from the top of the tower?",
+     "answer": "(i) Figure: vertical tower PR = 240 m, boat at T on the ground, angle of depression 30° = ∠PTR.\ntan 30° = 240/x, so x = 240√3 m ≈ 415.7 m.\n(ii) New distance = 240√3 − 240(√3 − 1) = 240 m.\ntan θ = 240/240 = 1, so θ = 45°.",
+     "sources": [
+      "sqp-2021-22-t2"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-09-010",
+     "marks": 4,
+     "type": "case-based",
+     "q": "On the International Kite Festival, a few kite flyers assembled at a point O on the ground. Kites A and B were at the same vertical height of 40 m from the ground. The angles of elevation of A, B and C from O were 60°, 45° and 30° respectively.\n(i) What is the length of the string of the kite at A?\n(ii) If the length of the string of kite C is 40 m, find the height of that kite from the ground.\n(iii) What is the horizontal distance between the kites at A and B?",
+     "answer": "(i) sin 60° = 40/L, so L = 80/√3 = 80√3/3 ≈ 46.2 m.\n(ii) Height of C = 40 sin 30° = 20 m.\n(iii) Horizontal distance of A from O = 40 cot 60° = 40/√3; of B = 40 cot 45° = 40.\nDistance between A and B = 40 − 40/√3 = 40(√3 − 1)/√3 = 40(3 − √3)/3 ≈ 16.9 m.",
+     "sources": [
+      "comp-2025-30-s-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-09-011",
+     "marks": 4,
+     "type": "case-based",
+     "q": "Amrita stood near the base of a lighthouse and measured the angle of elevation to its top as 60°. Then she climbed a nearby observation deck, 40 m higher than her original position (A), and found the angle of elevation to the top C of the lighthouse to be 45° (from B). Let CD = h metres, where D is the point on the lighthouse level with B. [Figure: A is at the ground, B is 40 m vertically above A, E is the foot of the lighthouse, and BD is horizontal.]\n(i) If CD is h metres, find the distance BD in terms of h.\n(ii) Find the distance BC in terms of h.\n(iii) Find the height CE of the lighthouse [use √3 = 1.73].",
+     "answer": "(i) In right ∆BDC, tan 45° = CD/BD = 1, so BD = h.\n(ii) BC = √(BD² + CD²) = √(2h²) = h√2.\n(iii) AE = BD = h and CE = h + 40.\ntan 60° = CE/AE gives (h + 40)/h = √3.\nh(√3 − 1) = 40, so h = 40/(√3 − 1) = 20(√3 + 1) = 20(2.73) = 54.6 m.\nCE = 54.6 + 40 = 94.6 m.\n(Alternative part: if AC = 100 m, AE = AC cos 60° = 50 m.)",
+     "sources": [
+      "pyq-2025-30-1-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-09-012",
+     "marks": 4,
+     "type": "case-based",
+     "q": "A lighthouse stands on a cliff by the sea. From the top B of the lighthouse (height 50 m, foot A) the angles of depression of a ship are observed to be 30° and 45° as it moves from point P to point Q.\n(i) Find the distance of the ship from the base of the lighthouse when it is at Q, where the angle of depression is 45°.\n(ii) Find the measures of ∠PBA and ∠QBA.\n(iii) Find the distance travelled by the ship between P and Q.",
+     "answer": "(i) tan 45° = 50/AQ, so AQ = 50 m.\n(ii) BA is vertical and the angles of depression are measured from the horizontal.\n∠PBA = 90° − 30° = 60° and ∠QBA = 90° − 45° = 45°.\n(iii) tan 30° = 50/AP, so AP = 50√3 m.\nPQ = AP − AQ = 50√3 − 50 = 50(√3 − 1) ≈ 36.6 m.\n(Alternative part: if the ship takes 10 minutes to go from Q to A (50 m), its speed = 0.05 km ÷ (1/6 h) = 0.3 km/h.)",
+     "sources": [
+      "pyq-2025-30-3-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-09-013",
+     "marks": 5,
+     "type": "long",
+     "q": "A boy whose eye level is 1.35 m from the ground spots a balloon moving with the wind in a horizontal line at some height from the ground. The angle of elevation of the balloon from the boy's eyes at an instant is 60°. After 12 seconds, the angle of elevation reduces to 30°. If the speed of the wind is 3 m/s, find the height of the balloon from the ground. (Use √3 = 1.73)",
+     "answer": "Distance moved by the balloon in 12 s = 3 × 12 = 36 m.\nLet the balloon's height above the eye level be h and its first horizontal distance be x.\ntan 60° = h/x, so x = h/√3.\ntan 30° = h/(x + 36), so x + 36 = h√3.\nh/√3 + 36 = h√3, so 36 = h(√3 − 1/√3) = 2h/√3 and h = 18√3 = 31.14 m.\nHeight from the ground = 31.14 + 1.35 = 32.49 m.",
+     "sources": [
+      "sqp-2024-25"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-09-014",
+     "marks": 5,
+     "type": "long",
+     "q": "As observed from the top of a lighthouse 100 m above sea level, the angle of depression of a ship sailing directly towards it changes from 30° to 45°. Determine the distance travelled by the ship during the period of observation. (Use √3 = 1.732)",
+     "answer": "Let the distance of the ship from the foot of the lighthouse be x₁ at 30° and x₂ at 45°.\ntan 30° = 100/x₁, so x₁ = 100√3.\ntan 45° = 100/x₂, so x₂ = 100.\nDistance travelled = 100√3 − 100 = 100(1.732 − 1) = 73.2 m.",
+     "sources": [
+      "comp-2023-30-c-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-09-015",
+     "marks": 5,
+     "type": "long",
+     "q": "Two ships are sailing in the sea on either side of a lighthouse. The angles of depression of the two ships as observed from the top of the lighthouse are 60° and 45° respectively. If the distance between the ships is 100(1 + √3)/√3 m, find the height of the lighthouse.",
+     "answer": "Let the lighthouse be h m high. The ships are at distances h/tan 60° and h/tan 45° from its foot.\nh/√3 + h = 100(1 + √3)/√3\nh(1 + √3)/√3 = 100(1 + √3)/√3\nSo h = 100 m.",
+     "sources": [
+      "pyq-2025-30-2-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-09-016",
+     "marks": 5,
+     "type": "long",
+     "q": "The angles of depression of the top and the bottom of an 8 m tall building from the top of another multistoried building are 30° and 45° respectively. Find the height of the multistoried building and the distance between the two buildings.",
+     "answer": "Let the multistoried building be H m high and the distance between the buildings be d m.\nBottom of the small building (45°): tan 45° = H/d, so d = H.\nTop of the small building (30°): tan 30° = (H − 8)/d = (H − 8)/H, so H − 8 = H/√3.\nH(1 − 1/√3) = 8, so H = 8√3/(√3 − 1) = 4√3(√3 + 1) = 12 + 4√3 ≈ 18.93 m.\nDistance between the buildings = d = H = 4(3 + √3) ≈ 18.93 m.",
+     "sources": [
+      "pyq-2025-30-2-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-09-017",
+     "marks": 5,
+     "type": "long",
+     "q": "From the top of a 45 m high lighthouse, the angles of depression of two ships, on the opposite sides of it, are observed to be 30° and 60°. If the line joining the ships passes through the foot of the lighthouse, find the distance between the ships. (Use √3 = 1.73)",
+     "answer": "Let the ships be at distances x and y from the foot of the lighthouse.\ntan 30° = 45/x, so x = 45√3.\ntan 60° = 45/y, so y = 45/√3 = 15√3.\nDistance between the ships = x + y = 45√3 + 15√3 = 60√3 = 60 × 1.73 = 103.8 m.",
+     "sources": [
+      "pyq-2024-30-2-1"
+     ],
+     "asked": 1
+    }
+   ]
+  },
+  {
+   "no": 10,
+   "title": "Circles",
+   "questions": [
+    {
+     "id": "10-math-10-001",
+     "marks": 1,
+     "type": "mcq",
+     "q": "A circle inscribed in ∆ABC touches AB, BC and CA at X, Z and Y respectively. If AB = 12 cm, AY = 8 cm and CY = 6 cm, then the length of BC is",
+     "options": [
+      "(A) 14 cm",
+      "(B) 12 cm",
+      "(C) 10 cm",
+      "(D) 8 cm"
+     ],
+     "answer": "(C) 10 cm\nAX = AY = 8, so BX = 12 − 8 = 4 and BZ = BX = 4.\nCZ = CY = 6.\nBC = BZ + CZ = 4 + 6 = 10 cm.",
+     "sources": [
+      "comp-2025-30-s-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-10-002",
+     "marks": 1,
+     "type": "mcq",
+     "q": "The tangents drawn at the extremities of the diameter of a circle are always",
+     "options": [
+      "(A) parallel",
+      "(B) perpendicular",
+      "(C) equal",
+      "(D) intersecting"
+     ],
+     "answer": "(A) parallel\nEach tangent is perpendicular to the diameter, so the two tangents are parallel to each other.",
+     "sources": [
+      "pyq-2025-30-1-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-10-003",
+     "marks": 1,
+     "type": "mcq",
+     "q": "PA is a tangent from an external point P to a circle with centre O, and AB is the diameter through A. If ∠POB = 115°, then ∠APO is equal to",
+     "options": [
+      "(A) 25°",
+      "(B) 65°",
+      "(C) 90°",
+      "(D) 35°"
+     ],
+     "answer": "(A) 25°\n∠POA = 180° − 115° = 65° (linear pair on diameter AB).\n∠OAP = 90°, so ∠APO = 90° − 65° = 25°.",
+     "sources": [
+      "pyq-2025-30-1-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-10-004",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Tangents PA and PB are drawn from an external point P to the circle with centre O and are inclined to each other at an angle of 80°. The measure of ∠POA is",
+     "options": [
+      "(A) 40°",
+      "(B) 50°",
+      "(C) 60°",
+      "(D) 80°"
+     ],
+     "answer": "(B) 50°\nIn quadrilateral OAPB, ∠OAP = ∠OBP = 90°, so ∠AOB = 360° − 180° − 80° = 100°.\nOP bisects ∠AOB, so ∠POA = 50°.",
+     "sources": [
+      "pyq-2025-30-3-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-10-005",
+     "marks": 1,
+     "type": "assertion-reason",
+     "q": "Assertion (A): If two tangents are drawn to a circle from an external point, then they subtend equal angles at the centre of the circle.\nReason (R): A parallelogram circumscribing a circle is a rhombus.\n(A) Both A and R are true and R is the correct explanation of A.\n(B) Both A and R are true but R is not the correct explanation of A.\n(C) A is true but R is false.\n(D) A is false but R is true.",
+     "answer": "(B)\nThe two tangents from P make congruent triangles with the radii, so they subtend equal angles at the centre; A is true. R is also a true theorem, but it is not the reason for A.",
+     "sources": [
+      "pyq-2025-30-3-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-10-006",
+     "marks": 2,
+     "type": "very-short",
+     "q": "A ∆ABC is drawn to circumscribe a circle of radius 4 cm such that the segments BD and DC into which BC is divided by the point of contact D are of lengths 10 cm and 8 cm respectively. Find the lengths of the sides AB and AC, if it is given that ar(∆ABC) = 90 cm².",
+     "answer": "Let the circle touch AB at E and AC at F, and let AE = AF = x.\nBE = BD = 10 and CF = CD = 8.\nar(ABC) = ½ × r × (AB + BC + CA), and the perimeter is (x + 10) + 18 + (x + 8) = 2x + 36.\n90 = ½ × 4 × (2x + 36).\n2x + 36 = 45, so x = 4.5 cm.\nAB = 4.5 + 10 = 14.5 cm and AC = 4.5 + 8 = 12.5 cm.",
+     "sources": [
+      "sqp-2025-26"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-10-007",
+     "marks": 2,
+     "type": "very-short",
+     "q": "From an external point P, two tangents PA and PB are drawn to a circle with centre O. At a point E on the circle, a tangent is drawn to intersect PA and PB at C and D respectively. If PA = 10 cm, find the perimeter of ∆PCD.",
+     "answer": "Tangents from an external point are equal: CA = CE and DE = DB. Also PA = PB = 10 cm.\nPerimeter = PC + CD + PD = PC + (CE + ED) + PD = (PC + CA) + (DB + PD) = PA + PB = 20 cm.",
+     "sources": [
+      "sqp-2023-24"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-10-008",
+     "marks": 2,
+     "type": "very-short",
+     "q": "In the figure, O is the centre of the circle. Find ∠AQB, given that PA and PB are tangents to the circle and ∠APB = 75°. [Q is a point on the major arc AB.]",
+     "answer": "∠OAP = ∠OBP = 90°.\n∠AOB = 360° − 90° − 90° − 75° = 105°.\nThe angle at the circumference is half the angle at the centre: ∠AQB = ½ × 105° = 52.5°.",
+     "sources": [
+      "sqp-2022-23"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-10-009",
+     "marks": 2,
+     "type": "very-short",
+     "q": "From a point P, two tangents PA and PB are drawn to a circle with centre O. If OP = 2r (r is the radius), find ∠APB. What type of triangle is APB?",
+     "answer": "In right ∆OAP, sin ∠APO = OA/OP = r/2r = 1/2, so ∠APO = 30°.\n∠APB = 2 × 30° = 60°.\nPA = PB, so ∠PAB = ∠PBA = (180° − 60°)/2 = 60°.\n∆APB is equilateral.",
+     "sources": [
+      "sqp-2021-22-t2"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-10-010",
+     "marks": 2,
+     "type": "very-short",
+     "q": "PX and PY are two tangents drawn from an external point P to a circle with centre O. If ∠XPY = 120°, prove that PX + PY = PO.",
+     "answer": "OP bisects ∠XPY, so ∠XPO = 60°. OX ⊥ PX, so ∆OXP is right-angled at X.\ncos 60° = PX/PO, so PX = PO/2.\nSimilarly PY = PO/2.\nPX + PY = PO.",
+     "sources": [
+      "comp-2025-30-s-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-10-011",
+     "marks": 2,
+     "type": "very-short",
+     "q": "A circle is touching the side BC of ∆ABC at the point P and touching AB and AC produced at Q and R respectively. Prove that AQ = ½(perimeter of ∆ABC).",
+     "answer": "AQ = AR (tangents from A), BP = BQ and CP = CR.\nPerimeter of ∆ABC = AB + BC + CA = AB + (BP + PC) + CA = (AB + BQ) + (CR + CA) = AQ + AR = 2AQ.\nHence AQ = ½ (perimeter of ∆ABC).",
+     "sources": [
+      "comp-2023-30-c-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-10-012",
+     "marks": 2,
+     "type": "very-short",
+     "q": "A person is standing at P outside a circular ground at a distance of 26 m from the centre of the ground. He found that his distances from the points A and B on the ground are 10 m (PA and PB are tangents to the circle). Find the radius of the circular ground.",
+     "answer": "OA ⊥ PA, so ∆OAP is right-angled at A.\nOA² = OP² − PA² = 26² − 10² = 676 − 100 = 576.\nRadius OA = 24 m.",
+     "sources": [
+      "pyq-2025-30-1-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-10-013",
+     "marks": 2,
+     "type": "very-short",
+     "q": "At point A on the diameter AB of a circle of radius 10 cm, tangent XAY is drawn to the circle. Find the length of the chord CD parallel to XY at a distance of 16 cm from A.",
+     "answer": "The chord CD is parallel to the tangent at A, so it is perpendicular to the diameter AB. Let it meet AB at P, with AP = 16 cm.\nOP = AP − OA = 16 − 10 = 6 cm.\nIn right ∆OPC: PC² = OC² − OP² = 100 − 36 = 64, so PC = 8 cm.\nThe diameter perpendicular to a chord bisects it, so CD = 2 × 8 = 16 cm.",
+     "sources": [
+      "pyq-2025-30-2-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-10-014",
+     "marks": 2,
+     "type": "very-short",
+     "q": "Prove that the tangents drawn at the ends of a diameter of a circle are parallel.",
+     "answer": "Let AB be a diameter, with tangents PQ at A and RS at B.\nA tangent is perpendicular to the radius at the point of contact, so both tangents are perpendicular to the diameter AB.\nThus ∠BAQ = 90° and ∠ABR = 90°, and these are alternate interior angles on the transversal AB.\nHence PQ ∥ RS.",
+     "sources": [
+      "pyq-2025-30-3-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-10-015",
+     "marks": 3,
+     "type": "short",
+     "q": "In the figure, XY and X′Y′ are two parallel tangents to a circle with centre O and another tangent AB with point of contact C intersects XY at A and X′Y′ at B. Prove that ∠AOB = 90°.",
+     "answer": "Let XY touch the circle at P and X′Y′ at Q; then PQ is a diameter through O.\nAP = AC and OP = OC, with OA common, so ∆APO ≅ ∆ACO, giving ∠POA = ∠COA.\nSimilarly ∠QOB = ∠COB.\n∠POA + ∠COA + ∠COB + ∠QOB = 180° (PQ is a straight line).\n2∠COA + 2∠COB = 180°, so ∠AOB = ∠COA + ∠COB = 90°.",
+     "sources": [
+      "sqp-2022-23",
+      "sqp-2025-26"
+     ],
+     "asked": 2
+    },
+    {
+     "id": "10-math-10-016",
+     "marks": 3,
+     "type": "short",
+     "q": "Two tangents PA and PB are drawn to a circle with centre O from an external point P. Prove that ∠APB = 2∠OAB.",
+     "answer": "PA = PB, so ∠PAB = ∠PBA = x.\nIn ∆PAB: ∠APB = 180° − 2x.\nOA ⊥ PA, so ∠PAB + ∠OAB = 90°, giving x = 90° − ∠OAB.\n∠APB = 180° − 2(90° − ∠OAB) = 2∠OAB.",
+     "sources": [
+      "sqp-2025-26"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-10-017",
+     "marks": 3,
+     "type": "short",
+     "q": "Prove that a parallelogram circumscribing a circle is a rhombus.",
+     "answer": "Let ABCD be a parallelogram whose sides touch the circle at P, Q, R, S.\nTangents from a point are equal, so AP = AS, BP = BQ, CR = CQ and DR = DS.\nAB + CD = AP + BP + CR + DR = AS + BQ + CQ + DS = AD + BC.\nIn a parallelogram AB = CD and AD = BC, so 2AB = 2AD, giving AB = AD.\nAdjacent sides are equal, so ABCD is a rhombus.",
+     "sources": [
+      "sqp-2022-23",
+      "pyq-2025-30-2-1"
+     ],
+     "asked": 2
+    },
+    {
+     "id": "10-math-10-018",
+     "marks": 3,
+     "type": "short",
+     "q": "Two tangents TP and TQ are drawn to a circle with centre O from an external point T. Prove that ∠PTQ = 2∠OPQ.",
+     "answer": "Let ∠PTQ = θ. TP = TQ, so ∠TPQ = ∠TQP = (180° − θ)/2 = 90° − θ/2.\nOP ⊥ TP, so ∠OPT = 90°.\n∠OPQ = ∠OPT − ∠TPQ = 90° − (90° − θ/2) = θ/2.\nHence ∠PTQ = θ = 2∠OPQ.",
+     "sources": [
+      "sqp-2023-24",
+      "sqp-2021-22-t2"
+     ],
+     "asked": 2
+    },
+    {
+     "id": "10-math-10-019",
+     "marks": 3,
+     "type": "short",
+     "q": "PA and PB are tangents drawn to a circle of centre O from an external point P. Chord AB makes an angle of 30° with the radius at the point of contact. If the length of the chord is 6 cm, find the length of the tangent PA and the length of the radius OA.",
+     "answer": "∠OAB = 30°, so ∠PAB = 90° − 30° = 60°.\nPA = PB, so ∆PAB has ∠PAB = ∠PBA = 60° and is equilateral. PA = AB = 6 cm.\nIn right ∆OAP (∠A = 90°, ∠OPA = 30°): tan 30° = OA/PA.\nOA = 6/√3 = 2√3 cm.",
+     "sources": [
+      "sqp-2023-24"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-10-020",
+     "marks": 3,
+     "type": "short",
+     "q": "A quadrilateral circumscribes a circle. Prove that the opposite sides of the quadrilateral subtend supplementary angles at the centre of the circle.",
+     "answer": "Let ABCD touch the circle (centre O) at P, Q, R, S on AB, BC, CD, DA.\nOA, OB, OC, OD bisect the angles ∠POS, ∠POQ, ∠QOR, ∠ROS (congruent right triangles from equal tangents). Let ∠AOP = ∠AOS = a, ∠BOP = ∠BOQ = b, ∠COQ = ∠COR = c, ∠DOR = ∠DOS = d.\nThe angles around O sum to 360°: 2(a + b + c + d) = 360°, so a + b + c + d = 180°.\n∠AOB = a + b and ∠COD = c + d, so ∠AOB + ∠COD = 180°.\nSimilarly ∠BOC + ∠DOA = 180°.",
+     "sources": [
+      "comp-2025-30-s-1",
+      "pyq-2025-30-1-1",
+      "pyq-2024-30-2-1"
+     ],
+     "asked": 3
+    },
+    {
+     "id": "10-math-10-021",
+     "marks": 3,
+     "type": "short",
+     "q": "O is the centre of the circle and BCD is a tangent to it at C. B, P, O and A lie on one straight line, with A on the circle. Prove that ∠BAC + ∠ACD = 90°.",
+     "answer": "OC ⊥ BD (radius to the point of contact), so ∠OCD = 90°.\n∠ACD = ∠OCD − ∠OCA = 90° − ∠OCA.\nOA = OC (radii), so ∠OCA = ∠OAC = ∠BAC.\nHence ∠ACD = 90° − ∠BAC, i.e. ∠BAC + ∠ACD = 90°.",
+     "sources": [
+      "pyq-2025-30-1-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-10-022",
+     "marks": 3,
+     "type": "short",
+     "q": "PC is a tangent to the circle at C. AOB is the diameter which, when extended, meets the tangent at P. Find ∠CBA and ∠BCO, if ∠PCA = 110°. [Figure: P, B, O, A lie on a line in that order; C is on the circle.]",
+     "answer": "∠PCB = ∠CAB (angle between tangent and chord equals angle in the alternate segment).\n∠ACB = 90° (angle in a semicircle).\n∠PCA = ∠PCB + ∠ACB = ∠CAB + 90° = 110°, so ∠CAB = 20°.\nIn ∆ABC: ∠CBA = 90° − 20° = 70°.\nOB = OC (radii), so ∠BCO = ∠CBO = 70°.",
+     "sources": [
+      "pyq-2025-30-3-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-10-023",
+     "marks": 4,
+     "type": "long",
+     "q": "Prove that the angle between the two tangents drawn from an external point to a circle is supplementary to the angle subtended by the line segment joining the points of contact at the centre.",
+     "answer": "Let PA and PB be tangents from P to a circle with centre O.\nOA ⊥ PA and OB ⊥ PB, so ∠OAP = ∠OBP = 90°.\nIn quadrilateral OAPB the angle sum is 360°:\n90° + 90° + ∠APB + ∠AOB = 360°.\nSo ∠APB + ∠AOB = 180°, i.e. they are supplementary.",
+     "sources": [
+      "sqp-2021-22-t2",
+      "pyq-2025-30-2-1"
+     ],
+     "asked": 2
+    },
+    {
+     "id": "10-math-10-024",
+     "marks": 4,
+     "type": "case-based",
+     "q": "In a park, four poles A, B, C and D stand around a circular fountain with centre O such that the cloth joining the poles AB, BC, CD and DA touches the fountain at P, Q, R and S respectively.\n(i) If O is the centre of the circular fountain, then ∠OSA = ?\n(ii) If AB = AD, what is the name of the figure ABCD?\n(iii) If DR = 7 cm and AD = 11 cm, find the length of AP.",
+     "answer": "(i) OS is a radius and DA is a tangent at S, so ∠OSA = 90°.\n(ii) AB = AD and AP = AS give BP = DS, so BQ = DR. Then BC = BQ + QC = DR + RC = CD. With AB = AD and BC = CD, ABCD is a kite.\n(iii) DS = DR = 7 cm, so AS = AD − DS = 11 − 7 = 4 cm.\nAP = AS = 4 cm.\n(Alternative part: if ∠QCR = 60°, then ∠QOR = 180° − 60° = 120°.)",
+     "sources": [
+      "comp-2023-30-c-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-10-025",
+     "marks": 5,
+     "type": "long",
+     "q": "Prove that the lengths of tangents drawn from an external point to a circle are equal. Using the above result, find the length BC of ∆ABC, given that a circle is inscribed in ∆ABC touching the sides AB, BC and CA at R, P and Q respectively and AB = 10 cm, AQ = 7 cm, CQ = 5 cm.",
+     "answer": "Proof: PA and PB are tangents from P to a circle with centre O. Join OA, OB, OP.\nOA ⊥ PA and OB ⊥ PB (tangent ⊥ radius).\nIn ∆OAP and ∆OBP: OA = OB (radii), OP is common, ∠OAP = ∠OBP = 90°.\nSo ∆OAP ≅ ∆OBP (RHS) and PA = PB.\nApplication: AR = AQ = 7 cm, so BR = AB − AR = 10 − 7 = 3 cm.\nBP = BR = 3 cm and CP = CQ = 5 cm.\nBC = BP + CP = 3 + 5 = 8 cm.",
+     "sources": [
+      "sqp-2024-25"
+     ],
+     "asked": 1
+    }
+   ]
+  },
+  {
+   "no": 11,
+   "title": "Areas Related to Circles",
+   "questions": [
+    {
+     "id": "10-math-11-001",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Five congruent circles of radius 1 cm each intersect so that the chord formed by joining the points of intersection of two circles is also of length 1 cm (the Olympic rings). The total area of all the dotted (overlapping) regions, assuming the thickness of the rings to be negligible, is  [Figure: Olympic rings, with the 8 overlapping regions dotted.]",
+     "options": [
+      "(A) 4[π/12 − √3/4] cm²",
+      "(B) [π/6 − √3/4] cm²",
+      "(C) 4[π/6 − √3/4] cm²",
+      "(D) 8[π/6 − √3/4] cm²"
+     ],
+     "answer": "(D) 8[π/6 − √3/4] cm²\nEach overlap is made of 2 equal segments (chord = radius = 1 cm, so θ = 60°).\nSegment area = (60/360)π(1)² − (√3/4)(1)² = π/6 − √3/4.\nThere are 4 overlaps, so 8 segments. Total = 8[π/6 − √3/4] cm².",
+     "sources": [
+      "sqp-2021-22-t1",
+      "sqp-2025-26"
+     ],
+     "asked": 2
+    },
+    {
+     "id": "10-math-11-002",
+     "marks": 1,
+     "type": "mcq",
+     "q": "The area (in cm²) of a sector of a circle of radius 21 cm cut off by an arc of length 22 cm is",
+     "options": [
+      "(A) 441",
+      "(B) 321",
+      "(C) 231",
+      "(D) 221"
+     ],
+     "answer": "(C) 231\nArea of sector = ½ × l × r = ½ × 22 × 21 = 231 cm².",
+     "sources": [
+      "sqp-2025-26"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-11-003",
+     "marks": 1,
+     "type": "mcq",
+     "q": "The area of the circle that can be inscribed in a square of side 6 cm is",
+     "options": [
+      "(a) 36π cm²",
+      "(b) 18π cm²",
+      "(c) 12π cm²",
+      "(d) 9π cm²"
+     ],
+     "answer": "(d) 9π cm²\nThe diameter of the inscribed circle equals the side 6 cm, so r = 3 cm and area = π × 3² = 9π cm².",
+     "sources": [
+      "sqp-2022-23",
+      "sqp-2025-26"
+     ],
+     "asked": 2
+    },
+    {
+     "id": "10-math-11-004",
+     "marks": 1,
+     "type": "mcq",
+     "q": "If a bicycle wheel makes 5000 revolutions in moving 11 km, then the diameter of the wheel is",
+     "options": [
+      "(a) 65 cm",
+      "(b) 35 cm",
+      "(c) 70 cm",
+      "(d) 50 cm"
+     ],
+     "answer": "(c) 70 cm\nCircumference = 1100000 cm ÷ 5000 = 220 cm.\nπd = 220, so d = 220 × 7/22 = 70 cm.",
+     "sources": [
+      "comp-2023-30-c-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-11-005",
+     "marks": 1,
+     "type": "mcq",
+     "q": "OACB is a quadrant of a circle with centre O and radius 7 cm, where ACB is the arc. Then the perimeter of the quadrant is",
+     "options": [
+      "(a) 15 cm",
+      "(b) 50 cm",
+      "(c) 25 cm",
+      "(d) 44 cm"
+     ],
+     "answer": "(c) 25 cm\nPerimeter = 2r + (πr/2) = 14 + (22/7)(7)/2 = 14 + 11 = 25 cm.",
+     "sources": [
+      "comp-2023-30-c-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-11-006",
+     "marks": 1,
+     "type": "mcq",
+     "q": "If the perimeter of a square is equal to that of a circle, then the ratio of their areas (square : circle) is",
+     "options": [
+      "(A) 7 : 22",
+      "(B) 11 : 14",
+      "(C) 22 : 7",
+      "(D) 14 : 11"
+     ],
+     "answer": "(B) 11 : 14\n4a = 2πr, so a = πr/2.\nSquare area : circle area = (π²r²/4) : πr² = π/4 = 22/28 = 11 : 14.",
+     "sources": [
+      "comp-2025-30-s-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-11-007",
+     "marks": 1,
+     "type": "mcq",
+     "q": "If a sector of a circle has an area of 40π sq. units and a central angle of 72°, the radius of the circle is",
+     "options": [
+      "(A) 200 units",
+      "(B) 100 units",
+      "(C) 20 units",
+      "(D) 10√2 units"
+     ],
+     "answer": "(D) 10√2 units\n(72/360)πr² = 40π, so r²/5 = 40 and r² = 200.\nr = 10√2 units.",
+     "sources": [
+      "pyq-2025-30-1-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-11-008",
+     "marks": 1,
+     "type": "mcq",
+     "q": "A piece of wire 20 cm long is bent into the form of an arc of a circle of radius 60/π cm. The angle subtended by the arc at the centre of the circle is",
+     "options": [
+      "(A) 30°",
+      "(B) 60°",
+      "(C) 90°",
+      "(D) 50°"
+     ],
+     "answer": "(B) 60°\nArc length = (θ/360) × 2π × (60/π) = θ/3 = 20.\nθ = 60°.",
+     "sources": [
+      "pyq-2025-30-1-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-11-009",
+     "marks": 1,
+     "type": "mcq",
+     "q": "If a large circular pizza is divided into 5 equal sectors, then the central angle of each sector will be",
+     "options": [
+      "(A) 60°",
+      "(B) 90°",
+      "(C) 45°",
+      "(D) 72°"
+     ],
+     "answer": "(D) 72°\n360° ÷ 5 = 72°.",
+     "sources": [
+      "pyq-2025-30-2-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-11-010",
+     "marks": 1,
+     "type": "mcq",
+     "q": "If the area of a sector of a circle of radius 36 cm is 54π cm², then the length of the corresponding arc of the sector is",
+     "options": [
+      "(A) 8π cm",
+      "(B) 6π cm",
+      "(C) 4π cm",
+      "(D) 3π cm"
+     ],
+     "answer": "(D) 3π cm\nArea = ½ × l × r, so 54π = ½ × l × 36 and l = 3π cm.",
+     "sources": [
+      "pyq-2025-30-3-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-11-011",
+     "marks": 2,
+     "type": "very-short",
+     "q": "A horse, a cow and a goat are tied, each by ropes of length 14 m, at the corners A, B and C respectively of a grassy triangular field ABC with sides of lengths 35 m, 40 m and 50 m. Find the area of the grass field that can be grazed by them.",
+     "answer": "Each animal grazes a sector of radius 14 m, with angles θ₁, θ₂, θ₃ equal to the angles of the triangle.\nθ₁ + θ₂ + θ₃ = 180°.\nArea = (θ₁ + θ₂ + θ₃)/360° × πr² = (180/360) × (22/7) × 14 × 14 = 308 m².",
+     "sources": [
+      "sqp-2025-26"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-11-012",
+     "marks": 2,
+     "type": "very-short",
+     "q": "Find the area of the major segment (in terms of π) of a circle of radius 5 cm, formed by a chord subtending an angle of 90° at the centre.",
+     "answer": "Area of minor segment = sector − triangle = (90/360)π(25) − ½(5)(5) = (25π/4 − 25/2) cm².\nArea of major segment = πr² − minor segment = 25π − 25π/4 + 25/2\n= (75π/4 + 25/2) cm².",
+     "sources": [
+      "sqp-2025-26"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-11-013",
+     "marks": 2,
+     "type": "very-short",
+     "q": "The length of the minute hand of a clock is 6 cm. Find the area swept by it when it moves from 7:05 p.m. to 7:40 p.m.",
+     "answer": "In 1 minute the minute hand turns 6°. In 35 minutes it turns 35 × 6° = 210°.\nArea swept = (210/360) × (22/7) × 6 × 6 = (7/12) × (22/7) × 36 = 66 cm².",
+     "sources": [
+      "sqp-2022-23"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-11-014",
+     "marks": 2,
+     "type": "very-short",
+     "q": "Arcs of radius 7 cm each are drawn with vertices A, B, C and D of quadrilateral ABCD as centres. Find the area of the shaded region. [Figure: the shaded region consists of the four sectors at the corners of the quadrilateral.]",
+     "answer": "The shaded area is the sum of four sectors of radius 7 cm with angles θ₁, θ₂, θ₃, θ₄.\nθ₁ + θ₂ + θ₃ + θ₄ = 360° (angle sum of a quadrilateral).\nArea = (360/360) × (22/7) × 7 × 7 = 154 cm².",
+     "sources": [
+      "sqp-2022-23"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-11-015",
+     "marks": 2,
+     "type": "very-short",
+     "q": "With vertices A, B and C of ∆ABC as centres, arcs of radius 14 cm are drawn and the three portions of the triangle so obtained are removed. Find the total area removed from the triangle.",
+     "answer": "The three sectors have angles A, B, C with A + B + C = 180°.\nTotal area removed = (180/360) × (22/7) × 14 × 14 = 308 cm².",
+     "sources": [
+      "sqp-2023-24"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-11-016",
+     "marks": 2,
+     "type": "very-short",
+     "q": "The perimeter of a sector of a circle of radius 15 cm is 80 cm. Find the area of the sector.",
+     "answer": "Perimeter = 2r + arc length, so arc length l = 80 − 30 = 50 cm.\nArea of sector = ½ × l × r = ½ × 50 × 15 = 375 cm².",
+     "sources": [
+      "comp-2025-30-s-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-11-017",
+     "marks": 2,
+     "type": "very-short",
+     "q": "The shape of the top of a table is that of a sector of a circle with centre O and ∠AOB = 90°, as shown. If AO = OB = 42 cm, find the perimeter of the top of the table. [Figure: the table top is the larger part of the circle, with a 90° notch cut out between OA and OB.]",
+     "answer": "The table top is the major sector, so its arc subtends 360° − 90° = 270° at O.\nArc length = (270/360) × 2 × (22/7) × 42 = (3/4) × 264 = 198 cm.\nPerimeter = arc + OA + OB = 198 + 42 + 42 = 282 cm.",
+     "sources": [
+      "pyq-2025-30-2-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-11-018",
+     "marks": 2,
+     "type": "very-short",
+     "q": "Three sectors of a circle of radius 5 cm, making angles 35°, 50° and 95° at the centre, are shaded. Find the area of the shaded region. [Use π = 22/7]",
+     "answer": "Total shaded angle = 35° + 50° + 95° = 180°.\nArea = (180/360) × (22/7) × 5² = (1/2) × (22/7) × 25 = 275/7 cm² ≈ 39.29 cm².",
+     "sources": [
+      "pyq-2025-30-2-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-11-019",
+     "marks": 3,
+     "type": "short",
+     "q": "The minute hand of a wall clock is 18 cm long. Find the area of the face of the clock described by the minute hand in 35 minutes.",
+     "answer": "In 35 minutes the minute hand turns 35 × 6° = 210°.\nArea = (210/360) × (22/7) × 18 × 18 = (7/12) × (22/7) × 324 = 594 cm².",
+     "sources": [
+      "sqp-2024-25"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-11-020",
+     "marks": 3,
+     "type": "short",
+     "q": "AB is a chord of a circle centred at O such that ∠AOB = 60°. If OA = 14 cm, find the area of the minor segment. (Take √3 = 1.73)",
+     "answer": "Area of sector = (60/360) × (22/7) × 14 × 14 = 616/6 = 102.67 cm².\n∆OAB has OA = OB = 14 and angle 60°, so it is equilateral: area = (√3/4) × 14² = 49√3 = 84.77 cm².\nMinor segment = 102.67 − 84.77 = 17.90 cm² (approx.).",
+     "sources": [
+      "sqp-2024-25"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-11-021",
+     "marks": 3,
+     "type": "short",
+     "q": "Find the area of the minor and the major sectors of a circle with radius 6 cm, if the angle subtended by the minor arc at the centre is 60°. (Use π = 3.14)",
+     "answer": "Minor sector = (60/360) × 3.14 × 6² = 3.14 × 6 = 18.84 cm².\nArea of circle = 3.14 × 36 = 113.04 cm².\nMajor sector = 113.04 − 18.84 = 94.2 cm².",
+     "sources": [
+      "comp-2023-30-c-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-11-022",
+     "marks": 3,
+     "type": "short",
+     "q": "If a chord of a circle of radius 10 cm subtends an angle of 60° at the centre of the circle, find the area of the corresponding minor segment. (Use π = 3.14 and √3 = 1.73)",
+     "answer": "Area of sector = (60/360) × 3.14 × 100 = 52.33 cm².\nArea of ∆ = (√3/4) × 10² = 25 × 1.73 = 43.25 cm² (equilateral, since OA = OB and the angle is 60°).\nMinor segment = 52.33 − 43.25 = 9.08 cm².",
+     "sources": [
+      "comp-2023-30-c-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-11-023",
+     "marks": 3,
+     "type": "short",
+     "q": "The length of the hour hand of a clock is 10 cm. Find the area of the minor sector swept by the hour hand of the clock between 5 a.m. and 8 a.m. Also find the area of the major sector.",
+     "answer": "The hour hand turns 30° per hour, so in 3 hours it turns 90°.\nMinor sector area = (90/360) × (22/7) × 10² = 25 × 22/7 = 550/7 ≈ 78.57 cm².\nMajor sector area = π r² − minor = 100 × 22/7 − 550/7 = 1650/7 ≈ 235.71 cm².",
+     "sources": [
+      "pyq-2025-30-2-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-11-024",
+     "marks": 3,
+     "type": "short",
+     "q": "A chord of a circle of radius 10 cm subtends a right angle at the centre of the circle. Find the area of the corresponding minor segment. [Use π = 3.14]",
+     "answer": "Area of minor sector = (90/360) × 3.14 × 10² = 78.5 cm².\nArea of the right triangle formed by the radii = ½ × 10 × 10 = 50 cm².\nArea of minor segment = 78.5 − 50 = 28.5 cm².",
+     "sources": [
+      "pyq-2025-30-3-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-11-025",
+     "marks": 5,
+     "type": "long",
+     "q": "The perimeter of a certain sector of a circle of radius 5.6 m is 20.0 m. Find the area of the sector.",
+     "answer": "Perimeter = 2r + arc length, so arc length l = 20 − 2(5.6) = 8.8 m.\nArea of sector = ½ × l × r = ½ × 8.8 × 5.6 = 24.64 m².",
+     "sources": [
+      "pyq-2024-30-2-1"
+     ],
+     "asked": 1
+    }
+   ]
+  },
+  {
+   "no": 12,
+   "title": "Surface Areas and Volumes",
+   "questions": [
+    {
+     "id": "10-math-12-001",
+     "marks": 1,
+     "type": "mcq",
+     "q": "If the area of the base of a right circular cone is 51 cm² and its volume is 85 cm³, then the height of the cone is",
+     "options": [
+      "(A) 5/6 cm",
+      "(B) 5/3 cm",
+      "(C) 5/2 cm",
+      "(D) 5 cm"
+     ],
+     "answer": "(D) 5 cm\nV = (1/3) × (base area) × h, so 85 = (1/3) × 51 × h = 17h.\nh = 5 cm.",
+     "sources": [
+      "sqp-2025-26"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-12-002",
+     "marks": 1,
+     "type": "mcq",
+     "q": "The radius of the base of a right circular cone and the radius of a sphere are each 5 cm. If the volume of the cone is equal to the volume of the sphere, then the height of the cone is",
+     "options": [
+      "A) 5 cm",
+      "B) 20 cm",
+      "C) 10 cm",
+      "D) 4 cm"
+     ],
+     "answer": "B) 20 cm\n(1/3)π(5²)h = (4/3)π(5³)\nh = 4 × 5 = 20 cm.",
+     "sources": [
+      "sqp-2024-25"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-12-003",
+     "marks": 1,
+     "type": "mcq",
+     "q": "The volume of a solid hemisphere is 396/7 cm³. The total surface area of the solid hemisphere (in cm²) is",
+     "options": [
+      "A) 396/7",
+      "B) 594/7",
+      "C) 549/7",
+      "D) 604/7"
+     ],
+     "answer": "B) 594/7\n(2/3)πr³ = 396/7 gives (2/3)(22/7)r³ = 396/7, so r³ = 27 and r = 3 cm.\nTSA = 3πr² = 3 × (22/7) × 9 = 594/7 cm².",
+     "sources": [
+      "sqp-2024-25"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-12-004",
+     "marks": 1,
+     "type": "mcq",
+     "q": "The sum of the length, breadth and height of a cuboid is 6√3 cm and the length of its diagonal is 2√3 cm. The total surface area of the cuboid is",
+     "options": [
+      "(a) 48 cm²",
+      "(b) 72 cm²",
+      "(c) 96 cm²",
+      "(d) 108 cm²"
+     ],
+     "answer": "(c) 96 cm²\n(l + b + h)² = l² + b² + h² + 2(lb + bh + hl), so TSA = (l + b + h)² − (diagonal)².\nTSA = (6√3)² − (2√3)² = 108 − 12 = 96 cm².",
+     "sources": [
+      "sqp-2022-23"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-12-005",
+     "marks": 1,
+     "type": "assertion-reason",
+     "q": "Assertion (A): Total surface area of the top (a hemisphere joined to a cone) is the sum of the curved surface area of the hemisphere and the curved surface area of the cone.\nReason (R): The top is obtained by joining the plane surfaces of the hemisphere and the cone together.\n(A) Both A and R are true and R is the correct explanation of A.\n(B) Both A and R are true but R is not the correct explanation of A.\n(C) A is true but R is false.\n(D) A is false but R is true.",
+     "answer": "(A)\nWhen the plane faces are joined they are hidden, so only the two curved surfaces remain on the outside. R explains A.",
+     "sources": [
+      "sqp-2023-24"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-12-006",
+     "marks": 1,
+     "type": "assertion-reason",
+     "q": "Assertion (A): A toy is in the form of a cylinder surmounted by a hemisphere of the same radius. If the radius of the cylinder is 3 cm and its height is 7 cm, then the volume of the toy is 81π cm³.\nReason (R): The volume of the given solid is the sum of the volume of the cylinder and the volume of the hemisphere.\n(A) Both A and R are true and R is the correct explanation of A.\n(B) Both A and R are true but R is not the correct explanation of A.\n(C) A is true but R is false.\n(D) A is false but R is true.",
+     "answer": "(A)\nVolume = π(3²)(7) + (2/3)π(3³) = 63π + 18π = 81π cm³. A is true and R is the method used, so R explains A.",
+     "sources": [
+      "comp-2025-30-s-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-12-007",
+     "marks": 1,
+     "type": "assertion-reason",
+     "q": "Assertion (A): If we join two hemispheres of the same radius along their bases, then we get a sphere.\nReason (R): Total surface area of a sphere of radius r is 3πr².\n(A) Both A and R are true and R is the correct explanation of A.\n(B) Both A and R are true but R is not the correct explanation of A.\n(C) A is true but R is false.\n(D) A is false but R is true.",
+     "answer": "(C)\nTwo hemispheres joined along their bases make a sphere, so A is true. The total surface area of a sphere is 4πr² (3πr² is that of a solid hemisphere), so R is false.",
+     "sources": [
+      "pyq-2025-30-1-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-12-008",
+     "marks": 1,
+     "type": "mcq",
+     "q": "If the volumes of two cubes are in the ratio 8 : 125, then the ratio of their surface areas is",
+     "options": [
+      "(A) 8 : 125",
+      "(B) 4 : 25",
+      "(C) 2 : 5",
+      "(D) 16 : 25"
+     ],
+     "answer": "(B) 4 : 25\nVolumes are in the ratio a³ : b³ = 8 : 125, so the sides are in the ratio 2 : 5.\nSurface areas (6a²) are in the ratio 2² : 5² = 4 : 25.",
+     "sources": [
+      "pyq-2025-30-3-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-12-009",
+     "marks": 1,
+     "type": "assertion-reason",
+     "q": "Assertion (A): Two cubes each of edge length 10 cm are joined together. The total surface area of the newly formed cuboid is 1200 cm².\nReason (R): Area of each surface of a cube of side 10 cm is 100 cm².\n(A) Both A and R are true and R is the correct explanation of A.\n(B) Both A and R are true but R is not the correct explanation of A.\n(C) A is true but R is false.\n(D) A is false but R is true.",
+     "answer": "(D)\nThe cuboid is 20 cm × 10 cm × 10 cm, with TSA = 2(200 + 200 + 100) = 1000 cm². So A is false. Each face of a cube has area 100 cm², so R is true.",
+     "sources": [
+      "pyq-2024-30-2-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-12-010",
+     "marks": 2,
+     "type": "very-short",
+     "q": "The curved surface area of a right circular cone is 12320 cm². If the radius of its base is 56 cm, find its height.",
+     "answer": "πrl = 12320 gives (22/7) × 56 × l = 12320, so 176l = 12320 and l = 70 cm.\nh = √(l² − r²) = √(4900 − 3136) = √1764 = 42 cm.",
+     "sources": [
+      "sqp-2021-22-t2"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-12-011",
+     "marks": 3,
+     "type": "short",
+     "q": "A room is in the form of a cylinder surmounted by a hemispherical dome. The base radius of the hemisphere is half of the height of the cylindrical part. If the room contains 1408/21 m³ of air, find the height of the cylindrical part. (Use π = 22/7)",
+     "answer": "Let the radius be r, so the height of the cylinder is h = 2r.\nVolume = πr²h + (2/3)πr³ = 2πr³ + (2/3)πr³ = (8/3)πr³.\n(8/3)(22/7)r³ = 1408/21\nr³ = (1408/21) × (3 × 7)/(8 × 22) = 8, so r = 2 m.\nHeight of the cylindrical part = 2r = 4 m.",
+     "sources": [
+      "pyq-2025-30-1-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-12-012",
+     "marks": 4,
+     "type": "long",
+     "q": "The internal and external radii of a spherical shell are 3 cm and 5 cm respectively. It is melted and recast into a solid cylinder of diameter 14 cm. Find the height of the cylinder. Also find the total surface area of the cylinder. (Take π = 22/7)",
+     "answer": "Volume of shell = (4/3)π(5³ − 3³) = (4/3)π(98).\nCylinder radius = 7 cm. Volume = π × 7² × h.\n(4/3)π × 98 = 49πh, so h = 8/3 cm.\nTSA = 2πr(r + h) = 2 × (22/7) × 7 × (7 + 8/3) = 44 × 29/3 = 1276/3 = 425.33 cm².",
+     "sources": [
+      "sqp-2021-22-t2"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-12-013",
+     "marks": 4,
+     "type": "case-based",
+     "q": "Farmer Girdhar is building a metallic silo to store grain. It is a cylinder mounted by a cone. Conical part: radius 1.5 m, height 2 m. Cylindrical part: radius 1.5 m, height 7 m.\n(i) Calculate the slant height of the conical part.\n(ii) Find the curved surface area of the conical part.\n(iii) Find the cost of metal sheet used to make the curved cylindrical part of one silo at ₹2000 per m².",
+     "answer": "(i) Slant height l = √(1.5² + 2²) = √6.25 = 2.5 m.\n(ii) CSA of cone = πrl = (22/7)(1.5)(2.5) = 11.79 m² (approx.), i.e. 3.75π m².\n(iii) CSA of cylinder = 2πrh = 2 × (22/7) × 1.5 × 7 = 66 m².\nCost = 66 × 2000 = ₹1,32,000.\n(Alternative part: total capacity = π(1.5)²(7) + (1/3)π(1.5)²(2) = 15.75π + 1.5π = 17.25π ≈ 54.21 m³.)",
+     "sources": [
+      "sqp-2024-25"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-12-014",
+     "marks": 4,
+     "type": "case-based",
+     "q": "A carpenter crafts a rolling pin by joining three cylindrical pieces of wood: one larger in the centre and two small identical ones on the ends. The bigger cylindrical part has length 12 cm and diameter 7 cm; each smaller cylindrical part has length 5 cm and diameter 2.1 cm. (Use π = 22/7)\n(i) Find the volume of the bigger cylindrical part.\n(ii) Find the curved surface area of the bigger cylindrical part.\n(iii) Find the ratio of the volume of the bigger cylindrical part to the total volume of the two smaller cylindrical parts.",
+     "answer": "(i) V = πr²h = (22/7)(3.5)²(12) = 462 cm³.\n(ii) CSA = 2πrh = 2 × (22/7) × 3.5 × 12 = 264 cm².\n(iii) Volume of one small part = π(1.05)²(5) = 5.5125π cm³, so two parts = 11.025π cm³.\nRatio = 147π : 11.025π = 40 : 3.\n(Alternative part: sum of CSA of the two small parts = 2 × 2π(1.05)(5) = 21π = 66 cm².)",
+     "sources": [
+      "pyq-2025-30-2-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-12-015",
+     "marks": 4,
+     "type": "case-based",
+     "q": "A circus tent is cylindrical up to a height of 8 m and conical above it. The diameter of the base is 28 m and the total height of the tent is 18.5 m. (Use π = 22/7)\n(i) Find the slant height of the conical part.\n(ii) Determine the floor area of the tent.\n(iii) Find the area of the cloth used for making the tent.",
+     "answer": "r = 14 m. Cone height = 18.5 − 8 = 10.5 m.\n(i) l = √(14² + 10.5²) = √306.25 = 17.5 m.\n(ii) Floor area = πr² = (22/7)(14)² = 616 m².\n(iii) Cloth = CSA of cylinder + CSA of cone = 2π(14)(8) + π(14)(17.5) = 704 + 770 = 1474 m².\n(Alternative part: volume of air = π(14)²(8) + (1/3)π(14)²(10.5) = 1568π + 686π = 2254π = 7084 m³.)",
+     "sources": [
+      "pyq-2024-30-2-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-12-016",
+     "marks": 5,
+     "type": "long",
+     "q": "From a solid right circular cone whose height is 6 cm and radius of base is 12 cm, a right circular cylindrical cavity of height 3 cm and radius 4 cm is hollowed out such that the bases of the cone and cylinder form concentric circles. Find the surface area of the remaining solid in terms of π.",
+     "answer": "Slant height of cone L = √(12² + 6²) = √180 = 6√5 cm.\nCurved surface of cone = πRL = π × 12 × 6√5 = 72√5 π cm².\nThe cavity opens on the base of the cone: base area (annulus) + top of cavity = π(12²) − π(4²) + π(4²) = 144π cm².\nCurved surface of cylindrical cavity = 2πrh = 2π × 4 × 3 = 24π cm².\nSurface area of the remaining solid = 72√5π + 144π + 24π = (168 + 72√5)π cm² (= (168 + 36√20)π cm²).",
+     "sources": [
+      "sqp-2025-26"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-12-017",
+     "marks": 5,
+     "type": "long",
+     "q": "An empty cone of radius 3 cm and height 12 cm is filled with ice-cream such that the lower part of the cone, which is 1/6th of the volume of the cone, is unfilled, but a hemisphere is formed on the top. Find the volume of the ice-cream.",
+     "answer": "Volume of cone = (1/3)π(3²)(12) = 36π cm³.\nIce-cream in the cone = (5/6) × 36π = 30π cm³.\nVolume of hemispherical top = (2/3)π(3³) = 18π cm³.\nTotal ice-cream = 30π + 18π = 48π ≈ 150.86 cm³ (π = 22/7).",
+     "sources": [
+      "sqp-2025-26"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-12-018",
+     "marks": 5,
+     "type": "long",
+     "q": "Water is flowing at the rate of 15 km/h through a pipe of diameter 14 cm into a cuboidal pond which is 50 m long and 44 m wide. In what time will the level of water in the pond rise by 21 cm? What should be the speed of water if the rise in water level is to be attained in 1 hour?",
+     "answer": "Volume of water needed = 50 × 44 × 0.21 = 462 m³.\nPipe radius = 0.07 m. Water flowing per hour = π(0.07)² × 15000 = (22/7)(0.0049)(15000) = 231 m³.\nTime = 462/231 = 2 hours.\nFor 1 hour the speed must be doubled: 2 × 15 = 30 km/h.",
+     "sources": [
+      "sqp-2023-24"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-12-019",
+     "marks": 5,
+     "type": "long",
+     "q": "A tent is in the shape of a cylinder surmounted by a conical top. If the height and radius of the cylindrical part are 3 m and 14 m respectively, and the total height of the tent is 13.5 m, find the area of the canvas required for making the tent, keeping a provision of 26 m² of canvas for stitching and wastage. Also find the cost of the canvas to be purchased at the rate of ₹500 per m².",
+     "answer": "Cone height = 13.5 − 3 = 10.5 m. Slant height l = √(14² + 10.5²) = √306.25 = 17.5 m.\nCurved surface of cone = π × 14 × 17.5 = 770 m².\nCurved surface of cylinder = 2π × 14 × 3 = 264 m².\nCanvas for the tent = 770 + 264 = 1034 m².\nCanvas to buy = 1034 + 26 = 1060 m².\nCost = 1060 × 500 = ₹5,30,000.",
+     "sources": [
+      "sqp-2023-24"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-12-020",
+     "marks": 5,
+     "type": "long",
+     "q": "A tent is in the shape of a right circular cylinder up to a height of 3 m and then a right circular cone, with a maximum height of 13.5 m above the ground. Calculate the cost of painting the inner side of the tent at the rate of ₹2 per square metre, if the radius of the base is 14 m.",
+     "answer": "Cone height = 13.5 − 3 = 10.5 m; slant height = √(14² + 10.5²) = 17.5 m.\nInner surface = curved surface of cylinder + curved surface of cone = 2π(14)(3) + π(14)(17.5) = 264 + 770 = 1034 m².\nCost = 1034 × 2 = ₹2068.",
+     "sources": [
+      "comp-2023-30-c-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-12-021",
+     "marks": 5,
+     "type": "long",
+     "q": "Due to heavy floods, 50 schools collectively decided to provide place and canvas for 1500 tents and share the whole expenditure equally. The lower part of each tent is cylindrical with base radius 2.8 m and height 3.5 m, and the upper part is conical with the same base radius but of height 2.1 m. If the canvas used to make the tents costs ₹120 per m², find the amount shared by each school.",
+     "answer": "Slant height of cone = √(2.8² + 2.1²) = √12.25 = 3.5 m.\nCanvas per tent = curved surface of cylinder + curved surface of cone\n= 2π(2.8)(3.5) + π(2.8)(3.5) = 19.6π + 9.8π = 29.4π = 29.4 × 22/7 = 92.4 m².\nCanvas for 1500 tents = 92.4 × 1500 = 1,38,600 m².\nCost = 1,38,600 × 120 = ₹1,66,32,000.\nShare of each school = 1,66,32,000 ÷ 50 = ₹3,32,640.",
+     "sources": [
+      "sqp-2022-23"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-12-022",
+     "marks": 5,
+     "type": "long",
+     "q": "Two identical solid cubical boxes of side 7 cm are given. From the top face of the first cube a hemisphere of diameter equal to the side of the cube is scooped out. This hemisphere is inverted and placed on the top of the second cube's surface to form a dome. Find (i) the ratio of the total surface area of the two new solids formed, (ii) the volume of each new solid formed.",
+     "answer": "r = 3.5 cm, a = 7 cm.\n(i) First solid: TSA = 6a² − πr² + 2πr² = 6a² + πr². Second solid: TSA = 6a² − πr² + 2πr² = 6a² + πr².\nBoth equal 294 + 38.5 = 332.5 cm². Ratio = 1 : 1.\n(ii) Hemisphere volume = (2/3)π(3.5)³ = 89.83 cm³.\nFirst solid = 343 − 89.83 = 253.17 cm³. Second solid = 343 + 89.83 = 432.83 cm³.",
+     "sources": [
+      "sqp-2022-23"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-12-023",
+     "marks": 5,
+     "type": "long",
+     "q": "From a solid cylinder of height 2.4 cm and radius 0.7 cm, a conical cavity of the same height and same radius is hollowed out. Find the volume and total surface area of the remaining solid.",
+     "answer": "Volume = cylinder − cone = πr²h − (1/3)πr²h = (2/3)πr²h\n= (2/3)(22/7)(0.49)(2.4) = 2.464 cm³.\nSlant height of cone l = √(0.7² + 2.4²) = √6.25 = 2.5 cm.\nTSA = curved surface of cylinder + base circle + curved surface of cone\n= 2π(0.7)(2.4) + π(0.7)² + π(0.7)(2.5) = (3.36 + 0.49 + 1.75)π = 5.6π = 17.6 cm².",
+     "sources": [
+      "comp-2025-30-s-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-12-024",
+     "marks": 5,
+     "type": "long",
+     "q": "A carpenter is making a wooden toy (lattu) which is conical in shape and surmounted by a hemisphere. The ratio of the height of the hemisphere and the cone is 3 : 4. If the radius of the cone and the hemisphere is 2.1 cm, find the volume of wood required to make this toy. Also find the area to be painted after making the toy.",
+     "answer": "Hemisphere height = r = 2.1 cm, so cone height = (4/3) × 2.1 = 2.8 cm.\nSlant height = √(2.1² + 2.8²) = √12.25 = 3.5 cm.\nVolume = (2/3)π(2.1)³ + (1/3)π(2.1)²(2.8) = 6.174π + 4.116π = 10.29π = 32.34 cm³.\nArea to paint = 2π(2.1)² + π(2.1)(3.5) = 8.82π + 7.35π = 16.17π = 50.82 cm².",
+     "sources": [
+      "comp-2025-30-s-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-12-025",
+     "marks": 5,
+     "type": "long",
+     "q": "A vessel is in the form of an inverted cone. Its height is 8 cm and the radius of its top, which is open, is 5 cm. It is filled with water up to the brim. When lead shots, each of which is a sphere of radius 0.5 cm, are dropped into the vessel, one-fourth of the water flows out. Find the number of lead shots dropped in the vessel.",
+     "answer": "Volume of cone = (1/3)π(5²)(8) = 200π/3 cm³.\nWater that flows out = (1/4)(200π/3) = 50π/3 cm³. This equals the volume of the lead shots.\nVolume of one shot = (4/3)π(0.5)³ = π/6 cm³.\nNumber of shots = (50π/3) ÷ (π/6) = 100.",
+     "sources": [
+      "pyq-2025-30-3-1"
+     ],
+     "asked": 1
+    }
+   ]
+  },
+  {
+   "no": 13,
+   "title": "Statistics",
+   "questions": [
+    {
+     "id": "10-math-13-001",
+     "marks": 1,
+     "type": "mcq",
+     "q": "The median of a set of 9 distinct observations is 20.5. If each of the observations of the set is increased by 2, then the median of the new set",
+     "options": [
+      "(A) is increased by 2",
+      "(B) is decreased by 2",
+      "(C) is two times the original number",
+      "(D) remains the same as that of the original observations"
+     ],
+     "answer": "(A) is increased by 2\nAdding a constant to every observation shifts the middle value by the same constant, so the new median is 22.5.",
+     "sources": [
+      "sqp-2025-26",
+      "pyq-2024-30-2-1"
+     ],
+     "asked": 2
+    },
+    {
+     "id": "10-math-13-002",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Consider the frequency distribution of 45 observations: class 0–10 (5), 10–20 (9), 20–30 (15), 30–40 (10), 40–50 (6). The upper limit of the median class is",
+     "options": [
+      "A) 20",
+      "B) 10",
+      "C) 30",
+      "D) 40"
+     ],
+     "answer": "C) 30\nN/2 = 22.5. Cumulative frequencies: 5, 14, 29, ... The first class with cf ≥ 22.5 is 20–30, so the upper limit is 30.",
+     "sources": [
+      "sqp-2024-25"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-13-003",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Which of the following gives the middle-most observation of the data?",
+     "options": [
+      "A) Median",
+      "B) Mean",
+      "C) Range",
+      "D) Mode"
+     ],
+     "answer": "A) Median\nThe median is the middle value of data arranged in order.",
+     "sources": [
+      "sqp-2024-25"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-13-004",
+     "marks": 1,
+     "type": "mcq",
+     "q": "If the difference of the mode and the median of a data is 24, then the difference of the median and the mean is",
+     "options": [
+      "(a) 8",
+      "(b) 12",
+      "(c) 24",
+      "(d) 36"
+     ],
+     "answer": "(b) 12\nMode = 3 Median − 2 Mean, so Mode − Median = 2(Median − Mean) = 24.\nMedian − Mean = 12.",
+     "sources": [
+      "sqp-2022-23"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-13-005",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Using the empirical relationship, the mode of a distribution whose mean is 7.2 and median is 7.1 is",
+     "options": [
+      "(a) 6.2",
+      "(b) 6.3",
+      "(c) 6.5",
+      "(d) 6.9"
+     ],
+     "answer": "(d) 6.9\nMode = 3 Median − 2 Mean = 3(7.1) − 2(7.2) = 21.3 − 14.4 = 6.9.",
+     "sources": [
+      "comp-2023-30-c-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-13-006",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Mode and Mean of a data are 15x and 18x, respectively. Then the median of the data is",
+     "options": [
+      "(A) x",
+      "(B) 11x",
+      "(C) 17x",
+      "(D) 34x"
+     ],
+     "answer": "(C) 17x\nMode = 3 Median − 2 Mean, so 15x = 3 Median − 36x.\n3 Median = 51x, so Median = 17x.",
+     "sources": [
+      "pyq-2025-30-1-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-13-007",
+     "marks": 1,
+     "type": "mcq",
+     "q": "If the mean of 2, 9, x + 6, 2x + 3, 5, 10, 5 is 7, then the value of x is",
+     "options": [
+      "(A) 9",
+      "(B) 6",
+      "(C) 5",
+      "(D) 3"
+     ],
+     "answer": "(D) 3\nSum = 2 + 9 + (x + 6) + (2x + 3) + 5 + 10 + 5 = 40 + 3x.\nMean = (40 + 3x)/7 = 7, so 3x = 9 and x = 3.",
+     "sources": [
+      "pyq-2025-30-3-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-13-008",
+     "marks": 1,
+     "type": "mcq",
+     "q": "After an examination, a teacher wants to know the marks obtained by the maximum number of the students in her class. She requires to calculate ______ of marks.",
+     "options": [
+      "(A) median",
+      "(B) mode",
+      "(C) mean",
+      "(D) range"
+     ],
+     "answer": "(B) mode\nThe mode is the value that occurs most often.",
+     "sources": [
+      "pyq-2024-30-2-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-13-009",
+     "marks": 3,
+     "type": "short",
+     "q": "Following is the distribution of the long jump competition in which 250 students participated. Find the median distance jumped by the students. Interpret the median.\nDistance (m): 0–1, 1–2, 2–3, 3–4, 4–5\nNumber of students: 40, 80, 62, 38, 30",
+     "answer": "Cumulative frequencies: 40, 120, 182, 220, 250. N/2 = 125 lies in 2–3.\nl = 2, cf = 120, f = 62, h = 1.\nMedian = 2 + [(125 − 120)/62] × 1 = 2 + 5/62 = 2.08 m.\nInterpretation: half of the students jumped less than 2.08 m and half jumped more.",
+     "sources": [
+      "sqp-2021-22-t2"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-13-010",
+     "marks": 3,
+     "type": "short",
+     "q": "If the modal age of patients is 54, find the value of x.\nAge (years): 0–15, 15–30, 30–45, 45–60, 60–75, 75–90\nNumber of patients: 8, 5, x, 16, 12, 9",
+     "answer": "Modal class = 45–60: l = 45, h = 15, f₁ = 16, f₀ = x, f₂ = 12.\n54 = 45 + [(16 − x)/(32 − x − 12)] × 15\n9(20 − x) = 15(16 − x)\n180 − 9x = 240 − 15x\n6x = 60, so x = 10.",
+     "sources": [
+      "comp-2025-30-s-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-13-011",
+     "marks": 3,
+     "type": "short",
+     "q": "Weekly expenditure on Ayurvedic medicines of a few households is recorded below. If the mean expenditure is ₹211, find the missing frequency y.\nWeekly expenditure (₹): 100–150, 150–200, 200–250, 250–300, 300–350\nNumber of households: 4, 5, y, 2, 2",
+     "answer": "Class marks: 125, 175, 225, 275, 325. Σf = 13 + y.\nΣfx = 500 + 875 + 225y + 550 + 650 = 2575 + 225y.\nMean = (2575 + 225y)/(13 + y) = 211\n2575 + 225y = 2743 + 211y\n14y = 168, so y = 12.",
+     "sources": [
+      "comp-2025-30-s-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-13-012",
+     "marks": 3,
+     "type": "short",
+     "q": "In a test, the marks obtained by 100 students (out of 50) are given below. Find the mean marks of the students.\nMarks obtained: 0–10, 10–20, 20–30, 30–40, 40–50\nNumber of students: 12, 23, 34, 25, 6",
+     "answer": "Class marks: 5, 15, 25, 35, 45.\nΣfx = 12×5 + 23×15 + 34×25 + 25×35 + 6×45 = 60 + 345 + 850 + 875 + 270 = 2400.\nMean = 2400/100 = 24.",
+     "sources": [
+      "pyq-2024-30-2-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-13-013",
+     "marks": 4,
+     "type": "case-based",
+     "q": "The table shows sub-division wise seasonal (monsoon) rainfall (in mm) in 2023.\nRainfall (mm): 200–400, 400–600, 600–800, 800–1000, 1000–1200, 1200–1400\nNumber of sub-divisions: 3, 4, 7, 4, 3, 3\n(i) Write the modal class.\n(ii) Find the median of the given data.\n(iii) If a sub-division having at least 800 mm rainfall is considered a good rainfall sub-division, how many sub-divisions had good rainfall?",
+     "answer": "N = 24.\n(i) The highest frequency is 7, so the modal class is 600–800.\n(ii) N/2 = 12. Cumulative frequencies: 3, 7, 14, ... so the median class is 600–800: l = 600, cf = 7, f = 7, h = 200.\nMedian = 600 + [(12 − 7)/7] × 200 = 600 + 142.86 = 742.86 mm.\n(iii) Sub-divisions with at least 800 mm = 4 + 3 + 3 = 10.\n(Alternative part: mean = (300×3 + 500×4 + 700×7 + 900×4 + 1100×3 + 1300×3)/24 = 18600/24 = 775 mm.)",
+     "sources": [
+      "pyq-2025-30-3-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-13-014",
+     "marks": 5,
+     "type": "long",
+     "q": "If the mode of the following distribution is 55, find the value of x. Hence find the mean.\nClass interval: 0–15, 15–30, 30–45, 45–60, 60–75, 75–90\nFrequency: 10, 7, x, 15, 10, 12",
+     "answer": "Modal class = 45–60: l = 45, h = 15, f₁ = 15, f₀ = x, f₂ = 10.\nMode = l + [(f₁ − f₀)/(2f₁ − f₀ − f₂)] × h\n55 = 45 + [(15 − x)/(20 − x)] × 15\n10(20 − x) = 15(15 − x), so 200 − 10x = 225 − 15x and x = 5.\nFrequencies: 10, 7, 5, 15, 10, 12 (total 59). Class marks: 7.5, 22.5, 37.5, 52.5, 67.5, 82.5.\nΣfx = 75 + 157.5 + 187.5 + 787.5 + 675 + 990 = 2872.5.\nMean = 2872.5/59 ≈ 48.69.",
+     "sources": [
+      "sqp-2025-26"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-13-015",
+     "marks": 5,
+     "type": "long",
+     "q": "A survey regarding the heights (in cm) of 51 girls of class X was conducted: less than 140 – 4; less than 145 – 11; less than 150 – 29; less than 155 – 40; less than 160 – 46; less than 165 – 51. Find the median height of the girls. If the mode of the above distribution is 148.05, find the mean using the empirical formula.",
+     "answer": "Class frequencies: 135–140: 4, 140–145: 7, 145–150: 18, 150–155: 11, 155–160: 6, 160–165: 5. N = 51, N/2 = 25.5.\nMedian class = 145–150: l = 145, cf = 11, f = 18, h = 5.\nMedian = 145 + [(25.5 − 11)/18] × 5 = 145 + 4.03 = 149.03 cm.\n3 Median = Mode + 2 Mean\n3(149.03) = 148.05 + 2 Mean, so Mean = 149.52 cm.",
+     "sources": [
+      "sqp-2025-26"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-13-016",
+     "marks": 5,
+     "type": "long",
+     "q": "Find the mean and median of the following data:\nClass: 85–90, 90–95, 95–100, 100–105, 105–110, 110–115\nFrequency: 15, 22, 20, 18, 20, 25",
+     "answer": "N = 120. Class marks: 87.5, 92.5, 97.5, 102.5, 107.5, 112.5.\nΣfx = 1312.5 + 2035 + 1950 + 1845 + 2150 + 2812.5 = 12105.\nMean = 12105/120 = 100.875.\nCumulative frequencies: 15, 37, 57, 75, 95, 120. N/2 = 60 lies in 100–105.\nMedian = 100 + [(60 − 57)/18] × 5 = 100 + 0.83 = 100.83.",
+     "sources": [
+      "sqp-2024-25"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-13-017",
+     "marks": 5,
+     "type": "long",
+     "q": "The monthly expenditure on milk in 200 families of a Housing Society is given below. Find the value of x and also find the mean expenditure.\nMonthly expenditure (₹): 1000–1500, 1500–2000, 2000–2500, 2500–3000, 3000–3500, 3500–4000, 4000–4500, 4500–5000\nNumber of families: 24, 40, 33, x, 30, 22, 16, 7",
+     "answer": "24 + 40 + 33 + x + 30 + 22 + 16 + 7 = 200, so 172 + x = 200 and x = 28.\nClass marks: 1250, 1750, 2250, 2750, 3250, 3750, 4250, 4750.\nΣfx = 30000 + 70000 + 74250 + 77000 + 97500 + 82500 + 68000 + 33250 = 532500.\nMean = 532500/200 = ₹2662.50.",
+     "sources": [
+      "sqp-2024-25"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-13-018",
+     "marks": 5,
+     "type": "long",
+     "q": "The median of the following distribution is 545. If the sum of all frequencies is 100, find the values of x and y.\nClass: 0–100, 100–200, 200–300, 300–400, 400–500, 500–600, 600–700, 700–800, 800–900, 900–1000\nFrequency: 3, 4, 5, x, 17, 20, 19, y, 8, 3",
+     "answer": "Sum: 3 + 4 + 5 + x + 17 + 20 + 19 + y + 8 + 3 = 100, so x + y = 21.\nMedian = 545 lies in 500–600: l = 500, f = 20, h = 100, N/2 = 50, cf = 3 + 4 + 5 + x + 17 = 29 + x.\n545 = 500 + [(50 − 29 − x)/20] × 100\n45 = 5(21 − x), so 21 − x = 9 and x = 12.\nThen y = 21 − 12 = 9.",
+     "sources": [
+      "comp-2025-30-s-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-13-019",
+     "marks": 5,
+     "type": "long",
+     "q": "The heights (in cm) of 50 girls of class X of a school were surveyed. Find the mean and mode of the data.\nHeight (cm): 120–130, 130–140, 140–150, 150–160, 160–170\nNumber of girls: 2, 8, 12, 20, 8",
+     "answer": "Mean (assumed mean a = 145, h = 10): u = (x − 145)/10 = −2, −1, 0, 1, 2.\nΣfu = −4 − 8 + 0 + 20 + 16 = 24.\nMean = 145 + 10 × 24/50 = 145 + 4.8 = 149.8 cm.\nModal class = 150–160: l = 150, f₁ = 20, f₀ = 12, f₂ = 8, h = 10.\nMode = 150 + [(20 − 12)/(40 − 12 − 8)] × 10 = 150 + 4 = 154 cm.",
+     "sources": [
+      "comp-2023-30-c-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-13-020",
+     "marks": 5,
+     "type": "long",
+     "q": "Find the missing frequency f in the following table, if the mean of the given data is 18. Hence find the mode.\nDaily allowance: 11–13, 13–15, 15–17, 17–19, 19–21, 21–23, 23–25\nNumber of children: 7, 6, 9, 13, f, 5, 4",
+     "answer": "Class marks: 12, 14, 16, 18, 20, 22, 24. Σf = 44 + f.\nΣfx = 84 + 84 + 144 + 234 + 20f + 110 + 96 = 752 + 20f.\nMean: (752 + 20f)/(44 + f) = 18, so 752 + 20f = 792 + 18f and f = 20.\nModal class = 19–21: l = 19, f₁ = 20, f₀ = 13, f₂ = 5, h = 2.\nMode = 19 + [(20 − 13)/(40 − 13 − 5)] × 2 = 19 + 14/22 = 19.64 (approx.).",
+     "sources": [
+      "pyq-2025-30-1-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-13-021",
+     "marks": 5,
+     "type": "long",
+     "q": "Find the mean and mode of the following frequency distribution:\nClass: 0–10, 10–20, 20–30, 30–40, 40–50, 50–60, 60–70\nFrequency: 8, 7, 15, 20, 12, 8, 10",
+     "answer": "N = 80. Class marks: 5, 15, 25, 35, 45, 55, 65.\nΣfx = 40 + 105 + 375 + 700 + 540 + 440 + 650 = 2850.\nMean = 2850/80 = 35.625.\nModal class = 30–40: l = 30, f₁ = 20, f₀ = 15, f₂ = 12, h = 10.\nMode = 30 + [(20 − 15)/(40 − 15 − 12)] × 10 = 30 + 50/13 ≈ 33.85.",
+     "sources": [
+      "pyq-2025-30-2-1"
+     ],
+     "asked": 1
+    }
+   ]
+  },
+  {
+   "no": 14,
+   "title": "Probability",
+   "questions": [
+    {
+     "id": "10-math-14-001",
+     "marks": 1,
+     "type": "mcq",
+     "q": "A pair of dice is tossed. The probability of not getting the sum eight is",
+     "options": [
+      "(A) 5/36",
+      "(B) 31/36",
+      "(C) 5/18",
+      "(D) 5/9"
+     ],
+     "answer": "(B) 31/36\nSum 8 occurs in 5 ways: (2,6), (3,5), (4,4), (5,3), (6,2). P(sum 8) = 5/36.\nP(not sum 8) = 1 − 5/36 = 31/36.",
+     "sources": [
+      "sqp-2025-26"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-14-002",
+     "marks": 1,
+     "type": "mcq",
+     "q": "If the probability of a letter chosen at random from the letters of the word \"Mathematics\" to be a vowel is 2/(2x + 1), then x is equal to",
+     "options": [
+      "(A) 4/11",
+      "(B) 9/4",
+      "(C) 11/4",
+      "(D) 4/9"
+     ],
+     "answer": "(B) 9/4\n\"Mathematics\" has 11 letters, with vowels a, e, a, i (4 of them). P(vowel) = 4/11.\n2/(2x + 1) = 4/11, so 22 = 4(2x + 1) = 8x + 4, giving x = 18/8 = 9/4.",
+     "sources": [
+      "sqp-2025-26"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-14-003",
+     "marks": 1,
+     "type": "mcq",
+     "q": "In a bag containing 24 balls, 4 are blue, 11 are green and the rest are white. One ball is drawn at random. The probability that the drawn ball is white is",
+     "options": [
+      "A) 1/6",
+      "B) 3/8",
+      "C) 11/24",
+      "D) 5/8"
+     ],
+     "answer": "B) 3/8\nWhite balls = 24 − 4 − 11 = 9.\nP(white) = 9/24 = 3/8.",
+     "sources": [
+      "sqp-2024-25"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-14-004",
+     "marks": 1,
+     "type": "mcq",
+     "q": "A card is drawn from a well shuffled deck of playing cards. The probability of getting a red face card is",
+     "options": [
+      "A) 3/13",
+      "B) 2",
+      "C) 3/52",
+      "D) 3/26"
+     ],
+     "answer": "D) 3/26\nRed face cards: jack, queen, king in hearts and diamonds = 6.\nP = 6/52 = 3/26.",
+     "sources": [
+      "sqp-2024-25",
+      "pyq-2025-30-1-1"
+     ],
+     "asked": 2
+    },
+    {
+     "id": "10-math-14-005",
+     "marks": 1,
+     "type": "mcq",
+     "q": "There is a square board of side 2a units circumscribing a red circle. Jayadev is asked to keep a dot on the board. The probability that he keeps the dot on the shaded region is  [Figure: the shaded region is the part of the square outside the red circle.]",
+     "options": [
+      "(a) π/4",
+      "(b) (4 − π)/4",
+      "(c) (π − 4)/4",
+      "(d) 4/π"
+     ],
+     "answer": "(b) (4 − π)/4\nSquare area = (2a)² = 4a². Circle radius = a, so circle area = πa².\nShaded area = 4a² − πa².\nP = (4a² − πa²)/4a² = (4 − π)/4.",
+     "sources": [
+      "sqp-2023-24"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-14-006",
+     "marks": 1,
+     "type": "mcq",
+     "q": "2 cards of hearts and 4 cards of spades are missing from a pack of 52 cards. A card is drawn at random from the remaining pack. What is the probability of getting a black card?",
+     "options": [
+      "(a) 22/52",
+      "(b) 22/46",
+      "(c) 24/52",
+      "(d) 24/46"
+     ],
+     "answer": "(b) 22/46\nRemaining cards = 52 − 6 = 46. Black cards = 26 − 4 = 22 (the 4 missing spades are black).\nP = 22/46.",
+     "sources": [
+      "sqp-2023-24"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-14-007",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Two dice are rolled simultaneously. What is the probability that 6 will come up at least once?",
+     "options": [
+      "(a) 1/6",
+      "(b) 7/36",
+      "(c) 11/36",
+      "(d) 13/36"
+     ],
+     "answer": "(c) 11/36\nP(no 6) = (5/6)(5/6) = 25/36.\nP(at least one 6) = 1 − 25/36 = 11/36. (The same working gives 11/36 for \"5 at least once\".)",
+     "sources": [
+      "sqp-2022-23",
+      "sqp-2021-22-t1"
+     ],
+     "asked": 2
+    },
+    {
+     "id": "10-math-14-008",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Two fair coins are tossed. What is the probability of getting at most one head?",
+     "options": [
+      "(a) 3/4",
+      "(b) 1/4",
+      "(c) 1/2",
+      "(d) 3/8"
+     ],
+     "answer": "(a) 3/4\nOutcomes: HH, HT, TH, TT. At most one head: HT, TH, TT = 3.\nP = 3/4.",
+     "sources": [
+      "sqp-2021-22-t1",
+      "comp-2023-30-c-1"
+     ],
+     "asked": 2
+    },
+    {
+     "id": "10-math-14-009",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Cards numbered 10, 11, 12, ..., 30 are kept in a box and shuffled thoroughly. Rohit draws a card at random. The probability that the number on the card is a multiple of 4 or 5 is",
+     "options": [
+      "(A) 9/20",
+      "(B) 9/21",
+      "(C) 10/20",
+      "(D) 10/21"
+     ],
+     "answer": "(B) 9/21\nTotal cards = 21. Multiples of 4: 12, 16, 20, 24, 28. Multiples of 5: 10, 15, 20, 25, 30.\n20 is counted twice, so favourable = 5 + 5 − 1 = 9.\nP = 9/21.",
+     "sources": [
+      "comp-2025-30-s-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-14-010",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Two dice are thrown simultaneously and the product of the numbers appearing on the tops is noted. The probability of the product to be less than 6 is",
+     "options": [
+      "(A) 1/6",
+      "(B) 1/4",
+      "(C) 5/18",
+      "(D) 7/18"
+     ],
+     "answer": "(C) 5/18\nProducts below 6: product 1: (1,1); 2: (1,2), (2,1); 3: (1,3), (3,1); 4: (1,4), (4,1), (2,2); 5: (1,5), (5,1).\nFavourable = 1 + 2 + 2 + 3 + 2 = 10.\nP = 10/36 = 5/18.",
+     "sources": [
+      "comp-2025-30-s-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-14-011",
+     "marks": 1,
+     "type": "mcq",
+     "q": "There is a square lawn of side 8 m inside a circular park of radius 20 m. Mr. Joseph wants to plant a sapling in the park. The probability that he can plant it outside the lawn is",
+     "options": [
+      "(A) 32/(400π)",
+      "(B) 64/(400π)",
+      "(C) (400π − 32)/(400π)",
+      "(D) (400π − 64)/(400π)"
+     ],
+     "answer": "(D) (400π − 64)/(400π)\nArea of park = π × 20² = 400π m². Area of lawn = 8² = 64 m².\nP(outside lawn) = (400π − 64)/(400π).",
+     "sources": [
+      "comp-2025-30-s-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-14-012",
+     "marks": 1,
+     "type": "mcq",
+     "q": "In a family of two children, the probability of having at least one girl is",
+     "options": [
+      "(a) 1/2",
+      "(b) 2/5",
+      "(c) 3/4",
+      "(d) 1/4"
+     ],
+     "answer": "(c) 3/4\nOutcomes: GG, GB, BG, BB. At least one girl: 3.\nP = 3/4.",
+     "sources": [
+      "comp-2023-30-c-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-14-013",
+     "marks": 1,
+     "type": "mcq",
+     "q": "A number is chosen from the numbers 1, 2, 3 and denoted as x, and a number is chosen from the numbers 1, 4, 9 and denoted as y. Then P(xy < 9) is",
+     "options": [
+      "(a) 1/9",
+      "(b) 3/9",
+      "(c) 5/9",
+      "(d) 7/9"
+     ],
+     "answer": "(c) 5/9\nTotal pairs = 9. Pairs with xy < 9: (1,1), (1,4), (2,1), (2,4), (3,1).\n(1,9), (2,9), (3,4), (3,9) give products of 9 or more.\nP = 5/9.",
+     "sources": [
+      "comp-2023-30-c-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-14-014",
+     "marks": 1,
+     "type": "mcq",
+     "q": "The probability of drawing an even prime number out of the numbers from 1 to 30 is",
+     "options": [
+      "(A) 1/30",
+      "(B) 4/15",
+      "(C) 7/30",
+      "(D) 0"
+     ],
+     "answer": "(A) 1/30\nThe only even prime number is 2, so there is 1 favourable outcome out of 30.",
+     "sources": [
+      "pyq-2025-30-2-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-14-015",
+     "marks": 1,
+     "type": "mcq",
+     "q": "In a cricket match, a batsman hits the boundary 7 times out of the 42 balls he plays. The probability of his not hitting a boundary is",
+     "options": [
+      "(A) 1/7",
+      "(B) 2/7",
+      "(C) 5/6",
+      "(D) 1/6"
+     ],
+     "answer": "(C) 5/6\nBalls without a boundary = 42 − 7 = 35.\nP = 35/42 = 5/6.",
+     "sources": [
+      "pyq-2025-30-2-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-14-016",
+     "marks": 1,
+     "type": "mcq",
+     "q": "A die is thrown once. The probability of getting a number which is not a factor of 36 is",
+     "options": [
+      "(A) 1/2",
+      "(B) 2/3",
+      "(C) 1/6",
+      "(D) 5/6"
+     ],
+     "answer": "(C) 1/6\nFactors of 36 among 1 to 6: 1, 2, 3, 4, 6. Only 5 is not a factor.\nP = 1/6.",
+     "sources": [
+      "pyq-2025-30-3-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-14-017",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Two dice are rolled together. The probability of getting the sum of the two numbers to be more than 10 is",
+     "options": [
+      "(A) 1/9",
+      "(B) 1/6",
+      "(C) 7/12",
+      "(D) 1/12"
+     ],
+     "answer": "(D) 1/12\nSum more than 10: (5,6), (6,5), (6,6) = 3 outcomes.\nP = 3/36 = 1/12.",
+     "sources": [
+      "pyq-2024-30-2-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-14-018",
+     "marks": 1,
+     "type": "mcq",
+     "q": "A box contains cards numbered 6 to 55. A card is drawn at random from the box. The probability that the drawn card has a number which is a perfect square is",
+     "options": [
+      "(A) 7/50",
+      "(B) 7/55",
+      "(C) 1/10",
+      "(D) 5/49"
+     ],
+     "answer": "(C) 1/10\nTotal cards = 55 − 6 + 1 = 50.\nPerfect squares from 6 to 55: 9, 16, 25, 36, 49 = 5.\nP = 5/50 = 1/10.",
+     "sources": [
+      "pyq-2024-30-2-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-14-019",
+     "marks": 2,
+     "type": "very-short",
+     "q": "Two dice, bearing numbers 4, 6, 7, 9, 11, 12 on their faces, are rolled together. Find the probability that the product of the numbers obtained is an odd number.",
+     "answer": "Total outcomes = 6 × 6 = 36.\nThe product is odd only if both numbers are odd: odd numbers are 7, 9, 11, so 3 × 3 = 9 outcomes.\nP = 9/36 = 1/4.",
+     "sources": [
+      "sqp-2024-25"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-14-020",
+     "marks": 2,
+     "type": "very-short",
+     "q": "How many positive three-digit integers have the hundreds digit 8 and unit's digit 5? Find the probability of selecting one such number out of all three-digit numbers.",
+     "answer": "The numbers are 805, 815, 825, ..., 895, i.e. 10 numbers (tens digit can be 0 to 9).\nTotal three-digit numbers = 900.\nP = 10/900 = 1/90.",
+     "sources": [
+      "sqp-2024-25"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-14-021",
+     "marks": 3,
+     "type": "short",
+     "q": "Two coins are tossed simultaneously. What is the probability of getting (i) at least one head? (ii) at most one tail? (iii) a head and a tail?",
+     "answer": "Sample space: HH, HT, TH, TT.\n(i) At least one head: HH, HT, TH, so P = 3/4.\n(ii) At most one tail: HH, HT, TH, so P = 3/4.\n(iii) A head and a tail: HT, TH, so P = 2/4 = 1/2.",
+     "sources": [
+      "sqp-2022-23"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-14-022",
+     "marks": 3,
+     "type": "short",
+     "q": "Vidhi and Unnati each flipped a coin exactly three times. If Vidhi gets two heads in a row, she drives the car. If Unnati gets a head immediately followed by a tail, she drives the car. Who has the greater probability to drive the car that day? Justify your answer.",
+     "answer": "Each person has 8 equally likely outcomes.\nVidhi (HH in a row): HHH, HHT, THH, so P = 3/8.\nUnnati (HT together): HHT, HTH, HTT, THT, so P = 4/8 = 1/2.\nSince 4/8 > 3/8, Unnati has the greater probability of driving the car.",
+     "sources": [
+      "sqp-2025-26"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-14-023",
+     "marks": 3,
+     "type": "short",
+     "q": "Two dice are thrown at the same time. Determine the probability that the difference of the numbers on the two dice is 2.",
+     "answer": "Total outcomes = 36.\nPairs with difference 2: (1,3), (3,1), (2,4), (4,2), (3,5), (5,3), (4,6), (6,4) = 8 outcomes.\nP = 8/36 = 2/9.",
+     "sources": [
+      "pyq-2025-30-1-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-14-024",
+     "marks": 3,
+     "type": "short",
+     "q": "Three unbiased coins are tossed simultaneously. Find the probability of getting (a) exactly two tails (b) at least one head (c) at most two heads.",
+     "answer": "Sample space: HHH, HHT, HTH, HTT, THH, THT, TTH, TTT (8 outcomes).\n(a) Exactly two tails: HTT, THT, TTH, so P = 3/8.\n(b) At least one head: all except TTT, so P = 7/8.\n(c) At most two heads: all except HHH, so P = 7/8.",
+     "sources": [
+      "pyq-2025-30-3-1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-math-14-025",
+     "marks": 4,
+     "type": "case-based",
+     "q": "Rahul draws a card from a jar of cards with numbers from 10 to 74. If the card bears an even number, the team wins. If the number is even and divisible by 5, they win by a big margin. If the number is odd and less than 30, they win by a small margin. If the number is a prime between 50 and 74, they lose.\n(i) What is the probability that Rahul draws a card with an even number?\n(ii) What is the probability that he draws an odd number less than 30?\n(iii) What is the probability that he draws a prime number between 50 and 74?",
+     "answer": "Total cards = 74 − 10 + 1 = 65.\n(i) Even numbers 10, 12, ..., 74: (74 − 10)/2 + 1 = 33. P = 33/65.\n(ii) Odd numbers less than 30: 11, 13, ..., 29 = 10 numbers. P = 10/65 = 2/13.\n(iii) Primes between 50 and 74: 53, 59, 61, 67, 71, 73 = 6 numbers. P = 6/65.\n(Alternative part: even numbers divisible by 5 are 10, 20, ..., 70 = 7, so P = 7/65.)",
+     "sources": [
+      "pyq-2025-30-2-1"
+     ],
+     "asked": 1
+    }
+   ]
+  }
+ ]
+}

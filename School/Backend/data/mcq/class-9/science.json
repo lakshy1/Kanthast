@@ -1,0 +1,6589 @@
+{
+ "class": "9",
+ "subject": "Science",
+ "questions": [
+  {
+   "id": "9-sci-mcq-01-001",
+   "chapterNo": 1,
+   "chapterTitle": "Matter in Our Surroundings",
+   "topicTitle": "States of matter",
+   "stem": "Which state of matter has a fixed volume but no fixed shape?",
+   "options": [
+    {
+     "text": "Solid",
+     "distractorNote": "Solids have both fixed shape and volume."
+    },
+    {
+     "text": "Liquid",
+     "distractorNote": ""
+    },
+    {
+     "text": "Gas",
+     "distractorNote": "Gases have neither fixed shape nor volume."
+    },
+    {
+     "text": "Plasma",
+     "distractorNote": "Plasma is not a state with a fixed volume."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "A liquid takes the shape of its container but its volume stays fixed.",
+   "keyConcept": "Liquids have definite volume, indefinite shape.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-sci-mcq-01-002",
+   "chapterNo": 1,
+   "chapterTitle": "Matter in Our Surroundings",
+   "topicTitle": "States of matter",
+   "stem": "The SI unit of temperature is",
+   "options": [
+    {
+     "text": "degree Celsius",
+     "distractorNote": "Celsius is commonly used but not the SI unit."
+    },
+    {
+     "text": "degree Fahrenheit",
+     "distractorNote": "Fahrenheit is not an SI unit."
+    },
+    {
+     "text": "kelvin",
+     "distractorNote": ""
+    },
+    {
+     "text": "joule",
+     "distractorNote": "Joule is a unit of energy."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "The SI unit of temperature is the kelvin (K).",
+   "keyConcept": "SI unit of temperature is kelvin; K = °C + 273.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-sci-mcq-01-003",
+   "chapterNo": 1,
+   "chapterTitle": "Matter in Our Surroundings",
+   "topicTitle": "Temperature scales",
+   "stem": "Water boils at 100 °C. This temperature on the kelvin scale is about",
+   "options": [
+    {
+     "text": "273 K",
+     "distractorNote": "273 K is the freezing point of water."
+    },
+    {
+     "text": "173 K",
+     "distractorNote": "Subtracting instead of adding gives a wrong value."
+    },
+    {
+     "text": "100 K",
+     "distractorNote": "Kelvin values are not equal to Celsius values."
+    },
+    {
+     "text": "373 K",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "K = °C + 273 = 100 + 273 = 373 K.",
+   "keyConcept": "K = °C + 273.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-sci-mcq-01-004",
+   "chapterNo": 1,
+   "chapterTitle": "Matter in Our Surroundings",
+   "topicTitle": "Temperature scales",
+   "stem": "A liquid freezes at 250 K. Its freezing point in °C is",
+   "options": [
+    {
+     "text": "−23 °C",
+     "distractorNote": ""
+    },
+    {
+     "text": "23 °C",
+     "distractorNote": "Sign dropped: 250 is below 273, so the value is negative."
+    },
+    {
+     "text": "−523 °C",
+     "distractorNote": "Added 273 instead of subtracting."
+    },
+    {
+     "text": "523 °C",
+     "distractorNote": "Added 273 and kept the sign wrong."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "°C = K − 273 = 250 − 273 = −23 °C.",
+   "keyConcept": "°C = K − 273.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-sci-mcq-01-005",
+   "chapterNo": 1,
+   "chapterTitle": "Matter in Our Surroundings",
+   "topicTitle": "Interconversion of states",
+   "stem": "The change of a solid directly into vapour on heating, without passing through the liquid state, is called",
+   "options": [
+    {
+     "text": "evaporation",
+     "distractorNote": "Evaporation is liquid to vapour."
+    },
+    {
+     "text": "sublimation",
+     "distractorNote": ""
+    },
+    {
+     "text": "condensation",
+     "distractorNote": "Condensation is vapour to liquid."
+    },
+    {
+     "text": "fusion",
+     "distractorNote": "Fusion is solid to liquid."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Camphor and ammonium chloride sublime on heating.",
+   "keyConcept": "Sublimation: solid to gas directly.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-sci-mcq-01-006",
+   "chapterNo": 1,
+   "chapterTitle": "Matter in Our Surroundings",
+   "topicTitle": "Interconversion of states",
+   "stem": "Which of the following substances sublimes on heating?",
+   "options": [
+    {
+     "text": "Sodium chloride",
+     "distractorNote": "Salt melts only at a very high temperature."
+    },
+    {
+     "text": "Sugar",
+     "distractorNote": "Sugar melts and caramelises."
+    },
+    {
+     "text": "Naphthalene",
+     "distractorNote": ""
+    },
+    {
+     "text": "Iron",
+     "distractorNote": "Iron melts only at a very high temperature."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "Naphthalene balls change straight into vapour; the others melt or stay solid.",
+   "keyConcept": "Camphor, naphthalene, ammonium chloride and dry ice sublime.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-sci-mcq-01-007",
+   "chapterNo": 1,
+   "chapterTitle": "Matter in Our Surroundings",
+   "topicTitle": "Interconversion of states",
+   "stem": "During the melting of ice at 0 °C, the heat supplied is used to",
+   "options": [
+    {
+     "text": "raise the temperature of the ice",
+     "distractorNote": "The temperature stays at 0 °C while ice melts."
+    },
+    {
+     "text": "make particles move faster",
+     "distractorNote": "Kinetic energy (temperature) does not rise during melting."
+    },
+    {
+     "text": "lower the kinetic energy of particles",
+     "distractorNote": "Kinetic energy stays the same; it does not fall."
+    },
+    {
+     "text": "overcome forces between particles without raising the temperature",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "This heat is the latent heat of fusion; temperature stays constant during the change of state.",
+   "keyConcept": "Latent heat changes the state, not the temperature.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-sci-mcq-01-008",
+   "chapterNo": 1,
+   "chapterTitle": "Matter in Our Surroundings",
+   "topicTitle": "Interconversion of states",
+   "stem": "Steam at 100 °C causes more severe burns than boiling water at 100 °C because steam",
+   "options": [
+    {
+     "text": "carries extra latent heat of vaporisation",
+     "distractorNote": ""
+    },
+    {
+     "text": "has a higher temperature",
+     "distractorNote": "Both are at 100 °C."
+    },
+    {
+     "text": "has more mass",
+     "distractorNote": "The same mass is compared, so mass is not the reason."
+    },
+    {
+     "text": "is a better conductor",
+     "distractorNote": "Conductivity is not the reason."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Steam holds an additional 2260 J per gram of latent heat which it releases on condensing.",
+   "keyConcept": "Steam releases extra latent heat on condensing.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-sci-mcq-01-009",
+   "chapterNo": 1,
+   "chapterTitle": "Matter in Our Surroundings",
+   "topicTitle": "Interconversion of states",
+   "stem": "Which change of state releases heat to the surroundings?",
+   "options": [
+    {
+     "text": "Melting of ice",
+     "distractorNote": "Melting absorbs heat."
+    },
+    {
+     "text": "Condensation of steam",
+     "distractorNote": ""
+    },
+    {
+     "text": "Boiling of water",
+     "distractorNote": "Boiling absorbs heat."
+    },
+    {
+     "text": "Sublimation of camphor",
+     "distractorNote": "Sublimation of a solid absorbs heat."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Condensation and freezing release the latent heat that vaporisation and fusion absorbed.",
+   "keyConcept": "Melting, boiling and sublimation absorb heat; condensation releases it.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-sci-mcq-01-010",
+   "chapterNo": 1,
+   "chapterTitle": "Matter in Our Surroundings",
+   "topicTitle": "Evaporation",
+   "stem": "Which factor does NOT increase the rate of evaporation?",
+   "options": [
+    {
+     "text": "Increase in surface area",
+     "distractorNote": "Larger surface area speeds evaporation."
+    },
+    {
+     "text": "Increase in temperature",
+     "distractorNote": "Higher temperature speeds evaporation."
+    },
+    {
+     "text": "Increase in humidity of air",
+     "distractorNote": ""
+    },
+    {
+     "text": "Increase in wind speed",
+     "distractorNote": "Wind carries vapour away, speeding evaporation."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "Humid air already holds much water vapour, so evaporation slows down.",
+   "keyConcept": "Higher humidity reduces evaporation.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-sci-mcq-01-011",
+   "chapterNo": 1,
+   "chapterTitle": "Matter in Our Surroundings",
+   "topicTitle": "Evaporation",
+   "stem": "Wet clothes dry faster on a hot, windy, dry day mainly because",
+   "options": [
+    {
+     "text": "boiling occurs in the cloth",
+     "distractorNote": "Boiling needs 100 °C."
+    },
+    {
+     "text": "water sublimes",
+     "distractorNote": "Water does not sublime at these conditions."
+    },
+    {
+     "text": "water becomes denser",
+     "distractorNote": "Density change does not dry clothes."
+    },
+    {
+     "text": "evaporation is faster in such conditions",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "High temperature, wind and low humidity all raise the rate of evaporation.",
+   "keyConcept": "Evaporation rate rises with temperature, surface area and wind, and falls with humidity.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-sci-mcq-01-012",
+   "chapterNo": 1,
+   "chapterTitle": "Matter in Our Surroundings",
+   "topicTitle": "Evaporation",
+   "stem": "Evaporation causes cooling because particles that leave the liquid",
+   "options": [
+    {
+     "text": "take energy from the remaining liquid",
+     "distractorNote": ""
+    },
+    {
+     "text": "add energy to the liquid",
+     "distractorNote": "They remove energy, not add it."
+    },
+    {
+     "text": "gain energy from air",
+     "distractorNote": "They take energy from the liquid, not give energy to it."
+    },
+    {
+     "text": "stop moving",
+     "distractorNote": "Escaping particles move freely."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "The most energetic particles escape, lowering the average kinetic energy of the liquid left behind.",
+   "keyConcept": "Evaporation causes cooling.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-sci-mcq-01-013",
+   "chapterNo": 1,
+   "chapterTitle": "Matter in Our Surroundings",
+   "topicTitle": "Properties of matter",
+   "stem": "Gases can be compressed easily because",
+   "options": [
+    {
+     "text": "their particles are very large",
+     "distractorNote": "Particles are very small relative to the spaces."
+    },
+    {
+     "text": "there is a lot of space between their particles",
+     "distractorNote": ""
+    },
+    {
+     "text": "their particles attract strongly",
+     "distractorNote": "Gas particles have very weak attraction."
+    },
+    {
+     "text": "their particles are fixed",
+     "distractorNote": "Gas particles move freely."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "The large intermolecular spaces in gases allow them to be squeezed into a smaller volume.",
+   "keyConcept": "Gases are compressible due to large gaps between particles.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-sci-mcq-01-014",
+   "chapterNo": 1,
+   "chapterTitle": "Matter in Our Surroundings",
+   "topicTitle": "Properties of matter",
+   "stem": "Which statement about the particles of matter is correct?",
+   "options": [
+    {
+     "text": "They are at rest in a solid",
+     "distractorNote": "Even in solids they vibrate."
+    },
+    {
+     "text": "They do not attract each other",
+     "distractorNote": "They do attract each other, strongest in solids."
+    },
+    {
+     "text": "They are continuously moving and have spaces between them",
+     "distractorNote": ""
+    },
+    {
+     "text": "They have no space between them in a gas",
+     "distractorNote": "Gases have the most space."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "Particles in all states move; in solids they only vibrate about fixed positions.",
+   "keyConcept": "Particles of matter are always moving and have spaces and attraction.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-sci-mcq-01-015",
+   "chapterNo": 1,
+   "chapterTitle": "Matter in Our Surroundings",
+   "topicTitle": "Properties of matter",
+   "stem": "A drop of ink spreads in water on its own. This shows that",
+   "options": [
+    {
+     "text": "ink is lighter than water",
+     "distractorNote": "Spreading is caused by particle motion, not the weight."
+    },
+    {
+     "text": "water particles are at rest",
+     "distractorNote": "Water particles are also moving."
+    },
+    {
+     "text": "ink particles repel water",
+     "distractorNote": "Repulsion is not what causes mixing."
+    },
+    {
+     "text": "particles of matter move and mix by diffusion",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Diffusion is the mixing of particles of different substances on their own, due to particle motion.",
+   "keyConcept": "Diffusion shows particles of matter are in constant motion.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-sci-mcq-01-016",
+   "chapterNo": 1,
+   "chapterTitle": "Matter in Our Surroundings",
+   "topicTitle": "Properties of matter",
+   "stem": "Diffusion is fastest in gases and slowest in solids because",
+   "options": [
+    {
+     "text": "particle spacing and kinetic energy differ among the states",
+     "distractorNote": ""
+    },
+    {
+     "text": "gas particles are heavier",
+     "distractorNote": "Gas particles are not heavier."
+    },
+    {
+     "text": "solid particles are larger",
+     "distractorNote": "Particle size is not the reason."
+    },
+    {
+     "text": "solids have no particles",
+     "distractorNote": "Solids are made of particles too."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Gas particles move fast with large gaps; solid particles only vibrate in fixed positions.",
+   "keyConcept": "Diffusion rate: gas > liquid > solid.",
+   "difficulty": 3
+  },
+  {
+   "id": "9-sci-mcq-01-017",
+   "chapterNo": 1,
+   "chapterTitle": "Matter in Our Surroundings",
+   "topicTitle": "Pressure and gases",
+   "stem": "In the pressure unit pascal, 1 Pa is equal to",
+   "options": [
+    {
+     "text": "1 N m",
+     "distractorNote": "N m is work/energy."
+    },
+    {
+     "text": "1 N m⁻²",
+     "distractorNote": ""
+    },
+    {
+     "text": "1 kg m",
+     "distractorNote": "kg m is not a unit of pressure."
+    },
+    {
+     "text": "1 J s⁻¹",
+     "distractorNote": "J s⁻¹ is power."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Pressure is force per unit area, so 1 Pa = 1 N/m².",
+   "keyConcept": "Pressure = force/area; SI unit pascal (N m⁻²).",
+   "difficulty": 2
+  },
+  {
+   "id": "9-sci-mcq-01-018",
+   "chapterNo": 1,
+   "chapterTitle": "Matter in Our Surroundings",
+   "topicTitle": "Pressure and gases",
+   "stem": "Gases are liquefied by",
+   "options": [
+    {
+     "text": "applying pressure and raising the temperature",
+     "distractorNote": "Heating keeps particles moving apart."
+    },
+    {
+     "text": "reducing pressure and lowering the temperature",
+     "distractorNote": "Reducing pressure spreads particles out."
+    },
+    {
+     "text": "applying pressure and lowering the temperature",
+     "distractorNote": ""
+    },
+    {
+     "text": "reducing pressure and raising the temperature",
+     "distractorNote": "Both changes favour the gaseous state."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "Pressure brings particles closer and lowering the temperature reduces their kinetic energy.",
+   "keyConcept": "Compress and cool to liquefy a gas.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-sci-mcq-01-019",
+   "chapterNo": 1,
+   "chapterTitle": "Matter in Our Surroundings",
+   "topicTitle": "Pressure and gases",
+   "stem": "Solid CO₂ is stored under high pressure. If the pressure is released at room temperature, it",
+   "options": [
+    {
+     "text": "melts into a liquid",
+     "distractorNote": "CO₂ does not form a liquid at 1 atmosphere."
+    },
+    {
+     "text": "turns into water",
+     "distractorNote": "CO₂ does not become water."
+    },
+    {
+     "text": "stays solid",
+     "distractorNote": "It cannot remain solid at normal pressure and temperature."
+    },
+    {
+     "text": "changes directly to gas, which is why it is called dry ice",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "At 1 atm solid CO₂ sublimes without forming a liquid.",
+   "keyConcept": "Dry ice sublimes at 1 atm.",
+   "difficulty": 3
+  },
+  {
+   "id": "9-sci-mcq-02-001",
+   "chapterNo": 2,
+   "chapterTitle": "Is Matter Around Us Pure",
+   "topicTitle": "Pure substances and mixtures",
+   "stem": "Which of the following is a pure substance?",
+   "options": [
+    {
+     "text": "Sea water",
+     "distractorNote": "Sea water contains dissolved salts."
+    },
+    {
+     "text": "Distilled water",
+     "distractorNote": ""
+    },
+    {
+     "text": "Air",
+     "distractorNote": "Air is a mixture of gases."
+    },
+    {
+     "text": "Milk",
+     "distractorNote": "Milk is a colloid, a mixture."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Distilled water is a compound with fixed composition; the others are mixtures.",
+   "keyConcept": "A pure substance has uniform composition and fixed properties.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-sci-mcq-02-002",
+   "chapterNo": 2,
+   "chapterTitle": "Is Matter Around Us Pure",
+   "topicTitle": "Pure substances and mixtures",
+   "stem": "Brass is a homogeneous mixture of",
+   "options": [
+    {
+     "text": "copper and tin",
+     "distractorNote": "Copper and tin make bronze."
+    },
+    {
+     "text": "iron and carbon",
+     "distractorNote": "Iron and carbon make steel."
+    },
+    {
+     "text": "copper and zinc",
+     "distractorNote": ""
+    },
+    {
+     "text": "copper and nickel",
+     "distractorNote": "Copper and nickel make a different alloy."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "Brass is an alloy of copper and zinc.",
+   "keyConcept": "Alloys are homogeneous mixtures of metals (or a metal and a non-metal).",
+   "difficulty": 1
+  },
+  {
+   "id": "9-sci-mcq-02-003",
+   "chapterNo": 2,
+   "chapterTitle": "Is Matter Around Us Pure",
+   "topicTitle": "Pure substances and mixtures",
+   "stem": "Which of the following is a heterogeneous mixture?",
+   "options": [
+    {
+     "text": "Salt and water",
+     "distractorNote": "Salt dissolves to form a uniform solution."
+    },
+    {
+     "text": "Alcohol and water",
+     "distractorNote": "Alcohol mixes uniformly with water."
+    },
+    {
+     "text": "Air",
+     "distractorNote": "Air has uniform composition."
+    },
+    {
+     "text": "Sand and water",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Sand does not dissolve, so its particles are visible and the composition is not uniform.",
+   "keyConcept": "Homogeneous mixtures have uniform composition; heterogeneous ones do not.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-sci-mcq-02-004",
+   "chapterNo": 2,
+   "chapterTitle": "Is Matter Around Us Pure",
+   "topicTitle": "Solutions",
+   "stem": "In a solution of sugar in water, water is the",
+   "options": [
+    {
+     "text": "solvent",
+     "distractorNote": ""
+    },
+    {
+     "text": "solute",
+     "distractorNote": "Sugar is the solute."
+    },
+    {
+     "text": "precipitate",
+     "distractorNote": "A precipitate is an insoluble solid formed in a reaction."
+    },
+    {
+     "text": "suspension",
+     "distractorNote": "A suspension is a heterogeneous mixture."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "The component present in larger amount, which dissolves the other, is the solvent.",
+   "keyConcept": "Solvent dissolves the solute.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-sci-mcq-02-005",
+   "chapterNo": 2,
+   "chapterTitle": "Is Matter Around Us Pure",
+   "topicTitle": "Solutions",
+   "stem": "A solution contains 10 g of salt in 90 g of water. Its mass percentage is",
+   "options": [
+    {
+     "text": "9%",
+     "distractorNote": "The total mass is 100 g, so 10 g gives 10%, not 9%."
+    },
+    {
+     "text": "10%",
+     "distractorNote": ""
+    },
+    {
+     "text": "11%",
+     "distractorNote": "Dividing by the water mass (10/90) gives 11%; divide by the whole solution instead."
+    },
+    {
+     "text": "90%",
+     "distractorNote": "90% is the water percentage."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Mass % = 10/(10+90) × 100 = 10%.",
+   "keyConcept": "Mass % of solute = mass of solute / mass of solution × 100.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-sci-mcq-02-006",
+   "chapterNo": 2,
+   "chapterTitle": "Is Matter Around Us Pure",
+   "topicTitle": "Solutions",
+   "stem": "How many grams of NaCl are needed to prepare 250 g of a 20% (mass by mass) solution?",
+   "options": [
+    {
+     "text": "20 g",
+     "distractorNote": "20 g uses 20 as grams directly."
+    },
+    {
+     "text": "25 g",
+     "distractorNote": "25 g is 10% of the solution."
+    },
+    {
+     "text": "50 g",
+     "distractorNote": ""
+    },
+    {
+     "text": "200 g",
+     "distractorNote": "200 g is the mass of the solvent."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "Mass of solute = 20/100 × 250 = 50 g.",
+   "keyConcept": "Solute mass = percentage × solution mass / 100.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-sci-mcq-02-007",
+   "chapterNo": 2,
+   "chapterTitle": "Is Matter Around Us Pure",
+   "topicTitle": "Solutions",
+   "stem": "A saturated solution is one in which",
+   "options": [
+    {
+     "text": "no solute is present",
+     "distractorNote": "A solution always has solute."
+    },
+    {
+     "text": "the solute is insoluble",
+     "distractorNote": "Insoluble solutes do not form solutions."
+    },
+    {
+     "text": "the solvent is absent",
+     "distractorNote": "Solvent is always present."
+    },
+    {
+     "text": "no more solute can dissolve at that temperature",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "A saturated solution holds the maximum amount of solute at a given temperature.",
+   "keyConcept": "Saturation depends on temperature.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-sci-mcq-02-008",
+   "chapterNo": 2,
+   "chapterTitle": "Is Matter Around Us Pure",
+   "topicTitle": "Solutions",
+   "stem": "The solubility of most solids in water, as the temperature rises, generally",
+   "options": [
+    {
+     "text": "increases",
+     "distractorNote": ""
+    },
+    {
+     "text": "decreases",
+     "distractorNote": "That is true for gases, not solids."
+    },
+    {
+     "text": "stays the same",
+     "distractorNote": "It changes with temperature."
+    },
+    {
+     "text": "becomes zero",
+     "distractorNote": "It does not become zero."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "More solid dissolves in the same amount of water when heated.",
+   "keyConcept": "Solubility of solids usually increases with temperature.",
+   "difficulty": 3
+  },
+  {
+   "id": "9-sci-mcq-02-009",
+   "chapterNo": 2,
+   "chapterTitle": "Is Matter Around Us Pure",
+   "topicTitle": "Colloids and suspensions",
+   "stem": "Which of the following shows the Tyndall effect?",
+   "options": [
+    {
+     "text": "Salt solution",
+     "distractorNote": "True solutions have very small particles."
+    },
+    {
+     "text": "Milk",
+     "distractorNote": ""
+    },
+    {
+     "text": "Sugar solution",
+     "distractorNote": "True solutions do not scatter light."
+    },
+    {
+     "text": "Copper sulphate solution",
+     "distractorNote": "True solutions do not scatter light."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Particles of a colloid are large enough to scatter light.",
+   "keyConcept": "Colloids scatter light (Tyndall effect); true solutions do not.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-sci-mcq-02-010",
+   "chapterNo": 2,
+   "chapterTitle": "Is Matter Around Us Pure",
+   "topicTitle": "Colloids and suspensions",
+   "stem": "A mixture whose particles settle on standing and can be filtered is a",
+   "options": [
+    {
+     "text": "true solution",
+     "distractorNote": "Solute particles do not settle."
+    },
+    {
+     "text": "colloid",
+     "distractorNote": "A colloid is stable and does not settle."
+    },
+    {
+     "text": "suspension",
+     "distractorNote": ""
+    },
+    {
+     "text": "compound",
+     "distractorNote": "A compound is a pure substance."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "Particles in a suspension are large enough to settle and be filtered.",
+   "keyConcept": "Suspensions are unstable and scatter light.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-sci-mcq-02-011",
+   "chapterNo": 2,
+   "chapterTitle": "Is Matter Around Us Pure",
+   "topicTitle": "Colloids and suspensions",
+   "stem": "Which of the following is a colloid?",
+   "options": [
+    {
+     "text": "Lime water",
+     "distractorNote": "Lime water is a solution or suspension."
+    },
+    {
+     "text": "Vinegar",
+     "distractorNote": "Vinegar is a solution."
+    },
+    {
+     "text": "Soda water",
+     "distractorNote": "Soda water is a solution."
+    },
+    {
+     "text": "Fog",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Fog is liquid droplets dispersed in a gas, an aerosol.",
+   "keyConcept": "Aerosols, emulsions, sols and gels are colloids.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-sci-mcq-02-012",
+   "chapterNo": 2,
+   "chapterTitle": "Is Matter Around Us Pure",
+   "topicTitle": "Separation techniques",
+   "stem": "The process used to separate a mixture of two miscible liquids with different boiling points is",
+   "options": [
+    {
+     "text": "distillation",
+     "distractorNote": ""
+    },
+    {
+     "text": "filtration",
+     "distractorNote": "Filtration separates insoluble solids."
+    },
+    {
+     "text": "decantation",
+     "distractorNote": "Decantation separates solid from liquid after settling."
+    },
+    {
+     "text": "magnetic separation",
+     "distractorNote": "Magnetic separation applies to magnetic substances."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Distillation uses the difference in boiling points to separate the liquids.",
+   "keyConcept": "Simple distillation separates liquids whose boiling points differ by more than 25 K.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-sci-mcq-02-013",
+   "chapterNo": 2,
+   "chapterTitle": "Is Matter Around Us Pure",
+   "topicTitle": "Separation techniques",
+   "stem": "Which method separates a mixture of salt and sand?",
+   "options": [
+    {
+     "text": "Magnet",
+     "distractorNote": "Neither is magnetic."
+    },
+    {
+     "text": "Dissolving in water, filtering and evaporating",
+     "distractorNote": ""
+    },
+    {
+     "text": "Distillation of the mixture",
+     "distractorNote": "Distillation applies to liquids."
+    },
+    {
+     "text": "Sublimation",
+     "distractorNote": "Neither sublimes."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Sand is insoluble; salt dissolves and is recovered by evaporating the filtrate.",
+   "keyConcept": "Use solubility differences to separate solid mixtures.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-sci-mcq-02-014",
+   "chapterNo": 2,
+   "chapterTitle": "Is Matter Around Us Pure",
+   "topicTitle": "Separation techniques",
+   "stem": "A mixture of ammonium chloride and common salt can be separated by",
+   "options": [
+    {
+     "text": "distillation",
+     "distractorNote": "Distillation separates liquids."
+    },
+    {
+     "text": "centrifugation",
+     "distractorNote": "Centrifugation is for suspended particles."
+    },
+    {
+     "text": "sublimation",
+     "distractorNote": ""
+    },
+    {
+     "text": "filtration only",
+     "distractorNote": "Both are soluble in water."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "Ammonium chloride sublimes; common salt does not.",
+   "keyConcept": "Sublimation separates a sublimable solid from a non-sublimable one.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-sci-mcq-02-015",
+   "chapterNo": 2,
+   "chapterTitle": "Is Matter Around Us Pure",
+   "topicTitle": "Separation techniques",
+   "stem": "Fractional distillation is used to separate",
+   "options": [
+    {
+     "text": "salt from water",
+     "distractorNote": "Simple evaporation or distillation suffices."
+    },
+    {
+     "text": "chalk from water",
+     "distractorNote": "Chalk is separated by filtering."
+    },
+    {
+     "text": "iron from sulphur",
+     "distractorNote": "A magnet separates iron."
+    },
+    {
+     "text": "components of air or petroleum",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "It separates miscible liquids whose boiling points differ by less than 25 K.",
+   "keyConcept": "Fractional distillation separates close-boiling miscible liquids.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-sci-mcq-02-016",
+   "chapterNo": 2,
+   "chapterTitle": "Is Matter Around Us Pure",
+   "topicTitle": "Separation techniques",
+   "stem": "In chromatography, different components of an ink move to different heights on paper because they",
+   "options": [
+    {
+     "text": "have different solubilities in the solvent",
+     "distractorNote": ""
+    },
+    {
+     "text": "have different colours",
+     "distractorNote": "Colour does not set the movement."
+    },
+    {
+     "text": "are all insoluble",
+     "distractorNote": "If insoluble they would not move."
+    },
+    {
+     "text": "have different masses only",
+     "distractorNote": "Mass alone is not the factor."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "More soluble components travel further with the solvent.",
+   "keyConcept": "Chromatography separates by differing solubility and adsorption.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-sci-mcq-02-017",
+   "chapterNo": 2,
+   "chapterTitle": "Is Matter Around Us Pure",
+   "topicTitle": "Physical and chemical changes",
+   "stem": "Which of the following is a chemical change?",
+   "options": [
+    {
+     "text": "Melting of wax",
+     "distractorNote": "Melting is physical."
+    },
+    {
+     "text": "Burning of a candle wax in air",
+     "distractorNote": ""
+    },
+    {
+     "text": "Dissolving sugar in water",
+     "distractorNote": "Dissolution is physical."
+    },
+    {
+     "text": "Boiling of water",
+     "distractorNote": "Boiling is physical."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Burning forms new substances (CO₂ and water), so it is a chemical change.",
+   "keyConcept": "A chemical change forms new substances.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-sci-mcq-02-018",
+   "chapterNo": 2,
+   "chapterTitle": "Is Matter Around Us Pure",
+   "topicTitle": "Elements, compounds and mixtures",
+   "stem": "Which statement distinguishes a compound from a mixture?",
+   "options": [
+    {
+     "text": "A compound can be separated by filtering",
+     "distractorNote": "Mixtures are separated by physical methods."
+    },
+    {
+     "text": "A compound shows the properties of its constituents",
+     "distractorNote": "A mixture keeps its constituents' properties."
+    },
+    {
+     "text": "In a compound the elements are combined in a fixed ratio by mass",
+     "distractorNote": ""
+    },
+    {
+     "text": "A compound has no definite composition",
+     "distractorNote": "Fixed composition defines a compound."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "A compound has a fixed composition and properties different from its elements.",
+   "keyConcept": "Compounds: fixed composition, new properties.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-sci-mcq-02-019",
+   "chapterNo": 2,
+   "chapterTitle": "Is Matter Around Us Pure",
+   "topicTitle": "Elements, compounds and mixtures",
+   "stem": "Iron filings and sulphur powder are heated together strongly. The product is",
+   "options": [
+    {
+     "text": "a mixture separable by a magnet",
+     "distractorNote": "That is the mixture before heating."
+    },
+    {
+     "text": "pure iron",
+     "distractorNote": "Iron is combined chemically."
+    },
+    {
+     "text": "sulphur dioxide only",
+     "distractorNote": "Sulphur dioxide needs oxygen."
+    },
+    {
+     "text": "iron sulphide, a compound that is not attracted to a magnet",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Heating causes a chemical combination, forming FeS with new properties.",
+   "keyConcept": "Chemical combination makes a compound; a mixture can be separated physically.",
+   "difficulty": 3
+  },
+  {
+   "id": "9-sci-mcq-03-001",
+   "chapterNo": 3,
+   "chapterTitle": "Atoms and Molecules",
+   "topicTitle": "Laws of chemical combination",
+   "stem": "The law of conservation of mass was given by",
+   "options": [
+    {
+     "text": "John Dalton",
+     "distractorNote": "Dalton gave the atomic theory."
+    },
+    {
+     "text": "Antoine Lavoisier",
+     "distractorNote": ""
+    },
+    {
+     "text": "Joseph Proust",
+     "distractorNote": "Proust gave the law of constant proportions."
+    },
+    {
+     "text": "Robert Boyle",
+     "distractorNote": "Boyle is known for gas laws."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Lavoisier stated that mass is neither created nor destroyed in a chemical reaction.",
+   "keyConcept": "Mass is conserved in a chemical reaction.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-sci-mcq-03-002",
+   "chapterNo": 3,
+   "chapterTitle": "Atoms and Molecules",
+   "topicTitle": "Laws of chemical combination",
+   "stem": "4 g of hydrogen reacts completely with 32 g of oxygen. The mass of water formed is",
+   "options": [
+    {
+     "text": "28 g",
+     "distractorNote": "Subtracting is not valid for conservation."
+    },
+    {
+     "text": "32 g",
+     "distractorNote": "That is only the oxygen mass."
+    },
+    {
+     "text": "36 g",
+     "distractorNote": ""
+    },
+    {
+     "text": "4 g",
+     "distractorNote": "That is only the hydrogen mass."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "Mass is conserved: 4 + 32 = 36 g.",
+   "keyConcept": "Total mass of reactants equals total mass of products.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-sci-mcq-03-003",
+   "chapterNo": 3,
+   "chapterTitle": "Atoms and Molecules",
+   "topicTitle": "Laws of chemical combination",
+   "stem": "In pure water, hydrogen and oxygen are always present in the mass ratio",
+   "options": [
+    {
+     "text": "1 : 2",
+     "distractorNote": "1 : 2 is not the mass ratio; 2 g of H pairs with 16 g of O."
+    },
+    {
+     "text": "2 : 1",
+     "distractorNote": "2 : 1 is the ratio of hydrogen to oxygen atoms, not mass."
+    },
+    {
+     "text": "8 : 1",
+     "distractorNote": "The order is hydrogen to oxygen, so 8 : 1 is inverted."
+    },
+    {
+     "text": "1 : 8",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "H₂O: 2 g hydrogen to 16 g oxygen, which is 1 : 8 by mass.",
+   "keyConcept": "Law of constant proportions: a compound has a fixed mass ratio.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-sci-mcq-03-004",
+   "chapterNo": 3,
+   "chapterTitle": "Atoms and Molecules",
+   "topicTitle": "Laws of chemical combination",
+   "stem": "Two samples of a compound from different sources show the same mass ratio of elements. This supports",
+   "options": [
+    {
+     "text": "the law of constant proportions",
+     "distractorNote": ""
+    },
+    {
+     "text": "the law of conservation of mass",
+     "distractorNote": "Conservation of mass compares reactants and products."
+    },
+    {
+     "text": "Avogadro's law",
+     "distractorNote": "Avogadro's law relates volume and moles of gases."
+    },
+    {
+     "text": "Dalton's second postulate on mass",
+     "distractorNote": "This question concerns ratio, not mass change."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Proust's law says a given compound always has the same elements in the same proportion by mass.",
+   "keyConcept": "Law of definite proportions.",
+   "difficulty": 3
+  },
+  {
+   "id": "9-sci-mcq-03-005",
+   "chapterNo": 3,
+   "chapterTitle": "Atoms and Molecules",
+   "topicTitle": "Atoms and molecules",
+   "stem": "The atomicity of a molecule of ozone (O₃) is",
+   "options": [
+    {
+     "text": "1",
+     "distractorNote": "Monoatomic has one atom."
+    },
+    {
+     "text": "3",
+     "distractorNote": ""
+    },
+    {
+     "text": "2",
+     "distractorNote": "That is oxygen, O₂."
+    },
+    {
+     "text": "8",
+     "distractorNote": "S₈ has atomicity 8."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Atomicity is the number of atoms in a molecule; ozone has 3.",
+   "keyConcept": "Atomicity = number of atoms per molecule.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-sci-mcq-03-006",
+   "chapterNo": 3,
+   "chapterTitle": "Atoms and Molecules",
+   "topicTitle": "Atoms and molecules",
+   "stem": "Which of these is a diatomic molecule?",
+   "options": [
+    {
+     "text": "He",
+     "distractorNote": "Helium is monoatomic."
+    },
+    {
+     "text": "P₄",
+     "distractorNote": "P₄ is tetraatomic."
+    },
+    {
+     "text": "N₂",
+     "distractorNote": ""
+    },
+    {
+     "text": "S₈",
+     "distractorNote": "S₈ is octaatomic."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "Nitrogen exists as N₂.",
+   "keyConcept": "Atomicity: He = 1, N₂ = 2, P₄ = 4, S₈ = 8.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-sci-mcq-03-007",
+   "chapterNo": 3,
+   "chapterTitle": "Atoms and Molecules",
+   "topicTitle": "Symbols and formulae",
+   "stem": "The chemical formula of sodium oxide is",
+   "options": [
+    {
+     "text": "NaO",
+     "distractorNote": "NaO ignores valency."
+    },
+    {
+     "text": "NaO₂",
+     "distractorNote": "NaO₂ has the wrong ratio."
+    },
+    {
+     "text": "Na₂O₂",
+     "distractorNote": "Na₂O₂ is peroxide."
+    },
+    {
+     "text": "Na₂O",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Na has valency 1 and O valency 2, so two Na are needed: Na₂O.",
+   "keyConcept": "Criss-cross the valencies to write formulae.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-sci-mcq-03-008",
+   "chapterNo": 3,
+   "chapterTitle": "Atoms and Molecules",
+   "topicTitle": "Symbols and formulae",
+   "stem": "The formula of aluminium sulphate is",
+   "options": [
+    {
+     "text": "Al₂(SO₄)₃",
+     "distractorNote": ""
+    },
+    {
+     "text": "AlSO₄",
+     "distractorNote": "Charges do not balance."
+    },
+    {
+     "text": "Al₃(SO₄)₂",
+     "distractorNote": "Valencies swapped incorrectly."
+    },
+    {
+     "text": "Al(SO₄)₃",
+     "distractorNote": "Aluminium count is wrong."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Al³⁺ and SO₄²⁻ criss-cross to Al₂(SO₄)₃.",
+   "keyConcept": "Criss-cross valencies; use brackets for polyatomic ions.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-sci-mcq-03-009",
+   "chapterNo": 3,
+   "chapterTitle": "Atoms and Molecules",
+   "topicTitle": "Symbols and formulae",
+   "stem": "The symbol of potassium is",
+   "options": [
+    {
+     "text": "P",
+     "distractorNote": "P is phosphorus."
+    },
+    {
+     "text": "K",
+     "distractorNote": ""
+    },
+    {
+     "text": "Po",
+     "distractorNote": "Po is polonium."
+    },
+    {
+     "text": "Pt",
+     "distractorNote": "Pt is platinum."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "K comes from the Latin kalium.",
+   "keyConcept": "Some symbols come from Latin names (Na, K, Fe, Cu).",
+   "difficulty": 2
+  },
+  {
+   "id": "9-sci-mcq-03-010",
+   "chapterNo": 3,
+   "chapterTitle": "Atoms and Molecules",
+   "topicTitle": "Atomic and molecular masses",
+   "stem": "One atomic mass unit (u) is equal to",
+   "options": [
+    {
+     "text": "the mass of a hydrogen molecule",
+     "distractorNote": "An H₂ molecule is about 2 u."
+    },
+    {
+     "text": "the mass of an oxygen atom",
+     "distractorNote": "An oxygen atom is about 16 u."
+    },
+    {
+     "text": "1/12 the mass of a carbon-12 atom",
+     "distractorNote": ""
+    },
+    {
+     "text": "12 times the mass of carbon",
+     "distractorNote": "Carbon-12 has mass 12 u."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "By definition 1 u = 1/12 of the mass of one carbon-12 atom.",
+   "keyConcept": "Atomic mass unit is based on carbon-12.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-sci-mcq-03-011",
+   "chapterNo": 3,
+   "chapterTitle": "Atoms and Molecules",
+   "topicTitle": "Atomic and molecular masses",
+   "stem": "The molecular mass of CO₂ is (C = 12 u, O = 16 u)",
+   "options": [
+    {
+     "text": "28 u",
+     "distractorNote": "28 is CO, one oxygen only."
+    },
+    {
+     "text": "32 u",
+     "distractorNote": "32 is only oxygen."
+    },
+    {
+     "text": "56 u",
+     "distractorNote": "56 uses one extra oxygen incorrectly."
+    },
+    {
+     "text": "44 u",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "12 + 2 × 16 = 44 u.",
+   "keyConcept": "Molecular mass is the sum of atomic masses.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-sci-mcq-03-012",
+   "chapterNo": 3,
+   "chapterTitle": "Atoms and Molecules",
+   "topicTitle": "Atomic and molecular masses",
+   "stem": "The formula unit mass of CaCl₂ (Ca = 40 u, Cl = 35.5 u) is",
+   "options": [
+    {
+     "text": "111 u",
+     "distractorNote": ""
+    },
+    {
+     "text": "75.5 u",
+     "distractorNote": "That counts only one chlorine."
+    },
+    {
+     "text": "91 u",
+     "distractorNote": "That is wrong addition."
+    },
+    {
+     "text": "151 u",
+     "distractorNote": "That is not the sum."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "40 + 2 × 35.5 = 111 u.",
+   "keyConcept": "Formula unit mass is used for ionic compounds.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-sci-mcq-03-013",
+   "chapterNo": 3,
+   "chapterTitle": "Atoms and Molecules",
+   "topicTitle": "Mole concept",
+   "stem": "One mole of any substance contains",
+   "options": [
+    {
+     "text": "6.022 × 10²² particles",
+     "distractorNote": "Wrong power."
+    },
+    {
+     "text": "6.022 × 10²³ particles",
+     "distractorNote": ""
+    },
+    {
+     "text": "3.011 × 10²³ particles",
+     "distractorNote": "That is half a mole."
+    },
+    {
+     "text": "6.022 × 10²⁴ particles",
+     "distractorNote": "Wrong power."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Avogadro's number is 6.022 × 10²³ per mole.",
+   "keyConcept": "1 mole = 6.022 × 10²³ particles.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-sci-mcq-03-014",
+   "chapterNo": 3,
+   "chapterTitle": "Atoms and Molecules",
+   "topicTitle": "Mole concept",
+   "stem": "The number of moles in 88 g of CO₂ (molar mass 44 g/mol) is",
+   "options": [
+    {
+     "text": "0.5",
+     "distractorNote": "That inverts the ratio."
+    },
+    {
+     "text": "4",
+     "distractorNote": "That multiplies by 2 again."
+    },
+    {
+     "text": "2",
+     "distractorNote": ""
+    },
+    {
+     "text": "44",
+     "distractorNote": "That is the molar mass."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "Moles = 88/44 = 2.",
+   "keyConcept": "Moles = given mass / molar mass.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-sci-mcq-03-015",
+   "chapterNo": 3,
+   "chapterTitle": "Atoms and Molecules",
+   "topicTitle": "Mole concept",
+   "stem": "The mass of 0.5 mol of water (H₂O, H = 1, O = 16) is",
+   "options": [
+    {
+     "text": "18 g",
+     "distractorNote": "That is 1 mole."
+    },
+    {
+     "text": "36 g",
+     "distractorNote": "That is 2 moles."
+    },
+    {
+     "text": "0.5 g",
+     "distractorNote": "That ignores the molar mass."
+    },
+    {
+     "text": "9 g",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Mass = 0.5 × 18 = 9 g.",
+   "keyConcept": "Mass = moles × molar mass.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-sci-mcq-03-016",
+   "chapterNo": 3,
+   "chapterTitle": "Atoms and Molecules",
+   "topicTitle": "Mole concept",
+   "stem": "The number of molecules in 9 g of water (molar mass 18 g/mol) is",
+   "options": [
+    {
+     "text": "3.011 × 10²³",
+     "distractorNote": ""
+    },
+    {
+     "text": "6.022 × 10²³",
+     "distractorNote": "That is for 18 g."
+    },
+    {
+     "text": "1.8 × 10²⁴",
+     "distractorNote": "Multiplying by the wrong factor."
+    },
+    {
+     "text": "9 × 10²³",
+     "distractorNote": "Mass is not directly the number."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Moles = 9/18 = 0.5, so molecules = 0.5 × 6.022 × 10²³ = 3.011 × 10²³.",
+   "keyConcept": "N = (mass / molar mass) × 6.022 × 10²³.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-sci-mcq-03-017",
+   "chapterNo": 3,
+   "chapterTitle": "Atoms and Molecules",
+   "topicTitle": "Mole concept",
+   "stem": "Which sample contains the greatest number of atoms? (H = 1, C = 12, O = 16)",
+   "options": [
+    {
+     "text": "2 g of H₂",
+     "distractorNote": "2 g of H₂ is 2 mol of atoms, fewer than 3 mol."
+    },
+    {
+     "text": "18 g of H₂O",
+     "distractorNote": ""
+    },
+    {
+     "text": "12 g of C",
+     "distractorNote": "12 g of C is only 1 mol of atoms."
+    },
+    {
+     "text": "16 g of O₂",
+     "distractorNote": "16 g of O₂ is 0.5 mol of molecules = 1 mol of atoms."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "18 g H₂O is 1 mol of molecules = 3 mol of atoms; 2 g H₂ gives 2 mol, 12 g C gives 1 mol, 16 g O₂ gives 1 mol.",
+   "keyConcept": "Compare moles of atoms, not masses.",
+   "difficulty": 3
+  },
+  {
+   "id": "9-sci-mcq-03-018",
+   "chapterNo": 3,
+   "chapterTitle": "Atoms and Molecules",
+   "topicTitle": "Mole concept",
+   "stem": "How many atoms are present in 0.1 mole of ammonia (NH₃)?",
+   "options": [
+    {
+     "text": "6.022 × 10²²",
+     "distractorNote": "That counts only molecules."
+    },
+    {
+     "text": "6.022 × 10²³",
+     "distractorNote": "That is for 1 mole of molecules."
+    },
+    {
+     "text": "2.4088 × 10²³",
+     "distractorNote": ""
+    },
+    {
+     "text": "1.8066 × 10²³",
+     "distractorNote": "That counts 3 atoms only."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "0.1 mol of molecules × 4 atoms each = 0.4 mol of atoms = 0.4 × 6.022 × 10²³ = 2.4088 × 10²³.",
+   "keyConcept": "Atoms = moles × atomicity × Avogadro's number.",
+   "difficulty": 3
+  },
+  {
+   "id": "9-sci-mcq-03-019",
+   "chapterNo": 3,
+   "chapterTitle": "Atoms and Molecules",
+   "topicTitle": "Dalton's atomic theory",
+   "stem": "Which postulate of Dalton's atomic theory was disproved by the discovery of subatomic particles?",
+   "options": [
+    {
+     "text": "Atoms of different elements combine in fixed whole-number ratios",
+     "distractorNote": "Fixed whole-number ratios in compounds are still accepted."
+    },
+    {
+     "text": "A chemical reaction is a rearrangement of atoms",
+     "distractorNote": "Rearrangement of atoms in a reaction is still accepted."
+    },
+    {
+     "text": "Atoms of one element differ from those of other elements",
+     "distractorNote": "Atoms of different elements do differ in their atomic number."
+    },
+    {
+     "text": "Atoms are indivisible",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Atoms are made of electrons, protons and neutrons, so they are divisible.",
+   "keyConcept": "Atoms are divisible into subatomic particles.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-sci-mcq-03-020",
+   "chapterNo": 3,
+   "chapterTitle": "Atoms and Molecules",
+   "topicTitle": "Laws of chemical combination",
+   "stem": "On heating, 10 g of calcium carbonate gives 5.6 g of calcium oxide. The mass of carbon dioxide released is",
+   "options": [
+    {
+     "text": "4.4 g",
+     "distractorNote": ""
+    },
+    {
+     "text": "5.6 g",
+     "distractorNote": "That is the mass of CaO."
+    },
+    {
+     "text": "15.6 g",
+     "distractorNote": "Adding instead of subtracting breaks conservation."
+    },
+    {
+     "text": "10 g",
+     "distractorNote": "That is the mass of the reactant."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "By conservation of mass, 10 − 5.6 = 4.4 g.",
+   "keyConcept": "Mass of reactants = mass of products.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-sci-mcq-04-001",
+   "chapterNo": 4,
+   "chapterTitle": "Structure of the Atom",
+   "topicTitle": "Subatomic particles",
+   "stem": "The particle discovered by J. J. Thomson in cathode rays is the",
+   "options": [
+    {
+     "text": "proton",
+     "distractorNote": "Protons were identified through canal rays by Goldstein."
+    },
+    {
+     "text": "neutron",
+     "distractorNote": "Neutrons were discovered by Chadwick."
+    },
+    {
+     "text": "electron",
+     "distractorNote": ""
+    },
+    {
+     "text": "alpha particle",
+     "distractorNote": "Alpha particles are helium nuclei."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "Thomson showed cathode rays are streams of negatively charged electrons.",
+   "keyConcept": "The electron is negatively charged; discovered by Thomson.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-sci-mcq-04-002",
+   "chapterNo": 4,
+   "chapterTitle": "Structure of the Atom",
+   "topicTitle": "Subatomic particles",
+   "stem": "The particle with no charge in the nucleus of an atom is the",
+   "options": [
+    {
+     "text": "electron",
+     "distractorNote": "Electrons are negative and outside the nucleus."
+    },
+    {
+     "text": "proton",
+     "distractorNote": "Protons are positive."
+    },
+    {
+     "text": "positron",
+     "distractorNote": "Positrons are not in the nucleus."
+    },
+    {
+     "text": "neutron",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Neutrons are neutral; they were discovered by James Chadwick.",
+   "keyConcept": "Neutrons carry no charge.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-sci-mcq-04-003",
+   "chapterNo": 4,
+   "chapterTitle": "Structure of the Atom",
+   "topicTitle": "Subatomic particles",
+   "stem": "Which pair of particles has almost equal mass?",
+   "options": [
+    {
+     "text": "Proton and neutron",
+     "distractorNote": ""
+    },
+    {
+     "text": "Proton and electron",
+     "distractorNote": "The proton is nearly 1836 times heavier than the electron."
+    },
+    {
+     "text": "Electron and neutron",
+     "distractorNote": "The neutron is much heavier than an electron."
+    },
+    {
+     "text": "Neutron and positron",
+     "distractorNote": "A positron has electron-like mass."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "The proton and neutron each weigh about 1 u; an electron is about 1/1836 of that.",
+   "keyConcept": "Mass of electron is negligible compared with the nucleons.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-sci-mcq-04-004",
+   "chapterNo": 4,
+   "chapterTitle": "Structure of the Atom",
+   "topicTitle": "Atomic models",
+   "stem": "Thomson's model of the atom is also known as the",
+   "options": [
+    {
+     "text": "planetary model",
+     "distractorNote": "Planetary is Rutherford/Bohr."
+    },
+    {
+     "text": "plum pudding model",
+     "distractorNote": ""
+    },
+    {
+     "text": "nuclear model",
+     "distractorNote": "Rutherford proposed the nuclear model."
+    },
+    {
+     "text": "wave model",
+     "distractorNote": "The wave model is a later quantum model."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Electrons are embedded in a positive sphere like plums in a pudding.",
+   "keyConcept": "Thomson: positive sphere with embedded electrons.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-sci-mcq-04-005",
+   "chapterNo": 4,
+   "chapterTitle": "Structure of the Atom",
+   "topicTitle": "Atomic models",
+   "stem": "In Rutherford's gold-foil experiment, most alpha particles passed straight through the foil. This showed that",
+   "options": [
+    {
+     "text": "atoms are solid spheres",
+     "distractorNote": "Solid spheres would deflect many alpha particles."
+    },
+    {
+     "text": "gold has no nucleus",
+     "distractorNote": "The nucleus was discovered in this experiment."
+    },
+    {
+     "text": "most of the atom is empty space",
+     "distractorNote": ""
+    },
+    {
+     "text": "electrons are heavier than alpha particles",
+     "distractorNote": "Electrons are very light."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "Only a few particles were deflected, so the atom must be mostly empty with a small, dense nucleus.",
+   "keyConcept": "Most of the atom is empty space.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-sci-mcq-04-006",
+   "chapterNo": 4,
+   "chapterTitle": "Structure of the Atom",
+   "topicTitle": "Atomic models",
+   "stem": "In Rutherford's experiment, a very small fraction of alpha particles bounced straight back. This showed that",
+   "options": [
+    {
+     "text": "electrons attract alpha particles",
+     "distractorNote": "Electrons are too light to cause rebounds."
+    },
+    {
+     "text": "the nucleus is negatively charged",
+     "distractorNote": "A negative nucleus would attract alpha particles."
+    },
+    {
+     "text": "atoms contain no neutrons",
+     "distractorNote": "The experiment did not address neutrons."
+    },
+    {
+     "text": "the positive charge is concentrated in a tiny nucleus",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Rebounding needs a massive, positively charged centre.",
+   "keyConcept": "The nucleus is small, dense and positively charged.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-sci-mcq-04-007",
+   "chapterNo": 4,
+   "chapterTitle": "Structure of the Atom",
+   "topicTitle": "Atomic models",
+   "stem": "Which drawback of Rutherford's model was resolved by Bohr's model?",
+   "options": [
+    {
+     "text": "An orbiting electron would radiate energy and spiral into the nucleus",
+     "distractorNote": ""
+    },
+    {
+     "text": "Atoms are electrically neutral",
+     "distractorNote": "Neutrality was not a problem."
+    },
+    {
+     "text": "The nucleus is positively charged",
+     "distractorNote": "The model had a positive nucleus."
+    },
+    {
+     "text": "Alpha particles pass through atoms",
+     "distractorNote": "The model explained alpha scattering."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Bohr proposed stable orbits in which electrons do not radiate energy.",
+   "keyConcept": "Bohr: electrons move in fixed energy levels without radiating.",
+   "difficulty": 3
+  },
+  {
+   "id": "9-sci-mcq-04-008",
+   "chapterNo": 4,
+   "chapterTitle": "Structure of the Atom",
+   "topicTitle": "Bohr's model",
+   "stem": "The maximum number of electrons in the second shell (L) is",
+   "options": [
+    {
+     "text": "2",
+     "distractorNote": "2 is the capacity of K."
+    },
+    {
+     "text": "8",
+     "distractorNote": ""
+    },
+    {
+     "text": "18",
+     "distractorNote": "18 is for the M shell."
+    },
+    {
+     "text": "32",
+     "distractorNote": "32 is for the N shell."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "2n² with n = 2 gives 8.",
+   "keyConcept": "Shell capacity = 2n².",
+   "difficulty": 1
+  },
+  {
+   "id": "9-sci-mcq-04-009",
+   "chapterNo": 4,
+   "chapterTitle": "Structure of the Atom",
+   "topicTitle": "Electronic configuration",
+   "stem": "The electronic configuration of chlorine (atomic number 17) is",
+   "options": [
+    {
+     "text": "2, 8, 8",
+     "distractorNote": "Total would be 18, not 17."
+    },
+    {
+     "text": "2, 7, 8",
+     "distractorNote": "The L shell must fill before M."
+    },
+    {
+     "text": "2, 8, 7",
+     "distractorNote": ""
+    },
+    {
+     "text": "2, 8, 6",
+     "distractorNote": "Total would be 16."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "The K shell takes 2, the L shell 8, leaving 7 in M.",
+   "keyConcept": "Fill shells in order K, L, M.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-sci-mcq-04-010",
+   "chapterNo": 4,
+   "chapterTitle": "Structure of the Atom",
+   "topicTitle": "Electronic configuration",
+   "stem": "An atom with configuration 2, 8, 3 has valency",
+   "options": [
+    {
+     "text": "2",
+     "distractorNote": "2 is not the outermost count."
+    },
+    {
+     "text": "5",
+     "distractorNote": "8 − 3 would be used for 5 or more electrons."
+    },
+    {
+     "text": "8",
+     "distractorNote": "8 is the octet value."
+    },
+    {
+     "text": "3",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Valency = number of valence electrons when they are fewer than 4, so 3.",
+   "keyConcept": "Valency is given by the outermost electrons (or 8 minus them).",
+   "difficulty": 2
+  },
+  {
+   "id": "9-sci-mcq-04-011",
+   "chapterNo": 4,
+   "chapterTitle": "Structure of the Atom",
+   "topicTitle": "Electronic configuration",
+   "stem": "Which element has its outermost shell completely filled?",
+   "options": [
+    {
+     "text": "Neon (Z = 10)",
+     "distractorNote": ""
+    },
+    {
+     "text": "Sodium (Z = 11)",
+     "distractorNote": "Sodium has 2, 8, 1."
+    },
+    {
+     "text": "Fluorine (Z = 9)",
+     "distractorNote": "Fluorine is 2, 7."
+    },
+    {
+     "text": "Oxygen (Z = 8)",
+     "distractorNote": "Oxygen is 2, 6."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Neon is 2, 8: the L shell is full, so valency is zero.",
+   "keyConcept": "Noble gases have complete octets (He has a duplet).",
+   "difficulty": 2
+  },
+  {
+   "id": "9-sci-mcq-04-012",
+   "chapterNo": 4,
+   "chapterTitle": "Structure of the Atom",
+   "topicTitle": "Atomic number and mass number",
+   "stem": "The atomic number of an atom is equal to the number of",
+   "options": [
+    {
+     "text": "neutrons",
+     "distractorNote": "Neutron number is A − Z."
+    },
+    {
+     "text": "protons",
+     "distractorNote": ""
+    },
+    {
+     "text": "protons plus neutrons",
+     "distractorNote": "That sum is the mass number."
+    },
+    {
+     "text": "neutrons plus electrons",
+     "distractorNote": "It is not that sum."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Atomic number Z = number of protons.",
+   "keyConcept": "Z = protons; A = protons + neutrons.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-sci-mcq-04-013",
+   "chapterNo": 4,
+   "chapterTitle": "Structure of the Atom",
+   "topicTitle": "Atomic number and mass number",
+   "stem": "An atom has 17 protons and 18 neutrons. Its mass number is",
+   "options": [
+    {
+     "text": "17",
+     "distractorNote": "That is the atomic number."
+    },
+    {
+     "text": "18",
+     "distractorNote": "That is the neutron count only."
+    },
+    {
+     "text": "35",
+     "distractorNote": ""
+    },
+    {
+     "text": "1",
+     "distractorNote": "Not related to the sum."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "A = protons + neutrons = 35.",
+   "keyConcept": "Mass number is the count of nucleons.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-sci-mcq-04-014",
+   "chapterNo": 4,
+   "chapterTitle": "Structure of the Atom",
+   "topicTitle": "Atomic number and mass number",
+   "stem": "The ion X³⁺ has 10 electrons and a mass number of 27. The number of neutrons is",
+   "options": [
+    {
+     "text": "13",
+     "distractorNote": "That is the proton count."
+    },
+    {
+     "text": "10",
+     "distractorNote": "That is the electron count."
+    },
+    {
+     "text": "17",
+     "distractorNote": "Used 27 − 10 incorrectly."
+    },
+    {
+     "text": "14",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Protons = 10 + 3 = 13, so neutrons = 27 − 13 = 14.",
+   "keyConcept": "Protons = electrons + charge for a cation.",
+   "difficulty": 3
+  },
+  {
+   "id": "9-sci-mcq-04-015",
+   "chapterNo": 4,
+   "chapterTitle": "Structure of the Atom",
+   "topicTitle": "Isotopes and isobars",
+   "stem": "Atoms of the same element with different mass numbers are called",
+   "options": [
+    {
+     "text": "isotopes",
+     "distractorNote": ""
+    },
+    {
+     "text": "isobars",
+     "distractorNote": "Isobars share the same mass number."
+    },
+    {
+     "text": "isomers",
+     "distractorNote": "Isomers are compounds with the same formula."
+    },
+    {
+     "text": "allotropes",
+     "distractorNote": "Allotropes are different forms of an element."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Isotopes have the same atomic number but different neutron numbers.",
+   "keyConcept": "Isotopes: same Z, different A.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-sci-mcq-04-016",
+   "chapterNo": 4,
+   "chapterTitle": "Structure of the Atom",
+   "topicTitle": "Isotopes and isobars",
+   "stem": "Calcium (Z = 20, A = 40) and argon (Z = 18, A = 40) are examples of",
+   "options": [
+    {
+     "text": "isotopes",
+     "distractorNote": "Isotopes would share the same Z."
+    },
+    {
+     "text": "isobars",
+     "distractorNote": ""
+    },
+    {
+     "text": "isotones",
+     "distractorNote": "Isotones have equal neutron counts."
+    },
+    {
+     "text": "isomers",
+     "distractorNote": "Isomers are compounds."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "They have the same mass number but different atomic numbers.",
+   "keyConcept": "Isobars: same A, different Z.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-sci-mcq-04-017",
+   "chapterNo": 4,
+   "chapterTitle": "Structure of the Atom",
+   "topicTitle": "Isotopes and isobars",
+   "stem": "Chlorine occurs as ³⁵Cl (75%) and ³⁷Cl (25%). The average atomic mass is",
+   "options": [
+    {
+     "text": "36 u",
+     "distractorNote": "The simple average is 36 u."
+    },
+    {
+     "text": "35 u",
+     "distractorNote": "That uses only the lighter isotope."
+    },
+    {
+     "text": "35.5 u",
+     "distractorNote": ""
+    },
+    {
+     "text": "36.5 u",
+     "distractorNote": "Weights mixed up."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "0.75 × 35 + 0.25 × 37 = 26.25 + 9.25 = 35.5 u.",
+   "keyConcept": "Average atomic mass is the weighted mean.",
+   "difficulty": 3
+  },
+  {
+   "id": "9-sci-mcq-04-018",
+   "chapterNo": 4,
+   "chapterTitle": "Structure of the Atom",
+   "topicTitle": "Isotopes and isobars",
+   "stem": "A common use of an isotope of cobalt is in",
+   "options": [
+    {
+     "text": "treating goitre",
+     "distractorNote": "Iodine is used for goitre."
+    },
+    {
+     "text": "nuclear reactors as fuel",
+     "distractorNote": "Uranium is the reactor fuel."
+    },
+    {
+     "text": "making heavy water",
+     "distractorNote": "Heavy water uses deuterium."
+    },
+    {
+     "text": "treatment of cancer",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Cobalt-60 gamma rays are used in cancer therapy.",
+   "keyConcept": "Isotope uses: U-235 fuel, Co-60 cancer, I-131 goitre.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-sci-mcq-05-001",
+   "chapterNo": 5,
+   "chapterTitle": "The Fundamental Unit of Life",
+   "topicTitle": "Discovery of the cell",
+   "stem": "The word 'cell' was coined by",
+   "options": [
+    {
+     "text": "Anton van Leeuwenhoek",
+     "distractorNote": "Leeuwenhoek first saw free-living cells."
+    },
+    {
+     "text": "Robert Hooke",
+     "distractorNote": ""
+    },
+    {
+     "text": "Robert Brown",
+     "distractorNote": "Brown discovered the nucleus."
+    },
+    {
+     "text": "Rudolf Virchow",
+     "distractorNote": "Virchow said all cells arise from pre-existing cells."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Hooke observed cork slices in 1665 and called the box-like units cells.",
+   "keyConcept": "Hooke named the cell.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-sci-mcq-05-002",
+   "chapterNo": 5,
+   "chapterTitle": "The Fundamental Unit of Life",
+   "topicTitle": "Discovery of the cell",
+   "stem": "The nucleus of the cell was discovered by",
+   "options": [
+    {
+     "text": "Robert Hooke",
+     "distractorNote": "Hooke discovered the cell."
+    },
+    {
+     "text": "Schleiden",
+     "distractorNote": "Schleiden proposed the plant cell theory."
+    },
+    {
+     "text": "Robert Brown",
+     "distractorNote": ""
+    },
+    {
+     "text": "Purkinje",
+     "distractorNote": "Purkinje named protoplasm."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "Robert Brown described the nucleus in 1831.",
+   "keyConcept": "Brown discovered the nucleus.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-sci-mcq-05-003",
+   "chapterNo": 5,
+   "chapterTitle": "The Fundamental Unit of Life",
+   "topicTitle": "Discovery of the cell",
+   "stem": "Which statement is part of the cell theory?",
+   "options": [
+    {
+     "text": "All cells have a nucleus",
+     "distractorNote": "Bacteria lack a true nucleus."
+    },
+    {
+     "text": "All cells have a cell wall",
+     "distractorNote": "Animal cells lack a cell wall."
+    },
+    {
+     "text": "Cells arise spontaneously",
+     "distractorNote": "Cells arise from pre-existing cells."
+    },
+    {
+     "text": "All living organisms are made of cells",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "The cell theory says cells are the basic units and arise from pre-existing cells.",
+   "keyConcept": "Cell theory: cells are the structural and functional units of life.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-sci-mcq-05-004",
+   "chapterNo": 5,
+   "chapterTitle": "The Fundamental Unit of Life",
+   "topicTitle": "Cell membrane",
+   "stem": "The plasma membrane is",
+   "options": [
+    {
+     "text": "selectively permeable",
+     "distractorNote": ""
+    },
+    {
+     "text": "completely permeable",
+     "distractorNote": "It controls what passes."
+    },
+    {
+     "text": "impermeable",
+     "distractorNote": "It allows some substances."
+    },
+    {
+     "text": "absent in animal cells",
+     "distractorNote": "Every cell has one."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "It lets certain substances pass while blocking others.",
+   "keyConcept": "Plasma membrane is selectively permeable.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-sci-mcq-05-005",
+   "chapterNo": 5,
+   "chapterTitle": "The Fundamental Unit of Life",
+   "topicTitle": "Cell membrane",
+   "stem": "Movement of water through a selectively permeable membrane from low solute concentration to high solute concentration is called",
+   "options": [
+    {
+     "text": "diffusion of gases",
+     "distractorNote": "Diffusion of gases is not water specific."
+    },
+    {
+     "text": "osmosis",
+     "distractorNote": ""
+    },
+    {
+     "text": "active transport",
+     "distractorNote": "Active transport uses energy."
+    },
+    {
+     "text": "plasmolysis",
+     "distractorNote": "Plasmolysis is shrinking of protoplasm."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Osmosis is the net movement of water across a membrane towards higher solute concentration.",
+   "keyConcept": "Osmosis is movement of water across a selectively permeable membrane.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-sci-mcq-05-006",
+   "chapterNo": 5,
+   "chapterTitle": "The Fundamental Unit of Life",
+   "topicTitle": "Cell membrane",
+   "stem": "A raisin placed in plain water for some time swells because water",
+   "options": [
+    {
+     "text": "leaves the raisin",
+     "distractorNote": "Water moves in, not out."
+    },
+    {
+     "text": "becomes sugar",
+     "distractorNote": "Water does not become sugar."
+    },
+    {
+     "text": "enters the raisin by osmosis",
+     "distractorNote": ""
+    },
+    {
+     "text": "freezes inside",
+     "distractorNote": "It does not freeze."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "The raisin has higher solute concentration than water, so water enters.",
+   "keyConcept": "Water enters a hypotonic surrounding cell by osmosis.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-sci-mcq-05-007",
+   "chapterNo": 5,
+   "chapterTitle": "The Fundamental Unit of Life",
+   "topicTitle": "Cell membrane",
+   "stem": "An animal cell placed in a hypertonic solution will",
+   "options": [
+    {
+     "text": "swell",
+     "distractorNote": "It swells in a hypotonic solution."
+    },
+    {
+     "text": "burst",
+     "distractorNote": "It bursts only in a very dilute solution."
+    },
+    {
+     "text": "remain unchanged",
+     "distractorNote": "Net movement of water occurs."
+    },
+    {
+     "text": "shrink",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Water leaves the cell by osmosis to the more concentrated outside solution.",
+   "keyConcept": "Hypertonic: cell shrinks. Hypotonic: cell swells.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-sci-mcq-05-008",
+   "chapterNo": 5,
+   "chapterTitle": "The Fundamental Unit of Life",
+   "topicTitle": "Cell wall",
+   "stem": "The cell wall of plant cells is mainly made of",
+   "options": [
+    {
+     "text": "cellulose",
+     "distractorNote": ""
+    },
+    {
+     "text": "chitin",
+     "distractorNote": "Chitin forms fungal cell walls."
+    },
+    {
+     "text": "protein",
+     "distractorNote": "Not a wall material."
+    },
+    {
+     "text": "glycogen",
+     "distractorNote": "It is a storage carbohydrate in animals."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Plant cell walls are made of cellulose and give shape and rigidity.",
+   "keyConcept": "Plant cell wall: cellulose.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-sci-mcq-05-009",
+   "chapterNo": 5,
+   "chapterTitle": "The Fundamental Unit of Life",
+   "topicTitle": "Cell organelles",
+   "stem": "Which organelle is called the powerhouse of the cell?",
+   "options": [
+    {
+     "text": "Ribosome",
+     "distractorNote": "Ribosomes make proteins."
+    },
+    {
+     "text": "Mitochondria",
+     "distractorNote": ""
+    },
+    {
+     "text": "Lysosome",
+     "distractorNote": "Lysosomes digest waste."
+    },
+    {
+     "text": "Golgi apparatus",
+     "distractorNote": "Golgi packages and dispatches."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Mitochondria release energy in the form of ATP.",
+   "keyConcept": "Mitochondria produce ATP.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-sci-mcq-05-010",
+   "chapterNo": 5,
+   "chapterTitle": "The Fundamental Unit of Life",
+   "topicTitle": "Cell organelles",
+   "stem": "Which organelle is known as the 'suicide bag' of the cell?",
+   "options": [
+    {
+     "text": "Mitochondrion",
+     "distractorNote": "Mitochondria produce energy."
+    },
+    {
+     "text": "Plastid",
+     "distractorNote": "Plastids are in plants."
+    },
+    {
+     "text": "Lysosome",
+     "distractorNote": ""
+    },
+    {
+     "text": "Vacuole",
+     "distractorNote": "Vacuoles store substances."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "If the cell is damaged, lysosomes burst and digest the cell.",
+   "keyConcept": "Lysosomes digest and clear wastes.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-sci-mcq-05-011",
+   "chapterNo": 5,
+   "chapterTitle": "The Fundamental Unit of Life",
+   "topicTitle": "Cell organelles",
+   "stem": "Which organelle is involved in the packaging and dispatch of proteins and lipids?",
+   "options": [
+    {
+     "text": "Rough ER",
+     "distractorNote": "Rough ER makes and transports proteins."
+    },
+    {
+     "text": "Nucleolus",
+     "distractorNote": "Nucleolus makes ribosomal RNA."
+    },
+    {
+     "text": "Centriole",
+     "distractorNote": "Centrioles help in cell division."
+    },
+    {
+     "text": "Golgi apparatus",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "The Golgi apparatus modifies, packs and dispatches products.",
+   "keyConcept": "Golgi: packaging and dispatch; ER: synthesis and transport.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-sci-mcq-05-012",
+   "chapterNo": 5,
+   "chapterTitle": "The Fundamental Unit of Life",
+   "topicTitle": "Cell organelles",
+   "stem": "The green pigment chlorophyll is found in",
+   "options": [
+    {
+     "text": "chloroplasts",
+     "distractorNote": ""
+    },
+    {
+     "text": "leucoplasts",
+     "distractorNote": "Leucoplasts are colourless."
+    },
+    {
+     "text": "chromoplasts",
+     "distractorNote": "Chromoplasts hold other pigments."
+    },
+    {
+     "text": "mitochondria",
+     "distractorNote": "Mitochondria release energy."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Chloroplasts are the green plastids for photosynthesis.",
+   "keyConcept": "Chloroplasts perform photosynthesis.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-sci-mcq-05-013",
+   "chapterNo": 5,
+   "chapterTitle": "The Fundamental Unit of Life",
+   "topicTitle": "Cell organelles",
+   "stem": "Which of the following is present in plant cells but absent in animal cells?",
+   "options": [
+    {
+     "text": "Plasma membrane",
+     "distractorNote": "All cells have this."
+    },
+    {
+     "text": "Large central vacuole",
+     "distractorNote": ""
+    },
+    {
+     "text": "Mitochondria",
+     "distractorNote": "Both cells have mitochondria."
+    },
+    {
+     "text": "Ribosomes",
+     "distractorNote": "Both cells have ribosomes."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Plant cells have large vacuoles; animal cells have small or none.",
+   "keyConcept": "Plant cells have a cell wall, plastids and large vacuoles.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-sci-mcq-05-014",
+   "chapterNo": 5,
+   "chapterTitle": "The Fundamental Unit of Life",
+   "topicTitle": "Prokaryotes and eukaryotes",
+   "stem": "Which of the following has a well-defined nucleus with a nuclear membrane?",
+   "options": [
+    {
+     "text": "Bacterial cell",
+     "distractorNote": "Bacteria lack a membrane-bound nucleus."
+    },
+    {
+     "text": "Cyanobacteria",
+     "distractorNote": "Cyanobacteria are prokaryotes."
+    },
+    {
+     "text": "Eukaryotic cell",
+     "distractorNote": ""
+    },
+    {
+     "text": "Prokaryotic cell",
+     "distractorNote": "Prokaryotes lack one."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "Eukaryotes have a membrane-bound nucleus.",
+   "keyConcept": "Prokaryotes lack a nuclear membrane.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-sci-mcq-05-015",
+   "chapterNo": 5,
+   "chapterTitle": "The Fundamental Unit of Life",
+   "topicTitle": "Prokaryotes and eukaryotes",
+   "stem": "Which is an example of a prokaryote?",
+   "options": [
+    {
+     "text": "Amoeba",
+     "distractorNote": "Amoeba is a eukaryote."
+    },
+    {
+     "text": "Yeast",
+     "distractorNote": "Yeast is a unicellular eukaryote."
+    },
+    {
+     "text": "Onion",
+     "distractorNote": "Onion cells are eukaryotic."
+    },
+    {
+     "text": "Bacteria",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Bacteria have no membrane-bound organelles or true nucleus.",
+   "keyConcept": "Prokaryotes: bacteria and blue-green algae.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-sci-mcq-05-016",
+   "chapterNo": 5,
+   "chapterTitle": "The Fundamental Unit of Life",
+   "topicTitle": "Nucleus",
+   "stem": "Chromosomes are present in the",
+   "options": [
+    {
+     "text": "nucleus",
+     "distractorNote": ""
+    },
+    {
+     "text": "cytoplasm",
+     "distractorNote": "Cytoplasm does not hold them."
+    },
+    {
+     "text": "mitochondria",
+     "distractorNote": "Mitochondria have their own DNA, not chromosomes."
+    },
+    {
+     "text": "plasma membrane",
+     "distractorNote": "The membrane is a boundary."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Chromosomes made of DNA and proteins are in the nucleus.",
+   "keyConcept": "The nucleus carries hereditary information.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-sci-mcq-05-017",
+   "chapterNo": 5,
+   "chapterTitle": "The Fundamental Unit of Life",
+   "topicTitle": "Cell organelles",
+   "stem": "Muscle cells of an athlete contain more mitochondria than those of a person who does not exercise because",
+   "options": [
+    {
+     "text": "they store more fat",
+     "distractorNote": "Mitochondria do not store fat."
+    },
+    {
+     "text": "they need more energy",
+     "distractorNote": ""
+    },
+    {
+     "text": "they have more nuclei",
+     "distractorNote": "Nuclei number does not depend on mitochondria."
+    },
+    {
+     "text": "they synthesise more lipids",
+     "distractorNote": "Lipid synthesis is by ER."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Mitochondria release the energy needed for contraction.",
+   "keyConcept": "Cells with high energy needs have more mitochondria.",
+   "difficulty": 3
+  },
+  {
+   "id": "9-sci-mcq-06-001",
+   "chapterNo": 6,
+   "chapterTitle": "Tissues",
+   "topicTitle": "Plant tissues",
+   "stem": "Which tissue is responsible for increasing the length of a plant?",
+   "options": [
+    {
+     "text": "Lateral meristem",
+     "distractorNote": "Lateral meristem increases girth."
+    },
+    {
+     "text": "Parenchyma",
+     "distractorNote": "Parenchyma is a simple permanent tissue."
+    },
+    {
+     "text": "Collenchyma",
+     "distractorNote": "Collenchyma gives flexibility."
+    },
+    {
+     "text": "Apical meristem",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Apical meristem at the tips of roots and shoots causes growth in length.",
+   "keyConcept": "Apical meristem: growth in length; lateral meristem: growth in girth.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-sci-mcq-06-002",
+   "chapterNo": 6,
+   "chapterTitle": "Tissues",
+   "topicTitle": "Plant tissues",
+   "stem": "The tissue that provides mechanical strength and has thick lignified walls is",
+   "options": [
+    {
+     "text": "sclerenchyma",
+     "distractorNote": ""
+    },
+    {
+     "text": "parenchyma",
+     "distractorNote": "Parenchyma has thin walls."
+    },
+    {
+     "text": "collenchyma",
+     "distractorNote": "Collenchyma is flexible with uneven thickening."
+    },
+    {
+     "text": "phloem parenchyma",
+     "distractorNote": "Not a supporting tissue."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Sclerenchyma has dead cells with lignin-thickened walls.",
+   "keyConcept": "Sclerenchyma: hard and rigid, dead cells.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-sci-mcq-06-003",
+   "chapterNo": 6,
+   "chapterTitle": "Tissues",
+   "topicTitle": "Plant tissues",
+   "stem": "Which tissue allows bending of leaves and stems without breaking?",
+   "options": [
+    {
+     "text": "Sclerenchyma",
+     "distractorNote": "Sclerenchyma is rigid."
+    },
+    {
+     "text": "Collenchyma",
+     "distractorNote": ""
+    },
+    {
+     "text": "Xylem",
+     "distractorNote": "Xylem conducts water."
+    },
+    {
+     "text": "Cork",
+     "distractorNote": "Cork is protective."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Collenchyma gives flexibility with extra thickening at the corners.",
+   "keyConcept": "Collenchyma: flexibility.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-sci-mcq-06-004",
+   "chapterNo": 6,
+   "chapterTitle": "Tissues",
+   "topicTitle": "Plant tissues",
+   "stem": "Water and minerals are transported in plants by",
+   "options": [
+    {
+     "text": "phloem",
+     "distractorNote": "Phloem carries food."
+    },
+    {
+     "text": "parenchyma",
+     "distractorNote": "Parenchyma stores food."
+    },
+    {
+     "text": "xylem",
+     "distractorNote": ""
+    },
+    {
+     "text": "epidermis",
+     "distractorNote": "Epidermis protects."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "Xylem conducts water and minerals upward from roots.",
+   "keyConcept": "Xylem carries water; phloem carries food.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-sci-mcq-06-005",
+   "chapterNo": 6,
+   "chapterTitle": "Tissues",
+   "topicTitle": "Plant tissues",
+   "stem": "Which of the following is a living conducting tissue?",
+   "options": [
+    {
+     "text": "Xylem vessels",
+     "distractorNote": "Vessels are dead."
+    },
+    {
+     "text": "Tracheids",
+     "distractorNote": "Tracheids are dead."
+    },
+    {
+     "text": "Sclerenchyma",
+     "distractorNote": "Dead cells."
+    },
+    {
+     "text": "Phloem",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Phloem consists of living sieve tubes and companion cells (apart from fibres).",
+   "keyConcept": "Phloem is living; xylem is mostly dead.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-sci-mcq-06-006",
+   "chapterNo": 6,
+   "chapterTitle": "Tissues",
+   "topicTitle": "Plant tissues",
+   "stem": "Food prepared in the leaves is conducted to other parts of the plant by",
+   "options": [
+    {
+     "text": "phloem",
+     "distractorNote": ""
+    },
+    {
+     "text": "xylem",
+     "distractorNote": "Xylem moves water and minerals."
+    },
+    {
+     "text": "stomata",
+     "distractorNote": "Stomata are pores for gas exchange."
+    },
+    {
+     "text": "cambium",
+     "distractorNote": "Cambium forms new cells."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Phloem translocates sugars and other food from leaves.",
+   "keyConcept": "Phloem translocates food.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-sci-mcq-06-007",
+   "chapterNo": 6,
+   "chapterTitle": "Tissues",
+   "topicTitle": "Plant tissues",
+   "stem": "Guard cells and stomata are part of the",
+   "options": [
+    {
+     "text": "cortex",
+     "distractorNote": "Cortex lies beneath."
+    },
+    {
+     "text": "epidermis",
+     "distractorNote": ""
+    },
+    {
+     "text": "xylem",
+     "distractorNote": "Xylem conducts water."
+    },
+    {
+     "text": "phloem",
+     "distractorNote": "Phloem conducts food."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Stomata in the leaf epidermis exchange gases and release water vapour.",
+   "keyConcept": "Epidermis has stomata that regulate gas exchange.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-sci-mcq-06-008",
+   "chapterNo": 6,
+   "chapterTitle": "Tissues",
+   "topicTitle": "Plant tissues",
+   "stem": "Cork cells in the outer bark of a tree are dead and have thick walls containing suberin. This makes them",
+   "options": [
+    {
+     "text": "good at photosynthesis",
+     "distractorNote": "Dead cells carry no chlorophyll."
+    },
+    {
+     "text": "able to divide",
+     "distractorNote": "Dead cells cannot divide."
+    },
+    {
+     "text": "impervious to gases and water",
+     "distractorNote": ""
+    },
+    {
+     "text": "able to store starch",
+     "distractorNote": "Dead cells cannot store starch."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "Suberin makes cork waterproof and protective.",
+   "keyConcept": "Cork protects older stems against water loss and injury.",
+   "difficulty": 3
+  },
+  {
+   "id": "9-sci-mcq-06-009",
+   "chapterNo": 6,
+   "chapterTitle": "Tissues",
+   "topicTitle": "Animal tissues",
+   "stem": "Which type of tissue forms the covering of body organs and the skin?",
+   "options": [
+    {
+     "text": "Muscular tissue",
+     "distractorNote": "Muscular tissue contracts."
+    },
+    {
+     "text": "Connective tissue",
+     "distractorNote": "Connective tissue joins and supports."
+    },
+    {
+     "text": "Nervous tissue",
+     "distractorNote": "Nervous tissue conducts impulses."
+    },
+    {
+     "text": "Epithelial tissue",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Epithelial tissue lines surfaces and cavities.",
+   "keyConcept": "Epithelium forms protective coverings and linings.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-sci-mcq-06-010",
+   "chapterNo": 6,
+   "chapterTitle": "Tissues",
+   "topicTitle": "Animal tissues",
+   "stem": "Which tissue connects muscle to bone?",
+   "options": [
+    {
+     "text": "Tendon",
+     "distractorNote": ""
+    },
+    {
+     "text": "Ligament",
+     "distractorNote": "Ligaments connect bone to bone."
+    },
+    {
+     "text": "Cartilage",
+     "distractorNote": "Cartilage cushions joints."
+    },
+    {
+     "text": "Adipose tissue",
+     "distractorNote": "Adipose stores fat."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Tendons are tough cords that join muscles to bones.",
+   "keyConcept": "Tendon: muscle to bone; ligament: bone to bone.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-sci-mcq-06-011",
+   "chapterNo": 6,
+   "chapterTitle": "Tissues",
+   "topicTitle": "Animal tissues",
+   "stem": "Blood is classified as a",
+   "options": [
+    {
+     "text": "muscular tissue",
+     "distractorNote": "Muscle contracts."
+    },
+    {
+     "text": "connective tissue",
+     "distractorNote": ""
+    },
+    {
+     "text": "epithelial tissue",
+     "distractorNote": "Epithelium covers."
+    },
+    {
+     "text": "nervous tissue",
+     "distractorNote": "Nerve carries impulses."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Blood has cells in a fluid matrix (plasma) and is a connective tissue.",
+   "keyConcept": "Blood is a fluid connective tissue.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-sci-mcq-06-012",
+   "chapterNo": 6,
+   "chapterTitle": "Tissues",
+   "topicTitle": "Animal tissues",
+   "stem": "Which cells carry messages in the form of electrical impulses?",
+   "options": [
+    {
+     "text": "Fibroblasts",
+     "distractorNote": "Fibroblasts make connective tissue fibres."
+    },
+    {
+     "text": "Osteoblasts",
+     "distractorNote": "Osteoblasts form bone."
+    },
+    {
+     "text": "Neurons",
+     "distractorNote": ""
+    },
+    {
+     "text": "Adipocytes",
+     "distractorNote": "Adipocytes store fat."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "Neurons are the cells of nervous tissue.",
+   "keyConcept": "Neurons carry impulses.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-sci-mcq-06-013",
+   "chapterNo": 6,
+   "chapterTitle": "Tissues",
+   "topicTitle": "Animal tissues",
+   "stem": "Which muscle type has cells that are cylindrical, unbranched and have light and dark bands?",
+   "options": [
+    {
+     "text": "Smooth muscle",
+     "distractorNote": "Smooth muscle has no bands."
+    },
+    {
+     "text": "Cardiac muscle",
+     "distractorNote": "Cardiac muscle has branched cells."
+    },
+    {
+     "text": "Neuromuscular tissue",
+     "distractorNote": "Not a muscle type."
+    },
+    {
+     "text": "Striated muscle",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Striated (skeletal) muscles show alternate light and dark bands; cardiac muscle is branched.",
+   "keyConcept": "Skeletal muscle is voluntary and striated.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-sci-mcq-06-014",
+   "chapterNo": 6,
+   "chapterTitle": "Tissues",
+   "topicTitle": "Animal tissues",
+   "stem": "A person has a tendency to slip and fall because of damaged ligaments around the ankle. What is the primary role that is affected?",
+   "options": [
+    {
+     "text": "Joining bone to bone",
+     "distractorNote": ""
+    },
+    {
+     "text": "Joining muscle to bone",
+     "distractorNote": "That is tendon."
+    },
+    {
+     "text": "Storing fat",
+     "distractorNote": "Ligaments do not store fat."
+    },
+    {
+     "text": "Conducting impulses",
+     "distractorNote": "Ligaments do not conduct impulses."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Ligaments hold bones together at joints.",
+   "keyConcept": "Ligaments join bone to bone; tendons join muscle to bone.",
+   "difficulty": 3
+  },
+  {
+   "id": "9-sci-mcq-07-001",
+   "chapterNo": 7,
+   "chapterTitle": "Motion",
+   "topicTitle": "Distance and displacement",
+   "stem": "Which of these is a vector quantity?",
+   "options": [
+    {
+     "text": "Distance",
+     "distractorNote": "Distance has magnitude only."
+    },
+    {
+     "text": "Speed",
+     "distractorNote": "Speed has magnitude only."
+    },
+    {
+     "text": "Displacement",
+     "distractorNote": ""
+    },
+    {
+     "text": "Time",
+     "distractorNote": "Time has magnitude only."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "Displacement has both magnitude and direction.",
+   "keyConcept": "Vectors have direction; scalars do not.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-sci-mcq-07-002",
+   "chapterNo": 7,
+   "chapterTitle": "Motion",
+   "topicTitle": "Distance and displacement",
+   "stem": "A runner completes one full lap of a 400 m circular track. His displacement is",
+   "options": [
+    {
+     "text": "400 m",
+     "distractorNote": "400 m is the distance."
+    },
+    {
+     "text": "200 m",
+     "distractorNote": "200 m is half the lap."
+    },
+    {
+     "text": "800 m",
+     "distractorNote": "800 m is two laps."
+    },
+    {
+     "text": "0 m",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Start and end points coincide, so displacement is zero.",
+   "keyConcept": "Displacement depends on initial and final positions.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-sci-mcq-07-003",
+   "chapterNo": 7,
+   "chapterTitle": "Motion",
+   "topicTitle": "Distance and displacement",
+   "stem": "A car moves 3 km east and then 4 km north. The distance and displacement are",
+   "options": [
+    {
+     "text": "7 km and 5 km",
+     "distractorNote": ""
+    },
+    {
+     "text": "7 km and 7 km",
+     "distractorNote": "Displacement is not the sum."
+    },
+    {
+     "text": "5 km and 7 km",
+     "distractorNote": "Distance is the path length, not the straight line."
+    },
+    {
+     "text": "1 km and 5 km",
+     "distractorNote": "Subtracting is not valid."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Distance = 3 + 4 = 7 km; displacement = √(3² + 4²) = 5 km.",
+   "keyConcept": "Displacement is the straight-line distance from start to end.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-sci-mcq-07-004",
+   "chapterNo": 7,
+   "chapterTitle": "Motion",
+   "topicTitle": "Speed and velocity",
+   "stem": "The SI unit of velocity is",
+   "options": [
+    {
+     "text": "m",
+     "distractorNote": "m is displacement."
+    },
+    {
+     "text": "m/s",
+     "distractorNote": ""
+    },
+    {
+     "text": "m/s²",
+     "distractorNote": "m/s² is acceleration."
+    },
+    {
+     "text": "km",
+     "distractorNote": "km is length."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Velocity is displacement per unit time.",
+   "keyConcept": "Velocity = displacement / time.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-sci-mcq-07-005",
+   "chapterNo": 7,
+   "chapterTitle": "Motion",
+   "topicTitle": "Speed and velocity",
+   "stem": "A car travels 120 km in 2 hours. Its average speed in m/s is about",
+   "options": [
+    {
+     "text": "60 m/s",
+     "distractorNote": "60 is the value in km/h."
+    },
+    {
+     "text": "6 m/s",
+     "distractorNote": "Too low."
+    },
+    {
+     "text": "16.7 m/s",
+     "distractorNote": ""
+    },
+    {
+     "text": "30 m/s",
+     "distractorNote": "Too high."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "120/2 = 60 km/h = 60 × 5/18 ≈ 16.7 m/s.",
+   "keyConcept": "Convert km/h to m/s by multiplying by 5/18.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-sci-mcq-07-006",
+   "chapterNo": 7,
+   "chapterTitle": "Motion",
+   "topicTitle": "Speed and velocity",
+   "stem": "A body travels the first half of a distance at 40 km/h and the second half at 60 km/h. The average speed is",
+   "options": [
+    {
+     "text": "50 km/h",
+     "distractorNote": "50 km/h is the simple mean."
+    },
+    {
+     "text": "52 km/h",
+     "distractorNote": "Not the weighted value."
+    },
+    {
+     "text": "45 km/h",
+     "distractorNote": "Too low."
+    },
+    {
+     "text": "48 km/h",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Average speed = 2(40)(60)/(40+60) = 4800/100 = 48 km/h.",
+   "keyConcept": "For equal distances, average speed is the harmonic mean.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-sci-mcq-07-007",
+   "chapterNo": 7,
+   "chapterTitle": "Motion",
+   "topicTitle": "Speed and velocity",
+   "stem": "A body moves with a uniform speed in a straight line. Which statement is true?",
+   "options": [
+    {
+     "text": "It covers equal distances in equal intervals of time",
+     "distractorNote": ""
+    },
+    {
+     "text": "Its velocity changes",
+     "distractorNote": "Velocity is constant."
+    },
+    {
+     "text": "It has acceleration",
+     "distractorNote": "Acceleration is zero."
+    },
+    {
+     "text": "It covers more distance in each successive second",
+     "distractorNote": "Distance per second is the same."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Uniform motion means equal distances in equal times.",
+   "keyConcept": "Uniform speed in a straight line means zero acceleration.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-sci-mcq-07-008",
+   "chapterNo": 7,
+   "chapterTitle": "Motion",
+   "topicTitle": "Acceleration",
+   "stem": "Acceleration is the rate of change of",
+   "options": [
+    {
+     "text": "displacement",
+     "distractorNote": "That gives velocity."
+    },
+    {
+     "text": "velocity",
+     "distractorNote": ""
+    },
+    {
+     "text": "distance",
+     "distractorNote": "That gives speed."
+    },
+    {
+     "text": "speed only",
+     "distractorNote": "Direction change also counts."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "a = (v − u)/t.",
+   "keyConcept": "Acceleration = change in velocity / time.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-sci-mcq-07-009",
+   "chapterNo": 7,
+   "chapterTitle": "Motion",
+   "topicTitle": "Acceleration",
+   "stem": "A car speeds up from 10 m/s to 30 m/s in 5 s. Its acceleration is",
+   "options": [
+    {
+     "text": "6 m/s²",
+     "distractorNote": "That uses 30/5."
+    },
+    {
+     "text": "2 m/s²",
+     "distractorNote": "That uses 10/5."
+    },
+    {
+     "text": "4 m/s²",
+     "distractorNote": ""
+    },
+    {
+     "text": "8 m/s²",
+     "distractorNote": "That uses 40/5."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "a = (30 − 10)/5 = 4 m/s².",
+   "keyConcept": "a = (v − u)/t.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-sci-mcq-07-010",
+   "chapterNo": 7,
+   "chapterTitle": "Motion",
+   "topicTitle": "Acceleration",
+   "stem": "A cyclist brakes uniformly from 20 m/s to rest in 4 s. The acceleration is",
+   "options": [
+    {
+     "text": "5 m/s²",
+     "distractorNote": "The sign is negative as velocity decreases."
+    },
+    {
+     "text": "−80 m/s²",
+     "distractorNote": "Wrong operation."
+    },
+    {
+     "text": "20 m/s²",
+     "distractorNote": "Wrong operation."
+    },
+    {
+     "text": "−5 m/s²",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "a = (0 − 20)/4 = −5 m/s², a retardation.",
+   "keyConcept": "Negative acceleration means retardation.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-sci-mcq-07-011",
+   "chapterNo": 7,
+   "chapterTitle": "Motion",
+   "topicTitle": "Equations of motion",
+   "stem": "A car starts from rest and accelerates at 2 m/s² for 10 s. The distance covered is",
+   "options": [
+    {
+     "text": "100 m",
+     "distractorNote": ""
+    },
+    {
+     "text": "20 m",
+     "distractorNote": "That is v = at."
+    },
+    {
+     "text": "200 m",
+     "distractorNote": "Forgot the half and doubled."
+    },
+    {
+     "text": "50 m",
+     "distractorNote": "Half of the right value."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "s = ut + ½at² = 0 + ½ × 2 × 100 = 100 m.",
+   "keyConcept": "s = ut + ½at².",
+   "difficulty": 2
+  },
+  {
+   "id": "9-sci-mcq-07-012",
+   "chapterNo": 7,
+   "chapterTitle": "Motion",
+   "topicTitle": "Equations of motion",
+   "stem": "A body starting from rest attains a velocity of 20 m/s with an acceleration of 5 m/s². The distance covered is",
+   "options": [
+    {
+     "text": "20 m",
+     "distractorNote": "Divided by 20 wrongly."
+    },
+    {
+     "text": "40 m",
+     "distractorNote": ""
+    },
+    {
+     "text": "80 m",
+     "distractorNote": "Forgot to divide by 2."
+    },
+    {
+     "text": "100 m",
+     "distractorNote": "Wrong substitution."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "v² = u² + 2as gives 400 = 2 × 5 × s, so s = 40 m.",
+   "keyConcept": "v² − u² = 2as.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-sci-mcq-07-013",
+   "chapterNo": 7,
+   "chapterTitle": "Motion",
+   "topicTitle": "Equations of motion",
+   "stem": "A ball is thrown vertically upward with a speed of 20 m/s. Taking g = 10 m/s², the maximum height reached is",
+   "options": [
+    {
+     "text": "10 m",
+     "distractorNote": "Half the right value."
+    },
+    {
+     "text": "40 m",
+     "distractorNote": "Used u²/g."
+    },
+    {
+     "text": "20 m",
+     "distractorNote": ""
+    },
+    {
+     "text": "200 m",
+     "distractorNote": "Used u × g."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "At the top v = 0: h = u²/2g = 400/20 = 20 m.",
+   "keyConcept": "At the highest point velocity is zero.",
+   "difficulty": 3
+  },
+  {
+   "id": "9-sci-mcq-07-014",
+   "chapterNo": 7,
+   "chapterTitle": "Motion",
+   "topicTitle": "Equations of motion",
+   "stem": "A stone is dropped from the top of a tower and takes 3 s to reach the ground. Taking g = 10 m/s², the height of the tower is",
+   "options": [
+    {
+     "text": "30 m",
+     "distractorNote": "That is g × t."
+    },
+    {
+     "text": "90 m",
+     "distractorNote": "Forgot the half."
+    },
+    {
+     "text": "15 m",
+     "distractorNote": "Too small."
+    },
+    {
+     "text": "45 m",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "h = ½gt² = ½ × 10 × 9 = 45 m.",
+   "keyConcept": "For free fall from rest, h = ½gt².",
+   "difficulty": 3
+  },
+  {
+   "id": "9-sci-mcq-07-015",
+   "chapterNo": 7,
+   "chapterTitle": "Motion",
+   "topicTitle": "Graphs of motion",
+   "stem": "The slope of a distance-time graph gives",
+   "options": [
+    {
+     "text": "speed",
+     "distractorNote": ""
+    },
+    {
+     "text": "acceleration",
+     "distractorNote": "The slope of the v-t graph gives acceleration."
+    },
+    {
+     "text": "displacement",
+     "distractorNote": "That is a point on the graph."
+    },
+    {
+     "text": "force",
+     "distractorNote": "Not available from the graph slope."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Slope = distance / time = speed.",
+   "keyConcept": "Slope of distance-time graph is speed; of velocity-time graph is acceleration.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-sci-mcq-07-016",
+   "chapterNo": 7,
+   "chapterTitle": "Motion",
+   "topicTitle": "Graphs of motion",
+   "stem": "The area under a velocity-time graph represents",
+   "options": [
+    {
+     "text": "acceleration",
+     "distractorNote": "Slope gives acceleration."
+    },
+    {
+     "text": "displacement",
+     "distractorNote": ""
+    },
+    {
+     "text": "speed",
+     "distractorNote": "Speed is a y-value."
+    },
+    {
+     "text": "time",
+     "distractorNote": "Time is on the axis."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Area = velocity × time = displacement.",
+   "keyConcept": "Area under v-t graph = displacement.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-sci-mcq-07-017",
+   "chapterNo": 7,
+   "chapterTitle": "Motion",
+   "topicTitle": "Graphs of motion",
+   "stem": "A distance-time graph is a straight line parallel to the time axis. The body is",
+   "options": [
+    {
+     "text": "moving with uniform speed",
+     "distractorNote": "A sloping line would indicate speed."
+    },
+    {
+     "text": "accelerating",
+     "distractorNote": "A curve would indicate acceleration."
+    },
+    {
+     "text": "at rest",
+     "distractorNote": ""
+    },
+    {
+     "text": "moving with uniform acceleration",
+     "distractorNote": "A curve would indicate acceleration."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "The distance does not change with time.",
+   "keyConcept": "A horizontal distance-time line means rest.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-sci-mcq-07-018",
+   "chapterNo": 7,
+   "chapterTitle": "Motion",
+   "topicTitle": "Graphs of motion",
+   "stem": "A velocity-time graph is a straight line sloping upward. The body has",
+   "options": [
+    {
+     "text": "zero acceleration",
+     "distractorNote": "Zero acceleration gives a horizontal line."
+    },
+    {
+     "text": "uniform velocity",
+     "distractorNote": "Uniform velocity gives a horizontal line."
+    },
+    {
+     "text": "decreasing speed",
+     "distractorNote": "Speed increases."
+    },
+    {
+     "text": "uniform acceleration",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "A straight sloped v-t line has constant slope.",
+   "keyConcept": "Straight v-t line: constant acceleration.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-sci-mcq-07-019",
+   "chapterNo": 7,
+   "chapterTitle": "Motion",
+   "topicTitle": "Uniform circular motion",
+   "stem": "A body moves with constant speed along a circular path. Its velocity is changing because",
+   "options": [
+    {
+     "text": "its direction changes continuously",
+     "distractorNote": ""
+    },
+    {
+     "text": "its speed changes",
+     "distractorNote": "The speed is constant."
+    },
+    {
+     "text": "distance becomes zero",
+     "distractorNote": "The distance keeps increasing."
+    },
+    {
+     "text": "displacement is constant",
+     "distractorNote": "The displacement varies."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Velocity is a vector, so a change in direction is a change in velocity.",
+   "keyConcept": "Circular motion at constant speed is accelerated.",
+   "difficulty": 3
+  },
+  {
+   "id": "9-sci-mcq-07-020",
+   "chapterNo": 7,
+   "chapterTitle": "Motion",
+   "topicTitle": "Uniform circular motion",
+   "stem": "A body completes one revolution of a circle of radius 7 m in 2 s. Its speed is (π = 22/7)",
+   "options": [
+    {
+     "text": "44 m/s",
+     "distractorNote": "That is the circumference."
+    },
+    {
+     "text": "22 m/s",
+     "distractorNote": ""
+    },
+    {
+     "text": "11 m/s",
+     "distractorNote": "Divided twice."
+    },
+    {
+     "text": "7 m/s",
+     "distractorNote": "That is the radius."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Distance = 2πr = 44 m, so speed = 44/2 = 22 m/s.",
+   "keyConcept": "Speed = 2πr / T.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-sci-mcq-08-001",
+   "chapterNo": 8,
+   "chapterTitle": "Force and Laws of Motion",
+   "topicTitle": "Balanced and unbalanced forces",
+   "stem": "A body at rest or in uniform motion stays that way unless acted on by an unbalanced force. This is",
+   "options": [
+    {
+     "text": "Newton's second law",
+     "distractorNote": "Second law relates force and acceleration."
+    },
+    {
+     "text": "Newton's third law",
+     "distractorNote": "Third law: action-reaction."
+    },
+    {
+     "text": "the law of gravitation",
+     "distractorNote": "Not a law of motion."
+    },
+    {
+     "text": "Newton's first law",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "This is the law of inertia.",
+   "keyConcept": "First law: inertia.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-sci-mcq-08-002",
+   "chapterNo": 8,
+   "chapterTitle": "Force and Laws of Motion",
+   "topicTitle": "Inertia",
+   "stem": "Which of the following has the greatest inertia?",
+   "options": [
+    {
+     "text": "A loaded truck",
+     "distractorNote": ""
+    },
+    {
+     "text": "A bicycle",
+     "distractorNote": "Smaller mass."
+    },
+    {
+     "text": "A football",
+     "distractorNote": "Smaller mass."
+    },
+    {
+     "text": "A stone",
+     "distractorNote": "Smaller mass."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Inertia depends on mass; the loaded truck has the greatest mass.",
+   "keyConcept": "Mass is the measure of inertia.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-sci-mcq-08-003",
+   "chapterNo": 8,
+   "chapterTitle": "Force and Laws of Motion",
+   "topicTitle": "Inertia",
+   "stem": "Passengers lurch forward when a moving bus stops suddenly because",
+   "options": [
+    {
+     "text": "the bus pushes them forward",
+     "distractorNote": "The bus does not push them forward."
+    },
+    {
+     "text": "their bodies tend to stay in motion",
+     "distractorNote": ""
+    },
+    {
+     "text": "friction acts forward",
+     "distractorNote": "Friction on the seat acts backward."
+    },
+    {
+     "text": "gravity increases",
+     "distractorNote": "Gravity is constant."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Inertia keeps them moving at the original velocity while the bus stops.",
+   "keyConcept": "Inertia of motion.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-sci-mcq-08-004",
+   "chapterNo": 8,
+   "chapterTitle": "Force and Laws of Motion",
+   "topicTitle": "Inertia",
+   "stem": "Dust is removed from a carpet by beating it with a stick because",
+   "options": [
+    {
+     "text": "the dust is heavier",
+     "distractorNote": "Weight does not change this."
+    },
+    {
+     "text": "friction is zero",
+     "distractorNote": "Friction is not zero."
+    },
+    {
+     "text": "the dust stays at rest while the carpet moves",
+     "distractorNote": ""
+    },
+    {
+     "text": "air removes it",
+     "distractorNote": "Air is not the cause."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "The carpet is suddenly moved while dust tends to remain at rest (inertia of rest).",
+   "keyConcept": "Inertia of rest.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-sci-mcq-08-005",
+   "chapterNo": 8,
+   "chapterTitle": "Force and Laws of Motion",
+   "topicTitle": "Momentum",
+   "stem": "The SI unit of momentum is",
+   "options": [
+    {
+     "text": "kg m/s²",
+     "distractorNote": "That is force."
+    },
+    {
+     "text": "N",
+     "distractorNote": "N is the unit of force."
+    },
+    {
+     "text": "J",
+     "distractorNote": "J is energy."
+    },
+    {
+     "text": "kg m/s",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Momentum p = mv.",
+   "keyConcept": "p = mv.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-sci-mcq-08-006",
+   "chapterNo": 8,
+   "chapterTitle": "Force and Laws of Motion",
+   "topicTitle": "Momentum",
+   "stem": "The momentum of a 2 kg ball moving at 5 m/s is",
+   "options": [
+    {
+     "text": "10 kg m/s",
+     "distractorNote": ""
+    },
+    {
+     "text": "7 kg m/s",
+     "distractorNote": "Added instead of multiplied."
+    },
+    {
+     "text": "2.5 kg m/s",
+     "distractorNote": "Divided instead of multiplied."
+    },
+    {
+     "text": "25 kg m/s",
+     "distractorNote": "Squared the velocity."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "p = mv = 2 × 5 = 10 kg m/s.",
+   "keyConcept": "Momentum = mass × velocity.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-sci-mcq-08-007",
+   "chapterNo": 8,
+   "chapterTitle": "Force and Laws of Motion",
+   "topicTitle": "Momentum",
+   "stem": "A bullet of mass 20 g is fired from a rifle of mass 4 kg with a speed of 100 m/s. The recoil speed of the rifle is",
+   "options": [
+    {
+     "text": "5 m/s",
+     "distractorNote": "Used 20 g as 0.2 kg."
+    },
+    {
+     "text": "0.5 m/s",
+     "distractorNote": ""
+    },
+    {
+     "text": "0.05 m/s",
+     "distractorNote": "Wrong conversion."
+    },
+    {
+     "text": "2 m/s",
+     "distractorNote": "Not the correct ratio."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "0.02 × 100 = 4 × v, so v = 0.5 m/s.",
+   "keyConcept": "Momentum is conserved: total before = total after.",
+   "difficulty": 3
+  },
+  {
+   "id": "9-sci-mcq-08-008",
+   "chapterNo": 8,
+   "chapterTitle": "Force and Laws of Motion",
+   "topicTitle": "Newton's second law",
+   "stem": "Force is defined as",
+   "options": [
+    {
+     "text": "the product of mass and speed",
+     "distractorNote": "That is momentum."
+    },
+    {
+     "text": "the product of mass and time",
+     "distractorNote": "That is not a quantity."
+    },
+    {
+     "text": "the rate of change of momentum",
+     "distractorNote": ""
+    },
+    {
+     "text": "the change in mass",
+     "distractorNote": "Mass doesn't change."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "F = Δp/Δt, which for constant mass gives F = ma.",
+   "keyConcept": "F = ma comes from the rate of change of momentum.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-sci-mcq-08-009",
+   "chapterNo": 8,
+   "chapterTitle": "Force and Laws of Motion",
+   "topicTitle": "Newton's second law",
+   "stem": "A force of 10 N acts on a body of mass 2 kg. The acceleration is",
+   "options": [
+    {
+     "text": "20 m/s²",
+     "distractorNote": "That multiplies F by m."
+    },
+    {
+     "text": "8 m/s²",
+     "distractorNote": "That subtracts."
+    },
+    {
+     "text": "0.2 m/s²",
+     "distractorNote": "That is m/F."
+    },
+    {
+     "text": "5 m/s²",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "a = F/m = 10/2 = 5 m/s².",
+   "keyConcept": "a = F/m.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-sci-mcq-08-010",
+   "chapterNo": 8,
+   "chapterTitle": "Force and Laws of Motion",
+   "topicTitle": "Newton's second law",
+   "stem": "What force is required to produce an acceleration of 3 m/s² in a body of mass 6 kg?",
+   "options": [
+    {
+     "text": "18 N",
+     "distractorNote": ""
+    },
+    {
+     "text": "2 N",
+     "distractorNote": "That is m/a."
+    },
+    {
+     "text": "9 N",
+     "distractorNote": "That adds."
+    },
+    {
+     "text": "0.5 N",
+     "distractorNote": "That is a/m."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "F = ma = 6 × 3 = 18 N.",
+   "keyConcept": "F = ma.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-sci-mcq-08-011",
+   "chapterNo": 8,
+   "chapterTitle": "Force and Laws of Motion",
+   "topicTitle": "Newton's second law",
+   "stem": "A constant force acts on a body of mass 5 kg initially at rest and gives it a velocity of 10 m/s in 5 s. The force is",
+   "options": [
+    {
+     "text": "2 N",
+     "distractorNote": "That is the acceleration."
+    },
+    {
+     "text": "10 N",
+     "distractorNote": ""
+    },
+    {
+     "text": "25 N",
+     "distractorNote": "Used 5 × 5."
+    },
+    {
+     "text": "50 N",
+     "distractorNote": "Used 5 × 10."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "a = 10/5 = 2 m/s²; F = 5 × 2 = 10 N.",
+   "keyConcept": "Find a first, then use F = ma.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-sci-mcq-08-012",
+   "chapterNo": 8,
+   "chapterTitle": "Force and Laws of Motion",
+   "topicTitle": "Newton's second law",
+   "stem": "The same force acts on two bodies of masses m and 4m. The ratio of their accelerations is",
+   "options": [
+    {
+     "text": "1 : 4",
+     "distractorNote": "1 : 4 inverts the ratio; a is inversely proportional to m."
+    },
+    {
+     "text": "2 : 1",
+     "distractorNote": "The ratio is 4 : 1, not 2 : 1."
+    },
+    {
+     "text": "4 : 1",
+     "distractorNote": ""
+    },
+    {
+     "text": "1 : 1",
+     "distractorNote": "Equal accelerations would need equal masses."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "a = F/m, so the smaller mass has 4 times the acceleration.",
+   "keyConcept": "For a given force, acceleration is inversely proportional to mass.",
+   "difficulty": 3
+  },
+  {
+   "id": "9-sci-mcq-08-013",
+   "chapterNo": 8,
+   "chapterTitle": "Force and Laws of Motion",
+   "topicTitle": "Newton's third law",
+   "stem": "The action and reaction forces always",
+   "options": [
+    {
+     "text": "act on the same body",
+     "distractorNote": "They act on two bodies."
+    },
+    {
+     "text": "cancel out",
+     "distractorNote": "They do not cancel because of this."
+    },
+    {
+     "text": "act in the same direction",
+     "distractorNote": "They are opposite."
+    },
+    {
+     "text": "act on different bodies",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "They are equal and opposite but on two different bodies, so they do not cancel.",
+   "keyConcept": "Action and reaction act on different bodies.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-sci-mcq-08-014",
+   "chapterNo": 8,
+   "chapterTitle": "Force and Laws of Motion",
+   "topicTitle": "Newton's third law",
+   "stem": "A gun recoils backwards when it fires a bullet. This is explained by",
+   "options": [
+    {
+     "text": "Newton's third law and conservation of momentum",
+     "distractorNote": ""
+    },
+    {
+     "text": "inertia alone",
+     "distractorNote": "Inertia alone doesn't explain it."
+    },
+    {
+     "text": "Newton's first law only",
+     "distractorNote": "The first law is not about recoil."
+    },
+    {
+     "text": "gravity",
+     "distractorNote": "Gravity has no role."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "The forward momentum of the bullet equals the backward momentum of the gun.",
+   "keyConcept": "Recoil is an example of the third law.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-sci-mcq-08-015",
+   "chapterNo": 8,
+   "chapterTitle": "Force and Laws of Motion",
+   "topicTitle": "Conservation of momentum",
+   "stem": "A 2 kg ball moving at 3 m/s collides and sticks to a 1 kg ball at rest. The speed of the combined mass is",
+   "options": [
+    {
+     "text": "3 m/s",
+     "distractorNote": "That ignores the extra mass."
+    },
+    {
+     "text": "2 m/s",
+     "distractorNote": ""
+    },
+    {
+     "text": "1 m/s",
+     "distractorNote": "Wrong division."
+    },
+    {
+     "text": "1.5 m/s",
+     "distractorNote": "That halves the speed."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "2 × 3 = 3 × v, so v = 2 m/s.",
+   "keyConcept": "Momentum before = momentum after.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-sci-mcq-08-016",
+   "chapterNo": 8,
+   "chapterTitle": "Force and Laws of Motion",
+   "topicTitle": "Friction",
+   "stem": "Which of the following reduces friction?",
+   "options": [
+    {
+     "text": "Rough surfaces",
+     "distractorNote": "Rough surfaces increase friction."
+    },
+    {
+     "text": "Pressing surfaces harder",
+     "distractorNote": "More force increases friction."
+    },
+    {
+     "text": "Lubricants",
+     "distractorNote": ""
+    },
+    {
+     "text": "Using tyres with deep treads",
+     "distractorNote": "Treads increase grip."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "Lubricants fill surface irregularities and lower friction.",
+   "keyConcept": "Friction is reduced by smoothening and lubrication.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-sci-mcq-08-017",
+   "chapterNo": 8,
+   "chapterTitle": "Force and Laws of Motion",
+   "topicTitle": "Newton's second law",
+   "stem": "A force of 20 N acts on a 4 kg object for 3 s starting from rest. The velocity gained is",
+   "options": [
+    {
+     "text": "5 m/s",
+     "distractorNote": "That is the acceleration."
+    },
+    {
+     "text": "12 m/s",
+     "distractorNote": "Used mass × time."
+    },
+    {
+     "text": "60 m/s",
+     "distractorNote": "Used force × time."
+    },
+    {
+     "text": "15 m/s",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "a = 20/4 = 5 m/s²; v = at = 15 m/s.",
+   "keyConcept": "v = at with a = F/m.",
+   "difficulty": 3
+  },
+  {
+   "id": "9-sci-mcq-08-018",
+   "chapterNo": 8,
+   "chapterTitle": "Force and Laws of Motion",
+   "topicTitle": "Inertia",
+   "stem": "A coin on a card on a glass is flicked horizontally. The coin drops into the glass because the coin",
+   "options": [
+    {
+     "text": "stays in place due to inertia while the card moves away",
+     "distractorNote": ""
+    },
+    {
+     "text": "is pushed down by the card",
+     "distractorNote": "The card moves sideways."
+    },
+    {
+     "text": "loses its weight",
+     "distractorNote": "Weight remains."
+    },
+    {
+     "text": "moves with the card",
+     "distractorNote": "It does not move with the card."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "The coin's inertia of rest keeps it in place; gravity then pulls it down.",
+   "keyConcept": "Inertia of rest.",
+   "difficulty": 3
+  },
+  {
+   "id": "9-sci-mcq-08-019",
+   "chapterNo": 8,
+   "chapterTitle": "Force and Laws of Motion",
+   "topicTitle": "Momentum",
+   "stem": "A constant force of 5 N acts on a body for 2 s. The change in the momentum of the body is",
+   "options": [
+    {
+     "text": "2.5 kg m/s",
+     "distractorNote": "That divides instead of multiplying."
+    },
+    {
+     "text": "10 kg m/s",
+     "distractorNote": ""
+    },
+    {
+     "text": "7 kg m/s",
+     "distractorNote": "That adds."
+    },
+    {
+     "text": "3 kg m/s",
+     "distractorNote": "That subtracts."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Impulse = F × t = 5 × 2 = 10 kg m/s.",
+   "keyConcept": "Change in momentum = force × time.",
+   "difficulty": 3
+  },
+  {
+   "id": "9-sci-mcq-09-001",
+   "chapterNo": 9,
+   "chapterTitle": "Gravitation",
+   "topicTitle": "Universal law of gravitation",
+   "stem": "The universal law of gravitation was proposed by",
+   "options": [
+    {
+     "text": "Galileo",
+     "distractorNote": "Galileo studied free fall."
+    },
+    {
+     "text": "Kepler",
+     "distractorNote": "Kepler gave planetary laws."
+    },
+    {
+     "text": "Archimedes",
+     "distractorNote": "Archimedes gave the buoyancy principle."
+    },
+    {
+     "text": "Isaac Newton",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Newton stated that every object attracts every other with a force proportional to the product of masses.",
+   "keyConcept": "Gravitation is universal.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-sci-mcq-09-002",
+   "chapterNo": 9,
+   "chapterTitle": "Gravitation",
+   "topicTitle": "Universal law of gravitation",
+   "stem": "If the distance between two masses is doubled, the gravitational force becomes",
+   "options": [
+    {
+     "text": "one-fourth",
+     "distractorNote": ""
+    },
+    {
+     "text": "half",
+     "distractorNote": "It falls by the square, not linearly."
+    },
+    {
+     "text": "double",
+     "distractorNote": "It decreases, not increases."
+    },
+    {
+     "text": "four times",
+     "distractorNote": "Distance increase reduces force."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "F ∝ 1/d²; doubling d gives 1/4.",
+   "keyConcept": "Gravitational force follows an inverse-square law.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-sci-mcq-09-003",
+   "chapterNo": 9,
+   "chapterTitle": "Gravitation",
+   "topicTitle": "Universal law of gravitation",
+   "stem": "If the mass of each of two bodies is doubled and the distance is unchanged, the gravitational force becomes",
+   "options": [
+    {
+     "text": "double",
+     "distractorNote": "Only one mass doubled gives double."
+    },
+    {
+     "text": "four times",
+     "distractorNote": ""
+    },
+    {
+     "text": "half",
+     "distractorNote": "Force increases."
+    },
+    {
+     "text": "unchanged",
+     "distractorNote": "It changes."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "F ∝ m₁m₂, so 2 × 2 = 4.",
+   "keyConcept": "F is proportional to the product of masses.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-sci-mcq-09-004",
+   "chapterNo": 9,
+   "chapterTitle": "Gravitation",
+   "topicTitle": "Universal law of gravitation",
+   "stem": "The SI unit of the universal gravitational constant G is",
+   "options": [
+    {
+     "text": "N m kg⁻¹",
+     "distractorNote": "N m kg⁻¹ has the wrong dimensions for F d²/(m₁m₂)."
+    },
+    {
+     "text": "N kg m⁻²",
+     "distractorNote": "N kg m⁻² has the wrong dimensions for G."
+    },
+    {
+     "text": "N m² kg⁻²",
+     "distractorNote": ""
+    },
+    {
+     "text": "m s⁻²",
+     "distractorNote": "m s⁻² is the unit of acceleration due to gravity g."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "From F = Gm₁m₂/d², G = Fd²/(m₁m₂).",
+   "keyConcept": "G = Fd² / (m₁ m₂).",
+   "difficulty": 2
+  },
+  {
+   "id": "9-sci-mcq-09-005",
+   "chapterNo": 9,
+   "chapterTitle": "Gravitation",
+   "topicTitle": "Universal law of gravitation",
+   "stem": "The gravitational force between two 10 kg masses 1 m apart is (G = 6.7 × 10⁻¹¹ N m² kg⁻²)",
+   "options": [
+    {
+     "text": "6.7 × 10⁻¹¹ N",
+     "distractorNote": "6.7 × 10⁻¹¹ N is the value of G; the masses were not multiplied in."
+    },
+    {
+     "text": "6.7 × 10⁻⁷ N",
+     "distractorNote": "6.7 × 10⁻⁷ N overestimates by a factor of 10⁴."
+    },
+    {
+     "text": "6.7 × 10⁻⁸ N",
+     "distractorNote": "6.7 × 10⁻⁸ N overestimates by a factor of 10³."
+    },
+    {
+     "text": "6.7 × 10⁻⁹ N",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "F = 6.7 × 10⁻¹¹ × 10 × 10 / 1 = 6.7 × 10⁻⁹ N.",
+   "keyConcept": "F = Gm₁m₂/d².",
+   "difficulty": 3
+  },
+  {
+   "id": "9-sci-mcq-09-006",
+   "chapterNo": 9,
+   "chapterTitle": "Gravitation",
+   "topicTitle": "Free fall",
+   "stem": "The acceleration due to gravity on the Earth's surface is about",
+   "options": [
+    {
+     "text": "9.8 m/s²",
+     "distractorNote": ""
+    },
+    {
+     "text": "98 m/s²",
+     "distractorNote": "98 m/s² is off by a factor of ten."
+    },
+    {
+     "text": "0.98 m/s²",
+     "distractorNote": "0.98 m/s² is off by a factor of ten."
+    },
+    {
+     "text": "6.7 m/s²",
+     "distractorNote": "6.7 is borrowed from the value of G, not g."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "g ≈ 9.8 m/s².",
+   "keyConcept": "g is about 9.8 m/s².",
+   "difficulty": 1
+  },
+  {
+   "id": "9-sci-mcq-09-007",
+   "chapterNo": 9,
+   "chapterTitle": "Gravitation",
+   "topicTitle": "Free fall",
+   "stem": "In the absence of air, a feather and a stone dropped together from the same height will",
+   "options": [
+    {
+     "text": "feather first",
+     "distractorNote": "Air resistance affects the feather."
+    },
+    {
+     "text": "reach the ground at the same time",
+     "distractorNote": ""
+    },
+    {
+     "text": "stone first",
+     "distractorNote": "The stone doesn't fall faster in vacuum."
+    },
+    {
+     "text": "feather will float",
+     "distractorNote": "Not in vacuum."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "g is the same for all bodies, independent of mass.",
+   "keyConcept": "All objects fall with the same acceleration in vacuum.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-sci-mcq-09-008",
+   "chapterNo": 9,
+   "chapterTitle": "Gravitation",
+   "topicTitle": "Free fall",
+   "stem": "The value of g depends on",
+   "options": [
+    {
+     "text": "the mass of the falling body",
+     "distractorNote": "It doesn't depend on the mass of the body."
+    },
+    {
+     "text": "the shape of the falling body",
+     "distractorNote": "It doesn't depend on shape."
+    },
+    {
+     "text": "the mass and radius of the planet",
+     "distractorNote": ""
+    },
+    {
+     "text": "the height of the building",
+     "distractorNote": "Not the building."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "g = GM/R².",
+   "keyConcept": "g depends on the planet, not the falling body.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-sci-mcq-09-009",
+   "chapterNo": 9,
+   "chapterTitle": "Gravitation",
+   "topicTitle": "Free fall",
+   "stem": "An object is dropped from a height and reaches the ground in 2 s. Taking g = 10 m/s², its speed on reaching the ground is",
+   "options": [
+    {
+     "text": "10 m/s",
+     "distractorNote": "That is g."
+    },
+    {
+     "text": "5 m/s",
+     "distractorNote": "Divided."
+    },
+    {
+     "text": "40 m/s",
+     "distractorNote": "Used g × t²."
+    },
+    {
+     "text": "20 m/s",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "v = gt = 10 × 2 = 20 m/s.",
+   "keyConcept": "In free fall from rest, v = gt.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-sci-mcq-09-010",
+   "chapterNo": 9,
+   "chapterTitle": "Gravitation",
+   "topicTitle": "Free fall",
+   "stem": "A ball thrown vertically upward returns to the thrower after 6 s. Taking g = 10 m/s², the maximum height it reaches is",
+   "options": [
+    {
+     "text": "45 m",
+     "distractorNote": ""
+    },
+    {
+     "text": "90 m",
+     "distractorNote": "Used the whole time."
+    },
+    {
+     "text": "30 m",
+     "distractorNote": "Used g × t."
+    },
+    {
+     "text": "180 m",
+     "distractorNote": "Used wrong formula."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Time to rise = 3 s, so h = ½ × 10 × 9 = 45 m.",
+   "keyConcept": "Time up equals time down.",
+   "difficulty": 3
+  },
+  {
+   "id": "9-sci-mcq-09-011",
+   "chapterNo": 9,
+   "chapterTitle": "Gravitation",
+   "topicTitle": "Mass and weight",
+   "stem": "The SI unit of weight is",
+   "options": [
+    {
+     "text": "kilogram",
+     "distractorNote": "kg is the unit of mass."
+    },
+    {
+     "text": "newton",
+     "distractorNote": ""
+    },
+    {
+     "text": "joule",
+     "distractorNote": "J is energy."
+    },
+    {
+     "text": "pascal",
+     "distractorNote": "Pa is pressure."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Weight is a force, W = mg.",
+   "keyConcept": "Weight is a force measured in newtons.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-sci-mcq-09-012",
+   "chapterNo": 9,
+   "chapterTitle": "Gravitation",
+   "topicTitle": "Mass and weight",
+   "stem": "A body of mass 60 kg has weight on the Earth (g = 10 m/s²) of",
+   "options": [
+    {
+     "text": "60 N",
+     "distractorNote": "Same as the mass."
+    },
+    {
+     "text": "6 N",
+     "distractorNote": "Divided."
+    },
+    {
+     "text": "600 N",
+     "distractorNote": ""
+    },
+    {
+     "text": "6000 N",
+     "distractorNote": "Too large."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "W = mg = 60 × 10 = 600 N.",
+   "keyConcept": "W = mg.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-sci-mcq-09-013",
+   "chapterNo": 9,
+   "chapterTitle": "Gravitation",
+   "topicTitle": "Mass and weight",
+   "stem": "The weight of an object on the Moon is about one-sixth of that on the Earth because",
+   "options": [
+    {
+     "text": "its mass is less",
+     "distractorNote": "The mass of an object is the same."
+    },
+    {
+     "text": "its volume is less",
+     "distractorNote": "Not the reason."
+    },
+    {
+     "text": "the Moon has no gravity",
+     "distractorNote": "The Moon has gravity."
+    },
+    {
+     "text": "the Moon's gravity is weaker",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "g on the Moon is about 1/6 that on the Earth.",
+   "keyConcept": "Mass stays constant; weight changes with g.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-sci-mcq-09-014",
+   "chapterNo": 9,
+   "chapterTitle": "Gravitation",
+   "topicTitle": "Mass and weight",
+   "stem": "An object weighs 60 N on the Earth. Its weight on the Moon (g_moon = g/6) is",
+   "options": [
+    {
+     "text": "10 N",
+     "distractorNote": ""
+    },
+    {
+     "text": "6 N",
+     "distractorNote": "Divided by 10."
+    },
+    {
+     "text": "360 N",
+     "distractorNote": "Multiplied."
+    },
+    {
+     "text": "60 N",
+     "distractorNote": "Weight changes."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "60/6 = 10 N.",
+   "keyConcept": "Weight on Moon = weight on Earth / 6.",
+   "difficulty": 3
+  },
+  {
+   "id": "9-sci-mcq-09-015",
+   "chapterNo": 9,
+   "chapterTitle": "Gravitation",
+   "topicTitle": "Mass and weight",
+   "stem": "The mass of an object on the Moon compared to its mass on the Earth is",
+   "options": [
+    {
+     "text": "one-sixth",
+     "distractorNote": "That is weight."
+    },
+    {
+     "text": "the same",
+     "distractorNote": ""
+    },
+    {
+     "text": "six times",
+     "distractorNote": "Not for mass."
+    },
+    {
+     "text": "zero",
+     "distractorNote": "It does not vanish."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Mass is constant everywhere.",
+   "keyConcept": "Mass is constant; weight varies.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-sci-mcq-09-016",
+   "chapterNo": 9,
+   "chapterTitle": "Gravitation",
+   "topicTitle": "Thrust and pressure",
+   "stem": "The SI unit of pressure is",
+   "options": [
+    {
+     "text": "newton",
+     "distractorNote": "Newton is for force."
+    },
+    {
+     "text": "kg",
+     "distractorNote": "kg is mass."
+    },
+    {
+     "text": "pascal",
+     "distractorNote": ""
+    },
+    {
+     "text": "joule",
+     "distractorNote": "Joule is energy."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "Pressure = force / area, in N/m² = Pa.",
+   "keyConcept": "Pressure = thrust / area.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-sci-mcq-09-017",
+   "chapterNo": 9,
+   "chapterTitle": "Gravitation",
+   "topicTitle": "Thrust and pressure",
+   "stem": "A sharp knife cuts better than a blunt one because the sharp knife",
+   "options": [
+    {
+     "text": "has more force",
+     "distractorNote": "The same force acts."
+    },
+    {
+     "text": "has more mass",
+     "distractorNote": "Mass isn't the reason."
+    },
+    {
+     "text": "is longer",
+     "distractorNote": "Length isn't the reason."
+    },
+    {
+     "text": "has a smaller contact area and so exerts greater pressure",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Pressure = force / area.",
+   "keyConcept": "Smaller area gives greater pressure for the same force.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-sci-mcq-09-018",
+   "chapterNo": 9,
+   "chapterTitle": "Gravitation",
+   "topicTitle": "Buoyancy",
+   "stem": "Archimedes' principle states that a body immersed in a fluid experiences an upthrust equal to",
+   "options": [
+    {
+     "text": "the weight of the fluid displaced",
+     "distractorNote": ""
+    },
+    {
+     "text": "the weight of the body",
+     "distractorNote": "That decides sinking or floating."
+    },
+    {
+     "text": "the volume of the body",
+     "distractorNote": "Volume is not a force."
+    },
+    {
+     "text": "the density of the body",
+     "distractorNote": "Density is not a force."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Buoyant force = weight of displaced fluid.",
+   "keyConcept": "Upthrust equals the weight of displaced fluid.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-sci-mcq-09-019",
+   "chapterNo": 9,
+   "chapterTitle": "Gravitation",
+   "topicTitle": "Buoyancy",
+   "stem": "An object floats in water when",
+   "options": [
+    {
+     "text": "its density is greater",
+     "distractorNote": "It would sink."
+    },
+    {
+     "text": "its density is less than that of water",
+     "distractorNote": ""
+    },
+    {
+     "text": "its weight is zero",
+     "distractorNote": "Weight does not vanish."
+    },
+    {
+     "text": "it is hollow only",
+     "distractorNote": "Other shapes can float too."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "The upthrust balances the weight when the object displaces enough water.",
+   "keyConcept": "Float if density is less than the fluid's.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-sci-mcq-09-020",
+   "chapterNo": 9,
+   "chapterTitle": "Gravitation",
+   "topicTitle": "Buoyancy",
+   "stem": "A block of 500 g floats in water with 40% of its volume above the surface. The buoyant force on it is (g = 10 m/s²)",
+   "options": [
+    {
+     "text": "2 N",
+     "distractorNote": "That uses 40%."
+    },
+    {
+     "text": "3 N",
+     "distractorNote": "That uses 60% of the weight."
+    },
+    {
+     "text": "5 N",
+     "distractorNote": ""
+    },
+    {
+     "text": "8 N",
+     "distractorNote": "Larger than the weight."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "For floating, buoyant force = weight = 0.5 × 10 = 5 N.",
+   "keyConcept": "Floating body: upthrust equals weight.",
+   "difficulty": 3
+  },
+  {
+   "id": "9-sci-mcq-10-001",
+   "chapterNo": 10,
+   "chapterTitle": "Work and Energy",
+   "topicTitle": "Work",
+   "stem": "In science, work is done when",
+   "options": [
+    {
+     "text": "a force moves an object through a displacement",
+     "distractorNote": ""
+    },
+    {
+     "text": "a force acts on an object",
+     "distractorNote": "A force without displacement does no work."
+    },
+    {
+     "text": "an object is held at rest",
+     "distractorNote": "No displacement means no work."
+    },
+    {
+     "text": "a person thinks hard",
+     "distractorNote": "Mental effort is not work in physics."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Work needs both a force and displacement in the direction of the force.",
+   "keyConcept": "W = F × s.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-sci-mcq-10-002",
+   "chapterNo": 10,
+   "chapterTitle": "Work and Energy",
+   "topicTitle": "Work",
+   "stem": "The SI unit of work is",
+   "options": [
+    {
+     "text": "watt",
+     "distractorNote": "Watt is the unit of power."
+    },
+    {
+     "text": "joule",
+     "distractorNote": ""
+    },
+    {
+     "text": "newton",
+     "distractorNote": "Newton is the unit of force."
+    },
+    {
+     "text": "pascal",
+     "distractorNote": "Pascal is pressure."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "1 J is the work done when a force of 1 N moves an object 1 m.",
+   "keyConcept": "Unit of work: joule.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-sci-mcq-10-003",
+   "chapterNo": 10,
+   "chapterTitle": "Work and Energy",
+   "topicTitle": "Work",
+   "stem": "A force of 10 N moves an object 5 m in the direction of the force. The work done is",
+   "options": [
+    {
+     "text": "2 J",
+     "distractorNote": "2 J divides F by s; work multiplies them."
+    },
+    {
+     "text": "15 J",
+     "distractorNote": "15 J adds the two numbers."
+    },
+    {
+     "text": "50 J",
+     "distractorNote": ""
+    },
+    {
+     "text": "5 J",
+     "distractorNote": "5 J is just the displacement."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "W = Fs = 10 × 5 = 50 J.",
+   "keyConcept": "W = F s.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-sci-mcq-10-004",
+   "chapterNo": 10,
+   "chapterTitle": "Work and Energy",
+   "topicTitle": "Work",
+   "stem": "A porter carries a load on his head and walks on a level road. The work done by gravity on the load is",
+   "options": [
+    {
+     "text": "positive",
+     "distractorNote": "It would need displacement along the force."
+    },
+    {
+     "text": "negative",
+     "distractorNote": "Not along the displacement."
+    },
+    {
+     "text": "equal to the weight",
+     "distractorNote": "Not related."
+    },
+    {
+     "text": "zero",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "The weight acts vertically downward and the displacement is horizontal, so W = 0.",
+   "keyConcept": "Work is zero when force is perpendicular to displacement.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-sci-mcq-10-005",
+   "chapterNo": 10,
+   "chapterTitle": "Work and Energy",
+   "topicTitle": "Work",
+   "stem": "A person pushes a heavy wall for an hour but the wall does not move. The work done on the wall is",
+   "options": [
+    {
+     "text": "zero",
+     "distractorNote": ""
+    },
+    {
+     "text": "large",
+     "distractorNote": "Effort is not work."
+    },
+    {
+     "text": "negative",
+     "distractorNote": "Work is not negative here."
+    },
+    {
+     "text": "equal to the force",
+     "distractorNote": "Force alone isn't work."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "No displacement means W = 0.",
+   "keyConcept": "No displacement, no work.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-sci-mcq-10-006",
+   "chapterNo": 10,
+   "chapterTitle": "Work and Energy",
+   "topicTitle": "Work",
+   "stem": "The work done by the Earth's gravity on a satellite in a circular orbit is zero because",
+   "options": [
+    {
+     "text": "there is no gravity in space",
+     "distractorNote": "Gravity does act on a satellite in space."
+    },
+    {
+     "text": "the force is perpendicular to the displacement",
+     "distractorNote": ""
+    },
+    {
+     "text": "the satellite is at rest",
+     "distractorNote": "A satellite is moving, not at rest."
+    },
+    {
+     "text": "the force is zero",
+     "distractorNote": "The force is large; it is perpendicular to motion."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Gravity acts towards the centre while the displacement is along the tangent.",
+   "keyConcept": "If F ⟂ s, then W = 0.",
+   "difficulty": 3
+  },
+  {
+   "id": "9-sci-mcq-10-007",
+   "chapterNo": 10,
+   "chapterTitle": "Work and Energy",
+   "topicTitle": "Work",
+   "stem": "The work done by a force on a body is negative when the force acts",
+   "options": [
+    {
+     "text": "along the displacement",
+     "distractorNote": "Force along the displacement gives positive work."
+    },
+    {
+     "text": "perpendicular to the displacement",
+     "distractorNote": "Force perpendicular to displacement gives zero work."
+    },
+    {
+     "text": "opposite to the displacement",
+     "distractorNote": ""
+    },
+    {
+     "text": "at 45° to the displacement",
+     "distractorNote": "At 45° the force has a component along displacement, so work is positive."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "Work done by friction on a moving body is negative.",
+   "keyConcept": "Force opposite to displacement gives negative work.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-sci-mcq-10-008",
+   "chapterNo": 10,
+   "chapterTitle": "Work and Energy",
+   "topicTitle": "Kinetic energy",
+   "stem": "Kinetic energy depends on",
+   "options": [
+    {
+     "text": "mass only",
+     "distractorNote": "Speed matters too."
+    },
+    {
+     "text": "height only",
+     "distractorNote": "Height gives PE."
+    },
+    {
+     "text": "time only",
+     "distractorNote": "Time is not a factor."
+    },
+    {
+     "text": "mass and speed",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "KE = ½mv².",
+   "keyConcept": "KE = ½ m v².",
+   "difficulty": 1
+  },
+  {
+   "id": "9-sci-mcq-10-009",
+   "chapterNo": 10,
+   "chapterTitle": "Work and Energy",
+   "topicTitle": "Kinetic energy",
+   "stem": "The kinetic energy of a 2 kg ball moving at 3 m/s is",
+   "options": [
+    {
+     "text": "9 J",
+     "distractorNote": ""
+    },
+    {
+     "text": "6 J",
+     "distractorNote": "That is mv (momentum-like), missing v² and the half."
+    },
+    {
+     "text": "3 J",
+     "distractorNote": "That is simply m × v without squaring."
+    },
+    {
+     "text": "18 J",
+     "distractorNote": "Squaring the speed is needed: ½ × 2 × 9."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "KE = ½ × 2 × 9 = 9 J.",
+   "keyConcept": "KE = ½mv².",
+   "difficulty": 2
+  },
+  {
+   "id": "9-sci-mcq-10-010",
+   "chapterNo": 10,
+   "chapterTitle": "Work and Energy",
+   "topicTitle": "Kinetic energy",
+   "stem": "If the speed of a body is doubled, its kinetic energy becomes",
+   "options": [
+    {
+     "text": "double",
+     "distractorNote": "Doubling happens with momentum, not KE."
+    },
+    {
+     "text": "four times",
+     "distractorNote": ""
+    },
+    {
+     "text": "half",
+     "distractorNote": "KE does not decrease when speed rises."
+    },
+    {
+     "text": "unchanged",
+     "distractorNote": "KE depends on speed, so it changes."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "KE is proportional to v².",
+   "keyConcept": "KE ∝ v².",
+   "difficulty": 2
+  },
+  {
+   "id": "9-sci-mcq-10-011",
+   "chapterNo": 10,
+   "chapterTitle": "Work and Energy",
+   "topicTitle": "Kinetic energy",
+   "stem": "A body of mass 4 kg has a momentum of 20 kg m/s. Its kinetic energy is",
+   "options": [
+    {
+     "text": "40 J",
+     "distractorNote": "Multiplying the mass by 10 has no basis; use KE = p²/2m."
+    },
+    {
+     "text": "80 J",
+     "distractorNote": "Using p × v/… wrongly doubles the answer; KE = p²/(2m) = 400/8."
+    },
+    {
+     "text": "50 J",
+     "distractorNote": ""
+    },
+    {
+     "text": "25 J",
+     "distractorNote": "Using p²/(4m) halves the correct value."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "v = 20/4 = 5 m/s; KE = ½ × 4 × 25 = 50 J.",
+   "keyConcept": "KE = p²/2m.",
+   "difficulty": 3
+  },
+  {
+   "id": "9-sci-mcq-10-012",
+   "chapterNo": 10,
+   "chapterTitle": "Work and Energy",
+   "topicTitle": "Potential energy",
+   "stem": "The energy possessed by an object due to its position is",
+   "options": [
+    {
+     "text": "kinetic energy",
+     "distractorNote": "Kinetic energy is due to motion, not position."
+    },
+    {
+     "text": "thermal energy",
+     "distractorNote": "Thermal energy is due to the temperature of a body."
+    },
+    {
+     "text": "sound energy",
+     "distractorNote": "Sound energy is due to vibrations, not position."
+    },
+    {
+     "text": "potential energy",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "A raised object has gravitational potential energy.",
+   "keyConcept": "PE = mgh.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-sci-mcq-10-013",
+   "chapterNo": 10,
+   "chapterTitle": "Work and Energy",
+   "topicTitle": "Potential energy",
+   "stem": "The potential energy of a 5 kg object at a height of 4 m (g = 10 m/s²) is",
+   "options": [
+    {
+     "text": "200 J",
+     "distractorNote": ""
+    },
+    {
+     "text": "20 J",
+     "distractorNote": "20 J misses a factor of 2.5: mgh needs all three factors."
+    },
+    {
+     "text": "50 J",
+     "distractorNote": "50 J leaves out g and h; use 5 × 10 × 4."
+    },
+    {
+     "text": "40 J",
+     "distractorNote": "40 J leaves out the g value of 10."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "PE = mgh = 5 × 10 × 4 = 200 J.",
+   "keyConcept": "PE = mgh.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-sci-mcq-10-014",
+   "chapterNo": 10,
+   "chapterTitle": "Work and Energy",
+   "topicTitle": "Potential energy",
+   "stem": "A 2 kg object is raised by 5 m and then lowered by 2 m. Taking g = 10 m/s², the net change in its potential energy is",
+   "options": [
+    {
+     "text": "100 J",
+     "distractorNote": "That uses 5 m."
+    },
+    {
+     "text": "60 J",
+     "distractorNote": ""
+    },
+    {
+     "text": "40 J",
+     "distractorNote": "That uses 2 m."
+    },
+    {
+     "text": "140 J",
+     "distractorNote": "Added the heights."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Net height is 3 m: ΔPE = 2 × 10 × 3 = 60 J.",
+   "keyConcept": "PE depends only on the net height.",
+   "difficulty": 3
+  },
+  {
+   "id": "9-sci-mcq-10-015",
+   "chapterNo": 10,
+   "chapterTitle": "Work and Energy",
+   "topicTitle": "Conservation of energy",
+   "stem": "Energy can neither be created nor destroyed; it only changes from one form to another. This is the law of",
+   "options": [
+    {
+     "text": "conservation of mass",
+     "distractorNote": "Conservation of mass concerns matter in chemical reactions."
+    },
+    {
+     "text": "universal gravitation",
+     "distractorNote": "Universal gravitation is about attraction between masses."
+    },
+    {
+     "text": "conservation of energy",
+     "distractorNote": ""
+    },
+    {
+     "text": "Newton's third law",
+     "distractorNote": "Newton's third law is about action-reaction pairs."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "Total energy of an isolated system remains constant.",
+   "keyConcept": "Energy is conserved.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-sci-mcq-10-016",
+   "chapterNo": 10,
+   "chapterTitle": "Work and Energy",
+   "topicTitle": "Conservation of energy",
+   "stem": "A ball is dropped from a height. As it falls, its potential energy",
+   "options": [
+    {
+     "text": "increases",
+     "distractorNote": "PE decreases as height decreases."
+    },
+    {
+     "text": "stays constant",
+     "distractorNote": "Height changes."
+    },
+    {
+     "text": "decreases while its kinetic energy decreases",
+     "distractorNote": "KE rises."
+    },
+    {
+     "text": "decreases while its kinetic energy increases",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "PE converts to KE, with the sum constant (ignoring air).",
+   "keyConcept": "PE + KE is constant in free fall.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-sci-mcq-10-017",
+   "chapterNo": 10,
+   "chapterTitle": "Work and Energy",
+   "topicTitle": "Conservation of energy",
+   "stem": "A body of mass 2 kg is dropped from a height of 20 m. Taking g = 10 m/s², its speed just before hitting the ground is",
+   "options": [
+    {
+     "text": "20 m/s",
+     "distractorNote": ""
+    },
+    {
+     "text": "10 m/s",
+     "distractorNote": "10 m/s uses √(gh) and forgets the 2."
+    },
+    {
+     "text": "40 m/s",
+     "distractorNote": "Using v = 2gh gives 400, but v² = 2gh, so take the square root."
+    },
+    {
+     "text": "200 m/s",
+     "distractorNote": "200 m/s forgets the square root."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "mgh = ½mv²: v = √(2 × 10 × 20) = 20 m/s.",
+   "keyConcept": "Loss in PE equals gain in KE.",
+   "difficulty": 3
+  },
+  {
+   "id": "9-sci-mcq-10-018",
+   "chapterNo": 10,
+   "chapterTitle": "Work and Energy",
+   "topicTitle": "Power",
+   "stem": "Power is defined as",
+   "options": [
+    {
+     "text": "force per unit area",
+     "distractorNote": "Force per unit area is pressure."
+    },
+    {
+     "text": "work done per unit time",
+     "distractorNote": ""
+    },
+    {
+     "text": "work done per unit force",
+     "distractorNote": "Work per unit force is a distance."
+    },
+    {
+     "text": "energy per unit mass",
+     "distractorNote": "Energy per unit mass is not power."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "P = W/t.",
+   "keyConcept": "Power = work / time.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-sci-mcq-10-019",
+   "chapterNo": 10,
+   "chapterTitle": "Work and Energy",
+   "topicTitle": "Power",
+   "stem": "A motor does 6000 J of work in 20 s. Its power is",
+   "options": [
+    {
+     "text": "120 kW",
+     "distractorNote": "Dividing 6000 by 2000 is not the formula; P = W/t."
+    },
+    {
+     "text": "3 W",
+     "distractorNote": "Dividing the time by the work gives 3 W only if inverted; use W/t."
+    },
+    {
+     "text": "300 W",
+     "distractorNote": ""
+    },
+    {
+     "text": "30 W",
+     "distractorNote": "Mixing up the numbers gives 30 W; 6000/20 = 300."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "P = 6000/20 = 300 W.",
+   "keyConcept": "P = W/t.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-sci-mcq-10-020",
+   "chapterNo": 10,
+   "chapterTitle": "Work and Energy",
+   "topicTitle": "Power",
+   "stem": "1 kilowatt-hour is equal to",
+   "options": [
+    {
+     "text": "3.6 × 10³ J",
+     "distractorNote": "3.6 × 10³ J is 1 kW acting for only 1 s."
+    },
+    {
+     "text": "1000 J",
+     "distractorNote": "1000 J is just 1 kW for 1 s."
+    },
+    {
+     "text": "36 × 10⁹ J",
+     "distractorNote": "36 × 10⁹ J is far too large."
+    },
+    {
+     "text": "3.6 × 10⁶ J",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "1000 W × 3600 s = 3.6 × 10⁶ J.",
+   "keyConcept": "1 kWh = 3.6 × 10⁶ J.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-sci-mcq-10-021",
+   "chapterNo": 10,
+   "chapterTitle": "Work and Energy",
+   "topicTitle": "Power",
+   "stem": "A boy of weight 400 N climbs a staircase of height 3 m in 6 s. His power is",
+   "options": [
+    {
+     "text": "200 W",
+     "distractorNote": ""
+    },
+    {
+     "text": "1200 W",
+     "distractorNote": "That multiplies W by 6, but power divides by time."
+    },
+    {
+     "text": "2400 W",
+     "distractorNote": "Using the height-times-time product gives 2400, not work/time."
+    },
+    {
+     "text": "133 W",
+     "distractorNote": "133 W comes from dividing by 9 s instead of 6 s."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "P = W/t = (400 × 3)/6 = 200 W.",
+   "keyConcept": "Power = work / time.",
+   "difficulty": 3
+  },
+  {
+   "id": "9-sci-mcq-10-022",
+   "chapterNo": 10,
+   "chapterTitle": "Work and Energy",
+   "topicTitle": "Energy transformations",
+   "stem": "In an electric bulb, electrical energy is mainly changed into",
+   "options": [
+    {
+     "text": "chemical energy",
+     "distractorNote": "Chemical energy is released in batteries or fuels, not by a bulb."
+    },
+    {
+     "text": "light and heat energy",
+     "distractorNote": ""
+    },
+    {
+     "text": "only sound energy",
+     "distractorNote": "A bulb gives out light and heat, not only sound."
+    },
+    {
+     "text": "only kinetic energy",
+     "distractorNote": "A bulb has no moving parts, so it does not produce kinetic energy."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "A filament bulb gives light and a large amount of heat.",
+   "keyConcept": "Bulbs convert electrical energy to light and heat.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-sci-mcq-10-023",
+   "chapterNo": 10,
+   "chapterTitle": "Work and Energy",
+   "topicTitle": "Energy transformations",
+   "stem": "In a hydroelectric power plant, the energy transformation takes place from",
+   "options": [
+    {
+     "text": "electrical energy to kinetic energy",
+     "distractorNote": "That is the reverse, as in a pump."
+    },
+    {
+     "text": "chemical energy to heat",
+     "distractorNote": "Chemical-to-heat describes burning fuel, not falling water."
+    },
+    {
+     "text": "potential energy to kinetic energy to electrical energy",
+     "distractorNote": ""
+    },
+    {
+     "text": "nuclear energy to light",
+     "distractorNote": "Nuclear-to-light is not how water turbines work."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "Stored water falls, turning the turbine and generator.",
+   "keyConcept": "Hydro: PE → KE → electrical.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-sci-mcq-11-001",
+   "chapterNo": 11,
+   "chapterTitle": "Sound",
+   "topicTitle": "Production and propagation",
+   "stem": "Sound is produced by",
+   "options": [
+    {
+     "text": "vibrating objects",
+     "distractorNote": ""
+    },
+    {
+     "text": "stationary objects",
+     "distractorNote": "Stationary objects do not vibrate, so they make no sound."
+    },
+    {
+     "text": "light",
+     "distractorNote": "Light is a form of energy, not a source of sound."
+    },
+    {
+     "text": "magnets",
+     "distractorNote": "A magnet alone does not vibrate to make sound."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Every sound originates from a vibrating body.",
+   "keyConcept": "Vibrations produce sound.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-sci-mcq-11-002",
+   "chapterNo": 11,
+   "chapterTitle": "Sound",
+   "topicTitle": "Production and propagation",
+   "stem": "Sound cannot travel through",
+   "options": [
+    {
+     "text": "water",
+     "distractorNote": "It travels in liquids."
+    },
+    {
+     "text": "a vacuum",
+     "distractorNote": ""
+    },
+    {
+     "text": "steel",
+     "distractorNote": "It travels fastest in solids."
+    },
+    {
+     "text": "air",
+     "distractorNote": "It travels in gases."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Sound is a mechanical wave and needs a material medium.",
+   "keyConcept": "Sound needs a medium.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-sci-mcq-11-003",
+   "chapterNo": 11,
+   "chapterTitle": "Sound",
+   "topicTitle": "Production and propagation",
+   "stem": "Sound waves in air are",
+   "options": [
+    {
+     "text": "transverse waves",
+     "distractorNote": "Transverse waves have perpendicular particle motion."
+    },
+    {
+     "text": "electromagnetic waves",
+     "distractorNote": "EM waves need no medium."
+    },
+    {
+     "text": "longitudinal waves",
+     "distractorNote": ""
+    },
+    {
+     "text": "matter waves",
+     "distractorNote": "Not sound."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "Air particles vibrate parallel to the direction of propagation, forming compressions and rarefactions.",
+   "keyConcept": "Sound in air is longitudinal.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-sci-mcq-11-004",
+   "chapterNo": 11,
+   "chapterTitle": "Sound",
+   "topicTitle": "Production and propagation",
+   "stem": "In a sound wave, the region where particles are crowded together is called a",
+   "options": [
+    {
+     "text": "rarefaction",
+     "distractorNote": "Rarefaction is where particles are spread apart."
+    },
+    {
+     "text": "trough",
+     "distractorNote": "Troughs are for transverse waves."
+    },
+    {
+     "text": "crest",
+     "distractorNote": "Crests are for transverse waves."
+    },
+    {
+     "text": "compression",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "A compression is a high-pressure region.",
+   "keyConcept": "Compression: high pressure; rarefaction: low pressure.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-sci-mcq-11-005",
+   "chapterNo": 11,
+   "chapterTitle": "Sound",
+   "topicTitle": "Characteristics of sound",
+   "stem": "The loudness of a sound depends on its",
+   "options": [
+    {
+     "text": "amplitude",
+     "distractorNote": ""
+    },
+    {
+     "text": "frequency",
+     "distractorNote": "Frequency gives pitch."
+    },
+    {
+     "text": "wavelength",
+     "distractorNote": "Wavelength gives pitch."
+    },
+    {
+     "text": "speed",
+     "distractorNote": "Speed depends on the medium."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Larger amplitude gives louder sound.",
+   "keyConcept": "Loudness depends on amplitude.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-sci-mcq-11-006",
+   "chapterNo": 11,
+   "chapterTitle": "Sound",
+   "topicTitle": "Characteristics of sound",
+   "stem": "The pitch of a sound depends on its",
+   "options": [
+    {
+     "text": "amplitude",
+     "distractorNote": "Amplitude gives loudness."
+    },
+    {
+     "text": "frequency",
+     "distractorNote": ""
+    },
+    {
+     "text": "speed",
+     "distractorNote": "Speed does not set pitch."
+    },
+    {
+     "text": "medium only",
+     "distractorNote": "The medium doesn't set pitch."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Higher frequency gives a higher pitch.",
+   "keyConcept": "Pitch depends on frequency.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-sci-mcq-11-007",
+   "chapterNo": 11,
+   "chapterTitle": "Sound",
+   "topicTitle": "Characteristics of sound",
+   "stem": "The SI unit of frequency is",
+   "options": [
+    {
+     "text": "metre",
+     "distractorNote": "Metre is wavelength."
+    },
+    {
+     "text": "decibel",
+     "distractorNote": "Decibel is for loudness."
+    },
+    {
+     "text": "hertz",
+     "distractorNote": ""
+    },
+    {
+     "text": "second",
+     "distractorNote": "Second is time period."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "1 Hz is one oscillation per second.",
+   "keyConcept": "Frequency in hertz.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-sci-mcq-11-008",
+   "chapterNo": 11,
+   "chapterTitle": "Sound",
+   "topicTitle": "Characteristics of sound",
+   "stem": "A sound wave has a frequency of 500 Hz and wavelength 0.68 m. Its speed is",
+   "options": [
+    {
+     "text": "735 m/s",
+     "distractorNote": "735 m/s comes from adding the values instead of multiplying."
+    },
+    {
+     "text": "170 m/s",
+     "distractorNote": "170 m/s divides by 3 wrongly."
+    },
+    {
+     "text": "0.00136 m/s",
+     "distractorNote": "0.00136 m/s divides λ by f."
+    },
+    {
+     "text": "340 m/s",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "v = fλ = 500 × 0.68 = 340 m/s.",
+   "keyConcept": "v = f λ.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-sci-mcq-11-009",
+   "chapterNo": 11,
+   "chapterTitle": "Sound",
+   "topicTitle": "Characteristics of sound",
+   "stem": "The time period of a wave of frequency 50 Hz is",
+   "options": [
+    {
+     "text": "0.02 s",
+     "distractorNote": ""
+    },
+    {
+     "text": "0.2 s",
+     "distractorNote": "0.2 s is off by a factor of 10; T = 1/50."
+    },
+    {
+     "text": "50 s",
+     "distractorNote": "50 s is f itself, not 1/f."
+    },
+    {
+     "text": "2 s",
+     "distractorNote": "2 s uses the wrong power of ten."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "T = 1/f = 1/50 = 0.02 s.",
+   "keyConcept": "T = 1/f.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-sci-mcq-11-010",
+   "chapterNo": 11,
+   "chapterTitle": "Sound",
+   "topicTitle": "Characteristics of sound",
+   "stem": "The speed of sound in air is 340 m/s. The wavelength of a 170 Hz sound is",
+   "options": [
+    {
+     "text": "0.5 m",
+     "distractorNote": "0.5 m is f/v inverted."
+    },
+    {
+     "text": "2 m",
+     "distractorNote": ""
+    },
+    {
+     "text": "57800 m",
+     "distractorNote": "170 m is the frequency, not λ."
+    },
+    {
+     "text": "170 m",
+     "distractorNote": "57800 m multiplies v and f."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "λ = v/f = 340/170 = 2 m.",
+   "keyConcept": "λ = v / f.",
+   "difficulty": 3
+  },
+  {
+   "id": "9-sci-mcq-11-011",
+   "chapterNo": 11,
+   "chapterTitle": "Sound",
+   "topicTitle": "Speed of sound",
+   "stem": "The speed of sound is greatest in",
+   "options": [
+    {
+     "text": "air",
+     "distractorNote": "Air is the slowest of the three."
+    },
+    {
+     "text": "water",
+     "distractorNote": "Water is slower than steel."
+    },
+    {
+     "text": "steel",
+     "distractorNote": ""
+    },
+    {
+     "text": "vacuum",
+     "distractorNote": "No sound in vacuum."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "Sound travels faster in solids than in liquids or gases.",
+   "keyConcept": "Speed: solid > liquid > gas.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-sci-mcq-11-012",
+   "chapterNo": 11,
+   "chapterTitle": "Sound",
+   "topicTitle": "Speed of sound",
+   "stem": "When the temperature of air increases, the speed of sound",
+   "options": [
+    {
+     "text": "decreases",
+     "distractorNote": "It increases."
+    },
+    {
+     "text": "remains the same",
+     "distractorNote": "It changes with temperature."
+    },
+    {
+     "text": "becomes zero",
+     "distractorNote": "It does not vanish."
+    },
+    {
+     "text": "increases",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Warmer air particles move faster, so sound travels faster.",
+   "keyConcept": "Speed of sound rises with temperature.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-sci-mcq-11-013",
+   "chapterNo": 11,
+   "chapterTitle": "Sound",
+   "topicTitle": "Reflection of sound",
+   "stem": "An echo is heard when sound is reflected from a surface at least how far away, if the speed of sound is 340 m/s? (the ear retains a sound for 0.1 s)",
+   "options": [
+    {
+     "text": "17 m",
+     "distractorNote": ""
+    },
+    {
+     "text": "34 m",
+     "distractorNote": "34 m is the full path there and back, not the one-way distance."
+    },
+    {
+     "text": "340 m",
+     "distractorNote": "340 m is the speed of sound, not a distance."
+    },
+    {
+     "text": "3.4 m",
+     "distractorNote": "3.4 m uses a wrong power of ten."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "d = vt/2 = 340 × 0.1 / 2 = 17 m.",
+   "keyConcept": "Minimum distance for an echo is about 17 m.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-sci-mcq-11-014",
+   "chapterNo": 11,
+   "chapterTitle": "Sound",
+   "topicTitle": "Reflection of sound",
+   "stem": "A man hears the echo of his clap from a cliff after 2 s. If the speed of sound is 340 m/s, the cliff is at a distance of",
+   "options": [
+    {
+     "text": "680 m",
+     "distractorNote": "680 m is the total path there and back, not the distance."
+    },
+    {
+     "text": "340 m",
+     "distractorNote": ""
+    },
+    {
+     "text": "170 m",
+     "distractorNote": "170 m halves the answer wrongly."
+    },
+    {
+     "text": "1360 m",
+     "distractorNote": "1360 m doubles instead of halving."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Total path = 340 × 2 = 680 m, so distance = 340 m.",
+   "keyConcept": "Echo distance = vt / 2.",
+   "difficulty": 3
+  },
+  {
+   "id": "9-sci-mcq-11-015",
+   "chapterNo": 11,
+   "chapterTitle": "Sound",
+   "topicTitle": "Reflection of sound",
+   "stem": "SONAR uses",
+   "options": [
+    {
+     "text": "infrasonic waves",
+     "distractorNote": "Infrasound is below 20 Hz."
+    },
+    {
+     "text": "radio waves",
+     "distractorNote": "Not sound."
+    },
+    {
+     "text": "ultrasonic waves",
+     "distractorNote": ""
+    },
+    {
+     "text": "X-rays",
+     "distractorNote": "Not sound."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "SONAR sends ultrasound to measure depth and locate objects underwater.",
+   "keyConcept": "SONAR: sound navigation and ranging.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-sci-mcq-11-016",
+   "chapterNo": 11,
+   "chapterTitle": "Sound",
+   "topicTitle": "Hearing",
+   "stem": "The audible range for human beings is",
+   "options": [
+    {
+     "text": "2 Hz to 200 Hz",
+     "distractorNote": "Too low."
+    },
+    {
+     "text": "20 kHz to 200 kHz",
+     "distractorNote": "That is ultrasound."
+    },
+    {
+     "text": "200 Hz to 2000 Hz",
+     "distractorNote": "Too narrow."
+    },
+    {
+     "text": "20 Hz to 20,000 Hz",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Below 20 Hz is infrasound and above 20 kHz is ultrasound.",
+   "keyConcept": "Audible range: 20 Hz to 20 kHz.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-sci-mcq-11-017",
+   "chapterNo": 11,
+   "chapterTitle": "Sound",
+   "topicTitle": "Hearing",
+   "stem": "Which of the following frequencies is classed as ultrasound?",
+   "options": [
+    {
+     "text": "25,000 Hz",
+     "distractorNote": ""
+    },
+    {
+     "text": "15 Hz",
+     "distractorNote": "That is infrasound."
+    },
+    {
+     "text": "5000 Hz",
+     "distractorNote": "That is audible."
+    },
+    {
+     "text": "18,000 Hz",
+     "distractorNote": "That is audible."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Ultrasound is above 20,000 Hz.",
+   "keyConcept": "Ultrasound is above 20 kHz.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-sci-mcq-11-018",
+   "chapterNo": 11,
+   "chapterTitle": "Sound",
+   "topicTitle": "Applications of sound",
+   "stem": "A ship sends an ultrasonic pulse which returns after 4 s. If the speed of sound in water is 1500 m/s, the depth of the sea is",
+   "options": [
+    {
+     "text": "6000 m",
+     "distractorNote": "6000 m is the round-trip distance."
+    },
+    {
+     "text": "3000 m",
+     "distractorNote": ""
+    },
+    {
+     "text": "1500 m",
+     "distractorNote": "1500 m is just the speed value."
+    },
+    {
+     "text": "375 m",
+     "distractorNote": "375 m divides by 4 instead of multiplying by 2."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "d = vt/2 = 1500 × 4 / 2 = 3000 m.",
+   "keyConcept": "Echo depth = vt / 2.",
+   "difficulty": 3
+  },
+  {
+   "id": "9-sci-mcq-12-001",
+   "chapterNo": 12,
+   "chapterTitle": "Improvement in Food Resources",
+   "topicTitle": "Crop production",
+   "stem": "Which of the following is a kharif crop?",
+   "options": [
+    {
+     "text": "Wheat",
+     "distractorNote": "Wheat is a rabi crop."
+    },
+    {
+     "text": "Gram",
+     "distractorNote": "Gram is a rabi crop."
+    },
+    {
+     "text": "Mustard",
+     "distractorNote": "Mustard is a rabi crop."
+    },
+    {
+     "text": "Paddy",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Kharif crops are sown in the rainy season (June–July) and harvested in October.",
+   "keyConcept": "Kharif: paddy, maize, soybean; rabi: wheat, gram, mustard.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-sci-mcq-12-002",
+   "chapterNo": 12,
+   "chapterTitle": "Improvement in Food Resources",
+   "topicTitle": "Crop production",
+   "stem": "Rabi crops are sown in",
+   "options": [
+    {
+     "text": "winter",
+     "distractorNote": ""
+    },
+    {
+     "text": "monsoon",
+     "distractorNote": "Kharif is monsoon."
+    },
+    {
+     "text": "summer",
+     "distractorNote": "Not the rabi season."
+    },
+    {
+     "text": "spring",
+     "distractorNote": "Not the rabi season."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Rabi crops are grown from November to April.",
+   "keyConcept": "Rabi: winter.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-sci-mcq-12-003",
+   "chapterNo": 12,
+   "chapterTitle": "Improvement in Food Resources",
+   "topicTitle": "Crop production",
+   "stem": "Which of the following is a rabi crop?",
+   "options": [
+    {
+     "text": "Cotton",
+     "distractorNote": "Cotton is sown in the rainy season, so it is kharif."
+    },
+    {
+     "text": "Wheat",
+     "distractorNote": ""
+    },
+    {
+     "text": "Soybean",
+     "distractorNote": "Soybean is a kharif crop."
+    },
+    {
+     "text": "Maize",
+     "distractorNote": "Maize is a kharif crop."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Wheat is sown in winter.",
+   "keyConcept": "Wheat, gram, pea, mustard, linseed are rabi.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-sci-mcq-12-004",
+   "chapterNo": 12,
+   "chapterTitle": "Improvement in Food Resources",
+   "topicTitle": "Crop variety improvement",
+   "stem": "Crop varieties may be improved for better yield by",
+   "options": [
+    {
+     "text": "flooding",
+     "distractorNote": "Not a breeding method."
+    },
+    {
+     "text": "burning",
+     "distractorNote": "Not a breeding method."
+    },
+    {
+     "text": "hybridisation",
+     "distractorNote": ""
+    },
+    {
+     "text": "leaving the field fallow",
+     "distractorNote": "Not a breeding method."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "Hybridisation crosses genetically different plants to get desirable traits.",
+   "keyConcept": "Hybridisation combines good traits.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-sci-mcq-12-005",
+   "chapterNo": 12,
+   "chapterTitle": "Improvement in Food Resources",
+   "topicTitle": "Crop variety improvement",
+   "stem": "Which is a desirable characteristic sought in crop improvement?",
+   "options": [
+    {
+     "text": "Susceptibility to diseases",
+     "distractorNote": "Disease susceptibility is undesirable in a crop."
+    },
+    {
+     "text": "Tall and weak stems",
+     "distractorNote": "Tall, weak stems lodge in wind and reduce yield."
+    },
+    {
+     "text": "Low yield",
+     "distractorNote": "Breeders aim for high yield, not low."
+    },
+    {
+     "text": "Tolerance to drought",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Improvement aims for higher yield, quality, and resistance to stress.",
+   "keyConcept": "Aims: yield, quality, resistance.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-sci-mcq-12-006",
+   "chapterNo": 12,
+   "chapterTitle": "Improvement in Food Resources",
+   "topicTitle": "Crop production management",
+   "stem": "The nutrient required in large quantity by plants is called a",
+   "options": [
+    {
+     "text": "macronutrient",
+     "distractorNote": ""
+    },
+    {
+     "text": "micronutrient",
+     "distractorNote": "Needed in small amounts."
+    },
+    {
+     "text": "vitamin",
+     "distractorNote": "Vitamins are not plant nutrients."
+    },
+    {
+     "text": "hormone",
+     "distractorNote": "Hormones are not nutrients."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Macronutrients, such as N, P, K, are needed in large amounts.",
+   "keyConcept": "Macronutrients: 6; micronutrients: 7.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-sci-mcq-12-007",
+   "chapterNo": 12,
+   "chapterTitle": "Improvement in Food Resources",
+   "topicTitle": "Crop production management",
+   "stem": "Which of the following is a macronutrient?",
+   "options": [
+    {
+     "text": "Iron",
+     "distractorNote": "Iron is needed in tiny amounts, so it is a micronutrient."
+    },
+    {
+     "text": "Nitrogen",
+     "distractorNote": ""
+    },
+    {
+     "text": "Zinc",
+     "distractorNote": "Zinc is a micronutrient."
+    },
+    {
+     "text": "Boron",
+     "distractorNote": "Boron is a micronutrient."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Nitrogen, phosphorus, potassium, calcium, magnesium and sulphur are macronutrients.",
+   "keyConcept": "N, P, K, Ca, Mg, S are macronutrients.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-sci-mcq-12-008",
+   "chapterNo": 12,
+   "chapterTitle": "Improvement in Food Resources",
+   "topicTitle": "Crop production management",
+   "stem": "Manure differs from fertilisers because manure",
+   "options": [
+    {
+     "text": "gives nutrients in a very concentrated form",
+     "distractorNote": "That describes fertilisers."
+    },
+    {
+     "text": "is made in factories",
+     "distractorNote": "Manure is made from animal and plant waste."
+    },
+    {
+     "text": "adds organic matter and improves soil structure",
+     "distractorNote": ""
+    },
+    {
+     "text": "has no nutrients",
+     "distractorNote": "It has nutrients."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "Manure is organic, improves soil texture and water holding capacity.",
+   "keyConcept": "Manure enriches humus; fertilisers supply specific nutrients.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-sci-mcq-12-009",
+   "chapterNo": 12,
+   "chapterTitle": "Improvement in Food Resources",
+   "topicTitle": "Crop production management",
+   "stem": "Which of the following is a green manure crop?",
+   "options": [
+    {
+     "text": "Wheat",
+     "distractorNote": "Wheat is a rabi grain crop, not grown to enrich soil."
+    },
+    {
+     "text": "Paddy",
+     "distractorNote": "Paddy is a grain crop harvested for food."
+    },
+    {
+     "text": "Cotton",
+     "distractorNote": "Cotton is a fibre crop."
+    },
+    {
+     "text": "Sunn hemp",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Sunn hemp and guar are ploughed in to enrich soil.",
+   "keyConcept": "Green manure is ploughed into the field.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-sci-mcq-12-010",
+   "chapterNo": 12,
+   "chapterTitle": "Improvement in Food Resources",
+   "topicTitle": "Crop production management",
+   "stem": "Mixed cropping means",
+   "options": [
+    {
+     "text": "growing two or more crops simultaneously on the same piece of land",
+     "distractorNote": ""
+    },
+    {
+     "text": "growing a single crop repeatedly",
+     "distractorNote": "That is monoculture."
+    },
+    {
+     "text": "growing crops in alternating seasons",
+     "distractorNote": "That is crop rotation."
+    },
+    {
+     "text": "growing only vegetables",
+     "distractorNote": "Vegetables are not the key idea; it is about growing more than one crop together."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "It reduces risk and improves yield.",
+   "keyConcept": "Mixed cropping: more than one crop at the same time.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-sci-mcq-12-011",
+   "chapterNo": 12,
+   "chapterTitle": "Improvement in Food Resources",
+   "topicTitle": "Crop production management",
+   "stem": "Which practice maintains soil fertility by growing different crops in a planned order?",
+   "options": [
+    {
+     "text": "Mixed cropping",
+     "distractorNote": "Mixed cropping grows crops together, not in sequence."
+    },
+    {
+     "text": "Crop rotation",
+     "distractorNote": ""
+    },
+    {
+     "text": "Inter-cropping",
+     "distractorNote": "Inter-cropping grows crops in separate rows at the same time."
+    },
+    {
+     "text": "Monoculture",
+     "distractorNote": "Monoculture is the same crop every year."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "A leguminous crop after a cereal restores nitrogen.",
+   "keyConcept": "Rotation: different crops in succession.",
+   "difficulty": 3
+  },
+  {
+   "id": "9-sci-mcq-12-012",
+   "chapterNo": 12,
+   "chapterTitle": "Improvement in Food Resources",
+   "topicTitle": "Crop protection",
+   "stem": "Weeds are",
+   "options": [
+    {
+     "text": "essential for crop growth",
+     "distractorNote": "They harm the crop."
+    },
+    {
+     "text": "fertilisers",
+     "distractorNote": "Not fertiliser."
+    },
+    {
+     "text": "unwanted plants growing with the crop",
+     "distractorNote": ""
+    },
+    {
+     "text": "pesticides",
+     "distractorNote": "Not a pesticide."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "Weeds compete for water, light, nutrients and space.",
+   "keyConcept": "Weeds compete with crops.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-sci-mcq-12-013",
+   "chapterNo": 12,
+   "chapterTitle": "Improvement in Food Resources",
+   "topicTitle": "Crop protection",
+   "stem": "Which of the following is used to control weeds?",
+   "options": [
+    {
+     "text": "Fertilisers",
+     "distractorNote": "Fertilisers supply nutrients and may feed weeds too."
+    },
+    {
+     "text": "Irrigation",
+     "distractorNote": "Irrigation supplies water and helps weeds."
+    },
+    {
+     "text": "Green manure",
+     "distractorNote": "Green manure adds nutrients."
+    },
+    {
+     "text": "Weedicides",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Weedicides such as 2,4-D kill weeds without harming the crop.",
+   "keyConcept": "Weeds are controlled by weeding and weedicides.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-sci-mcq-12-014",
+   "chapterNo": 12,
+   "chapterTitle": "Improvement in Food Resources",
+   "topicTitle": "Storage",
+   "stem": "Grains must be dried before storage mainly to",
+   "options": [
+    {
+     "text": "prevent fungal and pest growth",
+     "distractorNote": ""
+    },
+    {
+     "text": "increase their weight",
+     "distractorNote": "Water content is the cause of damage and is kept low."
+    },
+    {
+     "text": "increase their water content",
+     "distractorNote": "Colour is not a purpose of drying."
+    },
+    {
+     "text": "change their colour",
+     "distractorNote": "Drying lowers weight slightly; it is not for increasing it."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Moisture favours microbes and insects.",
+   "keyConcept": "Dry and clean storage reduces losses.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-sci-mcq-12-015",
+   "chapterNo": 12,
+   "chapterTitle": "Improvement in Food Resources",
+   "topicTitle": "Animal husbandry",
+   "stem": "Which of the following animals is reared mainly for its wool?",
+   "options": [
+    {
+     "text": "Buffalo",
+     "distractorNote": "Buffalo give milk and draught power."
+    },
+    {
+     "text": "Sheep",
+     "distractorNote": ""
+    },
+    {
+     "text": "Hen",
+     "distractorNote": "Hens are reared for eggs and meat."
+    },
+    {
+     "text": "Duck",
+     "distractorNote": "Ducks are reared for eggs and meat."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Sheep are reared for wool and meat.",
+   "keyConcept": "Sheep give wool.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-sci-mcq-12-016",
+   "chapterNo": 12,
+   "chapterTitle": "Improvement in Food Resources",
+   "topicTitle": "Animal husbandry",
+   "stem": "Which of the following is an exotic breed of cow with a high milk yield?",
+   "options": [
+    {
+     "text": "Sahiwal",
+     "distractorNote": "Sahiwal is a desi (indigenous) milch breed."
+    },
+    {
+     "text": "Red Sindhi",
+     "distractorNote": "Red Sindhi is an indigenous breed."
+    },
+    {
+     "text": "Jersey",
+     "distractorNote": ""
+    },
+    {
+     "text": "Gir",
+     "distractorNote": "Gir is an indigenous breed."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "Jersey and Holstein-Friesian are exotic breeds.",
+   "keyConcept": "Exotic: Jersey, Brown Swiss.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-sci-mcq-12-017",
+   "chapterNo": 12,
+   "chapterTitle": "Improvement in Food Resources",
+   "topicTitle": "Animal husbandry",
+   "stem": "The cross between a foreign breed (for milk yield) and a local breed (for disease resistance) is made to",
+   "options": [
+    {
+     "text": "reduce milk yield",
+     "distractorNote": "Cross-breeding aims to raise, not reduce, milk yield."
+    },
+    {
+     "text": "make animals weak",
+     "distractorNote": "The aim is stronger animals, not weaker ones."
+    },
+    {
+     "text": "increase disease",
+     "distractorNote": "The aim is better disease resistance."
+    },
+    {
+     "text": "combine the good qualities of both breeds",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Cross-breeding gives high-yielding, disease-resistant animals.",
+   "keyConcept": "Cross-breeding combines traits.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-sci-mcq-12-018",
+   "chapterNo": 12,
+   "chapterTitle": "Improvement in Food Resources",
+   "topicTitle": "Poultry farming",
+   "stem": "Poultry birds raised mainly for meat are called",
+   "options": [
+    {
+     "text": "broilers",
+     "distractorNote": ""
+    },
+    {
+     "text": "layers",
+     "distractorNote": "Layers are reared for egg production."
+    },
+    {
+     "text": "drones",
+     "distractorNote": "Drones are male honeybees."
+    },
+    {
+     "text": "fingerlings",
+     "distractorNote": "Fingerlings are young fish."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Broilers are reared for meat; layers for eggs.",
+   "keyConcept": "Layers give eggs; broilers give meat.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-sci-mcq-12-019",
+   "chapterNo": 12,
+   "chapterTitle": "Improvement in Food Resources",
+   "topicTitle": "Bee-keeping",
+   "stem": "The quality of honey produced by bees depends on",
+   "options": [
+    {
+     "text": "the colour of the hive",
+     "distractorNote": "Hive colour does not alter the nectar collected."
+    },
+    {
+     "text": "the flowers available near the apiary",
+     "distractorNote": ""
+    },
+    {
+     "text": "the size of the hive",
+     "distractorNote": "Hive size affects quantity at most, not quality."
+    },
+    {
+     "text": "the age of the drones",
+     "distractorNote": "Drones do not collect nectar."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Bees collect nectar and pollen from nearby flowers.",
+   "keyConcept": "Honey quality depends on the flora.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-sci-mcq-12-020",
+   "chapterNo": 12,
+   "chapterTitle": "Improvement in Food Resources",
+   "topicTitle": "Fish production",
+   "stem": "Rearing fish in fresh-water ponds is known as",
+   "options": [
+    {
+     "text": "marine fishery",
+     "distractorNote": "Marine fisheries use the sea or ocean."
+    },
+    {
+     "text": "deep-sea fishing",
+     "distractorNote": "Deep-sea fishing is catching fish in the open sea."
+    },
+    {
+     "text": "inland fishery",
+     "distractorNote": ""
+    },
+    {
+     "text": "trawling",
+     "distractorNote": "Trawling is a net method in the sea."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "Inland fisheries use fresh water bodies such as ponds, rivers and lakes.",
+   "keyConcept": "Inland fishery: fresh water; marine fishery: sea.",
+   "difficulty": 2
+  }
+ ]
+}

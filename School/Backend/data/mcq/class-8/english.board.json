@@ -1,0 +1,934 @@
+{
+ "class": "8",
+ "subject": "English",
+ "questions": [
+  {
+   "id": "8-eng-01-001-mcq",
+   "chapterNo": 1,
+   "chapterTitle": "Unit 1: Wit and Wisdom",
+   "stem": "(The Wit that Won Hearts) The queen says, \"If I had known this would happen, I would have chosen another day.\" What does this suggest about her feelings?",
+   "options": [
+    {
+     "text": "She is angry at the king for overreacting.",
+     "distractorNote": ""
+    },
+    {
+     "text": "She regrets the unintended misunderstanding.",
+     "distractorNote": ""
+    },
+    {
+     "text": "She believes the poem was not worth listening to.",
+     "distractorNote": ""
+    },
+    {
+     "text": "She is worried that the king might punish her.",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "She is sorry that her yawning was taken as disrespect; she is not angry or afraid.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT 2025"
+   ]
+  },
+  {
+   "id": "8-eng-01-002-mcq",
+   "chapterNo": 1,
+   "chapterTitle": "Unit 1: Wit and Wisdom",
+   "stem": "(Wisdom Paves the Way) In the line 'That is why we press on towards Ujjain', the phrase 'press on' refers to ______.",
+   "options": [
+    {
+     "text": "walking with heavy steps",
+     "distractorNote": ""
+    },
+    {
+     "text": "moving forward with determination",
+     "distractorNote": ""
+    },
+    {
+     "text": "slowing down frequently for rest",
+     "distractorNote": ""
+    },
+    {
+     "text": "stopping briefly to save time",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "The young men keep walking to Ujjain despite the long, tiring journey.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT 2025"
+   ]
+  },
+  {
+   "id": "8-eng-01-003-mcq",
+   "chapterNo": 1,
+   "chapterTitle": "Unit 1: Wit and Wisdom",
+   "stem": "(Wisdom Paves the Way) Select the option that is true for both Assertion (A) and Reason (R).\n(A): The Merchant left the court feeling humbled and ashamed.\n(R): The King commanded that the four wise men join his court.",
+   "options": [
+    {
+     "text": "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+     "distractorNote": ""
+    },
+    {
+     "text": "Both (A) and (R) are true, but (R) is not the correct explanation of (A).",
+     "distractorNote": ""
+    },
+    {
+     "text": "(A) is true, but (R) is false.",
+     "distractorNote": ""
+    },
+    {
+     "text": "(A) is false, but (R) is true.",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "The merchant was ashamed because his accusation was proved baseless, not because the King appointed the four men.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT 2025"
+   ]
+  },
+  {
+   "id": "8-eng-01-004-mcq",
+   "chapterNo": 1,
+   "chapterTitle": "Unit 1: Wit and Wisdom",
+   "stem": "(A Concrete Example) The tone of the poem is ______.\n(i) mocking (ii) humorous (iii) mournful (iv) amusing (v) light-hearted",
+   "options": [
+    {
+     "text": "(i), (ii) and (iii)",
+     "distractorNote": ""
+    },
+    {
+     "text": "(i), (ii) and (v)",
+     "distractorNote": ""
+    },
+    {
+     "text": "(ii), (iii) and (iv)",
+     "distractorNote": ""
+    },
+    {
+     "text": "(ii), (iv) and (v)",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "The poem gently pokes fun at Mrs. Jones's stony garden in a light and amusing way; it is neither bitter nor sad.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT 2025"
+   ]
+  },
+  {
+   "id": "8-eng-01-005-mcq",
+   "chapterNo": 1,
+   "chapterTitle": "Unit 1: Wit and Wisdom",
+   "stem": "(A Concrete Example) The rhyme scheme of the poem is ______.",
+   "options": [
+    {
+     "text": "AABBCC",
+     "distractorNote": ""
+    },
+    {
+     "text": "ABABCC",
+     "distractorNote": ""
+    },
+    {
+     "text": "AABCAC",
+     "distractorNote": ""
+    },
+    {
+     "text": "ABBACC",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Each stanza is made of three rhyming couplets (Jones/stones, pond/beyond, device/nice).",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT 2025"
+   ]
+  },
+  {
+   "id": "8-eng-02-001-mcq",
+   "chapterNo": 2,
+   "chapterTitle": "Unit 2: Values and Dispositions",
+   "stem": "(A Tale of Valour) What can be inferred from the line 'The air was thick with the sound of gunfire and the cries of battle'?",
+   "options": [
+    {
+     "text": "The gunshots had stopped for a while.",
+     "distractorNote": ""
+    },
+    {
+     "text": "There was intense fighting on the battlefield.",
+     "distractorNote": ""
+    },
+    {
+     "text": "The invaders were retreating from the fight.",
+     "distractorNote": ""
+    },
+    {
+     "text": "The Indian soldiers had achieved victory.",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Thick air full of gunfire and cries shows heavy, continuous battle.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT 2025"
+   ]
+  },
+  {
+   "id": "8-eng-02-002-mcq",
+   "chapterNo": 2,
+   "chapterTitle": "Unit 2: Values and Dispositions",
+   "stem": "(A Tale of Valour) (A): Major Somnath Sharma moved fearlessly through the battlefield, even though he was injured.\n(R): He believed his courage was important to motivate the soldiers.",
+   "options": [
+    {
+     "text": "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+     "distractorNote": ""
+    },
+    {
+     "text": "Both (A) and (R) are true, but (R) is not the correct explanation of (A).",
+     "distractorNote": ""
+    },
+    {
+     "text": "(A) is true, but (R) is false.",
+     "distractorNote": ""
+    },
+    {
+     "text": "(A) is false, but (R) is true.",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "He kept leading and encouraging his men because he knew his courage inspired them to hold their ground.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT 2025"
+   ]
+  },
+  {
+   "id": "8-eng-02-003-mcq",
+   "chapterNo": 2,
+   "chapterTitle": "Unit 2: Values and Dispositions",
+   "stem": "(Somebody's Mother) What does the phrase 'ragged and grey' refer to?",
+   "options": [
+    {
+     "text": "The woman's emotional state that day.",
+     "distractorNote": ""
+    },
+    {
+     "text": "The woman's old and worn-out appearance.",
+     "distractorNote": ""
+    },
+    {
+     "text": "The weather conditions of the particular day.",
+     "distractorNote": ""
+    },
+    {
+     "text": "The colour of the street and the surroundings.",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "'Ragged' means shabby, torn clothing and 'grey' her white hair, showing age and poverty.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT 2025"
+   ]
+  },
+  {
+   "id": "8-eng-02-004-mcq",
+   "chapterNo": 2,
+   "chapterTitle": "Unit 2: Values and Dispositions",
+   "stem": "(Somebody's Mother) The poem is written in couplets and follows the rhyme scheme ______.",
+   "options": [
+    {
+     "text": "AABB",
+     "distractorNote": ""
+    },
+    {
+     "text": "ABAB",
+     "distractorNote": ""
+    },
+    {
+     "text": "ABBA",
+     "distractorNote": ""
+    },
+    {
+     "text": "ABCB",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Each pair of consecutive lines rhymes (grey/day, snow/slow, long/throng).",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT 2025"
+   ]
+  },
+  {
+   "id": "8-eng-02-005-mcq",
+   "chapterNo": 2,
+   "chapterTitle": "Unit 2: Values and Dispositions",
+   "stem": "(Verghese Kurien — I Too Had A Dream) (A): Writing letters can be treasured and re-read over the years.\n(R): Speaking on the telephone provides long-lasting joy.",
+   "options": [
+    {
+     "text": "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+     "distractorNote": ""
+    },
+    {
+     "text": "Both (A) and (R) are true, but (R) is not the correct explanation of (A).",
+     "distractorNote": ""
+    },
+    {
+     "text": "(A) is true, but (R) is false.",
+     "distractorNote": ""
+    },
+    {
+     "text": "Both (A) and (R) are false.",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "Kurien says a phone call gives only fleeting joy, while a letter can be re-read with abiding pleasure.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT 2025"
+   ]
+  },
+  {
+   "id": "8-eng-03-001-mcq",
+   "chapterNo": 3,
+   "chapterTitle": "Unit 3: Mystery and Magic",
+   "stem": "(The Case of the Fifth Word) Why did Encyclopedia never speak of the help he gave his father?",
+   "options": [
+    {
+     "text": "He is shy and lacks confidence in his abilities.",
+     "distractorNote": ""
+    },
+    {
+     "text": "He wants to avoid the jealousy others might feel.",
+     "distractorNote": ""
+    },
+    {
+     "text": "He desires to blend with the other boys to prevent seeming different.",
+     "distractorNote": ""
+    },
+    {
+     "text": "He is embarrassed about being smarter than most adults.",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "The story says he did not want to seem different from other boys.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT 2025"
+   ]
+  },
+  {
+   "id": "8-eng-03-002-mcq",
+   "chapterNo": 3,
+   "chapterTitle": "Unit 3: Mystery and Magic",
+   "stem": "(The Case of the Fifth Word) What does Chief Brown's reaction of shaking his head after studying 'Nom Utes Sweden Hurts' suggest?",
+   "options": [
+    {
+     "text": "He is confident that the words are a clue.",
+     "distractorNote": ""
+    },
+    {
+     "text": "He is confused, unable to make sense of the words.",
+     "distractorNote": ""
+    },
+    {
+     "text": "He believes the words are random and meaningless.",
+     "distractorNote": ""
+    },
+    {
+     "text": "He thinks the words are unrelated to the case.",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "He passes the notebook to his wife and asks if she can figure it out.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT 2025"
+   ]
+  },
+  {
+   "id": "8-eng-03-003-mcq",
+   "chapterNo": 3,
+   "chapterTitle": "Unit 3: Mystery and Magic",
+   "stem": "(The Magic Brush of Dreams) The poem mostly follows the rhyme scheme ______.",
+   "options": [
+    {
+     "text": "ABCB",
+     "distractorNote": ""
+    },
+    {
+     "text": "ABBA",
+     "distractorNote": ""
+    },
+    {
+     "text": "ABAB",
+     "distractorNote": ""
+    },
+    {
+     "text": "AABB",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "In each stanza the second and fourth lines rhyme, giving a rhythmic flow.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT 2025"
+   ]
+  },
+  {
+   "id": "8-eng-03-004-mcq",
+   "chapterNo": 3,
+   "chapterTitle": "Unit 3: Mystery and Magic",
+   "stem": "(Spectacular Wonders) (A): Chandipur Beach in Odisha is known for its unique feature of the sea disappearing.\n(R): The tides retreat drastically, exposing the Chandipur beach.",
+   "options": [
+    {
+     "text": "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+     "distractorNote": ""
+    },
+    {
+     "text": "Both (A) and (R) are true, but (R) is not the correct explanation of (A).",
+     "distractorNote": ""
+    },
+    {
+     "text": "(A) is true, but (R) is false.",
+     "distractorNote": ""
+    },
+    {
+     "text": "(A) is false, but (R) is true.",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "The sea retreats 2-5 km at ebb tide and returns at high tide, so it seems to vanish and reappear.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT 2025"
+   ]
+  },
+  {
+   "id": "8-eng-03-005-mcq",
+   "chapterNo": 3,
+   "chapterTitle": "Unit 3: Mystery and Magic",
+   "stem": "(Spectacular Wonders) What does the word 'unique' suggest about the beach in Balasore?",
+   "options": [
+    {
+     "text": "very popular",
+     "distractorNote": ""
+    },
+    {
+     "text": "one of its kind",
+     "distractorNote": ""
+    },
+    {
+     "text": "ancient place",
+     "distractorNote": ""
+    },
+    {
+     "text": "far from city",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "'Unique' means the only one of its type.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT 2025"
+   ]
+  },
+  {
+   "id": "8-eng-04-001-mcq",
+   "chapterNo": 4,
+   "chapterTitle": "Unit 4: Environment",
+   "stem": "(The Cherry Tree) What does Rakesh's action of rolling the cherry seed in his mouth most likely suggest about his mood?",
+   "options": [
+    {
+     "text": "He is feeling impatient and restless.",
+     "distractorNote": ""
+    },
+    {
+     "text": "He is enjoying the taste and the moment.",
+     "distractorNote": ""
+    },
+    {
+     "text": "He is bored and has nothing better to do.",
+     "distractorNote": ""
+    },
+    {
+     "text": "He is thoughtful and feeling playful.",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "He keeps the seed in his mouth until all the tang has gone, savouring the cherry.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT 2025"
+   ]
+  },
+  {
+   "id": "8-eng-04-002-mcq",
+   "chapterNo": 4,
+   "chapterTitle": "Unit 4: Environment",
+   "stem": "(The Cherry Tree) What can be inferred about the cherry tree's toughness from the line 'The cherry tree bent low with the weight of snow'?",
+   "options": [
+    {
+     "text": "The weight of the tree was more than the snow.",
+     "distractorNote": ""
+    },
+    {
+     "text": "The tree could withstand harsh weather.",
+     "distractorNote": ""
+    },
+    {
+     "text": "The tree was growing close to the ground.",
+     "distractorNote": ""
+    },
+    {
+     "text": "The snow gave support to the tree.",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "It bent but did not break, and went on to grow and blossom.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT 2025"
+   ]
+  },
+  {
+   "id": "8-eng-04-003-mcq",
+   "chapterNo": 4,
+   "chapterTitle": "Unit 4: Environment",
+   "stem": "(Harvest Hymn) What does the act of bringing songs and garlands as tribute suggest about the people's relationship with the divine?",
+   "options": [
+    {
+     "text": "They fear the gods and wish to calm them.",
+     "distractorNote": ""
+    },
+    {
+     "text": "They have a deep sense of reverence and gratitude towards the divine.",
+     "distractorNote": ""
+    },
+    {
+     "text": "They are forced to perform rituals without understanding.",
+     "distractorNote": ""
+    },
+    {
+     "text": "They depend on the gods for daily needs and activities.",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "They give thanks for the harvest as a joyful offering, not out of fear or force.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT 2025"
+   ]
+  },
+  {
+   "id": "8-eng-04-004-mcq",
+   "chapterNo": 4,
+   "chapterTitle": "Unit 4: Environment",
+   "stem": "(Waiting for the Rain) The absence of rain despite favourable conditions shows ______.",
+   "options": [
+    {
+     "text": "lack of astrological knowledge",
+     "distractorNote": ""
+    },
+    {
+     "text": "ineffectiveness of farmers like Velu",
+     "distractorNote": ""
+    },
+    {
+     "text": "delay in understanding the weather",
+     "distractorNote": ""
+    },
+    {
+     "text": "unpredictability of nature",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Even the weather office could not explain it: 'So many favourable conditions but still no rain.'",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT 2025"
+   ]
+  },
+  {
+   "id": "8-eng-05-001-mcq",
+   "chapterNo": 5,
+   "chapterTitle": "Unit 5: Science and Curiosity",
+   "stem": "(Feathered Friend) What can be inferred about Sven's abilities from his job description?",
+   "options": [
+    {
+     "text": "He is good at following instructions but lacks creativity.",
+     "distractorNote": ""
+    },
+    {
+     "text": "He possesses a strong understanding of working in space.",
+     "distractorNote": ""
+    },
+    {
+     "text": "He struggles with the complexities of construction in space.",
+     "distractorNote": ""
+    },
+    {
+     "text": "He prefers working on simpler tasks.",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "He handled girders in free fall and fused them precisely, a skilled and difficult job.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT 2025"
+   ]
+  },
+  {
+   "id": "8-eng-05-002-mcq",
+   "chapterNo": 5,
+   "chapterTitle": "Unit 5: Science and Curiosity",
+   "stem": "(Feathered Friend) What does 'shook Jim' mean in the context of the extract? Jim was ______.",
+   "options": [
+    {
+     "text": "physically pushed by someone",
+     "distractorNote": ""
+    },
+    {
+     "text": "startled by unexpected information",
+     "distractorNote": ""
+    },
+    {
+     "text": "cold and needed to warm up",
+     "distractorNote": ""
+    },
+    {
+     "text": "trying to shake off sleepiness",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "He learnt that the second alarm circuit was not connected, which made him worry.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT 2025"
+   ]
+  },
+  {
+   "id": "8-eng-05-003-mcq",
+   "chapterNo": 5,
+   "chapterTitle": "Unit 5: Science and Curiosity",
+   "stem": "(Feathered Friend) (A): Sven's job required him to make girders perform a 'three-dimensional ballet' in space.\n(R): Working in zero gravity allows objects to float, making precise positioning more challenging.",
+   "options": [
+    {
+     "text": "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+     "distractorNote": ""
+    },
+    {
+     "text": "Both (A) and (R) are true, but (R) is not the correct explanation of (A).",
+     "distractorNote": ""
+    },
+    {
+     "text": "(A) is true, but (R) is false.",
+     "distractorNote": ""
+    },
+    {
+     "text": "(A) is false, but (R) is true.",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Girders float in free fall, so they must be moved carefully into place in a slow 'ballet'.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT 2025"
+   ]
+  },
+  {
+   "id": "8-eng-05-004-mcq",
+   "chapterNo": 5,
+   "chapterTitle": "Unit 5: Science and Curiosity",
+   "stem": "(Magnifying Glass) The rhyme scheme of the poem is ______.",
+   "options": [
+    {
+     "text": "ABCD",
+     "distractorNote": ""
+    },
+    {
+     "text": "ABCB",
+     "distractorNote": ""
+    },
+    {
+     "text": "AABB",
+     "distractorNote": ""
+    },
+    {
+     "text": "ABAB",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "The second and fourth lines of each stanza rhyme (talk/chalk, trees/bees).",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT 2025"
+   ]
+  },
+  {
+   "id": "8-eng-05-005-mcq",
+   "chapterNo": 5,
+   "chapterTitle": "Unit 5: Science and Curiosity",
+   "stem": "(Bibha Chowdhuri: The Beam of Light that Lit the Path for Women in Indian Science) What can be inferred from the title 'India's New Woman Scientist' given to her by the press?",
+   "options": [
+    {
+     "text": "Women scientists were widely accepted and celebrated at that time.",
+     "distractorNote": ""
+    },
+    {
+     "text": "The world was still doubtful about the capabilities of women scientists.",
+     "distractorNote": ""
+    },
+    {
+     "text": "Women scientists were as common and renowned as men.",
+     "distractorNote": ""
+    },
+    {
+     "text": "Women were not allowed to study sciences.",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "The label 'new woman scientist' shows that women scientists were rare and viewed with surprise.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT 2025"
+   ]
+  },
+  {
+   "id": "8-eng-06-001-mcq",
+   "chapterNo": 6,
+   "chapterTitle": "Grammar and Writing",
+   "stem": "(Subject-Verb Agreement) Choose the correct verb: The bouquet of flowers ______ beautiful.",
+   "options": [
+    {
+     "text": "is",
+     "distractorNote": ""
+    },
+    {
+     "text": "are",
+     "distractorNote": ""
+    },
+    {
+     "text": "were",
+     "distractorNote": ""
+    },
+    {
+     "text": "have been",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "The subject is the singular 'bouquet', not 'flowers'.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT 2025"
+   ]
+  },
+  {
+   "id": "8-eng-06-002-mcq",
+   "chapterNo": 6,
+   "chapterTitle": "Grammar and Writing",
+   "stem": "(Subject-Verb Agreement) Choose the correct verb: Each of the participants ______ submitted their projects on time.",
+   "options": [
+    {
+     "text": "have",
+     "distractorNote": ""
+    },
+    {
+     "text": "has",
+     "distractorNote": ""
+    },
+    {
+     "text": "are",
+     "distractorNote": ""
+    },
+    {
+     "text": "were",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "'Each' is singular, so it takes 'has'.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT 2025"
+   ]
+  },
+  {
+   "id": "8-eng-06-003-mcq",
+   "chapterNo": 6,
+   "chapterTitle": "Grammar and Writing",
+   "stem": "(Modals) Complete: Wisdom ______ be earned through patience. (necessity)",
+   "options": [
+    {
+     "text": "might",
+     "distractorNote": ""
+    },
+    {
+     "text": "could",
+     "distractorNote": ""
+    },
+    {
+     "text": "must",
+     "distractorNote": ""
+    },
+    {
+     "text": "may",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "'Must' expresses necessity.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT 2025"
+   ]
+  },
+  {
+   "id": "8-eng-06-004-mcq",
+   "chapterNo": 6,
+   "chapterTitle": "Grammar and Writing",
+   "stem": "(Conditionals) Match the if-clause 'If I had a magic wand,' with the correct main clause.",
+   "options": [
+    {
+     "text": "We will go to the theatre.",
+     "distractorNote": ""
+    },
+    {
+     "text": "I would sneak into the secret room.",
+     "distractorNote": ""
+    },
+    {
+     "text": "I would give myself wings.",
+     "distractorNote": ""
+    },
+    {
+     "text": "The boys would have woken up on time.",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "A past-tense 'if' clause (an imaginary situation) takes 'would + verb'.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT 2025"
+   ]
+  },
+  {
+   "id": "8-eng-06-005-mcq",
+   "chapterNo": 6,
+   "chapterTitle": "Grammar and Writing",
+   "stem": "(Its / It's) Choose the correct word: The tree lost ______ leaves in the winter.",
+   "options": [
+    {
+     "text": "its",
+     "distractorNote": ""
+    },
+    {
+     "text": "it's",
+     "distractorNote": ""
+    },
+    {
+     "text": "their",
+     "distractorNote": ""
+    },
+    {
+     "text": "they're",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "'Its' shows possession; 'it's' means 'it is'.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT 2025"
+   ]
+  }
+ ]
+}

@@ -1,12 +1,12 @@
 // pages/VivaPractice.jsx — Conversational 60/40 Voice Viva Studio with Elena (AI Examiner)
-import { useEffect, useState, useRef } from "react";
+import { useEffect, useState } from "react";
 import { Link, useNavigate, useSearchParams } from "react-router-dom";
 import { motion as Motion, AnimatePresence } from "framer-motion";
 import { Helmet } from "react-helmet-async";
 import {
   FiMic, FiMicOff, FiVolume2, FiVolumeX, FiSend, FiCheckCircle,
   FiAlertCircle, FiArrowLeft, FiBookOpen, FiClock, FiInfo, FiX,
-  FiList, FiZap, FiRotateCw, FiStar, FiMessageSquare, FiSquare,
+  FiList, FiRotateCw, FiStar, FiMessageSquare, FiSquare,
   FiCheck, FiChevronDown, FiShield, FiSmile, FiArrowRight, FiPlay
 } from "react-icons/fi";
 import { Eyebrow, Accent } from "../components/ui/Brandmarks";
@@ -21,6 +21,8 @@ import {
 import "../styles/practice-studio.css";
 import { Choice, PracticeSetup, Results, SessionBar } from "../components/practice/PracticeKit";
 import useViva from "../utils/useViva";
+import VoiceRoom, { VoiceBarButtons } from "../components/practice/VoiceRoom";
+import useTranscript from "../utils/useTranscript";
 
 const hasAuth = () =>
   Boolean(localStorage.getItem("kanthastSchoolToken") && localStorage.getItem("kanthastSchoolUser"));
@@ -72,7 +74,7 @@ function VivaReviewModal({ isOpen, onClose, items, conversationLog = [], initial
     items;
 
   return (
-    <div className="review-modal-backdrop" onClick={onClose} role="dialog" aria-modal="true">
+    <div className="review-modal-backdrop" onClick={onClose} role="dialog" aria-modal="true" aria-labelledby="viva-review-title">
       <div className="review-modal-content" onClick={(e) => e.stopPropagation()}>
         {/* Header */}
         <div className="flex items-start justify-between px-6 pt-6 pb-4 border-b border-line bg-surface">
@@ -81,7 +83,7 @@ function VivaReviewModal({ isOpen, onClose, items, conversationLog = [], initial
               <span className="w-8 h-8 rounded-lg bg-violet-500/10 text-violet-600 dark:text-violet-400 flex items-center justify-center">
                 <FiMic size={18} />
               </span>
-              <h2 className="text-xl font-bold font-display text-ink">Session Review &amp; Transcript</h2>
+              <h2 id="viva-review-title" className="text-xl font-bold font-display text-ink">Session Review &amp; Transcript</h2>
               {rating > 0 && (
                 <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-amber-500/10 border border-amber-500/25 text-xs font-bold text-ink">
                   <StarRating rating={rating} size={12} />
@@ -295,7 +297,6 @@ export default function VivaPractice() {
   // Active session
   const [sessionId, setSessionId] = useState(null);
   const [questions, setQuestions] = useState([]);
-  const [typedInput, setTypedInput] = useState("");
 
   // Results, History & Modal
   const [resultsData, setResultsData] = useState(null);
@@ -309,7 +310,6 @@ export default function VivaPractice() {
   const [modalSubject, setModalSubject] = useState("");
   const [modalRating, setModalRating] = useState(0);
   const [modalRatingLabel, setModalRatingLabel] = useState("");
-  const chatScrollRef = useRef(null);
 
   // Load catalog & history
   useEffect(() => {
@@ -396,10 +396,7 @@ export default function VivaPractice() {
   };
   const viva = useViva({ studentName, onFinished: finishSession });
 
-  useEffect(() => {
-    const feed = chatScrollRef.current;
-    if (feed) feed.scrollTo({ top: feed.scrollHeight, behavior: "smooth" });
-  }, [viva.chat, viva.caption]);
+  const [showTranscript, toggleTranscript] = useTranscript(viva.noMic);
 
   const handleStartSession = async () => {
     // Sound and the microphone must be asked for from this tap, before anything is awaited.
@@ -417,7 +414,6 @@ export default function VivaPractice() {
       if (!res.questions?.length || !res.voice) throw new Error(res.message || "No questions for this selection.");
       setSessionId(res.sessionId);
       setQuestions(res.questions);
-      setTypedInput("");
       setScreen("viva");
       viva.begin({ sessionId: res.sessionId, script: res.voice, count: res.questions.length });
     } catch (err) {
@@ -456,16 +452,6 @@ export default function VivaPractice() {
   };
 
   const currentQuestion = questions[viva.index];
-  const speaking = viva.phase === "elena_speaking" || viva.phase === "closing";
-  const listening = viva.phase === "listening_answer";
-  const hearing = listening && !viva.micOff && !viva.noMic;
-  const [stateTitle, stateHint] = {
-    elena_speaking: ["Elena is speaking", "Tap the circle to skip ahead"],
-    listening_answer: viva.noMic ? ["Your turn", "Type your answer below"] : viva.micOff ? ["Microphone off", "Turn it on, or type your answer"] : ["Your turn", "Speak naturally. Elena waits until you finish."],
-    evaluating: ["Thinking…", "Checking what you said"],
-    holding: ["Paused", viva.holding || "Tap when you are ready, or type your answer"],
-    closing: ["Wrapping up", "Saving your session"],
-  }[viva.phase] || ["", ""];
   const subjectInfo = subjects.find((s) => s.subject === selectedSubject);
   const chapterTitle = chapters.find((c) => String(c.chapterNo) === String(selectedChapterNo))?.chapterTitle;
 
@@ -544,83 +530,14 @@ export default function VivaPractice() {
             onQuit={handleEndSessionEarly}
             quitText="What you have answered is saved with its transcript."
           >
-            <button type="button" className="kb-btn is-small" aria-pressed={viva.muted} onClick={viva.toggleVoice} title={viva.muted ? "Let Elena speak" : "Read silently"}>
-              {viva.muted ? <FiVolumeX aria-hidden="true" /> : <FiVolume2 aria-hidden="true" />}
-              <span className="hidden sm:inline">{viva.muted ? "Voice off" : "Voice on"}</span>
-            </button>
+            <VoiceBarButtons viva={viva} transcript={showTranscript} onTranscript={toggleTranscript} />
           </SessionBar>
           {(error || viva.micProblem) && <p className="kp-error" role="alert">{error || viva.micProblem}</p>}
 
           <div className="kp-stage">
-            <div className="viva-split-grid">
-              <section className="viva-voice-stage kp-voice" data-phase={viva.phase} aria-label="Voice stage">
-                <button
-                  type="button"
-                  className={`elena-orb-wrap ${speaking ? "is-speaking" : hearing ? "is-listening" : ""}`}
-                  onClick={speaking ? viva.skipSpeech : listening ? viva.done : viva.phase === "holding" ? viva.ready : undefined}
-                  aria-label={speaking ? "Skip ahead" : listening ? "I have finished answering" : viva.phase === "holding" ? "I am ready" : "Elena is thinking"}
-                  style={{ "--level": listening ? Math.max(...viva.levels) : 0 }}
-                >
-                  <span className="elena-orb-ring elena-orb-ring-1" />
-                  <span className="elena-orb-ring elena-orb-ring-2" />
-                  <span className="elena-orb-core">
-                    {speaking ? <FiVolume2 size={34} /> : listening ? (hearing ? <FiMic size={34} /> : <FiMicOff size={34} />) : viva.phase === "holding" ? <FiPlay size={32} /> : <FiZap size={32} />}
-                  </span>
-                </button>
-
-                <div role="status">
-                  <b>{stateTitle}</b>
-                  <small>{stateHint}</small>
-                </div>
-
-                {currentQuestion && <h1>{currentQuestion.question}</h1>}
-
-                <div className="candidate-eq-wrap" aria-hidden="true">
-                  {viva.levels.map((height, i) => (
-                    <div key={i} className="candidate-eq-bar" style={{ height: hearing ? `${height}px` : "6px", opacity: hearing ? 0.95 : 0.25 }} />
-                  ))}
-                </div>
-                {listening && viva.caption && <p className="kp-caption">“{viva.caption}”</p>}
-
-                <div className="kp-voice-tools">
-                  <button type="button" className="kb-btn is-small" onClick={viva.toggleMic} aria-pressed={viva.micOff} disabled={viva.noMic}>
-                    {viva.micOff ? <FiMicOff aria-hidden="true" /> : <FiMic aria-hidden="true" />} {viva.micOff ? "Mic off" : "Mic on"}
-                  </button>
-                  <button type="button" className="kb-btn is-small" onClick={viva.repeat} disabled={!listening}><FiRotateCw aria-hidden="true" /> Repeat</button>
-                  <button type="button" className="kb-btn is-small" onClick={viva.skipQuestion} disabled={!listening}>I don’t know</button>
-                  {viva.phase === "holding"
-                    ? <button type="button" className="kb-btn is-primary is-small" onClick={viva.ready}><FiPlay aria-hidden="true" /> I’m ready</button>
-                    : <button type="button" className="kb-btn is-primary is-small" onClick={viva.done} disabled={!hearing}><FiCheck aria-hidden="true" /> Done speaking</button>}
-                </div>
-              </section>
-
-              <section className="viva-chat-panel" aria-label="Conversation">
-                <h2 className="kp-chat-title"><FiMessageSquare aria-hidden="true" /> Conversation</h2>
-                <div ref={chatScrollRef} className="flashcard-scroll-body kp-chat" aria-live="polite">
-                  {viva.chat.map((message, n) => (
-                    <Motion.div key={n} className={`kp-bubble is-${message.speaker}`} initial={{ opacity: 0, y: 8 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.2 }}>
-                      <b>{message.speaker === "elena" ? "Elena" : studentName}{typeof message.score === "number" && <em className={`kp-score is-${message.score >= 70 ? "good" : message.score >= 40 ? "fair" : "low"}`}>{message.score}%</em>}</b>
-                      <p>{message.text}</p>
-                    </Motion.div>
-                  ))}
-                  {listening && viva.caption && (
-                    <div className="kp-bubble is-student is-live"><b>{studentName}</b><p>{viva.caption}</p></div>
-                  )}
-                </div>
-                <form
-                  className="kp-type"
-                  onSubmit={(e) => {
-                    e.preventDefault();
-                    if (!typedInput.trim()) return;
-                    viva.type(typedInput);
-                    setTypedInput("");
-                  }}
-                >
-                  <input type="text" value={typedInput} onChange={(e) => setTypedInput(e.target.value)} disabled={!listening && viva.phase !== "holding"} placeholder={listening || viva.phase === "holding" ? "Or type your answer…" : "Wait for your turn…"} aria-label="Type your answer" />
-                  <button type="submit" disabled={(!listening && viva.phase !== "holding") || !typedInput.trim()} aria-label="Send typed answer"><FiSend aria-hidden="true" /></button>
-                </form>
-              </section>
-            </div>
+            <VoiceRoom viva={viva} studentName={studentName} transcript={showTranscript}>
+              {currentQuestion && <h1>{currentQuestion.question}</h1>}
+            </VoiceRoom>
           </div>
         </div>
       )}

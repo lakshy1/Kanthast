@@ -474,18 +474,3 @@
   }
 }
 
-/* Candidate Voice Equalizer Bars */
-.candidate-eq-wrap {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 4px;
-  height: 36px;
-}
-
-.candidate-eq-bar {
-  width: 4px;
-  border-radius: 9999px;
-  background: linear-gradient(180deg, #10b981 0%, #06b6d4 100%);
-  transition: height 90ms ease-out, opacity 120ms ease;
-}

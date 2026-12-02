@@ -1,0 +1,6676 @@
+{
+ "class": "9",
+ "subject": "Mathematics",
+ "questions": [
+  {
+   "id": "9-math-mcq-01-001",
+   "chapterNo": 1,
+   "chapterTitle": "Number Systems",
+   "topicTitle": "Real numbers",
+   "stem": "Which of the following is an irrational number?",
+   "options": [
+    {
+     "text": "22/7",
+     "distractorNote": "22/7 is only a rational approximation of π."
+    },
+    {
+     "text": "0.101010… (repeating)",
+     "distractorNote": "A repeating decimal is rational."
+    },
+    {
+     "text": "√81",
+     "distractorNote": "√81 = 9, an integer."
+    },
+    {
+     "text": "π",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "π has a non-terminating, non-repeating decimal expansion. 22/7 and the repeating decimal are rational and √81 = 9.",
+   "keyConcept": "Irrational numbers cannot be written as p/q.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-math-mcq-01-002",
+   "chapterNo": 1,
+   "chapterTitle": "Number Systems",
+   "topicTitle": "Rational numbers",
+   "stem": "Which of these rational numbers lies between 1/3 and 1/2?",
+   "options": [
+    {
+     "text": "1/4",
+     "distractorNote": "1/4 = 0.25 is smaller than 1/3."
+    },
+    {
+     "text": "2/5",
+     "distractorNote": ""
+    },
+    {
+     "text": "3/5",
+     "distractorNote": "3/5 = 0.6 is larger than 1/2."
+    },
+    {
+     "text": "1/6",
+     "distractorNote": "1/6 is smaller than 1/3."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "1/3 ≈ 0.333 and 1/2 = 0.5; 2/5 = 0.4 lies in between.",
+   "keyConcept": "Convert to decimals to compare fractions.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-math-mcq-01-003",
+   "chapterNo": 1,
+   "chapterTitle": "Number Systems",
+   "topicTitle": "Decimal expansions",
+   "stem": "The number 0.777… written in the form p/q is",
+   "options": [
+    {
+     "text": "7/10",
+     "distractorNote": "This is 0.7, a terminating decimal."
+    },
+    {
+     "text": "77/100",
+     "distractorNote": "This is 0.77, not the repeating decimal."
+    },
+    {
+     "text": "7/9",
+     "distractorNote": ""
+    },
+    {
+     "text": "7/99",
+     "distractorNote": "7/99 = 0.0707…, a two-digit block."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "Let x = 0.777…; 10x − x = 7, so 9x = 7 and x = 7/9.",
+   "keyConcept": "Multiply by 10 to remove a one-digit repeating block.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-math-mcq-01-004",
+   "chapterNo": 1,
+   "chapterTitle": "Number Systems",
+   "topicTitle": "Decimal expansions",
+   "stem": "The number 0.353535… (35 repeating) written as p/q is",
+   "options": [
+    {
+     "text": "35/99",
+     "distractorNote": ""
+    },
+    {
+     "text": "35/100",
+     "distractorNote": "This is the terminating decimal 0.35."
+    },
+    {
+     "text": "35/9",
+     "distractorNote": "The block has two digits, so multiply by 100, not 10."
+    },
+    {
+     "text": "7/20",
+     "distractorNote": "7/20 = 0.35 exactly, a terminating decimal."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Let x = 0.3535…; 100x − x = 35, so x = 35/99.",
+   "keyConcept": "A two-digit repeating block needs multiplication by 100.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-math-mcq-01-005",
+   "chapterNo": 1,
+   "chapterTitle": "Number Systems",
+   "topicTitle": "Decimal expansions",
+   "stem": "The number 0.2333… (only 3 repeating) written as p/q is",
+   "options": [
+    {
+     "text": "23/100",
+     "distractorNote": "This is the terminating decimal 0.23."
+    },
+    {
+     "text": "23/90",
+     "distractorNote": "23/90 = 0.2555…; 2.3 is not subtracted properly."
+    },
+    {
+     "text": "23/99",
+     "distractorNote": "23/99 = 0.2323…, here the block is 23."
+    },
+    {
+     "text": "7/30",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "x = 0.2333…; 100x − 10x = 23.33… − 2.33… = 21, so 90x = 21 and x = 7/30.",
+   "keyConcept": "Shift the decimal so that the repeating tails cancel.",
+   "difficulty": 3
+  },
+  {
+   "id": "9-math-mcq-01-006",
+   "chapterNo": 1,
+   "chapterTitle": "Number Systems",
+   "topicTitle": "Decimal expansions",
+   "stem": "Which of the following decimal expansions represents an irrational number?",
+   "options": [
+    {
+     "text": "0.123123123…",
+     "distractorNote": "This repeats the block 123, so it is rational."
+    },
+    {
+     "text": "0.1010010001…",
+     "distractorNote": ""
+    },
+    {
+     "text": "0.25",
+     "distractorNote": "A terminating decimal is rational."
+    },
+    {
+     "text": "2.718718718…",
+     "distractorNote": "The block 718 repeats, so it is rational."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "The number of zeros between 1s keeps increasing, so the expansion is non-terminating and non-repeating.",
+   "keyConcept": "Non-terminating non-repeating means irrational.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-math-mcq-01-007",
+   "chapterNo": 1,
+   "chapterTitle": "Number Systems",
+   "topicTitle": "Operations on real numbers",
+   "stem": "The value of (3 + √5)(3 − √5) is",
+   "options": [
+    {
+     "text": "14",
+     "distractorNote": "14 comes from adding 9 and 5 instead of subtracting."
+    },
+    {
+     "text": "6",
+     "distractorNote": "Only the product of the first terms minus 3 is used."
+    },
+    {
+     "text": "4",
+     "distractorNote": ""
+    },
+    {
+     "text": "2",
+     "distractorNote": "The square roots are wrongly removed."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "(a + b)(a − b) = a² − b², so 3² − (√5)² = 9 − 5 = 4.",
+   "keyConcept": "(a + b)(a − b) = a² − b².",
+   "difficulty": 2
+  },
+  {
+   "id": "9-math-mcq-01-008",
+   "chapterNo": 1,
+   "chapterTitle": "Number Systems",
+   "topicTitle": "Rationalisation",
+   "stem": "On rationalising the denominator, 1/(√5 + √3) becomes",
+   "options": [
+    {
+     "text": "(√5 − √3)/2",
+     "distractorNote": ""
+    },
+    {
+     "text": "(√5 + √3)/2",
+     "distractorNote": "The conjugate must have the opposite sign."
+    },
+    {
+     "text": "(√5 − √3)/8",
+     "distractorNote": "The denominator is 5 − 3 = 2, not 8."
+    },
+    {
+     "text": "√5 − √3",
+     "distractorNote": "The denominator 2 is forgotten."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Multiply by (√5 − √3)/(√5 − √3): the denominator is 5 − 3 = 2.",
+   "keyConcept": "Multiply by the conjugate to rationalise.",
+   "difficulty": 3
+  },
+  {
+   "id": "9-math-mcq-01-009",
+   "chapterNo": 1,
+   "chapterTitle": "Number Systems",
+   "topicTitle": "Operations on real numbers",
+   "stem": "The value of √45 + √20 is",
+   "options": [
+    {
+     "text": "√65",
+     "distractorNote": "Square roots cannot be added by adding the numbers under the root."
+    },
+    {
+     "text": "5√10",
+     "distractorNote": "The surds are wrongly combined under one root."
+    },
+    {
+     "text": "6√5",
+     "distractorNote": "√45 = 3√5 and √20 = 2√5; they do not give 6√5."
+    },
+    {
+     "text": "5√5",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "√45 = 3√5 and √20 = 2√5, so the sum is 5√5.",
+   "keyConcept": "Simplify surds first, then add like surds.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-math-mcq-01-010",
+   "chapterNo": 1,
+   "chapterTitle": "Number Systems",
+   "topicTitle": "Laws of exponents",
+   "stem": "The value of 16^(3/4) is",
+   "options": [
+    {
+     "text": "12",
+     "distractorNote": "The exponent is wrongly multiplied by 16."
+    },
+    {
+     "text": "8",
+     "distractorNote": ""
+    },
+    {
+     "text": "4",
+     "distractorNote": "This is 16^(1/2); the numerator 3 is ignored."
+    },
+    {
+     "text": "64",
+     "distractorNote": "This is 4³; the fourth root 2 is skipped."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "16^(3/4) = (2⁴)^(3/4) = 2³ = 8.",
+   "keyConcept": "a^(m/n) = (ⁿ√a)^m.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-math-mcq-01-011",
+   "chapterNo": 1,
+   "chapterTitle": "Number Systems",
+   "topicTitle": "Laws of exponents",
+   "stem": "The value of 81^(−1/4) is",
+   "options": [
+    {
+     "text": "3",
+     "distractorNote": "The negative sign means reciprocal, which is ignored."
+    },
+    {
+     "text": "−3",
+     "distractorNote": "A negative exponent does not make the value negative."
+    },
+    {
+     "text": "1/3",
+     "distractorNote": ""
+    },
+    {
+     "text": "1/9",
+     "distractorNote": "The fourth root of 81 is 3, not 9."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "81^(−1/4) = 1/81^(1/4) = 1/3.",
+   "keyConcept": "a^(−n) = 1/aⁿ.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-math-mcq-01-012",
+   "chapterNo": 1,
+   "chapterTitle": "Number Systems",
+   "topicTitle": "Number line",
+   "stem": "A right triangle has legs 1 unit and √3 units. Its hypotenuse is",
+   "options": [
+    {
+     "text": "2 units",
+     "distractorNote": ""
+    },
+    {
+     "text": "4 units",
+     "distractorNote": "1 + 3 = 4 is the square of the hypotenuse."
+    },
+    {
+     "text": "√3 + 1 units",
+     "distractorNote": "Hypotenuse is not the sum of the legs."
+    },
+    {
+     "text": "√2 units",
+     "distractorNote": "√2 is the hypotenuse when both legs are 1."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Hypotenuse = √(1² + (√3)²) = √4 = 2 units.",
+   "keyConcept": "Pythagoras gives the length of the hypotenuse.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-math-mcq-01-013",
+   "chapterNo": 1,
+   "chapterTitle": "Number Systems",
+   "topicTitle": "Rational numbers",
+   "stem": "How many rational numbers lie between two different rational numbers?",
+   "options": [
+    {
+     "text": "exactly one",
+     "distractorNote": "One is the midpoint, but more can always be found."
+    },
+    {
+     "text": "none",
+     "distractorNote": "Rational numbers are dense on the number line."
+    },
+    {
+     "text": "a finite number depending on their difference",
+     "distractorNote": "Any gap can be halved again and again."
+    },
+    {
+     "text": "infinitely many",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Between any two distinct rational numbers, their average is another rational, so the process never ends.",
+   "keyConcept": "Rational numbers are dense.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-math-mcq-01-014",
+   "chapterNo": 1,
+   "chapterTitle": "Number Systems",
+   "topicTitle": "Decimal expansions",
+   "stem": "The decimal expansion of 1/7 is non-terminating repeating. The number of digits in its repeating block is",
+   "options": [
+    {
+     "text": "7",
+     "distractorNote": "Remainders are 1 to 6, so the block cannot have 7 digits."
+    },
+    {
+     "text": "6",
+     "distractorNote": ""
+    },
+    {
+     "text": "1",
+     "distractorNote": "The block 142857 is not a single digit."
+    },
+    {
+     "text": "3",
+     "distractorNote": "Only half the block is counted."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "1/7 = 0.142857 142857…, so the block has 6 digits.",
+   "keyConcept": "Long division with divisor n gives a block of at most n − 1 digits.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-math-mcq-01-015",
+   "chapterNo": 1,
+   "chapterTitle": "Number Systems",
+   "topicTitle": "Operations on real numbers",
+   "stem": "Which of the following is a rational number?",
+   "options": [
+    {
+     "text": "√5 + 2",
+     "distractorNote": "A rational plus an irrational is irrational."
+    },
+    {
+     "text": "2√5",
+     "distractorNote": "A non-zero rational times an irrational is irrational."
+    },
+    {
+     "text": "(√5 + 2)(√5 − 2)",
+     "distractorNote": ""
+    },
+    {
+     "text": "√5 × √3",
+     "distractorNote": "This is √15, an irrational number."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "(√5 + 2)(√5 − 2) = 5 − 4 = 1, which is rational.",
+   "keyConcept": "Conjugate surds multiply to a rational number.",
+   "difficulty": 3
+  },
+  {
+   "id": "9-math-mcq-01-016",
+   "chapterNo": 1,
+   "chapterTitle": "Number Systems",
+   "topicTitle": "Real numbers",
+   "stem": "Assertion (A): The product of two irrational numbers is always irrational.\nReason (R): √2 × √2 = 2.",
+   "options": [
+    {
+     "text": "Both A and R are true and R is the correct explanation of A",
+     "distractorNote": ""
+    },
+    {
+     "text": "Both A and R are true but R is not the correct explanation of A",
+     "distractorNote": ""
+    },
+    {
+     "text": "A is true but R is false",
+     "distractorNote": ""
+    },
+    {
+     "text": "A is false but R is true",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "√2 × √2 = 2 is rational, so A is false while R is true.",
+   "keyConcept": "Product of two irrationals can be rational.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-math-mcq-01-017",
+   "chapterNo": 1,
+   "chapterTitle": "Number Systems",
+   "topicTitle": "Real numbers",
+   "stem": "Statement I: Every rational number is a real number.\nStatement II: Every real number is a rational number.\nStatement III: Every irrational number is a real number.\nWhich statements are correct?",
+   "options": [
+    {
+     "text": "I and III only",
+     "distractorNote": ""
+    },
+    {
+     "text": "I and II only",
+     "distractorNote": "II is false: √2 is real but not rational."
+    },
+    {
+     "text": "II and III only",
+     "distractorNote": "II is false and I is true."
+    },
+    {
+     "text": "I, II and III",
+     "distractorNote": "II is false, so not all three are correct."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Real numbers consist of rationals and irrationals, so I and III are true and II is false.",
+   "keyConcept": "Real = rational + irrational.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-math-mcq-01-018",
+   "chapterNo": 1,
+   "chapterTitle": "Number Systems",
+   "topicTitle": "Operations on real numbers",
+   "stem": "The value of (2 + √3)² is",
+   "options": [
+    {
+     "text": "7",
+     "distractorNote": "The cross term 2·2·√3 is missed."
+    },
+    {
+     "text": "7 + 4√3",
+     "distractorNote": ""
+    },
+    {
+     "text": "7 + 2√3",
+     "distractorNote": "The cross term is 2 × 2 × √3 = 4√3."
+    },
+    {
+     "text": "1 + 4√3",
+     "distractorNote": "The squares 4 and 3 are subtracted instead of added."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "(2 + √3)² = 4 + 4√3 + 3 = 7 + 4√3.",
+   "keyConcept": "(a + b)² = a² + 2ab + b².",
+   "difficulty": 3
+  },
+  {
+   "id": "9-math-mcq-02-001",
+   "chapterNo": 2,
+   "chapterTitle": "Polynomials",
+   "topicTitle": "Polynomials in one variable",
+   "stem": "The degree of the polynomial 5x³ − 2x + 7 is",
+   "options": [
+    {
+     "text": "5",
+     "distractorNote": "5 is the leading coefficient, not the degree."
+    },
+    {
+     "text": "7",
+     "distractorNote": "7 is the constant term."
+    },
+    {
+     "text": "3",
+     "distractorNote": ""
+    },
+    {
+     "text": "1",
+     "distractorNote": "1 is the exponent of the middle term only."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "The degree is the highest power of x, which is 3.",
+   "keyConcept": "Degree = highest exponent of the variable.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-math-mcq-02-002",
+   "chapterNo": 2,
+   "chapterTitle": "Polynomials",
+   "topicTitle": "Polynomials in one variable",
+   "stem": "Which of the following is a polynomial in x?",
+   "options": [
+    {
+     "text": "2x² − √3x + 5",
+     "distractorNote": ""
+    },
+    {
+     "text": "x + 1/x",
+     "distractorNote": "1/x = x⁻¹ has a negative exponent."
+    },
+    {
+     "text": "√x + 3",
+     "distractorNote": "√x = x^(1/2), not a whole-number power."
+    },
+    {
+     "text": "x^(3/2) + 1",
+     "distractorNote": "The exponent 3/2 is not a whole number."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Only 2x² − √3x + 5 has whole-number powers of x; √3 is just a coefficient.",
+   "keyConcept": "Exponents in a polynomial must be whole numbers.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-math-mcq-02-003",
+   "chapterNo": 2,
+   "chapterTitle": "Polynomials",
+   "topicTitle": "Zeroes of a polynomial",
+   "stem": "The zero of the polynomial p(x) = 3x + 5 is",
+   "options": [
+    {
+     "text": "5/3",
+     "distractorNote": "The sign is lost on moving 5 across."
+    },
+    {
+     "text": "−3/5",
+     "distractorNote": "The coefficient is divided the wrong way."
+    },
+    {
+     "text": "3/5",
+     "distractorNote": "Both the sign and the division are wrong."
+    },
+    {
+     "text": "−5/3",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "3x + 5 = 0 gives x = −5/3.",
+   "keyConcept": "Zero of ax + b is −b/a.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-math-mcq-02-004",
+   "chapterNo": 2,
+   "chapterTitle": "Polynomials",
+   "topicTitle": "Zeroes of a polynomial",
+   "stem": "The zeroes of x² − 5x + 6 are",
+   "options": [
+    {
+     "text": "−2 and −3",
+     "distractorNote": "These make the sum −5, not 5."
+    },
+    {
+     "text": "2 and 3",
+     "distractorNote": ""
+    },
+    {
+     "text": "1 and 6",
+     "distractorNote": "They multiply to 6 but sum to 7."
+    },
+    {
+     "text": "2 and −3",
+     "distractorNote": "They multiply to −6, not 6."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "x² − 5x + 6 = (x − 2)(x − 3), so the zeroes are 2 and 3.",
+   "keyConcept": "Factorise and equate each factor to zero.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-math-mcq-02-005",
+   "chapterNo": 2,
+   "chapterTitle": "Polynomials",
+   "topicTitle": "Value of a polynomial",
+   "stem": "If p(x) = x³ − 2x² + x + 1, then p(2) is",
+   "options": [
+    {
+     "text": "1",
+     "distractorNote": "1 is p(1), not p(2)."
+    },
+    {
+     "text": "5",
+     "distractorNote": "8 − 8 + 2 + 1 is wrongly added as 5."
+    },
+    {
+     "text": "3",
+     "distractorNote": ""
+    },
+    {
+     "text": "−1",
+     "distractorNote": "Signs in 2³ − 2(2²) are mixed up."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "p(2) = 8 − 8 + 2 + 1 = 3.",
+   "keyConcept": "Substitute the value for x and simplify.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-math-mcq-02-006",
+   "chapterNo": 2,
+   "chapterTitle": "Polynomials",
+   "topicTitle": "Remainder theorem",
+   "stem": "The remainder when x³ + 3x² + 3x + 1 is divided by x + 2 is",
+   "options": [
+    {
+     "text": "−1",
+     "distractorNote": ""
+    },
+    {
+     "text": "0",
+     "distractorNote": "0 is the remainder for x + 1, not x + 2."
+    },
+    {
+     "text": "27",
+     "distractorNote": "27 is p(2); the divisor x + 2 needs p(−2)."
+    },
+    {
+     "text": "1",
+     "distractorNote": "The sign of the answer is dropped."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "By the remainder theorem, p(−2) = −8 + 12 − 6 + 1 = −1.",
+   "keyConcept": "Remainder on dividing by x − a is p(a).",
+   "difficulty": 3
+  },
+  {
+   "id": "9-math-mcq-02-007",
+   "chapterNo": 2,
+   "chapterTitle": "Polynomials",
+   "topicTitle": "Remainder theorem",
+   "stem": "When x⁴ − 3x² + 2 is divided by x − 2, the remainder is",
+   "options": [
+    {
+     "text": "0",
+     "distractorNote": "0 would be the remainder for x − 1."
+    },
+    {
+     "text": "2",
+     "distractorNote": "2 is the constant term, i.e. p(0)."
+    },
+    {
+     "text": "−6",
+     "distractorNote": "The sign is lost in 16 − 12 + 2."
+    },
+    {
+     "text": "6",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "p(2) = 16 − 12 + 2 = 6.",
+   "keyConcept": "Remainder = p(a) when dividing by x − a.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-math-mcq-02-008",
+   "chapterNo": 2,
+   "chapterTitle": "Polynomials",
+   "topicTitle": "Factor theorem",
+   "stem": "If x − 2 is a factor of x² + kx − 10, then k is",
+   "options": [
+    {
+     "text": "−3",
+     "distractorNote": "Sign slipped while solving 4 + 2k − 10 = 0."
+    },
+    {
+     "text": "3",
+     "distractorNote": ""
+    },
+    {
+     "text": "7",
+     "distractorNote": "−10 is moved to the other side without the sign."
+    },
+    {
+     "text": "2",
+     "distractorNote": "The value of x is confused with k."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "p(2) = 0 gives 4 + 2k − 10 = 0, so k = 3.",
+   "keyConcept": "(x − a) is a factor if and only if p(a) = 0.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-math-mcq-02-009",
+   "chapterNo": 2,
+   "chapterTitle": "Polynomials",
+   "topicTitle": "Factorisation",
+   "stem": "Factorising x² − 7x + 12 gives",
+   "options": [
+    {
+     "text": "(x + 3)(x + 4)",
+     "distractorNote": "The middle term would then be +7x."
+    },
+    {
+     "text": "(x − 2)(x − 6)",
+     "distractorNote": "These multiply to 12 but add to 8."
+    },
+    {
+     "text": "(x − 3)(x − 4)",
+     "distractorNote": ""
+    },
+    {
+     "text": "(x − 1)(x − 12)",
+     "distractorNote": "These multiply to 12 but add to 13."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "We need two numbers with product 12 and sum −7: −3 and −4.",
+   "keyConcept": "Split the middle term using sum and product.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-math-mcq-02-010",
+   "chapterNo": 2,
+   "chapterTitle": "Polynomials",
+   "topicTitle": "Algebraic identities",
+   "stem": "The expansion of (2x + 3y)² is",
+   "options": [
+    {
+     "text": "4x² + 12xy + 9y²",
+     "distractorNote": ""
+    },
+    {
+     "text": "4x² + 9y²",
+     "distractorNote": "The middle term 2ab is missed."
+    },
+    {
+     "text": "4x² + 6xy + 9y²",
+     "distractorNote": "2ab = 2(2x)(3y) = 12xy, not 6xy."
+    },
+    {
+     "text": "2x² + 12xy + 3y²",
+     "distractorNote": "Coefficients are not squared."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "(a + b)² = a² + 2ab + b² with a = 2x, b = 3y.",
+   "keyConcept": "(a + b)² = a² + 2ab + b².",
+   "difficulty": 2
+  },
+  {
+   "id": "9-math-mcq-02-011",
+   "chapterNo": 2,
+   "chapterTitle": "Polynomials",
+   "topicTitle": "Algebraic identities",
+   "stem": "The value of 103 × 97 is",
+   "options": [
+    {
+     "text": "10009",
+     "distractorNote": "This is 100² + 3² = 10009, using the wrong sign."
+    },
+    {
+     "text": "9999",
+     "distractorNote": "The square 3² = 9 is left out."
+    },
+    {
+     "text": "9919",
+     "distractorNote": "Arithmetic slip in subtraction."
+    },
+    {
+     "text": "9991",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "103 × 97 = (100 + 3)(100 − 3) = 10000 − 9 = 9991.",
+   "keyConcept": "Use (a + b)(a − b) = a² − b² for quick products.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-math-mcq-02-012",
+   "chapterNo": 2,
+   "chapterTitle": "Polynomials",
+   "topicTitle": "Algebraic identities",
+   "stem": "The value of 101³ is",
+   "options": [
+    {
+     "text": "1003001",
+     "distractorNote": "Middle terms are placed wrongly."
+    },
+    {
+     "text": "1030301",
+     "distractorNote": ""
+    },
+    {
+     "text": "1303001",
+     "distractorNote": "Terms are mis-ordered in the expansion."
+    },
+    {
+     "text": "1000301",
+     "distractorNote": "Terms 3·100²·1 and 3·100·1 are mixed up."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "101³ = (100 + 1)³ = 10⁶ + 3(10⁴) + 3(100) + 1 = 1030301.",
+   "keyConcept": "(a + b)³ = a³ + 3a²b + 3ab² + b³.",
+   "difficulty": 3
+  },
+  {
+   "id": "9-math-mcq-02-013",
+   "chapterNo": 2,
+   "chapterTitle": "Polynomials",
+   "topicTitle": "Algebraic identities",
+   "stem": "If x + y = 5 and xy = 6, then x² + y² equals",
+   "options": [
+    {
+     "text": "37",
+     "distractorNote": "This is 25 + 12; the sign of 2xy is wrong."
+    },
+    {
+     "text": "11",
+     "distractorNote": "11 comes from 25 − 14."
+    },
+    {
+     "text": "13",
+     "distractorNote": ""
+    },
+    {
+     "text": "25",
+     "distractorNote": "25 is (x + y)² itself."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "x² + y² = (x + y)² − 2xy = 25 − 12 = 13.",
+   "keyConcept": "x² + y² = (x + y)² − 2xy.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-math-mcq-02-014",
+   "chapterNo": 2,
+   "chapterTitle": "Polynomials",
+   "topicTitle": "Algebraic identities",
+   "stem": "The factorisation of x³ − 8 is",
+   "options": [
+    {
+     "text": "(x − 2)(x² + 2x + 4)",
+     "distractorNote": ""
+    },
+    {
+     "text": "(x − 2)(x² − 2x + 4)",
+     "distractorNote": "The middle sign should be +2x in a difference of cubes."
+    },
+    {
+     "text": "(x − 2)(x² + 4)",
+     "distractorNote": "The middle term 2x is dropped."
+    },
+    {
+     "text": "(x + 2)(x² − 2x + 4)",
+     "distractorNote": "This factorises x³ + 8."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "a³ − b³ = (a − b)(a² + ab + b²) with a = x, b = 2.",
+   "keyConcept": "a³ − b³ = (a − b)(a² + ab + b²).",
+   "difficulty": 3
+  },
+  {
+   "id": "9-math-mcq-02-015",
+   "chapterNo": 2,
+   "chapterTitle": "Polynomials",
+   "topicTitle": "Algebraic identities",
+   "stem": "The product (2x − y)(4x² + 2xy + y²) is",
+   "options": [
+    {
+     "text": "8x³ + y³",
+     "distractorNote": "The product with + signs in the second factor gives a difference."
+    },
+    {
+     "text": "2x³ − y³",
+     "distractorNote": "The coefficient 2 is not cubed."
+    },
+    {
+     "text": "8x³ − 2y³",
+     "distractorNote": "y is not cubed correctly."
+    },
+    {
+     "text": "8x³ − y³",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "With a = 2x, b = y: (a − b)(a² + ab + b²) = a³ − b³ = 8x³ − y³.",
+   "keyConcept": "Recognise the pattern of the cube identity.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-math-mcq-02-016",
+   "chapterNo": 2,
+   "chapterTitle": "Polynomials",
+   "topicTitle": "Zeroes of a polynomial",
+   "stem": "A cubic polynomial can have at most how many zeroes?",
+   "options": [
+    {
+     "text": "1",
+     "distractorNote": "A linear polynomial has one zero."
+    },
+    {
+     "text": "3",
+     "distractorNote": ""
+    },
+    {
+     "text": "2",
+     "distractorNote": "A quadratic has at most two zeroes."
+    },
+    {
+     "text": "4",
+     "distractorNote": "Number of zeroes cannot exceed the degree."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "A polynomial of degree n has at most n zeroes.",
+   "keyConcept": "Zeroes ≤ degree.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-math-mcq-02-017",
+   "chapterNo": 2,
+   "chapterTitle": "Polynomials",
+   "topicTitle": "Polynomials",
+   "stem": "Assertion (A): A non-zero constant polynomial has no zero.\nReason (R): For a non-zero constant c, p(x) = c is never equal to 0 for any value of x.",
+   "options": [
+    {
+     "text": "Both A and R are true and R is the correct explanation of A",
+     "distractorNote": ""
+    },
+    {
+     "text": "Both A and R are true but R is not the correct explanation of A",
+     "distractorNote": "R explains A fully: no x makes p(x) = 0."
+    },
+    {
+     "text": "A is true but R is false",
+     "distractorNote": "A is true."
+    },
+    {
+     "text": "A is false but R is true",
+     "distractorNote": "A is true, so this does not hold."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "p(x) = c ≠ 0 for every x, so there is no zero. R is exactly the reason.",
+   "keyConcept": "A non-zero constant has no zero.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-math-mcq-02-018",
+   "chapterNo": 2,
+   "chapterTitle": "Polynomials",
+   "topicTitle": "Polynomials in one variable",
+   "stem": "Statement I: Every linear polynomial has exactly one zero.\nStatement II: The degree of the zero polynomial is 0.\nStatement III: x² + 1 has no real zero.\nStatement IV: 1/x is a polynomial.\nWhich statements are correct?",
+   "options": [
+    {
+     "text": "I and II only",
+     "distractorNote": "The degree of the zero polynomial is not defined."
+    },
+    {
+     "text": "II and IV only",
+     "distractorNote": "Both statements are false."
+    },
+    {
+     "text": "I and III only",
+     "distractorNote": ""
+    },
+    {
+     "text": "I, III and IV",
+     "distractorNote": "1/x has a negative power, so it is not a polynomial."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "I and III are true. II and IV are false.",
+   "keyConcept": "Zero polynomial has no defined degree.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-math-mcq-02-019",
+   "chapterNo": 2,
+   "chapterTitle": "Polynomials",
+   "topicTitle": "Value of a polynomial",
+   "stem": "The coefficient of x² in the product (x + 2)(x² − 3x + 1) is",
+   "options": [
+    {
+     "text": "5",
+     "distractorNote": "Terms of x² are added with wrong signs."
+    },
+    {
+     "text": "−5",
+     "distractorNote": "−5 is the coefficient of x."
+    },
+    {
+     "text": "1",
+     "distractorNote": "The sign of −3x² is lost."
+    },
+    {
+     "text": "−1",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "(x + 2)(x² − 3x + 1) = x³ − x² − 5x + 2, so the coefficient is −1.",
+   "keyConcept": "Collect like terms carefully after expansion.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-math-mcq-03-001",
+   "chapterNo": 3,
+   "chapterTitle": "Coordinate Geometry",
+   "topicTitle": "Axes and quadrants",
+   "stem": "The point (0, −4) lies on the",
+   "options": [
+    {
+     "text": "negative x-axis",
+     "distractorNote": "A point on the x-axis has ordinate 0, but here the abscissa is 0."
+    },
+    {
+     "text": "negative y-axis",
+     "distractorNote": ""
+    },
+    {
+     "text": "third quadrant",
+     "distractorNote": "Points on axes belong to no quadrant."
+    },
+    {
+     "text": "fourth quadrant",
+     "distractorNote": "Points on axes belong to no quadrant."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "The abscissa is 0, so the point is on the y-axis, 4 units below the origin.",
+   "keyConcept": "A point (0, b) lies on the y-axis.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-math-mcq-03-002",
+   "chapterNo": 3,
+   "chapterTitle": "Coordinate Geometry",
+   "topicTitle": "Coordinates",
+   "stem": "The abscissa of the point (−5, 3) is",
+   "options": [
+    {
+     "text": "3",
+     "distractorNote": "3 is the ordinate."
+    },
+    {
+     "text": "5",
+     "distractorNote": "The sign is dropped."
+    },
+    {
+     "text": "−5",
+     "distractorNote": ""
+    },
+    {
+     "text": "−2",
+     "distractorNote": "−5 and 3 are wrongly added."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "The first coordinate is the abscissa, so it is −5.",
+   "keyConcept": "Abscissa = x-coordinate.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-math-mcq-03-003",
+   "chapterNo": 3,
+   "chapterTitle": "Coordinate Geometry",
+   "topicTitle": "Axes and quadrants",
+   "stem": "The point (−2, −7) lies in the",
+   "options": [
+    {
+     "text": "third quadrant",
+     "distractorNote": ""
+    },
+    {
+     "text": "first quadrant",
+     "distractorNote": "Both coordinates are negative, so it is not the first."
+    },
+    {
+     "text": "second quadrant",
+     "distractorNote": "The second has negative x but positive y."
+    },
+    {
+     "text": "fourth quadrant",
+     "distractorNote": "The fourth has positive x but negative y."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Both coordinates are negative, which is the third quadrant.",
+   "keyConcept": "(−, −) lies in quadrant III.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-math-mcq-03-004",
+   "chapterNo": 3,
+   "chapterTitle": "Coordinate Geometry",
+   "topicTitle": "Axes and quadrants",
+   "stem": "If ab > 0 and a + b < 0, the point (a, b) lies in the",
+   "options": [
+    {
+     "text": "first quadrant",
+     "distractorNote": "In the first quadrant a + b would be positive."
+    },
+    {
+     "text": "second quadrant",
+     "distractorNote": "Here a and b have opposite signs, so ab would be negative."
+    },
+    {
+     "text": "fourth quadrant",
+     "distractorNote": "Here a and b have opposite signs, so ab would be negative."
+    },
+    {
+     "text": "third quadrant",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "ab > 0 means same signs; a + b < 0 means both are negative. So the point is in quadrant III.",
+   "keyConcept": "Use sign conditions to locate quadrants.",
+   "difficulty": 3
+  },
+  {
+   "id": "9-math-mcq-03-005",
+   "chapterNo": 3,
+   "chapterTitle": "Coordinate Geometry",
+   "topicTitle": "Coordinates",
+   "stem": "The point on the y-axis, 6 units below the origin, has coordinates",
+   "options": [
+    {
+     "text": "(−6, 0)",
+     "distractorNote": "This lies on the x-axis."
+    },
+    {
+     "text": "(0, −6)",
+     "distractorNote": ""
+    },
+    {
+     "text": "(6, 0)",
+     "distractorNote": "This lies on the x-axis."
+    },
+    {
+     "text": "(0, 6)",
+     "distractorNote": "This is 6 units above the origin."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "On the y-axis the x-coordinate is 0; below the origin the y-coordinate is negative.",
+   "keyConcept": "Points on y-axis are (0, y).",
+   "difficulty": 1
+  },
+  {
+   "id": "9-math-mcq-03-006",
+   "chapterNo": 3,
+   "chapterTitle": "Coordinate Geometry",
+   "topicTitle": "Coordinates",
+   "stem": "The perpendicular distance of the point (−3, −7) from the x-axis is",
+   "options": [
+    {
+     "text": "−7 units",
+     "distractorNote": "Distance is never negative."
+    },
+    {
+     "text": "3 units",
+     "distractorNote": "3 is the distance from the y-axis."
+    },
+    {
+     "text": "7 units",
+     "distractorNote": ""
+    },
+    {
+     "text": "10 units",
+     "distractorNote": "3 and 7 are wrongly added."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "The distance from the x-axis is the absolute value of the ordinate, |−7| = 7.",
+   "keyConcept": "Distance from x-axis = |y|.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-math-mcq-03-007",
+   "chapterNo": 3,
+   "chapterTitle": "Coordinate Geometry",
+   "topicTitle": "Reflection",
+   "stem": "The reflection of the point (3, −2) in the x-axis is",
+   "options": [
+    {
+     "text": "(3, 2)",
+     "distractorNote": ""
+    },
+    {
+     "text": "(−3, −2)",
+     "distractorNote": "This is the reflection in the y-axis."
+    },
+    {
+     "text": "(−3, 2)",
+     "distractorNote": "This is the reflection in the origin."
+    },
+    {
+     "text": "(2, 3)",
+     "distractorNote": "The coordinates are swapped, which is not a reflection."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Reflection in the x-axis changes only the sign of the y-coordinate.",
+   "keyConcept": "Reflection in x-axis: (x, y) → (x, −y).",
+   "difficulty": 2
+  },
+  {
+   "id": "9-math-mcq-03-008",
+   "chapterNo": 3,
+   "chapterTitle": "Coordinate Geometry",
+   "topicTitle": "Reflection",
+   "stem": "The reflection of the point (−4, 5) in the y-axis is",
+   "options": [
+    {
+     "text": "(−4, −5)",
+     "distractorNote": "This is the reflection in the x-axis."
+    },
+    {
+     "text": "(4, −5)",
+     "distractorNote": "This is the reflection in the origin."
+    },
+    {
+     "text": "(5, −4)",
+     "distractorNote": "Coordinates are swapped."
+    },
+    {
+     "text": "(4, 5)",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Reflection in the y-axis changes only the sign of the x-coordinate.",
+   "keyConcept": "Reflection in y-axis: (x, y) → (−x, y).",
+   "difficulty": 2
+  },
+  {
+   "id": "9-math-mcq-03-009",
+   "chapterNo": 3,
+   "chapterTitle": "Coordinate Geometry",
+   "topicTitle": "Plotting figures",
+   "stem": "A rectangle has vertices (0, 0), (5, 0), (5, 3) and (0, 3). Its area is",
+   "options": [
+    {
+     "text": "16 square units",
+     "distractorNote": "16 is the perimeter."
+    },
+    {
+     "text": "15 square units",
+     "distractorNote": ""
+    },
+    {
+     "text": "8 square units",
+     "distractorNote": "8 is half the perimeter."
+    },
+    {
+     "text": "30 square units",
+     "distractorNote": "The area is length × breadth, not twice that."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Length = 5, breadth = 3, so area = 5 × 3 = 15.",
+   "keyConcept": "Read side lengths from coordinates.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-math-mcq-03-010",
+   "chapterNo": 3,
+   "chapterTitle": "Coordinate Geometry",
+   "topicTitle": "Plotting figures",
+   "stem": "Three vertices of a rectangle are (1, 1), (4, 1) and (4, 5). The fourth vertex is",
+   "options": [
+    {
+     "text": "(1, 4)",
+     "distractorNote": "The abscissa must match 1 and the ordinate must match 5."
+    },
+    {
+     "text": "(5, 4)",
+     "distractorNote": "This does not complete the rectangle."
+    },
+    {
+     "text": "(1, 5)",
+     "distractorNote": ""
+    },
+    {
+     "text": "(4, 1)",
+     "distractorNote": "This is already one of the given vertices."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "Opposite sides are parallel to the axes, so the fourth vertex takes x = 1 and y = 5.",
+   "keyConcept": "Opposite sides of a rectangle are equal and parallel.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-math-mcq-03-011",
+   "chapterNo": 3,
+   "chapterTitle": "Coordinate Geometry",
+   "topicTitle": "Plotting figures",
+   "stem": "A right triangle has vertices at (0, 0), (6, 0) and (0, 8). Its area is",
+   "options": [
+    {
+     "text": "24 square units",
+     "distractorNote": ""
+    },
+    {
+     "text": "48 square units",
+     "distractorNote": "This is base × height without the half."
+    },
+    {
+     "text": "14 square units",
+     "distractorNote": "6 and 8 are wrongly added."
+    },
+    {
+     "text": "10 square units",
+     "distractorNote": "10 is the hypotenuse length."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Area = ½ × 6 × 8 = 24.",
+   "keyConcept": "Area of a triangle = ½ × base × height.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-math-mcq-03-012",
+   "chapterNo": 3,
+   "chapterTitle": "Coordinate Geometry",
+   "topicTitle": "Axes and quadrants",
+   "stem": "Which of the following points lies on the x-axis?",
+   "options": [
+    {
+     "text": "(0, −5)",
+     "distractorNote": "This lies on the y-axis."
+    },
+    {
+     "text": "(5, 5)",
+     "distractorNote": "It has non-zero ordinate."
+    },
+    {
+     "text": "(−5, −5)",
+     "distractorNote": "It lies in the third quadrant."
+    },
+    {
+     "text": "(−5, 0)",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "A point lies on the x-axis when its ordinate is 0.",
+   "keyConcept": "Points on x-axis are (x, 0).",
+   "difficulty": 1
+  },
+  {
+   "id": "9-math-mcq-03-013",
+   "chapterNo": 3,
+   "chapterTitle": "Coordinate Geometry",
+   "topicTitle": "Plotting figures",
+   "stem": "The line segment joining (2, 3) and (2, −1) is",
+   "options": [
+    {
+     "text": "parallel to the x-axis and 4 units long",
+     "distractorNote": "Equal x-coordinates make it vertical, not horizontal."
+    },
+    {
+     "text": "parallel to the y-axis and 4 units long",
+     "distractorNote": ""
+    },
+    {
+     "text": "parallel to the y-axis and 2 units long",
+     "distractorNote": "2 is the x-coordinate; the length is |3 − (−1)|."
+    },
+    {
+     "text": "parallel to the x-axis and 2 units long",
+     "distractorNote": "Both the direction and the length are wrong."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "The x-coordinates are equal, so the segment is vertical, and its length is 3 − (−1) = 4.",
+   "keyConcept": "Equal x means vertical segment.",
+   "difficulty": 3
+  },
+  {
+   "id": "9-math-mcq-03-014",
+   "chapterNo": 3,
+   "chapterTitle": "Coordinate Geometry",
+   "topicTitle": "Axes and quadrants",
+   "stem": "The points (−2, 5) and (5, −2) lie in the quadrants",
+   "options": [
+    {
+     "text": "I and III",
+     "distractorNote": "These need same-sign coordinates."
+    },
+    {
+     "text": "II and II",
+     "distractorNote": "The second point has positive x and negative y."
+    },
+    {
+     "text": "II and IV",
+     "distractorNote": ""
+    },
+    {
+     "text": "I and II",
+     "distractorNote": "(−2, 5) is not in the first quadrant."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "(−2, 5) has (−, +): quadrant II. (5, −2) has (+, −): quadrant IV.",
+   "keyConcept": "Check signs of each coordinate.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-math-mcq-03-015",
+   "chapterNo": 3,
+   "chapterTitle": "Coordinate Geometry",
+   "topicTitle": "Coordinates",
+   "stem": "The point (k − 2, 3) lies on the y-axis. The value of k is",
+   "options": [
+    {
+     "text": "2",
+     "distractorNote": ""
+    },
+    {
+     "text": "0",
+     "distractorNote": "k = 0 gives abscissa −2, not 0."
+    },
+    {
+     "text": "−2",
+     "distractorNote": "The sign slips when moving −2."
+    },
+    {
+     "text": "3",
+     "distractorNote": "3 is the ordinate."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "A point on the y-axis has abscissa 0, so k − 2 = 0 and k = 2.",
+   "keyConcept": "Points on the y-axis have x = 0.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-math-mcq-03-016",
+   "chapterNo": 3,
+   "chapterTitle": "Coordinate Geometry",
+   "topicTitle": "Cartesian system",
+   "stem": "Assertion (A): The point (−3, 0) does not lie in any quadrant.\nReason (R): Points lying on the coordinate axes do not belong to any quadrant.",
+   "options": [
+    {
+     "text": "Both A and R are true and R is the correct explanation of A",
+     "distractorNote": ""
+    },
+    {
+     "text": "Both A and R are true but R is not the correct explanation of A",
+     "distractorNote": "The reason explains why A holds."
+    },
+    {
+     "text": "A is true but R is false",
+     "distractorNote": "A is true."
+    },
+    {
+     "text": "A is false but R is true",
+     "distractorNote": "A is true, so it cannot be false."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "(−3, 0) has ordinate 0, so it is on the x-axis, and axis points belong to no quadrant.",
+   "keyConcept": "Axes are outside the quadrants.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-math-mcq-03-017",
+   "chapterNo": 3,
+   "chapterTitle": "Coordinate Geometry",
+   "topicTitle": "Coordinates",
+   "stem": "Statement I: The origin is the point (0, 0).\nStatement II: Every point on the y-axis has abscissa 0.\nStatement III: The point (−1, −1) lies in the third quadrant.\nStatement IV: Every point on the x-axis has ordinate 1.\nWhich statements are correct?",
+   "options": [
+    {
+     "text": "II and III only",
+     "distractorNote": "Statement I is also correct."
+    },
+    {
+     "text": "I and IV only",
+     "distractorNote": "IV is false: ordinate is 0, and II, III are true."
+    },
+    {
+     "text": "II, III and IV",
+     "distractorNote": "IV is false: ordinate is 0."
+    },
+    {
+     "text": "I, II and III only",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "I, II and III are true; on the x-axis the ordinate is 0, so IV is false.",
+   "keyConcept": "Axis points: x-axis has y = 0, y-axis has x = 0.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-math-mcq-03-018",
+   "chapterNo": 3,
+   "chapterTitle": "Coordinate Geometry",
+   "topicTitle": "Cartesian system",
+   "stem": "The Cartesian coordinate system is named after the mathematician",
+   "options": [
+    {
+     "text": "Euclid",
+     "distractorNote": "Euclid is known for geometry, not the coordinate system."
+    },
+    {
+     "text": "René Descartes",
+     "distractorNote": ""
+    },
+    {
+     "text": "Pythagoras",
+     "distractorNote": "He is known for the right-triangle theorem."
+    },
+    {
+     "text": "Aryabhata",
+     "distractorNote": "He is an Indian astronomer and mathematician."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "The system was introduced by René Descartes.",
+   "keyConcept": "Cartesian = Descartes.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-math-mcq-04-001",
+   "chapterNo": 4,
+   "chapterTitle": "Linear Equations in Two Variables",
+   "topicTitle": "Linear equations",
+   "stem": "Which of the following is a linear equation in two variables?",
+   "options": [
+    {
+     "text": "x² + y = 4",
+     "distractorNote": "The power of x is 2, so it is not linear."
+    },
+    {
+     "text": "xy = 5",
+     "distractorNote": "The product xy makes the degree 2."
+    },
+    {
+     "text": "3x − 2y = 7",
+     "distractorNote": ""
+    },
+    {
+     "text": "x + 1/y = 2",
+     "distractorNote": "1/y is not a power of y with exponent 1."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "Only 3x − 2y = 7 is of the form ax + by + c = 0 with both variables to the first power.",
+   "keyConcept": "Linear means each variable has power 1.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-math-mcq-04-002",
+   "chapterNo": 4,
+   "chapterTitle": "Linear Equations in Two Variables",
+   "topicTitle": "Linear equations",
+   "stem": "The equation 5x = 3y − 7 written in the form ax + by + c = 0 is",
+   "options": [
+    {
+     "text": "5x + 3y − 7 = 0",
+     "distractorNote": "The terms of 3y − 7 are not moved to the left correctly."
+    },
+    {
+     "text": "5x − 3y − 7 = 0",
+     "distractorNote": "−7 should change sign on moving to the left."
+    },
+    {
+     "text": "−5x − 3y + 7 = 0",
+     "distractorNote": "The sign of 5x is changed but 3y is not."
+    },
+    {
+     "text": "5x − 3y + 7 = 0",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Move all terms to the left: 5x − 3y + 7 = 0.",
+   "keyConcept": "Moving a term across = changes its sign.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-math-mcq-04-003",
+   "chapterNo": 4,
+   "chapterTitle": "Linear Equations in Two Variables",
+   "topicTitle": "Solutions",
+   "stem": "Which of the following is a solution of 2x + y = 7?",
+   "options": [
+    {
+     "text": "(3, 2)",
+     "distractorNote": "2(3) + 2 = 8, not 7."
+    },
+    {
+     "text": "(2, 3)",
+     "distractorNote": ""
+    },
+    {
+     "text": "(1, 4)",
+     "distractorNote": "2(1) + 4 = 6, not 7."
+    },
+    {
+     "text": "(0, 5)",
+     "distractorNote": "2(0) + 5 = 5, not 7."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "2(2) + 3 = 7, so (2, 3) satisfies the equation.",
+   "keyConcept": "A solution makes both sides equal.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-math-mcq-04-004",
+   "chapterNo": 4,
+   "chapterTitle": "Linear Equations in Two Variables",
+   "topicTitle": "Solutions",
+   "stem": "If x = 3, y = −1 is a solution of 4x + ky = 10, then k is",
+   "options": [
+    {
+     "text": "−2",
+     "distractorNote": "Sign error when moving 12."
+    },
+    {
+     "text": "22",
+     "distractorNote": "12 and 10 are added instead of subtracted."
+    },
+    {
+     "text": "2",
+     "distractorNote": ""
+    },
+    {
+     "text": "3",
+     "distractorNote": "The x-value is confused with k."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "4(3) + k(−1) = 10 gives 12 − k = 10, so k = 2.",
+   "keyConcept": "Substitute the solution and solve for k.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-math-mcq-04-005",
+   "chapterNo": 4,
+   "chapterTitle": "Linear Equations in Two Variables",
+   "topicTitle": "Graph of a linear equation",
+   "stem": "The graph of x − y = 4 meets the x-axis at the point",
+   "options": [
+    {
+     "text": "(4, 0)",
+     "distractorNote": ""
+    },
+    {
+     "text": "(0, 4)",
+     "distractorNote": "This is not on the line: 0 − 4 = −4."
+    },
+    {
+     "text": "(−4, 0)",
+     "distractorNote": "−4 − 0 = −4, not 4."
+    },
+    {
+     "text": "(0, −4)",
+     "distractorNote": "This is the y-intercept."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Put y = 0: x = 4, so the point is (4, 0).",
+   "keyConcept": "Set y = 0 for the x-intercept.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-math-mcq-04-006",
+   "chapterNo": 4,
+   "chapterTitle": "Linear Equations in Two Variables",
+   "topicTitle": "Graph of a linear equation",
+   "stem": "The graph of y = 3x passes through the origin and the point",
+   "options": [
+    {
+     "text": "(3, 1)",
+     "distractorNote": "3(3) is 9, not 1."
+    },
+    {
+     "text": "(1, −3)",
+     "distractorNote": "y should be +3."
+    },
+    {
+     "text": "(0, 3)",
+     "distractorNote": "At x = 0, y = 0."
+    },
+    {
+     "text": "(1, 3)",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "At x = 1, y = 3, so (1, 3) is on the line.",
+   "keyConcept": "y = mx passes through the origin.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-math-mcq-04-007",
+   "chapterNo": 4,
+   "chapterTitle": "Linear Equations in Two Variables",
+   "topicTitle": "Equations of lines",
+   "stem": "The graph of x = 5 is a line that is",
+   "options": [
+    {
+     "text": "parallel to the x-axis and 5 units from it",
+     "distractorNote": "That would be y = 5."
+    },
+    {
+     "text": "parallel to the y-axis and 5 units from it",
+     "distractorNote": ""
+    },
+    {
+     "text": "through the origin",
+     "distractorNote": "It does not pass through (0, 0)."
+    },
+    {
+     "text": "parallel to the line y = x",
+     "distractorNote": "It is vertical, not slanting."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "All points on x = 5 have abscissa 5, so it is a vertical line.",
+   "keyConcept": "x = a is parallel to the y-axis.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-math-mcq-04-008",
+   "chapterNo": 4,
+   "chapterTitle": "Linear Equations in Two Variables",
+   "topicTitle": "Equations of lines",
+   "stem": "The equation y + 2 = 0 written as a linear equation in two variables is",
+   "options": [
+    {
+     "text": "1·x + 0·y + 2 = 0",
+     "distractorNote": "This is x + 2 = 0."
+    },
+    {
+     "text": "1·x + 1·y + 2 = 0",
+     "distractorNote": "x has no term in y + 2 = 0."
+    },
+    {
+     "text": "0·x + 1·y + 2 = 0",
+     "distractorNote": ""
+    },
+    {
+     "text": "0·x + 0·y + 2 = 0",
+     "distractorNote": "y is missing; it must appear with coefficient 1."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "y + 2 = 0 has no x-term, so the coefficient of x is 0.",
+   "keyConcept": "ax + by + c = 0 with a = 0 gives a horizontal line.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-math-mcq-04-009",
+   "chapterNo": 4,
+   "chapterTitle": "Linear Equations in Two Variables",
+   "topicTitle": "Solutions",
+   "stem": "The number of solutions of x + y = 5 in which both x and y are natural numbers is",
+   "options": [
+    {
+     "text": "4",
+     "distractorNote": ""
+    },
+    {
+     "text": "5",
+     "distractorNote": "(0, 5) and (5, 0) are included although 0 is not natural."
+    },
+    {
+     "text": "6",
+     "distractorNote": "This counts both with 0 and extra points."
+    },
+    {
+     "text": "infinitely many",
+     "distractorNote": "Natural number pairs are limited here."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "The pairs are (1,4), (2,3), (3,2), (4,1): four.",
+   "keyConcept": "Count only allowed values of x and y.",
+   "difficulty": 3
+  },
+  {
+   "id": "9-math-mcq-04-010",
+   "chapterNo": 4,
+   "chapterTitle": "Linear Equations in Two Variables",
+   "topicTitle": "Equations of lines",
+   "stem": "The equation of the line through (1, 2) and (3, 4) is",
+   "options": [
+    {
+     "text": "x + y − 3 = 0",
+     "distractorNote": "(3, 4) gives 3 + 4 − 3 = 4, not 0."
+    },
+    {
+     "text": "2x − y = 0",
+     "distractorNote": "(3, 4) gives 6 − 4 = 2, not 0."
+    },
+    {
+     "text": "x − y − 1 = 0",
+     "distractorNote": "(1, 2) gives 1 − 2 − 1 = −2, not 0."
+    },
+    {
+     "text": "x − y + 1 = 0",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Slope = (4 − 2)/(3 − 1) = 1, so y − 2 = x − 1, i.e., x − y + 1 = 0. Both points satisfy it.",
+   "keyConcept": "A line must satisfy every point on it.",
+   "difficulty": 3
+  },
+  {
+   "id": "9-math-mcq-04-011",
+   "chapterNo": 4,
+   "chapterTitle": "Linear Equations in Two Variables",
+   "topicTitle": "Graph of a linear equation",
+   "stem": "The graph of 3x + 4y = 12 with the two axes forms a triangle of area",
+   "options": [
+    {
+     "text": "12 square units",
+     "distractorNote": "12 is the constant, not the area."
+    },
+    {
+     "text": "6 square units",
+     "distractorNote": ""
+    },
+    {
+     "text": "7 square units",
+     "distractorNote": "The intercepts 3 and 4 are added instead of multiplied."
+    },
+    {
+     "text": "3.5 square units",
+     "distractorNote": "Only 3 + 4 = 7 is halved."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Intercepts are (4, 0) and (0, 3). Area = ½ × 4 × 3 = 6.",
+   "keyConcept": "Find both intercepts, then use ½ × base × height.",
+   "difficulty": 3
+  },
+  {
+   "id": "9-math-mcq-04-012",
+   "chapterNo": 4,
+   "chapterTitle": "Linear Equations in Two Variables",
+   "topicTitle": "Equations of lines",
+   "stem": "Every point of the form (a, a) lies on the line",
+   "options": [
+    {
+     "text": "x + y = 0",
+     "distractorNote": "This line contains points (a, −a)."
+    },
+    {
+     "text": "x = 0",
+     "distractorNote": "Only points on the y-axis satisfy it."
+    },
+    {
+     "text": "x − y = 0",
+     "distractorNote": ""
+    },
+    {
+     "text": "y = 0",
+     "distractorNote": "Only points on the x-axis satisfy it."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "For (a, a), x = y, so x − y = 0.",
+   "keyConcept": "Points with equal coordinates lie on y = x.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-math-mcq-04-013",
+   "chapterNo": 4,
+   "chapterTitle": "Linear Equations in Two Variables",
+   "topicTitle": "Forming equations",
+   "stem": "The cost of a notebook (₹y) is twice the cost of a pen (₹x). This is written as",
+   "options": [
+    {
+     "text": "y = 2x",
+     "distractorNote": ""
+    },
+    {
+     "text": "x = 2y",
+     "distractorNote": "Roles of x and y are reversed."
+    },
+    {
+     "text": "x + y = 2",
+     "distractorNote": "The sum is not 2."
+    },
+    {
+     "text": "xy = 2",
+     "distractorNote": "Twice means multiplication by 2, not by y."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Notebook = 2 × pen, so y = 2x.",
+   "keyConcept": "Translate words into an equation carefully.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-math-mcq-04-014",
+   "chapterNo": 4,
+   "chapterTitle": "Linear Equations in Two Variables",
+   "topicTitle": "Forming equations",
+   "stem": "Rohan is 4 years older than Sohan. Taking Rohan's age as x and Sohan's as y, the linear equation is",
+   "options": [
+    {
+     "text": "x + y = 4",
+     "distractorNote": "Their sum is not 4."
+    },
+    {
+     "text": "y − x = 4",
+     "distractorNote": "This says Sohan is older."
+    },
+    {
+     "text": "x = 4y",
+     "distractorNote": "This says Rohan is four times as old."
+    },
+    {
+     "text": "x − y = 4",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Rohan − Sohan = 4, so x − y = 4.",
+   "keyConcept": "Difference of ages gives a subtraction equation.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-math-mcq-04-015",
+   "chapterNo": 4,
+   "chapterTitle": "Linear Equations in Two Variables",
+   "topicTitle": "Forming equations",
+   "stem": "A taxi charges a fixed ₹30 plus ₹10 per km. The total fare (₹y) for x km is y = 30 + 10x. For 7 km the fare is",
+   "options": [
+    {
+     "text": "₹70",
+     "distractorNote": "The fixed charge is forgotten."
+    },
+    {
+     "text": "₹100",
+     "distractorNote": ""
+    },
+    {
+     "text": "₹37",
+     "distractorNote": "30 and 7 are added instead of using 10x."
+    },
+    {
+     "text": "₹210",
+     "distractorNote": "30 is multiplied by 7."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "y = 30 + 10(7) = 100.",
+   "keyConcept": "Substitute the value of x in the equation.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-math-mcq-04-016",
+   "chapterNo": 4,
+   "chapterTitle": "Linear Equations in Two Variables",
+   "topicTitle": "Solutions",
+   "stem": "Which pair of points both lie on the line y = 2x − 1?",
+   "options": [
+    {
+     "text": "(1, 2) and (2, 4)",
+     "distractorNote": "These lie on y = 2x."
+    },
+    {
+     "text": "(0, 1) and (1, 2)",
+     "distractorNote": "At x = 0, y = −1, not 1."
+    },
+    {
+     "text": "(1, 1) and (2, 3)",
+     "distractorNote": ""
+    },
+    {
+     "text": "(2, 1) and (3, 2)",
+     "distractorNote": "At x = 2, y = 3, not 1."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "For (1, 1): 2 − 1 = 1; for (2, 3): 4 − 1 = 3. Both match.",
+   "keyConcept": "Check every point by substitution.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-math-mcq-04-017",
+   "chapterNo": 4,
+   "chapterTitle": "Linear Equations in Two Variables",
+   "topicTitle": "Linear equations in two variables",
+   "stem": "Assertion (A): y = 5 is a linear equation in two variables.\nReason (R): y = 5 can be written as 0·x + 1·y − 5 = 0.",
+   "options": [
+    {
+     "text": "Both A and R are true and R is the correct explanation of A",
+     "distractorNote": ""
+    },
+    {
+     "text": "Both A and R are true but R is not the correct explanation of A",
+     "distractorNote": "R expresses y = 5 in the form ax + by + c = 0, which is why A holds."
+    },
+    {
+     "text": "A is true but R is false",
+     "distractorNote": "A is true."
+    },
+    {
+     "text": "A is false but R is true",
+     "distractorNote": "A is true."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Writing y = 5 as 0·x + y − 5 = 0 fits ax + by + c = 0 with a and b not both zero.",
+   "keyConcept": "Every such equation is a linear equation in two variables.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-math-mcq-04-018",
+   "chapterNo": 4,
+   "chapterTitle": "Linear Equations in Two Variables",
+   "topicTitle": "Solutions",
+   "stem": "Statement I: 2x + 3y = 6 has infinitely many solutions.\nStatement II: (3, 0) is a solution of 2x + 3y = 6.\nStatement III: The graph of 2x + 3y = 6 meets the axes at (3, 0) and (0, 2).\nStatement IV: (1, 1) is a solution of 2x + 3y = 6.\nWhich statements are correct?",
+   "options": [
+    {
+     "text": "I and IV only",
+     "distractorNote": "2(1) + 3(1) = 5, so IV is wrong and II, III are true."
+    },
+    {
+     "text": "II and IV only",
+     "distractorNote": "IV is false and I, III are true."
+    },
+    {
+     "text": "I, II, III and IV",
+     "distractorNote": "(1, 1) gives 5, not 6."
+    },
+    {
+     "text": "I, II and III only",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Intercepts are (3, 0) and (0, 2). (1, 1) gives 5 ≠ 6, so IV is false.",
+   "keyConcept": "A line has infinitely many points, all solutions.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-math-mcq-05-001",
+   "chapterNo": 5,
+   "chapterTitle": "Introduction to Euclid Geometry",
+   "topicTitle": "Euclid's definitions",
+   "stem": "Euclid defined a surface as that which has",
+   "options": [
+    {
+     "text": "length only",
+     "distractorNote": "Length alone defines a line."
+    },
+    {
+     "text": "length and breadth only",
+     "distractorNote": ""
+    },
+    {
+     "text": "breadth only",
+     "distractorNote": "Euclid always paired breadth with length."
+    },
+    {
+     "text": "length, breadth and thickness",
+     "distractorNote": "That describes a solid."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Euclid: a surface is that which has length and breadth only.",
+   "keyConcept": "Line: length; surface: length and breadth; solid: three dimensions.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-math-mcq-05-002",
+   "chapterNo": 5,
+   "chapterTitle": "Introduction to Euclid Geometry",
+   "topicTitle": "Euclid's definitions",
+   "stem": "According to Euclid, the edges of a surface are",
+   "options": [
+    {
+     "text": "points",
+     "distractorNote": "Points are the ends of a line."
+    },
+    {
+     "text": "planes",
+     "distractorNote": "A plane is a kind of surface, not an edge."
+    },
+    {
+     "text": "lines",
+     "distractorNote": ""
+    },
+    {
+     "text": "solids",
+     "distractorNote": "Solids are bounded by surfaces."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "Euclid defined the edges of a surface as lines.",
+   "keyConcept": "Ends of a line are points; edges of a surface are lines.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-math-mcq-05-003",
+   "chapterNo": 5,
+   "chapterTitle": "Introduction to Euclid Geometry",
+   "topicTitle": "Axioms",
+   "stem": "If a = c and b = c, then a = b. This illustrates Euclid's axiom",
+   "options": [
+    {
+     "text": "things which are equal to the same thing are equal to one another",
+     "distractorNote": ""
+    },
+    {
+     "text": "if equals are added to equals, the wholes are equal",
+     "distractorNote": "Here nothing is added."
+    },
+    {
+     "text": "the whole is greater than the part",
+     "distractorNote": "No part and whole are compared."
+    },
+    {
+     "text": "things which coincide with one another are equal to one another",
+     "distractorNote": "No figures are being superposed."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Both a and b equal c, hence a = b.",
+   "keyConcept": "Axiom 1: equal to the same thing means equal to each other.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-math-mcq-05-004",
+   "chapterNo": 5,
+   "chapterTitle": "Introduction to Euclid Geometry",
+   "topicTitle": "Axioms",
+   "stem": "If AB = CD, then AB − PQ = CD − PQ. This uses the axiom",
+   "options": [
+    {
+     "text": "if equals are added to equals, the wholes are equal",
+     "distractorNote": "Here PQ is subtracted, not added."
+    },
+    {
+     "text": "things which are double of the same things are equal to one another",
+     "distractorNote": "No doubling occurs."
+    },
+    {
+     "text": "the whole is greater than the part",
+     "distractorNote": "No inequality is involved."
+    },
+    {
+     "text": "if equals are subtracted from equals, the remainders are equal",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "The same quantity PQ is subtracted from two equal quantities.",
+   "keyConcept": "Equals minus equals are equal.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-math-mcq-05-005",
+   "chapterNo": 5,
+   "chapterTitle": "Introduction to Euclid Geometry",
+   "topicTitle": "Axioms",
+   "stem": "On a line, B lies between A and C, so AC > AB. This follows from the axiom",
+   "options": [
+    {
+     "text": "things which coincide with one another are equal to one another",
+     "distractorNote": "No superposition is used."
+    },
+    {
+     "text": "the whole is greater than the part",
+     "distractorNote": ""
+    },
+    {
+     "text": "things which are halves of the same things are equal to one another",
+     "distractorNote": "Halves are not involved."
+    },
+    {
+     "text": "things which are equal to the same thing are equal to one another",
+     "distractorNote": "No equality is given here."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "AC is the whole and AB is a part of it.",
+   "keyConcept": "Axiom: the whole is greater than the part.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-math-mcq-05-006",
+   "chapterNo": 5,
+   "chapterTitle": "Introduction to Euclid Geometry",
+   "topicTitle": "Axioms and postulates",
+   "stem": "How many lines can pass through two distinct points?",
+   "options": [
+    {
+     "text": "two",
+     "distractorNote": "Two lines through two points would coincide."
+    },
+    {
+     "text": "infinitely many",
+     "distractorNote": "Infinitely many lines pass through a single point, not two."
+    },
+    {
+     "text": "exactly one",
+     "distractorNote": ""
+    },
+    {
+     "text": "none",
+     "distractorNote": "A straight line can always be drawn through two points."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "Axiom 5.1: exactly one line passes through two distinct points.",
+   "keyConcept": "Two points determine a unique line.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-math-mcq-05-007",
+   "chapterNo": 5,
+   "chapterTitle": "Introduction to Euclid Geometry",
+   "topicTitle": "Axioms and postulates",
+   "stem": "How many lines can pass through a single given point?",
+   "options": [
+    {
+     "text": "infinitely many",
+     "distractorNote": ""
+    },
+    {
+     "text": "exactly one",
+     "distractorNote": "This is true only if a second point is fixed."
+    },
+    {
+     "text": "exactly two",
+     "distractorNote": "There is no such restriction."
+    },
+    {
+     "text": "none",
+     "distractorNote": "Every point has lines through it."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Any number of lines can be drawn in different directions through one point.",
+   "keyConcept": "One point: infinitely many lines.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-math-mcq-05-008",
+   "chapterNo": 5,
+   "chapterTitle": "Introduction to Euclid Geometry",
+   "topicTitle": "Euclid's postulates",
+   "stem": "Through a point not on a given line, the number of lines parallel to the line is",
+   "options": [
+    {
+     "text": "none",
+     "distractorNote": "A parallel can always be drawn."
+    },
+    {
+     "text": "exactly two",
+     "distractorNote": "Two such lines would meet each other."
+    },
+    {
+     "text": "infinitely many",
+     "distractorNote": "Only one such line exists."
+    },
+    {
+     "text": "exactly one",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Playfair's axiom: through an external point there is a unique line parallel to the given line.",
+   "keyConcept": "Playfair's axiom is equivalent to Euclid's fifth postulate.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-math-mcq-05-009",
+   "chapterNo": 5,
+   "chapterTitle": "Introduction to Euclid Geometry",
+   "topicTitle": "Euclid's postulates",
+   "stem": "Euclid's postulate 'A terminated line can be produced indefinitely' means that a line segment can be",
+   "options": [
+    {
+     "text": "bent into an arc",
+     "distractorNote": "Lines stay straight."
+    },
+    {
+     "text": "extended on either side without end",
+     "distractorNote": ""
+    },
+    {
+     "text": "divided into infinitely many equal parts",
+     "distractorNote": "This is not the postulate."
+    },
+    {
+     "text": "made into a closed curve",
+     "distractorNote": "This does not follow."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "A segment can be extended on either side as far as we like to get a line.",
+   "keyConcept": "Postulate 2: segments can be extended indefinitely.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-math-mcq-05-010",
+   "chapterNo": 5,
+   "chapterTitle": "Introduction to Euclid Geometry",
+   "topicTitle": "Euclid's postulates",
+   "stem": "Which of the following is Euclid's third postulate?",
+   "options": [
+    {
+     "text": "A straight line may be drawn from any point to any other point.",
+     "distractorNote": "This is the first postulate."
+    },
+    {
+     "text": "All right angles are equal to one another.",
+     "distractorNote": "This is the fourth postulate."
+    },
+    {
+     "text": "A circle can be drawn with any centre and any radius.",
+     "distractorNote": ""
+    },
+    {
+     "text": "A terminated line can be produced indefinitely.",
+     "distractorNote": "This is the second postulate."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "Postulate 3: a circle can be drawn with any centre and any radius.",
+   "keyConcept": "Know the order of the five postulates.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-math-mcq-05-011",
+   "chapterNo": 5,
+   "chapterTitle": "Introduction to Euclid Geometry",
+   "topicTitle": "Euclid's Elements",
+   "stem": "In Book 1 of the Elements, Euclid listed how many definitions?",
+   "options": [
+    {
+     "text": "23",
+     "distractorNote": ""
+    },
+    {
+     "text": "18",
+     "distractorNote": "This is not the number given in the text."
+    },
+    {
+     "text": "25",
+     "distractorNote": "Close, but not correct."
+    },
+    {
+     "text": "28",
+     "distractorNote": "Close, but not correct."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Euclid listed 23 definitions in Book 1 of the Elements.",
+   "keyConcept": "Elements begins with definitions, then axioms and postulates.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-math-mcq-05-012",
+   "chapterNo": 5,
+   "chapterTitle": "Introduction to Euclid Geometry",
+   "topicTitle": "Euclid's Elements",
+   "stem": "The first known proof that a circle is bisected by its diameter is attributed to",
+   "options": [
+    {
+     "text": "Pythagoras",
+     "distractorNote": "He is known for the right-triangle theorem."
+    },
+    {
+     "text": "Euclid",
+     "distractorNote": "Euclid collected and organised geometry in the Elements."
+    },
+    {
+     "text": "Aryabhata",
+     "distractorNote": "He is an Indian mathematician and astronomer."
+    },
+    {
+     "text": "Thales",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Thales is credited with the first known proof, that a circle is bisected by its diameter.",
+   "keyConcept": "Thales: first proved statement in geometry.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-math-mcq-05-013",
+   "chapterNo": 5,
+   "chapterTitle": "Introduction to Euclid Geometry",
+   "topicTitle": "Axioms",
+   "stem": "B lies between A and C on a line, AB = BC and AC = 14 cm. Then AB is",
+   "options": [
+    {
+     "text": "14 cm",
+     "distractorNote": "14 cm is the whole AC."
+    },
+    {
+     "text": "7 cm",
+     "distractorNote": ""
+    },
+    {
+     "text": "28 cm",
+     "distractorNote": "AC is doubled instead of halved."
+    },
+    {
+     "text": "3.5 cm",
+     "distractorNote": "AC is wrongly halved twice."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "AC = AB + BC = 2AB, so AB = 14 ÷ 2 = 7 cm.",
+   "keyConcept": "Whole = sum of parts.",
+   "difficulty": 3
+  },
+  {
+   "id": "9-math-mcq-05-014",
+   "chapterNo": 5,
+   "chapterTitle": "Introduction to Euclid Geometry",
+   "topicTitle": "Axioms and postulates",
+   "stem": "Four distinct lines are drawn in a plane. No two are parallel and no three pass through one point. The number of intersection points is",
+   "options": [
+    {
+     "text": "4",
+     "distractorNote": "Each line meets three others, not one."
+    },
+    {
+     "text": "8",
+     "distractorNote": "Counting each pair twice and adding wrongly gives 8."
+    },
+    {
+     "text": "6",
+     "distractorNote": ""
+    },
+    {
+     "text": "12",
+     "distractorNote": "Each point is counted twice, 4 × 3 = 12."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "Each pair of lines meets in exactly one point: 4C2 = 4 × 3 ÷ 2 = 6.",
+   "keyConcept": "Two distinct lines meet in at most one point.",
+   "difficulty": 3
+  },
+  {
+   "id": "9-math-mcq-05-015",
+   "chapterNo": 5,
+   "chapterTitle": "Introduction to Euclid Geometry",
+   "topicTitle": "Axioms and theorems",
+   "stem": "A statement that is proved using axioms and earlier results is called a",
+   "options": [
+    {
+     "text": "theorem",
+     "distractorNote": ""
+    },
+    {
+     "text": "axiom",
+     "distractorNote": "Axioms are assumed, not proved."
+    },
+    {
+     "text": "postulate",
+     "distractorNote": "Postulates are also assumed."
+    },
+    {
+     "text": "definition",
+     "distractorNote": "A definition only names an idea."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Statements proved logically from axioms are called theorems.",
+   "keyConcept": "Theorems are proved; axioms are assumed.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-math-mcq-05-016",
+   "chapterNo": 5,
+   "chapterTitle": "Introduction to Euclid Geometry",
+   "topicTitle": "Axioms and theorems",
+   "stem": "A system of axioms is called consistent if",
+   "options": [
+    {
+     "text": "every statement can be proved from it",
+     "distractorNote": "This is completeness, not consistency."
+    },
+    {
+     "text": "it has exactly five axioms",
+     "distractorNote": "The number of axioms is irrelevant."
+    },
+    {
+     "text": "all its axioms are proved as theorems",
+     "distractorNote": "Axioms are not proved."
+    },
+    {
+     "text": "no statement can be derived that contradicts any axiom or earlier result",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Consistency means that no contradiction can arise from the axioms.",
+   "keyConcept": "A consistent system has no contradictions.",
+   "difficulty": 3
+  },
+  {
+   "id": "9-math-mcq-05-017",
+   "chapterNo": 5,
+   "chapterTitle": "Introduction to Euclid Geometry",
+   "topicTitle": "Euclid's geometry",
+   "stem": "Assertion (A): Two distinct lines cannot have more than one point in common.\nReason (R): Exactly one line passes through two distinct points.",
+   "options": [
+    {
+     "text": "Both A and R are true and R is the correct explanation of A",
+     "distractorNote": ""
+    },
+    {
+     "text": "Both A and R are true but R is not the correct explanation of A",
+     "distractorNote": "If two lines shared two points, they would be the same line, as R says."
+    },
+    {
+     "text": "A is true but R is false",
+     "distractorNote": "A is true."
+    },
+    {
+     "text": "A is false but R is true",
+     "distractorNote": "A is true."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Two common points would force the lines to coincide because only one line passes through them.",
+   "keyConcept": "Distinct lines meet in at most one point.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-math-mcq-05-018",
+   "chapterNo": 5,
+   "chapterTitle": "Introduction to Euclid Geometry",
+   "topicTitle": "Axioms and postulates",
+   "stem": "Statement I: Axioms are common notions used throughout mathematics.\nStatement II: Postulates are assumptions specific to geometry.\nStatement III: 'All right angles are equal to one another' is a postulate.\nStatement IV: 'Things equal to the same thing are equal to one another' is a postulate.\nWhich statements are correct?",
+   "options": [
+    {
+     "text": "II and III only",
+     "distractorNote": "I is also correct."
+    },
+    {
+     "text": "I, II and III only",
+     "distractorNote": ""
+    },
+    {
+     "text": "I and IV only",
+     "distractorNote": "IV is false: it is an axiom, while III is a postulate."
+    },
+    {
+     "text": "I, II, III and IV",
+     "distractorNote": "IV is an axiom, not a postulate."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "IV is an axiom (common notion), so it is false. I, II and III are true.",
+   "keyConcept": "Axioms: general; postulates: geometry-specific.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-math-mcq-06-001",
+   "chapterNo": 6,
+   "chapterTitle": "Lines and Angles",
+   "topicTitle": "Pairs of angles",
+   "stem": "The complement of 35° is",
+   "options": [
+    {
+     "text": "145°",
+     "distractorNote": "145° is the supplement of 35°."
+    },
+    {
+     "text": "65°",
+     "distractorNote": "65° is not 90° − 35°."
+    },
+    {
+     "text": "55°",
+     "distractorNote": ""
+    },
+    {
+     "text": "35°",
+     "distractorNote": "Complementary angles add to 90°, so 35° alone is not enough."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "90° − 35° = 55°.",
+   "keyConcept": "Complementary angles add up to 90°.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-math-mcq-06-002",
+   "chapterNo": 6,
+   "chapterTitle": "Lines and Angles",
+   "topicTitle": "Pairs of angles",
+   "stem": "The supplement of 115° is",
+   "options": [
+    {
+     "text": "75°",
+     "distractorNote": "75° is the complement of 15°."
+    },
+    {
+     "text": "245°",
+     "distractorNote": "This is 360° − 115°, not 180° − 115°."
+    },
+    {
+     "text": "25°",
+     "distractorNote": "25° is the complement of 65°."
+    },
+    {
+     "text": "65°",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "180° − 115° = 65°.",
+   "keyConcept": "Supplementary angles add up to 180°.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-math-mcq-06-003",
+   "chapterNo": 6,
+   "chapterTitle": "Lines and Angles",
+   "topicTitle": "Linear pair",
+   "stem": "Two angles forming a linear pair are in the ratio 2 : 3. The larger angle is",
+   "options": [
+    {
+     "text": "72°",
+     "distractorNote": "72° is the smaller angle."
+    },
+    {
+     "text": "108°",
+     "distractorNote": ""
+    },
+    {
+     "text": "120°",
+     "distractorNote": "Using 3/5 of 200° instead of 180°."
+    },
+    {
+     "text": "90°",
+     "distractorNote": "The angles are not equal."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "The sum is 180°; each part = 180° ÷ 5 = 36°, so the larger angle is 3 × 36° = 108°.",
+   "keyConcept": "A linear pair adds up to 180°.",
+   "difficulty": 3
+  },
+  {
+   "id": "9-math-mcq-06-004",
+   "chapterNo": 6,
+   "chapterTitle": "Lines and Angles",
+   "topicTitle": "Intersecting lines",
+   "stem": "Two lines intersect and one of the four angles formed is 70°. The other three angles are",
+   "options": [
+    {
+     "text": "70°, 70°, 70°",
+     "distractorNote": "Adjacent angles are supplementary, not equal."
+    },
+    {
+     "text": "110°, 110°, 110°",
+     "distractorNote": "The angle opposite 70° must also be 70°."
+    },
+    {
+     "text": "110°, 70°, 110°",
+     "distractorNote": ""
+    },
+    {
+     "text": "20°, 70°, 20°",
+     "distractorNote": "Angles adjacent to 70° are 180° − 70°."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "Adjacent angles are 180° − 70° = 110°, and the opposite angle to 70° is 70°.",
+   "keyConcept": "Vertically opposite angles are equal.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-math-mcq-06-005",
+   "chapterNo": 6,
+   "chapterTitle": "Lines and Angles",
+   "topicTitle": "Intersecting lines",
+   "stem": "Lines AB and CD meet at O. ∠AOC = (3x + 10)° and ∠BOD = (5x − 30)°. The measure of ∠AOC is",
+   "options": [
+    {
+     "text": "70°",
+     "distractorNote": ""
+    },
+    {
+     "text": "20°",
+     "distractorNote": "20 is the value of x, not the angle."
+    },
+    {
+     "text": "110°",
+     "distractorNote": "110° is the adjacent angle ∠AOD."
+    },
+    {
+     "text": "40°",
+     "distractorNote": "This is 2x, not the angle."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Vertically opposite angles are equal: 3x + 10 = 5x − 30, so x = 20 and ∠AOC = 3(20) + 10 = 70°.",
+   "keyConcept": "Vertically opposite angles are equal.",
+   "difficulty": 3
+  },
+  {
+   "id": "9-math-mcq-06-006",
+   "chapterNo": 6,
+   "chapterTitle": "Lines and Angles",
+   "topicTitle": "Parallel lines and a transversal",
+   "stem": "When two parallel lines are cut by a transversal, each pair of co-interior angles is",
+   "options": [
+    {
+     "text": "equal",
+     "distractorNote": "Alternate interior angles are equal."
+    },
+    {
+     "text": "complementary",
+     "distractorNote": "They add to 180°, not 90°."
+    },
+    {
+     "text": "each 90°",
+     "distractorNote": "This is true only if the transversal is perpendicular."
+    },
+    {
+     "text": "supplementary",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Interior angles on the same side of the transversal add up to 180°.",
+   "keyConcept": "Co-interior angles are supplementary.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-math-mcq-06-007",
+   "chapterNo": 6,
+   "chapterTitle": "Lines and Angles",
+   "topicTitle": "Parallel lines and a transversal",
+   "stem": "Two parallel lines are cut by a transversal. Two co-interior angles are in the ratio 4 : 5. The smaller angle is",
+   "options": [
+    {
+     "text": "100°",
+     "distractorNote": "100° is the larger angle."
+    },
+    {
+     "text": "80°",
+     "distractorNote": ""
+    },
+    {
+     "text": "60°",
+     "distractorNote": "60° does not give a ratio 4 : 5."
+    },
+    {
+     "text": "90°",
+     "distractorNote": "Equal angles would give ratio 1 : 1."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "The sum is 180°; each part = 180° ÷ 9 = 20°, so the smaller angle is 4 × 20° = 80°.",
+   "keyConcept": "Divide 180° in the given ratio.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-math-mcq-06-008",
+   "chapterNo": 6,
+   "chapterTitle": "Lines and Angles",
+   "topicTitle": "Parallel lines and a transversal",
+   "stem": "A transversal cuts two lines so that the interior angles on the same side are 100° and 70°. The lines are",
+   "options": [
+    {
+     "text": "parallel",
+     "distractorNote": "Parallel lines need these angles to sum to 180°."
+    },
+    {
+     "text": "perpendicular",
+     "distractorNote": "No angle of 90° is shown."
+    },
+    {
+     "text": "not parallel",
+     "distractorNote": ""
+    },
+    {
+     "text": "coincident",
+     "distractorNote": "They do not coincide."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "100° + 70° = 170° ≠ 180°, so the lines are not parallel.",
+   "keyConcept": "Converse: lines are parallel if co-interior angles are supplementary.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-math-mcq-06-009",
+   "chapterNo": 6,
+   "chapterTitle": "Lines and Angles",
+   "topicTitle": "Linear pair",
+   "stem": "Ray OC stands on line AB with ∠AOC = (4x − 20)° and ∠BOC = (2x + 8)°. The value of x is",
+   "options": [
+    {
+     "text": "32",
+     "distractorNote": ""
+    },
+    {
+     "text": "28",
+     "distractorNote": "Sign slip in solving 6x − 12 = 180."
+    },
+    {
+     "text": "30",
+     "distractorNote": "Wrong arithmetic: 6x = 192, not 180."
+    },
+    {
+     "text": "16",
+     "distractorNote": "This is half of the correct value."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Linear pair: 4x − 20 + 2x + 8 = 180, so 6x = 192 and x = 32.",
+   "keyConcept": "Adjacent angles on a line sum to 180°.",
+   "difficulty": 3
+  },
+  {
+   "id": "9-math-mcq-06-010",
+   "chapterNo": 6,
+   "chapterTitle": "Lines and Angles",
+   "topicTitle": "Angle sum property",
+   "stem": "An exterior angle of a triangle is 120° and one interior opposite angle is 50°. The other interior opposite angle is",
+   "options": [
+    {
+     "text": "170°",
+     "distractorNote": "The angles are added instead of subtracted."
+    },
+    {
+     "text": "130°",
+     "distractorNote": "130° is 180° − 50°."
+    },
+    {
+     "text": "60°",
+     "distractorNote": "This is 180° − 120°, the adjacent interior angle."
+    },
+    {
+     "text": "70°",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Exterior angle = sum of the two interior opposite angles: 120° − 50° = 70°.",
+   "keyConcept": "Exterior angle equals the sum of interior opposite angles.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-math-mcq-06-011",
+   "chapterNo": 6,
+   "chapterTitle": "Lines and Angles",
+   "topicTitle": "Angle sum property",
+   "stem": "In ΔABC, ∠A = 50°. The bisectors of ∠B and ∠C meet at O. The measure of ∠BOC is",
+   "options": [
+    {
+     "text": "130°",
+     "distractorNote": "This is ∠B + ∠C; the halves are not taken."
+    },
+    {
+     "text": "115°",
+     "distractorNote": ""
+    },
+    {
+     "text": "65°",
+     "distractorNote": "This is ½(∠B + ∠C), the sum of half angles."
+    },
+    {
+     "text": "90°",
+     "distractorNote": "90° would be the answer only if ∠A were 0°."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "∠BOC = 180° − ½(∠B + ∠C) = 180° − ½(130°) = 115°, or 90° + ½∠A.",
+   "keyConcept": "∠BOC = 90° + ½∠A.",
+   "difficulty": 3
+  },
+  {
+   "id": "9-math-mcq-06-012",
+   "chapterNo": 6,
+   "chapterTitle": "Lines and Angles",
+   "topicTitle": "Angle sum property",
+   "stem": "In ΔABC, ∠B = ∠C = 2∠A. Then ∠A is",
+   "options": [
+    {
+     "text": "45°",
+     "distractorNote": "45° comes from using 4 parts instead of 5."
+    },
+    {
+     "text": "72°",
+     "distractorNote": "72° is ∠B or ∠C."
+    },
+    {
+     "text": "36°",
+     "distractorNote": ""
+    },
+    {
+     "text": "30°",
+     "distractorNote": "30° does not satisfy the sum."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "∠A + 2∠A + 2∠A = 180°, so 5∠A = 180° and ∠A = 36°.",
+   "keyConcept": "Angles of a triangle add to 180°.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-math-mcq-06-013",
+   "chapterNo": 6,
+   "chapterTitle": "Lines and Angles",
+   "topicTitle": "Parallel lines and a transversal",
+   "stem": "Two parallel lines are cut by a transversal. A pair of alternate interior angles are (3x)° and (2x + 20)°. The value of x is",
+   "options": [
+    {
+     "text": "20",
+     "distractorNote": ""
+    },
+    {
+     "text": "32",
+     "distractorNote": "Treating them as co-interior (3x + 2x + 20 = 180)."
+    },
+    {
+     "text": "4",
+     "distractorNote": "Mistake while moving 20 across."
+    },
+    {
+     "text": "10",
+     "distractorNote": "Dividing 20 by 2 wrongly."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Alternate interior angles are equal: 3x = 2x + 20, so x = 20.",
+   "keyConcept": "Alternate interior angles are equal.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-math-mcq-06-014",
+   "chapterNo": 6,
+   "chapterTitle": "Lines and Angles",
+   "topicTitle": "Linear pair",
+   "stem": "The bisectors of the two angles of a linear pair are",
+   "options": [
+    {
+     "text": "parallel to each other",
+     "distractorNote": "They meet at the common vertex."
+    },
+    {
+     "text": "at 45° to each other",
+     "distractorNote": "The angle is half of 180°, which is 90°."
+    },
+    {
+     "text": "the same ray",
+     "distractorNote": "The two angles have different bisectors."
+    },
+    {
+     "text": "perpendicular to each other",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "The bisectors make ½(180°) = 90° with each other.",
+   "keyConcept": "Half of a linear pair is 90°.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-math-mcq-06-015",
+   "chapterNo": 6,
+   "chapterTitle": "Lines and Angles",
+   "topicTitle": "Pairs of angles",
+   "stem": "An angle is 10° more than its complement. The angle is",
+   "options": [
+    {
+     "text": "40°",
+     "distractorNote": "40° is the complement."
+    },
+    {
+     "text": "50°",
+     "distractorNote": ""
+    },
+    {
+     "text": "100°",
+     "distractorNote": "100° is twice the angle."
+    },
+    {
+     "text": "55°",
+     "distractorNote": "This does not satisfy x + x − 10 = 90."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "x = (90° − x) + 10°, so 2x = 100° and x = 50°.",
+   "keyConcept": "Form an equation from the relation.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-math-mcq-06-016",
+   "chapterNo": 6,
+   "chapterTitle": "Lines and Angles",
+   "topicTitle": "Pairs of angles",
+   "stem": "The supplement of an angle is three times its complement. The angle is",
+   "options": [
+    {
+     "text": "30°",
+     "distractorNote": "Complement is 60°, and 3 × 60° = 180° ≠ 150°."
+    },
+    {
+     "text": "60°",
+     "distractorNote": "Supplement is 120°, complement 30°, and 3 × 30° = 90°."
+    },
+    {
+     "text": "45°",
+     "distractorNote": ""
+    },
+    {
+     "text": "90°",
+     "distractorNote": "The supplement 90° but complement is 0°."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "180° − x = 3(90° − x) gives 2x = 90°, so x = 45°.",
+   "keyConcept": "Write both relations algebraically.",
+   "difficulty": 3
+  },
+  {
+   "id": "9-math-mcq-06-017",
+   "chapterNo": 6,
+   "chapterTitle": "Lines and Angles",
+   "topicTitle": "Pairs of angles",
+   "stem": "The sum of all the angles around a point is",
+   "options": [
+    {
+     "text": "360°",
+     "distractorNote": ""
+    },
+    {
+     "text": "180°",
+     "distractorNote": "This is the sum for a straight line."
+    },
+    {
+     "text": "90°",
+     "distractorNote": "This is one right angle."
+    },
+    {
+     "text": "270°",
+     "distractorNote": "This is three right angles."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Angles around a point complete a full turn of 360°.",
+   "keyConcept": "Full turn = 360°.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-math-mcq-06-018",
+   "chapterNo": 6,
+   "chapterTitle": "Lines and Angles",
+   "topicTitle": "Lines and angles",
+   "stem": "Assertion (A): Vertically opposite angles are equal.\nReason (R): Each of two vertically opposite angles forms a linear pair with the same adjacent angle.",
+   "options": [
+    {
+     "text": "Both A and R are true and R is the correct explanation of A",
+     "distractorNote": ""
+    },
+    {
+     "text": "Both A and R are true but R is not the correct explanation of A",
+     "distractorNote": "R gives the proof: both are 180° minus the same angle."
+    },
+    {
+     "text": "A is true but R is false",
+     "distractorNote": "A is true."
+    },
+    {
+     "text": "A is false but R is true",
+     "distractorNote": "A is true."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "If ∠AOC + ∠COB = 180° and ∠BOD + ∠COB = 180°, then ∠AOC = ∠BOD.",
+   "keyConcept": "Vertically opposite angles are equal.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-math-mcq-06-019",
+   "chapterNo": 6,
+   "chapterTitle": "Lines and Angles",
+   "topicTitle": "Pairs of angles",
+   "stem": "Statement I: The complement of an acute angle is acute.\nStatement II: The supplement of an obtuse angle is acute.\nStatement III: The angles of a linear pair are supplementary.\nStatement IV: Vertically opposite angles are supplementary.\nWhich statements are correct?",
+   "options": [
+    {
+     "text": "I and IV only",
+     "distractorNote": "III is also true and IV is false."
+    },
+    {
+     "text": "II, III and IV",
+     "distractorNote": "IV is false: vertically opposite angles are equal."
+    },
+    {
+     "text": "I, II, III and IV",
+     "distractorNote": "Vertically opposite angles are equal, not supplementary."
+    },
+    {
+     "text": "I, II and III only",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Vertically opposite angles are equal, so IV is false.",
+   "keyConcept": "Check each statement with an example.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-math-mcq-06-020",
+   "chapterNo": 6,
+   "chapterTitle": "Lines and Angles",
+   "topicTitle": "Parallel lines and a transversal",
+   "stem": "Two lines that are both parallel to a third line are",
+   "options": [
+    {
+     "text": "perpendicular to each other",
+     "distractorNote": "Perpendicular lines would not both be parallel to the third."
+    },
+    {
+     "text": "parallel to each other",
+     "distractorNote": ""
+    },
+    {
+     "text": "intersecting each other",
+     "distractorNote": "They can never meet."
+    },
+    {
+     "text": "the same line",
+     "distractorNote": "They are different lines."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Lines parallel to the same line are parallel to each other.",
+   "keyConcept": "Parallelism is transitive.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-math-mcq-07-001",
+   "chapterNo": 7,
+   "chapterTitle": "Triangles",
+   "topicTitle": "Congruence criteria",
+   "stem": "In ΔABC and ΔPQR, AB = PQ, BC = QR and CA = RP, with sides 4 cm, 5 cm and 6 cm. The triangles are congruent by",
+   "options": [
+    {
+     "text": "SAS",
+     "distractorNote": "No angle is given."
+    },
+    {
+     "text": "ASA",
+     "distractorNote": "No angles are given."
+    },
+    {
+     "text": "SSS",
+     "distractorNote": ""
+    },
+    {
+     "text": "AAA",
+     "distractorNote": "AAA is not a congruence rule."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "All three pairs of sides are equal, so ΔABC ≅ ΔPQR by SSS.",
+   "keyConcept": "SSS: three sides equal.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-math-mcq-07-002",
+   "chapterNo": 7,
+   "chapterTitle": "Triangles",
+   "topicTitle": "Congruence criteria",
+   "stem": "In ΔABC and ΔPQR, AB = PQ, ∠B = ∠Q and BC = QR. The triangles are congruent by",
+   "options": [
+    {
+     "text": "SSS",
+     "distractorNote": "Only two sides are given."
+    },
+    {
+     "text": "ASA",
+     "distractorNote": "Two sides and the angle between them are given, not two angles."
+    },
+    {
+     "text": "RHS",
+     "distractorNote": "No right angle is mentioned."
+    },
+    {
+     "text": "SAS",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Two sides and the included angle ∠B = ∠Q are equal, so it is SAS.",
+   "keyConcept": "SAS uses the angle between the two sides.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-math-mcq-07-003",
+   "chapterNo": 7,
+   "chapterTitle": "Triangles",
+   "topicTitle": "Congruence criteria",
+   "stem": "AAA is not a congruence rule because",
+   "options": [
+    {
+     "text": "equal angles force different shapes",
+     "distractorNote": "Equal angles give the same shape."
+    },
+    {
+     "text": "triangles with equal angles can have different sizes",
+     "distractorNote": ""
+    },
+    {
+     "text": "angles cannot be measured",
+     "distractorNote": "Angles can be measured."
+    },
+    {
+     "text": "two triangles can never have equal angles",
+     "distractorNote": "They can, as in similar triangles."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Triangles with equal angles are similar, but may be of different sizes.",
+   "keyConcept": "Shape is not the same as size.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-math-mcq-07-004",
+   "chapterNo": 7,
+   "chapterTitle": "Triangles",
+   "topicTitle": "Congruent parts",
+   "stem": "If ΔABC ≅ ΔDEF with ∠A = 50° and ∠B = 60°, then ∠F is",
+   "options": [
+    {
+     "text": "60°",
+     "distractorNote": "∠E is 60°; F corresponds to C."
+    },
+    {
+     "text": "50°",
+     "distractorNote": "∠D is 50°."
+    },
+    {
+     "text": "70°",
+     "distractorNote": ""
+    },
+    {
+     "text": "110°",
+     "distractorNote": "110° is ∠A + ∠B."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "∠C = 180° − 50° − 60° = 70°, and ∠F = ∠C.",
+   "keyConcept": "Corresponding angles of congruent triangles are equal.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-math-mcq-07-005",
+   "chapterNo": 7,
+   "chapterTitle": "Triangles",
+   "topicTitle": "Congruent parts",
+   "stem": "ΔABC ≅ ΔXYZ with AB = 5 cm, BC = 7 cm and CA = 6 cm. Then YZ is",
+   "options": [
+    {
+     "text": "7 cm",
+     "distractorNote": ""
+    },
+    {
+     "text": "5 cm",
+     "distractorNote": "5 cm is XY, the side matching AB."
+    },
+    {
+     "text": "6 cm",
+     "distractorNote": "6 cm is ZX."
+    },
+    {
+     "text": "18 cm",
+     "distractorNote": "18 cm is the perimeter."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "B ↔ Y and C ↔ Z, so YZ matches BC = 7 cm.",
+   "keyConcept": "Match the vertices in order.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-math-mcq-07-006",
+   "chapterNo": 7,
+   "chapterTitle": "Triangles",
+   "topicTitle": "Isosceles triangles",
+   "stem": "The vertical angle of an isosceles triangle is 40°. Each base angle is",
+   "options": [
+    {
+     "text": "40°",
+     "distractorNote": "The base angles are not equal to the vertex angle."
+    },
+    {
+     "text": "140°",
+     "distractorNote": "140° is the sum of the base angles."
+    },
+    {
+     "text": "80°",
+     "distractorNote": "80° is double the answer."
+    },
+    {
+     "text": "70°",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "The base angles sum to 180° − 40° = 140° and are equal, so each is 70°.",
+   "keyConcept": "Base angles of an isosceles triangle are equal.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-math-mcq-07-007",
+   "chapterNo": 7,
+   "chapterTitle": "Triangles",
+   "topicTitle": "Isosceles triangles",
+   "stem": "An isosceles triangle has equal base angles of (2x + 5)° each and a vertex angle of (x + 25)°. Each base angle is",
+   "options": [
+    {
+     "text": "29°",
+     "distractorNote": "29 is the value of x."
+    },
+    {
+     "text": "63°",
+     "distractorNote": ""
+    },
+    {
+     "text": "54°",
+     "distractorNote": "54° is the vertex angle."
+    },
+    {
+     "text": "58°",
+     "distractorNote": "58° is 2x only; 5 is not added."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "(2x + 5) + (2x + 5) + (x + 25) = 180 gives x = 29, so each base angle is 63°.",
+   "keyConcept": "Solve for x, then evaluate.",
+   "difficulty": 3
+  },
+  {
+   "id": "9-math-mcq-07-008",
+   "chapterNo": 7,
+   "chapterTitle": "Triangles",
+   "topicTitle": "Isosceles triangles",
+   "stem": "If all three angles of a triangle are equal, the triangle is",
+   "options": [
+    {
+     "text": "scalene",
+     "distractorNote": "A scalene triangle has no equal angles."
+    },
+    {
+     "text": "right-angled",
+     "distractorNote": "Each angle would be 60°, not 90°."
+    },
+    {
+     "text": "equilateral",
+     "distractorNote": ""
+    },
+    {
+     "text": "isosceles but not equilateral",
+     "distractorNote": "All three sides would be equal."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "Equal angles imply equal opposite sides, so all three sides are equal.",
+   "keyConcept": "Equiangular means equilateral.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-math-mcq-07-009",
+   "chapterNo": 7,
+   "chapterTitle": "Triangles",
+   "topicTitle": "Isosceles triangles",
+   "stem": "In ΔPQR, ∠Q = ∠R = 55°. Which two sides are equal?",
+   "options": [
+    {
+     "text": "PQ and PR",
+     "distractorNote": ""
+    },
+    {
+     "text": "QR and PQ",
+     "distractorNote": "PQ is opposite ∠R, and QR is opposite ∠P."
+    },
+    {
+     "text": "QR and PR",
+     "distractorNote": "PR is opposite ∠Q, and QR is opposite ∠P."
+    },
+    {
+     "text": "no two sides",
+     "distractorNote": "Equal angles imply equal opposite sides."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "PR is opposite ∠Q and PQ is opposite ∠R, so PQ = PR.",
+   "keyConcept": "Sides opposite equal angles are equal.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-math-mcq-07-010",
+   "chapterNo": 7,
+   "chapterTitle": "Triangles",
+   "topicTitle": "Inequalities in a triangle",
+   "stem": "In ΔABC, AB = 5 cm, BC = 7 cm and CA = 9 cm. The largest angle is",
+   "options": [
+    {
+     "text": "∠A",
+     "distractorNote": "∠A is opposite BC = 7 cm."
+    },
+    {
+     "text": "∠C",
+     "distractorNote": "∠C is opposite AB = 5 cm, the shortest side."
+    },
+    {
+     "text": "∠A and ∠C are equal and largest",
+     "distractorNote": "The sides opposite them are different."
+    },
+    {
+     "text": "∠B",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "The longest side CA is opposite ∠B, so ∠B is largest.",
+   "keyConcept": "The larger side is opposite the larger angle.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-math-mcq-07-011",
+   "chapterNo": 7,
+   "chapterTitle": "Triangles",
+   "topicTitle": "Inequalities in a triangle",
+   "stem": "Two sides of a triangle are 4 cm and 9 cm. A possible length of the third side is",
+   "options": [
+    {
+     "text": "5 cm",
+     "distractorNote": "4 + 5 = 9, which is not greater than 9."
+    },
+    {
+     "text": "6 cm",
+     "distractorNote": ""
+    },
+    {
+     "text": "13 cm",
+     "distractorNote": "4 + 9 = 13, which is not greater than 13."
+    },
+    {
+     "text": "4 cm",
+     "distractorNote": "4 + 4 = 8, which is less than 9."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "The third side must be greater than 5 cm and less than 13 cm.",
+   "keyConcept": "Third side lies between the difference and sum of the other two.",
+   "difficulty": 3
+  },
+  {
+   "id": "9-math-mcq-07-012",
+   "chapterNo": 7,
+   "chapterTitle": "Triangles",
+   "topicTitle": "Inequalities in a triangle",
+   "stem": "Which set of lengths can form the sides of a triangle?",
+   "options": [
+    {
+     "text": "3 cm, 4 cm, 8 cm",
+     "distractorNote": "3 + 4 = 7 < 8."
+    },
+    {
+     "text": "2 cm, 5 cm, 7 cm",
+     "distractorNote": "2 + 5 = 7, which is not greater than 7."
+    },
+    {
+     "text": "6 cm, 8 cm, 12 cm",
+     "distractorNote": ""
+    },
+    {
+     "text": "5 cm, 10 cm, 15 cm",
+     "distractorNote": "5 + 10 = 15, not greater than 15."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "Only for 6, 8, 12: 6 + 8 = 14 > 12, and the other two sums are larger still.",
+   "keyConcept": "Sum of any two sides > third side.",
+   "difficulty": 3
+  },
+  {
+   "id": "9-math-mcq-07-013",
+   "chapterNo": 7,
+   "chapterTitle": "Triangles",
+   "topicTitle": "Inequalities in a triangle",
+   "stem": "In ΔABC, ∠A = 40° and ∠B = 60°. The longest side is",
+   "options": [
+    {
+     "text": "AB",
+     "distractorNote": ""
+    },
+    {
+     "text": "BC",
+     "distractorNote": "BC is opposite ∠A = 40°, the smallest angle."
+    },
+    {
+     "text": "AC",
+     "distractorNote": "AC is opposite ∠B = 60°."
+    },
+    {
+     "text": "BC and AC are equal and longest",
+     "distractorNote": "They are opposite different angles."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "∠C = 80° is the largest angle, and the side opposite it is AB.",
+   "keyConcept": "The longest side is opposite the largest angle.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-math-mcq-07-014",
+   "chapterNo": 7,
+   "chapterTitle": "Triangles",
+   "topicTitle": "Inequalities in a triangle",
+   "stem": "In a right-angled triangle, the hypotenuse is the longest side because it is opposite",
+   "options": [
+    {
+     "text": "the smallest angle",
+     "distractorNote": "The smallest angle faces the shortest side."
+    },
+    {
+     "text": "an acute angle",
+     "distractorNote": "Acute angles are smaller than 90°."
+    },
+    {
+     "text": "an exterior angle",
+     "distractorNote": "Exterior angles are not part of the triangle's angles."
+    },
+    {
+     "text": "the largest angle, the right angle",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "The right angle is the largest angle, so the side opposite it is the longest.",
+   "keyConcept": "Larger angle faces larger side.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-math-mcq-07-015",
+   "chapterNo": 7,
+   "chapterTitle": "Triangles",
+   "topicTitle": "Congruence criteria",
+   "stem": "Two right triangles have hypotenuse 13 cm each and one other side 5 cm each. They are congruent by",
+   "options": [
+    {
+     "text": "ASA",
+     "distractorNote": "No pair of angles is given."
+    },
+    {
+     "text": "RHS",
+     "distractorNote": ""
+    },
+    {
+     "text": "AAA",
+     "distractorNote": "AAA is not a congruence rule."
+    },
+    {
+     "text": "SAS",
+     "distractorNote": "The equal angle is not between the equal sides."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Right angle, hypotenuse and a side are equal: RHS.",
+   "keyConcept": "RHS: right angle, hypotenuse, one side.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-math-mcq-07-016",
+   "chapterNo": 7,
+   "chapterTitle": "Triangles",
+   "topicTitle": "Isosceles triangles",
+   "stem": "In ΔABC, AB = AC. D is a point on BC produced beyond C with ∠ACD = 110°. Then ∠A is",
+   "options": [
+    {
+     "text": "70°",
+     "distractorNote": "70° is ∠B or ∠ACB."
+    },
+    {
+     "text": "110°",
+     "distractorNote": "110° is the exterior angle."
+    },
+    {
+     "text": "40°",
+     "distractorNote": ""
+    },
+    {
+     "text": "20°",
+     "distractorNote": "20° is wrongly taken as half the angle."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "∠ACB = 180° − 110° = 70° = ∠B, so ∠A = 180° − 140° = 40°.",
+   "keyConcept": "Use the linear pair and equal base angles.",
+   "difficulty": 3
+  },
+  {
+   "id": "9-math-mcq-07-017",
+   "chapterNo": 7,
+   "chapterTitle": "Triangles",
+   "topicTitle": "Isosceles triangles",
+   "stem": "In an isosceles triangle ABC with AB = AC, the median from A to BC is also",
+   "options": [
+    {
+     "text": "the altitude and the angle bisector of ∠A",
+     "distractorNote": ""
+    },
+    {
+     "text": "only an altitude",
+     "distractorNote": "It is also the bisector of ∠A."
+    },
+    {
+     "text": "only the perpendicular bisector of AB",
+     "distractorNote": "It is perpendicular to BC, not to AB."
+    },
+    {
+     "text": "neither the altitude nor the angle bisector",
+     "distractorNote": "By SSS, the median gives both."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "ΔABD ≅ ΔACD by SSS, so ∠BAD = ∠CAD and ∠ADB = ∠ADC = 90°.",
+   "keyConcept": "Isosceles triangle: median, altitude and bisector coincide.",
+   "difficulty": 3
+  },
+  {
+   "id": "9-math-mcq-07-018",
+   "chapterNo": 7,
+   "chapterTitle": "Triangles",
+   "topicTitle": "Triangles",
+   "stem": "Assertion (A): In ΔABC, if AB > AC then ∠B > ∠C.\nReason (R): The angle opposite the longer side is larger.",
+   "options": [
+    {
+     "text": "Both A and R are true and R is the correct explanation of A",
+     "distractorNote": ""
+    },
+    {
+     "text": "Both A and R are true but R is not the correct explanation of A",
+     "distractorNote": ""
+    },
+    {
+     "text": "A is true but R is false",
+     "distractorNote": ""
+    },
+    {
+     "text": "A is false but R is true",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "AB > AC means ∠C (opposite AB) > ∠B (opposite AC), so A is false and R is true.",
+   "keyConcept": "Opposite angle is larger for the longer side.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-math-mcq-07-019",
+   "chapterNo": 7,
+   "chapterTitle": "Triangles",
+   "topicTitle": "Congruence criteria",
+   "stem": "Statement I: Congruent triangles have equal corresponding sides and angles.\nStatement II: SSA is a valid congruence rule.\nStatement III: ASA is a valid congruence rule.\nStatement IV: Angles opposite equal sides of a triangle are equal.\nWhich statements are correct?",
+   "options": [
+    {
+     "text": "I, II and III only",
+     "distractorNote": "II is false: SSA is not a rule."
+    },
+    {
+     "text": "I, III and IV only",
+     "distractorNote": ""
+    },
+    {
+     "text": "II and III only",
+     "distractorNote": "I and IV are also true."
+    },
+    {
+     "text": "I, II, III and IV",
+     "distractorNote": "SSA is not valid for congruence."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "SSA is not a valid rule, so II is false. The others are true.",
+   "keyConcept": "Valid rules: SSS, SAS, ASA, AAS, RHS.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-math-mcq-08-001",
+   "chapterNo": 8,
+   "chapterTitle": "Quadrilaterals",
+   "topicTitle": "Angle sum property",
+   "stem": "The angles of a quadrilateral are in the ratio 1 : 2 : 3 : 4. The largest angle is",
+   "options": [
+    {
+     "text": "108°",
+     "distractorNote": "108° is the third angle."
+    },
+    {
+     "text": "120°",
+     "distractorNote": "360° is not divided by 3 parts."
+    },
+    {
+     "text": "144°",
+     "distractorNote": ""
+    },
+    {
+     "text": "160°",
+     "distractorNote": "The sum 1 + 2 + 3 + 4 = 10 gives 36° per part."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "Each part = 360° ÷ 10 = 36°, so the largest angle is 4 × 36° = 144°.",
+   "keyConcept": "Angles of a quadrilateral add to 360°.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-math-mcq-08-002",
+   "chapterNo": 8,
+   "chapterTitle": "Quadrilaterals",
+   "topicTitle": "Parallelogram",
+   "stem": "One angle of a parallelogram is 70°. Its adjacent angle is",
+   "options": [
+    {
+     "text": "110°",
+     "distractorNote": ""
+    },
+    {
+     "text": "70°",
+     "distractorNote": "70° is the opposite angle."
+    },
+    {
+     "text": "290°",
+     "distractorNote": "290° is 360° − 70°."
+    },
+    {
+     "text": "20°",
+     "distractorNote": "20° is 90° − 70°."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Adjacent angles of a parallelogram are supplementary: 180° − 70° = 110°.",
+   "keyConcept": "Adjacent angles of a parallelogram add to 180°.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-math-mcq-08-003",
+   "chapterNo": 8,
+   "chapterTitle": "Quadrilaterals",
+   "topicTitle": "Parallelogram",
+   "stem": "Adjacent sides of a parallelogram are 6 cm and 9 cm. Its perimeter is",
+   "options": [
+    {
+     "text": "15 cm",
+     "distractorNote": "15 cm is only the sum of two adjacent sides."
+    },
+    {
+     "text": "54 cm",
+     "distractorNote": "54 cm is the area-like product 6 × 9."
+    },
+    {
+     "text": "36 cm",
+     "distractorNote": "36 cm is not 2(6 + 9)."
+    },
+    {
+     "text": "30 cm",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Opposite sides are equal, so perimeter = 2(6 + 9) = 30 cm.",
+   "keyConcept": "Opposite sides of a parallelogram are equal.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-math-mcq-08-004",
+   "chapterNo": 8,
+   "chapterTitle": "Quadrilaterals",
+   "topicTitle": "Parallelogram",
+   "stem": "In a parallelogram ABCD, ∠A = (2x + 10)° and ∠C = (3x − 20)°. The measure of ∠A is",
+   "options": [
+    {
+     "text": "30°",
+     "distractorNote": "30 is the value of x."
+    },
+    {
+     "text": "70°",
+     "distractorNote": ""
+    },
+    {
+     "text": "110°",
+     "distractorNote": "110° is ∠B."
+    },
+    {
+     "text": "40°",
+     "distractorNote": "40° does not satisfy ∠A = ∠C."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Opposite angles are equal: 2x + 10 = 3x − 20, so x = 30 and ∠A = 70°.",
+   "keyConcept": "Opposite angles of a parallelogram are equal.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-math-mcq-08-005",
+   "chapterNo": 8,
+   "chapterTitle": "Quadrilaterals",
+   "topicTitle": "Parallelogram",
+   "stem": "The diagonals of parallelogram ABCD meet at O. If OA = 4 cm and OB = 3 cm, then AC + BD is",
+   "options": [
+    {
+     "text": "7 cm",
+     "distractorNote": "7 cm is OA + OB."
+    },
+    {
+     "text": "10 cm",
+     "distractorNote": "10 cm is not AC + BD."
+    },
+    {
+     "text": "14 cm",
+     "distractorNote": ""
+    },
+    {
+     "text": "24 cm",
+     "distractorNote": "24 cm is wrongly taken as 4 × 6."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "The diagonals bisect each other: AC = 8 cm and BD = 6 cm, so the sum is 14 cm.",
+   "keyConcept": "Diagonals of a parallelogram bisect each other.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-math-mcq-08-006",
+   "chapterNo": 8,
+   "chapterTitle": "Quadrilaterals",
+   "topicTitle": "Rectangle and rhombus",
+   "stem": "The sides of a rectangle are 5 cm and 12 cm. The length of a diagonal is",
+   "options": [
+    {
+     "text": "13 cm",
+     "distractorNote": ""
+    },
+    {
+     "text": "17 cm",
+     "distractorNote": "17 cm is 5 + 12."
+    },
+    {
+     "text": "7 cm",
+     "distractorNote": "7 cm is 12 − 5."
+    },
+    {
+     "text": "169 cm",
+     "distractorNote": "169 is the square of the diagonal."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Diagonal = √(5² + 12²) = √169 = 13 cm.",
+   "keyConcept": "A diagonal of a rectangle makes a right triangle.",
+   "difficulty": 3
+  },
+  {
+   "id": "9-math-mcq-08-007",
+   "chapterNo": 8,
+   "chapterTitle": "Quadrilaterals",
+   "topicTitle": "Rectangle and rhombus",
+   "stem": "The diagonals of a rhombus are 10 cm and 24 cm. Its side is",
+   "options": [
+    {
+     "text": "17 cm",
+     "distractorNote": "17 cm is 5 + 12."
+    },
+    {
+     "text": "34 cm",
+     "distractorNote": "34 cm is 10 + 24."
+    },
+    {
+     "text": "169 cm",
+     "distractorNote": "169 is the square of the side."
+    },
+    {
+     "text": "13 cm",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Half-diagonals 5 and 12 form a right triangle with the side as hypotenuse: √(25 + 144) = 13 cm.",
+   "keyConcept": "Diagonals of a rhombus are perpendicular bisectors.",
+   "difficulty": 3
+  },
+  {
+   "id": "9-math-mcq-08-008",
+   "chapterNo": 8,
+   "chapterTitle": "Quadrilaterals",
+   "topicTitle": "Rectangle and rhombus",
+   "stem": "The diagonals of a rhombus",
+   "options": [
+    {
+     "text": "are equal and bisect each other",
+     "distractorNote": "Equal diagonals belong to a rectangle."
+    },
+    {
+     "text": "bisect each other at right angles",
+     "distractorNote": ""
+    },
+    {
+     "text": "are equal and perpendicular",
+     "distractorNote": "Rhombus diagonals are generally unequal."
+    },
+    {
+     "text": "bisect each other but are never perpendicular",
+     "distractorNote": "They are always perpendicular."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "In a rhombus the diagonals bisect each other at 90°.",
+   "keyConcept": "Rhombus: perpendicular diagonals.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-math-mcq-08-009",
+   "chapterNo": 8,
+   "chapterTitle": "Quadrilaterals",
+   "topicTitle": "Rectangle and rhombus",
+   "stem": "A parallelogram with one right angle is a",
+   "options": [
+    {
+     "text": "rhombus",
+     "distractorNote": "A rhombus need not have a right angle."
+    },
+    {
+     "text": "trapezium",
+     "distractorNote": "A trapezium has only one pair of parallel sides."
+    },
+    {
+     "text": "rectangle",
+     "distractorNote": ""
+    },
+    {
+     "text": "kite",
+     "distractorNote": "A kite is not a parallelogram in general."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "If one angle is 90°, all four angles are 90°, so it is a rectangle.",
+   "keyConcept": "Parallelogram + right angle = rectangle.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-math-mcq-08-010",
+   "chapterNo": 8,
+   "chapterTitle": "Quadrilaterals",
+   "topicTitle": "Mid-point theorem",
+   "stem": "D and E are the mid-points of AB and AC in ΔABC. If BC = 12 cm, then DE is",
+   "options": [
+    {
+     "text": "6 cm",
+     "distractorNote": ""
+    },
+    {
+     "text": "12 cm",
+     "distractorNote": "12 cm is the length of BC."
+    },
+    {
+     "text": "24 cm",
+     "distractorNote": "This doubles BC instead of halving it."
+    },
+    {
+     "text": "3 cm",
+     "distractorNote": "This halves DE a second time."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "DE is parallel to BC and DE = ½ BC = 6 cm.",
+   "keyConcept": "The mid-point theorem: DE = ½ BC.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-math-mcq-08-011",
+   "chapterNo": 8,
+   "chapterTitle": "Quadrilaterals",
+   "topicTitle": "Mid-point theorem",
+   "stem": "A triangle has sides 10 cm, 12 cm and 14 cm. The perimeter of the triangle formed by joining the mid-points of its sides is",
+   "options": [
+    {
+     "text": "36 cm",
+     "distractorNote": "36 cm is the perimeter of the original triangle."
+    },
+    {
+     "text": "12 cm",
+     "distractorNote": "12 cm is just one side."
+    },
+    {
+     "text": "9 cm",
+     "distractorNote": "9 cm halves the answer twice."
+    },
+    {
+     "text": "18 cm",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Each new side is half of a side of the original, so the perimeter is ½(36) = 18 cm.",
+   "keyConcept": "Mid-segment is half of the side.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-math-mcq-08-012",
+   "chapterNo": 8,
+   "chapterTitle": "Quadrilaterals",
+   "topicTitle": "Mid-point theorem",
+   "stem": "Joining the mid-points of the sides of a rectangle (not a square) in order gives a",
+   "options": [
+    {
+     "text": "rectangle",
+     "distractorNote": "The new angles are 90° only if the diagonals are perpendicular, which is not so for a rectangle."
+    },
+    {
+     "text": "rhombus",
+     "distractorNote": ""
+    },
+    {
+     "text": "square",
+     "distractorNote": "A square needs a right angle, which is not guaranteed."
+    },
+    {
+     "text": "trapezium with only one pair of parallel sides",
+     "distractorNote": "Both pairs of opposite sides are parallel."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Each new side is half of a diagonal of the rectangle. Diagonals are equal, so all four sides are equal: a rhombus.",
+   "keyConcept": "The figure from mid-points has sides half of diagonals.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-math-mcq-08-013",
+   "chapterNo": 8,
+   "chapterTitle": "Quadrilaterals",
+   "topicTitle": "Parallelogram",
+   "stem": "In parallelogram ABCD, ∠A : ∠B = 2 : 3. The measure of ∠D is",
+   "options": [
+    {
+     "text": "72°",
+     "distractorNote": "72° is ∠A and ∠C."
+    },
+    {
+     "text": "120°",
+     "distractorNote": "120° does not fit the 2 : 3 ratio."
+    },
+    {
+     "text": "108°",
+     "distractorNote": ""
+    },
+    {
+     "text": "90°",
+     "distractorNote": "90° would make it a rectangle."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "∠A + ∠B = 180°, so ∠A = 72° and ∠B = 108°; ∠D = ∠B = 108°.",
+   "keyConcept": "Adjacent angles are supplementary.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-math-mcq-08-014",
+   "chapterNo": 8,
+   "chapterTitle": "Quadrilaterals",
+   "topicTitle": "Square",
+   "stem": "The diagonal of a square is 6√2 cm. Its side is",
+   "options": [
+    {
+     "text": "6 cm",
+     "distractorNote": ""
+    },
+    {
+     "text": "12 cm",
+     "distractorNote": "The diagonal is not divided by √2 here."
+    },
+    {
+     "text": "3√2 cm",
+     "distractorNote": "Only half the diagonal is taken."
+    },
+    {
+     "text": "6√2 cm",
+     "distractorNote": "This is the diagonal itself."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Diagonal = side × √2, so side = 6√2 ÷ √2 = 6 cm.",
+   "keyConcept": "Diagonal of a square = side × √2.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-math-mcq-08-015",
+   "chapterNo": 8,
+   "chapterTitle": "Quadrilaterals",
+   "topicTitle": "Rectangle and rhombus",
+   "stem": "In rhombus ABCD, ∠A = 70°. The measure of ∠ACD is",
+   "options": [
+    {
+     "text": "70°",
+     "distractorNote": "70° is ∠A or ∠C, not half of it."
+    },
+    {
+     "text": "55°",
+     "distractorNote": "55° is ∠ADB, half of ∠D."
+    },
+    {
+     "text": "110°",
+     "distractorNote": "110° is ∠D."
+    },
+    {
+     "text": "35°",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "∠C = ∠A = 70°, and diagonal AC bisects ∠C, so ∠ACD = 35°.",
+   "keyConcept": "Diagonals of a rhombus bisect its angles.",
+   "difficulty": 3
+  },
+  {
+   "id": "9-math-mcq-08-016",
+   "chapterNo": 8,
+   "chapterTitle": "Quadrilaterals",
+   "topicTitle": "Rectangle and rhombus",
+   "stem": "In rectangle ABCD, diagonals meet at O, ∠AOB = 60° and AC = 12 cm. Then AB equals",
+   "options": [
+    {
+     "text": "12 cm",
+     "distractorNote": "12 cm is the diagonal."
+    },
+    {
+     "text": "6 cm",
+     "distractorNote": ""
+    },
+    {
+     "text": "6√3 cm",
+     "distractorNote": "6√3 cm is AD, not AB."
+    },
+    {
+     "text": "3 cm",
+     "distractorNote": "3 cm is half of OA."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "OA = OB = 6 cm and ∠AOB = 60°, so ΔAOB is equilateral and AB = 6 cm.",
+   "keyConcept": "Diagonals of a rectangle are equal and bisect each other.",
+   "difficulty": 3
+  },
+  {
+   "id": "9-math-mcq-08-017",
+   "chapterNo": 8,
+   "chapterTitle": "Quadrilaterals",
+   "topicTitle": "Quadrilaterals",
+   "stem": "Assertion (A): A quadrilateral with equal diagonals is always a rectangle.\nReason (R): The diagonals of a rectangle are equal.",
+   "options": [
+    {
+     "text": "Both A and R are true and R is the correct explanation of A",
+     "distractorNote": ""
+    },
+    {
+     "text": "Both A and R are true but R is not the correct explanation of A",
+     "distractorNote": ""
+    },
+    {
+     "text": "A is true but R is false",
+     "distractorNote": ""
+    },
+    {
+     "text": "A is false but R is true",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "The converse is not true in general: an isosceles trapezium also has equal diagonals.",
+   "keyConcept": "Equal diagonals do not imply a rectangle.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-math-mcq-08-018",
+   "chapterNo": 8,
+   "chapterTitle": "Quadrilaterals",
+   "topicTitle": "Parallelogram",
+   "stem": "Statement I: Opposite angles of a parallelogram are equal.\nStatement II: Diagonals of a parallelogram are always equal.\nStatement III: Diagonals of a rhombus bisect each other at right angles.\nStatement IV: Every rectangle is a rhombus.\nWhich statements are correct?",
+   "options": [
+    {
+     "text": "I and II only",
+     "distractorNote": "Diagonals of a parallelogram are equal only in a rectangle."
+    },
+    {
+     "text": "II and IV only",
+     "distractorNote": "Both are false."
+    },
+    {
+     "text": "I and III only",
+     "distractorNote": ""
+    },
+    {
+     "text": "I, III and IV",
+     "distractorNote": "A rectangle need not have equal sides."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "II and IV are false; I and III are true.",
+   "keyConcept": "Distinguish the properties of each special parallelogram.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-math-mcq-08-019",
+   "chapterNo": 8,
+   "chapterTitle": "Quadrilaterals",
+   "topicTitle": "Parallelogram",
+   "stem": "A quadrilateral in which one pair of opposite sides is equal and parallel is a",
+   "options": [
+    {
+     "text": "parallelogram",
+     "distractorNote": ""
+    },
+    {
+     "text": "rhombus",
+     "distractorNote": "A rhombus needs all four sides equal."
+    },
+    {
+     "text": "rectangle",
+     "distractorNote": "A rectangle needs a right angle."
+    },
+    {
+     "text": "kite",
+     "distractorNote": "A kite has two pairs of adjacent equal sides."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "If one pair of opposite sides is equal and parallel, the figure is a parallelogram.",
+   "keyConcept": "A test for a parallelogram.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-math-mcq-09-001",
+   "chapterNo": 9,
+   "chapterTitle": "Circles",
+   "topicTitle": "Circles and chords",
+   "stem": "The longest chord of a circle is",
+   "options": [
+    {
+     "text": "its radius",
+     "distractorNote": "A radius has only one end on the circle."
+    },
+    {
+     "text": "its diameter",
+     "distractorNote": ""
+    },
+    {
+     "text": "a tangent",
+     "distractorNote": "A tangent is not a chord."
+    },
+    {
+     "text": "a secant",
+     "distractorNote": "A secant extends beyond the circle."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "A diameter passes through the centre and has length 2r, the greatest possible chord.",
+   "keyConcept": "Diameter is the longest chord.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-math-mcq-09-002",
+   "chapterNo": 9,
+   "chapterTitle": "Circles",
+   "topicTitle": "Circles and chords",
+   "stem": "The number of circles that can pass through three non-collinear points is",
+   "options": [
+    {
+     "text": "two",
+     "distractorNote": "Three such points fix the centre."
+    },
+    {
+     "text": "none",
+     "distractorNote": "Three non-collinear points always lie on a circle."
+    },
+    {
+     "text": "exactly one",
+     "distractorNote": ""
+    },
+    {
+     "text": "infinitely many",
+     "distractorNote": "This is true for one or two points."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "The perpendicular bisectors of two chords meet at one point, the unique centre.",
+   "keyConcept": "Three non-collinear points fix a unique circle.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-math-mcq-09-003",
+   "chapterNo": 9,
+   "chapterTitle": "Circles",
+   "topicTitle": "Circles and chords",
+   "stem": "The number of circles that can pass through two given points is",
+   "options": [
+    {
+     "text": "infinitely many",
+     "distractorNote": ""
+    },
+    {
+     "text": "exactly one",
+     "distractorNote": "One circle is fixed only after a third point is given."
+    },
+    {
+     "text": "exactly two",
+     "distractorNote": "There is no such limit."
+    },
+    {
+     "text": "none",
+     "distractorNote": "Two points lie on many circles."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Any point on the perpendicular bisector of the segment can be a centre.",
+   "keyConcept": "Two points: infinitely many circles.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-math-mcq-09-004",
+   "chapterNo": 9,
+   "chapterTitle": "Circles",
+   "topicTitle": "Chords and the centre",
+   "stem": "A chord of length 16 cm is in a circle of radius 10 cm. The distance of the chord from the centre is",
+   "options": [
+    {
+     "text": "8 cm",
+     "distractorNote": "8 cm is half the chord."
+    },
+    {
+     "text": "12 cm",
+     "distractorNote": "12 cm does not satisfy Pythagoras."
+    },
+    {
+     "text": "4 cm",
+     "distractorNote": "4 cm is 10 − 6, not the distance."
+    },
+    {
+     "text": "6 cm",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Distance = √(10² − 8²) = √36 = 6 cm.",
+   "keyConcept": "Perpendicular from the centre bisects the chord.",
+   "difficulty": 3
+  },
+  {
+   "id": "9-math-mcq-09-005",
+   "chapterNo": 9,
+   "chapterTitle": "Circles",
+   "topicTitle": "Chords and the centre",
+   "stem": "A chord of length 24 cm is 5 cm from the centre of a circle. The radius is",
+   "options": [
+    {
+     "text": "17 cm",
+     "distractorNote": "17 cm is 12 + 5."
+    },
+    {
+     "text": "13 cm",
+     "distractorNote": ""
+    },
+    {
+     "text": "19 cm",
+     "distractorNote": "19 cm is 24 − 5."
+    },
+    {
+     "text": "12 cm",
+     "distractorNote": "12 cm is half the chord."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "r = √(12² + 5²) = √169 = 13 cm.",
+   "keyConcept": "Radius, half-chord and distance form a right triangle.",
+   "difficulty": 3
+  },
+  {
+   "id": "9-math-mcq-09-006",
+   "chapterNo": 9,
+   "chapterTitle": "Circles",
+   "topicTitle": "Chords and the centre",
+   "stem": "Two equal chords AB and CD of a circle with centre O are such that ∠AOB = 70°. Then ∠COD is",
+   "options": [
+    {
+     "text": "140°",
+     "distractorNote": "140° is 2 × 70°."
+    },
+    {
+     "text": "35°",
+     "distractorNote": "35° is half of 70°."
+    },
+    {
+     "text": "70°",
+     "distractorNote": ""
+    },
+    {
+     "text": "110°",
+     "distractorNote": "110° is 180° − 70°."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "Equal chords subtend equal angles at the centre.",
+   "keyConcept": "Equal chords subtend equal angles at the centre.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-math-mcq-09-007",
+   "chapterNo": 9,
+   "chapterTitle": "Circles",
+   "topicTitle": "Chords and the centre",
+   "stem": "Chords of a circle that are at equal distances from the centre are",
+   "options": [
+    {
+     "text": "equal in length",
+     "distractorNote": ""
+    },
+    {
+     "text": "unequal in length",
+     "distractorNote": "Equal distance means equal length."
+    },
+    {
+     "text": "parallel to each other",
+     "distractorNote": "They need not be parallel."
+    },
+    {
+     "text": "diameters",
+     "distractorNote": "Diameters pass through the centre, at distance 0."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Chords equidistant from the centre are equal.",
+   "keyConcept": "Equal distance from the centre means equal chords.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-math-mcq-09-008",
+   "chapterNo": 9,
+   "chapterTitle": "Circles",
+   "topicTitle": "Angle at the centre",
+   "stem": "An arc subtends 100° at the centre of a circle. The angle it subtends at a point on the remaining part of the circle is",
+   "options": [
+    {
+     "text": "100°",
+     "distractorNote": "100° is the angle at the centre."
+    },
+    {
+     "text": "200°",
+     "distractorNote": "200° doubles the angle."
+    },
+    {
+     "text": "25°",
+     "distractorNote": "25° halves it twice."
+    },
+    {
+     "text": "50°",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "The angle at the centre is double the angle at the circumference.",
+   "keyConcept": "Angle at centre = 2 × angle on the circle.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-math-mcq-09-009",
+   "chapterNo": 9,
+   "chapterTitle": "Circles",
+   "topicTitle": "Angle at the centre",
+   "stem": "The angle in a semicircle is",
+   "options": [
+    {
+     "text": "60°",
+     "distractorNote": "60° is not related to the diameter."
+    },
+    {
+     "text": "90°",
+     "distractorNote": ""
+    },
+    {
+     "text": "45°",
+     "distractorNote": "45° is half of a right angle."
+    },
+    {
+     "text": "180°",
+     "distractorNote": "180° is the angle at the centre of the semicircle."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "The diameter subtends 180° at the centre, so half of it, 90°, at the circle.",
+   "keyConcept": "Angle in a semicircle = 90°.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-math-mcq-09-010",
+   "chapterNo": 9,
+   "chapterTitle": "Circles",
+   "topicTitle": "Angles in the same segment",
+   "stem": "C and D lie on the same arc of a circle through A and B. If ∠ACB = 42°, then ∠ADB is",
+   "options": [
+    {
+     "text": "84°",
+     "distractorNote": "84° is the angle at the centre."
+    },
+    {
+     "text": "48°",
+     "distractorNote": "48° is 90° − 42°."
+    },
+    {
+     "text": "42°",
+     "distractorNote": ""
+    },
+    {
+     "text": "138°",
+     "distractorNote": "138° is 180° − 42°."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "Angles in the same segment are equal.",
+   "keyConcept": "Angles in the same segment are equal.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-math-mcq-09-011",
+   "chapterNo": 9,
+   "chapterTitle": "Circles",
+   "topicTitle": "Angle at the centre",
+   "stem": "Chord AB subtends ∠AOB = 140° at centre O. The angle subtended at a point on the minor arc is",
+   "options": [
+    {
+     "text": "110°",
+     "distractorNote": ""
+    },
+    {
+     "text": "70°",
+     "distractorNote": "70° is the angle on the major arc."
+    },
+    {
+     "text": "140°",
+     "distractorNote": "140° is the angle at the centre."
+    },
+    {
+     "text": "220°",
+     "distractorNote": "220° is 360° − 140°."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "The angle on the major arc is 70°; the angle on the minor arc is 180° − 70° = 110°.",
+   "keyConcept": "The two segment angles are supplementary.",
+   "difficulty": 3
+  },
+  {
+   "id": "9-math-mcq-09-012",
+   "chapterNo": 9,
+   "chapterTitle": "Circles",
+   "topicTitle": "Cyclic quadrilaterals",
+   "stem": "In a cyclic quadrilateral ABCD, ∠A = 85°. Then ∠C is",
+   "options": [
+    {
+     "text": "85°",
+     "distractorNote": "Opposite angles are not equal in a cyclic quadrilateral."
+    },
+    {
+     "text": "105°",
+     "distractorNote": "105° is not 180° − 85°."
+    },
+    {
+     "text": "275°",
+     "distractorNote": "275° is 360° − 85°."
+    },
+    {
+     "text": "95°",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Opposite angles of a cyclic quadrilateral add up to 180°.",
+   "keyConcept": "Opposite angles of a cyclic quadrilateral are supplementary.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-math-mcq-09-013",
+   "chapterNo": 9,
+   "chapterTitle": "Circles",
+   "topicTitle": "Cyclic quadrilaterals",
+   "stem": "In cyclic quadrilateral ABCD, ∠A = (3x + 5)° and ∠C = (2x + 15)°. The measure of ∠A is",
+   "options": [
+    {
+     "text": "79°",
+     "distractorNote": "79° is ∠C."
+    },
+    {
+     "text": "101°",
+     "distractorNote": ""
+    },
+    {
+     "text": "32°",
+     "distractorNote": "32 is the value of x."
+    },
+    {
+     "text": "85°",
+     "distractorNote": "85° comes from the wrong equation 3x + 5 = 2x + 15."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Opposite angles are supplementary: 5x + 20 = 180, so x = 32 and ∠A = 101°.",
+   "keyConcept": "Use the supplementary property.",
+   "difficulty": 3
+  },
+  {
+   "id": "9-math-mcq-09-014",
+   "chapterNo": 9,
+   "chapterTitle": "Circles",
+   "topicTitle": "Cyclic quadrilaterals",
+   "stem": "ABCD is a cyclic quadrilateral and side BC is produced to E. If the exterior angle ∠DCE = 100°, then ∠BAD is",
+   "options": [
+    {
+     "text": "80°",
+     "distractorNote": "80° is the interior angle ∠BCD."
+    },
+    {
+     "text": "260°",
+     "distractorNote": "260° is 360° − 100°."
+    },
+    {
+     "text": "100°",
+     "distractorNote": ""
+    },
+    {
+     "text": "50°",
+     "distractorNote": "50° is half of 100°."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "The exterior angle of a cyclic quadrilateral equals the interior opposite angle, so ∠BAD = 100°.",
+   "keyConcept": "Exterior angle = interior opposite angle.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-math-mcq-09-015",
+   "chapterNo": 9,
+   "chapterTitle": "Circles",
+   "topicTitle": "Cyclic quadrilaterals",
+   "stem": "Every cyclic parallelogram is a",
+   "options": [
+    {
+     "text": "rectangle",
+     "distractorNote": ""
+    },
+    {
+     "text": "rhombus",
+     "distractorNote": "A cyclic rhombus must be a square, which is a special case."
+    },
+    {
+     "text": "kite",
+     "distractorNote": "A kite is not generally a parallelogram."
+    },
+    {
+     "text": "square",
+     "distractorNote": "Only if its adjacent sides are also equal."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Opposite angles are equal and supplementary, so each is 90°.",
+   "keyConcept": "Cyclic parallelogram has all angles 90°.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-math-mcq-09-016",
+   "chapterNo": 9,
+   "chapterTitle": "Circles",
+   "topicTitle": "Angle at the centre",
+   "stem": "A chord of a circle is equal to its radius. The angle it subtends at the centre is",
+   "options": [
+    {
+     "text": "30°",
+     "distractorNote": "30° is the angle on the major arc."
+    },
+    {
+     "text": "90°",
+     "distractorNote": "90° would need a chord √2 times the radius."
+    },
+    {
+     "text": "120°",
+     "distractorNote": "120° needs a chord √3 times the radius."
+    },
+    {
+     "text": "60°",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "The chord and two radii form an equilateral triangle, so each angle is 60°.",
+   "keyConcept": "Chord = radius gives an equilateral triangle.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-math-mcq-09-017",
+   "chapterNo": 9,
+   "chapterTitle": "Circles",
+   "topicTitle": "Angle at the centre",
+   "stem": "A chord of a circle equals its radius. The angle subtended by it at a point on the major arc is",
+   "options": [
+    {
+     "text": "60°",
+     "distractorNote": "60° is the angle at the centre."
+    },
+    {
+     "text": "30°",
+     "distractorNote": ""
+    },
+    {
+     "text": "120°",
+     "distractorNote": "120° is the angle on the minor arc."
+    },
+    {
+     "text": "150°",
+     "distractorNote": "150° is 180° − 30°."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "The angle at the centre is 60°, so the angle on the major arc is 30°.",
+   "keyConcept": "Angle on the circle is half of the angle at the centre.",
+   "difficulty": 3
+  },
+  {
+   "id": "9-math-mcq-09-018",
+   "chapterNo": 9,
+   "chapterTitle": "Circles",
+   "topicTitle": "Chords and the centre",
+   "stem": "The perpendicular from the centre of a circle to a chord",
+   "options": [
+    {
+     "text": "is equal to the chord",
+     "distractorNote": "These two lengths are not generally equal."
+    },
+    {
+     "text": "is parallel to the chord",
+     "distractorNote": "It is at right angles to the chord."
+    },
+    {
+     "text": "bisects the chord",
+     "distractorNote": ""
+    },
+    {
+     "text": "divides the chord in the ratio 1 : 2",
+     "distractorNote": "The two parts are equal."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "A perpendicular from the centre divides a chord into two equal halves.",
+   "keyConcept": "Perpendicular from centre bisects the chord.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-math-mcq-09-019",
+   "chapterNo": 9,
+   "chapterTitle": "Circles",
+   "topicTitle": "Chords and the centre",
+   "stem": "A circle has a diameter of 26 cm. A chord is 5 cm from the centre. The length of the chord is",
+   "options": [
+    {
+     "text": "24 cm",
+     "distractorNote": ""
+    },
+    {
+     "text": "12 cm",
+     "distractorNote": "12 cm is half the chord."
+    },
+    {
+     "text": "26 cm",
+     "distractorNote": "26 cm is the diameter."
+    },
+    {
+     "text": "20 cm",
+     "distractorNote": "20 cm does not satisfy Pythagoras."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Half-chord = √(13² − 5²) = 12 cm, so the chord is 24 cm.",
+   "keyConcept": "Chord = 2 × √(r² − d²).",
+   "difficulty": 3
+  },
+  {
+   "id": "9-math-mcq-09-020",
+   "chapterNo": 9,
+   "chapterTitle": "Circles",
+   "topicTitle": "Circles",
+   "stem": "Assertion (A): The angle in a semicircle is a right angle.\nReason (R): The angle subtended by an arc at the centre is double the angle it subtends at any point on the remaining part of the circle.",
+   "options": [
+    {
+     "text": "Both A and R are true and R is the correct explanation of A",
+     "distractorNote": ""
+    },
+    {
+     "text": "Both A and R are true but R is not the correct explanation of A",
+     "distractorNote": "R proves A: the arc has 180° at the centre, so 90° on the circle."
+    },
+    {
+     "text": "A is true but R is false",
+     "distractorNote": "A is true."
+    },
+    {
+     "text": "A is false but R is true",
+     "distractorNote": "A is true."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "A semicircle subtends 180° at the centre, so the angle in the semicircle is half of it, 90°.",
+   "keyConcept": "The angle in a semicircle is 90°.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-math-mcq-09-021",
+   "chapterNo": 9,
+   "chapterTitle": "Circles",
+   "topicTitle": "Cyclic quadrilaterals",
+   "stem": "Statement I: Equal chords of a circle subtend equal angles at the centre.\nStatement II: A circle can be drawn through any three points.\nStatement III: Opposite angles of a cyclic quadrilateral are supplementary.\nStatement IV: Angles in the same segment of a circle are equal.\nWhich statements are correct?",
+   "options": [
+    {
+     "text": "I, II and III only",
+     "distractorNote": "II fails for collinear points; IV is also correct."
+    },
+    {
+     "text": "II, III and IV",
+     "distractorNote": "II is false for collinear points, so I must be included."
+    },
+    {
+     "text": "I, II, III and IV",
+     "distractorNote": "Three collinear points do not lie on a circle."
+    },
+    {
+     "text": "I, III and IV only",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Three collinear points cannot lie on a circle, so II is false.",
+   "keyConcept": "Three non-collinear points are needed.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-math-mcq-10-001",
+   "chapterNo": 10,
+   "chapterTitle": "Heron's Formula",
+   "topicTitle": "Heron's formula",
+   "stem": "The semi-perimeter of a triangle with sides 13 cm, 14 cm and 15 cm is",
+   "options": [
+    {
+     "text": "42 cm",
+     "distractorNote": "42 cm is the perimeter."
+    },
+    {
+     "text": "21 cm",
+     "distractorNote": ""
+    },
+    {
+     "text": "14 cm",
+     "distractorNote": "14 cm is the middle side."
+    },
+    {
+     "text": "28 cm",
+     "distractorNote": "28 cm is twice a side."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "s = (13 + 14 + 15) ÷ 2 = 21 cm.",
+   "keyConcept": "s = (a + b + c)/2.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-math-mcq-10-002",
+   "chapterNo": 10,
+   "chapterTitle": "Heron's Formula",
+   "topicTitle": "Heron's formula",
+   "stem": "The area of a triangle with sides 13 cm, 14 cm and 15 cm is",
+   "options": [
+    {
+     "text": "42 cm²",
+     "distractorNote": "42 is the perimeter."
+    },
+    {
+     "text": "21 cm²",
+     "distractorNote": "21 is the semi-perimeter."
+    },
+    {
+     "text": "84 cm²",
+     "distractorNote": ""
+    },
+    {
+     "text": "91 cm²",
+     "distractorNote": "91 comes from a wrong product under the root."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "s = 21; area = √(21 × 8 × 7 × 6) = √7056 = 84 cm².",
+   "keyConcept": "Area = √(s(s − a)(s − b)(s − c)).",
+   "difficulty": 1
+  },
+  {
+   "id": "9-math-mcq-10-003",
+   "chapterNo": 10,
+   "chapterTitle": "Heron's Formula",
+   "topicTitle": "Heron's formula",
+   "stem": "The area of a triangle with sides 5 cm, 12 cm and 13 cm is",
+   "options": [
+    {
+     "text": "60 cm²",
+     "distractorNote": "60 omits the factor ½ for a right triangle."
+    },
+    {
+     "text": "65 cm²",
+     "distractorNote": "65 is 5 × 13."
+    },
+    {
+     "text": "15 cm²",
+     "distractorNote": "15 is the semi-perimeter."
+    },
+    {
+     "text": "30 cm²",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "s = 15; area = √(15 × 10 × 3 × 2) = √900 = 30 cm².",
+   "keyConcept": "Apply Heron's formula step by step.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-math-mcq-10-004",
+   "chapterNo": 10,
+   "chapterTitle": "Heron's Formula",
+   "topicTitle": "Equilateral triangle",
+   "stem": "The area of an equilateral triangle of side 8 cm is",
+   "options": [
+    {
+     "text": "32√3 cm²",
+     "distractorNote": "The factor ¼ is replaced with ½."
+    },
+    {
+     "text": "16√3 cm²",
+     "distractorNote": ""
+    },
+    {
+     "text": "64√3 cm²",
+     "distractorNote": "The area √3 a² is used without ÷ 4."
+    },
+    {
+     "text": "16 cm²",
+     "distractorNote": "The factor √3 is dropped."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Area = (√3/4) × 8² = (√3/4) × 64 = 16√3 cm².",
+   "keyConcept": "Area of an equilateral triangle = (√3/4)a².",
+   "difficulty": 1
+  },
+  {
+   "id": "9-math-mcq-10-005",
+   "chapterNo": 10,
+   "chapterTitle": "Heron's Formula",
+   "topicTitle": "Equilateral triangle",
+   "stem": "The area of an equilateral triangle is 36√3 cm². Its side is",
+   "options": [
+    {
+     "text": "6 cm",
+     "distractorNote": "6 is half of the side."
+    },
+    {
+     "text": "36 cm",
+     "distractorNote": "36 is the area without √3."
+    },
+    {
+     "text": "12 cm",
+     "distractorNote": ""
+    },
+    {
+     "text": "24 cm",
+     "distractorNote": "24 doubles the side."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "(√3/4)a² = 36√3, so a² = 144 and a = 12 cm.",
+   "keyConcept": "Solve (√3/4)a² for a.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-math-mcq-10-006",
+   "chapterNo": 10,
+   "chapterTitle": "Heron's Formula",
+   "topicTitle": "Heron's formula",
+   "stem": "The area of an isosceles triangle with sides 5 cm, 5 cm and 6 cm is",
+   "options": [
+    {
+     "text": "12 cm²",
+     "distractorNote": ""
+    },
+    {
+     "text": "15 cm²",
+     "distractorNote": "15 is the product 5 × 3 from a wrong height."
+    },
+    {
+     "text": "30 cm²",
+     "distractorNote": "30 omits the ½ and the height."
+    },
+    {
+     "text": "16 cm²",
+     "distractorNote": "16 is a guess close to the answer."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "s = 8; area = √(8 × 3 × 3 × 2) = √144 = 12 cm².",
+   "keyConcept": "Use Heron's formula for any triangle.",
+   "difficulty": 3
+  },
+  {
+   "id": "9-math-mcq-10-007",
+   "chapterNo": 10,
+   "chapterTitle": "Heron's Formula",
+   "topicTitle": "Heron's formula",
+   "stem": "An isosceles triangle has equal sides of 13 cm and a base of 10 cm. Its area is",
+   "options": [
+    {
+     "text": "65 cm²",
+     "distractorNote": "65 is 13 × 5."
+    },
+    {
+     "text": "120 cm²",
+     "distractorNote": "120 omits the factor ½."
+    },
+    {
+     "text": "130 cm²",
+     "distractorNote": "130 is 13 × 10."
+    },
+    {
+     "text": "60 cm²",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "s = 18; area = √(18 × 5 × 5 × 8) = √3600 = 60 cm².",
+   "keyConcept": "Heron's formula works for isosceles triangles too.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-math-mcq-10-008",
+   "chapterNo": 10,
+   "chapterTitle": "Heron's Formula",
+   "topicTitle": "Heron's formula",
+   "stem": "The perimeter of a triangle is 36 cm and its sides are in the ratio 3 : 4 : 5. Its area is",
+   "options": [
+    {
+     "text": "108 cm²",
+     "distractorNote": "108 omits the ½ in ½ × base × height."
+    },
+    {
+     "text": "54 cm²",
+     "distractorNote": ""
+    },
+    {
+     "text": "36 cm²",
+     "distractorNote": "36 is the perimeter."
+    },
+    {
+     "text": "72 cm²",
+     "distractorNote": "72 is 9 × 12 ÷ 1.5, a wrong use of the formula."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "The sides are 9, 12 and 15 cm. s = 18, so area = √(18 × 9 × 6 × 3) = 54 cm².",
+   "keyConcept": "Find the sides from the ratio first.",
+   "difficulty": 3
+  },
+  {
+   "id": "9-math-mcq-10-009",
+   "chapterNo": 10,
+   "chapterTitle": "Heron's Formula",
+   "topicTitle": "Heron's formula",
+   "stem": "A triangle has sides 7 cm, 24 cm and 25 cm. Its area is",
+   "options": [
+    {
+     "text": "168 cm²",
+     "distractorNote": "168 omits the ½."
+    },
+    {
+     "text": "175 cm²",
+     "distractorNote": "175 is 7 × 25."
+    },
+    {
+     "text": "84 cm²",
+     "distractorNote": ""
+    },
+    {
+     "text": "42 cm²",
+     "distractorNote": "42 is half of the correct area."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "s = 28; area = √(28 × 21 × 4 × 3) = √7056 = 84 cm².",
+   "keyConcept": "The triangle is right-angled, so area = ½ × 7 × 24 as well.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-math-mcq-10-010",
+   "chapterNo": 10,
+   "chapterTitle": "Heron's Formula",
+   "topicTitle": "Applications",
+   "stem": "A triangular field has sides 30 m, 40 m and 50 m. The cost of levelling it at ₹2 per m² is",
+   "options": [
+    {
+     "text": "₹1200",
+     "distractorNote": ""
+    },
+    {
+     "text": "₹600",
+     "distractorNote": "₹600 is the area, not the cost."
+    },
+    {
+     "text": "₹2400",
+     "distractorNote": "₹2400 doubles the area."
+    },
+    {
+     "text": "₹120",
+     "distractorNote": "₹120 is the perimeter in m."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Area = ½ × 30 × 40 = 600 m² (also by Heron), so the cost is 600 × 2 = ₹1200.",
+   "keyConcept": "Cost = area × rate.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-math-mcq-10-011",
+   "chapterNo": 10,
+   "chapterTitle": "Heron's Formula",
+   "topicTitle": "Applications",
+   "stem": "A triangular plot has sides 17 m, 25 m and 28 m. Its area is",
+   "options": [
+    {
+     "text": "420 m²",
+     "distractorNote": "420 omits the ½."
+    },
+    {
+     "text": "350 m²",
+     "distractorNote": "350 is a miscalculation of the product."
+    },
+    {
+     "text": "140 m²",
+     "distractorNote": "140 is the semi-perimeter times 4."
+    },
+    {
+     "text": "210 m²",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "s = 35; area = √(35 × 18 × 10 × 7) = √44100 = 210 m².",
+   "keyConcept": "Compute the semi-perimeter first.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-math-mcq-10-012",
+   "chapterNo": 10,
+   "chapterTitle": "Heron's Formula",
+   "topicTitle": "Quadrilaterals",
+   "stem": "In quadrilateral ABCD, diagonal AC = 5 cm. ΔABC has sides 3 cm, 4 cm, 5 cm and ΔACD has sides 5 cm, 12 cm, 13 cm. The area of ABCD is",
+   "options": [
+    {
+     "text": "30 cm²",
+     "distractorNote": "30 cm² is the area of ΔACD alone."
+    },
+    {
+     "text": "36 cm²",
+     "distractorNote": ""
+    },
+    {
+     "text": "6 cm²",
+     "distractorNote": "6 cm² is the area of ΔABC alone."
+    },
+    {
+     "text": "72 cm²",
+     "distractorNote": "72 doubles the sum."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Area = 6 + 30 = 36 cm².",
+   "keyConcept": "Split a quadrilateral into triangles.",
+   "difficulty": 3
+  },
+  {
+   "id": "9-math-mcq-10-013",
+   "chapterNo": 10,
+   "chapterTitle": "Heron's Formula",
+   "topicTitle": "Heron's formula",
+   "stem": "For the triangle with sides 13 cm, 14 cm and 15 cm, the altitude on the side of 14 cm is",
+   "options": [
+    {
+     "text": "6 cm",
+     "distractorNote": "6 cm divides the area by 14 without doubling."
+    },
+    {
+     "text": "14 cm",
+     "distractorNote": "14 cm is the base itself."
+    },
+    {
+     "text": "12 cm",
+     "distractorNote": ""
+    },
+    {
+     "text": "84 cm",
+     "distractorNote": "84 is the area, not a length."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "½ × 14 × h = 84, so h = 12 cm.",
+   "keyConcept": "Height = 2 × area ÷ base.",
+   "difficulty": 3
+  },
+  {
+   "id": "9-math-mcq-10-014",
+   "chapterNo": 10,
+   "chapterTitle": "Heron's Formula",
+   "topicTitle": "Quadrilaterals",
+   "stem": "A rhombus has side 5 cm and one diagonal 6 cm. Its area is",
+   "options": [
+    {
+     "text": "24 cm²",
+     "distractorNote": ""
+    },
+    {
+     "text": "12 cm²",
+     "distractorNote": "12 cm² is the area of only one triangle."
+    },
+    {
+     "text": "30 cm²",
+     "distractorNote": "30 is 5 × 6."
+    },
+    {
+     "text": "48 cm²",
+     "distractorNote": "48 doubles the correct area."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "The diagonal splits the rhombus into two triangles with sides 5, 5, 6 of area 12 cm² each; total 24 cm².",
+   "keyConcept": "Split a rhombus into two congruent triangles.",
+   "difficulty": 3
+  },
+  {
+   "id": "9-math-mcq-10-015",
+   "chapterNo": 10,
+   "chapterTitle": "Heron's Formula",
+   "topicTitle": "Quadrilaterals",
+   "stem": "A parallelogram has sides 10 cm and 17 cm and a diagonal of 21 cm. Its area is",
+   "options": [
+    {
+     "text": "84 cm²",
+     "distractorNote": "84 is the area of one triangle."
+    },
+    {
+     "text": "357 cm²",
+     "distractorNote": "357 is 17 × 21."
+    },
+    {
+     "text": "210 cm²",
+     "distractorNote": "210 is 10 × 21."
+    },
+    {
+     "text": "168 cm²",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Each triangle (10, 17, 21) has s = 24 and area 84 cm²; the parallelogram is 2 × 84 = 168 cm².",
+   "keyConcept": "A diagonal divides a parallelogram into congruent triangles.",
+   "difficulty": 3
+  },
+  {
+   "id": "9-math-mcq-10-016",
+   "chapterNo": 10,
+   "chapterTitle": "Heron's Formula",
+   "topicTitle": "Heron's formula",
+   "stem": "Heron's formula is especially useful for finding the area of a triangle when",
+   "options": [
+    {
+     "text": "only the height is known",
+     "distractorNote": "The base is also needed for ½ × b × h."
+    },
+    {
+     "text": "all three sides are known but the height is not",
+     "distractorNote": ""
+    },
+    {
+     "text": "only one angle is known",
+     "distractorNote": "Heron's formula uses sides."
+    },
+    {
+     "text": "the triangle is right-angled",
+     "distractorNote": "That case has a simpler formula."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "It needs only the three side lengths.",
+   "keyConcept": "Heron's formula uses only the sides.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-math-mcq-10-017",
+   "chapterNo": 10,
+   "chapterTitle": "Heron's Formula",
+   "topicTitle": "Heron's formula",
+   "stem": "A triangle has sides 9 cm, 10 cm and 17 cm. Its area is",
+   "options": [
+    {
+     "text": "72 cm²",
+     "distractorNote": "72 is double the correct area."
+    },
+    {
+     "text": "45 cm²",
+     "distractorNote": "45 is 9 × 10 ÷ 2."
+    },
+    {
+     "text": "36 cm²",
+     "distractorNote": ""
+    },
+    {
+     "text": "18 cm²",
+     "distractorNote": "18 is the semi-perimeter."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "s = 18; area = √(18 × 9 × 8 × 1) = √1296 = 36 cm².",
+   "keyConcept": "A small factor under the root can be 1.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-math-mcq-10-018",
+   "chapterNo": 10,
+   "chapterTitle": "Heron's Formula",
+   "topicTitle": "Heron's formula",
+   "stem": "Two sides of a triangle are 7 cm and 8 cm and its perimeter is 20 cm. Its area is",
+   "options": [
+    {
+     "text": "10√3 cm²",
+     "distractorNote": ""
+    },
+    {
+     "text": "30 cm²",
+     "distractorNote": "30 cm² is not √300; √300 = 10√3."
+    },
+    {
+     "text": "20√3 cm²",
+     "distractorNote": "20√3 is twice the correct answer."
+    },
+    {
+     "text": "10 cm²",
+     "distractorNote": "The √3 is dropped."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "The third side is 5 cm, s = 10, area = √(10 × 3 × 2 × 5) = √300 = 10√3 cm².",
+   "keyConcept": "Find the third side from the perimeter.",
+   "difficulty": 3
+  },
+  {
+   "id": "9-math-mcq-10-019",
+   "chapterNo": 10,
+   "chapterTitle": "Heron's Formula",
+   "topicTitle": "Heron's formula",
+   "stem": "Assertion (A): Heron's formula needs the height of the triangle.\nReason (R): Heron's formula uses only the three sides of the triangle.",
+   "options": [
+    {
+     "text": "Both A and R are true and R is the correct explanation of A",
+     "distractorNote": ""
+    },
+    {
+     "text": "Both A and R are true but R is not the correct explanation of A",
+     "distractorNote": ""
+    },
+    {
+     "text": "A is true but R is false",
+     "distractorNote": ""
+    },
+    {
+     "text": "A is false but R is true",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "The formula √(s(s − a)(s − b)(s − c)) uses the side lengths only.",
+   "keyConcept": "No height is needed for Heron's formula.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-math-mcq-10-020",
+   "chapterNo": 10,
+   "chapterTitle": "Heron's Formula",
+   "topicTitle": "Heron's formula",
+   "stem": "Statement I: s = (a + b + c)/2.\nStatement II: The area of an equilateral triangle of side a is (√3/4)a².\nStatement III: Heron's formula needs the altitude of the triangle.\nStatement IV: A triangle with sides 3 cm, 4 cm and 5 cm has area 6 cm².\nWhich statements are correct?",
+   "options": [
+    {
+     "text": "I and III only",
+     "distractorNote": "III is false and II, IV are true."
+    },
+    {
+     "text": "I, II and IV only",
+     "distractorNote": ""
+    },
+    {
+     "text": "II, III and IV",
+     "distractorNote": "III is false and I is true."
+    },
+    {
+     "text": "I, II, III and IV",
+     "distractorNote": "Heron's formula uses no altitude."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "III is false. For 3, 4, 5: s = 6 and area = √(6 × 3 × 2 × 1) = 6 cm².",
+   "keyConcept": "Heron's formula: sides only.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-math-mcq-11-001",
+   "chapterNo": 11,
+   "chapterTitle": "Surface Areas and Volumes",
+   "topicTitle": "Right circular cone",
+   "stem": "The curved surface area of a cone of base radius r and slant height l is",
+   "options": [
+    {
+     "text": "πr²",
+     "distractorNote": "πr² is the area of the base."
+    },
+    {
+     "text": "2πrl",
+     "distractorNote": "2πrl is the curved surface of a cylinder."
+    },
+    {
+     "text": "πrl",
+     "distractorNote": ""
+    },
+    {
+     "text": "πr(l + r)",
+     "distractorNote": "This is the total surface area."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "The curved surface of a cone is a sector with area πrl.",
+   "keyConcept": "CSA of a cone = πrl.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-math-mcq-11-002",
+   "chapterNo": 11,
+   "chapterTitle": "Surface Areas and Volumes",
+   "topicTitle": "Right circular cone",
+   "stem": "A cone has base radius 7 cm and slant height 10 cm. Its curved surface area (use π = 22/7) is",
+   "options": [
+    {
+     "text": "220 cm²",
+     "distractorNote": ""
+    },
+    {
+     "text": "154 cm²",
+     "distractorNote": "154 cm² is the base area πr²."
+    },
+    {
+     "text": "374 cm²",
+     "distractorNote": "374 cm² is the total surface area."
+    },
+    {
+     "text": "70 cm²",
+     "distractorNote": "70 cm² is r × l without π."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "CSA = πrl = (22/7) × 7 × 10 = 220 cm².",
+   "keyConcept": "CSA = πrl.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-math-mcq-11-003",
+   "chapterNo": 11,
+   "chapterTitle": "Surface Areas and Volumes",
+   "topicTitle": "Right circular cone",
+   "stem": "A cone has base radius 6 cm and height 8 cm. Its slant height is",
+   "options": [
+    {
+     "text": "14 cm",
+     "distractorNote": "14 cm is the sum of r and h."
+    },
+    {
+     "text": "2 cm",
+     "distractorNote": "2 cm is the difference of r and h."
+    },
+    {
+     "text": "100 cm",
+     "distractorNote": "100 cm² is l², not l."
+    },
+    {
+     "text": "10 cm",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "l = √(r² + h²) = √(36 + 64) = 10 cm.",
+   "keyConcept": "l² = r² + h².",
+   "difficulty": 1
+  },
+  {
+   "id": "9-math-mcq-11-004",
+   "chapterNo": 11,
+   "chapterTitle": "Surface Areas and Volumes",
+   "topicTitle": "Right circular cone",
+   "stem": "A cone has radius 7 cm and height 24 cm. Its total surface area (π = 22/7) is",
+   "options": [
+    {
+     "text": "550 cm²",
+     "distractorNote": "550 cm² is the curved surface area only."
+    },
+    {
+     "text": "704 cm²",
+     "distractorNote": ""
+    },
+    {
+     "text": "154 cm²",
+     "distractorNote": "154 cm² is the base area only."
+    },
+    {
+     "text": "1100 cm²",
+     "distractorNote": "1100 cm² is twice the curved surface area."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "l = √(49 + 576) = 25 cm. TSA = πr(l + r) = (22/7) × 7 × 32 = 704 cm².",
+   "keyConcept": "TSA = πr(l + r).",
+   "difficulty": 2
+  },
+  {
+   "id": "9-math-mcq-11-005",
+   "chapterNo": 11,
+   "chapterTitle": "Surface Areas and Volumes",
+   "topicTitle": "Right circular cone",
+   "stem": "A cone has radius 3 cm and height 7 cm. Its volume (π = 22/7) is",
+   "options": [
+    {
+     "text": "198 cm³",
+     "distractorNote": "198 cm³ forgets the factor ⅓."
+    },
+    {
+     "text": "22 cm³",
+     "distractorNote": "22 cm³ is just the value of π × 7, ignoring the rest."
+    },
+    {
+     "text": "66 cm³",
+     "distractorNote": ""
+    },
+    {
+     "text": "132 cm³",
+     "distractorNote": "132 cm³ is twice the answer."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "V = ⅓πr²h = ⅓ × (22/7) × 9 × 7 = 66 cm³.",
+   "keyConcept": "Volume of a cone = ⅓πr²h.",
+   "difficulty": 3
+  },
+  {
+   "id": "9-math-mcq-11-006",
+   "chapterNo": 11,
+   "chapterTitle": "Surface Areas and Volumes",
+   "topicTitle": "Right circular cone",
+   "stem": "A cone has radius 7 cm and height 12 cm. Its volume (π = 22/7) is",
+   "options": [
+    {
+     "text": "616 cm³",
+     "distractorNote": ""
+    },
+    {
+     "text": "1848 cm³",
+     "distractorNote": "1848 cm³ forgets the factor ⅓."
+    },
+    {
+     "text": "308 cm³",
+     "distractorNote": "308 cm³ is half of the answer."
+    },
+    {
+     "text": "154 cm³",
+     "distractorNote": "154 cm³ is the base area."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "V = ⅓ × (22/7) × 49 × 12 = 616 cm³.",
+   "keyConcept": "Volume of a cone = ⅓πr²h.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-math-mcq-11-007",
+   "chapterNo": 11,
+   "chapterTitle": "Surface Areas and Volumes",
+   "topicTitle": "Right circular cone",
+   "stem": "The slant height of a cone is 13 cm and its radius is 5 cm. Its volume in terms of π is",
+   "options": [
+    {
+     "text": "300π cm³",
+     "distractorNote": "300π forgets the factor ⅓."
+    },
+    {
+     "text": "65π cm³",
+     "distractorNote": "65π uses the slant height l instead of h."
+    },
+    {
+     "text": "325π/3 cm³",
+     "distractorNote": "325π/3 uses l instead of the height 12 cm."
+    },
+    {
+     "text": "100π cm³",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "h = √(169 − 25) = 12 cm. V = ⅓π(25)(12) = 100π cm³.",
+   "keyConcept": "Use the height, not the slant height, for volume.",
+   "difficulty": 3
+  },
+  {
+   "id": "9-math-mcq-11-008",
+   "chapterNo": 11,
+   "chapterTitle": "Surface Areas and Volumes",
+   "topicTitle": "Right circular cone",
+   "stem": "The radius of a cone is doubled and its height is unchanged. Its volume becomes",
+   "options": [
+    {
+     "text": "2 times",
+     "distractorNote": "The volume depends on r²."
+    },
+    {
+     "text": "4 times",
+     "distractorNote": ""
+    },
+    {
+     "text": "8 times",
+     "distractorNote": "8 times applies when both r and h double."
+    },
+    {
+     "text": "3 times",
+     "distractorNote": "There is no factor of 3."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "V = ⅓πr²h, and r² becomes (2r)² = 4r².",
+   "keyConcept": "V is proportional to r².",
+   "difficulty": 2
+  },
+  {
+   "id": "9-math-mcq-11-009",
+   "chapterNo": 11,
+   "chapterTitle": "Surface Areas and Volumes",
+   "topicTitle": "Right circular cone",
+   "stem": "A conical tent has base radius 7 m and height 24 m. The cost of canvas for its curved surface at ₹10 per m² (π = 22/7) is",
+   "options": [
+    {
+     "text": "₹7040",
+     "distractorNote": "₹7040 uses the total surface area."
+    },
+    {
+     "text": "₹550",
+     "distractorNote": "₹550 is the area, not the cost."
+    },
+    {
+     "text": "₹5500",
+     "distractorNote": ""
+    },
+    {
+     "text": "₹11000",
+     "distractorNote": "₹11000 doubles the area."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "l = 25 m, CSA = (22/7) × 7 × 25 = 550 m², so the cost is 550 × 10 = ₹5500.",
+   "keyConcept": "Cost = area × rate.",
+   "difficulty": 3
+  },
+  {
+   "id": "9-math-mcq-11-010",
+   "chapterNo": 11,
+   "chapterTitle": "Surface Areas and Volumes",
+   "topicTitle": "Sphere",
+   "stem": "The surface area of a sphere of radius 3.5 cm (π = 22/7) is",
+   "options": [
+    {
+     "text": "154 cm²",
+     "distractorNote": ""
+    },
+    {
+     "text": "38.5 cm²",
+     "distractorNote": "38.5 cm² is πr², one fourth of the answer."
+    },
+    {
+     "text": "77 cm²",
+     "distractorNote": "77 cm² is 2πr²."
+    },
+    {
+     "text": "616 cm²",
+     "distractorNote": "616 cm² is the area for radius 7 cm."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "4πr² = 4 × (22/7) × 12.25 = 154 cm².",
+   "keyConcept": "Surface area of a sphere = 4πr².",
+   "difficulty": 1
+  },
+  {
+   "id": "9-math-mcq-11-011",
+   "chapterNo": 11,
+   "chapterTitle": "Surface Areas and Volumes",
+   "topicTitle": "Sphere",
+   "stem": "The surface area of a sphere is 616 cm². Its radius (π = 22/7) is",
+   "options": [
+    {
+     "text": "14 cm",
+     "distractorNote": "14 cm is the diameter."
+    },
+    {
+     "text": "3.5 cm",
+     "distractorNote": "3.5 cm gives surface area 154 cm²."
+    },
+    {
+     "text": "28 cm",
+     "distractorNote": "28 cm results from not taking a square root."
+    },
+    {
+     "text": "7 cm",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "4πr² = 616 gives r² = 49, so r = 7 cm.",
+   "keyConcept": "Solve 4πr² = area for r.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-math-mcq-11-012",
+   "chapterNo": 11,
+   "chapterTitle": "Surface Areas and Volumes",
+   "topicTitle": "Sphere",
+   "stem": "The volume of a sphere of radius 10.5 cm (π = 22/7) is",
+   "options": [
+    {
+     "text": "1617 cm³",
+     "distractorNote": "1617 cm³ forgets the factor 4."
+    },
+    {
+     "text": "4851 cm³",
+     "distractorNote": ""
+    },
+    {
+     "text": "14553 cm³",
+     "distractorNote": "14553 cm³ multiplies by 4 but forgets ⅓."
+    },
+    {
+     "text": "2425.5 cm³",
+     "distractorNote": "2425.5 cm³ is half the answer."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "V = (4/3)(22/7)(10.5)³ = 4851 cm³.",
+   "keyConcept": "Volume of a sphere = (4/3)πr³.",
+   "difficulty": 3
+  },
+  {
+   "id": "9-math-mcq-11-013",
+   "chapterNo": 11,
+   "chapterTitle": "Surface Areas and Volumes",
+   "topicTitle": "Sphere",
+   "stem": "The radii of two spheres are in the ratio 1 : 2. The ratio of their volumes is",
+   "options": [
+    {
+     "text": "1 : 2",
+     "distractorNote": "The volume depends on r³, not r."
+    },
+    {
+     "text": "1 : 4",
+     "distractorNote": "1 : 4 is the ratio of surface areas."
+    },
+    {
+     "text": "1 : 8",
+     "distractorNote": ""
+    },
+    {
+     "text": "1 : 6",
+     "distractorNote": "1 : 6 is the ratio of the sum of the radii."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "Volumes are in the ratio r₁³ : r₂³ = 1 : 8.",
+   "keyConcept": "Volume scales as the cube of the radius.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-math-mcq-11-014",
+   "chapterNo": 11,
+   "chapterTitle": "Surface Areas and Volumes",
+   "topicTitle": "Sphere",
+   "stem": "The radii of two spheres are in the ratio 2 : 3. The ratio of their surface areas is",
+   "options": [
+    {
+     "text": "4 : 9",
+     "distractorNote": ""
+    },
+    {
+     "text": "2 : 3",
+     "distractorNote": "This is the ratio of the radii."
+    },
+    {
+     "text": "8 : 27",
+     "distractorNote": "This is the ratio of the volumes."
+    },
+    {
+     "text": "4 : 6",
+     "distractorNote": "The radius is squared in only one term."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Surface areas are in the ratio 2² : 3² = 4 : 9.",
+   "keyConcept": "Surface area scales as the square of the radius.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-math-mcq-11-015",
+   "chapterNo": 11,
+   "chapterTitle": "Surface Areas and Volumes",
+   "topicTitle": "Sphere",
+   "stem": "The radius of a sphere is halved. Its surface area becomes",
+   "options": [
+    {
+     "text": "one-half",
+     "distractorNote": "The area depends on r²."
+    },
+    {
+     "text": "one-eighth",
+     "distractorNote": "One-eighth applies to volume."
+    },
+    {
+     "text": "one-third",
+     "distractorNote": "There is no factor of 3."
+    },
+    {
+     "text": "one-fourth",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "4π(r/2)² = πr², which is ¼ of 4πr².",
+   "keyConcept": "Surface area varies as r².",
+   "difficulty": 2
+  },
+  {
+   "id": "9-math-mcq-11-016",
+   "chapterNo": 11,
+   "chapterTitle": "Surface Areas and Volumes",
+   "topicTitle": "Hemisphere",
+   "stem": "The volume of a hemisphere of radius 3 cm is",
+   "options": [
+    {
+     "text": "36π cm³",
+     "distractorNote": "36π cm³ is the volume of a full sphere."
+    },
+    {
+     "text": "18π cm³",
+     "distractorNote": ""
+    },
+    {
+     "text": "27π cm³",
+     "distractorNote": "27π cm³ is πr³."
+    },
+    {
+     "text": "9π cm³",
+     "distractorNote": "9π cm³ is πr²."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "V = (2/3)π(3)³ = 18π cm³.",
+   "keyConcept": "Volume of a hemisphere = (2/3)πr³.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-math-mcq-11-017",
+   "chapterNo": 11,
+   "chapterTitle": "Surface Areas and Volumes",
+   "topicTitle": "Hemisphere",
+   "stem": "The total surface area of a solid hemisphere of radius 7 cm (π = 22/7) is",
+   "options": [
+    {
+     "text": "308 cm²",
+     "distractorNote": "308 cm² is the curved surface area only."
+    },
+    {
+     "text": "616 cm²",
+     "distractorNote": "616 cm² is the surface area of a full sphere."
+    },
+    {
+     "text": "462 cm²",
+     "distractorNote": ""
+    },
+    {
+     "text": "154 cm²",
+     "distractorNote": "154 cm² is the area of the flat base."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "TSA = 3πr² = 3 × (22/7) × 49 = 462 cm².",
+   "keyConcept": "TSA of a hemisphere = 3πr².",
+   "difficulty": 2
+  },
+  {
+   "id": "9-math-mcq-11-018",
+   "chapterNo": 11,
+   "chapterTitle": "Surface Areas and Volumes",
+   "topicTitle": "Hemisphere",
+   "stem": "The volume of a hemispherical bowl of radius 21 cm (π = 22/7) is",
+   "options": [
+    {
+     "text": "19404 cm³",
+     "distractorNote": ""
+    },
+    {
+     "text": "38808 cm³",
+     "distractorNote": "38808 cm³ is the volume of a full sphere."
+    },
+    {
+     "text": "9702 cm³",
+     "distractorNote": "9702 cm³ is half the correct value."
+    },
+    {
+     "text": "29106 cm³",
+     "distractorNote": "29106 cm³ is πr³ alone."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "V = (2/3)(22/7)(21)³ = 19404 cm³.",
+   "keyConcept": "Volume of a hemisphere = (2/3)πr³.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-math-mcq-11-019",
+   "chapterNo": 11,
+   "chapterTitle": "Surface Areas and Volumes",
+   "topicTitle": "Melting and recasting",
+   "stem": "A solid metal sphere of radius 3 cm is melted and recast into a cone of base radius 3 cm. The height of the cone is",
+   "options": [
+    {
+     "text": "4 cm",
+     "distractorNote": "4 cm is (4/3) × 3, using only part of the volume equation."
+    },
+    {
+     "text": "9 cm",
+     "distractorNote": "9 cm is r², with the formula applied wrongly."
+    },
+    {
+     "text": "36 cm",
+     "distractorNote": "36 cm forgets the factor ⅓ in the cone volume."
+    },
+    {
+     "text": "12 cm",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "(4/3)π(27) = (1/3)π(9)h gives 36π = 3πh, so h = 12 cm.",
+   "keyConcept": "Volume remains unchanged on melting.",
+   "difficulty": 3
+  },
+  {
+   "id": "9-math-mcq-11-020",
+   "chapterNo": 11,
+   "chapterTitle": "Surface Areas and Volumes",
+   "topicTitle": "Melting and recasting",
+   "stem": "A solid sphere of radius 6 cm is melted and recast into small spheres of radius 1.5 cm. The number of small spheres is",
+   "options": [
+    {
+     "text": "16",
+     "distractorNote": "16 is the square of the ratio of radii."
+    },
+    {
+     "text": "64",
+     "distractorNote": ""
+    },
+    {
+     "text": "4",
+     "distractorNote": "4 is the ratio of the radii."
+    },
+    {
+     "text": "8",
+     "distractorNote": "8 is the cube of ratio 2."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Number = (6/1.5)³ = 4³ = 64.",
+   "keyConcept": "Compare volumes, not radii.",
+   "difficulty": 3
+  },
+  {
+   "id": "9-math-mcq-11-021",
+   "chapterNo": 11,
+   "chapterTitle": "Surface Areas and Volumes",
+   "topicTitle": "Cones and spheres",
+   "stem": "Assertion (A): If the radius of a sphere is doubled, its volume is doubled.\nReason (R): The volume of a sphere is proportional to the cube of its radius.",
+   "options": [
+    {
+     "text": "Both A and R are true and R is the correct explanation of A",
+     "distractorNote": ""
+    },
+    {
+     "text": "Both A and R are true but R is not the correct explanation of A",
+     "distractorNote": ""
+    },
+    {
+     "text": "A is true but R is false",
+     "distractorNote": ""
+    },
+    {
+     "text": "A is false but R is true",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "(2r)³ = 8r³, so the volume becomes 8 times, not 2 times.",
+   "keyConcept": "Volume of a sphere ∝ r³.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-math-mcq-11-022",
+   "chapterNo": 11,
+   "chapterTitle": "Surface Areas and Volumes",
+   "topicTitle": "Sphere",
+   "stem": "Statement I: The surface area of a sphere is 4πr².\nStatement II: The total surface area of a solid hemisphere is 3πr².\nStatement III: The volume of a cone is πr²h.\nStatement IV: The volume of a sphere is (4/3)πr³.\nWhich statements are correct?",
+   "options": [
+    {
+     "text": "II, III and IV",
+     "distractorNote": "The cone volume needs the factor ⅓, so III is false."
+    },
+    {
+     "text": "I and III only",
+     "distractorNote": "III is false; II and IV are true."
+    },
+    {
+     "text": "I, II and IV only",
+     "distractorNote": ""
+    },
+    {
+     "text": "I, II, III and IV",
+     "distractorNote": "III lacks the factor ⅓."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "The volume of a cone is ⅓πr²h, so III is false.",
+   "keyConcept": "Memorise the formulae with their factors.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-math-mcq-12-001",
+   "chapterNo": 12,
+   "chapterTitle": "Statistics",
+   "topicTitle": "Collection of data",
+   "stem": "Data collected by an investigator directly through a survey of her own is called",
+   "options": [
+    {
+     "text": "primary data",
+     "distractorNote": ""
+    },
+    {
+     "text": "secondary data",
+     "distractorNote": "Secondary data is taken from existing sources."
+    },
+    {
+     "text": "grouped data",
+     "distractorNote": "Grouping is a way of presenting data."
+    },
+    {
+     "text": "raw average",
+     "distractorNote": "This is not a type of data."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Data gathered first-hand by the investigator is primary data.",
+   "keyConcept": "Primary data is collected first-hand.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-math-mcq-12-002",
+   "chapterNo": 12,
+   "chapterTitle": "Statistics",
+   "topicTitle": "Collection of data",
+   "stem": "A student uses figures from a government publication for a project. These data are",
+   "options": [
+    {
+     "text": "primary data",
+     "distractorNote": "She did not collect them herself."
+    },
+    {
+     "text": "secondary data",
+     "distractorNote": ""
+    },
+    {
+     "text": "class marks",
+     "distractorNote": "Class marks belong to grouped tables."
+    },
+    {
+     "text": "raw frequency",
+     "distractorNote": "This is not a type of data."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Data taken from an existing published source are secondary data.",
+   "keyConcept": "Secondary data come from existing sources.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-math-mcq-12-003",
+   "chapterNo": 12,
+   "chapterTitle": "Statistics",
+   "topicTitle": "Presentation of data",
+   "stem": "The range of the data 12, 7, 25, 18, 9, 30 is",
+   "options": [
+    {
+     "text": "37",
+     "distractorNote": "37 is the sum of the extremes."
+    },
+    {
+     "text": "18",
+     "distractorNote": "18 is not the highest minus the lowest."
+    },
+    {
+     "text": "23",
+     "distractorNote": ""
+    },
+    {
+     "text": "21",
+     "distractorNote": "21 is not the highest minus the lowest."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "Range = highest − lowest = 30 − 7 = 23.",
+   "keyConcept": "Range = maximum − minimum.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-math-mcq-12-004",
+   "chapterNo": 12,
+   "chapterTitle": "Statistics",
+   "topicTitle": "Presentation of data",
+   "stem": "The class mark of the class interval 20-30 is",
+   "options": [
+    {
+     "text": "25",
+     "distractorNote": ""
+    },
+    {
+     "text": "10",
+     "distractorNote": "10 is the width of the class."
+    },
+    {
+     "text": "50",
+     "distractorNote": "50 is the sum of the limits."
+    },
+    {
+     "text": "20",
+     "distractorNote": "20 is the lower limit."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Class mark = (20 + 30) ÷ 2 = 25.",
+   "keyConcept": "Class mark is the midpoint of the class.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-math-mcq-12-005",
+   "chapterNo": 12,
+   "chapterTitle": "Statistics",
+   "topicTitle": "Presentation of data",
+   "stem": "The class size (width) of the class interval 35-55 is",
+   "options": [
+    {
+     "text": "90",
+     "distractorNote": "90 is the sum of the limits."
+    },
+    {
+     "text": "45",
+     "distractorNote": "45 is the class mark."
+    },
+    {
+     "text": "35",
+     "distractorNote": "35 is the lower limit."
+    },
+    {
+     "text": "20",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Class width = upper limit − lower limit = 55 − 35 = 20.",
+   "keyConcept": "Width = upper limit − lower limit.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-math-mcq-12-006",
+   "chapterNo": 12,
+   "chapterTitle": "Statistics",
+   "topicTitle": "Presentation of data",
+   "stem": "The frequencies of five classes are 4, 8, x, 6 and 2. If the total number of observations is 30, then x is",
+   "options": [
+    {
+     "text": "8",
+     "distractorNote": "8 is the frequency of the second class."
+    },
+    {
+     "text": "10",
+     "distractorNote": ""
+    },
+    {
+     "text": "12",
+     "distractorNote": "12 comes from a wrong subtraction."
+    },
+    {
+     "text": "20",
+     "distractorNote": "20 is the sum of the other frequencies."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "4 + 8 + x + 6 + 2 = 30, so x = 10.",
+   "keyConcept": "Sum of frequencies = total observations.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-math-mcq-12-007",
+   "chapterNo": 12,
+   "chapterTitle": "Statistics",
+   "topicTitle": "Histogram",
+   "stem": "In a histogram with classes of unequal widths, the area of each rectangle is proportional to",
+   "options": [
+    {
+     "text": "the class mark",
+     "distractorNote": "The class mark fixes position, not size."
+    },
+    {
+     "text": "the lower limit of the class",
+     "distractorNote": "The lower limit is unrelated to the size."
+    },
+    {
+     "text": "the frequency of the class",
+     "distractorNote": ""
+    },
+    {
+     "text": "the width of the class alone",
+     "distractorNote": "Width alone ignores the frequency."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "Area = width × height; for unequal widths, the heights are adjusted so that the area stays proportional to the frequency.",
+   "keyConcept": "Area is proportional to frequency.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-math-mcq-12-008",
+   "chapterNo": 12,
+   "chapterTitle": "Statistics",
+   "topicTitle": "Histogram",
+   "stem": "The classes 0-10 and 10-30 have frequencies 5 and 12. Taking 10 as the minimum class width, the adjusted frequency of 10-30 is",
+   "options": [
+    {
+     "text": "6",
+     "distractorNote": ""
+    },
+    {
+     "text": "12",
+     "distractorNote": "12 is the original frequency."
+    },
+    {
+     "text": "24",
+     "distractorNote": "24 multiplies instead of dividing."
+    },
+    {
+     "text": "3",
+     "distractorNote": "3 halves the answer twice."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Adjusted frequency = 12 × (10 ÷ 20) = 6.",
+   "keyConcept": "Adjusted frequency = f × (minimum width ÷ class width).",
+   "difficulty": 3
+  },
+  {
+   "id": "9-math-mcq-12-009",
+   "chapterNo": 12,
+   "chapterTitle": "Statistics",
+   "topicTitle": "Histogram",
+   "stem": "Which feature distinguishes a histogram from a bar graph?",
+   "options": [
+    {
+     "text": "The bars have unequal widths.",
+     "distractorNote": "Both can have equal width."
+    },
+    {
+     "text": "It shows only qualitative data.",
+     "distractorNote": "A histogram shows continuous data."
+    },
+    {
+     "text": "The bars are always the same height.",
+     "distractorNote": "Heights depend on frequencies."
+    },
+    {
+     "text": "The rectangles have no gaps between them.",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "A histogram is for continuous classes, so the rectangles touch.",
+   "keyConcept": "Histogram: touching rectangles.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-math-mcq-12-010",
+   "chapterNo": 12,
+   "chapterTitle": "Statistics",
+   "topicTitle": "Bar graph",
+   "stem": "In a bar graph, the bars are drawn with",
+   "options": [
+    {
+     "text": "equal heights",
+     "distractorNote": "Heights depend on the values."
+    },
+    {
+     "text": "equal width and equal spacing",
+     "distractorNote": ""
+    },
+    {
+     "text": "unequal widths",
+     "distractorNote": "Widths must be uniform."
+    },
+    {
+     "text": "no gaps between them",
+     "distractorNote": "Gaps are used between bars."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Uniform width and spacing keep the comparison fair.",
+   "keyConcept": "Bars have uniform width and spacing.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-math-mcq-12-011",
+   "chapterNo": 12,
+   "chapterTitle": "Statistics",
+   "topicTitle": "Frequency polygon",
+   "stem": "Classes of zero frequency are added at both ends of a frequency polygon so that",
+   "options": [
+    {
+     "text": "the total frequency becomes zero",
+     "distractorNote": "The total frequency does not change."
+    },
+    {
+     "text": "the histogram gets two more bars",
+     "distractorNote": "The polygon can be drawn without a histogram."
+    },
+    {
+     "text": "the polygon starts and ends on the horizontal axis",
+     "distractorNote": ""
+    },
+    {
+     "text": "the class marks become equal",
+     "distractorNote": "Class marks stay different."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "The added classes with frequency 0 take the polygon to the axis at both ends.",
+   "keyConcept": "Polygons close on the axis.",
+   "difficulty": 3
+  },
+  {
+   "id": "9-math-mcq-12-012",
+   "chapterNo": 12,
+   "chapterTitle": "Statistics",
+   "topicTitle": "Presentation of data",
+   "stem": "The class marks of a distribution are 15, 25, 35 and 45. The class interval with class mark 35 is",
+   "options": [
+    {
+     "text": "30-40",
+     "distractorNote": ""
+    },
+    {
+     "text": "25-35",
+     "distractorNote": "25-35 has class mark 30."
+    },
+    {
+     "text": "35-45",
+     "distractorNote": "35-45 has class mark 40."
+    },
+    {
+     "text": "30-35",
+     "distractorNote": "30-35 has class mark 32.5."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "The width is 10, so the interval is 35 ± 5, that is, 30-40.",
+   "keyConcept": "Class limits are class mark ± half the width.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-math-mcq-12-013",
+   "chapterNo": 12,
+   "chapterTitle": "Statistics",
+   "topicTitle": "Presentation of data",
+   "stem": "Marks of 50 students: 0-10: 4, 10-20: 6, 20-30: 15, 30-40: 9, 40-50: 16. The number of students scoring less than 30 is",
+   "options": [
+    {
+     "text": "15",
+     "distractorNote": "15 is the frequency of 20-30 only."
+    },
+    {
+     "text": "21",
+     "distractorNote": "21 is the sum of 6 and 15."
+    },
+    {
+     "text": "34",
+     "distractorNote": "34 includes the class 30-40."
+    },
+    {
+     "text": "25",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "4 + 6 + 15 = 25.",
+   "keyConcept": "Add frequencies of the required classes.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-math-mcq-12-014",
+   "chapterNo": 12,
+   "chapterTitle": "Statistics",
+   "topicTitle": "Presentation of data",
+   "stem": "Marks of 50 students: 0-20: 10, 20-40: 15, 40-60: 12, 60-80: 8, 80-100: 5. The number of students who scored 60 or more is",
+   "options": [
+    {
+     "text": "25",
+     "distractorNote": "25 is the number below 40."
+    },
+    {
+     "text": "13",
+     "distractorNote": ""
+    },
+    {
+     "text": "20",
+     "distractorNote": "20 includes the class 40-60."
+    },
+    {
+     "text": "8",
+     "distractorNote": "8 omits the class 80-100."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "8 + 5 = 13.",
+   "keyConcept": "Add frequencies of classes at or above 60.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-math-mcq-12-015",
+   "chapterNo": 12,
+   "chapterTitle": "Statistics",
+   "topicTitle": "Histogram",
+   "stem": "The graph best suited to show a continuous grouped frequency distribution is a",
+   "options": [
+    {
+     "text": "bar graph",
+     "distractorNote": "A bar graph is for discrete categories."
+    },
+    {
+     "text": "pictograph",
+     "distractorNote": "A pictograph shows items with symbols."
+    },
+    {
+     "text": "histogram",
+     "distractorNote": ""
+    },
+    {
+     "text": "number line",
+     "distractorNote": "A number line is not a data graph."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "The class intervals are continuous, so a histogram is used.",
+   "keyConcept": "Histogram = continuous classes.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-math-mcq-12-016",
+   "chapterNo": 12,
+   "chapterTitle": "Statistics",
+   "topicTitle": "Statistics",
+   "stem": "Assertion (A): The range of data with highest value 40 and lowest value 15 is 25.\nReason (R): Range = highest value − lowest value.",
+   "options": [
+    {
+     "text": "Both A and R are true and R is the correct explanation of A",
+     "distractorNote": ""
+    },
+    {
+     "text": "Both A and R are true but R is not the correct explanation of A",
+     "distractorNote": "R is the rule used to get 40 − 15 = 25."
+    },
+    {
+     "text": "A is true but R is false",
+     "distractorNote": "A is true."
+    },
+    {
+     "text": "A is false but R is true",
+     "distractorNote": "A is true."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Range = 40 − 15 = 25.",
+   "keyConcept": "Range = max − min.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-math-mcq-12-017",
+   "chapterNo": 12,
+   "chapterTitle": "Statistics",
+   "topicTitle": "Presentation of data",
+   "stem": "Statement I: The class mark is the mid-point of a class interval.\nStatement II: The rectangles of a histogram are drawn with gaps between them.\nStatement III: A frequency polygon is drawn by plotting class marks against frequencies and joining the points.\nStatement IV: Range = highest value − lowest value.\nWhich statements are correct?",
+   "options": [
+    {
+     "text": "I, II and III only",
+     "distractorNote": "II is false: the rectangles touch."
+    },
+    {
+     "text": "II and IV only",
+     "distractorNote": "I and III are also correct."
+    },
+    {
+     "text": "I, II, III and IV",
+     "distractorNote": "Histogram rectangles have no gaps."
+    },
+    {
+     "text": "I, III and IV only",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "II is false because a histogram's rectangles touch each other.",
+   "keyConcept": "Histogram rectangles touch.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-math-mcq-12-018",
+   "chapterNo": 12,
+   "chapterTitle": "Statistics",
+   "topicTitle": "Presentation of data",
+   "stem": "A frequency distribution has classes of equal width 5, the first class being 10-15. The class mark of the fourth class is",
+   "options": [
+    {
+     "text": "25",
+     "distractorNote": "25 is the lower limit of the fourth class."
+    },
+    {
+     "text": "27.5",
+     "distractorNote": ""
+    },
+    {
+     "text": "30",
+     "distractorNote": "30 is the upper limit of the fourth class."
+    },
+    {
+     "text": "22.5",
+     "distractorNote": "22.5 is the class mark of the third class."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "The fourth class is 25-30, so its class mark is (25 + 30) ÷ 2 = 27.5.",
+   "keyConcept": "Class marks increase by the class width.",
+   "difficulty": 2
+  }
+ ]
+}

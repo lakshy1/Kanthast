@@ -1,0 +1,2374 @@
+{
+ "class": "9",
+ "subject": "Science",
+ "questions": [
+  {
+   "id": "9-sci-01-001-mcq",
+   "chapterNo": 1,
+   "chapterTitle": "Matter in Our Surroundings",
+   "stem": "Which one of the following sets of phenomena would increase on raising the temperature?",
+   "options": [
+    {
+     "text": "Diffusion, evaporation, compression of gases",
+     "distractorNote": ""
+    },
+    {
+     "text": "Evaporation, compression of gases, solubility",
+     "distractorNote": ""
+    },
+    {
+     "text": "Evaporation, diffusion, expansion of gases",
+     "distractorNote": ""
+    },
+    {
+     "text": "Evaporation, solubility, diffusion, compression of gases",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "On heating, particles gain kinetic energy, so all three increase; solubility of gases and compression of gases do not increase.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT Exemplar 2018"
+   ]
+  },
+  {
+   "id": "9-sci-01-002-mcq",
+   "chapterNo": 1,
+   "chapterTitle": "Matter in Our Surroundings",
+   "stem": "Seema visited a Natural Gas Compressing Unit and found that the gas can be liquefied under specific conditions of temperature and pressure. Help her to identify the correct set of conditions.",
+   "options": [
+    {
+     "text": "Low temperature, low pressure",
+     "distractorNote": ""
+    },
+    {
+     "text": "High temperature, low pressure",
+     "distractorNote": ""
+    },
+    {
+     "text": "Low temperature, high pressure",
+     "distractorNote": ""
+    },
+    {
+     "text": "High temperature, high pressure",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "Cooling and compressing bring the particles close together so the gas liquefies.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT Exemplar 2018"
+   ]
+  },
+  {
+   "id": "9-sci-01-003-mcq",
+   "chapterNo": 1,
+   "chapterTitle": "Matter in Our Surroundings",
+   "stem": "During summer, water kept in an earthen pot becomes cool because of the phenomenon of",
+   "options": [
+    {
+     "text": "diffusion",
+     "distractorNote": ""
+    },
+    {
+     "text": "transpiration",
+     "distractorNote": ""
+    },
+    {
+     "text": "osmosis",
+     "distractorNote": ""
+    },
+    {
+     "text": "evaporation",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Water seeping through the pores evaporates and takes latent heat from the pot, cooling the water.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT Exemplar 2018"
+   ]
+  },
+  {
+   "id": "9-sci-01-004-mcq",
+   "chapterNo": 1,
+   "chapterTitle": "Matter in Our Surroundings",
+   "stem": "On converting 25°C, 38°C and 66°C to kelvin scale, the correct sequence of temperature will be",
+   "options": [
+    {
+     "text": "298 K, 311 K and 339 K",
+     "distractorNote": ""
+    },
+    {
+     "text": "298 K, 300 K and 338 K",
+     "distractorNote": ""
+    },
+    {
+     "text": "273 K, 278 K and 543 K",
+     "distractorNote": ""
+    },
+    {
+     "text": "298 K, 310 K and 338 K",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "K = °C + 273.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT Exemplar 2018"
+   ]
+  },
+  {
+   "id": "9-sci-01-005-mcq",
+   "chapterNo": 1,
+   "chapterTitle": "Matter in Our Surroundings",
+   "stem": "The boiling points of diethyl ether, acetone and n-butyl alcohol are 35°C, 56°C and 118°C respectively. Which one of the following correctly represents their boiling points in kelvin scale?",
+   "options": [
+    {
+     "text": "306 K, 329 K, 391 K",
+     "distractorNote": ""
+    },
+    {
+     "text": "308 K, 329 K, 392 K",
+     "distractorNote": ""
+    },
+    {
+     "text": "308 K, 329 K, 391 K",
+     "distractorNote": ""
+    },
+    {
+     "text": "329 K, 392 K, 308 K",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "Add 273 to each value: 35 + 273 = 308, 56 + 273 = 329, 118 + 273 = 391.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT Exemplar 2018"
+   ]
+  },
+  {
+   "id": "9-sci-01-006-mcq",
+   "chapterNo": 1,
+   "chapterTitle": "Matter in Our Surroundings",
+   "stem": "In which of the following conditions, the distance between the molecules of hydrogen gas would increase?\n(i) Increasing pressure on hydrogen contained in a closed container\n(ii) Some hydrogen gas leaking out of the container\n(iii) Increasing the volume of the container of hydrogen gas\n(iv) Adding more hydrogen gas to the container without increasing the volume of the container",
+   "options": [
+    {
+     "text": "(i) and (iii)",
+     "distractorNote": ""
+    },
+    {
+     "text": "(i) and (iv)",
+     "distractorNote": ""
+    },
+    {
+     "text": "(ii) and (iii)",
+     "distractorNote": ""
+    },
+    {
+     "text": "(ii) and (iv)",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "Fewer molecules in the same volume, or the same molecules in a larger volume, means they are farther apart.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT Exemplar 2018"
+   ]
+  },
+  {
+   "id": "9-sci-02-001-mcq",
+   "chapterNo": 2,
+   "chapterTitle": "Is Matter Around Us Pure",
+   "stem": "Which of the following statements are true for pure substances?\n(i) Pure substances contain only one kind of particles\n(ii) Pure substances may be compounds or mixtures\n(iii) Pure substances have the same composition throughout\n(iv) Pure substances can be exemplified by all elements other than nickel",
+   "options": [
+    {
+     "text": "(i) and (ii)",
+     "distractorNote": ""
+    },
+    {
+     "text": "(i) and (iii)",
+     "distractorNote": ""
+    },
+    {
+     "text": "(iii) and (iv)",
+     "distractorNote": ""
+    },
+    {
+     "text": "(ii) and (iii)",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "A pure substance has one kind of particle and uniform composition; a mixture is never a pure substance.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT Exemplar 2018"
+   ]
+  },
+  {
+   "id": "9-sci-02-002-mcq",
+   "chapterNo": 2,
+   "chapterTitle": "Is Matter Around Us Pure",
+   "stem": "Rusting of an article made up of iron is called",
+   "options": [
+    {
+     "text": "corrosion and it is a physical as well as chemical change",
+     "distractorNote": ""
+    },
+    {
+     "text": "dissolution and it is a physical change",
+     "distractorNote": ""
+    },
+    {
+     "text": "corrosion and it is a chemical change",
+     "distractorNote": ""
+    },
+    {
+     "text": "dissolution and it is a chemical change",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "Iron reacts with oxygen and moisture to form a new substance, hydrated iron oxide.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT Exemplar 2018"
+   ]
+  },
+  {
+   "id": "9-sci-02-003-mcq",
+   "chapterNo": 2,
+   "chapterTitle": "Is Matter Around Us Pure",
+   "stem": "A mixture of sulphur and carbon disulphide is",
+   "options": [
+    {
+     "text": "heterogeneous and shows Tyndall effect",
+     "distractorNote": ""
+    },
+    {
+     "text": "homogeneous and shows Tyndall effect",
+     "distractorNote": ""
+    },
+    {
+     "text": "heterogeneous and does not show Tyndall effect",
+     "distractorNote": ""
+    },
+    {
+     "text": "homogeneous and does not show Tyndall effect",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Sulphur dissolves in carbon disulphide to form a true solution, whose particles are too small to scatter light.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT Exemplar 2018"
+   ]
+  },
+  {
+   "id": "9-sci-02-004-mcq",
+   "chapterNo": 2,
+   "chapterTitle": "Is Matter Around Us Pure",
+   "stem": "Tincture of iodine has antiseptic properties. This solution is made by dissolving",
+   "options": [
+    {
+     "text": "iodine in potassium iodide",
+     "distractorNote": ""
+    },
+    {
+     "text": "iodine in vaseline",
+     "distractorNote": ""
+    },
+    {
+     "text": "iodine in water",
+     "distractorNote": ""
+    },
+    {
+     "text": "iodine in alcohol",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Tincture means a solution in alcohol.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT Exemplar 2018"
+   ]
+  },
+  {
+   "id": "9-sci-02-005-mcq",
+   "chapterNo": 2,
+   "chapterTitle": "Is Matter Around Us Pure",
+   "stem": "Which of the following are physical changes?\n(i) Melting of iron metal\n(ii) Rusting of iron\n(iii) Bending of an iron rod\n(iv) Drawing a wire of iron metal",
+   "options": [
+    {
+     "text": "(i), (ii) and (iii)",
+     "distractorNote": ""
+    },
+    {
+     "text": "(i), (ii) and (iv)",
+     "distractorNote": ""
+    },
+    {
+     "text": "(i), (iii) and (iv)",
+     "distractorNote": ""
+    },
+    {
+     "text": "(ii), (iii) and (iv)",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "No new substance forms in these; rusting forms iron oxide, so it is chemical.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT Exemplar 2018"
+   ]
+  },
+  {
+   "id": "9-sci-02-006-mcq",
+   "chapterNo": 2,
+   "chapterTitle": "Is Matter Around Us Pure",
+   "stem": "Two chemical species X and Y combine together to form a product P which contains both X and Y. X and Y cannot be broken down into simpler substances by simple chemical reactions. Which of the following concerning the species X, Y and P are correct?\n(i) P is a compound\n(ii) X and Y are compounds\n(iii) X and Y are elements\n(iv) P has a fixed composition",
+   "options": [
+    {
+     "text": "(i), (ii) and (iii)",
+     "distractorNote": ""
+    },
+    {
+     "text": "(i), (ii) and (iv)",
+     "distractorNote": ""
+    },
+    {
+     "text": "(ii), (iii) and (iv)",
+     "distractorNote": ""
+    },
+    {
+     "text": "(i), (iii) and (iv)",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "X and Y cannot be split, so they are elements; P is a compound formed from them, with fixed composition.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT Exemplar 2018"
+   ]
+  },
+  {
+   "id": "9-sci-03-001-mcq",
+   "chapterNo": 3,
+   "chapterTitle": "Atoms and Molecules",
+   "stem": "Which of the following correctly represents 360 g of water?\n(i) 2 moles of H₂O\n(ii) 20 moles of water\n(iii) 6.022 × 10²³ molecules of water\n(iv) 1.2044 × 10²⁵ molecules of water",
+   "options": [
+    {
+     "text": "(i)",
+     "distractorNote": ""
+    },
+    {
+     "text": "(i) and (iv)",
+     "distractorNote": ""
+    },
+    {
+     "text": "(ii) and (iii)",
+     "distractorNote": ""
+    },
+    {
+     "text": "(ii) and (iv)",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Molar mass of water = 18 g, so 360 g = 20 moles = 20 × 6.022 × 10²³ = 1.2044 × 10²⁵ molecules.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT Exemplar 2018"
+   ]
+  },
+  {
+   "id": "9-sci-03-002-mcq",
+   "chapterNo": 3,
+   "chapterTitle": "Atoms and Molecules",
+   "stem": "Which of the following would weigh the highest?",
+   "options": [
+    {
+     "text": "0.2 mole of sucrose (C₁₂H₂₂O₁₁)",
+     "distractorNote": ""
+    },
+    {
+     "text": "2 moles of CO₂",
+     "distractorNote": ""
+    },
+    {
+     "text": "2 moles of CaCO₃",
+     "distractorNote": ""
+    },
+    {
+     "text": "10 moles of H₂O",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "Masses: 0.2 × 342 = 68.4 g; 2 × 44 = 88 g; 2 × 100 = 200 g; 10 × 18 = 180 g.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT Exemplar 2018"
+   ]
+  },
+  {
+   "id": "9-sci-03-003-mcq",
+   "chapterNo": 3,
+   "chapterTitle": "Atoms and Molecules",
+   "stem": "Which of the following has maximum number of atoms?",
+   "options": [
+    {
+     "text": "18 g of H₂O",
+     "distractorNote": ""
+    },
+    {
+     "text": "18 g of O₂",
+     "distractorNote": ""
+    },
+    {
+     "text": "18 g of CO₂",
+     "distractorNote": ""
+    },
+    {
+     "text": "18 g of CH₄",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "18 g CH₄ = 1.125 mol × 5 atoms = 5.6 mol of atoms, more than the others (H₂O: 3 mol, O₂: 1.1 mol, CO₂: 1.2 mol).",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT Exemplar 2018"
+   ]
+  },
+  {
+   "id": "9-sci-03-004-mcq",
+   "chapterNo": 3,
+   "chapterTitle": "Atoms and Molecules",
+   "stem": "Which of the following contains maximum number of molecules?",
+   "options": [
+    {
+     "text": "1 g CO₂",
+     "distractorNote": ""
+    },
+    {
+     "text": "1 g N₂",
+     "distractorNote": ""
+    },
+    {
+     "text": "1 g H₂",
+     "distractorNote": ""
+    },
+    {
+     "text": "1 g CH₄",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "Number of molecules = mass / molar mass, so the lightest molecule (H₂, 2 g/mol) gives the most.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT Exemplar 2018"
+   ]
+  },
+  {
+   "id": "9-sci-03-005-mcq",
+   "chapterNo": 3,
+   "chapterTitle": "Atoms and Molecules",
+   "stem": "3.42 g of sucrose are dissolved in 18 g of water in a beaker. The number of oxygen atoms in the solution are",
+   "options": [
+    {
+     "text": "6.68 × 10²³",
+     "distractorNote": ""
+    },
+    {
+     "text": "6.09 × 10²²",
+     "distractorNote": ""
+    },
+    {
+     "text": "6.022 × 10²³",
+     "distractorNote": ""
+    },
+    {
+     "text": "6.022 × 10²¹",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Sucrose C₁₂H₂₂O₁₁: 3.42/342 = 0.01 mol × 11 = 0.11 mol O. Water: 1 mol O. Total 1.11 mol × 6.022 × 10²³ = 6.68 × 10²³.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT Exemplar 2018"
+   ]
+  },
+  {
+   "id": "9-sci-04-001-mcq",
+   "chapterNo": 4,
+   "chapterTitle": "Structure of the Atom",
+   "stem": "Which of the following correctly represent the electronic distribution in the Mg atom?",
+   "options": [
+    {
+     "text": "3, 8, 1",
+     "distractorNote": ""
+    },
+    {
+     "text": "2, 8, 2",
+     "distractorNote": ""
+    },
+    {
+     "text": "1, 8, 3",
+     "distractorNote": ""
+    },
+    {
+     "text": "8, 2, 2",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Mg has atomic number 12; K shell takes 2, L shell 8 and the remaining 2 go to the M shell.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT Exemplar 2018"
+   ]
+  },
+  {
+   "id": "9-sci-04-002-mcq",
+   "chapterNo": 4,
+   "chapterTitle": "Structure of the Atom",
+   "stem": "Rutherford's alpha (α) particles scattering experiment resulted into discovery of",
+   "options": [
+    {
+     "text": "Electron",
+     "distractorNote": ""
+    },
+    {
+     "text": "Proton",
+     "distractorNote": ""
+    },
+    {
+     "text": "Nucleus in the atom",
+     "distractorNote": ""
+    },
+    {
+     "text": "Atomic mass",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "Most α-particles passed through, a few deflected sharply, showing a small dense positive centre.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT Exemplar 2018"
+   ]
+  },
+  {
+   "id": "9-sci-04-003-mcq",
+   "chapterNo": 4,
+   "chapterTitle": "Structure of the Atom",
+   "stem": "The number of electrons in an element X is 15 and the number of neutrons is 16. Which of the following is the correct representation of the element?",
+   "options": [
+    {
+     "text": "³¹₁₅X",
+     "distractorNote": ""
+    },
+    {
+     "text": "³¹₁₆X",
+     "distractorNote": ""
+    },
+    {
+     "text": "¹⁶₁₅X",
+     "distractorNote": ""
+    },
+    {
+     "text": "¹⁵₁₆X",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Atomic number = number of electrons = 15; mass number = 15 + 16 = 31.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT Exemplar 2018"
+   ]
+  },
+  {
+   "id": "9-sci-04-004-mcq",
+   "chapterNo": 4,
+   "chapterTitle": "Structure of the Atom",
+   "stem": "Dalton's atomic theory successfully explained\n(i) Law of conservation of mass\n(ii) Law of constant composition\n(iii) Law of radioactivity\n(iv) Law of multiple proportion",
+   "options": [
+    {
+     "text": "(i), (ii) and (iii)",
+     "distractorNote": ""
+    },
+    {
+     "text": "(i), (iii) and (iv)",
+     "distractorNote": ""
+    },
+    {
+     "text": "(ii), (iii) and (iv)",
+     "distractorNote": ""
+    },
+    {
+     "text": "(i), (ii) and (iv)",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Radioactivity was discovered later and Dalton's theory could not explain it.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT Exemplar 2018"
+   ]
+  },
+  {
+   "id": "9-sci-04-005-mcq",
+   "chapterNo": 4,
+   "chapterTitle": "Structure of the Atom",
+   "stem": "Which of the following are true for an element?\n(i) Atomic number = number of protons + number of electrons\n(ii) Mass number = number of protons + number of neutrons\n(iii) Atomic mass = number of protons = number of neutrons\n(iv) Atomic number = number of protons = number of electrons",
+   "options": [
+    {
+     "text": "(i) and (ii)",
+     "distractorNote": ""
+    },
+    {
+     "text": "(i) and (iii)",
+     "distractorNote": ""
+    },
+    {
+     "text": "(ii) and (iii)",
+     "distractorNote": ""
+    },
+    {
+     "text": "(ii) and (iv)",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Mass number counts protons and neutrons; in a neutral atom atomic number = protons = electrons.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT Exemplar 2018"
+   ]
+  },
+  {
+   "id": "9-sci-04-006-mcq",
+   "chapterNo": 4,
+   "chapterTitle": "Structure of the Atom",
+   "stem": "The ion of an element has 3 positive charges. Mass number of the atom is 27 and the number of neutrons is 14. What is the number of electrons in the ion?",
+   "options": [
+    {
+     "text": "13",
+     "distractorNote": ""
+    },
+    {
+     "text": "10",
+     "distractorNote": ""
+    },
+    {
+     "text": "14",
+     "distractorNote": ""
+    },
+    {
+     "text": "16",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Protons = 27 − 14 = 13; the ion has lost 3 electrons: 13 − 3 = 10.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT Exemplar 2018"
+   ]
+  },
+  {
+   "id": "9-sci-04-007-mcq",
+   "chapterNo": 4,
+   "chapterTitle": "Structure of the Atom",
+   "stem": "In a sample of ethyl ethanoate (CH₃COOC₂H₅) the two oxygen atoms have the same number of electrons but different number of neutrons. Which of the following is the correct reason for it?",
+   "options": [
+    {
+     "text": "One of the oxygen atoms has gained electrons",
+     "distractorNote": ""
+    },
+    {
+     "text": "One of the oxygen atoms has gained two neutrons",
+     "distractorNote": ""
+    },
+    {
+     "text": "The two oxygen atoms are isotopes",
+     "distractorNote": ""
+    },
+    {
+     "text": "The two oxygen atoms are isobars",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "Isotopes have the same atomic number but different mass numbers (different neutrons).",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT Exemplar 2018"
+   ]
+  },
+  {
+   "id": "9-sci-05-001-mcq",
+   "chapterNo": 5,
+   "chapterTitle": "The Fundamental Unit of Life",
+   "stem": "Which of the following can be made into crystal?",
+   "options": [
+    {
+     "text": "A Bacterium",
+     "distractorNote": ""
+    },
+    {
+     "text": "An Amoeba",
+     "distractorNote": ""
+    },
+    {
+     "text": "A Virus",
+     "distractorNote": ""
+    },
+    {
+     "text": "A Sperm",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "Viruses are non-living outside a host and can be crystallised.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT Exemplar 2018"
+   ]
+  },
+  {
+   "id": "9-sci-05-002-mcq",
+   "chapterNo": 5,
+   "chapterTitle": "The Fundamental Unit of Life",
+   "stem": "A cell will swell up if",
+   "options": [
+    {
+     "text": "The concentration of water molecules in the cell is higher than the concentration of water molecules in surrounding medium",
+     "distractorNote": ""
+    },
+    {
+     "text": "The concentration of water molecules in surrounding medium is higher than water molecules concentration in the cell",
+     "distractorNote": ""
+    },
+    {
+     "text": "The concentration of water molecules is same in the cell and in the surrounding medium",
+     "distractorNote": ""
+    },
+    {
+     "text": "Concentration of water molecules does not matter",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Water enters by endosmosis and the cell swells.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT Exemplar 2018"
+   ]
+  },
+  {
+   "id": "9-sci-05-003-mcq",
+   "chapterNo": 5,
+   "chapterTitle": "The Fundamental Unit of Life",
+   "stem": "Chromosomes are made up of",
+   "options": [
+    {
+     "text": "DNA",
+     "distractorNote": ""
+    },
+    {
+     "text": "protein",
+     "distractorNote": ""
+    },
+    {
+     "text": "DNA and protein",
+     "distractorNote": ""
+    },
+    {
+     "text": "RNA",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "Chromosomes consist of DNA wrapped around proteins.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT Exemplar 2018"
+   ]
+  },
+  {
+   "id": "9-sci-05-004-mcq",
+   "chapterNo": 5,
+   "chapterTitle": "The Fundamental Unit of Life",
+   "stem": "Which of these options are not a function of Ribosomes?\n(i) It helps in manufacture of protein molecules\n(ii) It helps in manufacture of enzymes\n(iii) It helps in manufacture of hormones\n(iv) It helps in manufacture of starch molecules",
+   "options": [
+    {
+     "text": "(i) and (ii)",
+     "distractorNote": ""
+    },
+    {
+     "text": "(ii) and (iii)",
+     "distractorNote": ""
+    },
+    {
+     "text": "(iii) and (iv)",
+     "distractorNote": ""
+    },
+    {
+     "text": "(iv) and (i)",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "Ribosomes make proteins and enzymes (which are proteins); not all hormones, and never starch.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT Exemplar 2018"
+   ]
+  },
+  {
+   "id": "9-sci-05-005-mcq",
+   "chapterNo": 5,
+   "chapterTitle": "The Fundamental Unit of Life",
+   "stem": "Plasmolysis in a plant cell is defined as",
+   "options": [
+    {
+     "text": "break down (lysis) of plasma membrane in hypotonic medium",
+     "distractorNote": ""
+    },
+    {
+     "text": "shrinkage of cytoplasm in hypertonic medium",
+     "distractorNote": ""
+    },
+    {
+     "text": "shrinkage of nucleoplasm",
+     "distractorNote": ""
+    },
+    {
+     "text": "none of them",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Water leaves the cell by exosmosis and the protoplasm pulls away from the cell wall.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT Exemplar 2018"
+   ]
+  },
+  {
+   "id": "9-sci-05-006-mcq",
+   "chapterNo": 5,
+   "chapterTitle": "The Fundamental Unit of Life",
+   "stem": "Which cell organelle plays a crucial role in detoxifying many poisons and drugs in a cell?",
+   "options": [
+    {
+     "text": "Golgi apparatus",
+     "distractorNote": ""
+    },
+    {
+     "text": "Lysosomes",
+     "distractorNote": ""
+    },
+    {
+     "text": "Smooth endoplasmic reticulum",
+     "distractorNote": ""
+    },
+    {
+     "text": "Vacuoles",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "SER helps detoxify poisons and drugs in liver cells.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT Exemplar 2018"
+   ]
+  },
+  {
+   "id": "9-sci-05-007-mcq",
+   "chapterNo": 5,
+   "chapterTitle": "The Fundamental Unit of Life",
+   "stem": "The undefined nuclear region of prokaryotes is also known as",
+   "options": [
+    {
+     "text": "nucleus",
+     "distractorNote": ""
+    },
+    {
+     "text": "nucleolus",
+     "distractorNote": ""
+    },
+    {
+     "text": "nucleic acid",
+     "distractorNote": ""
+    },
+    {
+     "text": "nucleoid",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "A prokaryote has no nuclear membrane; its DNA lies in the nucleoid.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT Exemplar 2018"
+   ]
+  },
+  {
+   "id": "9-sci-05-008-mcq",
+   "chapterNo": 5,
+   "chapterTitle": "The Fundamental Unit of Life",
+   "stem": "Cell wall of which one of these is not made up of cellulose?",
+   "options": [
+    {
+     "text": "Bacteria",
+     "distractorNote": ""
+    },
+    {
+     "text": "Hydrilla",
+     "distractorNote": ""
+    },
+    {
+     "text": "Mango tree",
+     "distractorNote": ""
+    },
+    {
+     "text": "Cactus",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Bacterial cell walls are made of peptidoglycan; those of plants are cellulose.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT Exemplar 2018"
+   ]
+  },
+  {
+   "id": "9-sci-06-001-mcq",
+   "chapterNo": 6,
+   "chapterTitle": "Tissues",
+   "stem": "Which of the following tissues has dead cells?",
+   "options": [
+    {
+     "text": "Parenchyma",
+     "distractorNote": ""
+    },
+    {
+     "text": "Sclerenchyma",
+     "distractorNote": ""
+    },
+    {
+     "text": "Collenchyma",
+     "distractorNote": ""
+    },
+    {
+     "text": "Epithelial tissue",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Its cells are thickened with lignin and are dead at maturity.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT Exemplar 2018"
+   ]
+  },
+  {
+   "id": "9-sci-06-002-mcq",
+   "chapterNo": 6,
+   "chapterTitle": "Tissues",
+   "stem": "Girth of stem increases due to",
+   "options": [
+    {
+     "text": "apical meristem",
+     "distractorNote": ""
+    },
+    {
+     "text": "lateral meristem",
+     "distractorNote": ""
+    },
+    {
+     "text": "intercalary meristem",
+     "distractorNote": ""
+    },
+    {
+     "text": "vertical meristem",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Cambium, a lateral meristem, adds cells sideways and thickens the stem.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT Exemplar 2018"
+   ]
+  },
+  {
+   "id": "9-sci-06-003-mcq",
+   "chapterNo": 6,
+   "chapterTitle": "Tissues",
+   "stem": "Which cell does not have perforated cell wall?",
+   "options": [
+    {
+     "text": "Tracheids",
+     "distractorNote": ""
+    },
+    {
+     "text": "Companion cells",
+     "distractorNote": ""
+    },
+    {
+     "text": "Sieve tubes",
+     "distractorNote": ""
+    },
+    {
+     "text": "Vessels",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Sieve tubes have perforated sieve plates; companion cells are nucleated cells beside them.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT Exemplar 2018"
+   ]
+  },
+  {
+   "id": "9-sci-06-004-mcq",
+   "chapterNo": 6,
+   "chapterTitle": "Tissues",
+   "stem": "Intestine absorbs the digested food materials. What type of epithelial cells are responsible for that?",
+   "options": [
+    {
+     "text": "Stratified squamous epithelium",
+     "distractorNote": ""
+    },
+    {
+     "text": "Columnar epithelium",
+     "distractorNote": ""
+    },
+    {
+     "text": "Spindle fibres",
+     "distractorNote": ""
+    },
+    {
+     "text": "Cuboidal epithelium",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Tall cells with microvilli suit absorption and secretion.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT Exemplar 2018"
+   ]
+  },
+  {
+   "id": "9-sci-06-005-mcq",
+   "chapterNo": 6,
+   "chapterTitle": "Tissues",
+   "stem": "While doing work and running, you move your organs like hands, legs etc. Which among the following is correct?",
+   "options": [
+    {
+     "text": "Smooth muscles contract and pull the ligament to move the bones",
+     "distractorNote": ""
+    },
+    {
+     "text": "Smooth muscles contract and pull the tendons to move the bones",
+     "distractorNote": ""
+    },
+    {
+     "text": "Skeletal muscles contract and pull the ligament to move the bones",
+     "distractorNote": ""
+    },
+    {
+     "text": "Skeletal muscles contract and pull the tendon to move the bones",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Tendons join skeletal muscle to bone.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT Exemplar 2018"
+   ]
+  },
+  {
+   "id": "9-sci-06-006-mcq",
+   "chapterNo": 6,
+   "chapterTitle": "Tissues",
+   "stem": "Which muscles act involuntarily?\n(i) Striated muscles\n(ii) Smooth muscles\n(iii) Cardiac muscles\n(iv) Skeletal muscles",
+   "options": [
+    {
+     "text": "(i) and (ii)",
+     "distractorNote": ""
+    },
+    {
+     "text": "(ii) and (iii)",
+     "distractorNote": ""
+    },
+    {
+     "text": "(iii) and (iv)",
+     "distractorNote": ""
+    },
+    {
+     "text": "(i) and (iv)",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Smooth and cardiac muscles are not under conscious control.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT Exemplar 2018"
+   ]
+  },
+  {
+   "id": "9-sci-06-007-mcq",
+   "chapterNo": 6,
+   "chapterTitle": "Tissues",
+   "stem": "Which is not a function of epidermis?",
+   "options": [
+    {
+     "text": "Protection from adverse condition",
+     "distractorNote": ""
+    },
+    {
+     "text": "Gaseous exchange",
+     "distractorNote": ""
+    },
+    {
+     "text": "Conduction of water",
+     "distractorNote": ""
+    },
+    {
+     "text": "Transpiration",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "Water conduction is done by xylem.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT Exemplar 2018"
+   ]
+  },
+  {
+   "id": "9-sci-06-008-mcq",
+   "chapterNo": 6,
+   "chapterTitle": "Tissues",
+   "stem": "Fats are stored in human body as",
+   "options": [
+    {
+     "text": "cuboidal epithelium",
+     "distractorNote": ""
+    },
+    {
+     "text": "adipose tissue",
+     "distractorNote": ""
+    },
+    {
+     "text": "bones",
+     "distractorNote": ""
+    },
+    {
+     "text": "cartilage",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Adipose tissue lies below the skin and between internal organs.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT Exemplar 2018"
+   ]
+  },
+  {
+   "id": "9-sci-06-009-mcq",
+   "chapterNo": 6,
+   "chapterTitle": "Tissues",
+   "stem": "The muscular tissue which functions throughout life continuously without fatigue is",
+   "options": [
+    {
+     "text": "skeletal muscle",
+     "distractorNote": ""
+    },
+    {
+     "text": "cardiac muscle",
+     "distractorNote": ""
+    },
+    {
+     "text": "smooth muscle",
+     "distractorNote": ""
+    },
+    {
+     "text": "voluntary muscle",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Heart muscle contracts and relaxes rhythmically all through life.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT Exemplar 2018"
+   ]
+  },
+  {
+   "id": "9-sci-06-010-mcq",
+   "chapterNo": 6,
+   "chapterTitle": "Tissues",
+   "stem": "If the tip of sugarcane plant is removed from the field, even then it keeps on growing in length. It is due to the presence of",
+   "options": [
+    {
+     "text": "cambium",
+     "distractorNote": ""
+    },
+    {
+     "text": "apical meristem",
+     "distractorNote": ""
+    },
+    {
+     "text": "lateral meristem",
+     "distractorNote": ""
+    },
+    {
+     "text": "intercalary meristem",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "It lies at the base of nodes or leaves and adds length.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT Exemplar 2018"
+   ]
+  },
+  {
+   "id": "9-sci-06-011-mcq",
+   "chapterNo": 6,
+   "chapterTitle": "Tissues",
+   "stem": "A nail is inserted in the trunk of a tree at a height of 1 metre from the ground level. After 3 years the nail will",
+   "options": [
+    {
+     "text": "move downwards",
+     "distractorNote": ""
+    },
+    {
+     "text": "move upwards",
+     "distractorNote": ""
+    },
+    {
+     "text": "remain at the same position",
+     "distractorNote": ""
+    },
+    {
+     "text": "move sideways",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "Trees grow in length at the tips by apical meristem, not at the trunk.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT Exemplar 2018"
+   ]
+  },
+  {
+   "id": "9-sci-07-001-mcq",
+   "chapterNo": 7,
+   "chapterTitle": "Motion",
+   "stem": "A particle is moving in a circular path of radius r. The displacement after half a circle would be",
+   "options": [
+    {
+     "text": "Zero",
+     "distractorNote": ""
+    },
+    {
+     "text": "πr",
+     "distractorNote": ""
+    },
+    {
+     "text": "2r",
+     "distractorNote": ""
+    },
+    {
+     "text": "2πr",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "After half a circle the particle is at the opposite end of a diameter, so displacement = diameter = 2r.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT Exemplar 2018"
+   ]
+  },
+  {
+   "id": "9-sci-07-002-mcq",
+   "chapterNo": 7,
+   "chapterTitle": "Motion",
+   "stem": "A body is thrown vertically upward with velocity u, the greatest height h to which it will rise is",
+   "options": [
+    {
+     "text": "u/g",
+     "distractorNote": ""
+    },
+    {
+     "text": "u²/2g",
+     "distractorNote": ""
+    },
+    {
+     "text": "u²/g",
+     "distractorNote": ""
+    },
+    {
+     "text": "u/2g",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "At the top v = 0, so 0 = u² − 2gh, giving h = u²/2g.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT Exemplar 2018"
+   ]
+  },
+  {
+   "id": "9-sci-07-003-mcq",
+   "chapterNo": 7,
+   "chapterTitle": "Motion",
+   "stem": "The numerical ratio of displacement to distance for a moving object is",
+   "options": [
+    {
+     "text": "always less than 1",
+     "distractorNote": ""
+    },
+    {
+     "text": "always equal to 1",
+     "distractorNote": ""
+    },
+    {
+     "text": "always more than 1",
+     "distractorNote": ""
+    },
+    {
+     "text": "equal or less than 1",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Displacement is never greater than the path length.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT Exemplar 2018"
+   ]
+  },
+  {
+   "id": "9-sci-07-004-mcq",
+   "chapterNo": 7,
+   "chapterTitle": "Motion",
+   "stem": "If the displacement of an object is proportional to square of time, then the object moves with",
+   "options": [
+    {
+     "text": "uniform velocity",
+     "distractorNote": ""
+    },
+    {
+     "text": "uniform acceleration",
+     "distractorNote": ""
+    },
+    {
+     "text": "increasing acceleration",
+     "distractorNote": ""
+    },
+    {
+     "text": "decreasing acceleration",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "s = ½at² (starting from rest) means s ∝ t² for constant acceleration.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT Exemplar 2018"
+   ]
+  },
+  {
+   "id": "9-sci-07-005-mcq",
+   "chapterNo": 7,
+   "chapterTitle": "Motion",
+   "stem": "Suppose a boy is enjoying a ride on a merry-go-round which is moving with a constant speed of 10 m s⁻¹. It implies that the boy is",
+   "options": [
+    {
+     "text": "at rest",
+     "distractorNote": ""
+    },
+    {
+     "text": "moving with no acceleration",
+     "distractorNote": ""
+    },
+    {
+     "text": "in accelerated motion",
+     "distractorNote": ""
+    },
+    {
+     "text": "moving with uniform velocity",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "Speed is constant but direction changes, so velocity changes: there is acceleration.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT Exemplar 2018"
+   ]
+  },
+  {
+   "id": "9-sci-08-001-mcq",
+   "chapterNo": 8,
+   "chapterTitle": "Force and Laws of Motion",
+   "stem": "According to the third law of motion, action and reaction",
+   "options": [
+    {
+     "text": "always act on the same body",
+     "distractorNote": ""
+    },
+    {
+     "text": "always act on different bodies in opposite directions",
+     "distractorNote": ""
+    },
+    {
+     "text": "have same magnitude and directions",
+     "distractorNote": ""
+    },
+    {
+     "text": "act on either body at normal to each other",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "They are equal in magnitude and act on two different bodies, so they never cancel.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT Exemplar 2018"
+   ]
+  },
+  {
+   "id": "9-sci-08-002-mcq",
+   "chapterNo": 8,
+   "chapterTitle": "Force and Laws of Motion",
+   "stem": "A goalkeeper in a game of football pulls his hands backwards after holding the ball shot at the goal. This enables the goalkeeper to",
+   "options": [
+    {
+     "text": "exert larger force on the ball",
+     "distractorNote": ""
+    },
+    {
+     "text": "reduce the force exerted by the ball on hands",
+     "distractorNote": ""
+    },
+    {
+     "text": "increase the rate of change of momentum",
+     "distractorNote": ""
+    },
+    {
+     "text": "decrease the rate of change of momentum",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Increasing the stopping time reduces force on the hands.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT Exemplar 2018"
+   ]
+  },
+  {
+   "id": "9-sci-08-003-mcq",
+   "chapterNo": 8,
+   "chapterTitle": "Force and Laws of Motion",
+   "stem": "The inertia of an object tends to cause the object",
+   "options": [
+    {
+     "text": "to increase its speed",
+     "distractorNote": ""
+    },
+    {
+     "text": "to decrease its speed",
+     "distractorNote": ""
+    },
+    {
+     "text": "to resist any change in its state of motion",
+     "distractorNote": ""
+    },
+    {
+     "text": "to decelerate due to friction",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "Inertia is the property of a body to resist change in its state of rest or uniform motion.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT Exemplar 2018"
+   ]
+  },
+  {
+   "id": "9-sci-08-004-mcq",
+   "chapterNo": 8,
+   "chapterTitle": "Force and Laws of Motion",
+   "stem": "An object of mass 2 kg is sliding with a constant velocity of 4 m s⁻¹ on a frictionless horizontal table. The force required to keep the object moving with the same velocity is",
+   "options": [
+    {
+     "text": "32 N",
+     "distractorNote": ""
+    },
+    {
+     "text": "0 N",
+     "distractorNote": ""
+    },
+    {
+     "text": "2 N",
+     "distractorNote": ""
+    },
+    {
+     "text": "8 N",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Constant velocity means no acceleration, and with no friction no force is needed (first law).",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT Exemplar 2018"
+   ]
+  },
+  {
+   "id": "9-sci-08-005-mcq",
+   "chapterNo": 8,
+   "chapterTitle": "Force and Laws of Motion",
+   "stem": "Rocket works on the principle of conservation of",
+   "options": [
+    {
+     "text": "mass",
+     "distractorNote": ""
+    },
+    {
+     "text": "energy",
+     "distractorNote": ""
+    },
+    {
+     "text": "momentum",
+     "distractorNote": ""
+    },
+    {
+     "text": "velocity",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "The exhaust gases move down with momentum, so the rocket gains equal momentum upward.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT Exemplar 2018"
+   ]
+  },
+  {
+   "id": "9-sci-08-006-mcq",
+   "chapterNo": 8,
+   "chapterTitle": "Force and Laws of Motion",
+   "stem": "A water tanker filled up to two-thirds of its height is moving with a uniform speed. On sudden application of the brake, the water in the tank would",
+   "options": [
+    {
+     "text": "move backward",
+     "distractorNote": ""
+    },
+    {
+     "text": "move forward",
+     "distractorNote": ""
+    },
+    {
+     "text": "be unaffected",
+     "distractorNote": ""
+    },
+    {
+     "text": "rise upwards",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "By inertia the water keeps moving forward while the tanker stops.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT Exemplar 2018"
+   ]
+  },
+  {
+   "id": "9-sci-09-001-mcq",
+   "chapterNo": 9,
+   "chapterTitle": "Gravitation",
+   "stem": "The gravitational force between two objects is F. If masses of both objects are halved without changing distance between them, then the gravitational force would become",
+   "options": [
+    {
+     "text": "F/4",
+     "distractorNote": ""
+    },
+    {
+     "text": "F/2",
+     "distractorNote": ""
+    },
+    {
+     "text": "F",
+     "distractorNote": ""
+    },
+    {
+     "text": "2F",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "F ∝ m₁m₂, so halving both gives (½)(½) = ¼.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT Exemplar 2018"
+   ]
+  },
+  {
+   "id": "9-sci-09-002-mcq",
+   "chapterNo": 9,
+   "chapterTitle": "Gravitation",
+   "stem": "A boy is whirling a stone tied with a string in a horizontal circular path. If the string breaks, the stone",
+   "options": [
+    {
+     "text": "will continue to move in the circular path",
+     "distractorNote": ""
+    },
+    {
+     "text": "will move along a straight line towards the centre of the circular path",
+     "distractorNote": ""
+    },
+    {
+     "text": "will move along a straight line tangential to the circular path",
+     "distractorNote": ""
+    },
+    {
+     "text": "will move along a straight line perpendicular to the circular path away from the boy",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "The stone keeps its velocity at that instant (inertia) which is along the tangent.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT Exemplar 2018"
+   ]
+  },
+  {
+   "id": "9-sci-09-003-mcq",
+   "chapterNo": 9,
+   "chapterTitle": "Gravitation",
+   "stem": "In the relation F = GMm/d², the quantity G",
+   "options": [
+    {
+     "text": "depends on the value of g at the place of observation",
+     "distractorNote": ""
+    },
+    {
+     "text": "is used only when the earth is one of the two masses",
+     "distractorNote": ""
+    },
+    {
+     "text": "is greatest at the surface of the earth",
+     "distractorNote": ""
+    },
+    {
+     "text": "is universal constant of nature",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Its value 6.67 × 10⁻¹¹ N m² kg⁻² is the same everywhere.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT Exemplar 2018"
+   ]
+  },
+  {
+   "id": "9-sci-09-004-mcq",
+   "chapterNo": 9,
+   "chapterTitle": "Gravitation",
+   "stem": "An object weighs 10 N in air. When immersed fully in water, it weighs only 8 N. The weight of the liquid displaced by the object will be",
+   "options": [
+    {
+     "text": "2 N",
+     "distractorNote": ""
+    },
+    {
+     "text": "8 N",
+     "distractorNote": ""
+    },
+    {
+     "text": "10 N",
+     "distractorNote": ""
+    },
+    {
+     "text": "12 N",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Buoyant force = apparent loss in weight = 10 − 8 = 2 N = weight of liquid displaced.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT Exemplar 2018"
+   ]
+  },
+  {
+   "id": "9-sci-09-005-mcq",
+   "chapterNo": 9,
+   "chapterTitle": "Gravitation",
+   "stem": "An apple falls from a tree because of gravitational attraction between the earth and apple. If F₁ is the magnitude of force exerted by the earth on the apple and F₂ is the magnitude of force exerted by apple on earth, then",
+   "options": [
+    {
+     "text": "F₁ is very much greater than F₂",
+     "distractorNote": ""
+    },
+    {
+     "text": "F₂ is very much greater than F₁",
+     "distractorNote": ""
+    },
+    {
+     "text": "F₁ is only a little greater than F₂",
+     "distractorNote": ""
+    },
+    {
+     "text": "F₁ and F₂ are equal",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "By Newton's third law the two forces are equal; the apple's acceleration is much larger because its mass is small.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT Exemplar 2018"
+   ]
+  },
+  {
+   "id": "9-sci-10-001-mcq",
+   "chapterNo": 10,
+   "chapterTitle": "Work and Energy",
+   "stem": "When a body falls freely towards the earth, then its total energy",
+   "options": [
+    {
+     "text": "increases",
+     "distractorNote": ""
+    },
+    {
+     "text": "decreases",
+     "distractorNote": ""
+    },
+    {
+     "text": "remains constant",
+     "distractorNote": ""
+    },
+    {
+     "text": "first increases and then decreases",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "Potential energy lost equals kinetic energy gained (conservation of energy).",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT Exemplar 2018"
+   ]
+  },
+  {
+   "id": "9-sci-10-002-mcq",
+   "chapterNo": 10,
+   "chapterTitle": "Work and Energy",
+   "stem": "A girl is carrying a school bag of 3 kg mass on her back and moves 200 m on a levelled road. The work done against the gravitational force will be (g = 10 m s⁻²)",
+   "options": [
+    {
+     "text": "6 × 10³ J",
+     "distractorNote": ""
+    },
+    {
+     "text": "6 J",
+     "distractorNote": ""
+    },
+    {
+     "text": "0.6 J",
+     "distractorNote": ""
+    },
+    {
+     "text": "zero",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "The force of gravity is vertical and displacement is horizontal (θ = 90°), so W = 0.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT Exemplar 2018"
+   ]
+  },
+  {
+   "id": "9-sci-11-001-mcq",
+   "chapterNo": 11,
+   "chapterTitle": "Sound",
+   "stem": "Note is a sound",
+   "options": [
+    {
+     "text": "of mixture of several frequencies",
+     "distractorNote": ""
+    },
+    {
+     "text": "of mixture of two frequencies only",
+     "distractorNote": ""
+    },
+    {
+     "text": "of a single frequency",
+     "distractorNote": ""
+    },
+    {
+     "text": "always unpleasant to listen",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "A tone has a single frequency, while a note is a sound produced by a mixture of several frequencies.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT Exemplar 2018"
+   ]
+  },
+  {
+   "id": "9-sci-11-002-mcq",
+   "chapterNo": 11,
+   "chapterTitle": "Sound",
+   "stem": "A key of a mechanical piano is struck gently and then struck again but much harder this time. In the second case",
+   "options": [
+    {
+     "text": "sound will be louder but pitch will not be different",
+     "distractorNote": ""
+    },
+    {
+     "text": "sound will be louder and pitch will also be higher",
+     "distractorNote": ""
+    },
+    {
+     "text": "sound will be louder but pitch will be lower",
+     "distractorNote": ""
+    },
+    {
+     "text": "both loudness and pitch will remain unaffected",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "A harder stroke gives larger amplitude (loudness); frequency (pitch) depends on the string.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT Exemplar 2018"
+   ]
+  },
+  {
+   "id": "9-sci-11-003-mcq",
+   "chapterNo": 11,
+   "chapterTitle": "Sound",
+   "stem": "In SONAR, we use",
+   "options": [
+    {
+     "text": "ultrasonic waves",
+     "distractorNote": ""
+    },
+    {
+     "text": "infrasonic waves",
+     "distractorNote": ""
+    },
+    {
+     "text": "radio waves",
+     "distractorNote": ""
+    },
+    {
+     "text": "audible sound waves",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Ultrasonic waves are sent and their echoes detect depth and objects under water.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT Exemplar 2018"
+   ]
+  },
+  {
+   "id": "9-sci-11-004-mcq",
+   "chapterNo": 11,
+   "chapterTitle": "Sound",
+   "stem": "Sound travels in air if",
+   "options": [
+    {
+     "text": "particles of medium travel from one place to another",
+     "distractorNote": ""
+    },
+    {
+     "text": "there is no moisture in the atmosphere",
+     "distractorNote": ""
+    },
+    {
+     "text": "disturbance moves",
+     "distractorNote": ""
+    },
+    {
+     "text": "both particles as well as disturbance travel from one place to another",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "Sound is the transfer of a disturbance through a medium; particles only vibrate about their positions.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT Exemplar 2018"
+   ]
+  },
+  {
+   "id": "9-sci-11-005-mcq",
+   "chapterNo": 11,
+   "chapterTitle": "Sound",
+   "stem": "When we change feeble sound to loud sound we increase its",
+   "options": [
+    {
+     "text": "frequency",
+     "distractorNote": ""
+    },
+    {
+     "text": "amplitude",
+     "distractorNote": ""
+    },
+    {
+     "text": "velocity",
+     "distractorNote": ""
+    },
+    {
+     "text": "wavelength",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Loudness depends on the amplitude of the vibration.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT Exemplar 2018"
+   ]
+  },
+  {
+   "id": "9-sci-11-006-mcq",
+   "chapterNo": 11,
+   "chapterTitle": "Sound",
+   "stem": "Earthquake produces which kind of sound before the main shock wave begins",
+   "options": [
+    {
+     "text": "ultrasound",
+     "distractorNote": ""
+    },
+    {
+     "text": "infrasound",
+     "distractorNote": ""
+    },
+    {
+     "text": "audible sound",
+     "distractorNote": ""
+    },
+    {
+     "text": "none of the above",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Frequencies below 20 Hz; some animals sense these and become restless.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT Exemplar 2018"
+   ]
+  },
+  {
+   "id": "9-sci-11-007-mcq",
+   "chapterNo": 11,
+   "chapterTitle": "Sound",
+   "stem": "Before playing the orchestra in a musical concert, a sitarist tries to adjust the tension and pluck the string suitably. By doing so, he is adjusting",
+   "options": [
+    {
+     "text": "intensity of sound only",
+     "distractorNote": ""
+    },
+    {
+     "text": "amplitude of sound only",
+     "distractorNote": ""
+    },
+    {
+     "text": "frequency of the sitar string with the frequency of other musical instruments",
+     "distractorNote": ""
+    },
+    {
+     "text": "loudness of sound",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "Tension changes the frequency (pitch) of the string.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT Exemplar 2018"
+   ]
+  },
+  {
+   "id": "9-sci-12-001-mcq",
+   "chapterNo": 12,
+   "chapterTitle": "Improvement in Food Resources",
+   "stem": "Which one is an oil yielding plant among the following?",
+   "options": [
+    {
+     "text": "Lentil",
+     "distractorNote": ""
+    },
+    {
+     "text": "Sunflower",
+     "distractorNote": ""
+    },
+    {
+     "text": "Cauliflower",
+     "distractorNote": ""
+    },
+    {
+     "text": "Hibiscus",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Sunflower seeds yield edible oil; lentil is a pulse, cauliflower a vegetable.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT Exemplar 2018"
+   ]
+  },
+  {
+   "id": "9-sci-12-002-mcq",
+   "chapterNo": 12,
+   "chapterTitle": "Improvement in Food Resources",
+   "stem": "Which one is not a source of carbohydrate?",
+   "options": [
+    {
+     "text": "Rice",
+     "distractorNote": ""
+    },
+    {
+     "text": "Millets",
+     "distractorNote": ""
+    },
+    {
+     "text": "Sorghum",
+     "distractorNote": ""
+    },
+    {
+     "text": "Gram",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Gram is a pulse and mainly gives protein; cereals and millets give carbohydrates.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT Exemplar 2018"
+   ]
+  },
+  {
+   "id": "9-sci-12-003-mcq",
+   "chapterNo": 12,
+   "chapterTitle": "Improvement in Food Resources",
+   "stem": "To solve the food problem of the country, which among the following is necessary?",
+   "options": [
+    {
+     "text": "Increased production and storage of food grains",
+     "distractorNote": ""
+    },
+    {
+     "text": "Easy access of people to the food grain",
+     "distractorNote": ""
+    },
+    {
+     "text": "People should have money to purchase the grains",
+     "distractorNote": ""
+    },
+    {
+     "text": "All of the above",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Food security needs production and storage, access to grain and the ability to buy it.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT Exemplar 2018"
+   ]
+  },
+  {
+   "id": "9-sci-12-004-mcq",
+   "chapterNo": 12,
+   "chapterTitle": "Improvement in Food Resources",
+   "stem": "Weeds affect the crop plants by",
+   "options": [
+    {
+     "text": "killing of plants in field before they grow",
+     "distractorNote": ""
+    },
+    {
+     "text": "dominating the plants to grow",
+     "distractorNote": ""
+    },
+    {
+     "text": "competing for various resources of crops (plants) causing low availability of nutrients",
+     "distractorNote": ""
+    },
+    {
+     "text": "all of the above",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "Weeds compete for space, light, water and nutrients.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT Exemplar 2018"
+   ]
+  },
+  {
+   "id": "9-sci-12-005-mcq",
+   "chapterNo": 12,
+   "chapterTitle": "Improvement in Food Resources",
+   "stem": "Which one of the following fishes is a surface feeder?",
+   "options": [
+    {
+     "text": "Rohus",
+     "distractorNote": ""
+    },
+    {
+     "text": "Mrigals",
+     "distractorNote": ""
+    },
+    {
+     "text": "Common carps",
+     "distractorNote": ""
+    },
+    {
+     "text": "Catlas",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Catla feeds at the surface; rohu feeds in the middle zone; mrigal and common carp feed at the bottom.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT Exemplar 2018"
+   ]
+  },
+  {
+   "id": "9-sci-12-006-mcq",
+   "chapterNo": 12,
+   "chapterTitle": "Improvement in Food Resources",
+   "stem": "Which one of the following nutrients is not available in fertilizers?",
+   "options": [
+    {
+     "text": "Nitrogen",
+     "distractorNote": ""
+    },
+    {
+     "text": "Phosphorus",
+     "distractorNote": ""
+    },
+    {
+     "text": "Iron",
+     "distractorNote": ""
+    },
+    {
+     "text": "Potassium",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "Fertilizers supply the macronutrients nitrogen, phosphorus and potassium.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT Exemplar 2018"
+   ]
+  }
+ ]
+}

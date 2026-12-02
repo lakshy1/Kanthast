@@ -1,0 +1,3162 @@
+{
+ "class": "9",
+ "subject": "Science",
+ "updated": "2026-12-03",
+ "sources": [
+  {
+   "id": "ex9-sci-u01",
+   "kind": "exemplar",
+   "year": 2018,
+   "label": "NCERT Exemplar Class 9 Science, Unit 1: Matter in Our Surroundings",
+   "url": "https://ncert.nic.in/pdf/publication/exemplarproblem/classIX/science/ieep101.pdf"
+  },
+  {
+   "id": "ncert9-sci-ch01",
+   "kind": "ncert",
+   "year": 2024,
+   "label": "NCERT Class 9 Science textbook, Chapter 1 exercises",
+   "url": "https://ncert.nic.in/textbook/pdf/iesc101.pdf"
+  },
+  {
+   "id": "ex9-sci-u02",
+   "kind": "exemplar",
+   "year": 2018,
+   "label": "NCERT Exemplar Class 9 Science, Unit 2: Is Matter Around Us Pure",
+   "url": "https://ncert.nic.in/pdf/publication/exemplarproblem/classIX/science/ieep102.pdf"
+  },
+  {
+   "id": "ex9-sci-u03",
+   "kind": "exemplar",
+   "year": 2018,
+   "label": "NCERT Exemplar Class 9 Science, Unit 3: Atoms and Molecules",
+   "url": "https://ncert.nic.in/pdf/publication/exemplarproblem/classIX/science/ieep103.pdf"
+  },
+  {
+   "id": "ex9-sci-u04",
+   "kind": "exemplar",
+   "year": 2018,
+   "label": "NCERT Exemplar Class 9 Science, Unit 4: Structure of the Atom",
+   "url": "https://ncert.nic.in/pdf/publication/exemplarproblem/classIX/science/ieep104.pdf"
+  },
+  {
+   "id": "ncert9-sci-ch04",
+   "kind": "ncert",
+   "year": 2024,
+   "label": "NCERT Class 9 Science textbook, Chapter 4 exercises",
+   "url": "https://ncert.nic.in/textbook/pdf/iesc104.pdf"
+  },
+  {
+   "id": "ex9-sci-u05",
+   "kind": "exemplar",
+   "year": 2018,
+   "label": "NCERT Exemplar Class 9 Science, Unit 5: The Fundamental Unit of Life",
+   "url": "https://ncert.nic.in/pdf/publication/exemplarproblem/classIX/science/ieep105.pdf"
+  },
+  {
+   "id": "ex9-sci-u06",
+   "kind": "exemplar",
+   "year": 2018,
+   "label": "NCERT Exemplar Class 9 Science, Unit 6: Tissues",
+   "url": "https://ncert.nic.in/pdf/publication/exemplarproblem/classIX/science/ieep106.pdf"
+  },
+  {
+   "id": "ex9-sci-u08",
+   "kind": "exemplar",
+   "year": 2018,
+   "label": "NCERT Exemplar Class 9 Science, Unit 8: Motion",
+   "url": "https://ncert.nic.in/pdf/publication/exemplarproblem/classIX/science/ieep108.pdf"
+  },
+  {
+   "id": "ncert9-sci-ch07",
+   "kind": "ncert",
+   "year": 2024,
+   "label": "NCERT Class 9 Science textbook, Chapter 7 exercises",
+   "url": "https://ncert.nic.in/textbook/pdf/iesc107.pdf"
+  },
+  {
+   "id": "ex9-sci-u09",
+   "kind": "exemplar",
+   "year": 2018,
+   "label": "NCERT Exemplar Class 9 Science, Unit 9: Force and Laws of Motion",
+   "url": "https://ncert.nic.in/pdf/publication/exemplarproblem/classIX/science/ieep109.pdf"
+  },
+  {
+   "id": "ncert9-sci-ch08",
+   "kind": "ncert",
+   "year": 2024,
+   "label": "NCERT Class 9 Science textbook, Chapter 8 exercises",
+   "url": "https://ncert.nic.in/textbook/pdf/iesc108.pdf"
+  },
+  {
+   "id": "ex9-sci-u10",
+   "kind": "exemplar",
+   "year": 2018,
+   "label": "NCERT Exemplar Class 9 Science, Unit 10: Gravitation",
+   "url": "https://ncert.nic.in/pdf/publication/exemplarproblem/classIX/science/ieep110.pdf"
+  },
+  {
+   "id": "ncert9-sci-ch09",
+   "kind": "ncert",
+   "year": 2024,
+   "label": "NCERT Class 9 Science textbook, Chapter 9 exercises",
+   "url": "https://ncert.nic.in/textbook/pdf/iesc109.pdf"
+  },
+  {
+   "id": "ex9-sci-u11",
+   "kind": "exemplar",
+   "year": 2018,
+   "label": "NCERT Exemplar Class 9 Science, Unit 11: Work and Energy",
+   "url": "https://ncert.nic.in/pdf/publication/exemplarproblem/classIX/science/ieep111.pdf"
+  },
+  {
+   "id": "ncert9-sci-ch10",
+   "kind": "ncert",
+   "year": 2024,
+   "label": "NCERT Class 9 Science textbook, Chapter 10 exercises",
+   "url": "https://ncert.nic.in/textbook/pdf/iesc110.pdf"
+  },
+  {
+   "id": "ex9-sci-u12",
+   "kind": "exemplar",
+   "year": 2018,
+   "label": "NCERT Exemplar Class 9 Science, Unit 12: Sound",
+   "url": "https://ncert.nic.in/pdf/publication/exemplarproblem/classIX/science/ieep112.pdf"
+  },
+  {
+   "id": "ex9-sci-u15",
+   "kind": "exemplar",
+   "year": 2018,
+   "label": "NCERT Exemplar Class 9 Science, Unit 15: Improvement in Food Resources",
+   "url": "https://ncert.nic.in/pdf/publication/exemplarproblem/classIX/science/ieep115.pdf"
+  }
+ ],
+ "chapters": [
+  {
+   "no": 1,
+   "title": "Matter in Our Surroundings",
+   "questions": [
+    {
+     "id": "9-sci-01-001",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Which one of the following sets of phenomena would increase on raising the temperature?",
+     "options": [
+      "(a) Diffusion, evaporation, compression of gases",
+      "(b) Evaporation, compression of gases, solubility",
+      "(c) Evaporation, diffusion, expansion of gases",
+      "(d) Evaporation, solubility, diffusion, compression of gases"
+     ],
+     "answer": "(c) Evaporation, diffusion, expansion of gases\nOn heating, particles gain kinetic energy, so all three increase; solubility of gases and compression of gases do not increase.",
+     "sources": [
+      "ex9-sci-u01"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-01-002",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Seema visited a Natural Gas Compressing Unit and found that the gas can be liquefied under specific conditions of temperature and pressure. Help her to identify the correct set of conditions.",
+     "options": [
+      "(a) Low temperature, low pressure",
+      "(b) High temperature, low pressure",
+      "(c) Low temperature, high pressure",
+      "(d) High temperature, high pressure"
+     ],
+     "answer": "(c) Low temperature, high pressure\nCooling and compressing bring the particles close together so the gas liquefies.",
+     "sources": [
+      "ex9-sci-u01"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-01-003",
+     "marks": 1,
+     "type": "mcq",
+     "q": "During summer, water kept in an earthen pot becomes cool because of the phenomenon of",
+     "options": [
+      "(a) diffusion",
+      "(b) transpiration",
+      "(c) osmosis",
+      "(d) evaporation"
+     ],
+     "answer": "(d) evaporation\nWater seeping through the pores evaporates and takes latent heat from the pot, cooling the water.",
+     "sources": [
+      "ex9-sci-u01"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-01-004",
+     "marks": 1,
+     "type": "mcq",
+     "q": "On converting 25°C, 38°C and 66°C to kelvin scale, the correct sequence of temperature will be",
+     "options": [
+      "(a) 298 K, 311 K and 339 K",
+      "(b) 298 K, 300 K and 338 K",
+      "(c) 273 K, 278 K and 543 K",
+      "(d) 298 K, 310 K and 338 K"
+     ],
+     "answer": "(a) 298 K, 311 K and 339 K\nK = °C + 273.",
+     "sources": [
+      "ex9-sci-u01"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-01-005",
+     "marks": 1,
+     "type": "mcq",
+     "q": "The boiling points of diethyl ether, acetone and n-butyl alcohol are 35°C, 56°C and 118°C respectively. Which one of the following correctly represents their boiling points in kelvin scale?",
+     "options": [
+      "(a) 306 K, 329 K, 391 K",
+      "(b) 308 K, 329 K, 392 K",
+      "(c) 308 K, 329 K, 391 K",
+      "(d) 329 K, 392 K, 308 K"
+     ],
+     "answer": "(c) 308 K, 329 K, 391 K\nAdd 273 to each value: 35 + 273 = 308, 56 + 273 = 329, 118 + 273 = 391.",
+     "sources": [
+      "ex9-sci-u01"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-01-006",
+     "marks": 1,
+     "type": "mcq",
+     "q": "In which of the following conditions, the distance between the molecules of hydrogen gas would increase?\n(i) Increasing pressure on hydrogen contained in a closed container\n(ii) Some hydrogen gas leaking out of the container\n(iii) Increasing the volume of the container of hydrogen gas\n(iv) Adding more hydrogen gas to the container without increasing the volume of the container",
+     "options": [
+      "(a) (i) and (iii)",
+      "(b) (i) and (iv)",
+      "(c) (ii) and (iii)",
+      "(d) (ii) and (iv)"
+     ],
+     "answer": "(c) (ii) and (iii)\nFewer molecules in the same volume, or the same molecules in a larger volume, means they are farther apart.",
+     "sources": [
+      "ex9-sci-u01"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-01-007",
+     "marks": 3,
+     "type": "short",
+     "q": "A sample of water under study was found to boil at 102°C at normal temperature and pressure. Is the water pure? Will this water freeze at 0°C? Comment.",
+     "answer": "No, the water is not pure. Pure water boils at exactly 100°C at normal pressure.\nA boiling point of 102°C shows that some substance is dissolved in it (an impurity raises the boiling point).\nThe same impurity lowers the freezing point, so this water will not freeze at 0°C; it will freeze below 0°C.",
+     "sources": [
+      "ex9-sci-u01"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-01-008",
+     "marks": 3,
+     "type": "short",
+     "q": "Water as ice has a cooling effect, whereas water as steam may cause severe burns. Explain these observations.",
+     "answer": "Ice at 0°C absorbs latent heat of fusion from the surroundings to melt, so it cools them more than water at 0°C.\nSteam at 100°C carries extra heat, the latent heat of vaporisation, compared with water at 100°C.\nWhen steam touches the skin it condenses and releases this extra heat, so it burns more severely than boiling water.",
+     "sources": [
+      "ex9-sci-u01",
+      "ncert9-sci-ch01"
+     ],
+     "asked": 2
+    },
+    {
+     "id": "9-sci-01-009",
+     "marks": 2,
+     "type": "very-short",
+     "q": "Alka was making tea in a kettle. Suddenly she felt intense heat from the puff of steam gushing out of the spout. She wondered whether the temperature of the steam was higher than that of the water boiling in the kettle. Comment.",
+     "answer": "No, steam and boiling water are both at 100°C at the same pressure.\nSteam feels hotter because it contains the extra latent heat of vaporisation, which it releases on condensing on the skin.",
+     "sources": [
+      "ex9-sci-u01"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-01-010",
+     "marks": 3,
+     "type": "short",
+     "q": "'Osmosis is a special kind of diffusion'. Comment.",
+     "answer": "Diffusion is the spontaneous movement of particles from a region of higher concentration to lower concentration.\nOsmosis is the diffusion of water (solvent) through a selectively permeable membrane from a region of higher water concentration to lower water concentration.\nSo osmosis follows the same principle as diffusion, but it is restricted to water and needs a semipermeable membrane.",
+     "sources": [
+      "ex9-sci-u01"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-01-011",
+     "marks": 3,
+     "type": "short",
+     "q": "Classify the following into osmosis/diffusion:\n(a) Swelling up of a raisin on keeping in water.\n(b) Spreading of virus on sneezing.\n(c) Earthworm dying on coming in contact with common salt.\n(d) Shrinking of grapes kept in thick sugar syrup.\n(e) Preserving pickles in salt.\n(f) Spreading of smell of cake being baked throughout the house.\n(g) Aquatic animals using oxygen dissolved in water during respiration.",
+     "answer": "Osmosis: (a), (c), (d), (e).\nDiffusion: (b), (f), (g).\nReason: in (a), (c), (d) and (e) water moves across a semipermeable membrane; in (b), (f) and (g) gases or dissolved substances simply spread out.",
+     "sources": [
+      "ex9-sci-u01"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-01-012",
+     "marks": 3,
+     "type": "short",
+     "q": "Why does the temperature of a substance remain constant during its melting point or boiling point?",
+     "answer": "During melting or boiling the heat supplied is used up to overcome the forces of attraction between the particles.\nThis heat is hidden (latent heat) and does not raise the kinetic energy of the particles.\nSo the temperature stays constant until the whole substance has changed state.",
+     "sources": [
+      "ex9-sci-u01"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-01-013",
+     "marks": 3,
+     "type": "short",
+     "q": "It is a hot summer day. Priyanshi and Ali are wearing cotton and nylon clothes respectively. Who do you think would be more comfortable and why?",
+     "answer": "Priyanshi, who wears cotton.\nCotton absorbs sweat, which spreads on the surface and evaporates easily.\nEvaporation takes latent heat from the body, so she feels cool. Nylon absorbs little sweat, so Ali feels hot and sticky.",
+     "sources": [
+      "ex9-sci-u01"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-01-014",
+     "marks": 3,
+     "type": "short",
+     "q": "You want to wear your favourite shirt to a party, but it is still wet after a wash. What steps would you take to dry it faster?",
+     "answer": "Spread the shirt out to increase the surface area exposed to air.\nHang it in the sun or near a heater, since a higher temperature increases evaporation.\nPlace it in a breeze or under a fan, because moving air carries away vapour and lowers humidity.",
+     "sources": [
+      "ex9-sci-u01"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-01-015",
+     "marks": 5,
+     "type": "long",
+     "q": "Comment on the following statements:\n(a) Evaporation produces cooling.\n(b) Rate of evaporation of an aqueous solution decreases with increase in humidity.\n(c) Sponge though compressible is a solid.",
+     "answer": "(a) Particles with higher energy escape from the surface and the liquid takes the latent heat of vaporisation from its surroundings, so the liquid and surroundings cool.\n(b) Humid air already holds much water vapour, so little more vapour can enter it; hence evaporation slows down as humidity rises.\n(c) A sponge has a fixed shape and a definite boundary and it keeps its shape. It has tiny air pockets that get squeezed out when it is pressed, but the material itself is a rigid solid.",
+     "sources": [
+      "ex9-sci-u01"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-01-016",
+     "marks": 5,
+     "type": "long",
+     "q": "You are provided with a mixture of naphthalene and ammonium chloride by your teacher. Suggest an activity to separate them with a well labelled diagram.",
+     "answer": "Both substances sublime, so heating alone will not separate them.\nPlace the mixture in a china dish, cover it with an inverted funnel plugged with cotton, and heat gently.\nNaphthalene melts first and gives off vapour. Cool the vapours and naphthalene solidifies, while ammonium chloride sublimes later.\nAlternatively add water: ammonium chloride dissolves, naphthalene does not. Filter to separate naphthalene, then evaporate the filtrate to get ammonium chloride.",
+     "sources": [
+      "ex9-sci-u01"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-01-017",
+     "marks": 2,
+     "type": "very-short",
+     "q": "Convert the following temperatures to the celsius scale.\n(a) 293 K\n(b) 470 K",
+     "answer": "°C = K − 273\n(a) 293 − 273 = 20°C\n(b) 470 − 273 = 197°C",
+     "sources": [
+      "ncert9-sci-ch01"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-01-018",
+     "marks": 2,
+     "type": "very-short",
+     "q": "Convert the following temperatures to the kelvin scale.\n(a) 25°C\n(b) 373°C",
+     "answer": "K = °C + 273\n(a) 25 + 273 = 298 K\n(b) 373 + 273 = 646 K",
+     "sources": [
+      "ncert9-sci-ch01"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-01-019",
+     "marks": 2,
+     "type": "very-short",
+     "q": "Give reason for the following observations.\n(a) Naphthalene balls disappear with time without leaving any solid.\n(b) We can get the smell of perfume sitting several metres away.",
+     "answer": "(a) Naphthalene sublimes: it changes directly from solid to vapour, so no solid or liquid is left.\n(b) Perfume particles are in constant motion and diffuse through air to reach us, due to the large space between air particles.",
+     "sources": [
+      "ncert9-sci-ch01"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-01-020",
+     "marks": 2,
+     "type": "very-short",
+     "q": "Why is ice at 273 K more effective in cooling than water at the same temperature?",
+     "answer": "Ice at 273 K absorbs the latent heat of fusion from the surroundings to melt into water at 273 K.\nWater at 273 K lacks this extra heat absorption, so ice is the better coolant.",
+     "sources": [
+      "ncert9-sci-ch01"
+     ],
+     "asked": 1
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "title": "Is Matter Around Us Pure",
+   "questions": [
+    {
+     "id": "9-sci-02-001",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Which of the following statements are true for pure substances?\n(i) Pure substances contain only one kind of particles\n(ii) Pure substances may be compounds or mixtures\n(iii) Pure substances have the same composition throughout\n(iv) Pure substances can be exemplified by all elements other than nickel",
+     "options": [
+      "(a) (i) and (ii)",
+      "(b) (i) and (iii)",
+      "(c) (iii) and (iv)",
+      "(d) (ii) and (iii)"
+     ],
+     "answer": "(b) (i) and (iii)\nA pure substance has one kind of particle and uniform composition; a mixture is never a pure substance.",
+     "sources": [
+      "ex9-sci-u02"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-02-002",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Rusting of an article made up of iron is called",
+     "options": [
+      "(a) corrosion and it is a physical as well as chemical change",
+      "(b) dissolution and it is a physical change",
+      "(c) corrosion and it is a chemical change",
+      "(d) dissolution and it is a chemical change"
+     ],
+     "answer": "(c) corrosion and it is a chemical change\nIron reacts with oxygen and moisture to form a new substance, hydrated iron oxide.",
+     "sources": [
+      "ex9-sci-u02"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-02-003",
+     "marks": 1,
+     "type": "mcq",
+     "q": "A mixture of sulphur and carbon disulphide is",
+     "options": [
+      "(a) heterogeneous and shows Tyndall effect",
+      "(b) homogeneous and shows Tyndall effect",
+      "(c) heterogeneous and does not show Tyndall effect",
+      "(d) homogeneous and does not show Tyndall effect"
+     ],
+     "answer": "(d) homogeneous and does not show Tyndall effect\nSulphur dissolves in carbon disulphide to form a true solution, whose particles are too small to scatter light.",
+     "sources": [
+      "ex9-sci-u02"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-02-004",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Tincture of iodine has antiseptic properties. This solution is made by dissolving",
+     "options": [
+      "(a) iodine in potassium iodide",
+      "(b) iodine in vaseline",
+      "(c) iodine in water",
+      "(d) iodine in alcohol"
+     ],
+     "answer": "(d) iodine in alcohol\nTincture means a solution in alcohol.",
+     "sources": [
+      "ex9-sci-u02"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-02-005",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Which of the following are physical changes?\n(i) Melting of iron metal\n(ii) Rusting of iron\n(iii) Bending of an iron rod\n(iv) Drawing a wire of iron metal",
+     "options": [
+      "(a) (i), (ii) and (iii)",
+      "(b) (i), (ii) and (iv)",
+      "(c) (i), (iii) and (iv)",
+      "(d) (ii), (iii) and (iv)"
+     ],
+     "answer": "(c) (i), (iii) and (iv)\nNo new substance forms in these; rusting forms iron oxide, so it is chemical.",
+     "sources": [
+      "ex9-sci-u02"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-02-006",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Two chemical species X and Y combine together to form a product P which contains both X and Y. X and Y cannot be broken down into simpler substances by simple chemical reactions. Which of the following concerning the species X, Y and P are correct?\n(i) P is a compound\n(ii) X and Y are compounds\n(iii) X and Y are elements\n(iv) P has a fixed composition",
+     "options": [
+      "(a) (i), (ii) and (iii)",
+      "(b) (i), (ii) and (iv)",
+      "(c) (ii), (iii) and (iv)",
+      "(d) (i), (iii) and (iv)"
+     ],
+     "answer": "(d) (i), (iii) and (iv)\nX and Y cannot be split, so they are elements; P is a compound formed from them, with fixed composition.",
+     "sources": [
+      "ex9-sci-u02"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-02-007",
+     "marks": 3,
+     "type": "short",
+     "q": "Suggest separation technique(s) one would need to employ to separate the following mixtures.\n(a) Mercury and water\n(b) Potassium chloride and ammonium chloride\n(c) Common salt, water and sand\n(d) Kerosene oil, water and salt",
+     "answer": "(a) Use a separating funnel (immiscible liquids of very different density), or decant.\n(b) Sublimation: ammonium chloride sublimes, potassium chloride does not.\n(c) Filtration to remove sand, then evaporation of the filtrate to get salt.\n(d) Separating funnel to separate kerosene from the salt solution, then evaporate the water to get salt.",
+     "sources": [
+      "ex9-sci-u02"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-02-008",
+     "marks": 3,
+     "type": "short",
+     "q": "The sea-water can be classified as a homogeneous as well as heterogeneous mixture. Comment.",
+     "answer": "Sea-water is a homogeneous mixture because the dissolved salts are uniformly spread in the water, giving a uniform solution.\nIt also contains suspended particles such as sand, mud and microorganisms, so the whole sample is heterogeneous.\nTherefore it can be called either, depending on whether the suspended matter is counted.",
+     "sources": [
+      "ex9-sci-u02"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-02-009",
+     "marks": 3,
+     "type": "short",
+     "q": "Explain why particles of a colloidal solution do not settle down when left undisturbed, while in the case of a suspension they do.",
+     "answer": "Colloidal particles are very small (about 1 nm to 1000 nm), so they are held up by constant Brownian motion and mutual repulsion of equal charges.\nSuspension particles are larger than 1000 nm and heavier than the medium, so gravity pulls them down.\nHence a suspension settles on standing and a colloid stays stable.",
+     "sources": [
+      "ex9-sci-u02"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-02-010",
+     "marks": 2,
+     "type": "very-short",
+     "q": "Smoke and fog both are aerosols. In what way are they different?",
+     "answer": "Both are colloids with a gas as dispersion medium.\nSmoke has solid particles dispersed in a gas; fog has liquid droplets dispersed in a gas.",
+     "sources": [
+      "ex9-sci-u02"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-02-011",
+     "marks": 3,
+     "type": "short",
+     "q": "The teacher instructed three students A, B and C respectively to prepare a 50% (mass by volume) solution of sodium hydroxide (NaOH). A dissolved 50 g of NaOH in 100 mL of water, B dissolved 50 g of NaOH in 100 g of water while C dissolved 50 g of NaOH in water to make 100 mL of solution. Which one of them has made the desired solution and why?",
+     "answer": "Student C.\nMass by volume percent = (mass of solute in g / volume of solution in mL) × 100.\nOnly C has 50 g of NaOH in a total volume of 100 mL of solution, giving 50% (w/v).\nA and B added the NaOH to 100 mL (or 100 g) of solvent, so the final volume of solution is more than 100 mL.",
+     "sources": [
+      "ex9-sci-u02"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-02-012",
+     "marks": 2,
+     "type": "very-short",
+     "q": "You are given two samples of water labelled as A and B. Sample A boils at 100°C and sample B boils at 102°C. Which sample of water will not freeze at 0°C? Comment.",
+     "answer": "Sample B will not freeze at 0°C.\nSample A is pure water (boiling point 100°C). Sample B has a raised boiling point, so it contains dissolved impurities, which also lower its freezing point below 0°C.",
+     "sources": [
+      "ex9-sci-u02"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-02-013",
+     "marks": 3,
+     "type": "short",
+     "q": "On heating calcium carbonate gets converted into calcium oxide and carbon dioxide.\n(a) Is this a physical or a chemical change?\n(b) Can you prepare one acidic and one basic solution by using the products formed in the above process? If so, write the chemical equation involved.",
+     "answer": "(a) Chemical change: new substances with different properties form (CaCO₃ → CaO + CO₂).\n(b) Yes. CaO dissolves in water to form basic calcium hydroxide: CaO + H₂O → Ca(OH)₂.\nCO₂ dissolves in water to form acidic carbonic acid: CO₂ + H₂O → H₂CO₃.",
+     "sources": [
+      "ex9-sci-u02"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-02-014",
+     "marks": 3,
+     "type": "short",
+     "q": "Classify each of the following as a physical or a chemical change. Give reasons.\n(a) Drying of a shirt in the sun.\n(b) Rising of hot air over a radiator.\n(c) Burning of kerosene in a lantern.\n(d) Change in the colour of black tea on adding lemon juice to it.\n(e) Churning of milk cream to get butter.",
+     "answer": "(a) Physical: water simply evaporates.\n(b) Physical: hot air expands and rises, no new substance.\n(c) Chemical: kerosene burns to form carbon dioxide, water and heat.\n(d) Chemical: the acid in lemon juice reacts with the tea pigment and changes its colour.\n(e) Physical: fat globules are only separated from the milk.",
+     "sources": [
+      "ex9-sci-u02"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-02-015",
+     "marks": 5,
+     "type": "long",
+     "q": "Fractional distillation is suitable for separation of miscible liquids with a boiling point difference of about 25 K or less. What part of the fractional distillation apparatus makes it efficient and gives it an advantage over a simple distillation process? Explain using a diagram.",
+     "answer": "The fractionating column fitted between the flask and the condenser.\nIt is packed with glass beads (or rings), which give a large surface for repeated vapour condensation and re-evaporation.\nThe vapour rising up becomes richer in the lower-boiling liquid at each stage; the liquid flowing down is richer in the higher boiling liquid.\nA thermometer at the top shows the boiling point of the first fraction, which distils over and is collected; the second liquid stays behind or distils at a higher temperature.\nExample: acetone (56°C) and water (100°C); also separation of gases of air and crude oil fractions.",
+     "sources": [
+      "ex9-sci-u02"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-02-016",
+     "marks": 5,
+     "type": "long",
+     "q": "Iron filings and sulphur were mixed together and divided into two parts, A and B. Part A was heated strongly while Part B was not heated. Dilute hydrochloric acid was added to both the parts and evolution of gas was seen in both the cases. How will you identify the gases evolved?",
+     "answer": "Part B (not heated) is a mixture: iron reacts with HCl to give hydrogen: Fe + 2HCl → FeCl₂ + H₂.\nHydrogen burns with a pop sound when a burning splinter is brought near.\nPart A (heated) forms the compound iron sulphide, FeS; with HCl it gives hydrogen sulphide: FeS + 2HCl → FeCl₂ + H₂S.\nH₂S has a smell of rotten eggs and turns lead acetate paper black.",
+     "sources": [
+      "ex9-sci-u02"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-02-017",
+     "marks": 5,
+     "type": "long",
+     "q": "A group of students took an old shoe box and covered it with black paper. They fixed a torch at one end of the box and made a hole on the other side to view the light. They placed a milk sample in a tumbler in the box and found that the milk was illuminated, but a salt solution simply let the light pass.\n(a) Explain why the milk sample was illuminated. Name the phenomenon involved.\n(b) Same results were not observed with a salt solution. Explain.\n(c) Can you suggest two more solutions which would show the same effect as shown by the milk solution?",
+     "answer": "(a) Milk is a colloid. Its particles are big enough to scatter the light beam, making the path visible. This is the Tyndall effect.\n(b) Salt solution is a true solution; its particles are too small to scatter light, so the beam passes without being visible.\n(c) Starch solution, soap solution, gum in water, fog or smoke (any two) show the same effect.",
+     "sources": [
+      "ex9-sci-u02"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-02-018",
+     "marks": 3,
+     "type": "short",
+     "q": "A child wanted to separate the mixture of dyes constituting a sample of ink. He marked a line by the ink on the filter paper and placed the filter paper in a glass containing water. The filter paper was removed when the water moved near the top.\n(i) What would you expect to see, if the ink contains three different coloured components?\n(ii) Name the technique used by the child.\n(iii) Suggest one more application of this technique.",
+     "answer": "(i) Three coloured spots or bands at different heights on the paper, each dye moving a different distance with the water.\n(ii) Paper chromatography.\n(iii) Separating pigments from a plant extract, or drugs in blood, or detecting adulterants in food colours.",
+     "sources": [
+      "ex9-sci-u02"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-02-019",
+     "marks": 3,
+     "type": "short",
+     "q": "During an experiment the students were asked to prepare a 10% (mass/mass) solution of sugar in water. Ramesh dissolved 10 g of sugar in 100 g of water while Sarika prepared it by dissolving 10 g of sugar in water to make 100 g of the solution.\n(a) Are the two solutions of the same concentration?\n(b) Compare the mass % of the two solutions.",
+     "answer": "(a) No, the two solutions are of different concentrations.\n(b) Ramesh: mass % = 10/(10 + 100) × 100 = 9.09%.\nSarika: mass % = 10/100 × 100 = 10%.\nSo Sarika's solution is the correct 10% solution.",
+     "sources": [
+      "ex9-sci-u02"
+     ],
+     "asked": 1
+    }
+   ]
+  },
+  {
+   "no": 3,
+   "title": "Atoms and Molecules",
+   "questions": [
+    {
+     "id": "9-sci-03-001",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Which of the following correctly represents 360 g of water?\n(i) 2 moles of H₂O\n(ii) 20 moles of water\n(iii) 6.022 × 10²³ molecules of water\n(iv) 1.2044 × 10²⁵ molecules of water",
+     "options": [
+      "(a) (i)",
+      "(b) (i) and (iv)",
+      "(c) (ii) and (iii)",
+      "(d) (ii) and (iv)"
+     ],
+     "answer": "(d) (ii) and (iv)\nMolar mass of water = 18 g, so 360 g = 20 moles = 20 × 6.022 × 10²³ = 1.2044 × 10²⁵ molecules.",
+     "sources": [
+      "ex9-sci-u03"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-03-002",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Which of the following would weigh the highest?",
+     "options": [
+      "(a) 0.2 mole of sucrose (C₁₂H₂₂O₁₁)",
+      "(b) 2 moles of CO₂",
+      "(c) 2 moles of CaCO₃",
+      "(d) 10 moles of H₂O"
+     ],
+     "answer": "(c) 2 moles of CaCO₃\nMasses: 0.2 × 342 = 68.4 g; 2 × 44 = 88 g; 2 × 100 = 200 g; 10 × 18 = 180 g.",
+     "sources": [
+      "ex9-sci-u03"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-03-003",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Which of the following has maximum number of atoms?",
+     "options": [
+      "(a) 18 g of H₂O",
+      "(b) 18 g of O₂",
+      "(c) 18 g of CO₂",
+      "(d) 18 g of CH₄"
+     ],
+     "answer": "(d) 18 g of CH₄\n18 g CH₄ = 1.125 mol × 5 atoms = 5.6 mol of atoms, more than the others (H₂O: 3 mol, O₂: 1.1 mol, CO₂: 1.2 mol).",
+     "sources": [
+      "ex9-sci-u03"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-03-004",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Which of the following contains maximum number of molecules?",
+     "options": [
+      "(a) 1 g CO₂",
+      "(b) 1 g N₂",
+      "(c) 1 g H₂",
+      "(d) 1 g CH₄"
+     ],
+     "answer": "(c) 1 g H₂\nNumber of molecules = mass / molar mass, so the lightest molecule (H₂, 2 g/mol) gives the most.",
+     "sources": [
+      "ex9-sci-u03"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-03-005",
+     "marks": 1,
+     "type": "mcq",
+     "q": "3.42 g of sucrose are dissolved in 18 g of water in a beaker. The number of oxygen atoms in the solution are",
+     "options": [
+      "(a) 6.68 × 10²³",
+      "(b) 6.09 × 10²²",
+      "(c) 6.022 × 10²³",
+      "(d) 6.022 × 10²¹"
+     ],
+     "answer": "(a) 6.68 × 10²³\nSucrose C₁₂H₂₂O₁₁: 3.42/342 = 0.01 mol × 11 = 0.11 mol O. Water: 1 mol O. Total 1.11 mol × 6.022 × 10²³ = 6.68 × 10²³.",
+     "sources": [
+      "ex9-sci-u03"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-03-006",
+     "marks": 3,
+     "type": "short",
+     "q": "Write the molecular formulae for the following compounds.\n(a) Copper(II) bromide\n(b) Aluminium(III) nitrate\n(c) Calcium(II) phosphate\n(d) Iron(III) sulphide\n(e) Mercury(II) chloride\n(f) Magnesium(II) acetate",
+     "answer": "Criss-cross the valencies.\n(a) CuBr₂\n(b) Al(NO₃)₃\n(c) Ca₃(PO₄)₂\n(d) Fe₂S₃\n(e) HgCl₂\n(f) Mg(CH₃COO)₂",
+     "sources": [
+      "ex9-sci-u03"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-03-007",
+     "marks": 2,
+     "type": "very-short",
+     "q": "Calculate the number of moles of magnesium present in a magnesium ribbon weighing 12 g. Molar atomic mass of magnesium is 24 g mol⁻¹.",
+     "answer": "Moles = mass / molar mass\n= 12 / 24\n= 0.5 mol",
+     "sources": [
+      "ex9-sci-u03"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-03-008",
+     "marks": 2,
+     "type": "very-short",
+     "q": "What is the fraction of the mass of water due to neutrons?",
+     "answer": "A hydrogen atom (¹H) has no neutron; an oxygen atom (¹⁶O) has 8 neutrons.\nWater, H₂O, has 8 neutrons in total, so the fraction = 8/18 = 4/9.",
+     "sources": [
+      "ex9-sci-u03"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-03-009",
+     "marks": 2,
+     "type": "very-short",
+     "q": "Does the solubility of a substance change with temperature? Explain with the help of an example.",
+     "answer": "Yes. For most solids, solubility increases with temperature.\nExample: more sugar or salt dissolves in hot water than in cold water.\nFor gases, solubility decreases as temperature rises.",
+     "sources": [
+      "ex9-sci-u03"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-03-010",
+     "marks": 5,
+     "type": "long",
+     "q": "Verify by calculating that\n(a) 5 moles of CO₂ and 5 moles of H₂O do not have the same mass.\n(b) 240 g of calcium and 240 g of magnesium elements have a mole ratio of 3 : 5.",
+     "answer": "(a) Mass of 5 mol CO₂ = 5 × 44 = 220 g.\nMass of 5 mol H₂O = 5 × 18 = 90 g.\nThe masses are different.\n(b) Moles of Ca = 240/40 = 6 mol.\nMoles of Mg = 240/24 = 10 mol.\nRatio = 6 : 10 = 3 : 5. Verified.",
+     "sources": [
+      "ex9-sci-u03"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-03-011",
+     "marks": 3,
+     "type": "short",
+     "q": "Find the ratio by mass of the combining elements in the following compounds. (Atomic masses: H = 1, C = 12, O = 16, Ca = 40, S = 32)\n(a) CaCO₃\n(b) H₂SO₄\n(c) Ca(OH)₂",
+     "answer": "(a) CaCO₃: Ca : C : O = 40 : 12 : (3 × 16) = 40 : 12 : 48 = 10 : 3 : 12.\n(b) H₂SO₄: H : S : O = 2 : 32 : 64 = 1 : 16 : 32.\n(c) Ca(OH)₂: Ca : O : H = 40 : 32 : 2 = 20 : 16 : 1.",
+     "sources": [
+      "ex9-sci-u03"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-03-012",
+     "marks": 5,
+     "type": "long",
+     "q": "Calcium chloride when dissolved in water dissociates into its ions according to the equation CaCl₂(aq) → Ca²⁺(aq) + 2Cl⁻(aq). Calculate the number of ions obtained from CaCl₂ when 222 g of it is dissolved in water.",
+     "answer": "Molar mass of CaCl₂ = 40 + 2 × 35.5 = 111 g/mol.\nMoles = 222/111 = 2 mol.\nEach formula unit gives 3 ions (1 Ca²⁺ + 2 Cl⁻), so ions = 2 × 3 = 6 mol.\nNumber of ions = 6 × 6.022 × 10²³ = 3.613 × 10²⁴.",
+     "sources": [
+      "ex9-sci-u03"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-03-013",
+     "marks": 5,
+     "type": "long",
+     "q": "Cinnabar (HgS) is a prominent ore of mercury. How many grams of mercury are present in 225 g of pure HgS? Molar mass of Hg and S are 200.6 g mol⁻¹ and 32 g mol⁻¹ respectively.",
+     "answer": "Molar mass of HgS = 200.6 + 32 = 232.6 g/mol.\n232.6 g of HgS contains 200.6 g of Hg.\n225 g of HgS contains (200.6 / 232.6) × 225\n= 194.05 g ≈ 194 g of mercury.",
+     "sources": [
+      "ex9-sci-u03"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-03-014",
+     "marks": 3,
+     "type": "short",
+     "q": "The mass of one steel screw is 4.11 g. Find the mass of one mole of these steel screws. Compare this value with the mass of the Earth (5.98 × 10²⁴ kg). Which one of the two is heavier and by how many times?",
+     "answer": "Mass of 1 mole of screws = 4.11 × 6.022 × 10²³ g = 2.475 × 10²⁴ g = 2.475 × 10²¹ kg.\nMass of Earth = 5.98 × 10²⁴ kg.\nEarth is heavier: ratio = 5.98 × 10²⁴ / 2.475 × 10²¹ ≈ 2.4 × 10³ times.",
+     "sources": [
+      "ex9-sci-u03"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-03-015",
+     "marks": 3,
+     "type": "short",
+     "q": "Raunak took 5 moles of carbon atoms in a container and Krish also took 5 moles of sodium atoms in another container of same weight. (a) Whose container is heavier? (b) Whose container has more number of atoms?",
+     "answer": "Mass of 5 mol C = 5 × 12 = 60 g; mass of 5 mol Na = 5 × 23 = 115 g.\n(a) Krish's container (sodium) is heavier.\n(b) Both have the same number of atoms, 5 × 6.022 × 10²³ = 3.011 × 10²⁴, since equal moles contain equal numbers of particles.",
+     "sources": [
+      "ex9-sci-u03"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-03-016",
+     "marks": 3,
+     "type": "short",
+     "q": "Which has more number of atoms? 100 g of N₂ or 100 g of NH₃",
+     "answer": "N₂: 100/28 = 3.57 mol × 2 atoms = 7.14 mol of atoms.\nNH₃: 100/17 = 5.88 mol × 4 atoms = 23.5 mol of atoms.\nSo 100 g of NH₃ has more atoms (about 3.3 times).",
+     "sources": [
+      "ex9-sci-u03"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-03-017",
+     "marks": 2,
+     "type": "very-short",
+     "q": "What are ionic and molecular compounds? Give examples.",
+     "answer": "Ionic compounds are made of positive and negative ions held by electrostatic forces, e.g. NaCl, CaCl₂.\nMolecular compounds are made of molecules whose atoms share electrons, e.g. H₂O, CO₂, CH₄.",
+     "sources": [
+      "ex9-sci-u03"
+     ],
+     "asked": 1
+    }
+   ]
+  },
+  {
+   "no": 4,
+   "title": "Structure of the Atom",
+   "questions": [
+    {
+     "id": "9-sci-04-001",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Which of the following correctly represent the electronic distribution in the Mg atom?",
+     "options": [
+      "(a) 3, 8, 1",
+      "(b) 2, 8, 2",
+      "(c) 1, 8, 3",
+      "(d) 8, 2, 2"
+     ],
+     "answer": "(b) 2, 8, 2\nMg has atomic number 12; K shell takes 2, L shell 8 and the remaining 2 go to the M shell.",
+     "sources": [
+      "ex9-sci-u04"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-04-002",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Rutherford's alpha (α) particles scattering experiment resulted into discovery of",
+     "options": [
+      "(a) Electron",
+      "(b) Proton",
+      "(c) Nucleus in the atom",
+      "(d) Atomic mass"
+     ],
+     "answer": "(c) Nucleus in the atom\nMost α-particles passed through, a few deflected sharply, showing a small dense positive centre.",
+     "sources": [
+      "ex9-sci-u04"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-04-003",
+     "marks": 1,
+     "type": "mcq",
+     "q": "The number of electrons in an element X is 15 and the number of neutrons is 16. Which of the following is the correct representation of the element?",
+     "options": [
+      "(a) ³¹₁₅X",
+      "(b) ³¹₁₆X",
+      "(c) ¹⁶₁₅X",
+      "(d) ¹⁵₁₆X"
+     ],
+     "answer": "(a) ³¹₁₅X\nAtomic number = number of electrons = 15; mass number = 15 + 16 = 31.",
+     "sources": [
+      "ex9-sci-u04"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-04-004",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Dalton's atomic theory successfully explained\n(i) Law of conservation of mass\n(ii) Law of constant composition\n(iii) Law of radioactivity\n(iv) Law of multiple proportion",
+     "options": [
+      "(a) (i), (ii) and (iii)",
+      "(b) (i), (iii) and (iv)",
+      "(c) (ii), (iii) and (iv)",
+      "(d) (i), (ii) and (iv)"
+     ],
+     "answer": "(d) (i), (ii) and (iv)\nRadioactivity was discovered later and Dalton's theory could not explain it.",
+     "sources": [
+      "ex9-sci-u04"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-04-005",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Which of the following are true for an element?\n(i) Atomic number = number of protons + number of electrons\n(ii) Mass number = number of protons + number of neutrons\n(iii) Atomic mass = number of protons = number of neutrons\n(iv) Atomic number = number of protons = number of electrons",
+     "options": [
+      "(a) (i) and (ii)",
+      "(b) (i) and (iii)",
+      "(c) (ii) and (iii)",
+      "(d) (ii) and (iv)"
+     ],
+     "answer": "(d) (ii) and (iv)\nMass number counts protons and neutrons; in a neutral atom atomic number = protons = electrons.",
+     "sources": [
+      "ex9-sci-u04"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-04-006",
+     "marks": 1,
+     "type": "mcq",
+     "q": "The ion of an element has 3 positive charges. Mass number of the atom is 27 and the number of neutrons is 14. What is the number of electrons in the ion?",
+     "options": [
+      "(a) 13",
+      "(b) 10",
+      "(c) 14",
+      "(d) 16"
+     ],
+     "answer": "(b) 10\nProtons = 27 − 14 = 13; the ion has lost 3 electrons: 13 − 3 = 10.",
+     "sources": [
+      "ex9-sci-u04"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-04-007",
+     "marks": 1,
+     "type": "mcq",
+     "q": "In a sample of ethyl ethanoate (CH₃COOC₂H₅) the two oxygen atoms have the same number of electrons but different number of neutrons. Which of the following is the correct reason for it?",
+     "options": [
+      "(a) One of the oxygen atoms has gained electrons",
+      "(b) One of the oxygen atoms has gained two neutrons",
+      "(c) The two oxygen atoms are isotopes",
+      "(d) The two oxygen atoms are isobars"
+     ],
+     "answer": "(c) The two oxygen atoms are isotopes\nIsotopes have the same atomic number but different mass numbers (different neutrons).",
+     "sources": [
+      "ex9-sci-u04"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-04-008",
+     "marks": 2,
+     "type": "very-short",
+     "q": "Is it possible for the atom of an element to have one electron, one proton and no neutron? If so, name the element.",
+     "answer": "Yes, the element is hydrogen.\nIts common isotope, protium (¹H), has 1 proton, 1 electron and no neutron.",
+     "sources": [
+      "ex9-sci-u04"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-04-009",
+     "marks": 2,
+     "type": "very-short",
+     "q": "Write any two observations which support the fact that atoms are divisible.",
+     "answer": "Discovery of electrons in a cathode-ray (discharge) tube and of protons in canal rays showed atoms contain smaller charged particles.\nRadioactivity and the discovery of neutrons by Chadwick also show atoms have sub-atomic particles.",
+     "sources": [
+      "ex9-sci-u04"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-04-010",
+     "marks": 2,
+     "type": "very-short",
+     "q": "Will ³⁵Cl and ³⁷Cl have different valencies? Justify your answer.",
+     "answer": "No. They are isotopes of chlorine with the same atomic number (17) and the same electronic configuration 2, 8, 7.\nValency depends on the outermost electrons, so both have valency 1.",
+     "sources": [
+      "ex9-sci-u04"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-04-011",
+     "marks": 3,
+     "type": "short",
+     "q": "Why did Rutherford select a gold foil in his α-ray scattering experiment?",
+     "answer": "Gold is highly malleable and can be beaten into a foil about 1000 atoms thick, so most α-particles pass through.\nGold atoms have a large positive nucleus, giving a clear deflection of the α-particles.\nThus the nature of the nucleus could be studied.",
+     "sources": [
+      "ex9-sci-u04"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-04-012",
+     "marks": 2,
+     "type": "very-short",
+     "q": "Write down the electron distribution of chlorine atom. How many electrons are there in the L shell? (Atomic number of chlorine is 17)",
+     "answer": "Electron distribution: K = 2, L = 8, M = 7, i.e. 2, 8, 7.\nThe L shell has 8 electrons.",
+     "sources": [
+      "ex9-sci-u04"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-04-013",
+     "marks": 2,
+     "type": "very-short",
+     "q": "In the atom of an element X, 6 electrons are present in the outermost shell. If it acquires noble gas configuration by accepting requisite number of electrons, then what would be the charge on the ion so formed?",
+     "answer": "It needs 8 electrons in the outer shell, so it accepts 2 electrons.\nThe ion carries a charge of −2 (X²⁻).",
+     "sources": [
+      "ex9-sci-u04"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-04-014",
+     "marks": 2,
+     "type": "very-short",
+     "q": "The atomic number of calcium and argon are 20 and 18 respectively, but the mass number of both these elements is 40. What is the name given to such a pair of elements?",
+     "answer": "They are isobars: atoms of different elements with different atomic numbers but the same mass number.",
+     "sources": [
+      "ex9-sci-u04"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-04-015",
+     "marks": 3,
+     "type": "short",
+     "q": "Helium atom has 2 electrons in its valence shell but its valency is not 2. Explain.",
+     "answer": "The K shell can hold only 2 electrons, so helium's valence shell is completely filled (duplet).\nIt has no tendency to gain, lose or share electrons, so its valency is zero.",
+     "sources": [
+      "ex9-sci-u04"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-04-016",
+     "marks": 5,
+     "type": "long",
+     "q": "Enlist the conclusions drawn by Rutherford from his α-ray scattering experiment.",
+     "answer": "Most of the space inside an atom is empty, as most α-particles passed straight through the foil.\nVery few particles were deflected by large angles, so the positive charge is concentrated in a very small region.\nA very small fraction (about 1 in 12000) rebounded, showing the centre, the nucleus, is dense and heavy.\nThe nucleus contains the positive charge and nearly the whole mass of the atom.\nElectrons revolve around the nucleus in circular paths.\nThe size of the nucleus is very small compared with the atom.",
+     "sources": [
+      "ex9-sci-u04"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-04-017",
+     "marks": 5,
+     "type": "long",
+     "q": "In what way is Rutherford's atomic model different from that of Thomson's atomic model? What were the drawbacks of Rutherford's model?",
+     "answer": "Thomson: atom is a positive sphere with electrons embedded in it like seeds in a watermelon; no nucleus.\nRutherford: positive charge and mass are concentrated in a tiny nucleus; electrons revolve around it in orbits, like planets round the sun.\nDrawback: a revolving electron is accelerating and would radiate energy, spiralling into the nucleus, so the atom would be unstable. Rutherford's model could not explain stability.",
+     "sources": [
+      "ex9-sci-u04",
+      "ncert9-sci-ch04"
+     ],
+     "asked": 2
+    },
+    {
+     "id": "9-sci-04-018",
+     "marks": 5,
+     "type": "long",
+     "q": "What are the postulates of Bohr's model of an atom?",
+     "answer": "Only certain special orbits, called discrete orbits (energy levels or shells), are allowed for electrons.\nWhile revolving in these orbits, electrons do not radiate energy.\nThe orbits are numbered K, L, M, N or n = 1, 2, 3, 4.\nEnergy is absorbed or emitted only when an electron jumps from one orbit to another.\nHence the atom stays stable.",
+     "sources": [
+      "ex9-sci-u04",
+      "ncert9-sci-ch04"
+     ],
+     "asked": 2
+    },
+    {
+     "id": "9-sci-04-019",
+     "marks": 3,
+     "type": "short",
+     "q": "The ratio of the radii of hydrogen atom and its nucleus is about 10⁵. (i) What will be the ratio of their sizes? (ii) If atom is represented by planet earth (R = 6.4 × 10⁶ m), estimate the size of the nucleus.",
+     "answer": "(i) The ratio of sizes (radius or diameter) is about 10⁵ : 1.\n(ii) Size of nucleus = 6.4 × 10⁶ m / 10⁵ = 64 m.\nSo, if the atom were the Earth, its nucleus would be only about 64 m across.",
+     "sources": [
+      "ex9-sci-u04"
+     ],
+     "asked": 1
+    }
+   ]
+  },
+  {
+   "no": 5,
+   "title": "The Fundamental Unit of Life",
+   "questions": [
+    {
+     "id": "9-sci-05-001",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Which of the following can be made into crystal?",
+     "options": [
+      "(a) A Bacterium",
+      "(b) An Amoeba",
+      "(c) A Virus",
+      "(d) A Sperm"
+     ],
+     "answer": "(c) A Virus\nViruses are non-living outside a host and can be crystallised.",
+     "sources": [
+      "ex9-sci-u05"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-05-002",
+     "marks": 1,
+     "type": "mcq",
+     "q": "A cell will swell up if",
+     "options": [
+      "(a) The concentration of water molecules in the cell is higher than the concentration of water molecules in surrounding medium",
+      "(b) The concentration of water molecules in surrounding medium is higher than water molecules concentration in the cell",
+      "(c) The concentration of water molecules is same in the cell and in the surrounding medium",
+      "(d) Concentration of water molecules does not matter"
+     ],
+     "answer": "(b) The concentration of water molecules in surrounding medium is higher than water molecules concentration in the cell\nWater enters by endosmosis and the cell swells.",
+     "sources": [
+      "ex9-sci-u05"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-05-003",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Chromosomes are made up of",
+     "options": [
+      "(a) DNA",
+      "(b) protein",
+      "(c) DNA and protein",
+      "(d) RNA"
+     ],
+     "answer": "(c) DNA and protein\nChromosomes consist of DNA wrapped around proteins.",
+     "sources": [
+      "ex9-sci-u05"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-05-004",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Which of these options are not a function of Ribosomes?\n(i) It helps in manufacture of protein molecules\n(ii) It helps in manufacture of enzymes\n(iii) It helps in manufacture of hormones\n(iv) It helps in manufacture of starch molecules",
+     "options": [
+      "(a) (i) and (ii)",
+      "(b) (ii) and (iii)",
+      "(c) (iii) and (iv)",
+      "(d) (iv) and (i)"
+     ],
+     "answer": "(c) (iii) and (iv)\nRibosomes make proteins and enzymes (which are proteins); not all hormones, and never starch.",
+     "sources": [
+      "ex9-sci-u05"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-05-005",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Plasmolysis in a plant cell is defined as",
+     "options": [
+      "(a) break down (lysis) of plasma membrane in hypotonic medium",
+      "(b) shrinkage of cytoplasm in hypertonic medium",
+      "(c) shrinkage of nucleoplasm",
+      "(d) none of them"
+     ],
+     "answer": "(b) shrinkage of cytoplasm in hypertonic medium\nWater leaves the cell by exosmosis and the protoplasm pulls away from the cell wall.",
+     "sources": [
+      "ex9-sci-u05"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-05-006",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Which cell organelle plays a crucial role in detoxifying many poisons and drugs in a cell?",
+     "options": [
+      "(a) Golgi apparatus",
+      "(b) Lysosomes",
+      "(c) Smooth endoplasmic reticulum",
+      "(d) Vacuoles"
+     ],
+     "answer": "(c) Smooth endoplasmic reticulum\nSER helps detoxify poisons and drugs in liver cells.",
+     "sources": [
+      "ex9-sci-u05"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-05-007",
+     "marks": 1,
+     "type": "mcq",
+     "q": "The undefined nuclear region of prokaryotes is also known as",
+     "options": [
+      "(a) nucleus",
+      "(b) nucleolus",
+      "(c) nucleic acid",
+      "(d) nucleoid"
+     ],
+     "answer": "(d) nucleoid\nA prokaryote has no nuclear membrane; its DNA lies in the nucleoid.",
+     "sources": [
+      "ex9-sci-u05"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-05-008",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Cell wall of which one of these is not made up of cellulose?",
+     "options": [
+      "(a) Bacteria",
+      "(b) Hydrilla",
+      "(c) Mango tree",
+      "(d) Cactus"
+     ],
+     "answer": "(a) Bacteria\nBacterial cell walls are made of peptidoglycan; those of plants are cellulose.",
+     "sources": [
+      "ex9-sci-u05"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-05-009",
+     "marks": 2,
+     "type": "very-short",
+     "q": "Why are lysosomes known as 'suicide-bags' of a cell?",
+     "answer": "Lysosomes contain powerful digestive enzymes.\nWhen the cell is damaged or dead, the lysosome bursts and the enzymes digest the cell itself.",
+     "sources": [
+      "ex9-sci-u05"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-05-010",
+     "marks": 2,
+     "type": "very-short",
+     "q": "Why is endocytosis found in animals only?",
+     "answer": "Endocytosis needs a flexible plasma membrane to engulf materials.\nPlant cells have a rigid cell wall, so they cannot take in material this way, but animal cells have no cell wall.",
+     "sources": [
+      "ex9-sci-u05"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-05-011",
+     "marks": 3,
+     "type": "short",
+     "q": "A person takes concentrated solution of salt, after sometime, he starts vomiting. What is the phenomenon responsible for such situation? Explain.",
+     "answer": "Osmosis (exosmosis).\nConcentrated salt makes the stomach contents hypertonic compared with the cells lining the stomach.\nWater comes out of the cells into the stomach and irritates it; this triggers vomiting.",
+     "sources": [
+      "ex9-sci-u05"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-05-012",
+     "marks": 2,
+     "type": "very-short",
+     "q": "If you are provided with some vegetables to cook, you generally add salt into the vegetables during cooking. After adding salt, vegetables release water. What mechanism is responsible for this?",
+     "answer": "Osmosis (exosmosis).\nSalt makes the outside medium hypertonic, so water moves out of the vegetable cells through their membranes.",
+     "sources": [
+      "ex9-sci-u05"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-05-013",
+     "marks": 3,
+     "type": "short",
+     "q": "How is a bacterial cell different from an onion peel cell?",
+     "answer": "Bacterial cell: prokaryotic, no true nucleus (nucleoid only), no membrane-bound organelles, cell wall of peptidoglycan, very small.\nOnion peel cell: eukaryotic, well-defined nucleus with nuclear membrane, has membrane-bound organelles, cellulose cell wall, bigger.",
+     "sources": [
+      "ex9-sci-u05"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-05-014",
+     "marks": 3,
+     "type": "short",
+     "q": "Name the organelles which show the analogy written as under.\n(a) Transporting channels of the cell\n(b) Power house of the cell\n(c) Packaging and dispatching unit of the cell\n(d) Digestive bag of the cell\n(e) Storage sacs of the cell\n(f) Kitchen of the cell\n(g) Control room of the cell",
+     "answer": "(a) Endoplasmic reticulum\n(b) Mitochondria\n(c) Golgi apparatus\n(d) Lysosomes\n(e) Vacuoles\n(f) Chloroplasts\n(g) Nucleus",
+     "sources": [
+      "ex9-sci-u05"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-05-015",
+     "marks": 3,
+     "type": "short",
+     "q": "How are chromatin, chromatid and chromosomes related to each other?",
+     "answer": "Chromatin is the thread-like network of DNA and proteins in the nucleus of a non-dividing cell.\nWhen the cell divides, chromatin condenses into rod-shaped chromosomes.\nEach chromosome has two identical halves called chromatids, joined at the centromere.",
+     "sources": [
+      "ex9-sci-u05"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-05-016",
+     "marks": 3,
+     "type": "short",
+     "q": "How does amoeba obtain its food?",
+     "answer": "Amoeba takes in food by endocytosis, using its flexible plasma membrane.\nIt extends pseudopodia to engulf the food particle, forming a food vacuole.\nDigestive enzymes act inside the vacuole; the rest is expelled by exocytosis.",
+     "sources": [
+      "ex9-sci-u05"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-05-017",
+     "marks": 5,
+     "type": "long",
+     "q": "Differentiate between rough and smooth endoplasmic reticulum. How is endoplasmic reticulum important for membrane biogenesis?",
+     "answer": "Rough ER (RER): ribosomes attached to its surface, so it looks rough; it makes and transports proteins.\nSmooth ER (SER): no ribosomes; it makes lipids and fats, helps detoxify poisons and drugs.\nMembrane biogenesis: proteins and lipids made on RER and SER are assembled into new membrane, which is used to build the plasma membrane and other organelle membranes.",
+     "sources": [
+      "ex9-sci-u05"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-05-018",
+     "marks": 5,
+     "type": "long",
+     "q": "In brief state what happens when\n(a) dry apricots are left for some time in pure water and later transferred to sugar solution?\n(b) a Red Blood Cell is kept in concentrated saline solution?\n(c) the plasma membrane of a cell breaks down?\n(d) rheo leaves are boiled in water first and then a drop of sugar syrup is put on it?\n(e) golgi apparatus is removed from the cell?",
+     "answer": "(a) They swell by endosmosis in pure water, then shrink by exosmosis in sugar solution.\n(b) The RBC shrinks as water moves out.\n(c) The cell loses its contents and its control over what enters or leaves; it dies.\n(d) Boiling kills the cell, so the membrane is no longer selectively permeable; no plasmolysis occurs.\n(e) Packaging, storage and secretion of substances stops; lysosome formation and complex sugar synthesis are affected.",
+     "sources": [
+      "ex9-sci-u05"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-05-019",
+     "marks": 5,
+     "type": "long",
+     "q": "Illustrate only a plant cell as seen under electron microscope. How is it different from animal cell? (Answer in words.)",
+     "answer": "A plant cell has a cell wall outside the plasma membrane, large central vacuole, chloroplasts and other plastids, and the nucleus pushed to the side.\nAn animal cell has no cell wall, no plastids; vacuoles are small or absent; it has centrioles and a nucleus at the centre.\nPlant cells are generally larger and have fixed shape; animal cells are irregular.",
+     "sources": [
+      "ex9-sci-u05"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-05-020",
+     "marks": 3,
+     "type": "short",
+     "q": "Why do plant cells possess large sized vacuole?",
+     "answer": "A large vacuole stores sap, nutrients and wastes.\nIt provides turgidity and rigidity to the plant cell.\nPlants have no excretory organs, so the vacuole also stores waste products.",
+     "sources": [
+      "ex9-sci-u05"
+     ],
+     "asked": 1
+    }
+   ]
+  },
+  {
+   "no": 6,
+   "title": "Tissues",
+   "questions": [
+    {
+     "id": "9-sci-06-001",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Which of the following tissues has dead cells?",
+     "options": [
+      "(a) Parenchyma",
+      "(b) Sclerenchyma",
+      "(c) Collenchyma",
+      "(d) Epithelial tissue"
+     ],
+     "answer": "(b) Sclerenchyma\nIts cells are thickened with lignin and are dead at maturity.",
+     "sources": [
+      "ex9-sci-u06"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-06-002",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Girth of stem increases due to",
+     "options": [
+      "(a) apical meristem",
+      "(b) lateral meristem",
+      "(c) intercalary meristem",
+      "(d) vertical meristem"
+     ],
+     "answer": "(b) lateral meristem\nCambium, a lateral meristem, adds cells sideways and thickens the stem.",
+     "sources": [
+      "ex9-sci-u06"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-06-003",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Which cell does not have perforated cell wall?",
+     "options": [
+      "(a) Tracheids",
+      "(b) Companion cells",
+      "(c) Sieve tubes",
+      "(d) Vessels"
+     ],
+     "answer": "(b) Companion cells\nSieve tubes have perforated sieve plates; companion cells are nucleated cells beside them.",
+     "sources": [
+      "ex9-sci-u06"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-06-004",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Intestine absorbs the digested food materials. What type of epithelial cells are responsible for that?",
+     "options": [
+      "(a) Stratified squamous epithelium",
+      "(b) Columnar epithelium",
+      "(c) Spindle fibres",
+      "(d) Cuboidal epithelium"
+     ],
+     "answer": "(b) Columnar epithelium\nTall cells with microvilli suit absorption and secretion.",
+     "sources": [
+      "ex9-sci-u06"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-06-005",
+     "marks": 1,
+     "type": "mcq",
+     "q": "While doing work and running, you move your organs like hands, legs etc. Which among the following is correct?",
+     "options": [
+      "(a) Smooth muscles contract and pull the ligament to move the bones",
+      "(b) Smooth muscles contract and pull the tendons to move the bones",
+      "(c) Skeletal muscles contract and pull the ligament to move the bones",
+      "(d) Skeletal muscles contract and pull the tendon to move the bones"
+     ],
+     "answer": "(d) Skeletal muscles contract and pull the tendon to move the bones\nTendons join skeletal muscle to bone.",
+     "sources": [
+      "ex9-sci-u06"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-06-006",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Which muscles act involuntarily?\n(i) Striated muscles\n(ii) Smooth muscles\n(iii) Cardiac muscles\n(iv) Skeletal muscles",
+     "options": [
+      "(a) (i) and (ii)",
+      "(b) (ii) and (iii)",
+      "(c) (iii) and (iv)",
+      "(d) (i) and (iv)"
+     ],
+     "answer": "(b) (ii) and (iii)\nSmooth and cardiac muscles are not under conscious control.",
+     "sources": [
+      "ex9-sci-u06"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-06-007",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Which is not a function of epidermis?",
+     "options": [
+      "(a) Protection from adverse condition",
+      "(b) Gaseous exchange",
+      "(c) Conduction of water",
+      "(d) Transpiration"
+     ],
+     "answer": "(c) Conduction of water\nWater conduction is done by xylem.",
+     "sources": [
+      "ex9-sci-u06"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-06-008",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Fats are stored in human body as",
+     "options": [
+      "(a) cuboidal epithelium",
+      "(b) adipose tissue",
+      "(c) bones",
+      "(d) cartilage"
+     ],
+     "answer": "(b) adipose tissue\nAdipose tissue lies below the skin and between internal organs.",
+     "sources": [
+      "ex9-sci-u06"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-06-009",
+     "marks": 1,
+     "type": "mcq",
+     "q": "The muscular tissue which functions throughout life continuously without fatigue is",
+     "options": [
+      "(a) skeletal muscle",
+      "(b) cardiac muscle",
+      "(c) smooth muscle",
+      "(d) voluntary muscle"
+     ],
+     "answer": "(b) cardiac muscle\nHeart muscle contracts and relaxes rhythmically all through life.",
+     "sources": [
+      "ex9-sci-u06"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-06-010",
+     "marks": 1,
+     "type": "mcq",
+     "q": "If the tip of sugarcane plant is removed from the field, even then it keeps on growing in length. It is due to the presence of",
+     "options": [
+      "(a) cambium",
+      "(b) apical meristem",
+      "(c) lateral meristem",
+      "(d) intercalary meristem"
+     ],
+     "answer": "(d) intercalary meristem\nIt lies at the base of nodes or leaves and adds length.",
+     "sources": [
+      "ex9-sci-u06"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-06-011",
+     "marks": 1,
+     "type": "mcq",
+     "q": "A nail is inserted in the trunk of a tree at a height of 1 metre from the ground level. After 3 years the nail will",
+     "options": [
+      "(a) move downwards",
+      "(b) move upwards",
+      "(c) remain at the same position",
+      "(d) move sideways"
+     ],
+     "answer": "(c) remain at the same position\nTrees grow in length at the tips by apical meristem, not at the trunk.",
+     "sources": [
+      "ex9-sci-u06"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-06-012",
+     "marks": 3,
+     "type": "short",
+     "q": "Animals of colder regions and fishes of cold water have thicker layer of subcutaneous fat. Describe why.",
+     "answer": "Subcutaneous fat (adipose tissue) is a poor conductor of heat.\nIt acts as an insulator, reducing loss of body heat.\nIt also stores energy reserves.",
+     "sources": [
+      "ex9-sci-u06"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-06-013",
+     "marks": 2,
+     "type": "very-short",
+     "q": "If a potted plant is covered with a glass jar, water vapours appear on the wall of glass jar. Explain why.",
+     "answer": "The plant gives out water vapour by transpiration through stomata.\nThe vapour condenses on the cooler glass surface as droplets.",
+     "sources": [
+      "ex9-sci-u06"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-06-014",
+     "marks": 3,
+     "type": "short",
+     "q": "Differentiate between voluntary and involuntary muscles. Give one example of each type.",
+     "answer": "Voluntary muscles: controlled by will; striated; cylindrical, unbranched, multinucleate cells; attached to bones, e.g. muscles of limbs (skeletal).\nInvoluntary muscles: not controlled by will; unstriated; spindle-shaped, single nucleus; e.g. muscles of the alimentary canal, iris (smooth).\nCardiac muscle is striated yet involuntary.",
+     "sources": [
+      "ex9-sci-u06"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-06-015",
+     "marks": 3,
+     "type": "short",
+     "q": "Water hyacinth floats on water surface. Explain.",
+     "answer": "Its tissue contains aerenchyma, a type of parenchyma with large air cavities.\nThese air spaces give buoyancy, so the plant floats.",
+     "sources": [
+      "ex9-sci-u06"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-06-016",
+     "marks": 3,
+     "type": "short",
+     "q": "Why is epidermis important for the plants?",
+     "answer": "Epidermis protects the inner tissues from injury, infection and loss of water.\nIt secretes a waxy cuticle in aerial parts, preventing water loss.\nIt has stomata for gas exchange and transpiration; root hairs absorb water.",
+     "sources": [
+      "ex9-sci-u06"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-06-017",
+     "marks": 5,
+     "type": "long",
+     "q": "Differentiate between sclerenchyma and parenchyma tissues.",
+     "answer": "Parenchyma: living cells, thin cell walls, large intercellular spaces; stores food, performs photosynthesis (chlorenchyma), gives buoyancy (aerenchyma).\nSclerenchyma: dead cells at maturity, thick lignified walls, no intercellular spaces, narrow cavity; gives strength and rigidity, e.g. fibres in husk of coconut.\nParenchyma is found in soft parts like cortex; sclerenchyma in stem, veins, seed coat and hard fruit.",
+     "sources": [
+      "ex9-sci-u06"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-06-018",
+     "marks": 5,
+     "type": "long",
+     "q": "Give reasons for\n(a) Meristematic cells have a prominent nucleus and dense cytoplasm but they lack vacuole.\n(b) Intercellular spaces are absent in sclerenchymatous tissues.\n(c) We get a crunchy and granular feeling, when we chew pear fruit.\n(d) Branches of a tree move and bend freely in high wind velocity.\n(e) It is difficult to pull out the husk of a coconut tree.",
+     "answer": "(a) They divide actively, needing a large nucleus and dense cytoplasm; vacuoles are not needed.\n(b) The cells are tightly packed and thickened with lignin, leaving no gaps.\n(c) The pear has stone cells of sclerenchyma.\n(d) Collenchyma in branches gives flexibility.\n(e) The husk is made of sclerenchyma fibres, which are strong.",
+     "sources": [
+      "ex9-sci-u06"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-06-019",
+     "marks": 5,
+     "type": "long",
+     "q": "Why are xylem and phloem called complex tissues? How are they different from one another?",
+     "answer": "Both are made of more than one type of cells working together, so they are complex permanent tissues.\nXylem: tracheids, vessels, xylem parenchyma and fibres; conducts water and minerals upward from roots; mostly dead cells.\nPhloem: sieve tubes, companion cells, phloem parenchyma and fibres; transports food from leaves to other parts in both directions; mostly living cells (fibres are dead).",
+     "sources": [
+      "ex9-sci-u06"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-06-020",
+     "marks": 5,
+     "type": "long",
+     "q": "(a) Differentiate between meristematic and permanent tissues in plants.\n(b) Define the process of differentiation.\n(c) Name any two simple and two complex permanent tissues in plants.",
+     "answer": "(a) Meristematic tissue: dividing cells, thin wall, dense cytoplasm, no vacuole, no intercellular spaces; found at growing regions (apical, lateral, intercalary). Permanent tissue: cells have lost the ability to divide, have specific shape and function, vacuoles present.\n(b) Differentiation is the process by which cells formed by meristem take up a permanent shape, size and function.\n(c) Simple: parenchyma, collenchyma, sclerenchyma (any two). Complex: xylem, phloem.",
+     "sources": [
+      "ex9-sci-u06"
+     ],
+     "asked": 1
+    }
+   ]
+  },
+  {
+   "no": 7,
+   "title": "Motion",
+   "questions": [
+    {
+     "id": "9-sci-07-001",
+     "marks": 1,
+     "type": "mcq",
+     "q": "A particle is moving in a circular path of radius r. The displacement after half a circle would be",
+     "options": [
+      "(a) Zero",
+      "(b) πr",
+      "(c) 2r",
+      "(d) 2πr"
+     ],
+     "answer": "(c) 2r\nAfter half a circle the particle is at the opposite end of a diameter, so displacement = diameter = 2r.",
+     "sources": [
+      "ex9-sci-u08"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-07-002",
+     "marks": 1,
+     "type": "mcq",
+     "q": "A body is thrown vertically upward with velocity u, the greatest height h to which it will rise is",
+     "options": [
+      "(a) u/g",
+      "(b) u²/2g",
+      "(c) u²/g",
+      "(d) u/2g"
+     ],
+     "answer": "(b) u²/2g\nAt the top v = 0, so 0 = u² − 2gh, giving h = u²/2g.",
+     "sources": [
+      "ex9-sci-u08"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-07-003",
+     "marks": 1,
+     "type": "mcq",
+     "q": "The numerical ratio of displacement to distance for a moving object is",
+     "options": [
+      "(a) always less than 1",
+      "(b) always equal to 1",
+      "(c) always more than 1",
+      "(d) equal or less than 1"
+     ],
+     "answer": "(d) equal or less than 1\nDisplacement is never greater than the path length.",
+     "sources": [
+      "ex9-sci-u08"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-07-004",
+     "marks": 1,
+     "type": "mcq",
+     "q": "If the displacement of an object is proportional to square of time, then the object moves with",
+     "options": [
+      "(a) uniform velocity",
+      "(b) uniform acceleration",
+      "(c) increasing acceleration",
+      "(d) decreasing acceleration"
+     ],
+     "answer": "(b) uniform acceleration\ns = ½at² (starting from rest) means s ∝ t² for constant acceleration.",
+     "sources": [
+      "ex9-sci-u08"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-07-005",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Suppose a boy is enjoying a ride on a merry-go-round which is moving with a constant speed of 10 m s⁻¹. It implies that the boy is",
+     "options": [
+      "(a) at rest",
+      "(b) moving with no acceleration",
+      "(c) in accelerated motion",
+      "(d) moving with uniform velocity"
+     ],
+     "answer": "(c) in accelerated motion\nSpeed is constant but direction changes, so velocity changes: there is acceleration.",
+     "sources": [
+      "ex9-sci-u08"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-07-006",
+     "marks": 2,
+     "type": "very-short",
+     "q": "The displacement of a moving object in a given interval of time is zero. Would the distance travelled by the object also be zero? Justify your answer.",
+     "answer": "No. Distance is the total path length and is never zero if the object moved.\nExample: a runner completing one full lap returns to the start; displacement is zero but distance is the length of the track.",
+     "sources": [
+      "ex9-sci-u08"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-07-007",
+     "marks": 3,
+     "type": "short",
+     "q": "A car starts from rest and moves along the x-axis with constant acceleration 5 m s⁻² for 8 seconds. If it then continues with constant velocity, what distance will the car cover in 12 seconds since it started from the rest?",
+     "answer": "For first 8 s: s₁ = ½at² = ½ × 5 × 8² = 160 m.\nVelocity at 8 s: v = at = 5 × 8 = 40 m/s.\nNext 4 s at constant velocity: s₂ = 40 × 4 = 160 m.\nTotal distance = 160 + 160 = 320 m.",
+     "sources": [
+      "ex9-sci-u08"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-07-008",
+     "marks": 3,
+     "type": "short",
+     "q": "A motorcyclist drives from A to B with a uniform speed of 30 km h⁻¹ and returns back with a speed of 20 km h⁻¹. Find its average speed.",
+     "answer": "Let AB = d. Time to go = d/30, time to return = d/20.\nTotal distance = 2d; total time = d/30 + d/20 = 5d/60 = d/12.\nAverage speed = 2d / (d/12) = 24 km/h.",
+     "sources": [
+      "ex9-sci-u08"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-07-009",
+     "marks": 3,
+     "type": "short",
+     "q": "An object starting from rest travels 20 m in first 2 s and 160 m in next 4 s. What will be the velocity after 7 s from the start?",
+     "answer": "From rest, 20 = ½ a (2)², so a = 10 m/s².\nCheck: in 6 s, s = ½ × 10 × 36 = 180 m = 20 + 160. ✓.\nVelocity after 7 s: v = u + at = 0 + 10 × 7 = 70 m/s.",
+     "sources": [
+      "ex9-sci-u08"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-07-010",
+     "marks": 3,
+     "type": "short",
+     "q": "An electron moving with a velocity of 5 × 10⁴ m s⁻¹ enters into a uniform electric field and acquires a uniform acceleration of 10⁴ m s⁻² in the direction of its initial motion.\n(i) Calculate the time in which the electron would acquire a velocity double of its initial velocity.\n(ii) How much distance would the electron cover in this time?",
+     "answer": "(i) Final velocity v = 2u = 10 × 10⁴ = 10⁵ m/s.\nt = (v − u)/a = (10⁵ − 5 × 10⁴)/10⁴ = 5 s.\n(ii) s = ut + ½at² = 5 × 10⁴ × 5 + ½ × 10⁴ × 25 = 2.5 × 10⁵ + 1.25 × 10⁵ = 3.75 × 10⁵ m.",
+     "sources": [
+      "ex9-sci-u08"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-07-011",
+     "marks": 5,
+     "type": "long",
+     "q": "An object is dropped from rest at a height of 150 m and simultaneously another object is dropped from rest at a height 100 m. What is the difference in their heights after 2 s if both the objects drop with the same accelerations? How does the difference in heights vary with time?",
+     "answer": "Distance fallen by each in 2 s = ½gt² = ½ × 9.8 × 4 = 19.6 m (same for both).\nHeight of first = 150 − 19.6 = 130.4 m; second = 100 − 19.6 = 80.4 m.\nDifference = 130.4 − 80.4 = 50 m.\nThe difference stays 50 m at all times (until the lower object lands) because both fall the same distance in equal times.",
+     "sources": [
+      "ex9-sci-u08"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-07-012",
+     "marks": 5,
+     "type": "long",
+     "q": "Obtain a relation for the distance travelled by an object moving with a uniform acceleration in the interval between 4th and 5th seconds.",
+     "answer": "Distance in t seconds: s_t = ut + ½at².\nDistance in 4 s: s₄ = 4u + 8a.\nDistance in 5 s: s₅ = 5u + 12.5a.\nDistance in the interval between 4th and 5th seconds (the 5th second):\ns₅ − s₄ = u + 4.5a = u + (9/2)a.\n(General form: distance in nth second = u + a(2n − 1)/2.)",
+     "sources": [
+      "ex9-sci-u08"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-07-013",
+     "marks": 5,
+     "type": "long",
+     "q": "Two stones are thrown vertically upwards simultaneously with their initial velocities u₁ and u₂ respectively. Prove that the heights reached by them would be in the ratio of u₁² : u₂². (Assume upward acceleration is −g and downward acceleration to be +g.)",
+     "answer": "At the highest point v = 0. Using v² = u² + 2as with a = −g:\n0 = u₁² − 2gh₁, so h₁ = u₁²/2g.\n0 = u₂² − 2gh₂, so h₂ = u₂²/2g.\nTherefore h₁ : h₂ = (u₁²/2g) : (u₂²/2g) = u₁² : u₂². Proved.",
+     "sources": [
+      "ex9-sci-u08"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-07-014",
+     "marks": 3,
+     "type": "short",
+     "q": "An athlete completes one round of a circular track of diameter 200 m in 40 s. What will be the distance covered and the displacement at the end of 2 minutes 20 s?",
+     "answer": "Radius = 100 m, circumference = 2πr = 2 × 3.14 × 100 = 628 m (one round in 40 s).\nTime = 2 min 20 s = 140 s = 3.5 rounds.\nDistance covered = 3.5 × 628 = 2198 m ≈ 2200 m.\nAfter 3.5 rounds the athlete is at the diametrically opposite point, so displacement = diameter = 200 m.",
+     "sources": [
+      "ncert9-sci-ch07"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-07-015",
+     "marks": 3,
+     "type": "short",
+     "q": "Joseph jogs from one end A to the other end B of a straight 300 m road in 2 minutes 30 seconds and then turns around and jogs 100 m back to point C in another 1 minute. What are Joseph's average speeds and velocities in jogging (a) from A to B and (b) from A to C?",
+     "answer": "(a) A to B: distance = displacement = 300 m; time = 150 s.\nAverage speed = average velocity = 300/150 = 2 m/s.\n(b) A to C: distance = 300 + 100 = 400 m; displacement = 300 − 100 = 200 m; time = 150 + 60 = 210 s.\nAverage speed = 400/210 = 1.90 m/s.\nAverage velocity = 200/210 = 0.95 m/s.",
+     "sources": [
+      "ncert9-sci-ch07"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-07-016",
+     "marks": 3,
+     "type": "short",
+     "q": "Abdul, while driving to school, computes the average speed for his trip to be 20 km h⁻¹. On his return trip along the same route, there is less traffic and the average speed is 30 km h⁻¹. What is the average speed for Abdul's trip?",
+     "answer": "Let the one-way distance be d.\nTime to school = d/20 h; time back = d/30 h.\nTotal distance = 2d; total time = d/20 + d/30 = 5d/60 = d/12 h.\nAverage speed = 2d ÷ (d/12) = 24 km/h.",
+     "sources": [
+      "ncert9-sci-ch07"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-07-017",
+     "marks": 2,
+     "type": "very-short",
+     "q": "A motorboat starting from rest on a lake accelerates in a straight line at a constant rate of 3.0 m s⁻² for 8.0 s. How far does the boat travel during this time?",
+     "answer": "u = 0, a = 3 m/s², t = 8 s.\ns = ut + ½at² = 0 + ½ × 3 × 8² = ½ × 3 × 64 = 96 m.",
+     "sources": [
+      "ncert9-sci-ch07"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-07-018",
+     "marks": 3,
+     "type": "short",
+     "q": "A ball is gently dropped from a height of 20 m. If its velocity increases uniformly at the rate of 10 m s⁻², with what velocity will it strike the ground? After what time will it strike the ground?",
+     "answer": "u = 0, a = 10 m/s², s = 20 m.\nv² = u² + 2as = 2 × 10 × 20 = 400, so v = 20 m/s.\nt = (v − u)/a = 20/10 = 2 s.",
+     "sources": [
+      "ncert9-sci-ch07"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-07-019",
+     "marks": 5,
+     "type": "long",
+     "q": "State which of the following situations are possible and give an example for each of these:\n(a) an object with a constant acceleration but with zero velocity\n(b) an object moving with an acceleration but with uniform speed.\n(c) an object moving in a certain direction with an acceleration in the perpendicular direction.",
+     "answer": "All three are possible.\n(a) A ball thrown vertically upward is momentarily at rest at the top; its velocity is zero but its acceleration is g = 9.8 m/s² downward.\n(b) A body in uniform circular motion, such as a car on a circular track at constant speed: direction changes, so velocity changes, i.e. there is acceleration.\n(c) A stone thrown horizontally from a height: it moves horizontally while the acceleration due to gravity acts vertically downward; also uniform circular motion, where acceleration is towards the centre, perpendicular to the velocity.",
+     "sources": [
+      "ncert9-sci-ch07"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-07-020",
+     "marks": 3,
+     "type": "short",
+     "q": "An artificial satellite is moving in a circular orbit of radius 42250 km. Calculate its speed if it takes 24 hours to revolve around the earth.",
+     "answer": "Speed = circumference / time = 2πr / T.\n2πr = 2 × 3.14 × 42250 km = 265,330 km.\nT = 24 h = 86400 s.\nv = 265,330 / 24 = 11,055 km/h ≈ 3.07 km/s (about 3070 m/s).",
+     "sources": [
+      "ncert9-sci-ch07"
+     ],
+     "asked": 1
+    }
+   ]
+  },
+  {
+   "no": 8,
+   "title": "Force and Laws of Motion",
+   "questions": [
+    {
+     "id": "9-sci-08-001",
+     "marks": 1,
+     "type": "mcq",
+     "q": "According to the third law of motion, action and reaction",
+     "options": [
+      "(a) always act on the same body",
+      "(b) always act on different bodies in opposite directions",
+      "(c) have same magnitude and directions",
+      "(d) act on either body at normal to each other"
+     ],
+     "answer": "(b) always act on different bodies in opposite directions\nThey are equal in magnitude and act on two different bodies, so they never cancel.",
+     "sources": [
+      "ex9-sci-u09"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-08-002",
+     "marks": 1,
+     "type": "mcq",
+     "q": "A goalkeeper in a game of football pulls his hands backwards after holding the ball shot at the goal. This enables the goalkeeper to",
+     "options": [
+      "(a) exert larger force on the ball",
+      "(b) reduce the force exerted by the ball on hands",
+      "(c) increase the rate of change of momentum",
+      "(d) decrease the rate of change of momentum"
+     ],
+     "answer": "(d) decrease the rate of change of momentum\nIncreasing the stopping time reduces force on the hands.",
+     "sources": [
+      "ex9-sci-u09"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-08-003",
+     "marks": 1,
+     "type": "mcq",
+     "q": "The inertia of an object tends to cause the object",
+     "options": [
+      "(a) to increase its speed",
+      "(b) to decrease its speed",
+      "(c) to resist any change in its state of motion",
+      "(d) to decelerate due to friction"
+     ],
+     "answer": "(c) to resist any change in its state of motion\nInertia is the property of a body to resist change in its state of rest or uniform motion.",
+     "sources": [
+      "ex9-sci-u09"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-08-004",
+     "marks": 1,
+     "type": "mcq",
+     "q": "An object of mass 2 kg is sliding with a constant velocity of 4 m s⁻¹ on a frictionless horizontal table. The force required to keep the object moving with the same velocity is",
+     "options": [
+      "(a) 32 N",
+      "(b) 0 N",
+      "(c) 2 N",
+      "(d) 8 N"
+     ],
+     "answer": "(b) 0 N\nConstant velocity means no acceleration, and with no friction no force is needed (first law).",
+     "sources": [
+      "ex9-sci-u09"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-08-005",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Rocket works on the principle of conservation of",
+     "options": [
+      "(a) mass",
+      "(b) energy",
+      "(c) momentum",
+      "(d) velocity"
+     ],
+     "answer": "(c) momentum\nThe exhaust gases move down with momentum, so the rocket gains equal momentum upward.",
+     "sources": [
+      "ex9-sci-u09"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-08-006",
+     "marks": 1,
+     "type": "mcq",
+     "q": "A water tanker filled up to two-thirds of its height is moving with a uniform speed. On sudden application of the brake, the water in the tank would",
+     "options": [
+      "(a) move backward",
+      "(b) move forward",
+      "(c) be unaffected",
+      "(d) rise upwards"
+     ],
+     "answer": "(b) move forward\nBy inertia the water keeps moving forward while the tanker stops.",
+     "sources": [
+      "ex9-sci-u09"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-08-007",
+     "marks": 2,
+     "type": "very-short",
+     "q": "There are three solids made up of aluminium, steel and wood, of the same shape and same volume. Which of them would have highest inertia?",
+     "answer": "The steel solid.\nInertia depends on mass, and steel has the highest density, so for the same volume it has the greatest mass.",
+     "sources": [
+      "ex9-sci-u09"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-08-008",
+     "marks": 3,
+     "type": "short",
+     "q": "Two balls of the same size but of different materials, rubber and iron, are kept on the smooth floor of a moving train. The brakes are applied suddenly to stop the train. Will the balls start rolling? If so, in which direction? Will they move with the same speed? Give reasons.",
+     "answer": "Yes, both balls start rolling forward (in the direction in which the train was moving) because of inertia of motion.\nThey will not move with the same speed.\nThe iron ball has greater mass and more inertia, so it is harder to change its motion; the same force from the train gives it less change (retardation) and it keeps moving ahead with greater momentum.",
+     "sources": [
+      "ex9-sci-u09"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-08-009",
+     "marks": 3,
+     "type": "short",
+     "q": "Two identical bullets are fired one by a light rifle and another by a heavy rifle with the same force. Which rifle will hurt the shoulder more and why?",
+     "answer": "The light rifle.\nBy the law of conservation of momentum, the rifle recoils with momentum equal to that of the bullet.\nA lighter rifle has less mass, so its recoil velocity is greater (v = mu/M) and it hits the shoulder harder.",
+     "sources": [
+      "ex9-sci-u09"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-08-010",
+     "marks": 3,
+     "type": "short",
+     "q": "A horse continues to apply a force in order to move a cart with a constant speed. Explain why.",
+     "answer": "The cart moves against friction (ground and air resistance) which opposes motion.\nThe horse must apply a force equal and opposite to this friction so the net force is zero.\nIf the horse stops, friction brings the cart to rest; at constant speed net force is zero, so acceleration is zero.",
+     "sources": [
+      "ex9-sci-u09"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-08-011",
+     "marks": 3,
+     "type": "short",
+     "q": "A truck of mass M is moved under a force F. If the truck is then loaded with an object equal to the mass of the truck and the driving force is halved, then how does the acceleration change?",
+     "answer": "Initially a = F/M.\nNew mass = 2M and new force = F/2.\nNew acceleration a′ = (F/2) / 2M = F/4M = a/4.\nThe acceleration becomes one-fourth of the original.",
+     "sources": [
+      "ex9-sci-u09"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-08-012",
+     "marks": 3,
+     "type": "short",
+     "q": "Two friends on roller-skates are standing 5 m apart facing each other. One of them throws a ball of 2 kg towards the other, who catches it. How will this activity affect the position of the two? Explain your answer.",
+     "answer": "When the first friend throws the ball, the ball goes forward and the thrower is pushed backward (action-reaction, conservation of momentum).\nWhen the other catches the ball, the ball's momentum is transferred to that person, who also moves backward.\nSo both move backwards, away from each other, and the distance between them increases.",
+     "sources": [
+      "ex9-sci-u09"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-08-013",
+     "marks": 2,
+     "type": "very-short",
+     "q": "Water sprinkler used for grass lawns begins to rotate as soon as the water is supplied. Explain the principle on which it works.",
+     "answer": "It works on Newton's third law of motion.\nWater leaves the nozzle with force (action); the nozzle experiences an equal and opposite reaction, which makes the sprinkler rotate.",
+     "sources": [
+      "ex9-sci-u09"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-08-014",
+     "marks": 5,
+     "type": "long",
+     "q": "Using second law of motion, derive the relation between force and acceleration. A bullet of 10 g strikes a sand-bag at a speed of 10³ m s⁻¹ and gets embedded after travelling 5 cm. Calculate (i) the resistive force exerted by the sand on the bullet (ii) the time taken by the bullet to come to rest.",
+     "answer": "Derivation: Let mass m change velocity from u to v in time t. Initial momentum p₁ = mu, final p₂ = mv.\nRate of change of momentum = (mv − mu)/t = m(v − u)/t = ma.\nBy the second law, force F ∝ ma; with the unit of force defined suitably, F = ma.\nNumerical: m = 10 g = 0.01 kg, u = 1000 m/s, v = 0, s = 0.05 m.\nv² = u² + 2as: 0 = 10⁶ + 2a(0.05), so a = −10⁷ m/s².\n(i) F = ma = 0.01 × 10⁷ = 10⁵ N (resistive, opposing motion).\n(ii) t = (v − u)/a = (0 − 1000)/(−10⁷) = 10⁻⁴ s.",
+     "sources": [
+      "ex9-sci-u09"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-08-015",
+     "marks": 5,
+     "type": "long",
+     "q": "Derive the unit of force using the second law of motion. A force of 5 N produces an acceleration of 8 m s⁻² on a mass m₁ and an acceleration of 24 m s⁻² on a mass m₂. What acceleration would the same force provide if both the masses are tied together?",
+     "answer": "F = ma, so unit of force = kg × m s⁻² = kg m s⁻², called newton (N).\n1 N is the force that gives 1 kg a mass an acceleration of 1 m/s².\nNumerical: m₁ = F/a₁ = 5/8 kg; m₂ = F/a₂ = 5/24 kg.\nTotal mass = 5/8 + 5/24 = 15/24 + 5/24 = 20/24 = 5/6 kg.\na = F/(m₁ + m₂) = 5 / (5/6) = 6 m/s².",
+     "sources": [
+      "ex9-sci-u09"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-08-016",
+     "marks": 5,
+     "type": "long",
+     "q": "What is momentum? Write its SI unit. Interpret force in terms of momentum.",
+     "answer": "Momentum is the product of mass and velocity: p = mv. It is a vector, in the direction of velocity.\nSI unit: kg m s⁻¹.\nForce: the rate of change of momentum, F = (mv − mu)/t = Δp/t. A force acting for time t changes the momentum by Ft (impulse).\nSo a bigger force changes momentum faster; the same change over a longer time needs a smaller force.",
+     "sources": [
+      "ex9-sci-u09"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-08-017",
+     "marks": 3,
+     "type": "short",
+     "q": "The following is the distance-time table of an object in motion: time 0, 1, 2, 3, 4, 5, 6, 7 s and distance 0, 1, 8, 27, 64, 125, 216, 343 m respectively.\n(a) What conclusion can you draw about the acceleration? Is it constant, increasing, decreasing, or zero?\n(b) What do you infer about the forces acting on the object?",
+     "answer": "(a) Distance s = t³, not proportional to t². The distance covered in each successive second keeps increasing faster, so the acceleration is increasing.\n(b) Since F = ma, an increasing acceleration means the force acting on the object is increasing with time.",
+     "sources": [
+      "ncert9-sci-ch08"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-08-018",
+     "marks": 3,
+     "type": "short",
+     "q": "Two persons manage to push a motorcar of mass 1200 kg at a uniform velocity along a level road. The same motorcar can be pushed by three persons to produce an acceleration of 0.2 m s⁻². With what force does each person push the motorcar? (Assume that all persons push the motorcar with the same muscular effort.)",
+     "answer": "At uniform velocity the net force is zero, so the force of friction f equals the push of two persons: f = 2F.\nThree persons: 3F − f = ma = 1200 × 0.2 = 240 N.\n3F − 2F = 240, so F = 240 N.\nEach person pushes with a force of 240 N.",
+     "sources": [
+      "ncert9-sci-ch08"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-08-019",
+     "marks": 3,
+     "type": "short",
+     "q": "A hammer of mass 500 g, moving at 50 m s⁻¹, strikes a nail. The nail stops the hammer in a very short time of 0.01 s. What is the force of the nail on the hammer?",
+     "answer": "m = 0.5 kg, u = 50 m/s, v = 0, t = 0.01 s.\nAcceleration a = (0 − 50)/0.01 = −5000 m/s².\nForce = ma = 0.5 × (−5000) = −2500 N.\nThe nail exerts a force of 2500 N on the hammer, opposite to its motion.",
+     "sources": [
+      "ncert9-sci-ch08"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-08-020",
+     "marks": 5,
+     "type": "long",
+     "q": "A motorcar of mass 1200 kg is moving along a straight line with a uniform velocity of 90 km/h. Its velocity is slowed down to 18 km/h in 4 s by an unbalanced external force. Calculate the acceleration and change in momentum. Also calculate the magnitude of the force required.",
+     "answer": "u = 90 km/h = 25 m/s; v = 18 km/h = 5 m/s; t = 4 s; m = 1200 kg.\nAcceleration a = (v − u)/t = (5 − 25)/4 = −5 m/s².\nChange in momentum = m(v − u) = 1200 × (5 − 25) = −24000 kg m/s.\nForce F = ma = 1200 × (−5) = −6000 N, i.e. magnitude 6000 N.",
+     "sources": [
+      "ncert9-sci-ch08"
+     ],
+     "asked": 1
+    }
+   ]
+  },
+  {
+   "no": 9,
+   "title": "Gravitation",
+   "questions": [
+    {
+     "id": "9-sci-09-001",
+     "marks": 1,
+     "type": "mcq",
+     "q": "The gravitational force between two objects is F. If masses of both objects are halved without changing distance between them, then the gravitational force would become",
+     "options": [
+      "(a) F/4",
+      "(b) F/2",
+      "(c) F",
+      "(d) 2F"
+     ],
+     "answer": "(a) F/4\nF ∝ m₁m₂, so halving both gives (½)(½) = ¼.",
+     "sources": [
+      "ex9-sci-u10"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-09-002",
+     "marks": 1,
+     "type": "mcq",
+     "q": "A boy is whirling a stone tied with a string in a horizontal circular path. If the string breaks, the stone",
+     "options": [
+      "(a) will continue to move in the circular path",
+      "(b) will move along a straight line towards the centre of the circular path",
+      "(c) will move along a straight line tangential to the circular path",
+      "(d) will move along a straight line perpendicular to the circular path away from the boy"
+     ],
+     "answer": "(c) will move along a straight line tangential to the circular path\nThe stone keeps its velocity at that instant (inertia) which is along the tangent.",
+     "sources": [
+      "ex9-sci-u10"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-09-003",
+     "marks": 1,
+     "type": "mcq",
+     "q": "In the relation F = GMm/d², the quantity G",
+     "options": [
+      "(a) depends on the value of g at the place of observation",
+      "(b) is used only when the earth is one of the two masses",
+      "(c) is greatest at the surface of the earth",
+      "(d) is universal constant of nature"
+     ],
+     "answer": "(d) is universal constant of nature\nIts value 6.67 × 10⁻¹¹ N m² kg⁻² is the same everywhere.",
+     "sources": [
+      "ex9-sci-u10"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-09-004",
+     "marks": 1,
+     "type": "mcq",
+     "q": "An object weighs 10 N in air. When immersed fully in water, it weighs only 8 N. The weight of the liquid displaced by the object will be",
+     "options": [
+      "(a) 2 N",
+      "(b) 8 N",
+      "(c) 10 N",
+      "(d) 12 N"
+     ],
+     "answer": "(a) 2 N\nBuoyant force = apparent loss in weight = 10 − 8 = 2 N = weight of liquid displaced.",
+     "sources": [
+      "ex9-sci-u10"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-09-005",
+     "marks": 1,
+     "type": "mcq",
+     "q": "An apple falls from a tree because of gravitational attraction between the earth and apple. If F₁ is the magnitude of force exerted by the earth on the apple and F₂ is the magnitude of force exerted by apple on earth, then",
+     "options": [
+      "(a) F₁ is very much greater than F₂",
+      "(b) F₂ is very much greater than F₁",
+      "(c) F₁ is only a little greater than F₂",
+      "(d) F₁ and F₂ are equal"
+     ],
+     "answer": "(d) F₁ and F₂ are equal\nBy Newton's third law the two forces are equal; the apple's acceleration is much larger because its mass is small.",
+     "sources": [
+      "ex9-sci-u10"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-09-006",
+     "marks": 2,
+     "type": "very-short",
+     "q": "On the earth, a stone is thrown from a height in a direction parallel to the earth's surface while another stone is simultaneously dropped from the same height. Which stone would reach the ground first and why?",
+     "answer": "Both reach the ground at the same time.\nThe vertical motion of both is the same free fall from rest with acceleration g; horizontal motion does not affect the time of fall.",
+     "sources": [
+      "ex9-sci-u10"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-09-007",
+     "marks": 2,
+     "type": "very-short",
+     "q": "The earth is acted upon by gravitation of Sun, even though it does not fall into the Sun. Why?",
+     "answer": "The sun's gravitational pull acts as the centripetal force that keeps the earth moving in its orbit.\nThe earth also has orbital velocity, so it keeps falling around the sun but never into it.",
+     "sources": [
+      "ex9-sci-u10"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-09-008",
+     "marks": 3,
+     "type": "short",
+     "q": "The weight of any person on the moon is about 1/6 times that on the earth. He can lift a mass of 15 kg on the earth. What will be the maximum mass which can be lifted by the same force applied by the person on the moon?",
+     "answer": "On earth the force he can apply = 15 × g.\nOn the moon weight of mass m = m × g/6.\nSetting equal: m × g/6 = 15g, so m = 15 × 6 = 90 kg.",
+     "sources": [
+      "ex9-sci-u10"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-09-009",
+     "marks": 3,
+     "type": "short",
+     "q": "Identical packets are dropped from two aeroplanes, one above the equator and the other above the north pole, both at height h. Assuming all conditions are identical, will those packets take the same time to reach the surface of earth? Justify your answer.",
+     "answer": "No. The packet at the north pole reaches first.\ng is greater at the poles (about 9.83 m/s²) than at the equator (about 9.78 m/s²) because the earth is flattened at the poles.\nFrom h = ½gt², t = √(2h/g), so a larger g gives a smaller time.",
+     "sources": [
+      "ex9-sci-u10"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-09-010",
+     "marks": 3,
+     "type": "short",
+     "q": "A ball weighing 4 kg of density 4000 kg m⁻³ is completely immersed in water of density 10³ kg m⁻³. Find the force of buoyancy on it. (Given g = 10 m s⁻²)",
+     "answer": "Volume of ball = mass/density = 4/4000 = 10⁻³ m³.\nVolume of water displaced = 10⁻³ m³.\nBuoyant force = ρ_water × V × g = 10³ × 10⁻³ × 10 = 10 N.",
+     "sources": [
+      "ex9-sci-u10"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-09-011",
+     "marks": 5,
+     "type": "long",
+     "q": "How does the weight of an object vary with respect to mass and radius of the earth? In a hypothetical case, if the diameter of the earth becomes half of its present value and its mass becomes four times of its present value, then how would the weight of any object on the surface of the earth be affected?",
+     "answer": "Weight W = mg, where g = GM/R². So weight is directly proportional to the mass of the earth and inversely proportional to the square of its radius.\nNew mass M′ = 4M; new radius R′ = R/2.\ng′ = G(4M)/(R/2)² = 16 GM/R² = 16g.\nSo the weight of any object would become 16 times.",
+     "sources": [
+      "ex9-sci-u10"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-09-012",
+     "marks": 5,
+     "type": "long",
+     "q": "How does the force of attraction between two bodies depend upon their masses and distance between them? A student thought that two bricks tied together would fall faster than a single one under the action of gravity. Do you agree with his hypothesis or not? Comment.",
+     "answer": "Universal law of gravitation: F = G m₁m₂/d². The force is directly proportional to the product of the masses and inversely proportional to the square of the distance between them.\nNo, I do not agree. Two bricks tied together have double the mass, but the force on them also doubles.\nAcceleration a = F/m = g is independent of mass, so both a single brick and two tied bricks fall with the same acceleration and reach the ground together (ignoring air resistance).",
+     "sources": [
+      "ex9-sci-u10"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-09-013",
+     "marks": 5,
+     "type": "long",
+     "q": "Two objects of masses m₁ and m₂ having the same size are dropped simultaneously from heights h₁ and h₂ respectively. Find out the ratio of time they would take in reaching the ground. Will this ratio remain the same if (i) one of the objects is hollow and the other one is solid and (ii) both of them are hollow, size remaining the same in each case. Give reason.",
+     "answer": "For free fall h = ½gt², so t = √(2h/g).\nt₁ : t₂ = √h₁ : √h₂ = √(h₁/h₂).\nThe ratio is independent of the masses.\n(i) and (ii) Yes, the ratio stays the same: g is the same for all objects regardless of mass or whether they are hollow or solid, so only the heights matter (if air resistance is negligible).",
+     "sources": [
+      "ex9-sci-u10"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-09-014",
+     "marks": 2,
+     "type": "very-short",
+     "q": "Gravitational force acts on all objects in proportion to their masses. Why then does a heavy object not fall faster than a light object?",
+     "answer": "Acceleration a = F/m = (GMm/R²)/m = GM/R², which does not contain the mass of the falling object.\nSo every object has the same acceleration g, and heavy and light objects fall together (ignoring air resistance).",
+     "sources": [
+      "ncert9-sci-ch09"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-09-015",
+     "marks": 3,
+     "type": "short",
+     "q": "What is the magnitude of the gravitational force between the earth and a 1 kg object on its surface? (Mass of the earth is 6 × 10²⁴ kg and radius of the earth is 6.4 × 10⁶ m.)",
+     "answer": "F = GMm/R²\n= 6.67 × 10⁻¹¹ × 6 × 10²⁴ × 1 / (6.4 × 10⁶)²\n= 4.0 × 10¹⁴ / 4.096 × 10¹³\n≈ 9.8 N.",
+     "sources": [
+      "ncert9-sci-ch09"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-09-016",
+     "marks": 3,
+     "type": "short",
+     "q": "A ball is thrown vertically upwards with a velocity of 49 m/s. Calculate (i) the maximum height to which it rises, (ii) the total time it takes to return to the surface of the earth.",
+     "answer": "u = 49 m/s, v = 0 at the top, g = 9.8 m/s² (a = −9.8).\n(i) h = u²/2g = 49²/(2 × 9.8) = 2401/19.6 = 122.5 m.\n(ii) Time to rise = u/g = 49/9.8 = 5 s. Time to fall is also 5 s.\nTotal time = 10 s.",
+     "sources": [
+      "ncert9-sci-ch09"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-09-017",
+     "marks": 3,
+     "type": "short",
+     "q": "A stone is thrown vertically upward with an initial velocity of 40 m/s. Taking g = 10 m/s², find the maximum height reached by the stone. What is the net displacement and the total distance covered by the stone?",
+     "answer": "h = u²/2g = 40²/(2 × 10) = 1600/20 = 80 m.\nIt comes back to the point of throw, so net displacement = 0.\nTotal distance = 80 + 80 = 160 m.",
+     "sources": [
+      "ncert9-sci-ch09"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-09-018",
+     "marks": 5,
+     "type": "long",
+     "q": "A stone is allowed to fall from the top of a tower 100 m high and at the same time another stone is projected vertically upwards from the ground with a velocity of 25 m/s. Calculate when and where the two stones will meet.",
+     "answer": "(g = 9.8 m/s²). Let them meet after t seconds.\nDistance fallen by the first stone: x₁ = ½gt².\nDistance risen by the second stone: x₂ = 25t − ½gt².\nx₁ + x₂ = 100, so 25t = 100, t = 4 s.\nThe first stone has fallen x₁ = ½ × 9.8 × 16 = 78.4 m, so they meet 100 − 78.4 = 21.6 m above the ground, after 4 s.",
+     "sources": [
+      "ncert9-sci-ch09"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-09-019",
+     "marks": 5,
+     "type": "long",
+     "q": "A ball thrown up vertically returns to the thrower after 6 s. Find (a) the velocity with which it was thrown up, (b) the maximum height it reaches, and (c) its position after 4 s.",
+     "answer": "(g = 9.8 m/s²). Time of ascent = 6/2 = 3 s.\n(a) u = g × t = 9.8 × 3 = 29.4 m/s.\n(b) h = u²/2g = 29.4²/(2 × 9.8) = 44.1 m.\n(c) In 4 s: s = ut − ½gt² = 29.4 × 4 − ½ × 9.8 × 16 = 117.6 − 78.4 = 39.2 m above the point of projection (on its way down).",
+     "sources": [
+      "ncert9-sci-ch09"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-09-020",
+     "marks": 3,
+     "type": "short",
+     "q": "The volume of a 500 g sealed packet is 350 cm³. Will the packet float or sink in water if the density of water is 1 g cm⁻³? What will be the mass of the water displaced by this packet?",
+     "answer": "Density of the packet = 500/350 = 1.43 g/cm³, which is more than that of water (1 g/cm³), so the packet will sink.\nIt displaces its own volume of water: 350 cm³ × 1 g/cm³ = 350 g.",
+     "sources": [
+      "ncert9-sci-ch09"
+     ],
+     "asked": 1
+    }
+   ]
+  },
+  {
+   "no": 10,
+   "title": "Work and Energy",
+   "questions": [
+    {
+     "id": "9-sci-10-001",
+     "marks": 1,
+     "type": "mcq",
+     "q": "When a body falls freely towards the earth, then its total energy",
+     "options": [
+      "(a) increases",
+      "(b) decreases",
+      "(c) remains constant",
+      "(d) first increases and then decreases"
+     ],
+     "answer": "(c) remains constant\nPotential energy lost equals kinetic energy gained (conservation of energy).",
+     "sources": [
+      "ex9-sci-u11"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-10-002",
+     "marks": 1,
+     "type": "mcq",
+     "q": "A girl is carrying a school bag of 3 kg mass on her back and moves 200 m on a levelled road. The work done against the gravitational force will be (g = 10 m s⁻²)",
+     "options": [
+      "(a) 6 × 10³ J",
+      "(b) 6 J",
+      "(c) 0.6 J",
+      "(d) zero"
+     ],
+     "answer": "(d) zero\nThe force of gravity is vertical and displacement is horizontal (θ = 90°), so W = 0.",
+     "sources": [
+      "ex9-sci-u11"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-10-003",
+     "marks": 3,
+     "type": "short",
+     "q": "A rocket is moving up with a velocity v. If the velocity of this rocket is suddenly tripled, what will be the ratio of the two kinetic energies?",
+     "answer": "KE = ½mv².\nInitial KE = ½mv²; final KE = ½m(3v)² = 9 × ½mv².\nRatio of initial to final KE = 1 : 9.",
+     "sources": [
+      "ex9-sci-u11"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-10-004",
+     "marks": 3,
+     "type": "short",
+     "q": "Avinash can run with a speed of 8 m s⁻¹ against the frictional force of 10 N, and Kapil can move with a speed of 3 m s⁻¹ against the frictional force of 25 N. Who is more powerful and why?",
+     "answer": "Power P = F × v.\nAvinash: 10 × 8 = 80 W.\nKapil: 25 × 3 = 75 W.\nAvinash is more powerful as he does more work per second.",
+     "sources": [
+      "ex9-sci-u11"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-10-005",
+     "marks": 2,
+     "type": "very-short",
+     "q": "Can any object have mechanical energy even if its momentum is zero? Explain.",
+     "answer": "Yes. An object at rest at a height has zero momentum but has potential energy, so it has mechanical energy.\nExample: a stone held on a roof; a compressed spring.",
+     "sources": [
+      "ex9-sci-u11"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-10-006",
+     "marks": 2,
+     "type": "very-short",
+     "q": "Can any object have momentum even if its mechanical energy is zero? Explain.",
+     "answer": "No. If an object has momentum it is moving, so it has kinetic energy (½mv²), and its mechanical energy cannot be zero.",
+     "sources": [
+      "ex9-sci-u11"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-10-007",
+     "marks": 3,
+     "type": "short",
+     "q": "The power of a motor pump is 2 kW. How much water per minute can the pump raise to a height of 10 m? (Given g = 10 m s⁻²)",
+     "answer": "Power = 2 kW = 2000 W; in 1 minute work done = 2000 × 60 = 1.2 × 10⁵ J.\nWork = mgh, so m = 1.2 × 10⁵ / (10 × 10) = 1200 kg.\nThe pump raises 1200 kg (1200 litres) of water per minute.",
+     "sources": [
+      "ex9-sci-u11"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-10-008",
+     "marks": 3,
+     "type": "short",
+     "q": "The weight of a person on a planet A is about half that on the earth. He can jump up to 0.4 m height on the surface of the earth. How high can he jump on the planet A?",
+     "answer": "The person gives the same take-off energy ½mv² on both planets.\nOn earth: mgh = ½mv², giving v² = 2gh.\nOn planet A: g_A = g/2, so h_A = v²/(2g_A) = 2gh/(2 × g/2) = 2h.\nh_A = 2 × 0.4 = 0.8 m.",
+     "sources": [
+      "ex9-sci-u11"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-10-009",
+     "marks": 3,
+     "type": "short",
+     "q": "A ball is dropped from a height of 10 m. If the energy of the ball reduces by 40% after striking the ground, how high can the ball bounce back? (g = 10 m s⁻²)",
+     "answer": "Initial PE = mgh = m × 10 × 10 = 100 m J.\nAfter the bounce 60% of energy remains: 0.6 × 100m = 60 m J.\nm × 10 × h′ = 60m, so h′ = 6 m.",
+     "sources": [
+      "ex9-sci-u11"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-10-010",
+     "marks": 3,
+     "type": "short",
+     "q": "If an electric iron of 1200 W is used for 30 minutes everyday, find electric energy consumed in the month of April.",
+     "answer": "Power = 1.2 kW; daily time = 0.5 h; April has 30 days.\nEnergy = 1.2 × 0.5 × 30 = 18 kWh = 18 units.\n(In joules: 18 × 3.6 × 10⁶ = 6.48 × 10⁷ J.)",
+     "sources": [
+      "ex9-sci-u11"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-10-011",
+     "marks": 5,
+     "type": "long",
+     "q": "The velocity of a body moving in a straight line is increased by applying a constant force F, for some distance s in the direction of the motion. Prove that the increase in the kinetic energy of the body is equal to the work done by the force on the body.",
+     "answer": "Let mass m, initial velocity u, final velocity v, acceleration a.\nv² − u² = 2as, so s = (v² − u²)/2a.\nWork done W = F s = ma × (v² − u²)/2a = ½m(v² − u²) = ½mv² − ½mu².\nThis is final KE minus initial KE.\nHence the increase in kinetic energy equals the work done by the force.",
+     "sources": [
+      "ex9-sci-u11"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-10-012",
+     "marks": 5,
+     "type": "long",
+     "q": "A light and a heavy object have the same momentum. Find out the ratio of their kinetic energies. Which one has a larger kinetic energy?",
+     "answer": "KE = ½mv². With p = mv, KE = p²/2m.\nFor equal momentum, KE ∝ 1/m, so KE₁/KE₂ = m₂/m₁.\nThe lighter object has the larger kinetic energy; the ratio of energies is the inverse of the ratio of the masses.",
+     "sources": [
+      "ex9-sci-u11"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-10-013",
+     "marks": 5,
+     "type": "long",
+     "q": "An automobile engine propels a 1000 kg car (A) along a levelled road at a speed of 36 km h⁻¹. Find the power if the opposing frictional force is 100 N. Now, suppose after travelling a distance of 200 m, this car collides with another stationary car (B) of the same mass and comes to rest. Let its engine also stop at the same time. Now car (B) starts moving on the same level road without getting its engine started. Find the speed of car (B) just after the collision.",
+     "answer": "v = 36 km/h = 10 m/s.\nThe engine force equals the opposing force at constant speed: F = 100 N.\nPower P = Fv = 100 × 10 = 1000 W = 1 kW.\nCollision: car A comes to rest and car B starts moving, so momentum is conserved:\n1000 × 10 + 0 = 0 + 1000 × v_B, so v_B = 10 m/s.",
+     "sources": [
+      "ex9-sci-u11"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-10-014",
+     "marks": 5,
+     "type": "long",
+     "q": "Four men lift a 250 kg box to a height of 1 m and hold it without raising or lowering it. (a) How much work is done by the men in lifting the box? (b) How much work do they do in just holding it? (c) Why do they get tired while holding it? (g = 10 m s⁻²)",
+     "answer": "(a) W = mgh = 250 × 10 × 1 = 2500 J.\n(b) Zero, because there is no displacement while holding it.\n(c) Their muscles continuously contract and relax to support the weight; this uses up the body's internal energy though no work is done on the box, so they get tired.",
+     "sources": [
+      "ex9-sci-u11"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-10-015",
+     "marks": 5,
+     "type": "long",
+     "q": "What is power? How do you differentiate kilowatt from kilowatt hour? The Jog Falls in Karnataka state are nearly 20 m high. 2000 tonnes of water falls from it in a minute. Calculate the equivalent power if all this energy can be utilised. (g = 10 m s⁻²)",
+     "answer": "Power is the rate of doing work: P = W/t, unit watt (J/s).\nKilowatt (kW) is a unit of power (1000 W); kilowatt hour (kWh) is a unit of energy (1 kWh = 3.6 × 10⁶ J) – the energy used in 1 h at a power of 1 kW.\nNumerical: m = 2000 tonnes = 2 × 10⁶ kg; h = 20 m.\nWork per minute = mgh = 2 × 10⁶ × 10 × 20 = 4 × 10⁸ J.\nP = 4 × 10⁸ / 60 = 6.67 × 10⁶ W ≈ 6.7 MW.",
+     "sources": [
+      "ex9-sci-u11"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-10-016",
+     "marks": 3,
+     "type": "short",
+     "q": "How is the power related to the speed at which a body can be lifted? How many kilograms will a man working at the power of 100 W be able to lift at constant speed of 1 m s⁻¹ vertically? (g = 10 m s⁻²)",
+     "answer": "P = W/t = F × s/t = F × v. For lifting at constant speed the force F = mg, so P = mgv.\nm = P/(gv) = 100/(10 × 1) = 10 kg.",
+     "sources": [
+      "ex9-sci-u11"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-10-017",
+     "marks": 3,
+     "type": "short",
+     "q": "A 150 kg car engine develops 500 W for each kg. What force does it exert in moving the car at a speed of 20 m s⁻¹?",
+     "answer": "Total power = 150 × 500 = 75000 W.\nP = Fv, so F = P/v = 75000/20 = 3750 N.",
+     "sources": [
+      "ex9-sci-u11"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-10-018",
+     "marks": 3,
+     "type": "short",
+     "q": "Certain force acting on a 20 kg mass changes its velocity from 5 m s⁻¹ to 2 m s⁻¹. Calculate the work done by the force.",
+     "answer": "Work done = change in kinetic energy = ½m(v² − u²)\n= ½ × 20 × (2² − 5²) = 10 × (4 − 25)\n= −210 J.\nThe work done is negative because the force opposes the motion.",
+     "sources": [
+      "ncert9-sci-ch10"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-10-019",
+     "marks": 3,
+     "type": "short",
+     "q": "An object of mass 40 kg is raised to a height of 5 m above the ground. What is its potential energy? If the object is allowed to fall, find its kinetic energy when it is half-way down.",
+     "answer": "PE = mgh = 40 × 9.8 × 5 = 1960 J.\nHalf-way down, h = 2.5 m, PE = 980 J.\nBy conservation of energy, KE = 1960 − 980 = 980 J.",
+     "sources": [
+      "ncert9-sci-ch10"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-10-020",
+     "marks": 3,
+     "type": "short",
+     "q": "Calculate the work required to be done to stop a car of 1500 kg moving at a velocity of 60 km/h.",
+     "answer": "v = 60 km/h = 16.67 m/s.\nWork done = change in kinetic energy = 0 − ½mv² = −½ × 1500 × (16.67)²\n= −2.08 × 10⁵ J.\nSo about 2.08 × 10⁵ J of work must be done against the motion.",
+     "sources": [
+      "ncert9-sci-ch10"
+     ],
+     "asked": 1
+    }
+   ]
+  },
+  {
+   "no": 11,
+   "title": "Sound",
+   "questions": [
+    {
+     "id": "9-sci-11-001",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Note is a sound",
+     "options": [
+      "(a) of mixture of several frequencies",
+      "(b) of mixture of two frequencies only",
+      "(c) of a single frequency",
+      "(d) always unpleasant to listen"
+     ],
+     "answer": "(a) of mixture of several frequencies\nA tone has a single frequency, while a note is a sound produced by a mixture of several frequencies.",
+     "sources": [
+      "ex9-sci-u12"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-11-002",
+     "marks": 1,
+     "type": "mcq",
+     "q": "A key of a mechanical piano is struck gently and then struck again but much harder this time. In the second case",
+     "options": [
+      "(a) sound will be louder but pitch will not be different",
+      "(b) sound will be louder and pitch will also be higher",
+      "(c) sound will be louder but pitch will be lower",
+      "(d) both loudness and pitch will remain unaffected"
+     ],
+     "answer": "(a) sound will be louder but pitch will not be different\nA harder stroke gives larger amplitude (loudness); frequency (pitch) depends on the string.",
+     "sources": [
+      "ex9-sci-u12"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-11-003",
+     "marks": 1,
+     "type": "mcq",
+     "q": "In SONAR, we use",
+     "options": [
+      "(a) ultrasonic waves",
+      "(b) infrasonic waves",
+      "(c) radio waves",
+      "(d) audible sound waves"
+     ],
+     "answer": "(a) ultrasonic waves\nUltrasonic waves are sent and their echoes detect depth and objects under water.",
+     "sources": [
+      "ex9-sci-u12"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-11-004",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Sound travels in air if",
+     "options": [
+      "(a) particles of medium travel from one place to another",
+      "(b) there is no moisture in the atmosphere",
+      "(c) disturbance moves",
+      "(d) both particles as well as disturbance travel from one place to another"
+     ],
+     "answer": "(c) disturbance moves\nSound is the transfer of a disturbance through a medium; particles only vibrate about their positions.",
+     "sources": [
+      "ex9-sci-u12"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-11-005",
+     "marks": 1,
+     "type": "mcq",
+     "q": "When we change feeble sound to loud sound we increase its",
+     "options": [
+      "(a) frequency",
+      "(b) amplitude",
+      "(c) velocity",
+      "(d) wavelength"
+     ],
+     "answer": "(b) amplitude\nLoudness depends on the amplitude of the vibration.",
+     "sources": [
+      "ex9-sci-u12"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-11-006",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Earthquake produces which kind of sound before the main shock wave begins",
+     "options": [
+      "(a) ultrasound",
+      "(b) infrasound",
+      "(c) audible sound",
+      "(d) none of the above"
+     ],
+     "answer": "(b) infrasound\nFrequencies below 20 Hz; some animals sense these and become restless.",
+     "sources": [
+      "ex9-sci-u12"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-11-007",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Before playing the orchestra in a musical concert, a sitarist tries to adjust the tension and pluck the string suitably. By doing so, he is adjusting",
+     "options": [
+      "(a) intensity of sound only",
+      "(b) amplitude of sound only",
+      "(c) frequency of the sitar string with the frequency of other musical instruments",
+      "(d) loudness of sound"
+     ],
+     "answer": "(c) frequency of the sitar string with the frequency of other musical instruments\nTension changes the frequency (pitch) of the string.",
+     "sources": [
+      "ex9-sci-u12"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-11-008",
+     "marks": 3,
+     "type": "short",
+     "q": "A girl is sitting in the middle of a park of dimension 12 m × 12 m. On the left side of it there is a building adjoining the park and on right side of the park, there is a road adjoining the park. A sound is produced on the road by a cracker. Is it possible for the girl to hear the echo of this sound? Explain your answer.",
+     "answer": "No. For an echo to be heard, the reflecting surface must be at least 17.2 m away (about 34.4 m round trip at 344 m/s for the 0.1 s persistence of hearing).\nThe girl is 6 m from the building and the road; reflection returns in far less than 0.1 s, so the echo merges with the original sound and she hears no distinct echo.",
+     "sources": [
+      "ex9-sci-u12"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-11-009",
+     "marks": 2,
+     "type": "very-short",
+     "q": "Why do we hear the sound produced by the humming bees while the sound of vibrations of a pendulum is not heard?",
+     "answer": "Humming bees' wings vibrate about 300 times per second, which is within the audible range 20 Hz – 20 kHz.\nThe pendulum vibrates less than 20 times per second (infrasonic), so we cannot hear it.",
+     "sources": [
+      "ex9-sci-u12"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-11-010",
+     "marks": 3,
+     "type": "short",
+     "q": "Sound produced by a thunderstorm is heard 10 s after the lightning is seen. Calculate the approximate distance of the thunder cloud. (Given speed of sound = 340 m s⁻¹)",
+     "answer": "Light reaches us almost instantly, so the time delay is the sound's travel time.\nDistance = speed × time = 340 × 10 = 3400 m = 3.4 km.",
+     "sources": [
+      "ex9-sci-u12"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-11-011",
+     "marks": 3,
+     "type": "short",
+     "q": "Why are the ceiling and wall behind the stage of good conference halls or concert halls made curved?",
+     "answer": "A curved surface reflects sound waves towards the audience in all parts of the hall.\nCurved sound boards are used so the sound reaches evenly without loss.\nThis makes the speaker or music audible to everyone.",
+     "sources": [
+      "ex9-sci-u12"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-11-012",
+     "marks": 5,
+     "type": "long",
+     "q": "Establish the relationship between speed of sound, its wavelength and frequency. If velocity of sound in air is 340 m s⁻¹, calculate (i) wavelength when frequency is 256 Hz. (ii) frequency when wavelength is 0.85 m.",
+     "answer": "A wave travels a distance of one wavelength λ in one time period T.\nSpeed v = distance/time = λ/T. Since frequency f = 1/T, v = f λ.\n(i) λ = v/f = 340/256 = 1.33 m.\n(ii) f = v/λ = 340/0.85 = 400 Hz.",
+     "sources": [
+      "ex9-sci-u12"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-11-013",
+     "marks": 5,
+     "type": "long",
+     "q": "Draw a curve showing density or pressure variations with respect to distance for a disturbance produced by sound. Mark the position of compression and rarefaction on this curve. Also define wavelength and time period using this curve. (Answer describing the curve.)",
+     "answer": "The curve is a sine wave of pressure (or density) against distance.\nCrests (peaks) are compressions: regions of high pressure and high density.\nTroughs are rarefactions: regions of low pressure and low density.\nWavelength: the distance between two consecutive compressions or two consecutive rarefactions (also crest to crest).\nTime period: the time taken for one complete oscillation, i.e. for two consecutive compressions to pass a fixed point; T = 1/f.\nAmplitude is the maximum displacement of the curve from its mean position.",
+     "sources": [
+      "ex9-sci-u12"
+     ],
+     "asked": 1
+    }
+   ]
+  },
+  {
+   "no": 12,
+   "title": "Improvement in Food Resources",
+   "questions": [
+    {
+     "id": "9-sci-12-001",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Which one is an oil yielding plant among the following?",
+     "options": [
+      "(a) Lentil",
+      "(b) Sunflower",
+      "(c) Cauliflower",
+      "(d) Hibiscus"
+     ],
+     "answer": "(b) Sunflower\nSunflower seeds yield edible oil; lentil is a pulse, cauliflower a vegetable.",
+     "sources": [
+      "ex9-sci-u15"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-12-002",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Which one is not a source of carbohydrate?",
+     "options": [
+      "(a) Rice",
+      "(b) Millets",
+      "(c) Sorghum",
+      "(d) Gram"
+     ],
+     "answer": "(d) Gram\nGram is a pulse and mainly gives protein; cereals and millets give carbohydrates.",
+     "sources": [
+      "ex9-sci-u15"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-12-003",
+     "marks": 1,
+     "type": "mcq",
+     "q": "To solve the food problem of the country, which among the following is necessary?",
+     "options": [
+      "(a) Increased production and storage of food grains",
+      "(b) Easy access of people to the food grain",
+      "(c) People should have money to purchase the grains",
+      "(d) All of the above"
+     ],
+     "answer": "(d) All of the above\nFood security needs production and storage, access to grain and the ability to buy it.",
+     "sources": [
+      "ex9-sci-u15"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-12-004",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Weeds affect the crop plants by",
+     "options": [
+      "(a) killing of plants in field before they grow",
+      "(b) dominating the plants to grow",
+      "(c) competing for various resources of crops (plants) causing low availability of nutrients",
+      "(d) all of the above"
+     ],
+     "answer": "(c) competing for various resources of crops (plants) causing low availability of nutrients\nWeeds compete for space, light, water and nutrients.",
+     "sources": [
+      "ex9-sci-u15"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-12-005",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Which one of the following fishes is a surface feeder?",
+     "options": [
+      "(a) Rohus",
+      "(b) Mrigals",
+      "(c) Common carps",
+      "(d) Catlas"
+     ],
+     "answer": "(d) Catlas\nCatla feeds at the surface; rohu feeds in the middle zone; mrigal and common carp feed at the bottom.",
+     "sources": [
+      "ex9-sci-u15"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-12-006",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Which one of the following nutrients is not available in fertilizers?",
+     "options": [
+      "(a) Nitrogen",
+      "(b) Phosphorus",
+      "(c) Iron",
+      "(d) Potassium"
+     ],
+     "answer": "(c) Iron\nFertilizers supply the macronutrients nitrogen, phosphorus and potassium.",
+     "sources": [
+      "ex9-sci-u15"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-12-007",
+     "marks": 2,
+     "type": "very-short",
+     "q": "What is a GM crop? Name any one such crop which is grown in India.",
+     "answer": "A genetically modified (GM) crop is one into which a gene of a desired character has been introduced.\nExample: Bt cotton (resistant to bollworm).",
+     "sources": [
+      "ex9-sci-u15"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-12-008",
+     "marks": 3,
+     "type": "short",
+     "q": "Why is organic matter important for crop production?",
+     "answer": "Manure and compost add nutrients and humus to the soil.\nThey improve soil texture, increase the water-holding capacity of sandy soil and drainage of clayey soil.\nThey encourage helpful microbes and are an eco-friendly alternative to chemical fertilizers.",
+     "sources": [
+      "ex9-sci-u15"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-12-009",
+     "marks": 3,
+     "type": "short",
+     "q": "Why is excess use of fertilizers detrimental for the environment?",
+     "answer": "Excess fertilizer runs off into water bodies, causing eutrophication (algal growth) that harms aquatic life.\nIt reduces soil fertility and the microbial population in the long run.\nIt may pollute groundwater and enter the food chain.",
+     "sources": [
+      "ex9-sci-u15"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-12-010",
+     "marks": 3,
+     "type": "short",
+     "q": "Give one word for the following.\n(a) Farming without the use of chemicals as fertilizers, herbicides and pesticides is known as\n(b) Growing of wheat and groundnut on the same field is called\n(c) Planting soyabean and maize in alternate rows in the same field is called\n(d) Growing different crops on a piece of land in pre-planned succession is known as\n(e) Xanthium and Parthenium are commonly known as\n(f) Causal organism of any disease is called",
+     "answer": "(a) Organic farming\n(b) Mixed cropping\n(c) Intercropping\n(d) Crop rotation\n(e) Weeds\n(f) Pathogen",
+     "sources": [
+      "ex9-sci-u15"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-12-011",
+     "marks": 3,
+     "type": "short",
+     "q": "If there is low rainfall in a village throughout the year, what measures will you suggest to the farmers for better cropping?",
+     "answer": "Grow drought-resistant crops and varieties such as millets.\nUse irrigation methods that save water, like drip irrigation, and harvest rainwater.\nBuild check dams or wells for water storage.\nUse mixed cropping and mulching to reduce evaporation.",
+     "sources": [
+      "ex9-sci-u15"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-12-012",
+     "marks": 2,
+     "type": "very-short",
+     "q": "Define the term hybridisation and photoperiod.",
+     "answer": "Hybridisation is crossing between genetically dissimilar plants to get a new variety with desired traits.\nPhotoperiod is the duration of sunlight (day length) a plant receives; it affects flowering and growth.",
+     "sources": [
+      "ex9-sci-u15"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-12-013",
+     "marks": 3,
+     "type": "short",
+     "q": "Differentiate between compost and vermicompost.",
+     "answer": "Compost: decomposition of farm waste, animal dung and plant waste in pits by microbes.\nVermicompost: decomposition of plant and animal waste with the help of earthworms.\nVermicompost is faster, richer in nutrients and cleaner than ordinary compost.",
+     "sources": [
+      "ex9-sci-u15"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-12-014",
+     "marks": 3,
+     "type": "short",
+     "q": "An Italian bee variety A. mellifera has been introduced in India for honey production. Write about its merits over other varieties.",
+     "answer": "It is a high honey yielder.\nIt stings very little and is gentle.\nIt stays in a hive for long and breeds very well.\nIt is easy to rear in boxes.",
+     "sources": [
+      "ex9-sci-u15"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-12-015",
+     "marks": 5,
+     "type": "long",
+     "q": "Discuss the role of hybridisation in crop improvement.",
+     "answer": "Hybridisation crosses two genetically different plants to combine their good traits.\nIt can be intervarietal (between varieties), interspecific (different species of one genus) or intergeneric (different genera).\nThe aim is higher yield, disease resistance, better quality, tolerance of climate and wide adaptability.\nSelected hybrids are multiplied and tested in fields before release to farmers.",
+     "sources": [
+      "ex9-sci-u15"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-12-016",
+     "marks": 5,
+     "type": "long",
+     "q": "Discuss various methods for weed control.",
+     "answer": "Mechanical: hand weeding with khurpi or sickle, ploughing and removing weeds before they set seed.\nChemical: spraying weedicides (herbicides) at the right dose and time.\nPreventive: using clean, weed-free seeds, proper crop spacing and crop rotation.\nBiological: introducing natural enemies of weeds.\nWeed control matters because weeds compete for water, light, nutrients and space.",
+     "sources": [
+      "ex9-sci-u15"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-12-017",
+     "marks": 5,
+     "type": "long",
+     "q": "Differentiate between the following:\n(i) Capture fishery and culture fishery\n(ii) Mixed cropping and inter cropping\n(iii) Bee keeping and poultry farming",
+     "answer": "(i) Capture fishery: catching fish from natural resources (sea, rivers, ponds). Culture fishery: rearing fish in ponds or sea under controlled conditions (fish farming).\n(ii) Mixed cropping: growing two or more crops together with no definite pattern. Intercropping: growing two or more crops together in a definite row pattern.\n(iii) Bee keeping is rearing bees to get honey and wax. Poultry farming is rearing fowls for eggs and meat.",
+     "sources": [
+      "ex9-sci-u15"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-12-018",
+     "marks": 5,
+     "type": "long",
+     "q": "Give the merits and demerits of fish culture.",
+     "answer": "Merits: assured and increased fish production; fish of desired species and size can be grown; better quality and protein supply; income for farmers; composite culture uses all zones of a pond.\nDemerits: needs money and skill; availability of seed (fry) is a problem if taken from the wild; diseases and water pollution can harm the stock; rise in water temperature affects growth; heavy rains or floods can cause loss.",
+     "sources": [
+      "ex9-sci-u15"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-12-019",
+     "marks": 3,
+     "type": "short",
+     "q": "Write the modes by which insects affect the crop yield.",
+     "answer": "They cut the root, stem and leaf.\nThey suck the cell sap from various parts of the plant.\nThey bore into stems and fruits.\nThey carry diseases from plant to plant.",
+     "sources": [
+      "ex9-sci-u15"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sci-12-020",
+     "marks": 3,
+     "type": "short",
+     "q": "Discuss why pesticides are used in very accurate concentration and in very appropriate manner.",
+     "answer": "Wrong dose or time can fail to kill pests or may harm the crop.\nPesticides are poisonous; excess can leave harmful residues in food and soil and pollute water.\nThey can harm useful organisms like bees and soil microbes, and pests may become resistant.",
+     "sources": [
+      "ex9-sci-u15"
+     ],
+     "asked": 1
+    }
+   ]
+  }
+ ]
+}

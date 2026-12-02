@@ -1,0 +1,2973 @@
+{
+ "class": "9",
+ "subject": "Social Science",
+ "updated": "2026-12-03",
+ "sources": [
+  {
+   "id": "ncert-h1",
+   "kind": "ncert",
+   "year": 2025,
+   "label": "NCERT Class 9 India and the Contemporary World I, Ch 1 The French Revolution (exercises)",
+   "url": "https://ncert.nic.in/textbook/pdf/iess301.pdf"
+  },
+  {
+   "id": "ncert-h2",
+   "kind": "ncert",
+   "year": 2025,
+   "label": "NCERT Class 9 India and the Contemporary World I, Ch 2 Socialism in Europe and the Russian Revolution (exercises)",
+   "url": "https://ncert.nic.in/textbook/pdf/iess302.pdf"
+  },
+  {
+   "id": "ncert-h3",
+   "kind": "ncert",
+   "year": 2025,
+   "label": "NCERT Class 9 India and the Contemporary World I, Ch 3 Nazism and the Rise of Hitler (exercises)",
+   "url": "https://ncert.nic.in/textbook/pdf/iess303.pdf"
+  },
+  {
+   "id": "ncert-h4",
+   "kind": "ncert",
+   "year": 2025,
+   "label": "NCERT Class 9 India and the Contemporary World I, Ch 4 Forest Society and Colonialism (exercises)",
+   "url": "https://ncert.nic.in/textbook/pdf/iess304.pdf"
+  },
+  {
+   "id": "ncert-h5",
+   "kind": "ncert",
+   "year": 2025,
+   "label": "NCERT Class 9 India and the Contemporary World I, Ch 5 Pastoralists in the Modern World (exercises)",
+   "url": "https://ncert.nic.in/textbook/pdf/iess305.pdf"
+  },
+  {
+   "id": "ncert-g1",
+   "kind": "ncert",
+   "year": 2025,
+   "label": "NCERT Class 9 Contemporary India I, Ch 1 India Size and Location (exercises)",
+   "url": "https://ncert.nic.in/textbook/pdf/iess101.pdf"
+  },
+  {
+   "id": "ncert-g2",
+   "kind": "ncert",
+   "year": 2025,
+   "label": "NCERT Class 9 Contemporary India I, Ch 2 Physical Features of India (exercises)",
+   "url": "https://ncert.nic.in/textbook/pdf/iess102.pdf"
+  },
+  {
+   "id": "ncert-g3",
+   "kind": "ncert",
+   "year": 2025,
+   "label": "NCERT Class 9 Contemporary India I, Ch 3 Drainage (exercises)",
+   "url": "https://ncert.nic.in/textbook/pdf/iess103.pdf"
+  },
+  {
+   "id": "ncert-g4",
+   "kind": "ncert",
+   "year": 2025,
+   "label": "NCERT Class 9 Contemporary India I, Ch 4 Climate (exercises)",
+   "url": "https://ncert.nic.in/textbook/pdf/iess104.pdf"
+  },
+  {
+   "id": "ncert-g5",
+   "kind": "ncert",
+   "year": 2025,
+   "label": "NCERT Class 9 Contemporary India I, Ch 5 Natural Vegetation and Wildlife (exercises)",
+   "url": "https://ncert.nic.in/textbook/pdf/iess105.pdf"
+  },
+  {
+   "id": "ncert-g6",
+   "kind": "ncert",
+   "year": 2025,
+   "label": "NCERT Class 9 Contemporary India I, Ch 6 Population (exercises)",
+   "url": "https://ncert.nic.in/textbook/pdf/iess106.pdf"
+  },
+  {
+   "id": "ncert-c1",
+   "kind": "ncert",
+   "year": 2025,
+   "label": "NCERT Class 9 Democratic Politics I, Ch 1 What is Democracy? Why Democracy? (exercises)",
+   "url": "https://ncert.nic.in/textbook/pdf/iess401.pdf"
+  },
+  {
+   "id": "ncert-c2",
+   "kind": "ncert",
+   "year": 2025,
+   "label": "NCERT Class 9 Democratic Politics I, Ch 2 Constitutional Design (exercises)",
+   "url": "https://ncert.nic.in/textbook/pdf/iess402.pdf"
+  },
+  {
+   "id": "ncert-c3",
+   "kind": "ncert",
+   "year": 2025,
+   "label": "NCERT Class 9 Democratic Politics I, Ch 3 Electoral Politics (exercises)",
+   "url": "https://ncert.nic.in/textbook/pdf/iess403.pdf"
+  },
+  {
+   "id": "ncert-c4",
+   "kind": "ncert",
+   "year": 2025,
+   "label": "NCERT Class 9 Democratic Politics I, Ch 4 Working of Institutions (exercises)",
+   "url": "https://ncert.nic.in/textbook/pdf/iess404.pdf"
+  },
+  {
+   "id": "ncert-c5",
+   "kind": "ncert",
+   "year": 2025,
+   "label": "NCERT Class 9 Democratic Politics I, Ch 5 Democratic Rights (exercises)",
+   "url": "https://ncert.nic.in/textbook/pdf/iess405.pdf"
+  },
+  {
+   "id": "ncert-e1",
+   "kind": "ncert",
+   "year": 2025,
+   "label": "NCERT Class 9 Economics, Ch 1 The Story of Village Palampur (exercises)",
+   "url": "https://ncert.nic.in/textbook/pdf/iess201.pdf"
+  },
+  {
+   "id": "ncert-e2",
+   "kind": "ncert",
+   "year": 2025,
+   "label": "NCERT Class 9 Economics, Ch 2 People as Resource (exercises)",
+   "url": "https://ncert.nic.in/textbook/pdf/iess202.pdf"
+  },
+  {
+   "id": "ncert-e3",
+   "kind": "ncert",
+   "year": 2025,
+   "label": "NCERT Class 9 Economics, Ch 3 Poverty as a Challenge (exercises)",
+   "url": "https://ncert.nic.in/textbook/pdf/iess203.pdf"
+  },
+  {
+   "id": "ncert-e4",
+   "kind": "ncert",
+   "year": 2025,
+   "label": "NCERT Class 9 Economics, Ch 4 Food Security in India (exercises)",
+   "url": "https://ncert.nic.in/textbook/pdf/iess204.pdf"
+  }
+ ],
+ "chapters": [
+  {
+   "no": 1,
+   "title": "The French Revolution",
+   "questions": [
+    {
+     "id": "9-sst-01-001",
+     "marks": 5,
+     "type": "long",
+     "q": "Describe the circumstances leading to the outbreak of revolutionary protest in France.",
+     "answer": "1. Financial crisis: Louis XVI's treasury was empty because of long wars, the lavish court at Versailles and the cost of helping the American colonies against Britain; the state had heavy debts and interest.\n2. Unfair taxes: the clergy and nobility (the First and Second Estates) paid no taxes, while the Third Estate paid taxes such as the taille and tithes, so the burden fell on the poor.\n3. Subsistence crisis: the population rose from about 23 million to 28 million, grain was scarce, bread prices rose far faster than wages, and the poor faced hunger and food riots.\n4. A rising middle class: educated, wealthy merchants, lawyers and officials had no privileges or political power and resented the birth-based privileges of the nobility. They were inspired by the ideas of Locke, Rousseau and Montesquieu on equality and popular sovereignty.\n5. The immediate spark: the Estates General met in May 1789 and the Third Estate was denied equal voting power. It formed the National Assembly, and when the king seemed to threaten it, the Parisians stormed the Bastille on 14 July 1789.",
+     "sources": [
+      "ncert-h1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-01-002",
+     "marks": 5,
+     "type": "long",
+     "q": "Which groups of French society benefited from the revolution? Which groups were forced to relinquish power? Which sections of society would have been disappointed with the outcome of the revolution?",
+     "answer": "1. Benefited: members of the Third Estate, mainly the wealthy middle class, and peasants and artisans, who gained from the abolition of feudal dues, tithes and the privileges of birth, and from equality before law.\n2. Forced to give up power: the clergy and the nobility lost their special privileges, tax exemptions, feudal rights and much of their land and income, and the absolute monarchy ended.\n3. Disappointed: the poor, unpropertied men (passive citizens) who were denied the vote because they paid too little tax.\n4. Disappointed: women, who did not get the right to vote and hold office despite taking part in the revolution (Olympe de Gouges and others protested).\n5. Disappointed: slaves in the colonies, who were freed only in 1794, and then had slavery reintroduced by Napoleon in 1804; workers also got low wages while prices rose.",
+     "sources": [
+      "ncert-h1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-01-003",
+     "marks": 5,
+     "type": "long",
+     "q": "Describe the legacy of the French Revolution for the peoples of the world during the nineteenth and twentieth centuries.",
+     "answer": "1. The ideas of liberty, equality and fraternity and the rights of citizens spread from France to the rest of Europe and the world.\n2. Feudal systems and serfdom were abolished in many European countries after French armies and Napoleon's Civil Code carried these ideas.\n3. The idea of the nation-state, in which people (not kings) are sovereign, inspired nationalist movements in Italy, Germany, Poland and elsewhere.\n4. Colonised peoples reworked the idea of freedom from bondage into their movements for sovereign nation-states; Tipu Sultan and Rammohan Roy responded to ideas from revolutionary France.\n5. Slavery was gradually abolished in the French colonies (finally in 1848), and democratic ideas of constitutions and rights became a model for later movements.",
+     "sources": [
+      "ncert-h1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-01-004",
+     "marks": 3,
+     "type": "short",
+     "q": "Draw up a list of democratic rights we enjoy today whose origins could be traced to the French Revolution.",
+     "answer": "1. Freedom of speech and expression and freedom of the press.\n2. Equality before law and the right to equality of all citizens.\n3. Right to vote (universal adult franchise) and to take part in government.\n4. Right to liberty and freedom from arbitrary arrest (and to property); these came from the Declaration of the Rights of Man and Citizen, 1789.",
+     "sources": [
+      "ncert-h1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-01-005",
+     "marks": 5,
+     "type": "long",
+     "q": "Would you agree with the view that the message of universal rights was beset with contradictions? Explain.",
+     "answer": "Yes. The Declaration of the Rights of Man and Citizen called rights natural and universal, but many people did not get them.\n1. Only 'active citizens' (men over 25 paying taxes equal to three days' wages) could vote; poorer men were 'passive citizens'.\n2. Women were not given political rights; Olympe de Gouges's Declaration of the Rights of Woman and Citizen (1791) was ignored and women's clubs were closed in 1793.\n3. Slavery continued in the colonies; it was abolished in 1794 but Napoleon restored it in 1804.\n4. The revolutionaries spoke of liberty, yet during the Reign of Terror many were executed and rights were curbed.\n5. French rule in conquered lands did not give those peoples freedom. So the ideals were not extended to everyone.",
+     "sources": [
+      "ncert-h1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-01-006",
+     "marks": 5,
+     "type": "long",
+     "q": "How would you explain the rise of Napoleon?",
+     "answer": "1. The Directory, the executive of five members, was unstable and corrupt. Its members often clashed with the legislative councils, and the political instability created a need for a strong leader.\n2. Napoleon Bonaparte was a successful general who won glory in Italy and Egypt; the army and the public admired him.\n3. In 1799 he seized power by a coup, becoming First Consul.\n4. In 1804 he crowned himself Emperor of France.\n5. He gained support by restoring order and introducing reforms (the Civil Code of 1804, which established equality before law and protected property), though he also took away freedoms of the press and the people.",
+     "sources": [
+      "ncert-h1"
+     ],
+     "asked": 1
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "title": "Socialism in Europe and the Russian Revolution",
+   "questions": [
+    {
+     "id": "9-sst-02-001",
+     "marks": 5,
+     "type": "long",
+     "q": "What were the social, economic and political conditions in Russia before 1905?",
+     "answer": "1. Political: Russia was ruled by an autocratic Tsar, Nicholas II, who was not subject to parliament; political parties were illegal and there was no freedom of speech.\n2. Social: about 85 per cent of the population were peasants; nobles, the Church and the crown owned most land; workers formed a small group (about 4 million) living in poor conditions.\n3. Economic: industry was limited to pockets such as St Petersburg and Moscow, many factories were owned by foreign investors, and workers had long hours (up to 15 hours) and low wages, with no trade unions.\n4. Peasants wanted the nobles' land to be given to them and often refused to pay rent or even killed landlords.\n5. Socialists such as the Russian Social Democratic Workers' Party (1898) worked in secret, and liberals demanded reforms; all this led to the Revolution of 1905.",
+     "sources": [
+      "ncert-h2"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-02-002",
+     "marks": 3,
+     "type": "short",
+     "q": "In what ways was the working population in Russia different from other countries in Europe, before 1917?",
+     "answer": "1. Most Russians were peasants (about 85 per cent), a much larger share than in other European countries (such as France and Germany) where the share of those in agriculture was lower.\n2. Russian peasants wanted the land of the nobility to be given to them; unlike peasants elsewhere in Europe, they had no respect for nobles and often refused to pay rent or killed landlords.\n3. Russian peasants pooled land and divided it among households according to need (the mir, the commune); and factory workers were a small group, divided by skill and social origin.",
+     "sources": [
+      "ncert-h2"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-02-003",
+     "marks": 5,
+     "type": "long",
+     "q": "Why did the Tsarist autocracy collapse in 1917?",
+     "answer": "1. Tsar Nicholas II was an autocrat who refused to share power; the Duma was dissolved and its powers were limited.\n2. Russia suffered heavy defeats in the First World War; millions of soldiers were killed and refugees, to the number of about 3 million, were created.\n3. The war destroyed industries and railways; there were shortages of food, bread and fuel in the cities, and many workers lost their jobs.\n4. Rasputin's influence and the Tsar's decision to take over command of the army discredited the monarchy.\n5. In February 1917 workers' strikes and bread riots spread in Petrograd; the cavalry and soldiers joined the workers, and the Tsar abdicated on 2 March 1917.",
+     "sources": [
+      "ncert-h2"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-02-004",
+     "marks": 5,
+     "type": "long",
+     "q": "Make two lists: one with the main events and the effects of the February Revolution and the other with the main events and effects of the October Revolution. Write a paragraph on who was involved in each, who were the leaders and what was the impact of each on Soviet history.",
+     "answer": "February Revolution (1917):\n1. Events: on 22 February a factory lockout; on 23 February (Women's Day) women led strikes; on 25 February the Duma was dismissed; on 27 February the police headquarters were ransacked and soldiers joined the workers; the Soviet was formed in Petrograd.\n2. Effects: the Tsar abdicated on 2 March, the monarchy ended, and a Provisional Government was set up, with restrictions on public meetings removed.\nOctober Revolution (1917):\n3. Events: Lenin returned in April and put forward the 'April Theses'; the Bolsheviks gained support; the Military Revolutionary Committee was formed; on 24 October Bolsheviks seized government offices and the Winter Palace.\n4. Effects: the Provisional Government under Kerensky fell and the Bolsheviks took power, followed by the end of private property in land and banks and a civil war.\n5. People and impact: the February revolution involved workers, women, soldiers and Duma leaders (Kerensky, Mensheviks); the October revolution was led by Lenin and Trotsky with the Bolsheviks; it led to the Soviet Union, the first socialist state.",
+     "sources": [
+      "ncert-h2"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-02-005",
+     "marks": 3,
+     "type": "short",
+     "q": "What were the main changes brought about by the Bolsheviks immediately after the October Revolution?",
+     "answer": "1. Most industries and banks were nationalised in November 1917, and land was declared social property so peasants could seize land of the nobility.\n2. Large houses were partitioned according to family needs, and the use of the old titles of the aristocracy was banned; new uniforms were introduced.\n3. The Bolsheviks made peace with Germany at Brest Litovsk, banned other parties after the Constituent Assembly was dismissed, and renamed themselves the Russian Communist Party (Bolshevik) in 1918.",
+     "sources": [
+      "ncert-h2"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-02-006",
+     "marks": 2,
+     "type": "very-short",
+     "q": "Write a few lines to show what you know about kulaks.",
+     "answer": "1. Kulaks were well-off peasants in Russia who were accused by Stalin of holding back grain to profit.\n2. During collectivisation (1929 onwards) they were raided, their land taken and many were punished or deported.",
+     "sources": [
+      "ncert-h2"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-02-007",
+     "marks": 2,
+     "type": "very-short",
+     "q": "Write a few lines to show what you know about the Duma.",
+     "answer": "1. The Duma was the elected consultative parliament of Russia, created after the Revolution of 1905.\n2. The Tsar dismissed the first Duma within 75 days and the second within three months and reduced its powers; the Duma's leaders formed the Provisional Government in 1917.",
+     "sources": [
+      "ncert-h2"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-02-008",
+     "marks": 2,
+     "type": "very-short",
+     "q": "Write a few lines to show what you know about women workers between 1900 and 1930.",
+     "answer": "1. Women made up about 31 per cent of the factory workforce by 1914 but were paid less than men; they also led strikes (for example on Women's Day, 23 February 1917).\n2. After 1917 the Bolsheviks gave women more rights; crèches and public kitchens were set up in the 1920s.",
+     "sources": [
+      "ncert-h2"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-02-009",
+     "marks": 2,
+     "type": "very-short",
+     "q": "Write a few lines to show what you know about the Liberals.",
+     "answer": "1. Liberals in Russia wanted a nation that tolerated all religions and a representative, elected parliament governed by law, but wanted private property to be respected.\n2. They did not want universal adult franchise and were against the Tsar's autocracy; they backed the Provisional Government of 1917 (Constitutional Democrats).",
+     "sources": [
+      "ncert-h2"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-02-010",
+     "marks": 2,
+     "type": "very-short",
+     "q": "Write a few lines to show what you know about Stalin's collectivisation programme.",
+     "answer": "1. From 1929 Stalin forced peasants to cultivate in collective farms (kolkhoz) to deal with a grain shortage and to modernise agriculture.\n2. Peasants resisted, killing their livestock, and many were deported; production fell and the result was a severe famine in the early 1930s.",
+     "sources": [
+      "ncert-h2"
+     ],
+     "asked": 1
+    }
+   ]
+  },
+  {
+   "no": 3,
+   "title": "Nazism and the Rise of Hitler",
+   "questions": [
+    {
+     "id": "9-sst-03-001",
+     "marks": 5,
+     "type": "long",
+     "q": "Describe the problems faced by the Weimar Republic.",
+     "answer": "1. The Treaty of Versailles (1919) was seen as harsh: war guilt, reparations of 6 billion pounds, loss of territories and a small army. Many Germans blamed the Weimar Republic for this humiliation ('November criminals').\n2. Political instability: proportional representation led to unstable coalitions, and Article 48 allowed the President to rule by decree.\n3. Economic crisis: in 1923 Germany could not pay reparations, France occupied the Ruhr, and hyperinflation made money worthless (a loaf of bread cost millions of marks).\n4. The Great Depression of 1929 caused mass unemployment and ruined the middle class.\n5. The republic was blamed by conservatives and radicals, and its democratic values were weak.",
+     "sources": [
+      "ncert-h3"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-03-002",
+     "marks": 5,
+     "type": "long",
+     "q": "Discuss why Nazism became popular in Germany by 1930.",
+     "answer": "1. The Great Depression of 1929 caused unemployment, falling wages and despair; Nazi propaganda promised jobs and economic recovery.\n2. Hitler was a powerful orator who promised to build a strong nation, undo the Versailles Treaty and restore national pride.\n3. Nazi rallies, symbols, flags and propaganda attracted the youth and the middle classes who feared communism and poverty.\n4. The Weimar government was seen as weak, and the crisis made people turn to a strong leader.\n5. The Nazi vote rose from 2.6 per cent in 1928 to 37 per cent in 1932, and the party became the largest in the Reichstag.",
+     "sources": [
+      "ncert-h3"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-03-003",
+     "marks": 3,
+     "type": "short",
+     "q": "What are the peculiar features of Nazi thinking?",
+     "answer": "1. Racial hierarchy: Nordic Aryans were placed at the top as the 'master race' and Jews and others were treated as inferior or 'undesirable'.\n2. Social Darwinism: they believed in the 'survival of the fittest' and that the strong race had the right to dominate.\n3. Lebensraum (living space): Germany must expand territory eastwards, and the 'pure' race must be kept free of mixing.",
+     "sources": [
+      "ncert-h3"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-03-004",
+     "marks": 5,
+     "type": "long",
+     "q": "Explain why Nazi propaganda was effective in creating a hatred for Jews.",
+     "answer": "1. Nazi propaganda used the media (posters, films such as 'The Eternal Jew', newspapers, radio, and textbooks) to show Jews as an inferior, threatening 'enemy' race.\n2. They used old Christian prejudice against Jews as the killers of Christ and as moneylenders, to give the hatred roots.\n3. Language was used carefully: words like 'special treatment', 'final solution' and 'evacuation' hid mass killings and made violence acceptable.\n4. Children were taught racial science in schools and Jewish children were humiliated, so hatred was passed on to the young.\n5. Jews were made a scapegoat for Germany's defeat and economic problems, and the repeated message convinced ordinary people.",
+     "sources": [
+      "ncert-h3"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-03-005",
+     "marks": 5,
+     "type": "long",
+     "q": "Explain what role women had in Nazi society. Return to Chapter 1 on the French Revolution. Write a paragraph comparing and contrasting the role of women in the two periods.",
+     "answer": "Women in Nazi society:\n1. Nazis believed in separate spheres: men fight and work, women raise children and keep the home.\n2. Girls were taught to be good mothers and rear pure-blooded Aryan children; women who bore Aryan children received awards (the Honour Cross).\n3. Women who had relations with Jews or 'undesirable' persons were punished; they were publicly humiliated and jailed.\nComparison with the French Revolution:\n4. Similarity: in both periods women were denied equal political rights; in France women got no vote, and in Nazi Germany they were confined to the home.\n5. Difference: in France women formed political clubs, demanded the vote and equal wages (Olympe de Gouges), and some of their demands were met (compulsory schooling, divorce rights), while in Nazi Germany women's organisations and freedoms were suppressed.",
+     "sources": [
+      "ncert-h3"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-03-006",
+     "marks": 5,
+     "type": "long",
+     "q": "In what ways did the Nazi state seek to establish total control over its people?",
+     "answer": "1. The Enabling Act of March 1933 gave Hitler power to rule by decree; all political parties and trade unions were banned except the Nazi party.\n2. Special security forces were created: the Gestapo (secret state police), the SS, the Security Service (SD) and the criminal police, to arrest and monitor opponents.\n3. Concentration camps and torture were used to terrorise opponents, and 'undesirables' were sent to camps.\n4. Media and culture were controlled by Goebbels' Ministry of Popular Enlightenment and Propaganda, which used newspapers, radio and films.\n5. Schools and youth organisations were used to indoctrinate children, and the economy and the army were put under state control.",
+     "sources": [
+      "ncert-h3"
+     ],
+     "asked": 1
+    }
+   ]
+  },
+  {
+   "no": 4,
+   "title": "Forest Society and Colonialism",
+   "questions": [
+    {
+     "id": "9-sst-04-001",
+     "marks": 5,
+     "type": "long",
+     "q": "Discuss how the changes in forest management in the colonial period affected the following groups of people: Shifting cultivators; Nomadic and pastoralist communities; Firms trading in timber/forest produce; Plantation owners; Kings/British officials engaged in shikar (hunting).",
+     "answer": "1. Shifting cultivators: shifting cultivation was banned as it was seen as harmful to forests, and as it made tax collection hard; many communities were displaced, and some were given small patches of forests in return for working for the forest department.\n2. Nomadic and pastoralist communities: customary grazing and rights were restricted; many (such as the Korava, Yerukula and Karacha) were labelled criminal tribes and forced to work in mines and plantations.\n3. Timber trading firms: the colonial government gave sole trading rights to individual firms in forest products; trade was thus benefited.\n4. Plantation owners: large forest areas were cleared for tea, coffee and rubber plantations and handed to Europeans cheaply.\n5. Kings and British officials: hunting of tigers, wolves and other animals was encouraged as a sport and symbol of power; the hunters were rewarded and species such as the tiger became endangered, while villagers were not allowed to hunt.",
+     "sources": [
+      "ncert-h4"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-04-002",
+     "marks": 3,
+     "type": "short",
+     "q": "What are the similarities between colonial management of the forests in Bastar and in Java?",
+     "answer": "1. In both, the colonial rulers (British in Bastar, Dutch in Java) made forest laws, declared forests reserved and restricted villagers' access to wood, grazing and forest produce.\n2. In both, shifting cultivation was banned and villagers were forced to work for the forest department (begar in Bastar, blandongdiensten in Java) in return for limited access.\n3. Both saw peasant protest: the Bastar rebellion (1910) and the Samin/Kalang revolts in Java.",
+     "sources": [
+      "ncert-h4"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-04-003",
+     "marks": 5,
+     "type": "long",
+     "q": "Between 1880 and 1920, forest cover in the Indian subcontinent declined by 9.7 million hectares, from 108.6 million hectares to 98.9 million hectares. Discuss the role of the following factors in this decline: Railways; Shipbuilding; Agricultural expansion; Commercial farming; Tea/Coffee plantations; Adivasis and other peasant users.",
+     "answer": "1. Railways: wood was needed for sleepers and fuel; each mile of track needed 1,760 to 2,000 sleepers, so vast forests were felled.\n2. Shipbuilding: demand for oak and later for Indian teak and sal for British naval ships led to heavy felling.\n3. Agricultural expansion: a growing population and demand for food led to forests being cleared for fields.\n4. Commercial farming: crops such as jute, sugar, wheat and cotton were grown for the market and for export, and forests were cleared for these.\n5. Tea/coffee plantations: large areas of natural forest were cleared for plantations. Adivasis and peasants were blamed for the loss of forests, but their use of the forests was limited and the colonial government's actions were mostly responsible.",
+     "sources": [
+      "ncert-h4"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-04-004",
+     "marks": 3,
+     "type": "short",
+     "q": "Why are forests affected by wars?",
+     "answer": "1. In the First and Second World Wars, the forest department cut trees freely to meet British war needs, ignoring forest management rules.\n2. In Java, before the Japanese occupied it, the Dutch followed a 'scorched earth' policy, destroying sawmills and burning huge piles of giant teak logs so they would not fall into Japanese hands.\n3. The Japanese then forced villagers to cut forests for their war industries, and many villagers took over forest land and were reluctant to give it up after the war.",
+     "sources": [
+      "ncert-h4"
+     ],
+     "asked": 1
+    }
+   ]
+  },
+  {
+   "no": 5,
+   "title": "Pastoralists in the Modern World",
+   "questions": [
+    {
+     "id": "9-sst-05-001",
+     "marks": 3,
+     "type": "short",
+     "q": "Explain why nomadic tribes need to move from one place to another. What are the advantages to the environment of this continuous movement?",
+     "answer": "1. Nomads move with seasons to find pastures for their animals: for example, Gujjar Bakarwals move to high-altitude meadows in summer and to the Siwalik foothills in winter; the Raikas of Rajasthan move with the rains and drought.\n2. Moving gives grazing land time to recover, so pastures are not overgrazed.\n3. Their cattle dung manures the fields, and pastoralists also exchange animals and products for grain and so keep their land and community economy balanced.",
+     "sources": [
+      "ncert-h5"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-05-002",
+     "marks": 5,
+     "type": "long",
+     "q": "Discuss why the colonial government in India brought in the following laws. In each case, explain how the law changed the lives of pastoralists: Waste Land rules; Forest Acts; Criminal Tribes Act; Grazing Tax.",
+     "answer": "1. Waste Land Rules: the British wanted to expand cultivation and revenue, so uncultivated land was taken over and given to selected individuals; pastures shrank and pastoralists lost grazing land.\n2. Forest Acts: forests were reserved for timber, and the use of many forests was banned to pastoralists; those allowed in needed permits and had limited time, so grazing and movement were restricted.\n3. Criminal Tribes Act (1871): the British saw nomads as suspicious and criminal, so many communities were classified as 'criminal tribes', forced to live in notified villages and not allowed to move without a permit.\n4. Grazing tax: to raise revenue, a tax per head of cattle was imposed (from the 1850s), and the tax was collected at entry points to grazing lands; pastoralists reduced their stock because of the tax burden.",
+     "sources": [
+      "ncert-h5"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-05-003",
+     "marks": 5,
+     "type": "long",
+     "q": "Give reasons to explain why the Maasai community lost their grazing lands.",
+     "answer": "1. In 1885 Maasailand was cut into two by an international boundary between British Kenya and German Tanganyika; the best grazing lands were given to white settlers.\n2. The Maasai were pushed into a small, semi-arid area with poor rainfall and pasture, losing about 60 per cent of their land.\n3. Grazing land was changed to cultivation as colonial rulers encouraged farming, and areas such as the Maasai Mara and Serengeti were turned into game reserves, banning Maasai entry.\n4. The restrictions on movement (permits) prevented them from reaching seasonal pastures.\n5. Droughts then killed many cattle because there was no place to move.",
+     "sources": [
+      "ncert-h5"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-05-004",
+     "marks": 3,
+     "type": "short",
+     "q": "There are many similarities in the way in which the modern world forced changes in the lives of pastoral communities in India and East Africa. Write about any two examples of changes which were similar for Indian pastoralists and the Maasai herders.",
+     "answer": "1. Loss of grazing land: in India through Waste Land rules and Forest Acts, in East Africa through the creation of reserves and settler farms; both lost pastures.\n2. Restrictions on movement: Indian pastoralists needed permits to enter forests and the Maasai were confined to reserves.\n3. Taxes: both had to pay taxes (grazing tax in India, tax on cattle in Africa), and both lost cattle in droughts and were forced to take up other work, such as labour.",
+     "sources": [
+      "ncert-h5"
+     ],
+     "asked": 1
+    }
+   ]
+  },
+  {
+   "no": 6,
+   "title": "India Size and Location",
+   "questions": [
+    {
+     "id": "9-sst-06-001",
+     "marks": 1,
+     "type": "mcq",
+     "q": "The Tropic of Cancer does not pass through",
+     "options": [
+      "(a) Rajasthan",
+      "(b) Odisha",
+      "(c) Chhattisgarh",
+      "(d) Tripura"
+     ],
+     "answer": "(b) Odisha\nThe Tropic of Cancer (23°30'N) passes through eight states: Gujarat, Rajasthan, Madhya Pradesh, Chhattisgarh, Jharkhand, West Bengal, Tripura and Mizoram.",
+     "sources": [
+      "ncert-g1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-06-002",
+     "marks": 1,
+     "type": "mcq",
+     "q": "The easternmost longitude of India is",
+     "options": [
+      "(a) 97° 25' E",
+      "(b) 68° 7' E",
+      "(c) 77° 6' E",
+      "(d) 82° 32' E"
+     ],
+     "answer": "(a) 97° 25' E\nThe eastern-most longitude is 97°25'E (Arunachal Pradesh); 68°7'E is the western-most.",
+     "sources": [
+      "ncert-g1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-06-003",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Uttarakhand, Uttar Pradesh, Bihar, West Bengal and Sikkim have common frontiers with",
+     "options": [
+      "(a) China",
+      "(b) Bhutan",
+      "(c) Nepal",
+      "(d) Myanmar"
+     ],
+     "answer": "(c) Nepal\nNepal lies along the northern borders of these states.",
+     "sources": [
+      "ncert-g1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-06-004",
+     "marks": 1,
+     "type": "mcq",
+     "q": "If you intend to visit Kavarati during your summer vacations, which one of the following Union Territories of India you will be going to",
+     "options": [
+      "(a) Puducherry",
+      "(b) Lakshadweep",
+      "(c) Andaman and Nicobar",
+      "(d) Daman and Diu"
+     ],
+     "answer": "(b) Lakshadweep\nKavaratti is the capital of the Lakshadweep islands in the Arabian Sea.",
+     "sources": [
+      "ncert-g1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-06-005",
+     "marks": 1,
+     "type": "mcq",
+     "q": "My friend hails from a country which does not share land boundary with India. Identify the country.",
+     "options": [
+      "(a) Bhutan",
+      "(b) Tajikistan",
+      "(c) Bangladesh",
+      "(d) Nepal"
+     ],
+     "answer": "(b) Tajikistan\nTajikistan has no land border with India (the other three do).",
+     "sources": [
+      "ncert-g1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-06-006",
+     "marks": 2,
+     "type": "very-short",
+     "q": "Name the group of islands lying in the Arabian Sea.",
+     "answer": "1. The Lakshadweep Islands lie in the Arabian Sea.\n2. They are coral islands off the Kerala coast and Kavaratti is the capital.",
+     "sources": [
+      "ncert-g1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-06-007",
+     "marks": 2,
+     "type": "very-short",
+     "q": "Name the countries which are larger than India.",
+     "answer": "1. Russia, Canada, China, the USA and Brazil (and Australia) are larger than India in area.\n2. India, with an area of 3.28 million sq km, is the seventh largest country in the world.",
+     "sources": [
+      "ncert-g1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-06-008",
+     "marks": 2,
+     "type": "very-short",
+     "q": "Which island group of India lies to its south-east?",
+     "answer": "1. The Andaman and Nicobar Islands.\n2. They lie in the Bay of Bengal, and the Ten Degree Channel separates the Andaman from the Nicobar group.",
+     "sources": [
+      "ncert-g1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-06-009",
+     "marks": 2,
+     "type": "very-short",
+     "q": "Which island countries are our southern neighbours?",
+     "answer": "1. Sri Lanka, separated from India by the Palk Strait and the Gulf of Mannar.\n2. The Maldives, which lies south of the Lakshadweep islands.",
+     "sources": [
+      "ncert-g1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-06-010",
+     "marks": 3,
+     "type": "short",
+     "q": "The sun rises two hours earlier in Arunachal Pradesh as compared to Gujarat in the west but the watches show the same time. How does this happen?",
+     "answer": "1. India extends over about 30° of longitude, from 68°7'E to 97°25'E, which gives a time lag of about two hours between Gujarat and Arunachal Pradesh (each degree is about 4 minutes).\n2. To avoid confusion, the local time of the Standard Meridian of India (82°30'E, passing near Mirzapur, Uttar Pradesh) is taken as the Indian Standard Time (IST) for the whole country.\n3. So all watches in India show the same time even though the sun rises earlier in the east.",
+     "sources": [
+      "ncert-g1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-06-011",
+     "marks": 3,
+     "type": "short",
+     "q": "The central location of India at the head of the Indian Ocean is considered of great significance. Why?",
+     "answer": "1. India lies between the East and the West; the Deccan Peninsula extends into the Indian Ocean and provides sea routes to West Asia, Africa and Europe on the west and to South-East and East Asia on the east.\n2. No other country has a coastline in the Indian Ocean as long as India's, and the ocean is named after India.\n3. The Suez Canal (1869) brought India closer to Europe, helping trade; India's central location also gives it strategic and cultural links (exchange of ideas, spices, trade) with many regions.",
+     "sources": [
+      "ncert-g1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-06-012",
+     "marks": 3,
+     "type": "map",
+     "q": "Identify with the help of map reading: (i) the island groups of India lying in the Arabian Sea and the Bay of Bengal; (vii) the place situated on the three seas; (viii) the strait separating Sri Lanka from India.",
+     "answer": "1. Island groups: Lakshadweep in the Arabian Sea (off the Kerala coast) and the Andaman and Nicobar Islands in the Bay of Bengal.\n2. The place on three seas: Kanniyakumari (Cape Comorin) at the southern tip of the mainland, where the Arabian Sea, the Bay of Bengal and the Indian Ocean meet.\n3. The strait: the Palk Strait, between Tamil Nadu and Sri Lanka.",
+     "sources": [
+      "ncert-g1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-06-013",
+     "marks": 3,
+     "type": "map",
+     "q": "On the map of India, identify the states through which the Tropic of Cancer passes and name the countries of the Indian subcontinent.",
+     "answer": "1. The Tropic of Cancer (23°30'N) passes through eight states from west to east: Gujarat, Rajasthan, Madhya Pradesh, Chhattisgarh, Jharkhand, West Bengal, Tripura and Mizoram.\n2. The countries of the Indian subcontinent: India, Pakistan, Bangladesh, Nepal and Bhutan (Sri Lanka and the Maldives are often included).",
+     "sources": [
+      "ncert-g1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-06-014",
+     "marks": 3,
+     "type": "map",
+     "q": "On the map of India, identify the northernmost latitude, the southernmost latitude of the Indian mainland, and the eastern-most and western-most longitudes in degrees.",
+     "answer": "1. Northernmost latitude: about 37°6'N (Indira Col, in the north).\n2. Southernmost latitude of the mainland: 8°4'N at Kanniyakumari (the whole of India extends to 6°45'N at Indira Point in the Nicobar).\n3. Eastern-most longitude: 97°25'E (Arunachal Pradesh) and western-most: 68°7'E (Gujarat).",
+     "sources": [
+      "ncert-g1"
+     ],
+     "asked": 1
+    }
+   ]
+  },
+  {
+   "no": 7,
+   "title": "Physical Features of India",
+   "questions": [
+    {
+     "id": "9-sst-07-001",
+     "marks": 1,
+     "type": "mcq",
+     "q": "A landmass bounded by sea on three sides is referred to as",
+     "options": [
+      "(a) Coast",
+      "(b) Island",
+      "(c) Peninsula",
+      "(d) None of the above"
+     ],
+     "answer": "(c) Peninsula\nA peninsula has water on three sides, as the Indian Peninsula has the Arabian Sea, the Indian Ocean and the Bay of Bengal.",
+     "sources": [
+      "ncert-g2"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-07-002",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Mountain ranges in the eastern part of India forming its boundary with Myanmar are collectively called",
+     "options": [
+      "(a) Himachal",
+      "(b) Uttarakhand",
+      "(c) Purvachal",
+      "(d) None of the above"
+     ],
+     "answer": "(c) Purvachal\nThe Patkai, Naga and Mizo hills of the north-east make up the Purvachal.",
+     "sources": [
+      "ncert-g2"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-07-003",
+     "marks": 1,
+     "type": "mcq",
+     "q": "The western coastal strip, south of Goa is referred to as",
+     "options": [
+      "(a) Coromandel",
+      "(b) Konkan",
+      "(c) Kannad",
+      "(d) Northern Circar"
+     ],
+     "answer": "(c) Kannad\nThe Western Coastal Plain has three parts: Konkan (north of Goa), Kannad (middle) and Malabar (south).",
+     "sources": [
+      "ncert-g2"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-07-004",
+     "marks": 1,
+     "type": "mcq",
+     "q": "The highest peak in the Eastern Ghats is",
+     "options": [
+      "(a) Anai Mudi",
+      "(b) Kanchenjunga",
+      "(c) Mahendragiri",
+      "(d) Khasi"
+     ],
+     "answer": "(c) Mahendragiri\nMahendragiri (1,501 m) is the highest peak in the Eastern Ghats; Anai Mudi is in the Western Ghats.",
+     "sources": [
+      "ncert-g2"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-07-005",
+     "marks": 2,
+     "type": "very-short",
+     "q": "What is the bhabar?",
+     "answer": "1. The bhabar is a narrow belt about 8 to 16 km wide, lying parallel to the slopes of the Shiwalik foothills, where rivers coming down deposit pebbles.\n2. Streams disappear in this porous belt; the area is suitable for only big trees' roots.",
+     "sources": [
+      "ncert-g2"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-07-006",
+     "marks": 2,
+     "type": "very-short",
+     "q": "Name the three major divisions of the Himalayas from north to south.",
+     "answer": "1. The Greater Himalayas or Himadri (northernmost), then the Lesser Himalayas or Himachal.\n2. The Shiwaliks, the outer Himalayas (southernmost).",
+     "sources": [
+      "ncert-g2"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-07-007",
+     "marks": 2,
+     "type": "very-short",
+     "q": "Which plateau lies between the Aravali and the Vindhyan ranges?",
+     "answer": "1. The Malwa Plateau lies between the Aravali and Vindhyan ranges.\n2. It is part of the Central Highlands and is drained by the Chambal and its tributaries.",
+     "sources": [
+      "ncert-g2"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-07-008",
+     "marks": 2,
+     "type": "very-short",
+     "q": "Name the island group of India having coral origin.",
+     "answer": "1. The Lakshadweep Islands.\n2. They are small coral islands in the Arabian Sea, formed from coral polyps, with Kavaratti as the capital.",
+     "sources": [
+      "ncert-g2"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-07-009",
+     "marks": 3,
+     "type": "short",
+     "q": "Distinguish between Bhangar and Khadar.",
+     "answer": "1. Bhangar is the older alluvium, forming the large terraces above the flood plain; it contains calcareous deposits (kankar nodules).\n2. Khadar is the newer, younger alluvium of the flood plains, renewed almost every year by floods.\n3. Khadar is more fertile than Bhangar and is ideal for intensive agriculture.",
+     "sources": [
+      "ncert-g2"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-07-010",
+     "marks": 3,
+     "type": "short",
+     "q": "Distinguish between the Western Ghats and the Eastern Ghats.",
+     "answer": "1. Western Ghats run along the western coast, are continuous and can be crossed only through passes (Thal, Bhor, Pal Ghat); Eastern Ghats are discontinuous and irregular, dissected by rivers.\n2. Western Ghats are higher (average 900 to 1,600 m), with Anai Mudi (2,695 m) as the highest peak; Eastern Ghats average about 600 m, with Mahendragiri (1,501 m).\n3. Western Ghats cause orographic rainfall and have thick forests; Eastern Ghats are lower and drier.",
+     "sources": [
+      "ncert-g2"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-07-011",
+     "marks": 5,
+     "type": "long",
+     "q": "Which are the major physiographic divisions of India? Contrast the relief of the Himalayan region with that of the Peninsular plateau.",
+     "answer": "Divisions: the Himalayan Mountains, the Northern Plains, the Peninsular Plateau, the Indian Desert, the Coastal Plains and the Islands.\n1. Himalayas: young, fold mountains, formed by the collision of plates about 50 million years ago; high, rugged peaks; tectonically active.\n2. Peninsular Plateau: one of the oldest landmasses, a table land made of ancient crystalline, igneous and metamorphic rocks; it is stable, with low, rounded hills.\n3. The Himalayas are snow-covered and have glaciers and young rivers; the plateau has relatively mature river valleys.\n4. The Himalayas are rich in forest and water but prone to earthquakes and landslides; the plateau is rich in minerals (coal, iron ore, mica).\n5. The Himalayas have rapid erosion by rivers; the Peninsular plateau has gentle slopes and the rivers are seasonal.",
+     "sources": [
+      "ncert-g2"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-07-012",
+     "marks": 5,
+     "type": "long",
+     "q": "Give an account of the Northern Plains of India.",
+     "answer": "1. The Northern Plains are formed by the interplay of the three major river systems, the Indus, the Ganga and the Brahmaputra, with their tributaries; the alluvium was deposited in a large basin.\n2. Extent: about 3,200 km east to west, 240 to 320 km wide, and densely populated.\n3. Divisions: the Punjab Plains (west), the Ganga Plains (between Ghaggar and Teesta) and the Brahmaputra Plains (Assam).\n4. Regional features: bhabar, terai, bhangar and khadar (older and newer alluvium); delta in the east (the Sundarbans).\n5. Importance: the land is flat and fertile, with a good water supply, and it supports agriculture, dense population and cities.",
+     "sources": [
+      "ncert-g2"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-07-013",
+     "marks": 3,
+     "type": "short",
+     "q": "Write a short note on the Indian Desert.",
+     "answer": "1. The Indian (Thar) Desert lies towards the western margins of the Aravali Hills, an undulating sandy plain with sand dunes.\n2. It receives very low rainfall (below 150 mm a year), has a dry climate and sparse vegetation; Luni is the only large river.\n3. Barchans (crescent-shaped dunes) are found, and crops are grown in the oases.",
+     "sources": [
+      "ncert-g2"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-07-014",
+     "marks": 3,
+     "type": "short",
+     "q": "Write a short note on the Central Highlands.",
+     "answer": "1. The Central Highlands lie north of the Narmada, covering the Malwa Plateau, and are bordered by the Aravali on the west and the Vindhyan range to the south.\n2. Rivers such as the Chambal, Sind, Betwa and Ken flow from south-west to north-east, showing the slope of the land.\n3. The eastern extension is the Chotanagpur Plateau, drained by the Damodar; the highlands are widest in the west and narrow in the east, with 'badland' ravines near the Chambal.",
+     "sources": [
+      "ncert-g2"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-07-015",
+     "marks": 3,
+     "type": "short",
+     "q": "Write a short note on the Island groups of India.",
+     "answer": "1. Lakshadweep (Arabian Sea): small coral islands, about 32 sq km, with Kavaratti as the capital; Pitti Island is a bird sanctuary.\n2. Andaman and Nicobar (Bay of Bengal): a chain of about 572 islands, divided by the Ten Degree Channel into Andaman (north) and Nicobar (south); they are of volcanic origin, with Barren Island (India's only active volcano), and are rich in forest and biodiversity.\n3. They have an equatorial climate with thick forests and are strategically important.",
+     "sources": [
+      "ncert-g2"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-07-016",
+     "marks": 3,
+     "type": "map",
+     "q": "On an outline map of India locate: the Karakoram, the Zaskar, the Patkai Bum, the Jaintia, the Vindhya range, the Aravali and the Cardamom hills.",
+     "answer": "1. Karakoram: the northernmost range, in Ladakh (north of the Zaskar).\n2. Zaskar: in Ladakh, parallel to and south of the Karakoram, part of the Himalayas in the north-west.\n3. Patkai Bum: on the north-eastern border with Myanmar (Arunachal Pradesh/Nagaland); Jaintia: Meghalaya (east).\n4. Vindhya Range: in Madhya Pradesh, north of the Narmada; Aravali: Rajasthan, from Delhi to Gujarat (north-east to south-west).\n5. Cardamom Hills: in the south, in Kerala and Tamil Nadu (southern Western Ghats).",
+     "sources": [
+      "ncert-g2"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-07-017",
+     "marks": 3,
+     "type": "map",
+     "q": "On an outline map of India show: Peaks (K2, Kanchenjunga, Nanga Parbat, Anai Mudi), the plateaus of Chotanagpur and Malwa, and the Indian Desert, Western Ghats and Lakshadweep Islands.",
+     "answer": "1. K2 (Godwin-Austen): the Karakoram range in Ladakh in the far north; Nanga Parbat: the western end of the Himalayas, Gilgit-Baltistan.\n2. Kanchenjunga: on the Sikkim-Nepal border in the eastern Himalayas; Anai Mudi: Kerala, in the Anamalai Hills of the Western Ghats (south).\n3. Chotanagpur Plateau: Jharkhand (eastern part of the plateau); Malwa Plateau: Madhya Pradesh.\n4. Indian Desert: Rajasthan, west of the Aravali; Western Ghats: along the west coast from the Tapi to Kanniyakumari.\n5. Lakshadweep: in the Arabian Sea off the Kerala coast.",
+     "sources": [
+      "ncert-g2"
+     ],
+     "asked": 1
+    }
+   ]
+  },
+  {
+   "no": 8,
+   "title": "Drainage",
+   "questions": [
+    {
+     "id": "9-sst-08-001",
+     "marks": 1,
+     "type": "mcq",
+     "q": "In which of the following states is the Wular lake located?",
+     "options": [
+      "(a) Rajasthan",
+      "(b) Uttar Pradesh",
+      "(c) Punjab",
+      "(d) Jammu and Kashmir"
+     ],
+     "answer": "(d) Jammu and Kashmir\nWular is a freshwater lake in Jammu and Kashmir formed by tectonic activity, among the largest in India.",
+     "sources": [
+      "ncert-g3"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-08-002",
+     "marks": 1,
+     "type": "mcq",
+     "q": "The river Narmada has its source at",
+     "options": [
+      "(a) Satpura",
+      "(b) Brahmagiri",
+      "(c) Amarkantak",
+      "(d) Slopes of the Western Ghats"
+     ],
+     "answer": "(c) Amarkantak\nThe Narmada rises from Amarkantak in the Maikal hills of Madhya Pradesh.",
+     "sources": [
+      "ncert-g3"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-08-003",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Which one of the following lakes is a salt water lake?",
+     "options": [
+      "(a) Sambhar",
+      "(b) Dal",
+      "(c) Wular",
+      "(d) Gobind Sagar"
+     ],
+     "answer": "(a) Sambhar\nSambhar Lake in Rajasthan is a salt-water lake; salt is produced from it.",
+     "sources": [
+      "ncert-g3"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-08-004",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Which one of the following is the longest river of the Peninsular India?",
+     "options": [
+      "(a) Narmada",
+      "(b) Krishna",
+      "(c) Godavari",
+      "(d) Mahanadi"
+     ],
+     "answer": "(c) Godavari\nThe Godavari (about 1,500 km) is the longest Peninsular river, also called the Dakshin Ganga.",
+     "sources": [
+      "ncert-g3"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-08-005",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Which one amongst the following rivers flows through a rift valley?",
+     "options": [
+      "(a) Mahanadi",
+      "(b) Tungabhadra",
+      "(c) Krishna",
+      "(d) Tapi"
+     ],
+     "answer": "(d) Tapi\nThe Narmada and the Tapi flow through rift valleys (faults) and drain into the Arabian Sea.",
+     "sources": [
+      "ncert-g3"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-08-006",
+     "marks": 2,
+     "type": "very-short",
+     "q": "What is meant by a water divide? Give an example.",
+     "answer": "1. A water divide is an upland (or a mountain) that separates two neighbouring drainage basins.\n2. Example: the Ambala region on the watershed between the Indus and the Ganga river systems.",
+     "sources": [
+      "ncert-g3"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-08-007",
+     "marks": 2,
+     "type": "very-short",
+     "q": "Which is the largest river basin in India?",
+     "answer": "1. The Ganga basin is the largest river basin in India.\n2. It covers about a quarter of the country, and the river and its tributaries flow through many states.",
+     "sources": [
+      "ncert-g3"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-08-008",
+     "marks": 2,
+     "type": "very-short",
+     "q": "Where do the rivers Indus and Ganga have their origin?",
+     "answer": "1. The Indus rises in Tibet near Mansarowar Lake, in the Kailash range.\n2. The Ganga rises as the Bhagirathi from the Gangotri glacier (Gaumukh) in Uttarakhand.",
+     "sources": [
+      "ncert-g3"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-08-009",
+     "marks": 2,
+     "type": "very-short",
+     "q": "Name the two headstreams of the Ganga. Where do they meet to form the Ganga?",
+     "answer": "1. The Bhagirathi and the Alaknanda.\n2. They meet at Devprayag in Uttarakhand to form the Ganga.",
+     "sources": [
+      "ncert-g3"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-08-010",
+     "marks": 3,
+     "type": "short",
+     "q": "Why does the Brahmaputra in its Tibetan part have less silt, despite a longer course?",
+     "answer": "1. Tibet is a cold, dry region with little rainfall, so the river carries a smaller volume of water.\n2. With less water (and less erosion) the river carries less silt.\n3. In India, in the Assam region and the Himalayan foothills, heavy rain gives it large volumes of water and silt.",
+     "sources": [
+      "ncert-g3"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-08-011",
+     "marks": 2,
+     "type": "very-short",
+     "q": "Which two Peninsular rivers flow through trough?",
+     "answer": "1. The Narmada and the Tapi.\n2. They flow through rift valleys (troughs) and make no deltas; they flow west into the Arabian Sea.",
+     "sources": [
+      "ncert-g3"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-08-012",
+     "marks": 3,
+     "type": "short",
+     "q": "State some economic benefits of rivers and lakes.",
+     "answer": "1. Rivers and lakes provide water for irrigation, drinking and industry, and for hydroelectric power and navigation.\n2. They support fishing, tourism and recreation, and moderate the local climate.\n3. Fertile alluvial soil is deposited by rivers, helping agriculture, and rivers have supported settlements.",
+     "sources": [
+      "ncert-g3"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-08-013",
+     "marks": 3,
+     "type": "short",
+     "q": "Below are given names of a few lakes of India. Group them under two categories, natural and created by human beings: Wular, Dal, Nainital, Bhimtal, Gobind Sagar, Loktak, Barapani, Chilika, Sambhar, Rana Pratap Sagar, Nizam Sagar, Pulicat, Nagarjuna Sagar, Hirakud.",
+     "answer": "1. Natural lakes: Wular, Dal, Nainital, Bhimtal, Loktak, Chilika, Sambhar and Pulicat.\n2. Created by human beings (reservoirs behind dams): Gobind Sagar, Barapani, Rana Pratap Sagar, Nizam Sagar, Nagarjuna Sagar and Hirakud.",
+     "sources": [
+      "ncert-g3"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-08-014",
+     "marks": 5,
+     "type": "long",
+     "q": "Discuss the significant difference between the Himalayan and the Peninsular rivers.",
+     "answer": "1. Source: Himalayan rivers rise from glaciers and snow-fed mountains and are perennial; Peninsular rivers rise in the plateau and depend on rainfall, so they are seasonal.\n2. Course: Himalayan rivers have long courses, carve gorges, deep valleys (V-shaped) and show meanders and oxbow lakes in the plains; Peninsular rivers have shorter, shallower courses.\n3. Drainage: Himalayan rivers are older than the mountains (antecedent drainage), with large basins; Peninsular rivers have smaller basins and fixed courses.\n4. Deltas: Himalayan rivers form large deltas (Ganga-Brahmaputra); Peninsular rivers form deltas on the east coast and estuaries in the west.\n5. Water: Himalayan rivers carry much more water and silt and cause floods; Peninsular rivers carry less.",
+     "sources": [
+      "ncert-g3"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-08-015",
+     "marks": 5,
+     "type": "long",
+     "q": "Compare the east flowing and the west flowing rivers of the Peninsular plateau.",
+     "answer": "1. East-flowing rivers (Mahanadi, Godavari, Krishna, Kaveri) drain into the Bay of Bengal; west-flowing rivers (Narmada, Tapi, Sabarmati, Mahi) drain into the Arabian Sea.\n2. East-flowing rivers form large deltas on the east coast; west-flowing ones form estuaries and no deltas.\n3. East-flowing rivers are long, with large basins; west-flowing rivers are shorter, with small basins.\n4. West-flowing rivers (Narmada, Tapi) flow through rift valleys; most east-flowing rivers do not.\n5. East-flowing rivers (Godavari, Krishna) carry more water and are more important for irrigation, while the west coast rivers have waterfalls and hydro potential.",
+     "sources": [
+      "ncert-g3"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-08-016",
+     "marks": 3,
+     "type": "short",
+     "q": "Why are rivers important for the country's economy?",
+     "answer": "1. Rivers provide water for irrigation, drinking and industry; river valleys support agriculture and civilisations.\n2. Rivers provide hydroelectricity, and navigation and inland water transport.\n3. Rivers support fishing, tourism, and carry fertile soil; the Ganga plains are densely populated.",
+     "sources": [
+      "ncert-g3"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-08-017",
+     "marks": 3,
+     "type": "map",
+     "q": "On an outline map of India mark the rivers: Ganga, Satluj, Damodar, Krishna, Narmada, Tapi, Mahanadi and Brahmaputra.",
+     "answer": "1. Ganga: from the Gangotri through Uttarakhand, Uttar Pradesh and Bihar to the Bay of Bengal in West Bengal; Satluj: from Rakas Lake/Tibet through Himachal and Punjab (a tributary of the Indus).\n2. Damodar: Chotanagpur plateau in Jharkhand, through West Bengal (a tributary of the Hugli).\n3. Krishna: from Mahabaleshwar (Maharashtra) through Karnataka and Andhra to the Bay of Bengal.\n4. Narmada: from Amarkantak (MP) west to the Gulf of Khambhat; Tapi: from Betul (MP) west into the Arabian Sea.\n5. Mahanadi: Chhattisgarh and Odisha east to the Bay of Bengal; Brahmaputra: Assam in the north-east.",
+     "sources": [
+      "ncert-g3"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-08-018",
+     "marks": 3,
+     "type": "map",
+     "q": "On an outline map of India mark the lakes: Chilika, Sambhar, Wular, Pulicat and Kolleru.",
+     "answer": "1. Chilika: a lagoon on the Odisha coast; Pulicat: a lagoon on the coast of Tamil Nadu/Andhra Pradesh border.\n2. Kolleru: Andhra Pradesh, between the Godavari and Krishna deltas.\n3. Sambhar: Rajasthan (a salt lake); Wular: Jammu and Kashmir.",
+     "sources": [
+      "ncert-g3"
+     ],
+     "asked": 1
+    }
+   ]
+  },
+  {
+   "no": 9,
+   "title": "Climate",
+   "questions": [
+    {
+     "id": "9-sst-09-001",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Which one of the following places receives the highest rainfall in the world?",
+     "options": [
+      "(a) Silchar",
+      "(b) Mawsynram",
+      "(c) Cherrapunji",
+      "(d) Guwahati"
+     ],
+     "answer": "(b) Mawsynram\nMawsynram, in the Khasi Hills of Meghalaya, has the highest average rainfall in the world.",
+     "sources": [
+      "ncert-g4"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-09-002",
+     "marks": 1,
+     "type": "mcq",
+     "q": "The wind blowing in the northern plains in summers is known as:",
+     "options": [
+      "(a) Kaal Baisakhi",
+      "(b) Loo",
+      "(c) Trade Winds",
+      "(d) None of the above"
+     ],
+     "answer": "(b) Loo\nLoo is a strong, hot, dry wind blowing over the northern plains in May-June afternoons.",
+     "sources": [
+      "ncert-g4"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-09-003",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Monsoon arrives in India approximately in:",
+     "options": [
+      "(a) Early May",
+      "(b) Early July",
+      "(c) Early June",
+      "(d) Early August"
+     ],
+     "answer": "(c) Early June\nThe south-west monsoon bursts on the Kerala coast about 1 June and covers the country by mid-July.",
+     "sources": [
+      "ncert-g4"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-09-004",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Which one of the following characterises the cold weather season in India?",
+     "options": [
+      "(a) Warm days and warm nights",
+      "(b) Warm days and cold nights",
+      "(c) Cool days and cold nights",
+      "(d) Cold days and warm nights"
+     ],
+     "answer": "(c) Cool days and cold nights\nWinter (December to February) in the north has low temperatures with clear skies.",
+     "sources": [
+      "ncert-g4"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-09-005",
+     "marks": 3,
+     "type": "short",
+     "q": "What are the controls affecting the climate of India?",
+     "answer": "1. Latitude, altitude and distance from the sea (continentality).\n2. Pressure and wind systems, and relief (the Himalayas and the Western Ghats).\n3. Ocean currents, and the upper air circulation (jet streams, western disturbances) also control the climate.",
+     "sources": [
+      "ncert-g4"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-09-006",
+     "marks": 3,
+     "type": "short",
+     "q": "Why does India have a monsoon type of climate?",
+     "answer": "1. India has a tropical monsoon type of climate because of the seasonal reversal of winds: south-west winds from the sea in summer and north-east winds from land in winter.\n2. The Himalayas act as a climatic barrier and the Tibetan plateau heating creates low pressure; the ITCZ shifts north in summer.\n3. India's size and its location in the tropics and the Indian Ocean on three sides.",
+     "sources": [
+      "ncert-g4"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-09-007",
+     "marks": 2,
+     "type": "very-short",
+     "q": "Which part of India does experience the highest diurnal range of temperature and why?",
+     "answer": "1. The Thar Desert in Rajasthan, where the day temperature can touch 50°C and fall to near 15-20°C at night.\n2. Dry, clear air and sandy soil heat up and cool very quickly, and it is far from the sea.",
+     "sources": [
+      "ncert-g4"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-09-008",
+     "marks": 2,
+     "type": "very-short",
+     "q": "Which winds account for rainfall along the Malabar coast?",
+     "answer": "1. The south-west monsoon winds, arising over the Arabian Sea, bring heavy rain.\n2. The Western Ghats force the moist air to rise (orographic rain) on the windward side.",
+     "sources": [
+      "ncert-g4"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-09-009",
+     "marks": 2,
+     "type": "very-short",
+     "q": "Define monsoons. What do you understand by 'break' in monsoon?",
+     "answer": "1. Monsoon is a seasonal reversal of the direction of winds (from the Arabic 'mausim', season) over a large area.\n2. A 'break' is a gap of days or weeks with no rainfall during the rainy season, when the rain-bearing trough moves away from the plains to the Himalayas.",
+     "sources": [
+      "ncert-g4"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-09-010",
+     "marks": 3,
+     "type": "short",
+     "q": "Why is the monsoon considered a unifying bond?",
+     "answer": "1. The seasonal alteration of winds gives a rhythmic cycle of seasons across the whole subcontinent.\n2. The farming calendar, festivals and the life of people revolve around the monsoon, and people across the country eagerly await its arrival.\n3. Monsoon winds bring water for agriculture, and the river valleys that carry this water also unite as a single unit.",
+     "sources": [
+      "ncert-g4"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-09-011",
+     "marks": 3,
+     "type": "short",
+     "q": "Why does the rainfall decrease from the east to the west in Northern India?",
+     "answer": "1. The monsoon branch from the Bay of Bengal moves westwards along the Ganga plains.\n2. As it travels, it loses moisture in the form of rain, so the east (West Bengal, Bihar) gets more and the west gets less.\n3. The Punjab and Rajasthan are farthest from the source of moisture and also lie in the rain shadow of the Aravali.",
+     "sources": [
+      "ncert-g4"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-09-012",
+     "marks": 2,
+     "type": "very-short",
+     "q": "Give a reason why: Seasonal reversal of wind direction takes place over the Indian subcontinent.",
+     "answer": "1. In summer, the land heats up faster than the sea and a low pressure area forms over north-west India, so moist winds blow from the sea to the land (south-west monsoon).\n2. In winter, the land cools faster and high pressure over land makes winds blow from land to sea (north-east monsoon).",
+     "sources": [
+      "ncert-g4"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-09-013",
+     "marks": 2,
+     "type": "very-short",
+     "q": "Give a reason why: The bulk of rainfall in India is concentrated over a few months.",
+     "answer": "1. The south-west monsoon winds blow from about June to September, and these provide most of the rain.\n2. Outside this season the winds blow from land, and the country gets only little rain.",
+     "sources": [
+      "ncert-g4"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-09-014",
+     "marks": 2,
+     "type": "very-short",
+     "q": "Give a reason why: The Tamil Nadu coast receives winter rainfall.",
+     "answer": "1. The north-east monsoon blows from land to sea in winter and picks up moisture over the Bay of Bengal.\n2. It brings rain to the Tamil Nadu coast, which lies in the rain shadow in the south-west monsoon.",
+     "sources": [
+      "ncert-g4"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-09-015",
+     "marks": 2,
+     "type": "very-short",
+     "q": "Give a reason why: The delta region of the eastern coast is frequently struck by cyclones.",
+     "answer": "1. Tropical cyclones form over the Bay of Bengal in the post-monsoon (October-November) season.\n2. These move to the low-lying delta coasts of Andhra Pradesh, Odisha and West Bengal, causing heavy damage.",
+     "sources": [
+      "ncert-g4"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-09-016",
+     "marks": 2,
+     "type": "very-short",
+     "q": "Give a reason why: Parts of Rajasthan, Gujarat and the leeward side of the Western Ghats are drought-prone.",
+     "answer": "1. These areas receive little rainfall as they lie in the rain shadow of the Western Ghats or are far from moisture-bearing winds.\n2. The Aravali is parallel to the Arabian Sea branch, so little rain falls over western Rajasthan.",
+     "sources": [
+      "ncert-g4"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-09-017",
+     "marks": 5,
+     "type": "long",
+     "q": "Describe the regional variations in the climatic conditions of India with the help of suitable examples.",
+     "answer": "1. Temperature: in summer the temperature in Churu (Rajasthan) may reach 50°C, while Pahalgam in Kashmir is about 20°C; in winter Drass in Kargil is -45°C while Thiruvananthapuram is 22°C.\n2. Diurnal range: in the Thar Desert, day temperature may be 50°C and night 15-20°C, while at Kerala it is just 7-8°C.\n3. Rainfall: Meghalaya's Mawsynram gets over 1,000 cm, while Jaisalmer (Rajasthan) gets less than 10 cm; snowfall occurs in the Himalayas but not elsewhere.\n4. Coastal areas have an equable climate (Mumbai and Chennai), unlike interior places such as Delhi.\n5. Rainfall distribution: the Western Ghats windward side and the north-east get heavy rain, while Rajasthan and the Deccan interior are drier.",
+     "sources": [
+      "ncert-g4"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-09-018",
+     "marks": 5,
+     "type": "long",
+     "q": "Give an account of weather conditions and characteristics of the cold season.",
+     "answer": "1. Duration: the cold weather season begins in mid-November in northern India and lasts until February.\n2. Temperatures fall from south to north: December and January are the coldest, with 10-15°C in the northern plains and above 24°C in Chennai.\n3. The north-east trade winds blow from land to sea, so the weather is generally dry with clear skies, low humidity and large daily range of temperature.\n4. Western disturbances from the Mediterranean bring winter rain over the north-western plains, helpful for rabi crops (wheat), and snowfall in the mountains.\n5. The Tamil Nadu coast gets rain from retreating monsoon winds; cold waves and frost can damage crops.",
+     "sources": [
+      "ncert-g4"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-09-019",
+     "marks": 5,
+     "type": "long",
+     "q": "Give the characteristics and effects of the monsoon rainfall in India.",
+     "answer": "1. Characteristics: the monsoon (from June to September) brings about 75 per cent of the annual rainfall; it is seasonal and the rainfall varies from year to year.\n2. Rain is uneven in distribution; the windward coasts and north-east get a lot, while the interior gets little.\n3. Breaks (dry spells) occur in the rainy season, and the monsoon can be early or delayed.\n4. Effects: monsoon is the backbone of Indian agriculture, as nearly half of cultivated area has no irrigation.\n5. Excess rainfall causes floods and soil erosion, and its failure causes drought; it also affects the economy, rivers and daily life.",
+     "sources": [
+      "ncert-g4"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-09-020",
+     "marks": 3,
+     "type": "map",
+     "q": "On an outline map of India show: areas receiving rainfall over 400 cm, areas receiving less than 20 cm of rainfall, and the direction of the south-west monsoon.",
+     "answer": "1. Over 400 cm: the Western Ghats' windward side (Konkan, Malabar), Meghalaya (Khasi and Jaintia hills, including Mawsynram), Assam and the north-eastern hills.\n2. Less than 20 cm: the Thar desert region of west Rajasthan, parts of Gujarat (Kachchh), and Ladakh in the Himalayas.\n3. Direction of the south-west monsoon: it blows from the Arabian Sea in the south-west up the west coast (Arabian Sea branch) and from the Bay of Bengal north-westwards along the Ganga plains.",
+     "sources": [
+      "ncert-g4"
+     ],
+     "asked": 1
+    }
+   ]
+  },
+  {
+   "no": 10,
+   "title": "Natural Vegetation and Wildlife",
+   "questions": [
+    {
+     "id": "9-sst-10-001",
+     "marks": 1,
+     "type": "mcq",
+     "q": "To which one of the following types of vegetation does rubber belong to?",
+     "options": [
+      "(a) Tundra",
+      "(b) Tidal",
+      "(c) Himalayan",
+      "(d) Tropical Evergreen"
+     ],
+     "answer": "(d) Tropical Evergreen\nRubber and cinchona are tropical evergreen species which need heavy rainfall.",
+     "sources": [
+      "ncert-g5"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-10-002",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Cinchona trees are found in the areas of rainfall more than",
+     "options": [
+      "(a) 100 cm",
+      "(b) 50 cm",
+      "(c) 70 cm",
+      "(d) less than 50 cm"
+     ],
+     "answer": "(a) 100 cm\nCinchona belongs to tropical evergreen forests, which need heavy rainfall (over 200 cm); only 100 cm in the options matches 'more than'.",
+     "sources": [
+      "ncert-g5"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-10-003",
+     "marks": 1,
+     "type": "mcq",
+     "q": "In which of the following state is the Simlipal bio-reserve located?",
+     "options": [
+      "(a) Punjab",
+      "(b) Delhi",
+      "(c) Odisha",
+      "(d) West Bengal"
+     ],
+     "answer": "(c) Odisha\nSimlipal Biosphere Reserve is in Odisha.",
+     "sources": [
+      "ncert-g5"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-10-004",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Which one of the following bio-reserves of India is not included in the world network of bioreserve?",
+     "options": [
+      "(a) Manas",
+      "(b) Nilgiri",
+      "(c) Gulf of Mannar",
+      "(d) Panna"
+     ],
+     "answer": "(a) Manas\nThe NCERT text lists Nilgiri, Gulf of Mannar and Panna in the world network of biosphere reserves, but Manas is not.",
+     "sources": [
+      "ncert-g5"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-10-005",
+     "marks": 2,
+     "type": "very-short",
+     "q": "What is a bio-reserve? Give two examples.",
+     "answer": "1. A biosphere reserve is a protected area of land or coastal environment set up to conserve the diversity and integrity of plants, animals and micro-organisms, and the traditional life of local people.\n2. Examples: Nilgiri and Sundarbans (also Simlipal, Gulf of Mannar).",
+     "sources": [
+      "ncert-g5"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-10-006",
+     "marks": 2,
+     "type": "very-short",
+     "q": "Name two animals having habitat in tropical and montane type of vegetation.",
+     "answer": "1. Tropical vegetation: elephant and one-horned rhinoceros (also monkey, lion).\n2. Montane vegetation: snow leopard and Kashmir stag (also yak, wild sheep, ibex).",
+     "sources": [
+      "ncert-g5"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-10-007",
+     "marks": 2,
+     "type": "very-short",
+     "q": "Distinguish between Flora and Fauna.",
+     "answer": "1. Flora refers to the plants of a particular region or period.\n2. Fauna refers to the animals of a region or period.",
+     "sources": [
+      "ncert-g5"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-10-008",
+     "marks": 3,
+     "type": "short",
+     "q": "Distinguish between Tropical Evergreen and Deciduous forests.",
+     "answer": "1. Tropical evergreen forests grow in areas with over 200 cm rainfall; deciduous forests grow in areas with 70 to 200 cm.\n2. Evergreen trees do not shed leaves in any season and are dense (rosewood, ebony, mahogany); deciduous trees shed leaves in dry summer, and have teak, sal, sandalwood and shisham.\n3. Evergreen forests are in the Western Ghats and the north-east; deciduous forests are monsoon forests found in most of the country.",
+     "sources": [
+      "ncert-g5"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-10-009",
+     "marks": 5,
+     "type": "long",
+     "q": "Name different types of Vegetation found in India and describe the vegetation of high altitudes.",
+     "answer": "Types: tropical evergreen, tropical deciduous, tropical thorn forests and scrubs, montane forests and mangrove (littoral/tidal) forests.\n1. Montane (high altitude) vegetation changes with height as the temperature falls.\n2. In the wet temperate zone (1,000 to 2,000 m), evergreen broad-leaf trees like oaks and chestnuts grow.\n3. Between 1,500 and 1,750 m, pine forests grow in the temperate zone; deodar, a valuable tree, is found in the western Himalayas.\n4. At higher altitudes (3,600 m and above), temperate grasslands, then alpine forests of silver fir, juniper, pine and birch, and finally alpine meadows used for grazing (Gujjars and Bakarwals).\n5. At greater heights, tundra vegetation (mosses, lichens) occurs.",
+     "sources": [
+      "ncert-g5"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-10-010",
+     "marks": 3,
+     "type": "short",
+     "q": "Quite a few species of plants and animals are endangered in India. Why?",
+     "answer": "1. Habitat destruction by agricultural expansion, deforestation and settlements, and increased pollution.\n2. Hunting and poaching for skins, horns and tusks and commercial use of forest produce.\n3. Forest fires, grazing, introduction of alien species and industrial development have also depleted forests.",
+     "sources": [
+      "ncert-g5"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-10-011",
+     "marks": 3,
+     "type": "short",
+     "q": "Why has India a rich heritage of flora and fauna?",
+     "answer": "1. India has a wide variety of relief, soils, and climate (from tropical to alpine), so many types of vegetation and habitats occur.\n2. It has about 47,000 plant species and 89,000 animal species (nearly 8 per cent of world's species), and much of this is endemic.\n3. The country has many protected areas, with traditional respect for nature, which preserves many species.",
+     "sources": [
+      "ncert-g5"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-10-012",
+     "marks": 3,
+     "type": "map",
+     "q": "On an outline map of India label the areas of Evergreen Forests and Dry Deciduous Forests.",
+     "answer": "1. Evergreen forests: the Western Ghats (west coast), the Andaman and Nicobar Islands, and Assam and the north-eastern hills.\n2. Dry deciduous forests: the drier interior in parts of Rajasthan (east), Madhya Pradesh, Chhattisgarh, Odisha, Maharashtra, Karnataka and Andhra Pradesh, with rainfall 70 to 100 cm.",
+     "sources": [
+      "ncert-g5"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-10-013",
+     "marks": 3,
+     "type": "map",
+     "q": "On an outline map of India mark two national parks each in Northern, Southern, Eastern and Western parts of the country.",
+     "answer": "1. North: Jim Corbett (Uttarakhand) and Dachigam (Jammu and Kashmir).\n2. South: Bandipur (Karnataka) and Periyar (Kerala).\n3. East: Kaziranga and Manas (Assam).\n4. West: Gir (Gujarat) and Sanjay Gandhi/Tadoba (Maharashtra).",
+     "sources": [
+      "ncert-g5"
+     ],
+     "asked": 1
+    }
+   ]
+  },
+  {
+   "no": 11,
+   "title": "Population",
+   "questions": [
+    {
+     "id": "9-sst-11-001",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Migrations change the number, distribution and composition of the population in",
+     "options": [
+      "(a) the area of departure",
+      "(b) the area of arrival",
+      "(c) both the area of departure and arrival",
+      "(d) none of the above"
+     ],
+     "answer": "(c) both the area of departure and arrival\nMigration reduces population at the place of origin and increases it at the destination.",
+     "sources": [
+      "ncert-g6"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-11-002",
+     "marks": 1,
+     "type": "mcq",
+     "q": "A large proportion of children in a population is a result of",
+     "options": [
+      "(a) high birth rates",
+      "(b) high life expectancies",
+      "(c) high death rates",
+      "(d) more married couples"
+     ],
+     "answer": "(a) high birth rates\nWhen births are many, the number of children in the population is large.",
+     "sources": [
+      "ncert-g6"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-11-003",
+     "marks": 1,
+     "type": "mcq",
+     "q": "The magnitude of population growth refers to",
+     "options": [
+      "(a) the total population of an area",
+      "(b) the number of persons added each year",
+      "(c) the rate at which the population increases",
+      "(d) the number of females per thousand males"
+     ],
+     "answer": "(b) the number of persons added each year\nThe magnitude is the absolute number added per year; the rate is a percentage.",
+     "sources": [
+      "ncert-g6"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-11-004",
+     "marks": 1,
+     "type": "mcq",
+     "q": "According to the Census, a 'literate' person is one who",
+     "options": [
+      "(a) can read and write his/her name",
+      "(b) can read and write any language",
+      "(c) is 7 years old and can read and write any language with understanding",
+      "(d) knows the 3 'R's (reading, writing, arithmetic)"
+     ],
+     "answer": "(c) is 7 years old and can read and write any language with understanding\nThis is the Census definition of literacy.",
+     "sources": [
+      "ncert-g6"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-11-005",
+     "marks": 3,
+     "type": "short",
+     "q": "Why is the rate of population growth in India declining since 1981?",
+     "answer": "1. The birth rate has fallen faster than before through family planning, better health care and awareness.\n2. Increasing literacy, especially of women, and late marriages reduced births.\n3. Higher income and urbanisation encouraged smaller families.",
+     "sources": [
+      "ncert-g6"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-11-006",
+     "marks": 2,
+     "type": "very-short",
+     "q": "Discuss the major components of population growth.",
+     "answer": "1. Births (the birth rate), deaths (the death rate) and migration are the components.\n2. Natural increase is the difference between births and deaths; migration affects the number in an area.",
+     "sources": [
+      "ncert-g6"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-11-007",
+     "marks": 3,
+     "type": "short",
+     "q": "Define age structure, death rate and birth rate.",
+     "answer": "1. Age structure: the number of people in different age groups (children 0-14, adults 15-59, aged 60+).\n2. Death rate: the number of deaths per 1,000 persons in a year.\n3. Birth rate: the number of live births per 1,000 persons in a year.",
+     "sources": [
+      "ncert-g6"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-11-008",
+     "marks": 3,
+     "type": "short",
+     "q": "How is migration a determinant factor of population change?",
+     "answer": "1. Migration changes the number, distribution and composition of population in both the origin and destination areas.\n2. Internal migration does not change the total population but affects its distribution; international migration changes numbers.\n3. Rural-urban migration, driven by jobs, education and push-pull factors, changes the age and sex composition, and the urban population increases.",
+     "sources": [
+      "ncert-g6"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-11-009",
+     "marks": 3,
+     "type": "short",
+     "q": "Distinguish between population growth and population change.",
+     "answer": "1. Population growth is the change in the number of inhabitants in a territory during a specific period of time (a rise or fall).\n2. Population change is a wider term covering the change in the number, density, distribution and composition (age, sex, literacy) of the population.\n3. Growth can be expressed in absolute numbers or as a percentage, and it only measures the number of people.",
+     "sources": [
+      "ncert-g6"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-11-010",
+     "marks": 3,
+     "type": "short",
+     "q": "What is the relation between occupational structure and development?",
+     "answer": "1. Occupational structure is the distribution of people among agriculture (primary), industry (secondary) and services (tertiary).\n2. In developed countries, the secondary and tertiary sectors employ most people; in developing countries most are in agriculture.\n3. As a nation develops, the share of the primary sector falls and that of the other sectors rises.",
+     "sources": [
+      "ncert-g6"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-11-011",
+     "marks": 3,
+     "type": "short",
+     "q": "What are the advantages of having a healthy population?",
+     "answer": "1. A healthy population is more productive and efficient, and contributes to economic growth.\n2. It has lower medical costs and a longer working life.\n3. Healthy and educated people are the nation's most valuable resource, and a healthy population has potential power for development.",
+     "sources": [
+      "ncert-g6"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-11-012",
+     "marks": 5,
+     "type": "long",
+     "q": "What are the significant features of the National Population Policy 2000?",
+     "answer": "1. The immediate objective is to meet the unmet needs for contraception, health care infrastructure and health personnel and to provide integrated service delivery for basic reproductive and child health care.\n2. The medium-term objective is to bring the Total Fertility Rate (TFR) to replacement levels by 2010.\n3. The long-term objective is to achieve a stable population by 2045, at a level consistent with sustainable economic growth, social development and environmental protection.\n4. Strategic themes: making school education free and compulsory up to age 14, reducing infant mortality below 30 per 1,000 live births, and universal immunisation.\n5. Other aims: delaying marriage of girls to 18 or later (preferably 20), and promoting small families, nutritional services and strengthening legal measures against child marriage.",
+     "sources": [
+      "ncert-g6"
+     ],
+     "asked": 1
+    }
+   ]
+  },
+  {
+   "no": 12,
+   "title": "What is Democracy Why Democracy",
+   "questions": [
+    {
+     "id": "9-sst-12-001",
+     "marks": 3,
+     "type": "short",
+     "q": "Here is some information about four countries. Based on this information, how would you classify each of these countries? Write 'democratic', 'undemocratic' or 'not sure' against each. (a) Country A: People who do not accept the country's official religion do not have a right to vote. (b) Country B: The same party has been winning elections for the last twenty years. (c) Country C: Ruling party has lost in the last three elections. (d) Country D: There is no independent election commission.",
+     "answer": "1. Country A: undemocratic, because the right to vote is denied on grounds of religion, violating equal political rights.\n2. Country B: not sure, because one party may win repeatedly even in fair elections; we need to know whether elections are free and fair and whether the opposition can compete.\n3. Country C: democratic (as far as the information goes), because losing parties accepted defeat, which shows elections are free.\n4. Country D: undemocratic (or at least doubtful), as without an independent election commission free and fair elections cannot be guaranteed.",
+     "sources": [
+      "ncert-c1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-12-002",
+     "marks": 3,
+     "type": "short",
+     "q": "Here is some information about four countries. Classify each as 'democratic', 'undemocratic' or 'not sure'. (a) Country P: The parliament cannot pass a law about the army without the consent of the Chief of Army. (b) Country Q: The parliament cannot pass a law reducing the powers of the judiciary. (c) Country R: The country's leaders cannot sign any treaty with another country without taking permission from its neighbouring country. (d) Country S: All the major economic decisions about the country are taken by officials of the central bank which the ministers cannot change.",
+     "answer": "1. Country P: undemocratic, because the army chief (non-elected) has a veto over elected representatives.\n2. Country Q: not sure / democratic, because protecting the independence of the judiciary is consistent with democracy, so this limits the elected parliament but in a democratic way.\n3. Country R: undemocratic, because the country is not independent; its rulers cannot decide on their own.\n4. Country S: undemocratic, because major economic decisions are taken by unelected officials, not by elected representatives.",
+     "sources": [
+      "ncert-c1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-12-003",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Which of these is not a good argument in favour of democracy? Why?",
+     "options": [
+      "(a) People feel free and equal in a democracy.",
+      "(b) Democracies resolve conflict in a better way than others.",
+      "(c) Democratic government is more accountable to the people.",
+      "(d) Democracies are more prosperous than others."
+     ],
+     "answer": "(d) Democracies are more prosperous than others.\nDemocracies are not always more prosperous; there are poor democracies and rich non-democracies, so prosperity is not a sound argument.",
+     "sources": [
+      "ncert-c1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-12-004",
+     "marks": 3,
+     "type": "short",
+     "q": "Each of these statements contains a democratic and an undemocratic element. Write out the two separately for each statement. (a) A minister said that some laws have to be passed by the parliament in order to conform to the regulations decided by the World Trade Organisation (WTO). (b) The Election Commission ordered re-polling in a constituency where large-scale rigging was reported. (c) Women's representation in the parliament has barely reached 10 per cent. This led women's organisations to demand one-third seats for women.",
+     "answer": "1. (a) Democratic: laws are passed by the parliament. Undemocratic: the law is made under outside pressure rather than the people's own choice.\n2. (b) Democratic: the Election Commission ordered re-polling to ensure fairness. Undemocratic: large-scale rigging took place.\n3. (c) Democratic: women's organisations can freely demand more representation. Undemocratic: women have very low representation (about 10 per cent) in the parliament.",
+     "sources": [
+      "ncert-c1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-12-005",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Which of these is not a valid reason for arguing that there is a lesser possibility of famine in a democratic country?",
+     "options": [
+      "(a) Opposition parties can draw attention to hunger and starvation.",
+      "(b) Free press can report suffering from famine in different parts of the country.",
+      "(c) Government fears its defeat in the next elections.",
+      "(d) People are free to believe in and practise any religion."
+     ],
+     "answer": "(d) People are free to believe in and practise any religion.\nReligious freedom has no direct link with preventing famine, whereas the other three make the government respond.",
+     "sources": [
+      "ncert-c1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-12-006",
+     "marks": 1,
+     "type": "mcq",
+     "q": "There are 40 villages in a district where the government has made no provision for drinking water. Which of these is not a democratic method of forcing the government to respond?",
+     "options": [
+      "(a) Filing a case in the courts claiming that water is part of right to life.",
+      "(b) Boycotting the next elections to give a message to all parties.",
+      "(c) Organising public meetings against government's policies.",
+      "(d) Paying money to government officials to get water."
+     ],
+     "answer": "(d) Paying money to government officials to get water.\nBribery is corrupt and illegal; the others are lawful, peaceful ways of protest.",
+     "sources": [
+      "ncert-c1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-12-007",
+     "marks": 5,
+     "type": "long",
+     "q": "Write a response to the following arguments against democracy: (a) Army is the most disciplined and corruption-free organisation in the country. Therefore army should rule the country. (b) Rule of the majority means the rule of ignorant people. What we need is the rule of the wise, even if they are in small numbers. (c) If we want religious leaders to guide us in spiritual matters, why not invite them to guide us in politics as well. The country should be ruled by religious leaders.",
+     "answer": "1. (a) The army is disciplined, but it is not accountable to the people and is trained for command, not for democratic decision-making; army rule means no freedom, and the army itself can be corrupt when unchecked; defence by arms is not a reason to govern.\n2. (b) Every citizen has a stake and an equal voice; the wise can be wrong, and who decides who is wise? Ordinary people can learn by participating, and the rule of the 'wise' would be undemocratic and unaccountable.\n3. (c) Religious leaders are for spiritual matters; mixing religion and politics leads to discrimination against other beliefs and conflict, and religious leaders are not elected or accountable.\n4. In all three cases, democracy ensures equality, accountability, and the right to choose and change rulers.\n5. Hence, the arguments do not justify replacing democracy.",
+     "sources": [
+      "ncert-c1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-12-008",
+     "marks": 3,
+     "type": "short",
+     "q": "Are the following statements in keeping with democracy as a value? Why? (a) Father to daughter: I don't want to hear your opinion about your marriage. In our family children marry where the parents tell them to. (b) Teacher to student: Don't disturb my concentration by asking me questions in the classroom. (c) Employee to the officer: Our working hours must be reduced according to the law.",
+     "answer": "1. (a) Not in keeping: democracy values equal respect and the freedom to choose; the daughter's opinion is ignored in a decision about her life.\n2. (b) Not in keeping: a student has the right to ask questions and be heard; the teacher refuses dialogue, which is undemocratic.\n3. (c) In keeping: the employee demands a legal right through a legitimate, lawful claim, which is a democratic act.",
+     "sources": [
+      "ncert-c1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-12-009",
+     "marks": 5,
+     "type": "long",
+     "q": "Consider the following facts about a country and decide if you would call it a democracy. Give reasons to support your decision. (a) All the citizens of the country have right to vote. Elections are held regularly. (b) The country took loan from international agencies. One of the conditions for giving loan was that the government would reduce its expenses on education and health. (c) People speak more than seven languages but education is available only in one language, the language spoken by 52 percent people of that country. (d) Several organisations have given a call for peaceful demonstrations and nation wide strikes in the country to oppose these policies. Government has arrested these leaders. (e) The government owns the radio and television in the country. All the newspapers have to get permission from the government to publish any news about government's policies and protests.",
+     "answer": "Decision: the country is not a (full) democracy.\n1. (a) Universal franchise and regular elections are democratic features.\n2. (b) Policies are dictated by the loan-giving agencies, which restricts the elected government's independent decisions.\n3. (c) Education in only one language ignores the majority's languages, denying equality to minorities.\n4. (d) Arresting leaders of peaceful protests violates the freedom of expression and assembly.\n5. (e) State control of media and censorship of newspapers means there is no free press. So the democratic features are only formal and the rights are denied.",
+     "sources": [
+      "ncert-c1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-12-010",
+     "marks": 5,
+     "type": "long",
+     "q": "In 2004 a report published in USA pointed to the increasing inequalities in that country. Inequalities in income reflected in the participation of people in democracy. It also shaped their abilities to influence the decisions taken by the government. The report highlighted that: if an average Black family earns $100 then the income of average White family is $162, and a White family has twelve times more wealth than the average Black family; nearly 9 out of 10 individuals in families with income over $75,000 voted while only 5 out of 10 from families with income less than $15,000 voted; about 95 per cent contribution to political parties comes from the rich; as poor sections participate less in politics, the government does not listen to their concerns. Write an essay on 'Democracy and Poverty' using the information given in this report but using examples from India.",
+     "answer": "1. Democracy promises political equality (one person, one vote), but economic inequality can distort it, as the US report shows: the rich vote more, fund parties and are heard more.\n2. In India too, the poor are a large part of the electorate and their votes matter; parties promise poverty reduction ('Garibi Hatao'), and schemes such as NREGA and the PDS were adopted partly because of voters' pressure.\n3. But poverty limits participation: the poor lack time, education and money for campaigns, and the rich and the powerful often influence policy and party funding.\n4. Democracy has not ended poverty, yet it makes governments accountable to the poor; a free press and opposition draw attention to hunger.\n5. So democracy needs economic reform and political participation of the poor so that the promise of equality becomes real.",
+     "sources": [
+      "ncert-c1"
+     ],
+     "asked": 1
+    }
+   ]
+  },
+  {
+   "no": 13,
+   "title": "Constitutional Design",
+   "questions": [
+    {
+     "id": "9-sst-13-001",
+     "marks": 3,
+     "type": "short",
+     "q": "Here are some false statements. Identify the mistake in each case and rewrite these correctly based on what you have read in this chapter. (a) Leaders of the freedom movement had an open mind about whether the country should be democratic or not after independence. (b) Members of the Constituent Assembly of India held the same views on all provisions of the Constitution. (c) A country that has a constitution must be a democracy. (d) Constitution cannot be amended because it is the supreme law of a country.",
+     "answer": "1. (a) Leaders had decided firmly that independent India would be a democracy; the Motilal Nehru Report (1928) already proposed a democratic constitution.\n2. (b) The members held different views and debated each provision (for example, language, rights, centre and states) before reaching a consensus.\n3. (c) Not every country with a constitution is democratic (some dictatorships have one); a democratic constitution limits power and guarantees rights.\n4. (d) A constitution can be amended to respond to changing times and needs, with the prescribed procedure.",
+     "sources": [
+      "ncert-c2"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-13-002",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Which of these was the most salient underlying conflict in the making of a democratic constitution in South Africa?",
+     "options": [
+      "(a) Between South Africa and its neighbours",
+      "(b) Between men and women",
+      "(c) Between the white majority and the black minority",
+      "(d) Between the coloured minority and the black majority"
+     ],
+     "answer": "(c) (the nearest option) The conflict was between the white rulers and the black Africans.\nThe option as printed reverses the numbers; in South Africa the whites were the minority and the blacks the majority. The apartheid conflict was between the two groups.",
+     "sources": [
+      "ncert-c2"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-13-003",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Which of these is a provision that a democratic constitution does not have?",
+     "options": [
+      "(a) Powers of the head of the state",
+      "(b) Name of the head of the state",
+      "(c) Powers of the legislature",
+      "(d) Name of the country"
+     ],
+     "answer": "(b) Name of the head of the state\nA constitution names the office and its powers, but not the person; the person is chosen by the people.",
+     "sources": [
+      "ncert-c2"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-13-004",
+     "marks": 2,
+     "type": "very-short",
+     "q": "Match the following leaders with their roles in the making of the Constitution: (a) Motilal Nehru (b) B.R. Ambedkar (c) Rajendra Prasad (d) Sarojini Naidu with (i) President of the Constituent Assembly (ii) Member of the Constituent Assembly (iii) Chairman of the Drafting Committee (iv) Prepared a Constitution for India in 1928.",
+     "answer": "1. Motilal Nehru: (iv) prepared a constitution for India in 1928; B.R. Ambedkar: (iii) Chairman of the Drafting Committee.\n2. Rajendra Prasad: (i) President of the Constituent Assembly; Sarojini Naidu: (ii) member of the Constituent Assembly.",
+     "sources": [
+      "ncert-c2"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-13-005",
+     "marks": 3,
+     "type": "short",
+     "q": "Read again the extracts from Nehru's speech 'Tryst with Destiny' and answer the following: (a) Why did Nehru use the expression 'not wholly or in full measure' in the first sentence? (b) What pledge did he want the makers of the Indian Constitution to take? (c) 'The ambition of the greatest man of our generation has been to wipe every tear from every eye.' Who was he referring to?",
+     "answer": "1. (a) India had won independence, but the pledge to end poverty, ignorance and inequality was only partly fulfilled; the task of freedom for all was still ahead.\n2. (b) The pledge to dedicate themselves to the service of India and its people and humanity, and to end poverty, ignorance, disease and inequality of opportunity.\n3. (c) He was referring to Mahatma Gandhi.",
+     "sources": [
+      "ncert-c2"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-13-006",
+     "marks": 2,
+     "type": "very-short",
+     "q": "Here are some of the guiding values of the Constitution and their meaning. Rewrite them by matching them correctly: (a) Sovereign (b) Republic (c) Fraternity (d) Secular with (i) Government will not favour any religion. (ii) People have the supreme right to make decisions. (iii) Head of the state is an elected person. (iv) People should live like brothers and sisters.",
+     "answer": "1. Sovereign: (ii) people have the supreme right to make decisions; Republic: (iii) head of the state is an elected person.\n2. Fraternity: (iv) people should live like brothers and sisters; Secular: (i) government will not favour any religion.",
+     "sources": [
+      "ncert-c2"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-13-007",
+     "marks": 3,
+     "type": "short",
+     "q": "Here are different opinions about what made India a democracy. How much importance would you give to each of these factors? (a) Democracy in India is a gift of the British rulers. We received training to work with representative legislative institutions under the British rule. (b) Freedom Struggle challenged the colonial exploitation and denial of different freedoms to Indians. Free India could not be anything but democratic. (c) We were lucky to have leaders who had democratic convictions. The denial of democracy in several other newly independent countries shows the important role of these leaders.",
+     "answer": "1. (a) Limited importance: British rule gave some experience of legislatures, but it was a colonial regime that denied Indians equal rights and was not a gift.\n2. (b) Very important: the freedom struggle was a fight for freedom and equality, so free India was bound to be democratic (the Motilal Nehru Report, Karachi resolution).\n3. (c) Important: leaders such as Nehru, Ambedkar and Patel believed in democracy and shaped it, but their commitment grew out of the freedom struggle.",
+     "sources": [
+      "ncert-c2"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-13-008",
+     "marks": 3,
+     "type": "short",
+     "q": "Read the following extract from a conduct book for 'married women', published in 1912. 'God has made the female species delicate and fragile both physically and emotionally, pitiably incapable of self-defence. They are destined thus by God to remain in male protection - of father, husband and son - all their lives. Women should, therefore, not despair, but feel obliged that they can dedicate themselves to the service of men'. Do you think the values expressed in this para reflected the values underlying our constitution? Or does this go against the constitutional values?",
+     "answer": "1. It goes against the constitutional values: the Constitution gives equal rights to men and women (equality before law, no discrimination on grounds of sex).\n2. The passage treats women as inferior and dependent, which violates the values of equality, liberty and dignity.\n3. The Constitution gives women the right to vote, to work and to hold office, and so rejects such ideas.",
+     "sources": [
+      "ncert-c2"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-13-009",
+     "marks": 5,
+     "type": "long",
+     "q": "Read the following statements about a constitution. Give reasons why each of these is true or not true. (a) The authority of the rules of the constitution is the same as that of any other law. (b) Constitution lays down how different organs of the government will be formed. (c) Rights of citizens and limits on the power of the government are laid down in the constitution. (d) A constitution is about institutions, not about values.",
+     "answer": "1. (a) Not true: the constitution is the supreme law; ordinary laws must conform to it and can be struck down if they do not.\n2. (b) True: it states how the legislature, executive and judiciary are formed, their powers and their relations.\n3. (c) True: it lays down citizens' fundamental rights and puts limits on the government, to prevent misuse of power.\n4. (d) Not true: a constitution also expresses the values and philosophy of the nation (justice, liberty, equality, fraternity, in the Preamble).\n5. Thus, a constitution is both a set of rules and a statement of the basic values of a society.",
+     "sources": [
+      "ncert-c2"
+     ],
+     "asked": 1
+    }
+   ]
+  },
+  {
+   "no": 14,
+   "title": "Electoral Politics",
+   "questions": [
+    {
+     "id": "9-sst-14-001",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Which of the following statements about the reasons for conducting elections are false?",
+     "options": [
+      "(a) Elections enable people to judge the performance of the government.",
+      "(b) People select the representative of their choice in an election.",
+      "(c) Elections enable people to evaluate the performance of the judiciary.",
+      "(d) People can indicate which policies they prefer."
+     ],
+     "answer": "(c) Elections enable people to evaluate the performance of the judiciary.\nJudges are not elected; elections judge the government, choose representatives and indicate policy preferences.",
+     "sources": [
+      "ncert-c3"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-14-002",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Which of these is not a good reason to say that Indian elections are democratic?",
+     "options": [
+      "(a) India has the largest number of voters in the world.",
+      "(b) India's Election Commission is very powerful.",
+      "(c) In India, everyone above the age of 18 has a right to vote.",
+      "(d) In India, the losing parties accept the electoral verdict."
+     ],
+     "answer": "(a) India has the largest number of voters in the world.\nThe number of voters does not show that the election is free and fair; the other three do.",
+     "sources": [
+      "ncert-c3"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-14-003",
+     "marks": 2,
+     "type": "very-short",
+     "q": "Match the following: (a) It is necessary to keep the voters list up to date because (b) Some constituencies are reserved for SCs and STs so that (c) Everyone has one and only one vote so that (d) Party in power is not allowed to use government vehicles because, with (i) there is a fair representation of all sections of our society (ii) everyone has equal opportunity to elect their representative (iii) all candidates must have a fair chance of competing in elections (iv) some people may have moved away from the area where they voted last.",
+     "answer": "1. (a) matches (iv): people shift residence and the voters' list must be updated.\n2. (b) matches (i): reserved seats ensure fair representation of all sections.\n3. (c) matches (ii): one vote each gives everyone equal opportunity to elect their representative.\n4. (d) matches (iii): this ensures a level playing field for all candidates.",
+     "sources": [
+      "ncert-c3"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-14-004",
+     "marks": 3,
+     "type": "short",
+     "q": "List all the different election related activities mentioned in the chapter and arrange them in a time sequence, beginning with the first activity and ending with the last. Some of these activities are given below: releasing election manifestos; counting of votes; making of voters' list; election campaign; declaration of election results; casting of votes; ordering of re-poll; announcing election schedule; filing nomination.",
+     "answer": "1. Making of voters' list; announcing the election schedule; filing of nominations.\n2. Releasing of election manifestos; election campaign.\n3. Casting of votes; ordering of re-poll (where needed); counting of votes; declaration of election results.",
+     "sources": [
+      "ncert-c3"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-14-005",
+     "marks": 5,
+     "type": "long",
+     "q": "Surekha is an officer in-charge of ensuring free and fair elections in an assembly constituency in a state. Describe what should she focus on for each of the following stages of election: (a) Election campaign (b) Polling day (c) Counting day.",
+     "answer": "1. Campaign: ensure that the model code of conduct is followed (no bribing, no use of government vehicles or funds, no appeal on caste or religion) and all parties get fair time on public media.\n2. Campaign: check that the campaign stops 48 hours before polling and expenses stay within limits.\n3. Polling day: ensure that voters are not threatened or bribed, polling booths are safe and open on time, electoral rolls are accurate, and there is no rigging or impersonation.\n4. Polling day: provide facilities for the elderly and disabled and keep the secret ballot.\n5. Counting day: ensure that votes are counted in the presence of agents of all candidates, the process is secure and transparent, and results are declared correctly.",
+     "sources": [
+      "ncert-c3"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-14-006",
+     "marks": 3,
+     "type": "short",
+     "q": "The table below gives the proportion of different communities among the candidates who won elections to the US Congress: Blacks 8 per cent, Hispanics 5 per cent, Whites 86 per cent in the House of Representatives; their share in the population of the US is Blacks 13, Hispanics 13, Whites 70. Compare these to the proportion of these communities in the population of the US. Based on this, would you suggest a system of reservations in the US Congress? If yes, why and for which communities? If no, why not?",
+     "answer": "1. Blacks and Hispanics are under-represented (8 and 5 per cent against 13 per cent each in the population), while Whites are over-represented (86 per cent against 70 per cent).\n2. Reservation would be useful for Blacks and Hispanics, as their under-representation shows a historical disadvantage in getting elected, as in India for SCs and STs.\n3. This would ensure that their concerns are heard; alternatively one might say it is not needed if the disadvantage can be removed by other measures. Giving a reasoned choice is acceptable.",
+     "sources": [
+      "ncert-c3"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-14-007",
+     "marks": 5,
+     "type": "long",
+     "q": "Can we draw the following conclusions from the information given in this chapter? Give two facts to support your position for each of these. (a) Election Commission of India does not have enough powers to conduct free and fair elections in the country. (b) There is a high level of popular participation in the elections in our country. (c) It is very easy for the party in power to win an election. (d) Many reforms are needed to make our elections completely free and fair.",
+     "answer": "1. (a) No. The Election Commission is independent, can order re-polls, and its orders bind the government; it can transfer officials and postpone elections.\n2. (b) Yes. Voter turnout in India is the same or higher than in many countries, and the poor vote at higher rates than the rich; participation in campaigns is also high.\n3. (c) No. The ruling party frequently loses (incumbents lose about half of the time) and parties in power can lose seats even at the national level.\n4. (d) Yes. Money power, criminals in politics, family dominance in parties and unfair advantage to bigger parties show many reforms are needed.\n5. Hence conclusions (b) and (d) are supported, (a) and (c) are not.",
+     "sources": [
+      "ncert-c3"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-14-008",
+     "marks": 3,
+     "type": "short",
+     "q": "Chinappa was convicted for torturing his wife for dowry. Satbir was held guilty of practicing untouchability. The court did not allow either of them to contest elections. Does this decision go against the principles of democratic elections?",
+     "answer": "1. No. Democracy gives the right to contest elections but allows reasonable restrictions made by law.\n2. Dowry harassment and untouchability are crimes that violate the rights and equality of others, so those convicted can be debarred.\n3. Such rules ensure that those who break the law do not hold public office, and so strengthen democratic principles.",
+     "sources": [
+      "ncert-c3"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-14-009",
+     "marks": 5,
+     "type": "long",
+     "q": "Here are some reports of electoral malpractices from different parts of the world. Is there anything that these countries can learn from India to improve their elections? What would you suggest in each case? (a) During an election in Nigeria, the officer in charge of counting votes deliberately increased the votes of one candidate and declared him elected. The court later found out that more than five lakh votes cast for one candidate were counted in favour of another. (b) Just before elections in Fiji, a pamphlet was distributed warning voters that a vote for former Prime Minister, Mahendra Chaudhry will lead to bloodshed. This was a threat to voters of Indian origin. (c) In the US, each state has its own method of voting, its own procedure of counting and its own authority for conducting elections. Authorities in the state of Florida took many controversial decisions that favoured Mr. Bush in the presidential elections in 2000. But no one could change those decisions.",
+     "answer": "1. (a) Nigeria: counting should be done in the presence of the candidates' agents with strict supervision, and an independent Election Commission with power to act on complaints should be established, as in India.\n2. (b) Fiji: threats to voters are illegal; India's model code of conduct and the Election Commission's power to act against intimidation and communal appeals could be adopted.\n3. (c) US: India has one independent Election Commission that conducts elections with uniform rules across the country, and its decisions can be reviewed by courts; the US could create a single independent authority.\n4. In each case, the principle is the same: an independent, powerful election authority.\n5. Voting with transparency and the right to appeal are needed.",
+     "sources": [
+      "ncert-c3"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-14-010",
+     "marks": 5,
+     "type": "long",
+     "q": "Here are some reports of malpractices in Indian elections. Identify what the problem in each case is. What should be done to correct the situation? (a) Following the announcement of elections, the minister promised to provide financial aid to reopen the closed sugar mill. (b) Opposition parties alleged that their statements and campaign was not given due attention in Doordarshan and All India Radio. (c) An inquiry by the Election Commission showed that electoral rolls of a state contain name of 20 lakh fake voters. (d) The hoodlums of a political party were moving with guns, physically preventing supporters of other political parties to meet the voters and attacking meetings of other parties.",
+     "answer": "1. (a) Violation of the model code of conduct: promises of government funds after elections are announced; the Election Commission should bar and punish such announcements.\n2. (b) Unfair use of state media: the ruling party gets an unfair advantage; equal time must be given to all parties.\n3. (c) Fake voters: the electoral rolls must be revised and verified, and fake entries removed; those responsible should be punished.\n4. (d) Violence and intimidation: the police and the Election Commission must deploy security forces, arrest the offenders and countermand the poll where needed.\n5. These steps ensure a level playing field and free and fair elections.",
+     "sources": [
+      "ncert-c3"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-14-011",
+     "marks": 3,
+     "type": "short",
+     "q": "Ramesh was not in class when this chapter was being taught. He came the next day and repeated what he had heard from his father. Can you tell Ramesh what is wrong with these statements? (a) Women always vote the way men tell them to. So what is the point of giving them the right to vote? (b) Party politics creates tension in society. Elections should be decided by consensus not by competition. (c) Only graduates should be allowed to stand as candidates for elections.",
+     "answer": "1. (a) Wrong: women vote independently, and every adult citizen has the right to vote; equal rights are a basic democratic principle.\n2. (b) Wrong: competition among parties gives voters a choice and keeps governments accountable; consensus on every issue is not possible in a diverse society.\n3. (c) Wrong: this would exclude the majority of Indians and deny equality; education does not decide the ability to represent the people, so it is undemocratic.",
+     "sources": [
+      "ncert-c3"
+     ],
+     "asked": 1
+    }
+   ]
+  },
+  {
+   "no": 15,
+   "title": "Working of Institutions",
+   "questions": [
+    {
+     "id": "9-sst-15-001",
+     "marks": 1,
+     "type": "mcq",
+     "q": "If you are elected as the President of India which of the following decision can you take on your own?",
+     "options": [
+      "(a) Select the person you like as Prime Minister.",
+      "(b) Dismiss a Prime Minister who has a majority in Lok Sabha.",
+      "(c) Ask for reconsideration of a bill passed by both the Houses.",
+      "(d) Nominate the leaders of your choice to the Council of Ministers."
+     ],
+     "answer": "(c) Ask for reconsideration of a bill passed by both the Houses.\nThe President can send back a bill (not a money bill) once for reconsideration; the PM must be the leader of the majority and ministers are chosen by the PM.",
+     "sources": [
+      "ncert-c4"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-15-002",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Who among the following is a part of the political executive?",
+     "options": [
+      "(a) District Collector",
+      "(b) Secretary of the Ministry of Home Affairs",
+      "(c) Home Minister",
+      "(d) Director General of Police"
+     ],
+     "answer": "(c) Home Minister\nThe Home Minister is an elected, political executive; the others are permanent executive (civil servants).",
+     "sources": [
+      "ncert-c4"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-15-003",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Which of the following statements about the judiciary is false?",
+     "options": [
+      "(a) Every law passed by the Parliament needs approval of the Supreme Court",
+      "(b) Judiciary can strike down a law if it goes against the spirit of the Constitution",
+      "(c) Judiciary is independent of the Executive",
+      "(d) Any citizen can approach the courts if her rights are violated"
+     ],
+     "answer": "(a) Every law passed by the Parliament needs approval of the Supreme Court\nLaws take effect without Supreme Court approval; the Court reviews them only if challenged.",
+     "sources": [
+      "ncert-c4"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-15-004",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Which of the following institutions can make changes to an existing law of the country?",
+     "options": [
+      "(a) The Supreme Court",
+      "(b) The President",
+      "(c) The Prime Minister",
+      "(d) The Parliament"
+     ],
+     "answer": "(d) The Parliament\nOnly Parliament has the power to make and amend laws.",
+     "sources": [
+      "ncert-c4"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-15-005",
+     "marks": 3,
+     "type": "short",
+     "q": "Match the ministry with the news that the ministry may have released: (a) A new policy is being made to increase the jute exports from the country. (b) Telephone services will be made more accessible to rural areas. (c) The price of rice and wheat sold under the Public Distribution System will go down. (d) A pulse polio campaign will be launched. (e) The allowances of the soldiers posted on high altitudes will be increased. Ministries: (i) Ministry of Defence (ii) Ministry of Agriculture, Food and Public Distribution (iii) Ministry of Health (iv) Ministry of Commerce and Industry (v) Ministry of Communications and Information Technology.",
+     "answer": "1. (a) Jute exports: (iv) Ministry of Commerce and Industry.\n2. (b) Telephone services: (v) Ministry of Communications and Information Technology.\n3. (c) PDS prices: (ii) Ministry of Agriculture, Food and Public Distribution; (d) pulse polio: (iii) Ministry of Health; (e) soldiers' allowances: (i) Ministry of Defence.",
+     "sources": [
+      "ncert-c4"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-15-006",
+     "marks": 3,
+     "type": "short",
+     "q": "Of all the institutions that we have studied in this chapter, name the one that exercises the powers on each of the following matters. (a) Decision on allocation of money for developing infrastructure like roads, irrigation etc. and different welfare activities for the citizens (b) Considers the recommendation of a Committee on a law to regulate the stock exchange (c) Decides on a legal dispute between two state governments (d) Implements the decision to provide relief for the victims of an earthquake.",
+     "answer": "1. (a) The Parliament (Lok Sabha), which approves the budget on the proposal of the government.\n2. (b) The Parliament, which makes laws and considers its committees' reports.\n3. (c) The Supreme Court, which settles disputes between state governments; (d) the Executive (Government/ministries), which implements decisions.",
+     "sources": [
+      "ncert-c4"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-15-007",
+     "marks": 3,
+     "type": "short",
+     "q": "Why is the Prime Minister in India not directly elected by the people? Choose the most appropriate answer and give reasons for your choice. (a) In a Parliamentary democracy only the leader of the majority party in the Lok Sabha can become the Prime Minister. (b) Lok Sabha can remove the Prime Minister and the Council of Ministers even before the expiry of their term. (c) Since the Prime Minister is appointed by the President there is no need for it. (d) Direct election of the Prime Minister will involve lot of expenditure on election.",
+     "answer": "1. The most appropriate answer is (a): in the parliamentary system the people elect the MPs, and the leader of the majority party (or alliance) in the Lok Sabha becomes the Prime Minister.\n2. The Prime Minister stays in office only as long as he or she has the support of a majority in the Lok Sabha, so direct election is not needed.\n3. The other options are secondary: (b) is a consequence, (c) is wrong as the President must appoint the majority leader, and (d) cost is not the reason.",
+     "sources": [
+      "ncert-c4"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-15-008",
+     "marks": 3,
+     "type": "short",
+     "q": "Three friends went to watch a film that showed the hero becoming Chief Minister for a day and making big changes in the state. Imran said this is what the country needs. Rizwan said this kind of a personal rule without institutions is dangerous. Shankar said all this is a fantasy. No minister can do anything in one day. What would be your reaction to such a film?",
+     "answer": "1. I agree with Rizwan and Shankar: a Chief Minister works within the Constitution, through the legislature, ministers, officials and courts; one person cannot change everything.\n2. Personal rule without institutions is dangerous because power would be unaccountable and could be misused.\n3. Such a film is fantasy; real change needs laws, budgets and institutions, though it can show the need for a responsive government.",
+     "sources": [
+      "ncert-c4"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-15-009",
+     "marks": 3,
+     "type": "short",
+     "q": "A teacher was making preparations for a mock parliament. She called two students to act as leaders of two political parties. She gave them an option: Each one could choose to have a majority either in the mock Lok Sabha or in the mock Rajya Sabha. If this choice was given to you, which one would you choose and why?",
+     "answer": "1. I would choose a majority in the Lok Sabha.\n2. The Council of Ministers is responsible to the Lok Sabha and the government stays only while it has a majority there; the Lok Sabha has more power over money bills and, in disputes on ordinary bills, a joint sitting is dominated by it.\n3. The Rajya Sabha can only delay money bills (for 14 days) and cannot remove the government.",
+     "sources": [
+      "ncert-c4"
+     ],
+     "asked": 1
+    }
+   ]
+  },
+  {
+   "no": 16,
+   "title": "Democratic Rights",
+   "questions": [
+    {
+     "id": "9-sst-16-001",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Which of the following is not an instance of an exercise of a fundamental right?",
+     "options": [
+      "(a) Workers from Bihar go to the Punjab to work on the farms",
+      "(b) Christian missions set up a chain of missionary schools",
+      "(c) Men and women government employees get the same salary",
+      "(d) Parents' property is inherited by their children"
+     ],
+     "answer": "(d) Parents' property is inherited by their children\nInheritance is a legal right, not a fundamental right; the other cases are freedom of movement and occupation, cultural/educational rights and equality.",
+     "sources": [
+      "ncert-c5"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-16-002",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Which of the following freedoms is not available to an Indian citizen?",
+     "options": [
+      "(a) Freedom to criticise the government",
+      "(b) Freedom to participate in armed revolution",
+      "(c) Freedom to start a movement to change the government",
+      "(d) Freedom to oppose the central values of the Constitution"
+     ],
+     "answer": "(b) Freedom to participate in armed revolution\nThe Constitution gives only peaceful, lawful freedoms; armed revolt is not allowed.",
+     "sources": [
+      "ncert-c5"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-16-003",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Which of the following rights is available under the Indian Constitution?",
+     "options": [
+      "(a) Right to work",
+      "(b) Right to adequate livelihood",
+      "(c) Right to protect one's culture",
+      "(d) Right to privacy"
+     ],
+     "answer": "(c) Right to protect one's culture\nCultural and educational rights are fundamental rights for minorities (the right to work and livelihood are not fundamental rights in the text).",
+     "sources": [
+      "ncert-c5"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-16-004",
+     "marks": 2,
+     "type": "very-short",
+     "q": "Name the Fundamental Right under which each of the following rights falls: (a) Freedom to propagate one's religion (b) Right to life (c) Abolition of untouchability (d) Ban on bonded labour.",
+     "answer": "1. (a) Right to Freedom of Religion; (b) Right to Freedom (right to life and personal liberty).\n2. (c) Right to Equality; (d) Right against Exploitation.",
+     "sources": [
+      "ncert-c5"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-16-005",
+     "marks": 3,
+     "type": "short",
+     "q": "Which of these statements about the relationship between democracy and rights is more valid? Give reasons for your preference. (a) Every country that is a democracy gives rights to its citizens. (b) Every country that gives rights to its citizens is a democracy. (c) Giving rights is good, but it is not necessary for a democracy.",
+     "answer": "1. (a) is the most valid: a democracy needs rights such as the right to vote, to contest elections and to express views; without these, there is no democracy.\n2. (b) is not valid: some non-democratic countries (monarchies) give rights to their citizens but do not allow them to choose the government.\n3. (c) is not valid: rights are essential to democracy and protect the minority from the majority.",
+     "sources": [
+      "ncert-c5"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-16-006",
+     "marks": 3,
+     "type": "short",
+     "q": "Are these restrictions on the right to freedom justified? Give reasons for your answer. (a) Indian citizens need permission to visit some border areas of the country for reasons of security. (b) Outsiders are not allowed to buy property in some areas to protect the interest of the local population. (c) The government bans the publication of a book that can go against the ruling party in the next elections.",
+     "answer": "1. (a) Justified: it is a reasonable restriction in the interest of the security of the nation.\n2. (b) Justified: it protects the culture and land rights of local (tribal) people from outsiders.\n3. (c) Not justified: banning a book for political reasons violates freedom of speech and expression; it is for the benefit of the ruling party.",
+     "sources": [
+      "ncert-c5"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-16-007",
+     "marks": 5,
+     "type": "long",
+     "q": "Manoj went to a college to apply for admission into an MBA course. The clerk refused to take his application and said 'You, the son of a sweeper, wish to be a manager! Has anyone done this job in your community? Go to the municipality office and apply for a sweeper's position'. Which of Manoj's fundamental rights are being violated in this instance? Spell these out in a letter from Manoj to the district collector.",
+     "answer": "Rights violated: Right to Equality (equality before law, no discrimination on grounds of caste, equal opportunity) and Right to Freedom (freedom to choose a profession); also untouchability.\nLetter:\n1. To the District Collector, [name of district]; Subject: complaint of caste discrimination in admission.\n2. I went to apply for the MBA course at [college] on [date], but the clerk refused my application because I am a sweeper's son and told me to apply for a sweeper's job.\n3. This violates my rights under Article 15 (no discrimination on grounds of caste), Article 16 (equality of opportunity) and Article 19(1)(g) (freedom to practise any profession), and is a form of untouchability banned by Article 17.\n4. I request you to take action against the clerk and make sure that my application is accepted on merit.\n5. Yours faithfully, Manoj.",
+     "sources": [
+      "ncert-c5"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-16-008",
+     "marks": 3,
+     "type": "short",
+     "q": "When Madhurima went to the property registration office, the Registrar told her, 'You can't write your name as Madhurima Banerjee d/o A. K. Banerjee. You are married, so you must give your husband's name. Your husband's surname is Rao. So your name should be changed to Madhurima Rao.' She did not agree. She said 'If my husband's name has not changed after marriage, why should mine?' In your opinion who is right in this dispute? And why?",
+     "answer": "1. Madhurima is right.\n2. The Constitution gives equal rights to men and women (right to equality, no discrimination on the basis of sex); a woman is free to keep her own name.\n3. The Registrar's demand treats women unequally and violates her right to freedom of expression and dignity.",
+     "sources": [
+      "ncert-c5"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-16-009",
+     "marks": 5,
+     "type": "long",
+     "q": "Thousands of tribals and other forest dwellers gathered at Piparia in Hoshangabad district in Madhya Pradesh to protest against their proposed displacement from the Satpura National Park, Bori Wildlife Sanctuary and Panchmarhi Wildlife Sanctuary. They argue that such a displacement is an attack on their livelihood and beliefs. Government claims that their displacement is essential for the development of the area and for protection of wildlife. Write a petition on behalf of the forest dwellers to the NHRC, a response from the government and a report of the NHRC on this matter.",
+     "answer": "1. Petition: the forest dwellers say that they have lived in the forests for generations and displacement will take away their livelihood (forest produce, farming) and religious and cultural life, violating the right to life and livelihood, and ask the NHRC to intervene.\n2. Government response: wildlife conservation and development require the relocation; it will provide compensation, land and rehabilitation.\n3. NHRC report: it examines both sides and finds that displacement without consent and proper rehabilitation violates human rights.\n4. It recommends consulting the communities, giving them a fair share and alternatives, and balancing conservation with their rights.\n5. It asks the government to report back on the action taken.",
+     "sources": [
+      "ncert-c5"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-16-010",
+     "marks": 3,
+     "type": "short",
+     "q": "Draw a web interconnecting different rights discussed in this chapter. For example right to freedom of movement is connected to the freedom of occupation. Give an example for each connection.",
+     "answer": "1. Freedom of movement connects to freedom of occupation: a person can move to another city or state for work.\n2. Freedom of movement connects to freedom of religion: it allows pilgrimage.\n3. Freedom of speech and expression connects to the right to constitutional remedies: a citizen can go to court when the freedom to speak is denied; the right to equality connects to the right against exploitation (equal pay for men and women).",
+     "sources": [
+      "ncert-c5"
+     ],
+     "asked": 1
+    }
+   ]
+  },
+  {
+   "no": 17,
+   "title": "The Story of Village Palampur",
+   "questions": [
+    {
+     "id": "9-sst-17-001",
+     "marks": 3,
+     "type": "short",
+     "q": "Modern farming methods require more inputs which are manufactured in industry. Do you agree?",
+     "answer": "1. Yes. Modern farming uses HYV seeds, chemical fertilisers, pesticides, tractors, tubewells and pumpsets, which are made in industry.\n2. Traditional farming used cattle, cow dung and seeds saved by the farmer; modern farming depends on factory-made inputs and on electricity or diesel.\n3. So, farmers need to buy these inputs with money, and so agriculture and industry are linked.",
+     "sources": [
+      "ncert-e1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-17-002",
+     "marks": 3,
+     "type": "short",
+     "q": "How did the spread of electricity help farmers in Palampur?",
+     "answer": "1. Electricity ran tubewells to irrigate large areas of land; earlier, Persian wheels run by bullocks irrigated small areas.\n2. More land could be irrigated, so farmers could grow three different crops in a year instead of one.\n3. It also saved time and cost and increased production and income.",
+     "sources": [
+      "ncert-e1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-17-003",
+     "marks": 3,
+     "type": "short",
+     "q": "Is it important to increase the area under irrigation? Why?",
+     "answer": "1. Yes. In India a little less than 40 per cent of the cultivated area was irrigated at the time, and most farmers depend on monsoon rain, which is uncertain.\n2. Irrigation allows multiple cropping and the use of HYV seeds, giving higher yields.\n3. It will raise farm output and farmers' income and reduce risk.",
+     "sources": [
+      "ncert-e1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-17-004",
+     "marks": 3,
+     "type": "short",
+     "q": "Construct a table on the distribution of land among the 450 families of Palampur.",
+     "answer": "Families | Land\n1. 150 families (about one third) | landless, mostly dalits.\n2. 240 families | small plots of land less than 2 hectares.\n3. 60 families | medium and large farmers who cultivate more than 2 hectares (a few have over 10 hectares).",
+     "sources": [
+      "ncert-e1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-17-005",
+     "marks": 3,
+     "type": "short",
+     "q": "Why are the wages for farm labourers in Palampur less than minimum wages?",
+     "answer": "1. There is heavy competition for work among the farm labourers (many landless people and few jobs), so they agree to work for lower wages.\n2. Wages are fixed by the medium and large farmers who need labourers, and labourers have no other source of income.\n3. The government's minimum wage (Rs 300 per day in the text) is not enforced, so they get less (Dala, for example, is paid Rs 160).",
+     "sources": [
+      "ncert-e1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-17-006",
+     "marks": 5,
+     "type": "long",
+     "q": "What are the different ways of increasing production on the same piece of land? Use examples to explain.",
+     "answer": "1. Multiple cropping: growing more than one crop on the same land in a year, as the farmers in Palampur grow jowar and bajra in kharif, potato in between, and wheat in rabi.\n2. Modern farming methods: using HYV seeds, which give much more grain on single plants (as the Green Revolution wheat in Punjab, Haryana and UP).\n3. Irrigation: tubewells and canals bring water for multiple cropping (electric tubewells in Palampur).\n4. Use of chemical fertilisers and pesticides, and farm machinery (tractors, threshers).\n5. Production on the same land rose from 1,300 kg per hectare to 3,200 kg per hectare of wheat in Palampur; but chemical fertilisers can harm soil and reduce water (Punjab).",
+     "sources": [
+      "ncert-e1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-17-007",
+     "marks": 3,
+     "type": "short",
+     "q": "Describe the work of a farmer with 1 hectare of land.",
+     "answer": "1. A small farmer with 1 hectare ploughs the land, sows seeds, irrigates (with a tubewell or pumpset on rent), and applies fertiliser and pesticides.\n2. He does the weeding, harvesting and threshing largely with the help of family labour, and sells the surplus in the market.\n3. The income from one hectare is not enough for a family; he often takes a loan or works as a labourer for others.",
+     "sources": [
+      "ncert-e1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-17-008",
+     "marks": 3,
+     "type": "short",
+     "q": "How do the medium and large farmers obtain capital for farming? How is it different from the small farmers?",
+     "answer": "1. Medium and large farmers have their own savings from the surplus they sell in the market.\n2. Small farmers have little or no surplus (they keep it for food) and so borrow from large farmers or moneylenders or traders at high rates of interest.\n3. Because of this, small farmers fall into debt and have to work for the lenders as labour, while large farmers can reinvest.",
+     "sources": [
+      "ncert-e1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-17-009",
+     "marks": 3,
+     "type": "short",
+     "q": "On what terms did Savita get a loan from Tajpal Singh? Would Savita's condition be different if she could get a loan from the bank at a low rate of interest?",
+     "answer": "1. Savita needed at least Rs 3,000 for working capital and borrowed it from Tejpal Singh, a large farmer, at 24 per cent interest for four months (a very high rate); she also promised to work on his field as a farm labourer at harvest at Rs 100 per day, a low wage.\n2. If she could get a loan from a bank at a low interest rate, she could cultivate her own land without being obliged to work for Tajpal Singh and would get better wages.\n3. She would be able to repay and save, so her condition would improve.",
+     "sources": [
+      "ncert-e1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-17-010",
+     "marks": 2,
+     "type": "very-short",
+     "q": "What are the non-farm production activities taking place in your region? (Examples from Palampur)",
+     "answer": "1. Dairy (milk from buffaloes sold to Raiganj), small-scale manufacturing (e.g. jaggery), shop-keeping and trade.\n2. Transport (rickshaws, tongas, jeeps, trucks and tractors).",
+     "sources": [
+      "ncert-e1"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-17-011",
+     "marks": 3,
+     "type": "short",
+     "q": "What can be done so that more non-farm production activities can be started in villages?",
+     "answer": "1. Cheap credit from banks and cooperatives for small-scale activities and markets, so people can start dairy, poultry and crafts.\n2. Better roads, transport, electricity and storage, so products reach markets.\n3. Training in skills and set-up of small industries and agro-processing in villages.",
+     "sources": [
+      "ncert-e1"
+     ],
+     "asked": 1
+    }
+   ]
+  },
+  {
+   "no": 18,
+   "title": "People as Resource",
+   "questions": [
+    {
+     "id": "9-sst-18-001",
+     "marks": 3,
+     "type": "short",
+     "q": "What do you understand by 'people as a resource'?",
+     "answer": "1. It is a way of looking at the working people of a country in terms of their skills and abilities to produce goods and services.\n2. A population becomes human capital when it is made healthy, educated and skilled through investment in education, training and health.\n3. Such people are an asset, not a liability, and contribute to national income and growth.",
+     "sources": [
+      "ncert-e2"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-18-002",
+     "marks": 3,
+     "type": "short",
+     "q": "How is human resource different from other resources like land and physical capital?",
+     "answer": "1. Human resource can use land and physical capital and make them useful; land and capital cannot use themselves.\n2. Human beings can improve their skills through education and health, which makes the other resources more productive.\n3. Human capital is an input as well as the user of the other resources, and grows with investment.",
+     "sources": [
+      "ncert-e2"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-18-003",
+     "marks": 3,
+     "type": "short",
+     "q": "What is the role of education in human capital formation?",
+     "answer": "1. Education gives knowledge and skills and provides new aspirations and values of life, which increases efficiency and productivity.\n2. Educated people get better jobs and higher income and use the opportunities available.\n3. It contributes to national income, makes people aware of their rights, and benefits society at large.",
+     "sources": [
+      "ncert-e2"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-18-004",
+     "marks": 3,
+     "type": "short",
+     "q": "What is the role of health in human capital formation?",
+     "answer": "1. A healthy person can work better and for longer; health is a person's ability to realise his or her potential.\n2. Health improves the efficiency and productivity of workers.\n3. Without good health, a person is less able to take advantage of education and skills; sound health also improves life expectancy.",
+     "sources": [
+      "ncert-e2"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-18-005",
+     "marks": 2,
+     "type": "very-short",
+     "q": "What part does health play in the individual's working life?",
+     "answer": "1. A healthy person works with more energy and efficiency and has fewer absences.\n2. Health lets the person utilise opportunities, earn well and contribute to society.",
+     "sources": [
+      "ncert-e2"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-18-006",
+     "marks": 3,
+     "type": "short",
+     "q": "What are the various activities undertaken in the primary sector, secondary sector and tertiary sector?",
+     "answer": "1. Primary sector: agriculture, forestry, animal husbandry, fishing, poultry farming, mining and quarrying.\n2. Secondary sector: manufacturing (industry).\n3. Tertiary sector: trade, transport, communication, banking, education, health, tourism, insurance and other services.",
+     "sources": [
+      "ncert-e2"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-18-007",
+     "marks": 2,
+     "type": "very-short",
+     "q": "What is the difference between economic activities and non-economic activities?",
+     "answer": "1. Economic activities add value to the national income (market activities are done for pay or profit, and non-market activities are for self-consumption).\n2. Non-economic activities are those done out of love, duty or for oneself (such as cooking for one's family or taking care of one's younger brother) and are not counted in national income.",
+     "sources": [
+      "ncert-e2"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-18-008",
+     "marks": 3,
+     "type": "short",
+     "q": "Why are women employed in low paid work?",
+     "answer": "1. Women generally have less education and low skill formation, so they get low-paid jobs.\n2. Many work where there is no job security, with irregular and low income and no maternity leave, childcare or social security.\n3. Household work done by women is not paid or recognised in national income; women with high education and skills are paid at par with men.",
+     "sources": [
+      "ncert-e2"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-18-009",
+     "marks": 2,
+     "type": "very-short",
+     "q": "How will you explain the term unemployment?",
+     "answer": "1. Unemployment exists when people who are willing to work at the going wage rate cannot find jobs.\n2. It is counted for people aged 15-59 years; those who do not want to work, and children, the old and the ill are not counted as unemployed.",
+     "sources": [
+      "ncert-e2"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-18-010",
+     "marks": 3,
+     "type": "short",
+     "q": "What is the difference between disguised unemployment and seasonal unemployment?",
+     "answer": "1. Disguised unemployment: more people are employed on a task than are needed (for example, five members on a farm needing only two); the extra ones add nothing to output.\n2. Seasonal unemployment: people are unemployed during some months of the year because the work is seasonal (for example, farm labourers in the off-season).\n3. Disguised unemployment is hidden, while seasonal unemployment is open for part of the year.",
+     "sources": [
+      "ncert-e2"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-18-011",
+     "marks": 3,
+     "type": "short",
+     "q": "Why is educated unemployed, a peculiar problem of India?",
+     "answer": "1. Many educated young people (graduates, post-graduates and technically qualified) cannot find jobs; the unemployment rate among the educated is higher than among the uneducated.\n2. Jobs do not match the education given, and there is a surplus of certain kinds of skills (such as engineers) and shortages of others.\n3. This wastes human resources, and these people are unwilling to take lower jobs.",
+     "sources": [
+      "ncert-e2"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-18-012",
+     "marks": 3,
+     "type": "short",
+     "q": "In which field do you think India can build the maximum employment opportunity?",
+     "answer": "1. Agriculture and rural non-farm activities (food processing, dairy, small-scale industry) can absorb many workers.\n2. The tertiary sector (tourism, IT and IT-enabled services, health, education) can also create many jobs.\n3. Small and cottage industries and skill development help.",
+     "sources": [
+      "ncert-e2"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-18-013",
+     "marks": 3,
+     "type": "short",
+     "q": "Can you suggest some measures in the education system to mitigate the problem of the educated unemployed?",
+     "answer": "1. Vocational and skill-based courses that match market needs.\n2. Training in entrepreneurship, so that students can start their own enterprises.\n3. Tie-ups with industry and apprenticeships, and revising the curriculum to give practical skills.",
+     "sources": [
+      "ncert-e2"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-18-014",
+     "marks": 5,
+     "type": "long",
+     "q": "Which capital would you consider the best: land, labour, physical capital and human capital? Why?",
+     "answer": "1. Human capital is the best of the four.\n2. Land and physical capital are of no use unless people can use them; humans make them productive.\n3. Human capital can be improved by education, training and health and gives knowledge and innovation, which raises productivity.\n4. Countries such as Japan have little land but became rich through human capital.\n5. Unlike land, human capital grows with use and generates new ideas and technology.",
+     "sources": [
+      "ncert-e2"
+     ],
+     "asked": 1
+    }
+   ]
+  },
+  {
+   "no": 19,
+   "title": "Poverty as a Challenge",
+   "questions": [
+    {
+     "id": "9-sst-19-001",
+     "marks": 5,
+     "type": "long",
+     "q": "Describe how the poverty line is estimated in India?",
+     "answer": "1. Poverty is measured by the poverty line, which is based on the minimum necessary level for a person to fulfil basic needs (food, clothing, shelter, education, health).\n2. It uses a desired calorie requirement: 2,400 calories per person per day in rural areas and 2,100 in urban areas (urban dwellers need less because of less physical work).\n3. The money value of these (and other items) is calculated to get the amount of expenditure needed for the poverty line.\n4. In 2011-12 the poverty line was Rs 816 per person per month for rural areas and Rs 1,000 for urban areas.\n5. It is estimated periodically through sample surveys by the National Sample Survey Organisation (NSSO), and varies with time and place.",
+     "sources": [
+      "ncert-e3"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-19-002",
+     "marks": 3,
+     "type": "short",
+     "q": "Do you think that present methodology of poverty estimation is appropriate?",
+     "answer": "1. It is based on the money needed for food, but does not include non-food needs such as education, health, shelter, and a basic standard of living.\n2. It ignores social aspects such as illiteracy, ill health, lack of access to healthcare, drinking water and sanitation, and discrimination (social exclusion).\n3. So the estimate is incomplete and the poverty line should include more factors (for example, the idea of human poverty).",
+     "sources": [
+      "ncert-e3"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-19-003",
+     "marks": 3,
+     "type": "short",
+     "q": "Describe poverty trends in India since 1973?",
+     "answer": "1. Poverty fell from about 45 per cent in 1993-94 to 37.2 per cent in 2004-05, and to about 22 per cent in 2011-12.\n2. The proportion of the poor declined in the two decades between 1973 and 1993, but the number of poor remained about the same.\n3. The number of poor fell from 407 million in 2004-05 to 270 million in 2011-12.",
+     "sources": [
+      "ncert-e3"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-19-004",
+     "marks": 5,
+     "type": "long",
+     "q": "Discuss the major reasons for poverty in India?",
+     "answer": "1. Historical: low economic growth during British rule and slow growth in the first decades after independence; the benefits of growth did not reach the poor.\n2. Population growth: a high rate of growth of population reduced the per capita income.\n3. Inequality: unequal distribution of land and other resources, and the failure of land reforms.\n4. Unemployment and underemployment, and low income of agricultural labour and casual workers.\n5. Social and cultural factors: expensive social obligations (marriages, festivals), indebtedness, caste and other disadvantages.",
+     "sources": [
+      "ncert-e3"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-19-005",
+     "marks": 3,
+     "type": "short",
+     "q": "Identify the social and economic groups which are most vulnerable to poverty in India.",
+     "answer": "1. Social groups: Scheduled Castes and Scheduled Tribes (43 out of 100 STs and 29 per cent of SCs are poor).\n2. Economic groups: rural agricultural labour households and urban casual labour households (34 per cent each).\n3. Within families, women, the elderly and female infants may be denied equal access to resources.",
+     "sources": [
+      "ncert-e3"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-19-006",
+     "marks": 3,
+     "type": "short",
+     "q": "Give an account of interstate disparities of poverty in India.",
+     "answer": "1. The proportion of poor is not the same in all states: Bihar (33.7 per cent) and Odisha (32.6 per cent) are the poorest, and Madhya Pradesh, Assam and Uttar Pradesh are also above the all-India level (21.9 per cent in 2011-12).\n2. Kerala, Maharashtra, Andhra Pradesh, Tamil Nadu, Gujarat and West Bengal have reduced poverty considerably.\n3. Punjab and Haryana did so through agricultural growth, Kerala through human resource development, West Bengal through land reforms, and Andhra Pradesh and Tamil Nadu through the public distribution of foodgrains.",
+     "sources": [
+      "ncert-e3"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-19-007",
+     "marks": 3,
+     "type": "short",
+     "q": "Describe global poverty trends.",
+     "answer": "1. Extreme poverty (people living on less than 2.15 dollars a day) fell from 16.27 per cent in 2010 to 9.05 per cent in 2019.\n2. Poverty fell greatly in China and the South-East Asian countries through rapid growth and human resource investment; in South Asia, it fell too (12.8 per cent in 2017 to 10.9 per cent in 2021).\n3. In Sub-Saharan Africa it remains very high (35.4 per cent in 2019), and in Latin America it has risen and poverty has reappeared in some former socialist countries such as Russia.",
+     "sources": [
+      "ncert-e3"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-19-008",
+     "marks": 5,
+     "type": "long",
+     "q": "Describe current government strategy of poverty alleviation?",
+     "answer": "1. The strategy has two parts: promoting economic growth and targeted anti-poverty programmes.\n2. Growth: high growth rates and the increase in opportunities help reduce poverty (as in China).\n3. Programmes: the National Rural Employment Guarantee Act 2005 (NREGA) gives 100 days of wage employment to rural households; PMRY (Prime Minister Rozgar Yojana) helps in self-employment, and SGSY, and Pradhan Mantri Gramodaya Yojana helps in basic services; Antyodaya Anna Yojana gives food.\n4. Other steps: providing food security through the PDS, and the minimum needs programme (education, health, nutrition).\n5. Despite the success, poverty persists due to uneven implementation, corruption and inequality, so there is still a challenge; the goal is to remove poverty in all its forms by 2030 (SDGs).",
+     "sources": [
+      "ncert-e3"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-19-009",
+     "marks": 2,
+     "type": "very-short",
+     "q": "What do you understand by human poverty?",
+     "answer": "1. Human poverty is a wider concept than income poverty: it includes illiteracy, poor health and malnutrition, lack of job opportunities, and a lack of basic needs.\n2. It also includes denial of dignity, social exclusion and vulnerability.",
+     "sources": [
+      "ncert-e3"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-19-010",
+     "marks": 2,
+     "type": "very-short",
+     "q": "Who are the poorest of the poor?",
+     "answer": "1. People who are the most vulnerable to poverty, such as women, elderly people and female infants in poor households, are the poorest of the poor.\n2. They are denied equal access to the resources available to the family.",
+     "sources": [
+      "ncert-e3"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-19-011",
+     "marks": 3,
+     "type": "short",
+     "q": "What are the main features of the National Rural Employment Guarantee Act 2005?",
+     "answer": "1. It guarantees 100 days of wage employment in a year to every rural household whose adult members volunteer for unskilled manual work.\n2. One-third of the proposed jobs are reserved for women, and if employment is not provided, the applicants get an unemployment allowance.\n3. It also aims at the growth of agriculture and rural industry by creating durable assets (roads, water conservation) and tries to protect the rights of the poor.",
+     "sources": [
+      "ncert-e3"
+     ],
+     "asked": 1
+    }
+   ]
+  },
+  {
+   "no": 20,
+   "title": "Food Security in India",
+   "questions": [
+    {
+     "id": "9-sst-20-001",
+     "marks": 3,
+     "type": "short",
+     "q": "How is food security ensured in India?",
+     "answer": "1. The government has a carefully designed food security system with two components: buffer stock and the Public Distribution System (PDS).\n2. Buffer stock: foodgrains, mainly wheat and rice, are procured by the FCI at the Minimum Support Price (MSP) and stored.\n3. PDS: food from the buffer is distributed at the issue price through ration shops (fair price shops); other programmes such as Mid-Day Meals, ICDS and Antyodaya Anna Yojana add to this.",
+     "sources": [
+      "ncert-e4"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-20-002",
+     "marks": 3,
+     "type": "short",
+     "q": "Which are the people more prone to food insecurity?",
+     "answer": "1. The landless or land-poor households in rural areas and people working in ill-paid occupations and seasonal activities.\n2. The urban casual labourers engaged in seasonal activities, and the traditional artisans, petty self-employed workers and beggars.\n3. Social groups such as SCs, STs and some OBCs, and people affected by natural disasters, and a high proportion of women who are pregnant or nursing.",
+     "sources": [
+      "ncert-e4"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-20-003",
+     "marks": 3,
+     "type": "short",
+     "q": "Which states are more food insecure in India?",
+     "answer": "1. Economically backward states with high poverty, such as Uttar Pradesh (eastern and south-eastern parts), Bihar, Jharkhand, Odisha, West Bengal, Chhattisgarh, and parts of Madhya Pradesh and Maharashtra.\n2. Tribal and remote areas and regions prone to natural disasters.\n3. Uttar Pradesh has the largest number of food insecure people.",
+     "sources": [
+      "ncert-e4"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-20-004",
+     "marks": 5,
+     "type": "long",
+     "q": "Do you believe that green revolution has made India self-sufficient in food grains? How?",
+     "answer": "1. Yes. After the Green Revolution (late 1960s) in wheat and rice, grain output grew sharply, mostly in Punjab, Haryana, western Uttar Pradesh, Andhra Pradesh and Tamil Nadu.\n2. Total foodgrain production was 252.22 million tonnes in 2015-16 and 275.68 million tonnes in 2016-17.\n3. Because of HYV seeds, fertilisers and irrigation, India stopped depending on imports and was able to keep large buffer stocks.\n4. Hence, famines have not occurred since the Green Revolution despite droughts.\n5. But the benefit was uneven: it was concentrated in a few states and crops, and a section of people is still without enough food.",
+     "sources": [
+      "ncert-e4"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-20-005",
+     "marks": 3,
+     "type": "short",
+     "q": "A section of people in India are still without food. Explain?",
+     "answer": "1. Although the country is self-sufficient in foodgrains, a large section is food insecure because it is poor and cannot afford enough nutritious food.\n2. Landless labourers, casual workers, the elderly and women have low and irregular income and cannot access food.\n3. In some regions the production and distribution are uneven, and PDS fails to reach all people.",
+     "sources": [
+      "ncert-e4"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-20-006",
+     "marks": 3,
+     "type": "short",
+     "q": "What happens to the supply of food when there is a disaster or a calamity?",
+     "answer": "1. Production of foodgrains falls in the affected area (a drought, flood or earthquake).\n2. Food supply decreases and prices rise, and the poor cannot afford to buy food, which creates food shortages and may lead to hunger, and sometimes famine.\n3. The government has to provide food from the buffer stock and relief and the poor are the first to suffer.",
+     "sources": [
+      "ncert-e4"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-20-007",
+     "marks": 3,
+     "type": "short",
+     "q": "Differentiate between seasonal hunger and chronic hunger?",
+     "answer": "1. Chronic hunger is a consequence of diets persistently inadequate in quantity and/or quality; poor people suffer from it because of their very low income.\n2. Seasonal hunger is related to cycles of food growing and harvesting; it occurs in rural areas when there is a lack of work in some seasons, and in urban areas for casual labour.\n3. Chronic hunger is permanent; seasonal hunger occurs at certain times of the year.",
+     "sources": [
+      "ncert-e4"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-20-008",
+     "marks": 5,
+     "type": "long",
+     "q": "What has our government done to provide food security to the poor? Discuss any two schemes launched by the government?",
+     "answer": "1. The government created a food security system with buffer stock and the Public Distribution System (PDS).\n2. Mid-Day Meal Scheme: provides cooked meals to children in primary and upper-primary schools, improving nutrition and attendance.\n3. Antyodaya Anna Yojana (AAY): launched in December 2000 for the poorest of the poor families, giving 35 kg of foodgrains per month at highly subsidised rates (Rs 2 a kg for wheat and Rs 3 a kg for rice).\n4. Other programmes: ICDS, Food for Work, the National Food Security Act 2013.\n5. Many poverty alleviation programmes also include a food security component.",
+     "sources": [
+      "ncert-e4"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-20-009",
+     "marks": 3,
+     "type": "short",
+     "q": "Why buffer stock is created by the government?",
+     "answer": "1. To distribute foodgrains in the deficit areas and among the poorer sections at a price lower than the market price (the issue price).\n2. To resolve the problem of shortage of food during adverse weather conditions or calamities.\n3. To stabilise prices: it also gives farmers an assured price (MSP) for their crops.",
+     "sources": [
+      "ncert-e4"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-20-010",
+     "marks": 2,
+     "type": "very-short",
+     "q": "Write a note on Minimum Support Price.",
+     "answer": "1. MSP is the price at which the government buys the foodgrains from farmers, announced in advance before the sowing season.\n2. It is meant to give farmers an incentive to grow more and to protect them from price falls.",
+     "sources": [
+      "ncert-e4"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-20-011",
+     "marks": 2,
+     "type": "very-short",
+     "q": "Write a note on Buffer stock.",
+     "answer": "1. Buffer stock is the stock of foodgrains, mainly wheat and rice, procured by the government through the Food Corporation of India (FCI).\n2. It is stored in granaries and used to distribute food to the poor and during shortages.",
+     "sources": [
+      "ncert-e4"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-20-012",
+     "marks": 2,
+     "type": "very-short",
+     "q": "Write a note on Issue price.",
+     "answer": "1. The issue price is the price at which the foodgrains are sold to consumers through the ration shops.\n2. It is fixed below the market price, for the benefit of the poor.",
+     "sources": [
+      "ncert-e4"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-20-013",
+     "marks": 2,
+     "type": "very-short",
+     "q": "Write a note on Fair price shops.",
+     "answer": "1. Fair price shops (ration shops) are shops that sell foodgrains, sugar and kerosene to the poor at prices lower than the market.\n2. They are run under the PDS, and ration cards (APL, BPL, AAY) are needed to buy goods.",
+     "sources": [
+      "ncert-e4"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-20-014",
+     "marks": 3,
+     "type": "short",
+     "q": "What are the problems of the functioning of ration shops?",
+     "answer": "1. Dealers sell grain in the open market for higher profits and sell poor quality grains.\n2. Irregular opening of shops and non-availability of goods, and diversion of grain.\n3. Many poor families lack ration cards and the large stocks of FCI have rotted; there is also corruption and a need for reforms.",
+     "sources": [
+      "ncert-e4"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-sst-20-015",
+     "marks": 3,
+     "type": "short",
+     "q": "Write a note on the role of cooperatives in providing food and related items.",
+     "answer": "1. Cooperatives, in many parts of the country, are also playing an important role in food security, especially in the southern and western parts.\n2. They set up shops to sell goods to poor people at lower prices; for example, in Tamil Nadu about 94 per cent of ration shops are run by cooperatives.\n3. Amul in Gujarat, which provides milk, and Mother Dairy in Delhi, and the Academy of Development Science, which runs grain banks through NGOs in Maharashtra, are examples.",
+     "sources": [
+      "ncert-e4"
+     ],
+     "asked": 1
+    }
+   ]
+  }
+ ]
+}

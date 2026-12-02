@@ -164,9 +164,11 @@ export function SessionBar({ subject, detail, index, total, marks = [], counter,
         <span className="kp-count">{counter ?? `${index + 1} of ${total}`}</span>
         <button type="button" className="kb-btn is-small kp-quit" onClick={() => setAsking(true)}><FiX aria-hidden="true" /> <span>End</span></button>
       </div>
-      <ol className="kp-steps" aria-label={`Progress: ${index + 1} of ${total}`}>
-        {Array.from({ length: total }, (_, i) => <li key={i} data-mark={marks[i] || undefined} aria-current={i === index ? "step" : undefined} />)}
-      </ol>
+      {total > 0 && (
+        <ol className="kp-steps" aria-label={`Progress: ${index + 1} of ${total}`}>
+          {Array.from({ length: total }, (_, i) => <li key={i} data-mark={marks[i] || undefined} aria-current={i === index ? "step" : undefined} />)}
+        </ol>
+      )}
       <Modal
         open={asking}
         onClose={() => setAsking(false)}

@@ -1,0 +1,2352 @@
+{
+ "class": "10",
+ "subject": "Information Technology",
+ "updated": "2026-12-03",
+ "sources": [
+  {
+   "id": "pyq-2025-set4",
+   "kind": "pyq",
+   "year": 2025,
+   "label": "CBSE Board 2025, Set 4 (Series GE1FH)",
+   "url": "https://www.cbse.gov.in/cbsenew/question-paper/2025/X/89_Information_Technology.pdf"
+  },
+  {
+   "id": "pyq-2024-set4",
+   "kind": "pyq",
+   "year": 2024,
+   "label": "CBSE Board 2024, Set 4",
+   "url": "https://www.cbse.gov.in/cbsenew/question-paper/2024/X/Information_Technology.zip"
+  },
+  {
+   "id": "comp-2023",
+   "kind": "compartment",
+   "year": 2023,
+   "label": "CBSE Compartment 2023",
+   "url": "https://www.cbse.gov.in/cbsenew/question-paper/2023-COMPTT/X/Information_Technology.zip"
+  },
+  {
+   "id": "comp-2022",
+   "kind": "compartment",
+   "year": 2022,
+   "label": "CBSE Compartment 2022",
+   "url": "https://www.cbse.gov.in/cbsenew/question-paper/2022-COMPTT/X/INFORMATION_TECHNOLOGY.zip"
+  },
+  {
+   "id": "sqp-2025-26",
+   "kind": "sqp",
+   "year": 2025,
+   "label": "CBSE Sample Paper 2025-26 (402) with Marking Scheme",
+   "url": "https://cbseacademic.nic.in/web_material/Curriculum26/SQP_MS_X/402_Information_Tech_SQP.pdf"
+  }
+ ],
+ "chapters": [
+  {
+   "no": 1,
+   "title": "Employability Skills",
+   "questions": [
+    {
+     "id": "10-it-01-001",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Aisha moved from Egypt to Germany for work but finds it difficult to adjust because she is not familiar with German customs and workplace etiquette, which affects her interactions with colleagues. This situation illustrates a:",
+     "options": [
+      "(a) Interpersonal barrier",
+      "(b) Cultural barrier",
+      "(c) Physical barrier",
+      "(d) Linguistic barrier"
+     ],
+     "answer": "(b) Cultural barrier\nDifferences in customs and etiquette between countries create a cultural barrier to communication.",
+     "sources": [
+      "sqp-2025-26"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-it-01-002",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Rohan has been working long hours every day without a break. Over time, he starts experiencing headaches, anxiety, and fatigue. This is likely caused by prolonged:",
+     "options": [
+      "(a) Stress",
+      "(b) Discipline",
+      "(c) Timeliness",
+      "(d) Goal-Setting"
+     ],
+     "answer": "(a) Stress\nProlonged stress shows up as headaches, anxiety and tiredness.",
+     "sources": [
+      "sqp-2025-26"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-it-01-003",
+     "marks": 1,
+     "type": "mcq",
+     "q": "The SMART method helps in setting effective goals for career and personal growth. In this method, what does the 'A' stand for?",
+     "options": [
+      "(a) Abrupt",
+      "(b) Accountable",
+      "(c) Achievable",
+      "(d) Admirable"
+     ],
+     "answer": "(c) Achievable\nSMART = Specific, Measurable, Achievable, Realistic, Time-bound.",
+     "sources": [
+      "sqp-2025-26"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-it-01-004",
+     "marks": 1,
+     "type": "mcq",
+     "q": "An entrepreneur must be ready to take a ___________ and remain open to new ideas to grow their business.",
+     "options": [
+      "(a) Satisfying human need",
+      "(b) Product and Service",
+      "(c) Calculated Risk",
+      "(d) Regular Production"
+     ],
+     "answer": "(c) Calculated Risk\nEntrepreneurs accept measured risks to grow.",
+     "sources": [
+      "sqp-2025-26"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-it-01-005",
+     "marks": 1,
+     "type": "mcq",
+     "q": "The school is organizing a Career Counselling Workshop. Which of the following will be the most effective method of communication to inform all students of the school?",
+     "options": [
+      "(a) Face-to-face informal communication",
+      "(b) Notice/Poster",
+      "(c) Phone call",
+      "(d) Meet everyone in person"
+     ],
+     "answer": "(b) Notice/Poster\nA notice reaches every student at once.",
+     "sources": [
+      "pyq-2025-set4"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-it-01-006",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Roshin studies in class X and is practising hard with a lot of sample papers to get good marks in her exams. She gets up early in the morning to study and completes her revision work. This is an example of ___________ .",
+     "options": [
+      "(a) Self-awareness",
+      "(b) Self-motivation",
+      "(c) Influential motivation",
+      "(d) Emotional intelligence"
+     ],
+     "answer": "(b) Self-motivation\nShe drives herself towards her goal without being pushed.",
+     "sources": [
+      "pyq-2025-set4"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-it-01-007",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Which of the following is a myth about entrepreneurs?",
+     "options": [
+      "(a) An entrepreneur should be confident and should be able to take decisions.",
+      "(b) Every business idea must be unique or special.",
+      "(c) An entrepreneur should keep trying new ideas.",
+      "(d) An entrepreneur should be creative and should have different solutions to the problem."
+     ],
+     "answer": "(b) Every business idea must be unique or special.\nA successful business can be built on an existing idea done better.",
+     "sources": [
+      "pyq-2025-set4"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-it-01-008",
+     "marks": 1,
+     "type": "mcq",
+     "q": "_________ is the driving force that pushes us to achieve our goals, feel happy and improve our quality of life.",
+     "options": [
+      "(a) Stress Management",
+      "(b) Self-Awareness",
+      "(c) Self-Growth",
+      "(d) Self-Motivation"
+     ],
+     "answer": "(d) Self-Motivation\nIt is the inner drive that keeps us working towards goals.",
+     "sources": [
+      "pyq-2024-set4"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-it-01-009",
+     "marks": 1,
+     "type": "mcq",
+     "q": "_________ is the ability to identify and manage one's own emotions, as well as the emotions of others.",
+     "options": [
+      "(a) Self-Awareness",
+      "(b) Emotional Intelligence",
+      "(c) Stress Management",
+      "(d) Emotional Barrier"
+     ],
+     "answer": "(b) Emotional Intelligence\nIt covers recognising and managing emotions in oneself and others.",
+     "sources": [
+      "pyq-2024-set4"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-it-01-010",
+     "marks": 1,
+     "type": "mcq",
+     "q": "In total, how many SDGs were adopted by the United Nations in 2015 as a universal call to action to end poverty, protect the planet, and ensure that by 2030 all people enjoy peace and prosperity?",
+     "options": [
+      "(a) 13",
+      "(b) 11",
+      "(c) 17",
+      "(d) 19"
+     ],
+     "answer": "(c) 17\nThe UN adopted 17 Sustainable Development Goals in 2015.",
+     "sources": [
+      "pyq-2024-set4"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-it-01-011",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Which of the following is not an essential quality to become a successful entrepreneur?",
+     "options": [
+      "(a) Confidence",
+      "(b) Creativity",
+      "(c) Patience",
+      "(d) Wealthy"
+     ],
+     "answer": "(d) Wealthy\nBeing rich is not a quality; confidence, creativity and patience are.",
+     "sources": [
+      "pyq-2024-set4"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-it-01-012",
+     "marks": 1,
+     "type": "mcq",
+     "q": "_________ is the ability to work independently.",
+     "options": [
+      "(a) Motivation",
+      "(b) Self-awareness",
+      "(c) Self-reliance",
+      "(d) Adaptability"
+     ],
+     "answer": "(c) Self-reliance\nA self-reliant person works without depending on others.",
+     "sources": [
+      "comp-2023"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-it-01-013",
+     "marks": 2,
+     "type": "short",
+     "q": "Explain any two C's of effective communication.",
+     "answer": "Clear - say clearly what you want to say.\nConcise - use simple language and say only what is required.\nCorrect - use correct spelling and grammar.\nComplete - give all the needed information.\n(Any two, with a line each.)",
+     "sources": [
+      "sqp-2025-26"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-it-01-014",
+     "marks": 2,
+     "type": "short",
+     "q": "Briefly explain the meaning of any 2 C's out of the 7 C's of effective communication.",
+     "answer": "The 7 C's are Clear, Concise, Concrete, Correct, Coherent, Complete and Courteous.\nClear - the message states plainly what you want to say.\nCourteous - be honest, respectful and friendly with others.\n(Any two.)",
+     "sources": [
+      "pyq-2025-set4"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-it-01-015",
+     "marks": 2,
+     "type": "short",
+     "q": "Maya often gets frustrated at work and reacts impulsively in stressful situations. She wants to improve her ability to handle emotions and respond calmly. Which steps can help her manage emotional intelligence effectively?",
+     "answer": "Understand her emotions - reflect on her behaviour and find what to improve.\nRationalise - avoid quick reactions and think logically before responding.\nPractise staying calm through meditation, yoga or other relaxation techniques.\n(Any two.)",
+     "sources": [
+      "sqp-2025-26"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-it-01-016",
+     "marks": 2,
+     "type": "short",
+     "q": "Compare Self-Employment and Wage Employment.",
+     "answer": "Self-employment: you run your own business and take its risks; profit depends on how the business does.\nWage employment: you work for someone else; risk is low and you get a fixed wage, with growth tied to your performance.",
+     "sources": [
+      "sqp-2025-26"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-it-01-017",
+     "marks": 2,
+     "type": "short",
+     "q": "What are the major problems related to sustainable development concerning food and water?",
+     "answer": "Food: farmland is increasingly used for non-farming purposes, and overuse of chemical fertilisers depletes and contaminates the soil.\nWater: dumping garbage pollutes rivers and ponds, so clean water for drinking may run short.",
+     "sources": [
+      "sqp-2025-26"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-it-01-018",
+     "marks": 2,
+     "type": "short",
+     "q": "Sara is worried about her personal and work data being stolen or infected by viruses. What steps can she take to protect her data effectively?",
+     "answer": "Use strong passwords with small and capital letters, numbers and special characters.\nInstall antivirus and a firewall.\nEncrypt important data.\nOpen only secure (https://) websites.\n(Any two.)",
+     "sources": [
+      "sqp-2025-26"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-it-01-019",
+     "marks": 2,
+     "type": "short",
+     "q": "What is Stress management?",
+     "answer": "Stress management is the set of methods used to control and reduce the stress we feel.\nIt includes time planning, exercise, yoga or meditation, healthy habits and talking to others, so that stress does not harm health or work.",
+     "sources": [
+      "pyq-2025-set4"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-it-01-020",
+     "marks": 2,
+     "type": "short",
+     "q": "Give any four tips to keep the computer in perfect working condition.",
+     "answer": "Keep the computer clean and dust-free.\nInstall and update antivirus software.\nShut down properly and do not switch off power suddenly.\nKeep it away from heat, moisture and liquids.\nDelete unwanted files and back up data regularly.\n(Any four.)",
+     "sources": [
+      "pyq-2025-set4"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-it-01-021",
+     "marks": 2,
+     "type": "short",
+     "q": "Mention any four main functions of an entrepreneur.",
+     "answer": "Identify a business opportunity and generate ideas.\nArrange resources such as money, people and materials.\nTake decisions and calculated risks.\nOrganise and manage production and sales.\nInnovate and create jobs.\n(Any four.)",
+     "sources": [
+      "pyq-2025-set4"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-it-01-022",
+     "marks": 2,
+     "type": "short",
+     "q": "Explain any two problems related to sustainable development.",
+     "answer": "Poverty and unequal access to food, water and education.\nPollution and climate change from burning fuels.\nLoss of forests and biodiversity.\nOveruse of natural resources such as water and fossil fuels.\n(Any two, with one line each.)",
+     "sources": [
+      "pyq-2025-set4"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-it-01-023",
+     "marks": 2,
+     "type": "short",
+     "q": "How can cultural differences be a barrier to effective communication?",
+     "answer": "People from different cultures have different customs, gestures, languages and manners.\nThese can cause misunderstanding, e.g. a gesture polite in one culture may offend in another, so the message is not received as meant.",
+     "sources": [
+      "pyq-2024-set4"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-it-01-024",
+     "marks": 2,
+     "type": "short",
+     "q": "Explain any two misconceptions about entrepreneurship.",
+     "answer": "Entrepreneurs need a lot of money to start - not always; many begin small.\nEvery idea must be unique - a known idea done better can succeed.\nEntrepreneurs are born, not made - the skills can be learnt.\n(Any two.)",
+     "sources": [
+      "pyq-2024-set4",
+      "comp-2023"
+     ],
+     "asked": 2
+    },
+    {
+     "id": "10-it-01-025",
+     "marks": 2,
+     "type": "short",
+     "q": "Briefly discuss the significance of time management skills in order to succeed in life.",
+     "answer": "Good time management lets us finish tasks on time and meet deadlines.\nIt reduces stress and improves quality of work.\nIt leaves time for study, rest and hobbies, helping us reach goals.",
+     "sources": [
+      "pyq-2024-set4"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-it-01-026",
+     "marks": 2,
+     "type": "short",
+     "q": "Very often we hear about spam mails. Explain what are spam mails, and what should be done with such mails.",
+     "answer": "Spam mails are unwanted, unsolicited bulk e-mails, often advertisements or scams.\nDo not open them, click links or reply; mark them as spam and delete them.",
+     "sources": [
+      "pyq-2024-set4"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-it-01-027",
+     "marks": 2,
+     "type": "short",
+     "q": "Mention any two ways to get clean and affordable energy.",
+     "answer": "Use renewable sources such as solar and wind power.\nUse energy-efficient appliances and save electricity.\n(Hydro power or biogas are also accepted.)",
+     "sources": [
+      "pyq-2024-set4"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-it-01-028",
+     "marks": 2,
+     "type": "short",
+     "q": "Explain any two benefits of stress management.",
+     "answer": "It improves physical and mental health.\nIt improves focus and work performance.\nIt improves relationships and decision-making.\n(Any two.)",
+     "sources": [
+      "comp-2023"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-it-01-029",
+     "marks": 2,
+     "type": "short",
+     "q": "What is the difference between yoga and meditation?",
+     "answer": "Yoga is a set of body postures, breathing exercises and mental discipline that keep body and mind fit.\nMeditation is focusing the mind in silence to calm thoughts and relax.",
+     "sources": [
+      "comp-2023"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-it-01-030",
+     "marks": 2,
+     "type": "short",
+     "q": "What is an operating system? Give two examples.",
+     "answer": "An operating system is system software that manages the computer's hardware and other software and provides the interface to the user.\nExamples: Windows, Linux (also macOS, Android).",
+     "sources": [
+      "comp-2023"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-it-01-031",
+     "marks": 2,
+     "type": "short",
+     "q": "Give any two functions of an entrepreneur.",
+     "answer": "Spotting a business opportunity and taking the risk to start it.\nOrganising money, people and materials to run the business.",
+     "sources": [
+      "comp-2023",
+      "comp-2022"
+     ],
+     "asked": 2
+    },
+    {
+     "id": "10-it-01-032",
+     "marks": 2,
+     "type": "short",
+     "q": "Explain any two roles of entrepreneurs.",
+     "answer": "They create jobs for others.\nThey bring new products and services (innovation).\nThey contribute to the economy and community development.\n(Any two.)",
+     "sources": [
+      "comp-2022"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-it-01-033",
+     "marks": 2,
+     "type": "short",
+     "q": "List any two challenges to fulfil Sustainable Development Goals.",
+     "answer": "Lack of funds and technology in poor regions.\nLack of public awareness and cooperation between countries.\nExcessive consumption and pollution.\n(Any two.)",
+     "sources": [
+      "comp-2022"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-it-01-034",
+     "marks": 1,
+     "type": "very-short",
+     "q": "Name the quality that helps any entrepreneur to accept failure, learn from mistakes, not give up and continuously experiment.",
+     "answer": "Perseverance (persistence/resilience).",
+     "sources": [
+      "comp-2022"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-it-01-035",
+     "marks": 1,
+     "type": "very-short",
+     "q": "Write any two examples of common risks that any entrepreneur takes.",
+     "answer": "Financial risk (money may be lost) and market risk (customers may not buy the product).\nTime and reputation risk are also accepted.",
+     "sources": [
+      "comp-2022"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-it-01-036",
+     "marks": 1,
+     "type": "very-short",
+     "q": "Name any two environmental problems that can be solved with the help of Sustainable Development.",
+     "answer": "Air pollution and global warming/climate change.\n(Deforestation and water pollution are also accepted.)",
+     "sources": [
+      "comp-2022"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-it-01-037",
+     "marks": 1,
+     "type": "very-short",
+     "q": "What is the advantage of using solar power?",
+     "answer": "It is a clean, renewable source of energy that does not pollute and reduces electricity bills.",
+     "sources": [
+      "comp-2022"
+     ],
+     "asked": 1
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "title": "Digital Documentation Advanced",
+   "questions": [
+    {
+     "id": "10-it-02-001",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Ria has a long document where she needs to apply the same paragraph style at multiple scattered locations. She wants to avoid selecting each word/paragraph separately. Which feature should she use, and how can she stop using it once she is done?",
+     "options": [
+      "(a) Use Fill Format option; stop it by clicking Fill Format button again or pressing Esc",
+      "(b) Use AutoFormat; stop it by closing the document",
+      "(c) Use Format Painter; stop it by pressing Ctrl+Shift+F",
+      "(d) Use Style Inspector; stop it by clicking on Close"
+     ],
+     "answer": "(a) Fill Format; click the button again or press Esc to stop.\nFill Format copies a style to many places until switched off.",
+     "sources": [
+      "sqp-2025-26"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-it-02-002",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Arjun wants to slightly change the formatting of a predefined paragraph style in his Writer document. He wants to update the existing style so the changes apply wherever it is used. Which option should he choose after formatting the text?",
+     "options": [
+      "(a) Create New Style",
+      "(b) Update Selected Style",
+      "(c) AutoFormat",
+      "(d) Fill Format"
+     ],
+     "answer": "(b) Update Selected Style\nIt rewrites the existing style so every use of it changes.",
+     "sources": [
+      "sqp-2025-26"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-it-02-003",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Meena has prepared a project report with multiple headings and sub-headings. She wants to create a section at the beginning that lists all topics in order and allows her to jump to any section by clicking on it. Which feature of Writer should she use?",
+     "options": [
+      "(a) Index of Keywords",
+      "(b) Hyperlink Tool",
+      "(c) Table of Contents",
+      "(d) Bookmark"
+     ],
+     "answer": "(c) Table of Contents\nIt is built from heading styles and its entries are clickable.",
+     "sources": [
+      "sqp-2025-26"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-it-02-004",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Rahul inserts a Table of Contents (ToC) in his Writer document but it appears empty. Which is the MOST likely reason?",
+     "options": [
+      "(a) He did not protect the ToC against manual changes",
+      "(b) He forgot to apply heading styles (Heading 1, Heading 2, etc.) to his document headings",
+      "(c) He placed the cursor at the wrong location before inserting ToC",
+      "(d) He did not rename the default title \"Table of Contents\" to \"Contents\""
+     ],
+     "answer": "(b) He forgot to apply heading styles.\nThe ToC is generated from Heading 1, 2, 3 styles.",
+     "sources": [
+      "sqp-2025-26"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-it-02-005",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Which keyboard shortcut is used to open the Templates dialog box in LibreOffice Writer to manage or set default templates?",
+     "options": [
+      "(a) Ctrl + Shift + T",
+      "(b) Ctrl + Alt + N",
+      "(c) Ctrl + Shift + N",
+      "(d) Ctrl + N"
+     ],
+     "answer": "(c) Ctrl + Shift + N\nCtrl+N only opens a new document.",
+     "sources": [
+      "sqp-2025-26"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-it-02-006",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Sneha is preparing 10 different project reports. Each requires the same header with the company logo, a footer with the legal notice, and predefined formatting for headings and text. Which feature of Writer should she use?",
+     "options": [
+      "(a) Styles",
+      "(b) Macros",
+      "(c) Templates",
+      "(d) Table of Contents"
+     ],
+     "answer": "(c) Templates\nA template stores headers, footers and styles ready for each new document.",
+     "sources": [
+      "sqp-2025-26"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-it-02-007",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Ravi has to prepare a project report. He wants to save certain formatting features and then apply them on the project report. He can use the _____________ feature of OpenOffice Writer.",
+     "options": [
+      "(a) Styles",
+      "(b) Image",
+      "(c) Mail Merge",
+      "(d) Preview"
+     ],
+     "answer": "(a) Styles\nA style stores a group of formats for reuse.",
+     "sources": [
+      "pyq-2025-set4",
+      "pyq-2024-set4"
+     ],
+     "asked": 2
+    },
+    {
+     "id": "10-it-02-008",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Which of the following image filters should Roshni use in Writer to increase the contrast of images?",
+     "options": [
+      "(a) Aging",
+      "(b) Mosaic",
+      "(c) Sharpen",
+      "(d) Smooth"
+     ],
+     "answer": "(c) Sharpen\nSharpen increases contrast between edges and makes the image clearer.",
+     "sources": [
+      "pyq-2025-set4"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-it-02-009",
+     "marks": 1,
+     "type": "mcq",
+     "q": "__________ feature of Writer is based on different types of heading styles and is used to give the listing of the contents of the document.",
+     "options": [
+      "(a) Table of Heading",
+      "(b) Index",
+      "(c) Label of Contents",
+      "(d) Table of Contents"
+     ],
+     "answer": "(d) Table of Contents\nIt lists headings automatically with page numbers.",
+     "sources": [
+      "pyq-2025-set4"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-it-02-010",
+     "marks": 1,
+     "type": "mcq",
+     "q": "__________ is the default template for the files being created in Writer.",
+     "options": [
+      "(a) Resume template",
+      "(b) Project Report",
+      "(c) Blank document",
+      "(d) Chapter"
+     ],
+     "answer": "(c) Blank document\nNew files start from a blank document template.",
+     "sources": [
+      "pyq-2025-set4"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-it-02-011",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Shanta wants to apply the same style on headings in the entire document as she did at the beginning. She can use the __________ feature of Writer.",
+     "options": [
+      "(a) Fill Style",
+      "(b) Fill Format",
+      "(c) Apply Feature",
+      "(d) Apply Character"
+     ],
+     "answer": "(b) Fill Format\nIt is the Fill Format (paint-bucket) mode that repeats a format.",
+     "sources": [
+      "pyq-2025-set4"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-it-02-012",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Resizing a _________ may badly affect the resolution of an image.",
+     "options": [
+      "(a) Vector image",
+      "(b) Raster image",
+      "(c) CAD image",
+      "(d) Coloured image"
+     ],
+     "answer": "(b) Raster image\nRaster images are made of pixels and blur when scaled.",
+     "sources": [
+      "pyq-2024-set4"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-it-02-013",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Gaurav drags and drops an image in Writer; it gets embedded and the document size increases. How can he link the image file instead?",
+     "options": [
+      "(a) Drag and drop the image.",
+      "(b) Hold down the Ctrl key while dragging.",
+      "(c) Hold down the Shift key while dragging the image.",
+      "(d) Hold down the Ctrl and Shift key while dragging and dropping the image."
+     ],
+     "answer": "(d) Hold down Ctrl and Shift while dragging and dropping.\nThis links the file instead of embedding it.",
+     "sources": [
+      "pyq-2024-set4"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-it-02-014",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Pushkar has created a drawing using multiple shapes in his document. Suggest a feature that lets the objects remain set as a collection.",
+     "options": [
+      "(a) Transparency",
+      "(b) Posterize",
+      "(c) Grouping drawing objects",
+      "(d) Ordering drawing objects"
+     ],
+     "answer": "(c) Grouping drawing objects\nGrouped objects move and resize together.",
+     "sources": [
+      "comp-2023"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-it-02-015",
+     "marks": 1,
+     "type": "mcq",
+     "q": "_________ includes margins, headers and footers, borders and backgrounds.",
+     "options": [
+      "(a) Character Style",
+      "(b) Page Style",
+      "(c) Numbering Style",
+      "(d) Frame Style"
+     ],
+     "answer": "(b) Page Style\nIt controls the overall page layout.",
+     "sources": [
+      "comp-2023"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-it-02-016",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Mehul has inserted an image that has some extra part that needs to be removed. Which option is suitable?",
+     "options": [
+      "(a) Resize",
+      "(b) Crop",
+      "(c) Recolor",
+      "(d) Rotate"
+     ],
+     "answer": "(b) Crop\nCropping trims unwanted edges of the image.",
+     "sources": [
+      "comp-2023"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-it-02-017",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Suresh must create multiple documents such that the first page of every document contains the same title and logo in a particular style. Which feature can be used to complete the task quickly?",
+     "options": [
+      "(a) Cell styles",
+      "(b) Image",
+      "(c) Template",
+      "(d) Table of Contents"
+     ],
+     "answer": "(c) Template\nA template reuses the same layout and content in new files.",
+     "sources": [
+      "comp-2023"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-it-02-018",
+     "marks": 1,
+     "type": "mcq",
+     "q": "To protect the table of contents from being changed accidentally, check the _________ check box.",
+     "options": [
+      "(a) Protected against manual changes",
+      "(b) Allow only manual changes",
+      "(c) Manual changes",
+      "(d) Password"
+     ],
+     "answer": "(a) Protected against manual changes\nThis stops accidental edits to the ToC.",
+     "sources": [
+      "comp-2023"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-it-02-019",
+     "marks": 2,
+     "type": "short",
+     "q": "Aarav is learning to format documents in LibreOffice Writer. His teacher asked him to explain any two style categories along with one feature of each. What should Aarav write?",
+     "answer": "Page Style - controls page layout: size, margins, header, footer, borders, background.\nParagraph Style - formats whole paragraphs: alignment, line spacing, tab stops.\nCharacter Style - formats words or letters: colour, size, emphasis.\n(Any two.)",
+     "sources": [
+      "sqp-2025-26"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-it-02-020",
+     "marks": 2,
+     "type": "short",
+     "q": "Out of various style categories provided by Writer, briefly explain Frame style category.",
+     "answer": "Frame styles format frames, the containers that hold text, graphics or lists.\nThey set the frame's size, position, borders and the text wrapping around it.",
+     "sources": [
+      "pyq-2025-set4"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-it-02-021",
+     "marks": 2,
+     "type": "short",
+     "q": "Write the main steps to group drawing objects in Writer.",
+     "answer": "Select the first object, hold Shift and click the other objects (or drag a selection box around them).\nRight-click and choose Group > Group (or use Format > Group > Group).\nThe objects now move and resize as one.",
+     "sources": [
+      "pyq-2024-set4"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-it-02-022",
+     "marks": 2,
+     "type": "short",
+     "q": "Differentiate between Aging and Posterize graphic filters.",
+     "answer": "Aging makes the image look old by adding a brownish or faded tone.\nPosterize reduces the number of colours, giving a poster-like effect.",
+     "sources": [
+      "comp-2023"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-it-02-023",
+     "marks": 4,
+     "type": "long",
+     "q": "(a) What is the benefit of grouping drawing objects in Writer?\n(b) Differentiate between text wrapping and image alignment feature in Writer.",
+     "answer": "(a) Grouped objects are treated as one: they can be moved, resized, formatted or copied together and their relative position is kept.\n(b) Text wrapping decides how the text flows around the image (e.g. no wrap, page wrap, through).\nImage alignment decides where the image sits relative to the page, paragraph or character (left, centre, right, top, bottom).",
+     "sources": [
+      "pyq-2025-set4"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-it-02-024",
+     "marks": 4,
+     "type": "long",
+     "q": "What is the concept of mail merge in word processing software? Discuss in detail. Also give any two major benefits of using mail merge.",
+     "answer": "Mail merge combines one main document (e.g. a letter with fields) with a data source (a list of names and addresses). Writer creates a personalised copy of the document for every record by replacing the fields with that record's data.\nThe data list is kept in a spreadsheet or database.\nBenefits: saves time and effort in sending the same letter to many people; reduces typing errors and personalises each copy.",
+     "sources": [
+      "pyq-2024-set4"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-it-02-025",
+     "marks": 4,
+     "type": "long",
+     "q": "Give two areas where Mail Merge can be used. Also give names of any two softwares that can be used to store the data list.",
+     "answer": "Uses: sending invitations or letters to many people, printing certificates, address labels, salary slips or admit cards.\nData list can be stored in Calc (OpenOffice/LibreOffice spreadsheet) and Base (or MS Excel/Access).",
+     "sources": [
+      "comp-2023"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-it-02-026",
+     "marks": 4,
+     "type": "case-based",
+     "q": "Publishing company case study: In an e-magazine in Writer, (a) two images overlap and only part of one is visible - which feature solves it? (b) Which setting keeps the main cover image fixed in the centre regardless of text? (c) Which positioning option makes text flow smoothly around images? (d) Which arrangement tool ensures an advertisement image appears above all other elements?",
+     "answer": "(a) Arrangement - Forward One, Back One, Send to Back, Bring to Front manage overlapping images.\n(b) Anchoring (to Page) with Alignment (centre) keeps the image fixed in the centre.\n(c) Text wrapping - Page Wrap or Optimal Page Wrap lets text flow around the image.\n(d) Bring to Front places the advertisement above all other elements.",
+     "sources": [
+      "sqp-2025-26"
+     ],
+     "asked": 1
+    }
+   ]
+  },
+  {
+   "no": 3,
+   "title": "Electronic Spreadsheet",
+   "questions": [
+    {
+     "id": "10-it-03-001",
+     "marks": 1,
+     "type": "mcq",
+     "q": "A teacher wants to prepare a summary report in LibreOffice Calc by calculating the average marks of students from two different spreadsheet files: X-A.ods and X-B.ods. Which feature of Calc will help her achieve this?",
+     "options": [
+      "(a) Data Consolidate",
+      "(b) External References to other documents",
+      "(c) What-if Scenarios",
+      "(d) Goal Seek"
+     ],
+     "answer": "(b) External References to other documents\nFormulas can refer to cells of another file.",
+     "sources": [
+      "sqp-2025-26"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-it-03-002",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Which menu path in LibreOffice Calc is used to accept or reject changes made in a shared spreadsheet?",
+     "options": [
+      "(a) Tools > Review Changes > Manage",
+      "(b) File > Options > Track Changes",
+      "(c) Edit > Track Changes > Manage",
+      "(d) View > Track Changes > Review"
+     ],
+     "answer": "(c) Edit > Track Changes > Manage\nThe Manage dialog lists changes to accept or reject.",
+     "sources": [
+      "sqp-2025-26"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-it-03-003",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Assertion (A): In LibreOffice Calc, a Macro can be created as a function to perform repetitive calculations for which no predefined function exists.\nReason (R): A function macro is written between Function and End Function statements, can accept arguments, perform operations, and return results.",
+     "options": [
+      "(a) Both A and R are true, and R is the correct explanation of A",
+      "(b) Both A and R are true, but R is NOT the correct explanation of A",
+      "(c) A is true, but R is false",
+      "(d) A is false, but R is true"
+     ],
+     "answer": "(a) Both true and R explains A.\nA Function...End Function block returns a value, so it acts as a custom function.",
+     "sources": [
+      "sqp-2025-26"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-it-03-004",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Rohit wants to combine data from four sheets into one sheet, and any change in the source sheets must automatically update the consolidated sheet. Which feature and option should he use?",
+     "options": [
+      "(a) Use Pivot Table with the \"AutoFilter\" option",
+      "(b) Use Consolidate with the \"Link to source data\" option enabled",
+      "(c) Use Data Validation with \"Cell Range\" enabled",
+      "(d) Use Scenario Manager with \"Copy Results To\" option"
+     ],
+     "answer": "(b) Consolidate with \"Link to source data\" enabled\nLinking keeps the summary updated with the source ranges.",
+     "sources": [
+      "sqp-2025-26"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-it-03-005",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Ritika's EMI depends on loan amount, interest rate and duration. She fixes loan amount and interest rate, but wants the EMI to be exactly Rs 12,000 per month. Which feature of Calc should she use, and why?",
+     "options": [
+      "(a) Goal Seek - because it adjusts the input (loan duration) to reach the exact target output (EMI = Rs 12,000).",
+      "(b) Scenario Manager - because it allows creating multiple possible outcomes with different sets of inputs.",
+      "(c) Consolidate - because it combines data from different sheets into one summary.",
+      "(d) Data Validation - because it restricts the type of values that can be entered into a cell."
+     ],
+     "answer": "(a) Goal Seek\nIt changes one input until the formula gives the target result.",
+     "sources": [
+      "sqp-2025-26"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-it-03-006",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Two managers work separately on Budget_Raj.ods and Budget_Meera.ods. Before submitting, the team must check the differences and merge approved changes into one final file. Which steps will you follow in Calc?",
+     "options": [
+      "(a) Directly open Budget_Raj.ods and overwrite it with Budget_Meera.ods.",
+      "(b) Open Budget_Raj.ods, use Compare Document to review differences, then use Merge Document to finalize.",
+      "(c) Open Budget_Meera.ods and delete conflicting data manually.",
+      "(d) Use only Merge Document, since it automatically compares files too."
+     ],
+     "answer": "(b) Open one file, Compare Document, then Merge Document.\nCompare shows differences; Merge combines the approved ones.",
+     "sources": [
+      "sqp-2025-26"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-it-03-007",
+     "marks": 1,
+     "type": "mcq",
+     "q": "__________ is a set of values that can be used within the calculations in the spreadsheet to explore and compare various alternatives depending on changing conditions.",
+     "options": [
+      "(a) Sort",
+      "(b) Filter",
+      "(c) What-if Scenarios",
+      "(d) Comments"
+     ],
+     "answer": "(c) What-if Scenarios\nA scenario stores a set of input values to compare outcomes.",
+     "sources": [
+      "pyq-2025-set4"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-it-03-008",
+     "marks": 1,
+     "type": "mcq",
+     "q": "The recorded macros are actually stored as __________.",
+     "options": [
+      "(a) a set of instructions in a programming language.",
+      "(b) a sequence of data cells",
+      "(c) a document",
+      "(d) a list of values"
+     ],
+     "answer": "(a) a set of instructions in a programming language.\nRecorded actions are saved as Basic code.",
+     "sources": [
+      "pyq-2025-set4"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-it-03-009",
+     "marks": 1,
+     "type": "mcq",
+     "q": "When creating a hyperlink in Calc, if the complete path along with the filename is given then it is an example of _________.",
+     "options": [
+      "(a) Relative hyperlink",
+      "(b) Mixed hyperlink",
+      "(c) Absolute hyperlink",
+      "(d) Folder hyperlink"
+     ],
+     "answer": "(c) Absolute hyperlink\nIt stores the full path from the root of the drive.",
+     "sources": [
+      "pyq-2025-set4"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-it-03-010",
+     "marks": 1,
+     "type": "mcq",
+     "q": "This tool in Calc allows you to create a group of cells automatically and apply common functions like sum, average on the grouped data. It is known as __________ tool.",
+     "options": [
+      "(a) Sum",
+      "(b) Subtotal",
+      "(c) Function",
+      "(d) Common"
+     ],
+     "answer": "(b) Subtotal\nSubtotals group rows and apply a function to each group.",
+     "sources": [
+      "pyq-2025-set4"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-it-03-011",
+     "marks": 1,
+     "type": "mcq",
+     "q": "To add your own comments in Calc, select __________ -> Track changes -> Comment.",
+     "options": [
+      "(a) File",
+      "(b) Edit",
+      "(c) Insert",
+      "(d) Data"
+     ],
+     "answer": "(b) Edit\nThe path is Edit > Track Changes > Comment.",
+     "sources": [
+      "pyq-2025-set4"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-it-03-012",
+     "marks": 1,
+     "type": "mcq",
+     "q": "_________ is a more elaborate form of Goal Seek.",
+     "options": [
+      "(a) Database",
+      "(b) Hyperlink",
+      "(c) Report",
+      "(d) Solver"
+     ],
+     "answer": "(d) Solver\nSolver handles several variables and constraints.",
+     "sources": [
+      "pyq-2024-set4"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-it-03-013",
+     "marks": 1,
+     "type": "mcq",
+     "q": "_________ option of Calc helps in viewing the changes made to a worksheet using original and edited worksheet.",
+     "options": [
+      "(a) Edit > Revise document",
+      "(b) Edit > Consolidate",
+      "(c) Edit > Compare document",
+      "(d) Edit > Collaborate document"
+     ],
+     "answer": "(c) Edit > Compare document\nIt compares the open file with an older version.",
+     "sources": [
+      "pyq-2024-set4"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-it-03-014",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Which term refers to a cell or range of cells that can be used in a formula?",
+     "options": [
+      "(a) Cell Reference",
+      "(b) Cell Formula",
+      "(c) Formula Reference",
+      "(d) Linked Cells"
+     ],
+     "answer": "(a) Cell Reference\nIt identifies the cells a formula uses.",
+     "sources": [
+      "comp-2023"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-it-03-015",
+     "marks": 1,
+     "type": "mcq",
+     "q": "_________ is a saved sequence of commands or keystrokes that are stored for later use.",
+     "options": [
+      "(a) Record Changes",
+      "(b) Compare Changes",
+      "(c) Merge",
+      "(d) Macro"
+     ],
+     "answer": "(d) Macro\nA macro replays saved commands.",
+     "sources": [
+      "comp-2023"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-it-03-016",
+     "marks": 2,
+     "type": "short",
+     "q": "(a) What must you do before enabling the Record Changes feature? (b) How can you confirm that sharing has been disabled in the spreadsheet?",
+     "answer": "(a) Disable Shared Spreadsheet mode (sharing must be switched off first).\n(b) The word (shared) disappears from the spreadsheet's title bar.",
+     "sources": [
+      "sqp-2025-26"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-it-03-017",
+     "marks": 2,
+     "type": "short",
+     "q": "What is a Macro? List any two real life situations where they can be used.",
+     "answer": "A macro is a single instruction that executes a saved set of instructions.\nUses: monthly sales reports with the same formatting and calculations; attendance sheets with repeated formatting and formulas.",
+     "sources": [
+      "sqp-2025-26",
+      "pyq-2025-set4"
+     ],
+     "asked": 2
+    },
+    {
+     "id": "10-it-03-018",
+     "marks": 2,
+     "type": "short",
+     "q": "What is the main purpose of Goal Seek in Calc? Give an example to support your answer.",
+     "answer": "Goal Seek finds the input value that makes a formula give a desired result.\nExample: find the marks needed in the last test so that the average becomes 75.",
+     "sources": [
+      "pyq-2025-set4"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-it-03-019",
+     "marks": 2,
+     "type": "short",
+     "q": "What is the purpose of consolidating data in spreadsheets? Discuss briefly.",
+     "answer": "Consolidate combines data from several ranges or sheets into one summary range.\nIt applies a function such as sum or average, giving a single overall view; with link to source data it updates automatically.",
+     "sources": [
+      "pyq-2024-set4"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-it-03-020",
+     "marks": 2,
+     "type": "short",
+     "q": "What are the two parts of a cell reference while referencing data on other sheets? Explain with an example.",
+     "answer": "A reference has the sheet name and the cell address, joined by a dot.\nExample: $Sheet2.B5 refers to cell B5 on Sheet2.",
+     "sources": [
+      "pyq-2024-set4"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-it-03-021",
+     "marks": 2,
+     "type": "short",
+     "q": "Give any two uses of creating hyperlinks in a spreadsheet.",
+     "answer": "To jump to another cell, sheet or file with one click.\nTo open a web page or document related to the data.",
+     "sources": [
+      "comp-2023"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-it-03-022",
+     "marks": 2,
+     "type": "short",
+     "q": "Under Record changes feature, one can control the changes that appear on the screen using filters. Explain any two criteria on which these filters are based.",
+     "answer": "Date - show changes made within a chosen period.\nAuthor - show changes by a particular person.\nRange - show changes in a given cell range.\nComment - show changes with specific text in the comment.\n(Any two.)",
+     "sources": [
+      "comp-2023"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-it-03-023",
+     "marks": 4,
+     "type": "long",
+     "q": "Explain four types of hyperlinks that can be applied in spreadsheets.",
+     "answer": "Internet hyperlink - opens a web page (http/ftp address).\nMail & News - opens the e-mail program to send a message.\nDocument hyperlink - opens another file on the computer.\nNew document - creates and links a new document.\nOther accepted types: absolute (full path) and relative (path from the current file's folder).",
+     "sources": [
+      "pyq-2024-set4"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-it-03-024",
+     "marks": 4,
+     "type": "long",
+     "q": "Explain the following with respect to spreadsheets: (a) Scenario (b) Goalseek",
+     "answer": "(a) A scenario is a saved set of input values for a group of cells. Switching scenarios shows how results change, so alternatives can be compared (Tools > Scenarios).\n(b) Goal Seek finds the input value needed to get a target result from a formula, e.g. the price that gives a profit of 5000 (Tools > Goal Seek).",
+     "sources": [
+      "comp-2023"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-it-03-025",
+     "marks": 4,
+     "type": "case-based",
+     "q": "Amit's workbook lists sales for different years and regions in different worksheets. (a) Which tool combines sales data from multiple sheets into one summary sheet? (b) Name the Menu Option and Sub-Menu Option used to generate the combined summary. (c) Name the function that displays the total of all sales. (d) He wants to open a summary document stored at a different location by clicking text in a cell. How can it be done?",
+     "answer": "(a) The Consolidate tool.\n(b) Data > Consolidate.\n(c) SUM.\n(d) Insert a hyperlink on the cell (Insert > Hyperlink, Ctrl+K) pointing to the file's path; clicking the cell text opens the document.",
+     "sources": [
+      "pyq-2025-set4"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-it-03-026",
+     "marks": 4,
+     "type": "case-based",
+     "q": "Arjun's Calc report: (a) Why did an absolute hyperlink fail when he shared the file, and how does a relative hyperlink solve this? (b) How does Target in Document make hyperlinks more useful in large spreadsheets? (c) Which feature lets viewers update data from a government website, and why is it beneficial? (d) What steps edit or remove a hyperlink later?",
+     "answer": "(a) An absolute link stores the full path of Arjun's computer, which does not exist on another system. A relative link is stored relative to the folder of the file, so it works when the files are moved together.\n(b) It jumps straight to a particular sheet, cell or named range inside the document, saving time.\n(c) Link to External Data - it imports live tables from a web page, so data stays updated without retyping.\n(d) Right-click the hyperlink and choose Edit Hyperlink to change it or Remove Hyperlink to delete it.",
+     "sources": [
+      "sqp-2025-26"
+     ],
+     "asked": 1
+    }
+   ]
+  },
+  {
+   "no": 4,
+   "title": "Database Management",
+   "questions": [
+    {
+     "id": "10-it-04-001",
+     "marks": 1,
+     "type": "mcq",
+     "q": "In a database table, if more than one field is used together to uniquely identify a record, it is called:",
+     "options": [
+      "(a) Primary Key",
+      "(b) Foreign Key",
+      "(c) Composite Key",
+      "(d) Candidate Key"
+     ],
+     "answer": "(c) Composite Key\nTwo or more fields combined act as the key.",
+     "sources": [
+      "sqp-2025-26"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-it-04-002",
+     "marks": 1,
+     "type": "mcq",
+     "q": "If a database field is defined as VARCHAR(50) and the user enters 20 characters, how much storage is allocated?",
+     "options": [
+      "(a) 50 bytes",
+      "(b) 20 bytes",
+      "(c) 64,000 bytes",
+      "(d) 255 bytes"
+     ],
+     "answer": "(b) 20 bytes\nVARCHAR uses only the space the entered data needs.",
+     "sources": [
+      "sqp-2025-26"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-it-04-003",
+     "marks": 1,
+     "type": "mcq",
+     "q": "A database designer wants multiple tables connected so related data can be retrieved efficiently. Which data model should be used?",
+     "options": [
+      "(a) Relational Data Model",
+      "(b) Network Data Model",
+      "(c) Hierarchical Data Model",
+      "(d) All of these"
+     ],
+     "answer": "(a) Relational Data Model\nIt links tables through keys.",
+     "sources": [
+      "sqp-2025-26"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-it-04-004",
+     "marks": 1,
+     "type": "mcq",
+     "q": "The Query Design Window in LibreOffice Base is divided into how many parts?",
+     "options": [
+      "(a) One",
+      "(b) Two",
+      "(c) Three",
+      "(d) Four"
+     ],
+     "answer": "(c) Three\nThe window has three parts: the tables pane, the design pane and the field/criteria area.",
+     "sources": [
+      "sqp-2025-26"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-it-04-005",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Which of the following statements about forms in a database is incorrect?",
+     "options": [
+      "(a) A form provides a user-friendly interface for entering and modifying data.",
+      "(b) Each field control in a form consists of a label and a field value text box.",
+      "(c) Forms can include graphics, titles, and additional text for better presentation.",
+      "(d) Forms are used to permanently store data like tables."
+     ],
+     "answer": "(d) Forms are used to permanently store data like tables.\nData is stored in tables; a form only gives an interface to it.",
+     "sources": [
+      "sqp-2025-26"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-it-04-006",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Which of the following components open along with the Report Wizard in LibreOffice Base?",
+     "options": [
+      "(a) Report Builder",
+      "(b) Add Fields dialog box",
+      "(c) Both a and b",
+      "(d) Neither a nor b"
+     ],
+     "answer": "(c) Both a and b",
+     "sources": [
+      "sqp-2025-26"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-it-04-007",
+     "marks": 1,
+     "type": "mcq",
+     "q": "__________ is the database software that is used to create, manipulate and manage data.",
+     "options": [
+      "(a) Ingress",
+      "(b) Writer",
+      "(c) Paint",
+      "(d) Windows"
+     ],
+     "answer": "(a) Ingress (Ingres)\nIt is a database management system; the others are not.",
+     "sources": [
+      "pyq-2025-set4"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-it-04-008",
+     "marks": 1,
+     "type": "mcq",
+     "q": "The process of arranging data in ascending or descending order is known as __________ .",
+     "options": [
+      "(a) Filtering",
+      "(b) Tracking",
+      "(c) Purification",
+      "(d) Sorting"
+     ],
+     "answer": "(d) Sorting\nSorting orders records A-Z/Z-A or low-high.",
+     "sources": [
+      "pyq-2025-set4"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-it-04-009",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Data can be retrieved and displayed from one or more tables in a DBMS using a __________ .",
+     "options": [
+      "(a) Referential integrity",
+      "(b) Domain",
+      "(c) Query",
+      "(d) Field"
+     ],
+     "answer": "(c) Query\nA query asks the database for specific data.",
+     "sources": [
+      "pyq-2025-set4"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-it-04-010",
+     "marks": 1,
+     "type": "mcq",
+     "q": "While designing a form, titles, headings or sub-headings may be added using __________ tool available on the Form Controls tool box.",
+     "options": [
+      "(a) Textbox",
+      "(b) Label",
+      "(c) Title",
+      "(d) Heading"
+     ],
+     "answer": "(b) Label\nA label holds fixed text on a form.",
+     "sources": [
+      "pyq-2025-set4"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-it-04-011",
+     "marks": 1,
+     "type": "mcq",
+     "q": "_________ is a numeric data type which can store Yes/No type values in the form of 0 or 1 in OpenOffice Base table.",
+     "options": [
+      "(a) Boolean",
+      "(b) Char",
+      "(c) Binary",
+      "(d) OtherObject"
+     ],
+     "answer": "(a) Boolean\nIt stores yes/no (1/0).",
+     "sources": [
+      "pyq-2024-set4"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-it-04-012",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Which of the following statements retrieves zero or more rows from one or more database tables or views?",
+     "options": [
+      "(a) UPDATE",
+      "(b) DELETE",
+      "(c) SELECT",
+      "(d) DISPLAY"
+     ],
+     "answer": "(c) SELECT\nSELECT fetches rows; UPDATE and DELETE modify data.",
+     "sources": [
+      "pyq-2024-set4"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-it-04-013",
+     "marks": 1,
+     "type": "mcq",
+     "q": "In SQL, the keyword to display records in ascending order is:",
+     "options": [
+      "(a) Asce",
+      "(b) Incr",
+      "(c) Asc",
+      "(d) High"
+     ],
+     "answer": "(c) Asc\nORDER BY column ASC sorts ascending.",
+     "sources": [
+      "pyq-2024-set4"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-it-04-014",
+     "marks": 1,
+     "type": "mcq",
+     "q": "By default, all the fields in OpenOffice Base will have _________ datatype.",
+     "options": [
+      "(a) int (tiny)",
+      "(b) Boolean",
+      "(c) text (varchar)",
+      "(d) text (char)"
+     ],
+     "answer": "(c) text (varchar)\nBase gives new fields the varchar text type.",
+     "sources": [
+      "pyq-2024-set4"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-it-04-015",
+     "marks": 1,
+     "type": "mcq",
+     "q": "A _________ is a database object that provides a systematic way to accept data from the user and store it in a table.",
+     "options": [
+      "(a) Query",
+      "(b) Form",
+      "(c) Report",
+      "(d) Table"
+     ],
+     "answer": "(b) Form\nA form is the data-entry interface.",
+     "sources": [
+      "comp-2023"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-it-04-016",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Primary Keys are also _________ in the database, making it faster for the database to search for a record.",
+     "options": [
+      "(a) indexed",
+      "(b) defined",
+      "(c) duplicated",
+      "(d) replicated"
+     ],
+     "answer": "(a) indexed\nIndexes speed up searches.",
+     "sources": [
+      "comp-2023"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-it-04-017",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Data in RDBMS is organized in _________.",
+     "options": [
+      "(a) files",
+      "(b) tables",
+      "(c) text related only",
+      "(d) linked through network"
+     ],
+     "answer": "(b) tables\nRows and columns form the tables of an RDBMS.",
+     "sources": [
+      "comp-2023"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-it-04-018",
+     "marks": 1,
+     "type": "mcq",
+     "q": "_________ means that the query uses criteria you provide to hide some data and present only what you want to see.",
+     "options": [
+      "(a) Indexing",
+      "(b) Sorting",
+      "(c) Filtering",
+      "(d) Relating"
+     ],
+     "answer": "(c) Filtering\nA filter shows only records meeting the criteria.",
+     "sources": [
+      "comp-2023"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-it-04-019",
+     "marks": 2,
+     "type": "short",
+     "q": "Differentiate between One-to-Many and Many-to-Many relationships in a database.",
+     "answer": "One-to-Many: one record in the master table matches many records in the related table, e.g. one teacher teaches many students.\nMany-to-Many: many records in one table match many in the other, e.g. students enrol in many courses and each course has many students.",
+     "sources": [
+      "sqp-2025-26"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-it-04-020",
+     "marks": 2,
+     "type": "short",
+     "q": "Explain many-to-many relationship between the tables in a database.",
+     "answer": "Many records of table A are related to many records of table B.\nExample: students and subjects - a student takes many subjects and a subject is taken by many students.\nIt is implemented using a third (junction) table.",
+     "sources": [
+      "pyq-2025-set4"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-it-04-021",
+     "marks": 2,
+     "type": "short",
+     "q": "Give any two advantages of relating two tables in a database.",
+     "answer": "It reduces data redundancy (duplicate data).\nIt keeps data consistent and accurate.\nIt lets related data from both tables be retrieved together.\n(Any two.)",
+     "sources": [
+      "pyq-2025-set4",
+      "pyq-2024-set4"
+     ],
+     "asked": 2
+    },
+    {
+     "id": "10-it-04-022",
+     "marks": 2,
+     "type": "short",
+     "q": "What are the important prerequisites for setting a relationship between two tables in LibreOffice Base? Mention any two.",
+     "answer": "Both tables must have a field that links them, with the same data type.\nThe linking field in the master table should be the primary key.\nThe tables must be in the same database.\n(Any two.)",
+     "sources": [
+      "pyq-2025-set4"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-it-04-023",
+     "marks": 1,
+     "type": "very-short",
+     "q": "Define Foreign Key.",
+     "answer": "A foreign key is a field in one table that refers to the primary key of another table and so links the two tables.",
+     "sources": [
+      "comp-2022"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-it-04-024",
+     "marks": 1,
+     "type": "very-short",
+     "q": "Write any two examples of Database Management Systems.",
+     "answer": "MySQL and Oracle (also LibreOffice Base, MS Access, PostgreSQL).",
+     "sources": [
+      "comp-2022"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-it-04-025",
+     "marks": 1,
+     "type": "very-short",
+     "q": "Name the term that is used to display the records in ascending or descending order.",
+     "answer": "Sorting.",
+     "sources": [
+      "comp-2022"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-it-04-026",
+     "marks": 2,
+     "type": "short",
+     "q": "Differentiate between data organized in a flat file and a relational form.",
+     "answer": "Flat file: all data is in a single table/file, so data repeats and updating is harder.\nRelational form: data is split into related tables linked by keys, which cuts redundancy and keeps data consistent.",
+     "sources": [
+      "comp-2023"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-it-04-027",
+     "marks": 2,
+     "type": "short",
+     "q": "Define the following: (a) Data Consistency (b) Data Redundancy",
+     "answer": "(a) Data consistency means the same data is identical everywhere it is stored.\n(b) Data redundancy means unnecessary duplication of the same data in a database.",
+     "sources": [
+      "comp-2022"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-it-04-028",
+     "marks": 2,
+     "type": "short",
+     "q": "Ravinder wants to create a table in DBMS that stores details of cricket players. Name any four columns along with their data types for the same.",
+     "answer": "PlayerID - integer\nPlayerName - text (varchar)\nAge - integer\nRuns - integer (Average could be decimal)",
+     "sources": [
+      "comp-2022"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-it-04-029",
+     "marks": 2,
+     "type": "short",
+     "q": "Write any four numeric data types in DBMS.",
+     "answer": "Tiny Integer, Small Integer, Integer, Big Integer (also Decimal, Float, Double, Numeric).\n(Any four.)",
+     "sources": [
+      "comp-2023"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-it-04-030",
+     "marks": 4,
+     "type": "case-based",
+     "q": "Consider the table: Student Name | Roll Number | Class | Marks with rows Aryan Sharma 101 10A 450; Priya Singh 102 10B 470; Rohan Mehta 103 10A 480; Ananya Kapoor 104 10C 460.\n(a) Name all the fields. (b) Which field should be the primary key? (c) Suggest a possible alternate key, if any. (d) Explain how a primary key differs from a foreign key with an example.",
+     "answer": "(a) Student Name, Roll Number, Class, Marks.\n(b) Roll Number - it is unique for every student.\n(c) Student Name could be an alternate key if no two students share a name (it is unique here); it is also a candidate key.\n(d) A primary key uniquely identifies each record of its own table and cannot repeat or be NULL. A foreign key is a field in one table that refers to the primary key of another table to link them. Example: Roll Number is the primary key in Student; in a Fees table, Roll Number is a foreign key referring to it.",
+     "sources": [
+      "sqp-2025-26"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-it-04-031",
+     "marks": 4,
+     "type": "case-based",
+     "q": "Ruhi manages a Sports Day database in LibreOffice Base with a master table EventCategory and a transaction table Events. (a) What is referential integrity? Give an example. (b) Which option stops deletion of a category that is used in Events? (c) How does Update Cascade affect Events if a CategoryID changes? Give an example. (d) What happens in Events with Set NULL when a master record is deleted? How is it different from Set Default?",
+     "answer": "(a) Referential integrity ensures every foreign key in the transaction table matches a primary key in the master table. Example: if CategoryID C003 is in Events, it must exist in EventCategory.\n(b) No Action - it prevents deleting a master record that has related records.\n(c) Update Cascade changes the related foreign key values automatically. Example: C003 changed to C010 in EventCategory updates all Events with C003 to C010.\n(d) Set NULL makes the related field in Events NULL; Set Default puts a predefined default value (e.g. C001) instead.",
+     "sources": [
+      "sqp-2025-26"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-it-04-032",
+     "marks": 4,
+     "type": "case-based",
+     "q": "Consider the table Student(Student_ID, Name, Age, Phone_Number) with rows S001 Amit 15 9876543210; S002 Priya 16 8765432109; S003 Priya 15 7654321098.\n(a) Suggest the datatype of Student_ID and Age. (b) Which field would you choose as primary key and why? (c) Identify the field that can serve as an alternate key; justify. (d) How many attributes and records are present?",
+     "answer": "(a) Student_ID: text (varchar), since it holds letters and digits; Age: integer (tiny/small).\n(b) Student_ID - it is unique for each student and never NULL.\n(c) Phone_Number - every value is different, so it can identify a record uniquely (Name cannot, as Priya repeats).\n(d) 4 attributes (Student_ID, Name, Age, Phone_Number) and 3 records.",
+     "sources": [
+      "pyq-2025-set4"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-it-04-033",
+     "marks": 4,
+     "type": "long",
+     "q": "In context of OpenOffice Base, explain the concept and significance of the following: (a) Forms (b) Reports",
+     "answer": "(a) A form is a database object that gives a user-friendly screen for entering, viewing and editing data in tables. Significance: easy data entry with fewer errors, using controls like text boxes, labels and calendars.\n(b) A report is a formatted, printable presentation of data from a table or query, with titles, grouping and totals. Significance: it summarises data for reading and printing.",
+     "sources": [
+      "pyq-2024-set4"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-it-04-034",
+     "marks": 4,
+     "type": "long",
+     "q": "Consider the table Product (PID, PNAME, PRICE, QUANTITY, CATEGORY) with rows P01 BOARD 10000 2 OFFICE; P02 EYELINER 700 50 MAKEUP; P04 PENCIL 5 500 SCHOOL; P05 LAMP 250 10 DOMESTIC; P08 BEDSHEET 450 45 DOMESTIC; P09 LAPTOP 75000 15 OFFICE. Write SQL queries: (a) names of all products whose category is 'domestic' (b) product name and price whose quantity is less than 50 (c) price and quantity of Laptop (d) name and quantity of products whose price is above 5000.",
+     "answer": "(a) SELECT PNAME FROM Product WHERE CATEGORY = 'DOMESTIC';\n(b) SELECT PNAME, PRICE FROM Product WHERE QUANTITY < 50;\n(c) SELECT PRICE, QUANTITY FROM Product WHERE PNAME = 'LAPTOP';\n(d) SELECT PNAME, QUANTITY FROM Product WHERE PRICE > 5000;",
+     "sources": [
+      "pyq-2024-set4"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-it-04-035",
+     "marks": 2,
+     "type": "short",
+     "q": "Table SUPPLIER(Suppno, Suppname, City, Amount) has rows 11 Sourabh Delhi 98983.00; 22 Pratabh Jaipur 45780.00; 33 Faviaam Mumbai 82875.00; 44 Shekhar Jaipur 45465.00; 55 Swami Mumbai 56784.00. Write queries to: (i) display the supplier name of all suppliers from Delhi (ii) display details of suppliers whose amount is greater than 50000.",
+     "answer": "(i) SELECT Suppname FROM SUPPLIER WHERE City = 'Delhi';\n(ii) SELECT * FROM SUPPLIER WHERE Amount > 50000;",
+     "sources": [
+      "comp-2023"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-it-04-036",
+     "marks": 4,
+     "type": "long",
+     "q": "Consider the table EMPLOYEE (EMPID, NAME, SALARY, DOJ, COMM, DEPT, GENDER) with 7 rows (e.g. 1001 ROHAN 7000 10/04/2006 300 SALES M ... 1007 ROHIT 8000 26/08/2004 900 SALES M). Write SQL commands: (a) display details of all employees of SALES department (b) increase the SALARY by 1000 whose EMPID is 1007 (c) display details of all employees whose SALARY is more than 10000 (d) display the list of all employees in descending order of SALARY.",
+     "answer": "(a) SELECT * FROM EMPLOYEE WHERE DEPT = 'SALES';\n(b) UPDATE EMPLOYEE SET SALARY = SALARY + 1000 WHERE EMPID = 1007;\n(c) SELECT * FROM EMPLOYEE WHERE SALARY > 10000;\n(d) SELECT * FROM EMPLOYEE ORDER BY SALARY DESC;",
+     "sources": [
+      "comp-2022"
+     ],
+     "asked": 1
+    }
+   ]
+  },
+  {
+   "no": 5,
+   "title": "Maintain Healthy, Safe and Secure Working Environment",
+   "questions": [
+    {
+     "id": "10-it-05-001",
+     "marks": 1,
+     "type": "mcq",
+     "q": "During an audit, it is observed that employees are sitting for long hours with poor posture, and the computer screens cause glare. Which hazards are most relevant here?",
+     "options": [
+      "(a) Physical and Fire Hazards",
+      "(b) Ergonomic and Health Hazards",
+      "(c) Chemical and Safety Hazards",
+      "(d) Biological and Health Hazards"
+     ],
+     "answer": "(b) Ergonomic and Health Hazards\nPoor posture and glare are ergonomic problems that harm health.",
+     "sources": [
+      "sqp-2025-26"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-it-05-002",
+     "marks": 1,
+     "type": "mcq",
+     "q": "During office work, employees complain of stress due to long hours and conflicts with colleagues. Which approach is most effective in reducing this hazard?",
+     "options": [
+      "(a) Conflict resolution training and promoting hobbies",
+      "(b) Only installing ergonomic chairs",
+      "(c) Providing fire extinguishers",
+      "(d) Routine electrical inspections"
+     ],
+     "answer": "(a) Conflict resolution training and promoting hobbies\nIt tackles the causes of psychological stress.",
+     "sources": [
+      "sqp-2025-26"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-it-05-003",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Which of the following correctly matches the material class with its description?",
+     "options": [
+      "(a) Class A - liquids, grease, and gas; Class B - wood, cloth, paper",
+      "(b) Class C - electrical materials; Class D - volatile metals like magnesium and sodium",
+      "(c) Class B - electrical equipment; Class C - paper and cloth",
+      "(d) Class D - liquids and gas; Class A - electrical materials"
+     ],
+     "answer": "(b) Class C - electrical; Class D - metals.\nClass A is paper/wood/cloth and Class B is liquids and gases.",
+     "sources": [
+      "sqp-2025-26"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-it-05-004",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Rohini has been assigned the task of conducting regular ________ to ensure safety of life in case of any disaster by evacuating the place of danger.",
+     "options": [
+      "(a) Cultural assembly",
+      "(b) Open house events",
+      "(c) Evacuation drill",
+      "(d) Trips and excursions"
+     ],
+     "answer": "(c) Evacuation drill\nA drill practises leaving a danger area quickly.",
+     "sources": [
+      "sqp-2025-26",
+      "pyq-2024-set4"
+     ],
+     "asked": 2
+    },
+    {
+     "id": "10-it-05-005",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Ramesh notices that a colleague has slipped and sustained a serious injury at work. Which sequence of actions is correct?",
+     "options": [
+      "(a) Attend to injured person -> inform supervisor -> assist supervisor",
+      "(b) Report to supervisor -> attend to injured person -> assist supervisor",
+      "(c) Assist supervisor -> attend to injured person -> inform supervisor",
+      "(d) Ignore minor injury -> continue work -> report at the end of the day"
+     ],
+     "answer": "(a) Attend to injured person -> inform supervisor -> assist supervisor\nHelp the victim first, then report.",
+     "sources": [
+      "sqp-2025-26"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-it-05-006",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Sonia works in a busy office where spills, broken glass, and clutter are common. Which combination of actions should she prioritize?",
+     "options": [
+      "(a) Clean her own workstation, report faulty lights, leave spills for cleaning staff",
+      "(b) Clean her workstation, clear spaces around machines, immediately clean spills, report faulty lighting",
+      "(c) Focus only on her own desk, ignore common areas, and wait for maintenance to fix lighting",
+      "(d) Only clean common areas and ignore her personal workspace"
+     ],
+     "answer": "(b) Clean workstation, clear machine areas, clean spills, report faulty lighting\nThese actions remove the common causes of accidents.",
+     "sources": [
+      "sqp-2025-26"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-it-05-007",
+     "marks": 1,
+     "type": "mcq",
+     "q": "__________ is a state of physical, mental and social well-being.",
+     "options": [
+      "(a) Richness",
+      "(b) Popularity",
+      "(c) Health",
+      "(d) Activity"
+     ],
+     "answer": "(c) Health\nThis is the standard definition of health.",
+     "sources": [
+      "pyq-2025-set4"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-it-05-008",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Which one of the following is a class B ignition material?",
+     "options": [
+      "(a) Paper",
+      "(b) Gas",
+      "(c) Electrical equipment",
+      "(d) Potassium"
+     ],
+     "answer": "(b) Gas\nClass B covers flammable liquids and gases.",
+     "sources": [
+      "pyq-2025-set4"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-it-05-009",
+     "marks": 1,
+     "type": "mcq",
+     "q": "RSI stands for:",
+     "options": [
+      "(a) Recurring Syndrome Injury",
+      "(b) Repetition Symptom Injury",
+      "(c) Recessive Stress Injury",
+      "(d) Repetitive Strain Injury"
+     ],
+     "answer": "(d) Repetitive Strain Injury\nIt comes from repeating the same movement, e.g. typing.",
+     "sources": [
+      "pyq-2025-set4"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-it-05-010",
+     "marks": 1,
+     "type": "mcq",
+     "q": "__________ is the science that deals with designing and arranging the things at workplace so that people can use them easily and safely.",
+     "options": [
+      "(a) Health science",
+      "(b) Ergonomics",
+      "(c) Fixture science",
+      "(d) Work Economics"
+     ],
+     "answer": "(b) Ergonomics\nIt fits the workplace to the worker.",
+     "sources": [
+      "pyq-2025-set4"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-it-05-011",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Which one of the following is a wrong safety guideline?",
+     "options": [
+      "(a) Store all cleaning chemicals in tightly closed containers in separate cupboards.",
+      "(b) Never distract the attention of people who are working near a fire or with some machinery, tools or equipment.",
+      "(c) Wear loose clothing or jewellery while working with machines.",
+      "(d) Make sure all areas have proper lighting."
+     ],
+     "answer": "(c) Wear loose clothing or jewellery while working with machines.\nLoose items can get caught in machines.",
+     "sources": [
+      "pyq-2025-set4"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-it-05-012",
+     "marks": 1,
+     "type": "mcq",
+     "q": "_________ is an accessibility feature that assists people who have difficulty using a keyboard or a mouse (or both).",
+     "options": [
+      "(a) Sticky keys",
+      "(b) Serial key",
+      "(c) Control key",
+      "(d) Toggle keys"
+     ],
+     "answer": "(a) Sticky keys\nThey let a person press shortcut keys one at a time.",
+     "sources": [
+      "pyq-2024-set4",
+      "comp-2022"
+     ],
+     "asked": 2
+    },
+    {
+     "id": "10-it-05-013",
+     "marks": 1,
+     "type": "mcq",
+     "q": "A _________ is a discussion style website similar to an online personal diary, used for creating personal web pages.",
+     "options": [
+      "(a) WWW",
+      "(b) Web",
+      "(c) Blog",
+      "(d) Chat"
+     ],
+     "answer": "(c) Blog\nA blog is an online journal.",
+     "sources": [
+      "pyq-2024-set4"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-it-05-014",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Network in which all computers have equal status is called _________ .",
+     "options": [
+      "(a) Peer-to-Peer architecture",
+      "(b) Central architecture",
+      "(c) Hierarchical architecture",
+      "(d) Client-server architecture"
+     ],
+     "answer": "(a) Peer-to-Peer architecture\nNo computer is a dedicated server.",
+     "sources": [
+      "pyq-2024-set4"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-it-05-015",
+     "marks": 1,
+     "type": "mcq",
+     "q": "_________ are text files with small pieces of data - like a username and password.",
+     "options": [
+      "(a) Operating System",
+      "(b) Antivirus",
+      "(c) Cookies",
+      "(d) Modem"
+     ],
+     "answer": "(c) Cookies\nWebsites store them on your computer.",
+     "sources": [
+      "pyq-2024-set4"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-it-05-016",
+     "marks": 1,
+     "type": "mcq",
+     "q": "DSL stands for _________ .",
+     "options": [
+      "(a) Digital System Line",
+      "(b) Data Subscriber Line",
+      "(c) Digital Subscriber Line",
+      "(d) Data Service Line"
+     ],
+     "answer": "(c) Digital Subscriber Line\nIt gives broadband over telephone lines.",
+     "sources": [
+      "pyq-2024-set4"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-it-05-017",
+     "marks": 1,
+     "type": "mcq",
+     "q": "_________ is an accessibility function that tells the keyboard to ignore brief or repeated keystrokes, making typing easier for people with hand tremors.",
+     "options": [
+      "(a) Sticky keys",
+      "(b) Filter keys",
+      "(c) Toggle keys",
+      "(d) Insert key"
+     ],
+     "answer": "(b) Filter keys\nThey ignore short or repeated key presses.",
+     "sources": [
+      "comp-2023"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-it-05-018",
+     "marks": 1,
+     "type": "mcq",
+     "q": "WiFi devices such as computers and smartphones connect to a network resource such as the Internet through a device called the _________.",
+     "options": [
+      "(a) PSTN",
+      "(b) DSL",
+      "(c) WiMax",
+      "(d) WAP"
+     ],
+     "answer": "(d) WAP (Wireless Access Point)\nIt connects wireless devices to the wired network.",
+     "sources": [
+      "comp-2023"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-it-05-019",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Which one of the following is not a part of healthy lifestyle?",
+     "options": [
+      "(a) Physical activities",
+      "(b) Sound sleep",
+      "(c) Healthy eating habits",
+      "(d) Watching television for long hours"
+     ],
+     "answer": "(d) Watching television for long hours\nIt is a sedentary habit.",
+     "sources": [
+      "comp-2023"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-it-05-020",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Any unexpected situation that needs immediate attention and action is called _________.",
+     "options": [
+      "(a) SDGs",
+      "(b) emergency",
+      "(c) loss",
+      "(d) profit"
+     ],
+     "answer": "(b) emergency",
+     "sources": [
+      "comp-2023"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-it-05-021",
+     "marks": 2,
+     "type": "short",
+     "q": "What are the common causes of electrical hazards at the workplace? Suggest one safety measure to prevent them.",
+     "answer": "Causes: exposed or worn-out wiring, overloaded outlets, faulty or ungrounded equipment, unsafe use of devices.\nSafety measure: keep water away from electrical equipment and inspect wiring regularly (or give basic electrical safety training).",
+     "sources": [
+      "sqp-2025-26"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-it-05-022",
+     "marks": 2,
+     "type": "short",
+     "q": "While inspecting a machine, Rohan notices a colleague stuck to a live wire. What steps should Rohan follow to safely rescue the victim?",
+     "answer": "Do not touch the victim directly.\nSwitch off the circuit, or push the victim away with a dry non-conductor like a wooden stick.\nWear insulating gloves and shoes with dry hands and feet.\nCall emergency services (108).\n(Any two.)",
+     "sources": [
+      "sqp-2025-26"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-it-05-023",
+     "marks": 2,
+     "type": "short",
+     "q": "For a computer workplace, give any two health and safety requirements while using a keyboard.",
+     "answer": "Keep the keyboard at elbow height so wrists stay straight.\nDo not rest wrists on the keyboard while typing; keep hands lower than elbows.\nUse a wrist rest only when not typing.\n(Any two.)",
+     "sources": [
+      "pyq-2025-set4"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-it-05-024",
+     "marks": 2,
+     "type": "short",
+     "q": "Excessive use of computers might have a bad impact on your vision. Give any two eye-related problems that might arise due to long hours spent on a computer.",
+     "answer": "Eye strain and tired eyes.\nDry or burning eyes and headaches.\nBlurred vision (Computer Vision Syndrome).\n(Any two.)",
+     "sources": [
+      "pyq-2025-set4"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-it-05-025",
+     "marks": 2,
+     "type": "short",
+     "q": "Give any two basic fire safety rules/prevention measures to be followed in any organization.",
+     "answer": "Keep fire extinguishers and fire alarms in working condition.\nDo not overload electrical sockets and keep flammable material away from heat.\nKeep exits clear and know the escape routes.\n(Any two.)",
+     "sources": [
+      "pyq-2024-set4",
+      "comp-2023",
+      "pyq-2025-set4"
+     ],
+     "asked": 3
+    },
+    {
+     "id": "10-it-05-026",
+     "marks": 2,
+     "type": "short",
+     "q": "Differentiate between LAN and WAN.",
+     "answer": "LAN (Local Area Network) covers a small area such as a school or office; it is fast and privately owned.\nWAN (Wide Area Network) covers a large area such as cities or countries; it is slower and uses public links, e.g. the Internet.",
+     "sources": [
+      "pyq-2024-set4"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-it-05-027",
+     "marks": 2,
+     "type": "short",
+     "q": "Expand and explain the term WWW.",
+     "answer": "WWW is World Wide Web.\nIt is a system of interlinked hypertext documents (web pages) accessed through the Internet using a browser.",
+     "sources": [
+      "comp-2023"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-it-05-028",
+     "marks": 2,
+     "type": "short",
+     "q": "Give one point of difference between peer-to-peer architecture and client-server architecture.",
+     "answer": "In peer-to-peer all computers have equal status and share resources directly.\nIn client-server a central server provides services to client computers.",
+     "sources": [
+      "comp-2022"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-it-05-029",
+     "marks": 2,
+     "type": "short",
+     "q": "What are cookies? What details are stored by the cookies?",
+     "answer": "Cookies are small text files that a website stores on your computer.\nThey store details like username, password, preferences and pages visited.",
+     "sources": [
+      "comp-2022"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-it-05-030",
+     "marks": 2,
+     "type": "short",
+     "q": "Give a list of any four types of accidents.",
+     "answer": "Slips, trips and falls\nElectric shock\nFire and burns\nCuts and injuries from machinery or falling objects",
+     "sources": [
+      "comp-2022"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-it-05-031",
+     "marks": 2,
+     "type": "short",
+     "q": "(a) Give examples of two Internet threats. (b) Give any two measures to prevent fire.",
+     "answer": "(a) Viruses/malware and phishing (also spam, hacking).\n(b) Do not overload sockets; keep flammable materials away from heat sources; keep extinguishers available.",
+     "sources": [
+      "comp-2023"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-it-05-032",
+     "marks": 4,
+     "type": "long",
+     "q": "Himanshi has created her first Internet based account. Give any four general guidelines for managing strong passwords.",
+     "answer": "Use a long password with capital and small letters, numbers and special characters.\nDo not use personal details such as name or birth date.\nUse different passwords for different accounts.\nChange passwords regularly and never share them.\nDo not save passwords on public computers.\n(Any four.)",
+     "sources": [
+      "pyq-2024-set4"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-it-05-033",
+     "marks": 4,
+     "type": "case-based",
+     "q": "Imagine you have been given a contract of handling fire safety and emergency in a company. (a) Give any two fire prevention measures at the workplace. (b) Give any two basic emergency handling procedures at the workplace.",
+     "answer": "(a) Do not overload electrical sockets; keep flammable material away from heat; keep extinguishers and alarms in working order.\n(b) Raise the alarm and call emergency services; evacuate people by the marked exits and assemble at the safe point; help the injured and inform the supervisor.",
+     "sources": [
+      "pyq-2025-set4"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-it-05-034",
+     "marks": 4,
+     "type": "long",
+     "q": "Musculoskeletal problems affect parts of the body like neck, back, chest, arms, shoulders and feet. They happen due to wrong posture or uncomfortable chairs while working on a computer. List four ways to avoid this problem.",
+     "answer": "Keep the monitor at eye level and at arm's length, with the neck straight.\nSit with the back fully against the chair's backrest.\nAdjust armrests so elbows are at 100-110 degrees and keep hands slightly lower than elbows.\nAvoid twisting wrists.\nTake small breaks to stretch muscles and rest eyes.\n(Any four.)",
+     "sources": [
+      "sqp-2025-26"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-it-05-035",
+     "marks": 4,
+     "type": "case-based",
+     "q": "(a) What do you understand by internet security? Name and explain any one online threat. (b) Suggest any two best practices for ensuring security over internet.",
+     "answer": "(a) Internet security means protecting computers and data from attacks while online. Threat: virus/malware - harmful software that damages files or steals data (phishing and spam are other threats).\n(b) Use strong passwords and install antivirus with a firewall; open only secure https websites and do not click unknown links.",
+     "sources": [
+      "comp-2022"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "10-it-05-036",
+     "marks": 4,
+     "type": "case-based",
+     "q": "Radhika wants to share her cooking tips with the world and starts writing blogs. (a) Explain the purpose of a blog. (b) List any 2 websites that provide blog service. (c) Explain the purpose of an offline blog editor. (d) Name any two free offline blog editors.",
+     "answer": "(a) A blog is an online journal for sharing posts, ideas and information with readers.\n(b) Blogger and WordPress.\n(c) An offline blog editor lets you write and edit posts without being connected and publish them later.\n(d) Windows Live Writer and QTM (Open Live Writer is also accepted).",
+     "sources": [
+      "comp-2022"
+     ],
+     "asked": 1
+    }
+   ]
+  }
+ ]
+}

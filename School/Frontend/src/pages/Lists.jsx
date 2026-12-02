@@ -6,11 +6,12 @@ import { useQuery } from "@tanstack/react-query";
  
 import { motion, AnimatePresence } from "framer-motion";
 import { FaRegFileAlt, FaPlay, FaChevronRight, FaLock, FaThList, FaTimes, FaChevronDown, FaSearch, FaClock } from "react-icons/fa";
-import { useNavigate, useSearchParams } from "react-router-dom";
+import { Link, useNavigate, useSearchParams } from "react-router-dom";
 import { getProfile } from "../utils/authApi";
 import { useAppSettings } from "../utils/settings";
 import {
   buildSchoolModules,
+  getSchoolSubjectsForClass,
   getSelectedSchoolClass,
   hasPaidForSchoolClass,
   mergeSchoolClassIntoUser,
@@ -23,6 +24,7 @@ import { slidePanel } from "../utils/slideTabs";
 import Dropdown from "../components/app/Dropdown";
 import { lookFor } from "../utils/subjectLooks";
 import LessonNotesModal from "../components/ui/LessonNotesModal";
+import { chapterNoFor, hasBoardQuestions } from "../utils/boardQuestions";
 
 // Auto-generated school lecture titles all end in "... {chapter name}" (see
 // SUBJECT_TOPIC_PATTERNS in schoolCatalogData.js), which is redundant once the
@@ -133,6 +135,8 @@ export default function Lists() {
   }, [profileData]);
 
   const tabs = useMemo(() => Object.keys(dbModules), [dbModules]);
+  // the app's own chapter list for this subject, to find a library chapter's number for its board questions
+  const curriculumChapters = (getSchoolSubjectsForClass(selectedSchoolClass).find((sub) => sub.name === activeTab)?.chapters || []).map((title, i) => ({ no: i + 1, title }));
   const activeModule = useMemo(
     () => dbModules[activeTab] || dbModules[tabs[0]] || { totalDuration: "--:--", sections: [] },
     [activeTab, dbModules, tabs]
@@ -469,7 +473,12 @@ export default function Lists() {
             <div ref={leftColRef} className="lib-scroll" tabIndex={-1} aria-label={`${activeTab} lessons`}>
               {activeModule.sections.map((sec) => (
                 <section key={sec.id} ref={(el) => { sectionRefs.current[sec.id] = el; }} className="kb-card lib-chapter">
-                  <h2>{sec.title} <span>{sec.total}</span></h2>
+                  <h2>
+                    {sec.title} <span>{sec.total}</span>
+                    {hasBoardQuestions(selectedSchoolClass, activeTab) && (
+                      <Link className="lib-qna" to={`/practice/questions?class=${selectedSchoolClass}&subject=${encodeURIComponent(activeTab)}&chapter=${chapterNoFor(curriculumChapters, sec.title)}`}>Board questions</Link>
+                    )}
+                  </h2>
                   {sec.lectures.map((lecture, lectureIndex) => renderLectureRow(activeTab, sec, lecture, lectureIndex))}
                 </section>
               ))}

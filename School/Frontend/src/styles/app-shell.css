@@ -550,7 +550,8 @@ html:not(.dark) .kb-app .kb-sky-bg::before {
 .prac-recent li b { padding: 2px 9px; border-radius: 999px; background: #fde9cd; font-size: 12px; font-weight: 800; color: #7a3e00; }
 .prac-recent li b.is-good { background: #cdeedd; color: #05603c; }
 .prac-recent > p { margin: auto; padding: 24px; font-size: 13px; text-align: center; color: var(--kb-muted); }
-@media (min-width: 768px) { .prac-modes { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (min-width: 768px) { .prac-modes { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 1280px) { .prac-modes { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
 @media (min-width: 768px) and (max-width: 1279px) { .prac-modes .dash-subject > strong + span { max-width: 100%; } }
 @media (min-width: 1024px) {
   .kb-app .prac { display: flex; flex-direction: column; height: 100dvh; padding-bottom: calc(var(--s) * 22); }
@@ -617,3 +618,5 @@ html:not(.dark) .kb-app .kb-sky-bg::before {
   .reco-card img { transition: none; }
   .dash *, .dash *::before, .dash *::after { transition: none !important; }
 }
+.lib-chapter h2 .lib-qna { margin-left: auto; padding: 3px 10px; border-radius: 999px; background: color-mix(in srgb, var(--kb-blue) 10%, transparent); font-size: 12px; font-weight: 700; color: var(--kb-blue); white-space: nowrap; }
+.lib-chapter h2 .lib-qna:hover { background: color-mix(in srgb, var(--kb-blue) 18%, transparent); }

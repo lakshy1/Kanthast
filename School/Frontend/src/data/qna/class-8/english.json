@@ -1,0 +1,2140 @@
+{
+  "class": "8",
+  "subject": "English",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "id": "ncert-poorvi-8",
+      "kind": "ncert",
+      "year": 2025,
+      "label": "NCERT Poorvi, Grade 8 English (Let us discuss, Let us think and reflect, Let us learn, Let us write)",
+      "url": "https://ncert.nic.in/textbook.php?hepr1=0-5"
+    }
+  ],
+  "chapters": [
+    {
+      "no": 1,
+      "title": "Unit 1: Wit and Wisdom",
+      "questions": [
+        {
+          "id": "8-eng-01-001",
+          "marks": 1,
+          "type": "mcq",
+          "q": "(The Wit that Won Hearts) The queen says, \"If I had known this would happen, I would have chosen another day.\" What does this suggest about her feelings?",
+          "options": [
+            "(A) She is angry at the king for overreacting.",
+            "(B) She regrets the unintended misunderstanding.",
+            "(C) She believes the poem was not worth listening to.",
+            "(D) She is worried that the king might punish her."
+          ],
+          "answer": "(B) She regrets the unintended misunderstanding.\nShe is sorry that her yawning was taken as disrespect; she is not angry or afraid.",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-01-002",
+          "marks": 1,
+          "type": "mcq",
+          "q": "(Wisdom Paves the Way) In the line 'That is why we press on towards Ujjain', the phrase 'press on' refers to ______.",
+          "options": [
+            "(A) walking with heavy steps",
+            "(B) moving forward with determination",
+            "(C) slowing down frequently for rest",
+            "(D) stopping briefly to save time"
+          ],
+          "answer": "(B) moving forward with determination.\nThe young men keep walking to Ujjain despite the long, tiring journey.",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-01-003",
+          "marks": 1,
+          "type": "assertion-reason",
+          "q": "(Wisdom Paves the Way) Select the option that is true for both Assertion (A) and Reason (R).\n(A): The Merchant left the court feeling humbled and ashamed.\n(R): The King commanded that the four wise men join his court.",
+          "options": [
+            "(A) Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+            "(B) Both (A) and (R) are true, but (R) is not the correct explanation of (A).",
+            "(C) (A) is true, but (R) is false.",
+            "(D) (A) is false, but (R) is true."
+          ],
+          "answer": "(B) Both (A) and (R) are true, but (R) is not the correct explanation of (A).\nThe merchant was ashamed because his accusation was proved baseless, not because the King appointed the four men.",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-01-004",
+          "marks": 1,
+          "type": "mcq",
+          "q": "(A Concrete Example) The tone of the poem is ______.\n(i) mocking (ii) humorous (iii) mournful (iv) amusing (v) light-hearted",
+          "options": [
+            "(A) (i), (ii) and (iii)",
+            "(B) (i), (ii) and (v)",
+            "(C) (ii), (iii) and (iv)",
+            "(D) (ii), (iv) and (v)"
+          ],
+          "answer": "(D) (ii), (iv) and (v).\nThe poem gently pokes fun at Mrs. Jones's stony garden in a light and amusing way; it is neither bitter nor sad.",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-01-005",
+          "marks": 1,
+          "type": "mcq",
+          "q": "(A Concrete Example) The rhyme scheme of the poem is ______.",
+          "options": [
+            "(A) AABBCC",
+            "(B) ABABCC",
+            "(C) AABCAC",
+            "(D) ABBACC"
+          ],
+          "answer": "(A) AABBCC.\nEach stanza is made of three rhyming couplets (Jones/stones, pond/beyond, device/nice).",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-01-006",
+          "marks": 2,
+          "type": "very-short",
+          "q": "(The Wit that Won Hearts) Why was the Vijayanagara Empire considered to be in its 'Golden Era' during Krishnadeva Raya's reign?",
+          "answer": "Krishnadeva Raya was a wise and powerful ruler and a patron of learning.\nArt, literature and architecture flourished, and his court had eight celebrated poets, the Ashtadiggajas.",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-01-007",
+          "marks": 2,
+          "type": "very-short",
+          "q": "(The Wit that Won Hearts) How did Tenali Ramakrishna gain a special place in the king's court?",
+          "answer": "He was one of the Ashtadiggajas, the eight poets of the court.\nHis quick wit, humour and clever solutions to seemingly impossible problems made him a beloved poet and witty adviser.",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-01-008",
+          "marks": 2,
+          "type": "very-short",
+          "q": "(The Wit that Won Hearts) Rectify the false statements.\n1. The queen insulted the king by speaking against the quality of his poem.\n2. Tenali Rama immediately went to the king and convinced him to talk to the queen.",
+          "answer": "1. The queen did not speak against the poem; she yawned out of tiredness and the king wrongly took it as disrespect.\n2. Tenali Rama did not go to the king at once; he asked for time and planned a careful strategy, acting the next morning in court.",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-01-009",
+          "marks": 3,
+          "type": "short",
+          "q": "(The Wit that Won Hearts) How did the quarrel between the king and the queen affect the palace?",
+          "answer": "The king stopped speaking to the queen and stopped visiting her.\nHis absence cast a shadow over the palace; the once cheerful corridors became quiet and forlorn.\nThe distressed queen tried to settle the matter but failed, so she sought Tenali Rama's help.",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-01-010",
+          "marks": 3,
+          "type": "short",
+          "q": "(The Wit that Won Hearts) What was the reaction of the courtiers when Tenali Rama introduced his 'special' paddy seeds?",
+          "answer": "A murmur swept through the court.\nOne courtier sarcastically wondered if they were magic seeds that grow without water, and another said Rama may have found them on the moon.\nThere were snickers, and the king himself frowned and called the claim absurd.",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-01-011",
+          "marks": 5,
+          "type": "long",
+          "q": "(The Wit that Won Hearts) What strategy did Tenali Rama use to make the king realise his mistake?",
+          "answer": "Rama listened to the queen's story and asked for time to plan.\nThe next day, in a court discussion on paddy cultivation, he offered 'revolutionary' seeds. The king and courtiers doubted him.\nRama replied that the problem lay with the sower, who might yawn while sowing and scatter the seeds unevenly.\nThe court laughed; the king yawned himself, and Rama added that no one is free of yawning.\nThe king recalled how harshly he had scolded the queen for yawning, realised his unfairness and apologised to her. Rama was rewarded.",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-01-012",
+          "marks": 3,
+          "type": "short",
+          "q": "(The Wit that Won Hearts) How does the story conclude, and what lesson can be learnt from it?",
+          "answer": "The king apologises, the queen forgives him and asks to hear his poem, and the palace is joyful again. The royal couple reward Rama.\nLesson: wit and gentle reasoning can end quarrels better than anger.\nPride and hasty judgement cause misunderstandings; we should not take small gestures personally.",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-01-013",
+          "marks": 3,
+          "type": "short",
+          "q": "(The Wit that Won Hearts) Why does the queen believe that only Tenali Rama can help the king understand? How does Rama's reply show his wisdom?",
+          "answer": "The queen trusts him as the court's brilliant, witty poet, known for solving difficult problems.\nRama listens patiently, does not rush, and says the matter needs a well-planned approach and time to find the right strategy.\nThis shows he is thoughtful and understands that a delicate matter needs a clever plan, not a quick fix.",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-01-014",
+          "marks": 4,
+          "type": "case-based",
+          "q": "(The Wit that Won Hearts) Read the extract and answer.\n\"That evening, the king approached the queen with a softened expression. 'Thirumalambal,' he began, his voice gentle, 'I have been foolish. I see now that I overreacted. I let my pride blind me. I'm so sorry.' The queen, who had longed for this moment, smiled and replied, 'If you like, we can leave this quarrel behind us. I would very much like to listen to your poem.'\"\n(i) Complete: When the king said, \"I let my pride blind me\", he means that ____.\n(ii) Why does the queen say, \"If you like, we can leave this quarrel behind us\"?\n(iii) The king acknowledges that his pride clouded his judgement, which shows (intelligence and courage / maturity and self-awareness).\n(iv) State one characteristic of the queen shown by her response.",
+          "answer": "(i) his pride in his poem stopped him from judging fairly, so he reacted too strongly to her yawn.\n(ii) She has longed for peace and wants to end the quarrel quickly and gently, leaving the hurt behind.\n(iii) maturity and self-awareness.\n(iv) She is forgiving (also kind and loving).",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-01-015",
+          "marks": 2,
+          "type": "very-short",
+          "q": "(The Wit that Won Hearts) Compound words are of three types: closed, hyphenated and open. Classify 'sunlight', 'well-planned' and 'paddy seeds'.",
+          "answer": "sunlight: closed compound (written as one word).\nwell-planned: hyphenated compound.\npaddy seeds: open compound (two separate words).",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-01-016",
+          "marks": 3,
+          "type": "short",
+          "q": "(A Concrete Example) How does Mrs. Jones feel about her garden? Support your answer with evidence from the poem.",
+          "answer": "She is proud of it and thinks it lovely.\nShe thinks the sundial with a strange device is 'rather nice'.\nShe plants delicate little plants between the stones and invites the speaker to see her 'stones' and talk about a flower for a quarter of an hour.\nShe is so fond of the garden that she does not mind that it is mostly stone.",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-01-017",
+          "marks": 3,
+          "type": "short",
+          "q": "(A Concrete Example) Why do you think the speaker describes the plants as being so small that they could be planted with a pin?",
+          "answer": "The plants are so delicate and tiny that they hardly seem to exist among the stones.\nThe exaggeration is humorous and shows that the speaker finds the garden strange and its plants almost invisible.\nIt also hints that the speaker is not impressed by this garden.",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-01-018",
+          "marks": 5,
+          "type": "long",
+          "q": "(A Concrete Example) The poem portrays Mrs. Jones in a positive light. Support this statement.",
+          "answer": "Mrs. Jones is a friendly neighbour who invites the speaker to see her garden.\nShe is creative and original: a crazy path, lily pond, rockery and a sundial with a strange device.\nShe is patient and caring, planting delicate little plants between the stones with great care.\nShe is passionate and proud of her work, and talks about a flower for a quarter of an hour.\nShe is good-humoured: she answers the speaker's question calmly, \"You're standing on it\".\nThe speaker laughs at her gently but never insults her, so the portrait is warm and positive.",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-01-019",
+          "marks": 2,
+          "type": "very-short",
+          "q": "(A Concrete Example) Identify the refrain of the poem and one example of alliteration.",
+          "answer": "Refrain: 'My next-door neighbour, Mrs. Jones' (it begins each stanza).\nAlliteration: 'quite a quarter of an hour' (also 'path, pond' / 'little plants').",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-01-020",
+          "marks": 3,
+          "type": "short",
+          "q": "(A Concrete Example) Irony is a difference between what is expected and what actually happens. Identify the lines that show situational irony and explain.",
+          "answer": "The lines are: \"Where is this lovely thing?\" I cried. / \"You're standing on it,\" she replied.\nThe speaker expects a beautiful flower in a garden but finds that the 'lovely thing' is so tiny that he is stepping on it.\nMrs. Jones's excitement contrasts with the speaker's disappointment at how ordinary it is.",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-01-021",
+          "marks": 2,
+          "type": "very-short",
+          "q": "(A Concrete Example) The title 'A Concrete Example' carries both a literal and a symbolic meaning. Explain.",
+          "answer": "Literal: 'concrete' means stone/cement; the garden is made of stones.\nSymbolic: 'concrete' means clear and definite, so the poem is a clear example of Mrs. Jones's odd gardening habits.\nThis play on a word with two meanings is a pun.",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-01-022",
+          "marks": 4,
+          "type": "case-based",
+          "q": "(A Concrete Example) Read the extract and answer.\n\"My next-door neighbour, Mrs. Jones, has got a garden full of stones: A crazy path, a lily pond, a rockery and, just beyond A sundial with a strange device, which Mrs. Jones thinks rather nice.\"\n(i) What can be inferred about Mrs. Jones's taste in gardening from 'full of stones'?\n(ii) True or false: The garden serves as a means to reveal more about Mrs. Jones herself.\n(iii) What does the poet mean by 'crazy path'?\n(iv) What does the sundial with a 'strange device' suggest about her personality?\n A. She has a fascination with unusual items. B. She prefers traditional decorations. C. She is uninterested in her garden's appearance. D. She likes modern and expensive items.",
+          "answer": "(i) She likes an unusual, stony garden rather than a garden of flowers.\n(ii) True.\n(iii) A winding, uneven path that is not straight or ordinary.\n(iv) A. She has a fascination with unusual items.",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-01-023",
+          "marks": 3,
+          "type": "short",
+          "q": "(Wisdom Paves the Way) Why did the merchant become suspicious of the four men? What does this tell us about him?",
+          "answer": "The four men described his camel exactly (lame, blind in one eye, short tail, sick stomach) yet said they had never seen it.\nHe concluded that they must have stolen it.\nThis shows that he is hasty and distrustful, jumping to conclusions without thinking.",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-01-024",
+          "marks": 3,
+          "type": "short",
+          "q": "(Wisdom Paves the Way) Why did the King believe the four young men and not the merchant?",
+          "answer": "Each man explained how he had inferred his fact from clues: footprints, nibbled leaves, drops of blood and the depth of the prints.\nTheir reasoning was clear, logical and flawless, which showed observation and not theft.\nThe merchant had only suspicion and no proof.",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-01-025",
+          "marks": 5,
+          "type": "long",
+          "q": "(Wisdom Paves the Way) Describe how the four young men deduced the details of the merchant's camel without seeing it.",
+          "answer": "Ram Datt: only three feet left clear prints and the fourth was faint, so the camel was lame in one leg.\nShiv Datt: the camel had nibbled only the leaves on the left of the road and left the right side untouched, so it was blind in the right eye.\nHar Datt: small drops of blood along the track came from mosquito bites; a long tail would have fended them off, so the tail was short.\nDev Datt: the forefeet prints were deep and the hind feet faint, so the camel was drawing up its hind legs because of a pain in the belly.\nThus their observation and deduction told them everything, though they had never seen the camel.",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-01-026",
+          "marks": 3,
+          "type": "short",
+          "q": "(Wisdom Paves the Way) How do the young men's observations about the camel serve as a turning point in the play?",
+          "answer": "Until then the four men were jobless travellers accused of theft.\nTheir clear explanations before the King proved them innocent, and shamed the merchant.\nThe King, impressed by their wisdom, made them his advisers, so their journey for work succeeded.",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-01-027",
+          "marks": 2,
+          "type": "very-short",
+          "q": "(Wisdom Paves the Way) Complete with a reason: Dev Datt said, \"Indeed, we ought to be united in this hope. That is why we press on towards Ujjain,\" because ____.",
+          "answer": "all four of them hoped to find employment together with the King of Ujjain, so they had to stay united and keep going towards the city.",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-01-028",
+          "marks": 4,
+          "type": "case-based",
+          "q": "(Wisdom Paves the Way) Read the extract and answer.\n\"King: You have demonstrated remarkable intelligence and the ability to see beyond the obvious. Such minds are rare and highly valued in my court. I extend to you the honour of becoming my advisers... Ram Datt: Your Highness, it is an honour we had not dared to dream of.\"\n(i) The line 'see beyond the obvious' means that the men had the ability to ____.\n A. challenge common beliefs with reasoning B. interpret information in traditional ways C. notice details that others might overlook D. predict what is going to happen in the future\n(ii) Complete: Ram Datt described the offer as 'an honour we had not dared to dream of' because ____.\n(iii) How does the King's offer reflect his values as a ruler?",
+          "answer": "(i) C. notice details that others might overlook.\n(ii) they were poor travellers still searching for any work, and never expected a post as the King's advisers.\n(iii) The King values intelligence and merit over wealth or status, rewards talent, and wants wise counsel for his kingdom.",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-01-029",
+          "marks": 2,
+          "type": "very-short",
+          "q": "(Wisdom Paves the Way) Fill in the noun form of the textual words: (a) deduce (b) observe (c) scrutinise (d) accuse (e) recognise.",
+          "answer": "(a) deduction (b) observation (c) scrutiny (d) accusation (e) recognition",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "title": "Unit 2: Values and Dispositions",
+      "questions": [
+        {
+          "id": "8-eng-02-001",
+          "marks": 1,
+          "type": "mcq",
+          "q": "(A Tale of Valour) What can be inferred from the line 'The air was thick with the sound of gunfire and the cries of battle'?",
+          "options": [
+            "(A) The gunshots had stopped for a while.",
+            "(B) There was intense fighting on the battlefield.",
+            "(C) The invaders were retreating from the fight.",
+            "(D) The Indian soldiers had achieved victory."
+          ],
+          "answer": "(B) There was intense fighting on the battlefield.\nThick air full of gunfire and cries shows heavy, continuous battle.",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-02-002",
+          "marks": 1,
+          "type": "assertion-reason",
+          "q": "(A Tale of Valour) (A): Major Somnath Sharma moved fearlessly through the battlefield, even though he was injured.\n(R): He believed his courage was important to motivate the soldiers.",
+          "options": [
+            "(A) Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+            "(B) Both (A) and (R) are true, but (R) is not the correct explanation of (A).",
+            "(C) (A) is true, but (R) is false.",
+            "(D) (A) is false, but (R) is true."
+          ],
+          "answer": "(A) Both (A) and (R) are true, and (R) is the correct explanation of (A).\nHe kept leading and encouraging his men because he knew his courage inspired them to hold their ground.",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-02-003",
+          "marks": 1,
+          "type": "mcq",
+          "q": "(Somebody's Mother) What does the phrase 'ragged and grey' refer to?",
+          "options": [
+            "(A) The woman's emotional state that day.",
+            "(B) The woman's old and worn-out appearance.",
+            "(C) The weather conditions of the particular day.",
+            "(D) The colour of the street and the surroundings."
+          ],
+          "answer": "(B) The woman's old and worn-out appearance.\n'Ragged' means shabby, torn clothing and 'grey' her white hair, showing age and poverty.",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-02-004",
+          "marks": 1,
+          "type": "mcq",
+          "q": "(Somebody's Mother) The poem is written in couplets and follows the rhyme scheme ______.",
+          "options": [
+            "(A) AABB",
+            "(B) ABAB",
+            "(C) ABBA",
+            "(D) ABCB"
+          ],
+          "answer": "(A) AABB.\nEach pair of consecutive lines rhymes (grey/day, snow/slow, long/throng).",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-02-005",
+          "marks": 1,
+          "type": "mcq",
+          "q": "(Verghese Kurien — I Too Had A Dream) (A): Writing letters can be treasured and re-read over the years.\n(R): Speaking on the telephone provides long-lasting joy.",
+          "options": [
+            "(A) Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+            "(B) Both (A) and (R) are true, but (R) is not the correct explanation of (A).",
+            "(C) (A) is true, but (R) is false.",
+            "(D) Both (A) and (R) are false."
+          ],
+          "answer": "(C) (A) is true, but (R) is false.\nKurien says a phone call gives only fleeting joy, while a letter can be re-read with abiding pleasure.",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-02-006",
+          "marks": 2,
+          "type": "very-short",
+          "q": "(A Tale of Valour) What were Major Somnath Sharma's last words? What do they reflect about his sense of duty?",
+          "answer": "He said, \"The enemy is only 50 yards from us. We are heavily outnumbered. We are under devastating fire. I shall not withdraw an inch but will fight to the last man and the last round.\"\nThey show his courage, commitment to his men and willingness to give his life for the country.",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-02-007",
+          "marks": 3,
+          "type": "short",
+          "q": "(A Tale of Valour) Why do you think Major Somnath's leadership was critical during the Battle of Badgam?",
+          "answer": "His D Company of 90 men faced about 500 infiltrators who wanted the Srinagar airfield.\nHe saw that the first attack was a distraction, called air strikes and laid ground panels to guide the aircraft.\nHe moved among his men filling magazines and encouraging them, so they held on for six more hours even after his death, giving time for reinforcements to arrive.",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-02-008",
+          "marks": 2,
+          "type": "very-short",
+          "q": "(A Tale of Valour) 'His legacy remains forever alive, forever alive...' What is the significance of the repetition?",
+          "answer": "The repeated phrase emphasises that his courage will never be forgotten.\nIt adds a solemn, tribute-like rhythm and makes us feel his memory is permanent.",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-02-009",
+          "marks": 3,
+          "type": "short",
+          "q": "(A Tale of Valour) What might have been the outcome of the Battle of Badgam if Major Somnath and his company had not held their ground?",
+          "answer": "The infiltrators would probably have captured the Srinagar airfield and then the town and the Valley.\nIndia could not have airlifted reinforcements, and Kashmir might have been lost.\nTheir resistance gave time for troops to arrive and saved Srinagar for India.",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-02-010",
+          "marks": 5,
+          "type": "long",
+          "q": "(A Tale of Valour) How can the values shown by Major Somnath Sharma (courage, duty and self-sacrifice) be applied in our daily lives?",
+          "answer": "Courage: speak the truth, face difficulties and stand up to wrong, as he stood against much larger odds.\nDuty: do our work sincerely and honestly, whether as a student, citizen or professional, as he refused to leave his men.\nSelf-sacrifice: put the common good before personal comfort, for example by helping others or serving the community.\nLeadership: encourage team members and stay with them in hard times.\nPerseverance: do not give up when the situation is hard; keep trying till the last effort.\nSuch values make us responsible citizens who serve the nation in everyday ways.",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-02-011",
+          "marks": 4,
+          "type": "case-based",
+          "q": "(A Tale of Valour) Read the extract and answer.\n\"Born on 31 January 1923, in the picturesque town of Dadh in Kangra, Himachal Pradesh, Somnath Sharma belonged to a family with a rich military legacy. His father, Major General Amar Nath Sharma, had served the nation with distinction, and young Somnath was deeply inspired by the valorous tales of the Mahabharata, imparted to him by his grandfather.\"\n(i) What can be inferred about Somnath Sharma's early influences? A. He was primarily influenced by his father's achievements. B. His inspiration came solely from the Mahabharata. C. His family and heritage inspired his bravery and sense of duty. D. He joined the military out of necessity.\n(ii) True or false: Somnath Sharma belonged to a wealthy family.\n(iii) What does 'served the nation with distinction' tell us about Major General Amar Nath Sharma?\n(iv) Which word in the extract means 'visually charming'?",
+          "answer": "(i) C. His family and heritage inspired his bravery and sense of duty.\n(ii) False; the extract speaks of a military family, not a wealthy one.\n(iii) He performed his duties with exceptional dedication, honour and excellence and was respected for his service.\n(iv) picturesque.",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-02-012",
+          "marks": 2,
+          "type": "very-short",
+          "q": "(A Tale of Valour) Match the expression with its meaning: fight to the last man; foil the plan; hold their ground.",
+          "answer": "fight to the last man: fight until every soldier has given his life.\nfoil the plan: disrupt or defeat an enemy's plan.\nhold their ground: stay in position and fight back even against a stronger enemy.",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-02-013",
+          "marks": 2,
+          "type": "very-short",
+          "q": "(Somebody's Mother) Pick one simile and one example of repetition from the poem.",
+          "answer": "Simile: 'Came the boys like a flock of sheep'.\nRepetition: the phrase 'somebody's mother' / 'old and ragged and grey ... aged and slow'.",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-02-014",
+          "marks": 3,
+          "type": "short",
+          "q": "(Somebody's Mother) How does the poet show the helplessness of the old woman? Support your answer with evidence from the poem.",
+          "answer": "She is old, bent with cold, her feet 'aged and slow'.\nShe waits long at the crossing 'alone, uncared for' amid the crowd, and nobody heeds her anxious eyes.\nShe is 'meek, so timid, afraid to stir' lest carriage wheels or horses crowd her down in the slippery street.",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-02-015",
+          "marks": 3,
+          "type": "short",
+          "q": "(Somebody's Mother) How was the boy's approach towards the old woman different from that of the other boys?",
+          "answer": "The other boys, happy about school being over, hurried past her without a helping hand.\nOne boy paused, spoke softly and offered to help her cross the road.\nHe guided her safely and thought of his own mother, showing empathy and kindness.",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-02-016",
+          "marks": 3,
+          "type": "short",
+          "q": "(Somebody's Mother) Justify the appropriateness of the title of the poem.",
+          "answer": "The boy sees the old woman as 'somebody's mother' and treats her as he would hope others treat his own mother.\nThe phrase is repeated and shows the poem's theme of empathy.\nIt also tells that every old person is dear to someone, so deserves help; hence the title is apt.",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-02-017",
+          "marks": 5,
+          "type": "long",
+          "q": "(Somebody's Mother) What does the poem suggest about the role of empathy and humanity in society?",
+          "answer": "Empathy makes us notice others' needs; the boy sees the old woman as somebody's mother.\nHelping needs little but means a great deal; a small act brought comfort and a blessing.\nHumanity means not ignoring the weak and old, unlike the boys who hurried past.\nKindness gives happiness to the giver too; the boy returns 'happy and well content'.\nIf each person is kind to others' parents, someone will be kind to ours, so a caring society is built by small acts.",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-02-018",
+          "marks": 4,
+          "type": "case-based",
+          "q": "(Somebody's Mother) Read the extract and answer.\n\"He guided the trembling feet along, Proud that his own were firm and strong. Then back again to his friends he went, His young heart happy and well content.\"\n(i) What does the contrast between 'trembling feet' and 'firm and strong' feet emphasise?\n(ii) The boy was 'proud' that his feet were strong. This tells us he was (arrogant about being strong / grateful for his ability to help).\n(iii) What is the boy most likely to tell his friends on getting back? A. I'm so glad I could help her. B. I'm worried about her safety. C. I'm surprised she forgot to thank me. D. I'm thankful for all your support.",
+          "answer": "(i) It emphasises the old woman's weakness and the boy's youth and strength; his strength lets him help her.\n(ii) grateful for his ability to help.\n(iii) A. I'm so glad I could help her.",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-02-019",
+          "marks": 2,
+          "type": "very-short",
+          "q": "(Somebody's Mother) Match the idioms with 'hand' to their meanings: get out of hand; try your hand at something; give somebody a free hand; work hand in hand.",
+          "answer": "get out of hand: become difficult to control.\ntry your hand at something: do something new.\ngive somebody a free hand: allow somebody to do something with full freedom.\nwork hand in hand: work together.",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-02-020",
+          "marks": 2,
+          "type": "very-short",
+          "q": "(Verghese Kurien — I Too Had A Dream) Identify which are facts and which are opinions: (a) 'I started my working life soon after our country became independent.' (b) 'Life is a privilege, and to waste it would be wrong.' (c) 'the President awarded me the Padma Vibhushan in 1999.'",
+          "answer": "(a) Fact: it can be checked.\n(b) Opinion: it is the writer's belief.\n(c) Fact: it is a recorded event.",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-02-021",
+          "marks": 3,
+          "type": "short",
+          "q": "(Verghese Kurien — I Too Had A Dream) Why did Dr. Kurien write the letter to his grandson?",
+          "answer": "He wanted to share the reasons he chose a life of service to the nation's farmers, in a lasting written form that could be re-read over the years.\nHe wished to pass on his values such as integrity and responsibility to Siddharth and the children of his generation.\nHe hoped they would be inspired to work for the common good.",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-02-022",
+          "marks": 3,
+          "type": "short",
+          "q": "(Verghese Kurien — I Too Had A Dream) Dr. Kurien's decision to work in Anand reveals his values and sense of duty. Explain.",
+          "answer": "He could have become a company head, an army officer or a successful NRI, but he chose a small dairy cooperative in Anand.\nHe believed he could make a more meaningful contribution to the nation and the farmers there.\nHe put service before personal comfort and ambition, and he stuck to values such as integrity.",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-02-023",
+          "marks": 2,
+          "type": "very-short",
+          "q": "(Verghese Kurien — I Too Had A Dream) What event does Dr. Kurien refer to when he mentions receiving the Padma Vibhushan?",
+          "answer": "In 1999 the President awarded him the Padma Vibhushan at a magnificent ceremony in Delhi.\nHis grandson Siddharth slipped the medal around his neck, and the grandparents told him he must earn his own reward.",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-02-024",
+          "marks": 5,
+          "type": "long",
+          "q": "(Verghese Kurien — I Too Had A Dream) What message does Dr. Kurien want to convey about selfless service and its long-term impact on society?",
+          "answer": "Life is a privilege and should be used well: accept responsibility, use your talents and contribute to the common good.\nFailure is not about not succeeding but about not giving your best effort and not contributing.\nSelfless service, like his work for the dairy farmers, helps many people and builds a nation free from hunger and poverty.\nValues like personal integrity, being honest to yourself, make service possible.\nRecognition belongs to the many people who worked together.\nTrue rewards are those earned through a life of service; they last for generations.",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-02-025",
+          "marks": 4,
+          "type": "case-based",
+          "q": "(Verghese Kurien — I Too Had A Dream) Read the extract and answer.\n\"Your grandmother too made an important choice. She knew, in those early days, life in Anand could not offer even the simple comforts that we take for granted today. However, she ardently supported my choice to live and work in Anand. That choice of your grandmother to stand by me has given me an everlasting strength.\"\n(i) How can we say that the grandmother shared her husband's dedication to a greater cause?\n(ii) The writer praises his wife. This tells us he (truly values / quietly accepts) her role.\n(iii) What strength did the grandmother's choice give the writer?",
+          "answer": "(i) She accepted a life without comforts in Anand and enthusiastically supported his choice.\n(ii) truly values.\n(iii) It gave him an everlasting strength and helped him shoulder his responsibilities with poise.",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-02-026",
+          "marks": 2,
+          "type": "very-short",
+          "q": "(Verghese Kurien — I Too Had A Dream) Replace the underlined words with a synonym: (a) a magnificent ceremony (b) a fleeting joy (c) instant communication (d) abiding pleasure. Choose from: swift, lifelong, momentary, splendid.",
+          "answer": "(a) splendid (b) momentary (c) swift (d) lifelong",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "title": "Unit 3: Mystery and Magic",
+      "questions": [
+        {
+          "id": "8-eng-03-001",
+          "marks": 1,
+          "type": "mcq",
+          "q": "(The Case of the Fifth Word) Why did Encyclopedia never speak of the help he gave his father?",
+          "options": [
+            "(A) He is shy and lacks confidence in his abilities.",
+            "(B) He wants to avoid the jealousy others might feel.",
+            "(C) He desires to blend with the other boys to prevent seeming different.",
+            "(D) He is embarrassed about being smarter than most adults."
+          ],
+          "answer": "(C) He desires to blend with the other boys to prevent seeming different.\nThe story says he did not want to seem different from other boys.",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-03-002",
+          "marks": 1,
+          "type": "mcq",
+          "q": "(The Case of the Fifth Word) What does Chief Brown's reaction of shaking his head after studying 'Nom Utes Sweden Hurts' suggest?",
+          "options": [
+            "(A) He is confident that the words are a clue.",
+            "(B) He is confused, unable to make sense of the words.",
+            "(C) He believes the words are random and meaningless.",
+            "(D) He thinks the words are unrelated to the case."
+          ],
+          "answer": "(B) He is confused, unable to make sense of the words.\nHe passes the notebook to his wife and asks if she can figure it out.",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-03-003",
+          "marks": 1,
+          "type": "mcq",
+          "q": "(The Magic Brush of Dreams) The poem mostly follows the rhyme scheme ______.",
+          "options": [
+            "(A) ABCB",
+            "(B) ABBA",
+            "(C) ABAB",
+            "(D) AABB"
+          ],
+          "answer": "(A) ABCB.\nIn each stanza the second and fourth lines rhyme, giving a rhythmic flow.",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-03-004",
+          "marks": 1,
+          "type": "assertion-reason",
+          "q": "(Spectacular Wonders) (A): Chandipur Beach in Odisha is known for its unique feature of the sea disappearing.\n(R): The tides retreat drastically, exposing the Chandipur beach.",
+          "options": [
+            "(A) Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+            "(B) Both (A) and (R) are true, but (R) is not the correct explanation of (A).",
+            "(C) (A) is true, but (R) is false.",
+            "(D) (A) is false, but (R) is true."
+          ],
+          "answer": "(A) Both (A) and (R) are true, and (R) is the correct explanation of (A).\nThe sea retreats 2-5 km at ebb tide and returns at high tide, so it seems to vanish and reappear.",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-03-005",
+          "marks": 1,
+          "type": "mcq",
+          "q": "(Spectacular Wonders) What does the word 'unique' suggest about the beach in Balasore?",
+          "options": [
+            "(A) very popular",
+            "(B) one of its kind",
+            "(C) ancient place",
+            "(D) far from city"
+          ],
+          "answer": "(B) one of its kind.\n'Unique' means the only one of its type.",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-03-006",
+          "marks": 2,
+          "type": "very-short",
+          "q": "(The Case of the Fifth Word) Why was Leroy called 'Encyclopedia'? Why did his parents not use this name?",
+          "answer": "He read more books than anyone in Idaville and never forgot a fact, so his friends said he was like a book of facts from A to Z.\nOnly his parents and teachers used his real name, Leroy, because for them he was a child with his own identity and not just his unusual ability.",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-03-007",
+          "marks": 2,
+          "type": "very-short",
+          "q": "(The Case of the Fifth Word) Nolan and Davenport were very close. Support this statement with evidence.",
+          "answer": "They met in prison in South Carolina and became friendly because of shared interests.\nDavenport came to live with Nolan a week before the hold-up.\nNolan's will left everything, including his nursery, to Davenport, and he wrote the code to tell him where the loot was hidden.",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-03-008",
+          "marks": 3,
+          "type": "short",
+          "q": "(The Case of the Fifth Word) Explain why Chief Brown was proud of his son.",
+          "answer": "Leroy was only an eighth grader, yet 'the best detective alive'.\nHe solved cases that the police found difficult, usually before dinner was over.\nHis father would have liked to tell everyone, but nobody would believe a boy could do this.",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-03-009",
+          "marks": 3,
+          "type": "short",
+          "q": "(The Case of the Fifth Word) What does Mrs. Brown's interest in the case tell us about her?",
+          "answer": "She is intelligent and well informed; she recalls Nolan's past link with the jewellery robbery.\nShe is curious and eager, asking questions and trying to decode the words herself.\nShe is supportive, discussing the case at dinner for her son's benefit.",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-03-010",
+          "marks": 3,
+          "type": "short",
+          "q": "(The Case of the Fifth Word) Why were Chief Brown's suspicions regarding Nolan and Davenport justified, even when there was a lack of concrete proof?",
+          "answer": "A clerk thought she recognised Nolan when the mask slipped, though not for sure.\nDavenport came to live with Nolan a week before the hold-up and was not seen after it.\nNolan's will and the coded note with Davenport's address, and the jewellery later found in the fir tree jug, showed that the two were linked to the robbery.",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-03-011",
+          "marks": 5,
+          "type": "long",
+          "q": "(The Case of the Fifth Word) Analyse the role of the four-word coded message in the story.",
+          "answer": "Nolan, dying of a stroke, wrote 'Nom Utes Sweden Hurts' on a calendar sheet and clipped it to his will, which left everything to Davenport.\nThe words were Monday, Tuesday, Wednesday and Thursday with the letters d-a-y dropped: Nom = Monday, Utes = Tuesday, Sweden = Wednesday, Hurts = Thursday.\nThe unwritten fifth word, Fir for Friday, gave the hiding place: the young fir tree in the nursery.\nThe code was simple for Davenport, who was looking for it, but meaningless to the police and Mrs. Brown.\nIt was the key to the mystery; Encyclopedia's decoding led the police to the jewellery hidden in a twenty-gallon jug of earth under the tree.",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-03-012",
+          "marks": 5,
+          "type": "long",
+          "q": "(The Case of the Fifth Word) Write a character sketch of Leroy (Encyclopedia Brown).",
+          "answer": "Leroy was a knowledgeable eighth grader who read more books than anyone in Idaville and never forgot a fact.\nHe was clever: he solved the case before dessert by asking one question about a fir tree.\nHe was humble: he never told anyone about the help he gave his father and did not wish to seem different from other boys.\nHe was a keen listener: he sat quietly while his parents discussed the case for his benefit.\nHe was gentle and polite with his mother and father.\nHis sharp thinking and modest nature make him the boy wonder of the story.",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-03-013",
+          "marks": 4,
+          "type": "case-based",
+          "q": "(The Case of the Fifth Word) Read the extract and answer.\n\"Chief Brown would have liked to tell everyone about his only child. But who would believe him? Who would believe that the best detective alive was an eighth grader? So, he said nothing. Encyclopedia never spoke of the help he gave his father... But there was nothing he could do about his nickname. He was stuck with it.\"\n(i) Complete: Chief Brown's dilemma can be called unique because ____.\n(ii) What does the writer mean by saying Leroy was 'stuck with' the name Encyclopedia?",
+          "answer": "(i) he is proud of his son and wants to praise him, yet nobody would believe that a school boy is the best detective, so he must stay silent.\n(ii) He could not get rid of the nickname; it stayed with him whether he liked it or not.",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-03-014",
+          "marks": 2,
+          "type": "very-short",
+          "q": "(The Case of the Fifth Word) Identify as fact or opinion: (a) 'Two masked men held up the Diamond Mart on Sixth Avenue.' (b) 'Everyone thought that Chief Brown must be the smartest police chief in the country.'",
+          "answer": "(a) Fact: it can be proved.\n(b) Opinion: it is what people think and cannot be proved.",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-03-015",
+          "marks": 2,
+          "type": "very-short",
+          "q": "(The Case of the Fifth Word) Match the phrasal verbs with their meanings: put on; turned up; figure out; got away with.",
+          "answer": "put on: wear (clothes, a hat).\nturned up: appeared or been discovered.\nfigure out: solve a problem.\ngot away with: escaped without being punished.",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-03-016",
+          "marks": 3,
+          "type": "short",
+          "q": "(The Magic Brush of Dreams) Explain why Gopi made the right decision by refusing to paint for the Zamindar.",
+          "answer": "The man who gave her the brush told her to paint only for the poor, and she had promised to help the needy.\nThe Zamindar wanted a fortress and treasure out of greed, which would not help anyone.\nShe kept her word even at the cost of prison, showing integrity and courage.",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-03-017",
+          "marks": 3,
+          "type": "short",
+          "q": "(The Magic Brush of Dreams) Gopi threatens to draw a beast to scare away the Zamindar. Justify her action.",
+          "answer": "The Zamindar had imprisoned her and chased her with his men, so she needed to protect herself and the brush.\nShe only threatened him, with a river and a beast, to stop the chase; no one was hurt.\nHer clever use of imagination solved the problem without violence.",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-03-018",
+          "marks": 5,
+          "type": "long",
+          "q": "(The Magic Brush of Dreams) Compare Gopi's use of the magic brush to how the Zamindar would have used it.",
+          "answer": "Gopi used the brush for others: a bowl of khichdi, a muffler for a farmer, a plough, a shawl for a grandmother and a fan for a girl.\nShe obeyed the instruction to paint only for the poor and shared the benefits with the whole village.\nThe Zamindar wanted a tall fortress, jewels, gold and riches to rule the land, for his own power.\nGopi represents generosity, kindness and the power of art to change lives; the Zamindar represents greed and misuse of power.\nThis contrast drives the moral of the poem: gifts should be used for the good of the needy.",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-03-019",
+          "marks": 3,
+          "type": "short",
+          "q": "(The Magic Brush of Dreams) What can be inferred about Gopi's character based on her refusal to follow the Zamindar's orders?",
+          "answer": "She is brave: she refuses even when threatened and put in a cold cell.\nShe is honest and keeps her promise to help the poor.\nShe is quick-witted: she escapes by painting a road and a horse, and stops the chase with a river.\nShe is kind and generous.",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-03-020",
+          "marks": 3,
+          "type": "short",
+          "q": "(The Magic Brush of Dreams) Justify the appropriateness of the title of the poem.",
+          "answer": "The poem is about a magic brush that turns Gopi's drawings and dreams into real things.\nHer imagination, painting khichdi, clothes and a feast, helps the poor and defeats greed.\nSo 'The Magic Brush of Dreams' sums up the central object and the power of imagination.",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-03-021",
+          "marks": 2,
+          "type": "very-short",
+          "q": "(The Magic Brush of Dreams) Match what each symbolises: the magic paintbrush; the grand fortress; the river and the beast.",
+          "answer": "The magic paintbrush: the power of art and imagination to change the world.\nThe grand fortress: greed and the desire for wealth.\nThe river and the beast: barriers that protect Gopi from the Zamindar's anger.",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-03-022",
+          "marks": 4,
+          "type": "case-based",
+          "q": "(The Magic Brush of Dreams) Read the extract and answer.\n\"But on a stone there sits a man, A brush is in his hand. He looks around. He calls to Gopi. 'Come here!' he whispers. 'Hush! We mustn't let the village know About this magic brush.' He slips the brush into her hand And tells her to be sure, 'Paint not for the wealthy ones, But only for the poor.'\"\n(i) The man whispers and tells Gopi to keep the brush secret. This reflects his ____ nature. (careful and secretive / magical and delightful)\n(ii) What is the significance of the man slipping the brush into Gopi's hand?\n(iii) Why does he tell her to paint only for the poor?",
+          "answer": "(i) careful and secretive.\n(ii) It shows he trusts Gopi and hands over the power secretly, so that it stays safe from the greedy.\n(iii) He wants the magic to help those in need, who cannot help themselves, and not to add to the wealth of the rich.",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-03-023",
+          "marks": 2,
+          "type": "very-short",
+          "q": "(The Magic Brush of Dreams) Match the expressions with the feelings they convey: Phew!, Ouch!, Yippee!, Oops!",
+          "answer": "Phew!: relief.\nOuch!: pain.\nYippee!: delight.\nOops!: mistake.",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-03-024",
+          "marks": 3,
+          "type": "short",
+          "q": "(Spectacular Wonders) How are the living root bridges a boon for the local people of Meghalaya?",
+          "answer": "They are made of intertwined roots, without cement or stone, and last for hundreds of years.\nBamboo and wooden bridges failed in heavy rains, so the root bridges help the people cross waterways during monsoons.\nThey are a natural, long-lasting solution and also symbolise the people's knowledge and culture.",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-03-025",
+          "marks": 3,
+          "type": "short",
+          "q": "(Spectacular Wonders) Why is the Lonar Crater Lake considered a remarkable and rare site?",
+          "answer": "It was formed when a giant meteorite crashed into the Earth thousands of years ago.\nIt is the only crater in India formed in basaltic rock by a meteorite impact and the third largest in the world.\nIts circular depression holds a unique saline lake in the middle of rugged terrain.",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-03-026",
+          "marks": 3,
+          "type": "short",
+          "q": "(Spectacular Wonders) The writer uses descriptive language and introductory questions for some of the natural phenomena. What impact does it have on the readers?",
+          "answer": "Questions like 'Have you seen things disappearing in front of your eyes?' arouse curiosity.\nVivid description helps readers picture the place.\nThey make the text engaging and create wonder and a desire to visit.",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-03-027",
+          "marks": 3,
+          "type": "short",
+          "q": "(Spectacular Wonders) Complete the table of phenomena: (a) Living Root Bridges (b) Lonar Crater Lake (c) Magnetic Hill (d) Glowing Waters (e) Sundarbans, with location and one unique feature.",
+          "answer": "(a) Meghalaya; bridges made of intertwined living roots.\n(b) Buldhana district, Maharashtra; crater formed by a meteorite with a saline lake.\n(c) Leh district, Ladakh; vehicles seem to roll uphill by an optical illusion.\n(d) Kumbalangi, Kerala; water glows at night due to bioluminescence of micro-planktons.\n(e) West Bengal; a mangrove forest with sundari trees and the Bengal tiger.",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-03-028",
+          "marks": 4,
+          "type": "case-based",
+          "q": "(Spectacular Wonders) Read the extract and answer.\n\"Have you seen things disappearing in front of your eyes? ... But, what if there's a sea that disappears? This happens in Odisha. It is a beach in the Balasore district where one can witness the sea disappearing mysteriously—the Chandipur Beach which is known for its unique feature of playing hide-and-seek with its visitors.\"\n(i) Why does the writer introduce the information with a question?\n(ii) What does the writer convey with 'playing hide-and-seek with its visitors'?",
+          "answer": "(i) To engage the reader's curiosity, create suspense and set the tone for the surprising information that follows.\n(ii) The sea goes out 2-5 km at ebb tide and comes back at high tide, so it keeps disappearing and reappearing like a child hiding and appearing in a game.",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-03-029",
+          "marks": 2,
+          "type": "very-short",
+          "q": "(Spectacular Wonders) Match the binomials with their meanings: odds and ends; mix and match; part and parcel; sooner or later.",
+          "answer": "odds and ends: small, unimportant things.\nmix and match: put different things together to get a range of possibilities.\npart and parcel: complete part of or belong to.\nsooner or later: at some time in the future.",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "title": "Unit 4: Environment",
+      "questions": [
+        {
+          "id": "8-eng-04-001",
+          "marks": 1,
+          "type": "mcq",
+          "q": "(The Cherry Tree) What does Rakesh's action of rolling the cherry seed in his mouth most likely suggest about his mood?",
+          "options": [
+            "(A) He is feeling impatient and restless.",
+            "(B) He is enjoying the taste and the moment.",
+            "(C) He is bored and has nothing better to do.",
+            "(D) He is thoughtful and feeling playful."
+          ],
+          "answer": "(B) He is enjoying the taste and the moment.\nHe keeps the seed in his mouth until all the tang has gone, savouring the cherry.",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-04-002",
+          "marks": 1,
+          "type": "mcq",
+          "q": "(The Cherry Tree) What can be inferred about the cherry tree's toughness from the line 'The cherry tree bent low with the weight of snow'?",
+          "options": [
+            "(A) The weight of the tree was more than the snow.",
+            "(B) The tree could withstand harsh weather.",
+            "(C) The tree was growing close to the ground.",
+            "(D) The snow gave support to the tree."
+          ],
+          "answer": "(B) The tree could withstand harsh weather.\nIt bent but did not break, and went on to grow and blossom.",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-04-003",
+          "marks": 1,
+          "type": "mcq",
+          "q": "(Harvest Hymn) What does the act of bringing songs and garlands as tribute suggest about the people's relationship with the divine?",
+          "options": [
+            "(A) They fear the gods and wish to calm them.",
+            "(B) They have a deep sense of reverence and gratitude towards the divine.",
+            "(C) They are forced to perform rituals without understanding.",
+            "(D) They depend on the gods for daily needs and activities."
+          ],
+          "answer": "(B) They have a deep sense of reverence and gratitude towards the divine.\nThey give thanks for the harvest as a joyful offering, not out of fear or force.",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-04-004",
+          "marks": 1,
+          "type": "mcq",
+          "q": "(Waiting for the Rain) The absence of rain despite favourable conditions shows ______.",
+          "options": [
+            "(A) lack of astrological knowledge",
+            "(B) ineffectiveness of farmers like Velu",
+            "(C) delay in understanding the weather",
+            "(D) unpredictability of nature"
+          ],
+          "answer": "(D) unpredictability of nature.\nEven the weather office could not explain it: 'So many favourable conditions but still no rain.'",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-04-005",
+          "marks": 2,
+          "type": "very-short",
+          "q": "(The Cherry Tree) Why did Rakesh's parents send him to Mussoorie?",
+          "answer": "His parents lived in a village with no school.\nThey wanted him to go to school, so they sent him to live with his grandfather in Mussoorie.",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-04-006",
+          "marks": 2,
+          "type": "very-short",
+          "q": "(The Cherry Tree) Why did Rakesh let the praying-mantis remain on the branch of the cherry tree?",
+          "answer": "It was the first visitor to the cherry tree and Rakesh treated it as a welcome guest.\nHe loved the tree and was gentle towards living creatures; he even said 'Come back when you're a butterfly' to the caterpillar.",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-04-007",
+          "marks": 3,
+          "type": "short",
+          "q": "(The Cherry Tree) How is life in the Himalayan foothills described in the story?",
+          "answer": "The soil is stony and dry cold winds stunt most plants, so there are few fruit trees, but sheltered slopes have oak and deodar forests.\nFarming is done in narrow terraced fields, and there are few schools in villages.\nWinters bring snow and blocked roads; the monsoon brings ferns, lilies and mist; wild ducks fly north in spring.",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-04-008",
+          "marks": 3,
+          "type": "short",
+          "q": "(The Cherry Tree) What might Rakesh mean when he says, \"Is this what it feels to be God?\" at the end of the story?",
+          "answer": "He has grown a tall tree from one small seed, and feels the wonder of creating life.\nIt is a feeling of great joy, pride and responsibility, as God creates and nurtures all living things.\nIt also shows his deep love for the tree he planted himself.",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-04-009",
+          "marks": 3,
+          "type": "short",
+          "q": "(The Cherry Tree) How does the writer describe the relationship between Rakesh and his grandfather?",
+          "answer": "They are very close. Grandfather tells Rakesh stories in winter and Rakesh reads the newspaper to him because his eyesight is weak.\nGrandfather teaches him through simple advice, like planting the seed to make it lucky.\nThey share the joy of the tree, sitting together under it until the stars come out.",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-04-010",
+          "marks": 5,
+          "type": "long",
+          "q": "(The Cherry Tree) What can you infer about the connection between humans and nature based on the story?",
+          "answer": "Humans can nurture nature: Rakesh planted a seed and watered it, and it grew into a tree.\nNature rewards care with beauty and shade: the tree gave blossoms, cherries and shade for Grandfather.\nNature is resilient: the tree survived the goat, the scythe and the snow.\nThe tree grew along with Rakesh, so human and plant growth are linked.\nPlanting and caring for a tree gives deep happiness; the tree was special 'because we planted it ourselves'.\nThus humans and nature depend on each other, and we should care for it.",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-04-011",
+          "marks": 4,
+          "type": "case-based",
+          "q": "(The Cherry Tree) Read the extract and answer.\n\"'Are cherry seeds lucky?' asked Rakesh. 'Of course.' 'Then I'll keep it.' 'Nothing is lucky if you put it away. If you want luck, you must put it to some use.'\"\n(i) Complete: Rakesh's decision to plant the seed shows that (he respects and values his grandfather's advice / he has a close bond with his grandfather and a willingness to learn from him).\n(ii) How does the grandfather's advice reflect his view about luck and effort?\n(iii) Which word in the extract means 'quickly and without delay'? (The text uses it in 'Rakesh promptly ate the other two'.)",
+          "answer": "(i) he has a close bond with his grandfather and a willingness to learn from him (he also respects his advice).\n(ii) Grandfather believes luck does not come from keeping things aside; it comes from using things and working with them, so effort creates luck.\n(iii) promptly.",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-04-012",
+          "marks": 2,
+          "type": "very-short",
+          "q": "(The Cherry Tree) Write the antonyms of: tender, sturdy, narrow, warmth.",
+          "answer": "tender: hard / tough\nsturdy: shaky\nnarrow: wide\nwarmth: coldness",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-04-013",
+          "marks": 2,
+          "type": "very-short",
+          "q": "(Harvest Hymn) Who are being praised in the first, second and third stanzas, and why?",
+          "answer": "Stanza 1: Surya, lord of the lotus and the harvest, who ripened the sowing with light and warmth.\nStanza 2: Varuna, lord of the rainbow and the sea, who sends rain and dew for the grain.\nStanza 3: Prithvi (Earth), the mother who feeds us with her bosom and gives birth to our riches.",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-04-014",
+          "marks": 2,
+          "type": "very-short",
+          "q": "(Harvest Hymn) Match the symbols with their meanings: Prithvi, Surya, Varuna.",
+          "answer": "Prithvi (Earth): fertile land, motherhood and nurturing, the source of all life.\nSurya (Sun): light, energy and life; the giver of warmth and prosperity.\nVaruna (Rain): mercy and nourishment, crucial for agriculture.",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-04-015",
+          "marks": 2,
+          "type": "very-short",
+          "q": "(Harvest Hymn) Why does everyone in the poem offer their 'labours for tribute'?",
+          "answer": "They believe their harvest and success come from the Lord's grace, so they offer their work and lives as thanks.\nThey also seek his help, counsel and care for the future.",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-04-016",
+          "marks": 3,
+          "type": "short",
+          "q": "(Harvest Hymn) Why do the farmers hail the God of rain? What is meant by the 'wealth of our valleys'?",
+          "answer": "Rain and dew nourish the furrows and the grain, so Varuna's mercy 'fostered our grain'.\nThe 'wealth of our valleys, new-garnered and ripe' is the ripe harvested crop, gathered by the farmers and cherished as their wealth.",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-04-017",
+          "marks": 3,
+          "type": "short",
+          "q": "(Harvest Hymn) How does the poet create the joyous atmosphere of rural India at harvesting time?",
+          "answer": "People bring songs, garlands and gifts and praise God 'with cymbal and flute', 'pipe', 'drum' and 'prayer'.\nImages like 'the gold of our fields and the gold of our fruit' show plenty.\nThe voices of men, women and all together, and the repeated lines, create a festive chorus.",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-04-018",
+          "marks": 3,
+          "type": "short",
+          "q": "(Harvest Hymn) Why has the poet presented the poem as voices of men, women and all voices?",
+          "answer": "To show that everyone in the community, men and women alike, takes part in the thanksgiving.\nMen praise Surya and Varuna, women praise mother Earth, and all voices together praise the Lord of the universe.\nIt gives the poem the feel of a chorus hymn.",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-04-019",
+          "marks": 4,
+          "type": "case-based",
+          "q": "(Harvest Hymn) Read the extract and answer.\n\"Lord of the Universe, Lord of our being, Father eternal, ineffable Om! Thou art the Seed and the Scythe of our harvests, Thou art our Hands and our Heart and our Home.\"\n(i) In 'Lord of our being', 'being' refers to: A. our physical body B. our entire existence C. our spiritual practices D. our earthly possessions\n(ii) True or false: 'The Seed and the Scythe' symbolises the divine's role as both beginning and end of the agricultural cycle.\n(iii) Which phrases mean (A) timeless, everlasting and (B) beyond human description?\n(iv) How do we know these lines are a chorus?",
+          "answer": "(i) B. our entire existence.\n(ii) True: the seed is the beginning (creation) and the scythe the harvest (end).\n(iii) (A) 'Father eternal'; (B) 'ineffable Om'.\n(iv) The heading 'All Voices' shows everyone speaks together.",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-04-020",
+          "marks": 2,
+          "type": "very-short",
+          "q": "(Harvest Hymn) Match the archaic words with their meanings: thou, thee, thy, thine, art.",
+          "answer": "thou: you (subject)\nthee: you (object)\nthy: your\nthine: yours\nart: are",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-04-021",
+          "marks": 3,
+          "type": "short",
+          "q": "(Waiting for the Rain) How does the old woman convey Nature's wisdom to Velu?",
+          "answer": "She sits with him under a tree, listens to his worry and smiles gently.\nShe asks whether anyone has let the earth rest after centuries of ploughing and sowing.\nShe tells him that Nature is a mother who gives her children the rest they need, so the land is resting until the rains return.",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-04-022",
+          "marks": 3,
+          "type": "short",
+          "q": "(Waiting for the Rain) The writer says, 'The fields lay untended...' Why couldn't the farmers tend to their fields in the absence of rain?",
+          "answer": "Without rain the earth hardened, crusted and cracked.\nThey could not plough or sow in dry, barren land, and no crop would grow without water.\nSo the farmers could only wait and live on hope.",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-04-023",
+          "marks": 5,
+          "type": "long",
+          "q": "(Waiting for the Rain) What does the story suggest about the life of farmers and their relationship with nature?",
+          "answer": "Farmers depend on the rain, so they watch the sky every day, as Velu did.\nThey work hard all year, never resting, like Velu who cultivated jowar and dhal for six years.\nThey feel anxious when nature fails: they approach astrologers, the weather office and even the old woman for answers.\nNature is unpredictable, but it has its own wisdom, such as letting the land rest.\nFarmers must learn patience and trust in Nature, a mother to all living things.\nWhen the clouds gather, Velu runs home happy, showing the bond of hope between farmer and nature.",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-04-024",
+          "marks": 4,
+          "type": "case-based",
+          "q": "(Waiting for the Rain) Read the extract and answer.\n\"'The soil, the land, the earth... shouldn't someone let the land rest a bit?' the old woman said, softly, smiling. 'Rest? Let the land rest? I don't understand,' Velu looked at her, a little puzzled.\"\n(i) The old woman's advice was given in a soft tone with a smile. What does that tell us about her?\n(ii) Complete: The 'difficulty' that the old woman mentions is due to the fact that ____.\n(iii) What does she mean by calling Velu 'my son'?",
+          "answer": "(i) She is kind, calm and wise, and gives advice gently.\n(ii) Velu does not realise that the earth is old and has been working for centuries and needs rest.\n(iii) She treats him with a mother's affection and concern, as one of Nature's children.",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-04-025",
+          "marks": 2,
+          "type": "very-short",
+          "q": "(Waiting for the Rain) Complete with the correct homophone: (a) whether / weather the clouds would bring rain (b) a small piece / peace of roti (c) plain / plane fields (d) seem / seam possible.",
+          "answer": "(a) whether (b) piece (c) plain (d) seem",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "title": "Unit 5: Science and Curiosity",
+      "questions": [
+        {
+          "id": "8-eng-05-001",
+          "marks": 1,
+          "type": "mcq",
+          "q": "(Feathered Friend) What can be inferred about Sven's abilities from his job description?",
+          "options": [
+            "(A) He is good at following instructions but lacks creativity.",
+            "(B) He possesses a strong understanding of working in space.",
+            "(C) He struggles with the complexities of construction in space.",
+            "(D) He prefers working on simpler tasks."
+          ],
+          "answer": "(B) He possesses a strong understanding of working in space.\nHe handled girders in free fall and fused them precisely, a skilled and difficult job.",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-05-002",
+          "marks": 1,
+          "type": "mcq",
+          "q": "(Feathered Friend) What does 'shook Jim' mean in the context of the extract? Jim was ______.",
+          "options": [
+            "(A) physically pushed by someone",
+            "(B) startled by unexpected information",
+            "(C) cold and needed to warm up",
+            "(D) trying to shake off sleepiness"
+          ],
+          "answer": "(B) startled by unexpected information.\nHe learnt that the second alarm circuit was not connected, which made him worry.",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-05-003",
+          "marks": 1,
+          "type": "assertion-reason",
+          "q": "(Feathered Friend) (A): Sven's job required him to make girders perform a 'three-dimensional ballet' in space.\n(R): Working in zero gravity allows objects to float, making precise positioning more challenging.",
+          "options": [
+            "(A) Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+            "(B) Both (A) and (R) are true, but (R) is not the correct explanation of (A).",
+            "(C) (A) is true, but (R) is false.",
+            "(D) (A) is false, but (R) is true."
+          ],
+          "answer": "(A) Both (A) and (R) are true, and (R) is the correct explanation of (A).\nGirders float in free fall, so they must be moved carefully into place in a slow 'ballet'.",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-05-004",
+          "marks": 1,
+          "type": "mcq",
+          "q": "(Magnifying Glass) The rhyme scheme of the poem is ______.",
+          "options": [
+            "(A) ABCD",
+            "(B) ABCB",
+            "(C) AABB",
+            "(D) ABAB"
+          ],
+          "answer": "(B) ABCB.\nThe second and fourth lines of each stanza rhyme (talk/chalk, trees/bees).",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-05-005",
+          "marks": 1,
+          "type": "mcq",
+          "q": "(Bibha Chowdhuri: The Beam of Light that Lit the Path for Women in Indian Science) What can be inferred from the title 'India's New Woman Scientist' given to her by the press?",
+          "options": [
+            "(A) Women scientists were widely accepted and celebrated at that time.",
+            "(B) The world was still doubtful about the capabilities of women scientists.",
+            "(C) Women scientists were as common and renowned as men.",
+            "(D) Women were not allowed to study sciences."
+          ],
+          "answer": "(B) The world was still doubtful about the capabilities of women scientists.\nThe label 'new woman scientist' shows that women scientists were rare and viewed with surprise.",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-05-006",
+          "marks": 2,
+          "type": "very-short",
+          "q": "(Feathered Friend) Why did the narrator think Sven had sneaked a bird aboard? What was Sven's scientific reason?",
+          "answer": "Sven loved pets, and a canary weighs almost nothing, needs little food and was not troubled by weightlessness.\nSven claimed he wanted to see how a bird would operate when it had no weight but could still use its wings.",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-05-007",
+          "marks": 2,
+          "type": "very-short",
+          "q": "(Feathered Friend) How did Claribel adjust to the new surroundings?",
+          "answer": "She quickly learnt to move in zero gravity, even doing a backward loop with a few leisurely flicks of her wings.\nShe folded her wings and floated like a hummingbird, did not do unnecessary work, thrived and grew fat.",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-05-008",
+          "marks": 2,
+          "type": "very-short",
+          "q": "(Feathered Friend) What was the purpose of the alarm? What had caused its failure?",
+          "answer": "The alarm was meant to warn the crew of a problem in the air supply.\nIt failed because during an eclipse part of the air purifier froze up, and the single alarm in the circuit did not go off as the second alarm circuit was not yet connected.",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-05-009",
+          "marks": 3,
+          "type": "short",
+          "q": "(Feathered Friend) How does the crew's reaction to Claribel change over the course of the story?",
+          "answer": "At first they hid her from VIPs from Earth, thinking she was only a pet that could cause trouble.\nSoon she became a general pet and favourite of the crew.\nAfter she fainted and revealed the faulty air, they realised she had saved their lives and valued her as a safeguard.",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-05-010",
+          "marks": 3,
+          "type": "short",
+          "q": "(Feathered Friend) What made the narrator mistake the musical whistle for a sound from the intercom?",
+          "answer": "He was working in his small office when he heard a musical whistle beside his ear.\nHe assumed it came from the station intercom and waited for an announcement.\nIt was Claribel's long melody, which sounded like a recorded tune, as he did not know that a canary was aboard.",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-05-011",
+          "marks": 3,
+          "type": "short",
+          "q": "(Feathered Friend) Justify the appropriateness of the title of the story.",
+          "answer": "'Feathered friend' refers to Claribel, a canary.\nShe was a friend to the crew as a pet and became their saviour by warning them of poor air, just as canaries once warned miners of gas.\nThe title is also light-hearted, matching the humorous tone.",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-05-012",
+          "marks": 5,
+          "type": "long",
+          "q": "(Feathered Friend) Explain how the writer has presented science fiction with a touch of humour.",
+          "answer": "The setting is a space station where girders are put together in free fall, a science-fiction world.\nA pet canary in space is a funny idea: she does backward loops and 'does not believe in unnecessary work'.\nThe crew hide the bird from VIPs and explain strange whistles from the ventilating shafts, which is amusing.\nThe narrator hits his head on an angle beam and 'the stars exploded before my eyes'.\nHalf a million dollars of technology fails but a canary saves them: 'we should soon have been slightly dead'.\nThe ending, 'you're being doubly safeguarded at practically no extra expense', is witty. The humour keeps a serious danger light.",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-05-013",
+          "marks": 4,
+          "type": "case-based",
+          "q": "(Feathered Friend) Read the extract and answer.\n\"'Jim! There's something wrong with the air! That's why Claribel's passed out. I've just remembered that miners used to carry canaries down to warn them of gas.' 'Nonsense!' said Jim. 'The alarms would have gone off. We've got duplicate circuits, operating independently.' 'Er—the second alarm circuit isn't connected up yet,' his assistant reminded him. That shook Jim; he left without a word, while we stood arguing and passing the oxygen bottle around like a pipe of peace.\"\n(i) The narrator refers to canaries and miners in order to (highlight the historical use of canaries as warning systems / explain the reason that caused Claribel to faint suddenly).\n(ii) Complete: Jim initially dismisses the warning about the air because ____.\n(iii) What does 'passing the oxygen bottle around like a pipe of peace' suggest about the crew?",
+          "answer": "(i) highlight the historical use of canaries as warning systems.\n(ii) he trusts the duplicate alarm circuits and thinks they would have gone off if anything were wrong.\n(iii) The crew was uneasy and unsure, so they took turns breathing oxygen, but they were calm and friendly, sharing it like friends sharing a peace pipe.",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-05-014",
+          "marks": 2,
+          "type": "very-short",
+          "q": "(Feathered Friend) Match the adjectives with nouns: nagging, vague, hushed, sheepish, inexplicable.",
+          "answer": "nagging worry\nvague plan\nhushed voices\nsheepish expression / look\ninexplicable reason",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-05-015",
+          "marks": 2,
+          "type": "very-short",
+          "q": "(Magnifying Glass) What is the significance of the spider in the poem?",
+          "answer": "The spider is an example of a tiny creature that looks wonderful under the glass.\nWe can see how the deft spider jets woven web-silk from its spinnerets, its tigerish claws, and how flies stumble into the net.",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-05-016",
+          "marks": 2,
+          "type": "very-short",
+          "q": "(Magnifying Glass) Why does the poem end with the idea of the moon being within reach?",
+          "answer": "The poet moves from tiny things to a faraway object.\nHe suggests that lenses like telescopes make the moon seem so near that one might walk there in an afternoon, showing the wonder of science and curiosity.",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-05-017",
+          "marks": 3,
+          "type": "short",
+          "q": "(Magnifying Glass) What is the speaker's attitude towards nature and the act of observation?",
+          "answer": "The speaker is full of wonder and curiosity.\nHe values close observation, since a scrap of chalk shows a myriad shells and an inch of moss looks like a forest.\nHe finds even the smallest things marvellous.",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-05-018",
+          "marks": 3,
+          "type": "short",
+          "q": "(Magnifying Glass) Pick one example each of simile, alliteration and metaphor from the poem.",
+          "answer": "Simile: 'A drop of water like hive of bees'.\nAlliteration: 'woven web-silk'.\nMetaphor: 'A forest—flowers and trees' (a small inch of moss is called a forest).",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-05-019",
+          "marks": 4,
+          "type": "case-based",
+          "q": "(Magnifying Glass) Read the extract and answer.\n\"With this round glass I can make Magic talk— A myriad shells show In a scrap of chalk; Of but an inch of moss A forest—flowers and trees;\"\n(i) True or false: The poet uses his magical powers to make the round glass powerful.\n(ii) Select the line that expresses the presence of intricate patterns in ordinary objects.\n(iii) What does comparing 'an inch of moss' to a 'forest' suggest?\n(iv) How does the poet feel about the glass? A. Satisfied B. Fascinated C. Grateful D. Determined",
+          "answer": "(i) False; the glass itself reveals the magic, the poet has no magical powers.\n(ii) 'A myriad shells show in a scrap of chalk'.\n(iii) A magnified world shows great variety and detail in a tiny space: the small world looks as large and rich as a forest.\n(iv) B. Fascinated.",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-05-020",
+          "marks": 2,
+          "type": "very-short",
+          "q": "(Magnifying Glass) Match the collective nouns: a swarm of; a constellation of; a troupe of; a fleet of.",
+          "answer": "a swarm of locusts\na constellation of stars\na troupe of dancers\na fleet of ships",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-05-021",
+          "marks": 2,
+          "type": "very-short",
+          "q": "(Bibha Chowdhuri: The Beam of Light that Lit the Path for Women in Indian Science) Why is Bibha Chowdhuri considered a pioneer in the field of science?",
+          "answer": "She was India's first woman physicist and the first Indian woman to excel in high-energy particle physics.\nShe discovered pi-mesons and became the first woman faculty member at TIFR, breaking barriers for women.",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-05-022",
+          "marks": 3,
+          "type": "short",
+          "q": "(Bibha Chowdhuri: The Beam of Light that Lit the Path for Women in Indian Science) What does Bibha Chowdhuri's nomination by Erwin Schrödinger tell us about her abilities?",
+          "answer": "Schrödinger, a great physicist, nominated her for the Nobel Prize in 1950, though she did not win it.\nIt shows her research on cosmic rays and subatomic particles was brilliant and respected by leading scientists.",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-05-023",
+          "marks": 3,
+          "type": "short",
+          "q": "(Bibha Chowdhuri: The Beam of Light that Lit the Path for Women in Indian Science) How does the renaming of a star as 'Bibha' serve as both a literal and symbolic recognition of her contributions?",
+          "answer": "Literal: in 2019 the International Astronomical Union renamed the star HD 86081 in Leo as 'Bibha'.\nSymbolic: 'Bibha' means 'beam of light', which stands for the light she brought to Indian science and the path she lit for women.\nIt honours a scientist who was forgotten in her lifetime.",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-05-024",
+          "marks": 3,
+          "type": "short",
+          "q": "(Bibha Chowdhuri: The Beam of Light that Lit the Path for Women in Indian Science) Bibha Chowdhuri never worked for awards or recognition. Support this statement with evidence from the text.",
+          "answer": "She never received any award during her lifetime, yet continued her work tirelessly.\nShe worked quietly at the Tata Institute, the Physical Research Laboratory and the Saha Institute.\nShe remained on the periphery of acclaim and died in 1991 with her name largely forgotten.",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-05-025",
+          "marks": 5,
+          "type": "long",
+          "q": "(Bibha Chowdhuri: The Beam of Light that Lit the Path for Women in Indian Science) How do the roles of women in ISRO today reflect broader changes in societal attitudes towards women in STEM in India? What is the writer's purpose in highlighting these contributions?",
+          "answer": "Women today lead missions: Dr. Ritu Karidhal Srivastava, the 'Rocket Woman of India', had a pivotal role in the Mars Orbiter Mission, Chandrayaan-2 and Chandrayaan-3.\nOver 50 women contributed to Chandrayaan-3 and developed autonomous systems and managed mission-critical operations.\nThey are 'no longer participants but leaders', which shows that society now accepts and trusts women in science, unlike in Bibha's time.\nBibha Chowdhuri paved the way, and the progress is built on pioneers like her.\nThe writer's purpose is to honour a forgotten pioneer, show how far we have come and how far to go, and inspire girls to follow their passions in STEM.",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-05-026",
+          "marks": 4,
+          "type": "case-based",
+          "q": "(Bibha Chowdhuri: The Beam of Light that Lit the Path for Women in Indian Science) Read the extract and answer.\n\"In 1945, Bibha's academic journey took her to the University of Manchester. Under the guidance of the celebrated Nobel Laureate, Patrick M.S. Blackett, she delved deeper into the field of cosmic rays. Her Ph.D. thesis earned local recognition, with newspapers introducing her as 'India's New Woman Scientist—She has an eye for Cosmic Rays'.\"\n(i) Why is the mention of Patrick M.S. Blackett, a Nobel Laureate, significant?\n(ii) What can be inferred about public perception of women scientists in the 1940s? A. widely accepted B. still doubtful about their capabilities C. as common as men D. not allowed to study science\n(iii) What does 'She has an eye for Cosmic Rays' suggest?",
+          "answer": "(i) It shows she studied under a great scientist, which proves the high quality of her work and training.\n(ii) B. The world was still doubtful about the capabilities of women scientists.\n(iii) She had a keen interest and special skill in studying cosmic rays.",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-05-027",
+          "marks": 2,
+          "type": "very-short",
+          "q": "(Bibha Chowdhuri: The Beam of Light that Lit the Path for Women in Indian Science) Substitute the underlined phrase with a word from the box (physicist, luminaries, pioneers, peers, barriers, persistence): (a) the first people to start online markets (b) a scientist who studies matter, energy, light (c) famous and important people (d) continuous effort and determination.",
+          "answer": "(a) pioneers (b) physicist (c) luminaries (d) persistence",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "title": "Grammar and Writing",
+      "questions": [
+        {
+          "id": "8-eng-06-001",
+          "marks": 1,
+          "type": "mcq",
+          "q": "(Subject-Verb Agreement) Choose the correct verb: The bouquet of flowers ______ beautiful.",
+          "options": [
+            "(A) is",
+            "(B) are",
+            "(C) were",
+            "(D) have been"
+          ],
+          "answer": "(A) is\nThe subject is the singular 'bouquet', not 'flowers'.",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-06-002",
+          "marks": 1,
+          "type": "mcq",
+          "q": "(Subject-Verb Agreement) Choose the correct verb: Each of the participants ______ submitted their projects on time.",
+          "options": [
+            "(A) have",
+            "(B) has",
+            "(C) are",
+            "(D) were"
+          ],
+          "answer": "(B) has\n'Each' is singular, so it takes 'has'.",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-06-003",
+          "marks": 1,
+          "type": "mcq",
+          "q": "(Modals) Complete: Wisdom ______ be earned through patience. (necessity)",
+          "options": [
+            "(A) might",
+            "(B) could",
+            "(C) must",
+            "(D) may"
+          ],
+          "answer": "(C) must\n'Must' expresses necessity.",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-06-004",
+          "marks": 1,
+          "type": "mcq",
+          "q": "(Conditionals) Match the if-clause 'If I had a magic wand,' with the correct main clause.",
+          "options": [
+            "(A) We will go to the theatre.",
+            "(B) I would sneak into the secret room.",
+            "(C) I would give myself wings.",
+            "(D) The boys would have woken up on time."
+          ],
+          "answer": "(C) I would give myself wings.\nA past-tense 'if' clause (an imaginary situation) takes 'would + verb'.",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-06-005",
+          "marks": 1,
+          "type": "mcq",
+          "q": "(Its / It's) Choose the correct word: The tree lost ______ leaves in the winter.",
+          "options": [
+            "(A) its",
+            "(B) it's",
+            "(C) their",
+            "(D) they're"
+          ],
+          "answer": "(A) its\n'Its' shows possession; 'it's' means 'it is'.",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-06-006",
+          "marks": 2,
+          "type": "very-short",
+          "q": "(Conditionals) Identify the subordinate (if) clause and the main clause in: (a) 'If, by chance, something were to go wrong, our farmers would suffer.' (b) 'If I had known this would happen, I would have chosen another day.'",
+          "answer": "(a) Subordinate clause: 'If, by chance, something were to go wrong'; main clause: 'our farmers would suffer'.\n(b) Subordinate clause: 'If I had known this would happen'; main clause: 'I would have chosen another day'.",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-06-007",
+          "marks": 2,
+          "type": "very-short",
+          "q": "(Conditionals) Complete: (a) If I were a bird, ____. (b) They would have caught the train if ____.",
+          "answer": "(a) If I were a bird, I would fly over the hills and see the whole city from above.\n(b) They would have caught the train if they had left home on time.",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-06-008",
+          "marks": 2,
+          "type": "very-short",
+          "q": "(Modals) Rewrite using appropriate modal verbs: (a) It is advisable for you to think before you speak. (b) It is not allowed to interrupt when someone else is speaking.",
+          "answer": "(a) You should think before you speak.\n(b) You must not interrupt when someone else is speaking.",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-06-009",
+          "marks": 3,
+          "type": "short",
+          "q": "(Subject-Verb Agreement) Correct the incorrect verbs: Each soldier salute with pride while the commander and his assistants inspects the parade. The sound of marching feet echo through the air as a group of cadets prepare for their drill. A convoy of military vehicles pass by.",
+          "answer": "Each soldier salutes with pride while the commander and his assistants inspect the parade.\nThe sound of marching feet echoes through the air as a group of cadets prepares for their drill.\nA convoy of military vehicles passes by.\nRule: the verb agrees with the subject (each soldier, sound, group, convoy are singular), not the noun near the verb.",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-06-010",
+          "marks": 3,
+          "type": "short",
+          "q": "(Reported Speech) Convert into indirect speech: (a) 'Why did you stop talking to me?' asked Rohan. (b) 'Did you enjoy the family gathering yesterday?' asked my aunt. (c) 'When will you visit us again?' asked my grandmother.",
+          "answer": "(a) Rohan questioned why I had stopped talking to him.\n(b) My aunt asked if I had enjoyed the family gathering the day before.\n(c) My grandmother inquired when I would visit them again.\nSteps: use asked/inquired, make the question a statement, shift the tense, change pronouns and time words, and drop the question mark; use 'if/whether' for yes/no questions.",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-06-011",
+          "marks": 3,
+          "type": "short",
+          "q": "(Reported Speech) Madavi said to Ravi, \"Will you come with me to meet our old teacher tomorrow?\" and Veenu asked, \"Shall I carry these notebooks to the staffroom, Ma'am?\" Report both.",
+          "answer": "Madavi asked Ravi if he would come with her to meet their old teacher the following day.\nVeenu asked her teacher if she should carry those notebooks to the staffroom.",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-06-012",
+          "marks": 3,
+          "type": "short",
+          "q": "(Reported Speech) Complete in indirect speech: Aditi asked Rahul (1) ____. Rahul replied that he had noticed a man wearing a blue jacket drop it off. Aditi asked (2) ____. (The direct questions were 'Did you see anyone leave a package near the lift?' and 'What time did you see this happen?')",
+          "answer": "(1) Aditi asked Rahul if/whether he had seen anyone leave a package near the lift.\n(2) Aditi asked him what time he had seen it happen.\nThe past tense 'did see' changes to past perfect 'had seen' in reported speech.",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-06-013",
+          "marks": 3,
+          "type": "short",
+          "q": "(Tenses) Fill in the blanks with the past forms in brackets: As we (talk), I (realise) how much wisdom they (impart) to me over the years. While I (listen) to their stories, I (remember) the times we (spend) together. By the time I left, the sun (set).",
+          "answer": "As we were talking, I realised how much wisdom they had imparted to me over the years.\nWhile I was listening to their stories, I remembered the times we had spent together.\nBy the time I left, the sun had set.\nUse past progressive for a continuing action, simple past for a single action, and past perfect for the earlier of two past actions.",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-06-014",
+          "marks": 3,
+          "type": "short",
+          "q": "(Tenses) Fill in the blanks: Ravi (be) a farmer who (practise) crop rotation. This year he (grow) legumes. Over the years he (learn) that planting the same crop repeatedly (deplete) the soil. Now Ravi (share) his knowledge with other farmers.",
+          "answer": "Ravi is a farmer who practises crop rotation.\nThis year he is growing legumes.\nOver the years he has learnt that planting the same crop repeatedly depletes the soil.\nNow Ravi is sharing his knowledge with other farmers.\nSimple present for habits and facts, present progressive for actions in progress, present perfect for experience up to now.",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-06-015",
+          "marks": 3,
+          "type": "short",
+          "q": "(Future Time) Fill in the blanks with the correct form of the verbs to indicate the future: (a) Our flight (leave) at 10.00 a.m. tomorrow. (b) They (finish) the project by the end of this week. (c) We (move) into our new house next month.",
+          "answer": "(a) leaves (simple present for a fixed schedule)\n(b) will finish (or will have finished)\n(c) are moving (present progressive for a personal plan)",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-06-016",
+          "marks": 3,
+          "type": "short",
+          "q": "(Determiners) Fill in the correct determiner: Mala noticed (a/the) large puddle in front of (her/their) house. She spotted (few/a few) snails and with (each/every) jump the sound of (her/their) squeals was heard.",
+          "answer": "Mala noticed a large puddle in front of her house.\nShe spotted a few snails (a few = some, positive sense).\nWith each jump the sound of their squeals was heard (their = Mala's and her brother's).",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-06-017",
+          "marks": 3,
+          "type": "short",
+          "q": "(Passive Voice) Complete with the passive form: Significant advancements in medical science (publish) in journals when a new vaccine for malaria (discover). The vaccine (test) through several clinical trials. Blood samples (take) regularly from participants.",
+          "answer": "Significant advancements in medical science were published in journals when a new vaccine for malaria was discovered.\nThe vaccine was tested through several clinical trials.\nBlood samples were taken regularly from participants.\nPassive is formed with be + past participle, and be agrees with the subject.",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-06-018",
+          "marks": 3,
+          "type": "short",
+          "q": "(Passive Voice) Rewrite using passive verbs: I conducted an experiment to investigate the effects of light on plant growth. I placed various plants under different light conditions and measured their growth. I recorded data daily.",
+          "answer": "An experiment was conducted to investigate the effects of light on plant growth.\nVarious plants were placed under different light conditions and their growth was measured.\nData was recorded daily.\nThe passive suits scientific reports because the action matters more than the doer.",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-06-019",
+          "marks": 3,
+          "type": "short",
+          "q": "(Participles and Gerunds) Mark each underlined word G (gerund) or P (participle): (a) Travelling can broaden your perspective. (b) The falling leaves signalled autumn. (c) Reading helps improve vocabulary. (d) He watched the shimmering stars.",
+          "answer": "(a) Travelling: G (a verb used as the subject noun)\n(b) falling: P (describes 'leaves')\n(c) Reading: G\n(d) shimmering: P (describes 'stars')",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-06-020",
+          "marks": 3,
+          "type": "short",
+          "q": "(Participles) Combine using a participle or gerund: (a) Nitesh entered the room. He saw his friend sitting in the corner. (b) Smitha walked carelessly. She slipped on the doormat. (c) Sleep for eight hours. It is good for health.",
+          "answer": "(a) Entering the room, Nitesh saw his friend sitting in the corner.\n(b) Walking carelessly, Smitha slipped on the doormat.\n(c) Sleeping for eight hours is good for health.",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-06-021",
+          "marks": 3,
+          "type": "short",
+          "q": "(Relative words) Combine: (a) We went to a place. The incident occurred there. (where) (b) It was the day. Half the class was absent. (when) (c) The teacher said she would retire soon. She is nearly sixty. (who)",
+          "answer": "(a) We went to the place where the incident occurred.\n(b) It was the day when half the class was absent.\n(c) The teacher, who is now nearly sixty, said she would retire soon.",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-06-022",
+          "marks": 3,
+          "type": "short",
+          "q": "(Punctuation) Punctuate: every sunday roshni would visit her grandparents house on their farm come sit grandpa would say patting the bench",
+          "answer": "Every Sunday, Roshni would visit her grandparents' house on their farm. \"Come, sit,\" Grandpa would say, patting the bench.\nCapital letters begin sentences and names; the apostrophe shows possession; quotation marks enclose speech; commas separate.",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-06-023",
+          "marks": 2,
+          "type": "very-short",
+          "q": "(Dashes) Insert an em dash or an en dash: (a) The conference will be held from March 15 March 20. (b) My favourite snacks samosas, pakoras and jalebis are all from India.",
+          "answer": "(a) March 15–20 / March 15–March 20: en dash for a range.\n(b) My favourite snacks—samosas, pakoras and jalebis—are all from India: em dashes for extra information.",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-06-024",
+          "marks": 2,
+          "type": "very-short",
+          "q": "(Its / It's, Your / You're) Fill in the blanks: (a) ____ (its/it's) important to stay hydrated. (b) I can't believe ____ (your/you're) going to the festival.",
+          "answer": "(a) It's (it is)\n(b) you're (you are)",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-06-025",
+          "marks": 3,
+          "type": "short",
+          "q": "(Sentence order) Rearrange the jumbled words into meaningful sentences: (a) barked / at the strangers / the dog / loudly / the house / walking by (b) studied / with great determination / for / students / the / exam",
+          "answer": "(a) The dog barked loudly at the strangers walking by the house.\n(b) The students studied for the exam with great determination.",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-06-026",
+          "marks": 5,
+          "type": "long",
+          "q": "(Writing: Notice) You are a member of the Nature Club. Draft a notice informing the students of Grades 6-8 about the inauguration of the Herb Garden.",
+          "answer": "ST. XAVIER'S VIDYALAYA\nNOTICE\n10 March 20XX\nInauguration of the Herb Garden\nThe Nature Club is pleased to announce the inauguration of the school Herb Garden on Friday, 15 March 20XX at 10.00 a.m. near the science block. The Principal will inaugurate it.\nAll students of Grades 6-8 are invited to attend. The garden will show herbs such as tulsi, mint and aloe vera and their uses. Students who wish to adopt a plant may give their names to the undersigned by 13 March.\nAnanya Rao\nSecretary, Nature Club\nFormat: name of organisation, the word NOTICE, date, title, body, name, signature and class. Write in a box, in formal third person.",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-06-027",
+          "marks": 5,
+          "type": "long",
+          "q": "(Writing: Formal Letter of Complaint) The kutcha road leading to your colony is in a bad condition due to heavy rains. Write a letter of complaint to the Commissioner, Municipal Corporation.",
+          "answer": "12 Green Park Colony\nNew Town\n10 August 20XX\nThe Commissioner\nMunicipal Corporation\nSubject: Complaint about the bad condition of the road in Green Park Colony\nDear Sir,\nI am writing to draw your attention to the very poor state of the kutcha road leading to our colony after heavy rains.\nThe road has deep potholes that are dangerous and cause accidents, especially for children and the elderly. Stagnant water has become a breeding ground for mosquitoes, so diseases are spreading. Consequently, residents are inconvenienced daily.\nI request you to have the road repaired and drained at the earliest and spray the area. I look forward to your prompt response.\nYours faithfully,\nRahul Sharma",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-06-028",
+          "marks": 5,
+          "type": "long",
+          "q": "(Writing: Letter of Enquiry) Your school wishes to organise a visit to a memorial in your state. Write a letter to the in-charge of the memorial enquiring about available dates, duration of the tour, entry fees and guidelines for student groups.",
+          "answer": "Sender's address and date\nThe Manager\nNational War Memorial\nSubject: Enquiry about a School Visit to a Memorial\nDear Sir,\nThis is to enquire about a visit by the students of Class VIII of our school to the memorial. Could you please provide details about the visit?\nFirstly, I request you to share the available dates in the coming month. Secondly, I would appreciate it if you could tell us the duration of the tour and the entry fee per student. Lastly, could you clarify the guidelines for student groups?\nAn early reply will be greatly appreciated, as it will help us plan the trip. I look forward to your guidance and support for making this trip meaningful.\nYours sincerely,\nName of the student",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-06-029",
+          "marks": 5,
+          "type": "long",
+          "q": "(Writing: Letter to the Councillor) You have observed water scarcity in your neighbourhood during summer. Write a letter to the Councillor of your Municipal ward requesting her/him to set up a rainwater harvesting unit.",
+          "answer": "Sender's address\nDate\nThe Municipal Councillor, Ward No. 44\nSubject: Request to Install a Rainwater Harvesting Unit in Ward No. 44\nDear Madam,\nI am writing to draw your attention to the acute shortage of water in our locality in the summer months.\nThe groundwater level has fallen and the tanker supply is irregular, so families walk long distances for water. This affects health and daily work.\nI request you to set up a rainwater harvesting unit in our ward, with a collection tank at the community park, and to encourage households and schools to install recharge pits.\nI hope you will give this matter your kind attention.\nYours sincerely,\nName",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-06-030",
+          "marks": 5,
+          "type": "long",
+          "q": "(Writing: Diary Entry) Write a diary entry of a day you helped someone in need.",
+          "answer": "26 April 20XX, Saturday\n8:00 p.m.\nDear Diary,\nToday was a special day. On my way back from school I saw an old woman standing at the crossing with heavy bags, afraid of the busy traffic. I offered to help her cross the road and carried one bag.\nShe held my arm and thanked me with a warm smile and said a prayer for me.\nI felt very happy and satisfied, as though I had done something worthwhile. I will help whenever I can, as small acts of kindness make a big difference.\nGood night.",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-06-031",
+          "marks": 5,
+          "type": "long",
+          "q": "(Writing: Narrative Essay) Write a narrative essay on 'A Small Act of Kindness that Made a Difference'.",
+          "answer": "A Small Act of Kindness that Made a Difference\nIntroduction: One rainy morning I was walking to school when I saw a tiny puppy shivering near the gate.\nBody: I hesitated, then wrapped it in my scarf, carried it to the school caretaker and shared my tiffin with it. My friends laughed at first but later joined me and found a warm home for the puppy. The puppy wagged its tail happily and the worry went from my heart.\nConclusion: That day I learnt that kindness takes little effort but gives great happiness, and that a small act can change someone's life.\nFeatures: first person, logical order, description, a turning point and a clear lesson.",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-06-032",
+          "marks": 5,
+          "type": "long",
+          "q": "(Writing: Report) As a member of the Art and Craft Club, write a report on an 'Inter-school Art Exhibition' organised by your school.",
+          "answer": "Inter-school Art Exhibition at Sunrise Vidyalaya\nBy Meera Nair, Class VIII\nAn Inter-school Art Exhibition was organised by Sunrise Vidyalaya on 18 and 19 January 20XX in the school hall. Twelve schools took part.\nThe exhibition was inaugurated by the Chief Guest, Mr. K. Rao, a renowned painter. Paintings, clay models, collages and handicrafts were displayed. Students explained their work to visitors. Following a tough competition, the first prize was given to Greenfield School.\nThe prizes were distributed by the Chief Guest, who said, \"Art makes us see the world with new eyes.\" The exhibition was a great success.\nFormat: headline, byline, past tense, passive voice, sequence markers, and the Chief Guest's remarks.",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-06-033",
+          "marks": 5,
+          "type": "long",
+          "q": "(Writing: Report) You are the student editor. Write a report for the school magazine on the Zonal Science Exhibition in which 25 schools took part.",
+          "answer": "Zonal Science Exhibition Showcases Young Talent\nBy Divya Menon, Student Editor\nThe Zonal Science Exhibition was organised by the Science Department and hosted by our Vidyalaya on 12 September 20XX from 9.00 a.m. to 3.00 p.m. in the school auditorium. Students of 25 schools took part to promote scientific temper.\nThe exhibition was inaugurated by the Chief Guest, Dr. S. Iyer, a scientist from ISRO. Competitions such as the Science Quiz and Model Making were held. Models on rainwater harvesting, solar energy and a robotic arm were exhibited. The trophy for the best exhibit was won by Delhi Public School.\nThe Chief Guest praised the creativity of the students. The exhibition was a great success.\nUse past tense, passive voice, third person.",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-06-034",
+          "marks": 5,
+          "type": "long",
+          "q": "(Writing: Article) Write an article for the school magazine on 'Trees: Our Lifeline'.",
+          "answer": "Trees - Our Lifeline\nBy Aarav Singh, Class VIII\nTrees are essential for life on Earth. They provide food, shelter and medicine. Trees absorb carbon dioxide and release oxygen, which helps us breathe, and they reduce pollution. Moreover, trees help in climate control and prevent soil erosion. Additionally, they give fruits and nuts and shelter to birds.\nIf trees were not there, the air would be polluted and the earth would be barren.\nTo conclude, trees are true friends, so protecting and planting trees ensures a better future. We must plant more trees now.\nFormat: heading, byline, introduction, advantages, disadvantages/consequences, suggestion and call to action.",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-06-035",
+          "marks": 5,
+          "type": "long",
+          "q": "(Writing: Imaginative Essay) Imagine you found a magical book in the library that took you to a different time. Write an imaginative essay describing your experience and an important learning.",
+          "answer": "The Book that Travelled Through Time\nOne quiet afternoon in the library, a dusty golden book fell from the shelf. As I opened it, the room spun and I found myself in the court of Emperor Ashoka in ancient India.\nI saw bustling markets, sages, and Ashoka listening to his people. I walked with a young scribe who taught me to carve letters on stone. The smell of incense and the sound of temple bells filled the air.\nI learnt that a great ruler is one who gives up war for peace. Then the book closed and I was back in the library.\nFeatures: a catchy opening, setting, sensory details, a turning point and a clear message.",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-06-036",
+          "marks": 5,
+          "type": "long",
+          "q": "(Writing: Descriptive Essay) Write a descriptive essay for the school magazine on something in nature that attracted your attention.",
+          "answer": "A Morning at the Lake\nIntroduction: Last winter, on a trip to my village, I watched the sunrise over the lake.\nBody: A soft mist floated on the still water. The sky turned from pink to gold, and the reflection looked like melted gold. Herons stood like statues and cool breezes carried the smell of wet earth. Fishermen's boats moved slowly and the lotus buds opened one by one.\nConclusion: The calm, colourful scene stayed in my memory and taught me that nature is the best artist.\nFormat: title, one introduction paragraph, two or three body paragraphs and one conclusion.",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-06-037",
+          "marks": 5,
+          "type": "long",
+          "q": "(Writing: Conversation) Deepa and Asma, members of the Science Club, talk about making a model for the Science Fair. Write the conversation.",
+          "answer": "Deepa: Hi Asma! Our Science teacher mentioned that you have a wonderful idea for the Science Fair project.\nAsma: (hesitatingly) Yes, I do. But I'm not sure if it is good enough.\nDeepa: (encouragingly) Don't worry. Tell me.\nAsma: I want to make a working model of a solar-powered water purifier.\nDeepa: (excitedly) That is brilliant! It links to science and to the real world.\nAsma: (smiling) Then shall we make a list of materials?\nDeepa: Yes, let us ask our teacher for help. Let's start tomorrow.\nTips: say where, when, who; use brackets for emotions; informal tone.",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-eng-06-038",
+          "marks": 2,
+          "type": "very-short",
+          "q": "(Writing: Slogan) Draft a creative slogan to be put up on the school notice board to express gratitude to farmers.",
+          "answer": "'Thank the hands that feed the world: our farmers!'\nA good slogan is short, simple, focused on one idea and catchy.",
+          "sources": [
+            "ncert-poorvi-8"
+          ],
+          "asked": 1
+        }
+      ]
+    }
+  ]
+}

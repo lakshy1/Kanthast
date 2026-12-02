@@ -191,11 +191,11 @@ export async function startVivaSession({ schoolClass, class: cls, subject, chapt
   return data;
 }
 
-export async function submitVivaAnswer(sessionId, { questionIndex, transcript, audio, inputMode, responseMs, attempt }) {
+export async function submitVivaAnswer(sessionId, { questionIndex, transcript, audio, inputMode, responseMs, attempt, attemptId }) {
   const r = await apiFetch(`/viva/session/${sessionId}/answer`, {
     method: "POST",
     headers: { "Content-Type": "application/json", ...getAuthHeaders() },
-    body: JSON.stringify({ questionIndex, transcript, audio, inputMode, responseMs, attempt }),
+    body: JSON.stringify({ questionIndex, transcript, audio, inputMode, responseMs, attempt, attemptId }),
     signal: AbortSignal.timeout(25000),
   });
   const data = await r.json().catch(() => ({}));
@@ -205,11 +205,11 @@ export async function submitVivaAnswer(sessionId, { questionIndex, transcript, a
 }
 
 /** One of Elena's lines in the natural voice, as a base64 WAV. */
-export async function fetchVivaSpeech({ text, key }) {
+export async function fetchVivaSpeech({ text, key, keep }) {
   const r = await apiFetch("/viva/speech", {
     method: "POST",
     headers: { "Content-Type": "application/json", ...getAuthHeaders() },
-    body: JSON.stringify({ text, key }),
+    body: JSON.stringify({ text, key, keep }),
     signal: AbortSignal.timeout(12000),
   });
   const data = await r.json().catch(() => ({}));

@@ -5,19 +5,21 @@ import { runViva } from "./vivaFlow";
 import { canRecord, createCaptions, createSpeaker, isPhone, openMic } from "./voiceEngine";
 import { haptic } from "../native";
 
-const SILENT_BARS = [6, 8, 10, 8, 10, 8, 6, 8];
-
-export default function useViva({ studentName, onFinished }) {
+/**
+ * A spoken conversation with Elena: Voice Practice by default; the Doubt Explainer passes its own `run` (the
+ * conversation's steps) and `submitAnswer` (where each answer goes).
+ */
+export default function useViva({ studentName, onFinished, run: runFlow = runViva, submitAnswer = submitVivaAnswer }) {
   const [phase, setPhase] = useState("elena_speaking"); // elena_speaking | listening_answer | evaluating | holding | closing
   const [index, setIndex] = useState(0);
   const [chat, setChat] = useState([]);
   const [caption, setCaption] = useState("");
-  const [levels, setLevels] = useState(SILENT_BARS);
   const [muted, setMuted] = useState(false);
   const [micOff, setMicOff] = useState(false);
   const [micProblem, setMicProblem] = useState("");
   const [noMic, setNoMic] = useState(false);
   const [holding, setHolding] = useState("");
+  const [extra, setExtra] = useState(null); // the latest reply's extras (the explainer's board and suggestions)
   const run = useRef(null); // the running session
   const finished = useRef(onFinished);
   useEffect(() => { finished.current = onFinished; });
@@ -40,10 +42,10 @@ export default function useViva({ studentName, onFinished }) {
     const session = { log: [], muted: false, micOff: false };
     session.speaker = createSpeaker({ fetchSpeech: fetchVivaSpeech, natural: true });
     session.micReady = canRecord()
-      ? openMic().catch(() => { setNoMic(true); setMicProblem("The microphone is blocked. Allow it in your browser, or type your answers."); return null; })
+      ? openMic(session.speaker.ctx).catch(() => { setNoMic(true); setMicProblem("The microphone is blocked. Allow it in your browser, or type your answers."); return null; })
       : Promise.resolve(null);
     run.current = session;
-    setChat([]); setCaption(""); setIndex(0); setMicProblem(""); setNoMic(false); setHolding(""); setMuted(false); setMicOff(false); setPhase("elena_speaking");
+    setChat([]); setCaption(""); setIndex(0); setMicProblem(""); setNoMic(false); setHolding(""); setExtra(null); setMuted(false); setMicOff(false); setPhase("elena_speaking");
     return session;
   }, [stop]);
 
@@ -59,10 +61,9 @@ export default function useViva({ studentName, onFinished }) {
       setChat(session.log);
     };
     // The server voice is used only if the server says it is set up.
-    if (script.ai) session.speaker.prepare([script.greeting, ...script.questions.flat(), ...script.fillers]);
+    // in the order they are needed: the lines of the first exchange, then the rest of the questions
+    if (script.ai) session.speaker.prepare([script.greeting, ...(script.opening || []), ...(script.questions?.[0] || []), ...script.fillers, script.nudge, script.missed, ...(script.questions || []).slice(1).flat()].filter(Boolean));
     else session.speaker.useDevice();
-    const mic = await session.micReady;
-    if (!alive()) return;
     let heardText = "";
     let quietTimer = null;
     session.captions = createCaptions((text) => {
@@ -70,9 +71,15 @@ export default function useViva({ studentName, onFinished }) {
       setCaption(text);
       session.onCaption?.(text);
     });
-    if (!session.captions && !(serverHears && mic)) setMicProblem((was) => was || "This browser cannot turn speech into text here. Type your answers.");
+    // Elena greets the student while the microphone prompt is still open; the first answer waits for it.
+    let mic = null;
+    const micReady = session.micReady.then((ready) => {
+      mic = ready;
+      if (alive() && !session.captions && !(serverHears && mic)) setMicProblem((was) => was || "This browser cannot turn speech into text here. Type your answers.");
+    });
 
-    const listen = () => new Promise((resolve) => {
+    const listen = async () => { await micReady; return alive() ? hear() : null; };
+    const hear = () => new Promise((resolve) => {
       let recording = null;
       const settle = (value) => {
         if (session.answer !== settle) return;
@@ -83,7 +90,7 @@ export default function useViva({ studentName, onFinished }) {
         clearTimeout(quietTimer);
         recording?.cancel();
         session.captions?.stop();
-        setLevels(SILENT_BARS);
+        session.micLevel = 0;
         resolve(value);
       };
       session.answer = settle;
@@ -99,7 +106,7 @@ export default function useViva({ studentName, onFinished }) {
         if (serverHears && mic) {
           if (!isPhone()) session.captions?.start();
           recording = mic.listen({
-            onLevel: (rms) => setLevels(SILENT_BARS.map((base, i) => (rms ? Math.min(34, Math.round(6 + rms * 220 * (0.55 + ((i * 7) % 5) / 8))) : base))),
+            onLevel: (rms) => { session.micLevel = rms; },
             onStart: () => haptic("light"),
           });
           const mine = recording;
@@ -123,7 +130,9 @@ export default function useViva({ studentName, onFinished }) {
     });
 
     const submit = async (questionIndex, heard, attempt) => {
-      const send = () => submitVivaAnswer(sessionId, {
+      // each send has its own id: the server answers a repeated id (a network retry) without charging again
+      const send = () => submitAnswer(sessionId, {
+        attemptId: globalThis.crypto?.randomUUID?.() || `${Date.now()}-${Math.random()}`,
         questionIndex,
         transcript: heard.text,
         audio: serverHears && heard.audio ? { data: heard.audio, mimeType: "audio/wav" } : undefined,
@@ -146,6 +155,7 @@ export default function useViva({ studentName, onFinished }) {
       student: (text) => { setCaption(""); push("student", text, "answer"); },
       phase: (next) => alive() && setPhase(next),
       question: (n) => alive() && setIndex(n),
+      show: (value) => alive() && setExtra(value),
       hold: (why) => new Promise((resolve) => {
         if (!alive()) { resolve(); return; }
         setPhase("holding");
@@ -156,7 +166,7 @@ export default function useViva({ studentName, onFinished }) {
 
     let outcome = "stopped";
     try {
-      outcome = await runViva({
+      outcome = await runFlow({
         script,
         count,
         say: (lines) => session.speaker.say(lines),
@@ -166,6 +176,7 @@ export default function useViva({ studentName, onFinished }) {
           return listen();
         },
         submit,
+        prepare: (lines) => session.speaker.prepare(lines),
         ui,
         alive,
       });
@@ -176,9 +187,15 @@ export default function useViva({ studentName, onFinished }) {
         finished.current?.({ outcome, sessionId, log, studentName });
       }
     }
-  }, [stop, studentName]);
+  }, [stop, studentName, runFlow, submitAnswer]);
 
   const controls = {
+    /** Live loudness, 0 to 1, of Elena ("elena") or the student's microphone ("mic"), read every frame by the orb. */
+    level: (who) => {
+      const session = run.current;
+      if (!session) return 0;
+      return who === "mic" ? Math.min(1, (session.micLevel || 0) * 7) : session.speaker.level();
+    },
     /** Cut Elena short. */
     skipSpeech: () => run.current?.speaker.stop(),
     repeat: () => run.current?.answer?.({ command: "repeat" }),
@@ -208,5 +225,5 @@ export default function useViva({ studentName, onFinished }) {
     },
   };
 
-  return { phase, index, chat, caption, levels, muted, micOff, micProblem, noMic, holding, prepare, begin, stop, log: () => run.current?.log || [], ...controls };
+  return { phase, index, chat, caption, extra, muted, micOff, micProblem, noMic, holding, prepare, begin, stop, log: () => run.current?.log || [], ...controls };
 }

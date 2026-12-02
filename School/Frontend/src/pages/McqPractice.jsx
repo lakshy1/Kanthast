@@ -636,7 +636,12 @@ function QuestionScreen({
         <AnimatePresence mode="wait" custom={direction}>
           <Motion.div key={`${sessionId}-${questionIndex}`} className="kp-quiz" custom={direction} variants={cardVariants} initial="enter" animate="center" exit="exit">
             <div className={`kb-card kp-question${shake ? " mcq-shake" : ""}`}>
-              {diffLabel && <span className={`kp-tag is-${diffLabel.toLowerCase()}`}>{diffLabel}</span>}
+              {(diffLabel || question.source) && (
+                <div className="kp-tags">
+                  {diffLabel && <span className={`kp-tag is-${diffLabel.toLowerCase()}`}>{diffLabel}</span>}
+                  {question.source && <span className="kp-tag is-board" title="This question was set in an official CBSE paper">{question.source}</span>}
+                </div>
+              )}
               <h1>{question.stem}</h1>
             </div>
             <div className="kp-answers" role="group" aria-label="Answers">

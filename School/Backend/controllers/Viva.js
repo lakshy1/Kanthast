@@ -2,7 +2,8 @@
 import { refundFailedAi, reserveAi } from "../services/doubtQuota.js";
 import { awaitDoubtIndexes } from "../services/doubtIndexes.js";
 import { aiConfigured } from "../services/aiJson.js";
-import { MAX_AUDIO_CHARS, hearAnswer, isOurLine, line, lines, speak } from "../services/vivaAi.js";
+import { MAX_AUDIO_CHARS, hearAnswer, isOurLine, line, lines } from "../services/vivaAi.js";
+import { voiceFor, warmSpeech } from "../services/speechStore.js";
 import VivaQuestion from "../models/VivaQuestion.js";
 import VivaSession from "../models/VivaSession.js";
 import { CLASS_10_VIVA_QUESTIONS } from "../data/class10VivaSeed.js";
@@ -190,13 +191,17 @@ const CONNECTORS = ["Next question.", "Here is another one.", "Okay, next."];
 const connector = (index, total) => (index === 0 ? "First question." : index === total - 1 ? "Last one." : CONNECTORS[(index - 1) % CONNECTORS.length]);
 const firstNameOf = (user) => String(user?.firstName || "").trim().split(/\s+/)[0] || "there";
 
-/** The fixed lines of a session, signed so the speech route will voice them. */
+/**
+ * The fixed lines of a session, signed so the speech route will voice them. Everything but the greeting is the
+ * same for every student, so it is marked to keep: voiced once, then shared. The connector ("Next one.") is its
+ * own line for the same reason.
+ */
 function script(user, subject, questions) {
-  const say = (text) => line(user._id, text);
+  const say = (text) => line(user._id, text, true);
   return {
     ai: aiConfigured(),
-    greeting: say(`Hi ${firstNameOf(user)}, let's start your ${subject} practice.`),
-    questions: questions.map((q, i) => lines(user._id, `${connector(i, questions.length)} ${q.question}`)),
+    greeting: line(user._id, `Hi ${firstNameOf(user)}, let's start your ${subject} practice.`),
+    questions: questions.map((q, i) => [say(connector(i, questions.length)), ...lines(user._id, q.question, true)]),
     fillers: ["Okay, let me think.", "Got it.", "Alright, one moment."].map(say),
     nudge: say("Take your time. Answer when you are ready, or ask me to repeat."),
     missed: say("Sorry, I did not catch that. Could you say it again?"),
@@ -369,15 +374,18 @@ export const submitAnswer = async (req, res) => {
   if (audio && (audio.mimeType !== "audio/wav" || typeof sound !== "string" || !sound.startsWith("UklGR") || sound.length > MAX_AUDIO_CHARS)) {
     return fail(res, 400, "The recording must be a WAV of at most about a minute");
   }
-  if (questionIndex === undefined || (!typed && !sound)) {
+  const index = Number(questionIndex);
+  if (!Number.isInteger(index) || index < 0 || (!typed && !sound)) {
     return fail(res, 400, "questionIndex and an answer are required");
   }
 
   try {
     const session = await VivaSession.findOne({ _id: sessionId, userId });
     if (!session) return fail(res, 404, "Viva session not found");
+    // a finished session's marks are final
+    if (session.status !== "in_progress") return fail(res, 409, "This session has ended");
 
-    const qId = session.questions[questionIndex];
+    const qId = session.questions[index];
     if (!qId) return fail(res, 400, "Invalid questionIndex");
 
     const question = await VivaQuestion.findById(qId).lean();
@@ -386,15 +394,24 @@ export const submitAnswer = async (req, res) => {
     // Elena hears the audio itself. That uses one of today's AI messages.
     let heard = null;
     let outOfAi = false;
-    if (aiConfigured()) {
+    // "I don't know" (the button, or typed) needs no examiner: Elena teaches the answer without using an AI message
+    if (!sound && /^i\s+don['’]?t\s+know[.!]?$/i.test(typed)) {
+      const points = question.rubricPoints || [];
+      const teach = (String(question.modelAnswer || "").match(/[^.!?]+[.!?]+/g) || []).slice(0, 2).join(" ").trim();
+      heard = { intent: "dont_know", transcript: typed, score: 0, matchedPoints: [], missedPoints: points.map((p) => p.point), reply: teach ? `That's okay. ${teach}` : "That's okay. Let's look at it in the review." };
+    } else if (aiConfigured()) {
       await awaitDoubtIndexes();
       const ai = await reserveAi(req.user);
       if (ai.ok) {
+        // a student whose app gave up waiting got nothing for this message, so it is given back
+        let refunded = false;
+        const refund = () => { if (!refunded) { refunded = true; return refundFailedAi(req.user, ai.day).catch(() => {}); } return null; };
+        res.on("close", () => { if (!res.writableFinished) refund(); });
         try {
           heard = await hearAnswer({ question, mode: session.mode, audio: sound, text: typed, studentName: firstNameOf(req.user), askedBefore: Math.max(0, Number(attempt) || 0) });
         } catch (error) {
           console.error("Viva listening failed:", error.message);
-          await refundFailedAi(req.user, ai.day);
+          await refund();
         }
       } else outOfAi = true;
     }
@@ -422,14 +439,16 @@ export const submitAnswer = async (req, res) => {
     // "Say that again", a hint, silence or "stop" are part of the conversation, not an answer to mark.
     if (heard.intent !== "answer" && heard.intent !== "dont_know") {
       const reply = heard.reply || (heard.intent === "unclear" ? "Sorry, I did not catch that. Could you say it again?" : "Sure.");
-      return res.json({ success: true, intent: heard.intent, transcript: heard.transcript, reply, say: lines(userId, reply) });
+      const say = lines(userId, reply);
+      warmSpeech(req.user, say);
+      return res.json({ success: true, intent: heard.intent, transcript: heard.transcript, reply, say });
     }
     const verdict = heard.score >= 80 ? "excellent" : heard.score >= 60 ? "good" : "needs_polish";
     const feedback = heard.reply || evaluateRubric(heard.transcript, question, session.mode).feedback;
 
     const evalEntry = {
       questionId: question._id,
-      questionIndex: Number(questionIndex),
+      questionIndex: index,
       transcript: heard.transcript || "(no answer)",
       inputMode: inputMode === "voice" ? "voice" : "text",
       score: heard.score,
@@ -442,7 +461,7 @@ export const submitAnswer = async (req, res) => {
 
     // Replace if already evaluated at this index, else push
     const existingIdx = session.evaluations.findIndex(
-      (e) => e.questionIndex === Number(questionIndex)
+      (e) => e.questionIndex === index
     );
     if (existingIdx >= 0) {
       session.evaluations[existingIdx] = evalEntry;
@@ -468,10 +487,12 @@ export const submitAnswer = async (req, res) => {
     await session.save();
 
     const done = session.status === "completed";
+    const say = lines(userId, feedback);
+    warmSpeech(req.user, say); // Elena's reply starts being voiced before the browser asks for it
     return res.json({
       success: true,
       intent: heard.intent,
-      say: lines(userId, feedback),
+      say,
       closing: done
         ? lines(userId, `That is all ${session.totalQuestions} questions, ${firstNameOf(req.user)}. You scored ${session.overallScore} percent. Let's see how you did.`)
         : null,
@@ -491,14 +512,15 @@ export const submitAnswer = async (req, res) => {
 
 // ── POST /api/v1/viva/speech (Auth required) ─────────────────────────────────
 export const speech = async (req, res) => {
-  const { text, key } = req.body || {};
-  if (typeof text !== "string" || !text.trim() || text.length > 700 || !isOurLine(req.user._id, text, key)) {
+  const { text, key, keep = false } = req.body || {};
+  if (typeof text !== "string" || !text.trim() || text.length > 700 || !isOurLine(req.user._id, text, key, keep === true)) {
     return fail(res, 403, "Only Elena's own lines can be voiced");
   }
   if (!aiConfigured()) return fail(res, 503, "Natural voice is not set up", { code: "no_voice" });
   try {
-    return res.json({ success: true, mimeType: "audio/wav", audio: await speak(text) });
+    return res.json({ success: true, mimeType: "audio/wav", audio: await voiceFor(req.user, text, keep === true) });
   } catch (error) {
+    if (error.code === "voice_limit") return fail(res, 429, error.message, { code: "voice_limit" });
     console.error("Viva speech failed:", error.message);
     // busy or briefly failing: the next line may well work
     return fail(res, 502, "Voice is unavailable right now", { code: "voice_busy" });
@@ -565,17 +587,20 @@ export const completeSession = async (req, res) => {
     const session = await VivaSession.findOne({ _id: sessionId, userId });
     if (!session) return fail(res, 404, "Viva session not found");
 
+    const KINDS = ["greeting", "question", "answer", "feedback", "system"];
     if (Array.isArray(conversationLog) && conversationLog.length > 0) {
-      session.conversationLog = conversationLog.map((m) => ({
+      // only well-formed turns, so one bad line cannot lose the whole transcript
+      session.conversationLog = conversationLog.filter((m) => String(m?.text || "").trim()).slice(0, 300).map((m) => ({
         speaker: m.speaker === "student" ? "student" : "elena",
-        text: String(m.text || ""),
-        kind: m.kind || "system",
+        text: String(m.text).slice(0, 4000),
+        kind: KINDS.includes(m.kind) ? m.kind : "system",
         score: typeof m.score === "number" ? m.score : null,
         timestamp: m.timestamp ? new Date(m.timestamp) : new Date(),
       }));
     }
 
-    if (status === "declined") {
+    // a session left before any answer was marked is not a 0% result
+    if (status === "declined" || session.evaluations.length === 0) {
       session.status = "declined";
     } else {
       session.status = "completed";

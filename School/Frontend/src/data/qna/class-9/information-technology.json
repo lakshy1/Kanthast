@@ -1,0 +1,1480 @@
+{
+ "class": "9",
+ "subject": "Information Technology",
+ "updated": "2026-12-03",
+ "sources": [
+  {
+   "id": "sqp-2025-26",
+   "kind": "sqp",
+   "year": 2025,
+   "label": "CBSE Class IX IT (402) Sample Question Paper and Marking Scheme 2025-26",
+   "url": "https://cbseacademic.nic.in/web_material/Curriculum26/SQP_MS_IX/402_Information_Tech_SQP.pdf"
+  },
+  {
+   "id": "ncert-it9-textbook",
+   "kind": "ncert",
+   "year": 2019,
+   "label": "CBSE/PSSCIVE Class IX IT 402 textbook (Domestic Data Entry Operator), end-of-unit Check Your Progress",
+   "url": "https://cbseacademic.nic.in/web_material/Curriculum25/publication/secondary/402_IT_IX.pdf"
+  },
+  {
+   "id": "ncert-es9-book",
+   "kind": "ncert",
+   "year": 2018,
+   "label": "CBSE/PSSCIVE Employability Skills Class IX textbook, Check Your Progress",
+   "url": "https://cbseacademic.nic.in/web_material/Curriculum21/publication/secondary/Employability_Skills_IX.pdf"
+  }
+ ],
+ "chapters": [
+  {
+   "no": 1,
+   "title": "Employability Skills",
+   "questions": [
+    {
+     "id": "9-it-01-001",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Imagine you are planning a school event with your classmates. To make sure everyone understands their tasks and the event goes well, it is important to communicate clearly. What are the three main parts of the communication process that will help you and your classmates exchange ideas and information effectively?",
+     "options": [
+      "a) Listening, sharing and receiving information",
+      "b) Asking, giving and receiving information",
+      "c) Telling, asking and receiving information",
+      "d) Asking, sharing and receiving information"
+     ],
+     "answer": "(b) Asking, giving and receiving information\nCommunication works through these three actions between sender and receiver.",
+     "sources": [
+      "sqp-2025-26"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-it-01-002",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Adwita works in a busy marketing firm and has been assigned to present a new campaign idea to a group of senior executives. Although she has never presented to such a high-level audience before, Adwita believes in her skills and has prepared thoroughly. On the day of the presentation, she confidently delivers her ideas, answers questions clearly, and receives positive feedback from the executives. Which of the following actions best demonstrates Adwita's self-confidence in this scenario?",
+     "options": [
+      "a) Avoiding eye contact with the executives during the presentation",
+      "b) Doubting her abilities and asking a colleague to present on her behalf",
+      "c) Believing in her skills, preparing thoroughly, and confidently delivering her presentation",
+      "d) Repeatedly apologizing during her presentation for potential mistakes"
+     ],
+     "answer": "(c) Believing in her skills, preparing thoroughly, and confidently delivering her presentation\nSelf-confidence is trusting your own abilities and acting on that trust.",
+     "sources": [
+      "sqp-2025-26"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-it-01-003",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Which of the following statements about cache memory is TRUE?",
+     "options": [
+      "a) Cache memory is slower than RAM but larger in size",
+      "b) Cache memory stores data permanently.",
+      "c) Cache memory is used to store graphics and multimedia files",
+      "d) Cache memory is a high-speed memory located close to the CPU."
+     ],
+     "answer": "(d) Cache memory is a high-speed memory located close to the CPU.\nIt holds frequently used data so the CPU need not wait for the slower RAM.",
+     "sources": [
+      "sqp-2025-26"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-it-01-004",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Rakshit repairs mobile phones and offers home pick-up and delivery. What type of business is Rohit running?",
+     "options": [
+      "a) Product-based businesses",
+      "b) Service-based businesses",
+      "c) Hybrid businesses",
+      "d) Manufacturing businesses"
+     ],
+     "answer": "(b) Service-based businesses\nRepairing a phone is an intangible activity done for the customer; nothing new is made and sold.",
+     "sources": [
+      "sqp-2025-26"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-it-01-005",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Which of the following actions aligns with the concept of \"Reduce\" in waste management?",
+     "options": [
+      "a) Using materials for making pillow covers",
+      "b) Recycling kitchen wet waste into compost",
+      "c) Avoiding disposable items and plastic bags",
+      "d) Recycling aluminum and steel multiple times"
+     ],
+     "answer": "(c) Avoiding disposable items and plastic bags\n\"Reduce\" means producing less waste in the first place; the others are reuse or recycle.",
+     "sources": [
+      "sqp-2025-26"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-it-01-006",
+     "marks": 1,
+     "type": "mcq",
+     "q": "What defines a green economy, according to UNEP?",
+     "options": [
+      "a) Promoting human well-being and social equity while minimizing environmental risks",
+      "b) Pursuing economic growth without regard for ecological consequences",
+      "c) Prioritizing industrial expansion even if it depletes natural resources",
+      "d) Focusing only on environmental protection, neglecting societal need"
+     ],
+     "answer": "(a) Promoting human well-being and social equity while minimizing environmental risks\nA green economy is low-carbon, resource-efficient and socially inclusive.",
+     "sources": [
+      "sqp-2025-26"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-it-01-007",
+     "marks": 1,
+     "type": "mcq",
+     "q": "What is the purpose of communication?",
+     "options": [
+      "(a) Inform (tell someone about something)",
+      "(b) Influence (get someone to do something you want)",
+      "(c) Share thoughts, ideas, feelings",
+      "(d) All of the above"
+     ],
+     "answer": "(d) All of the above\nWe communicate to inform, to influence and to share thoughts, ideas and feelings.",
+     "sources": [
+      "ncert-es9-book"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-it-01-008",
+     "marks": 1,
+     "type": "mcq",
+     "q": "How do you receive information on phone?",
+     "options": [
+      "(a) Listening",
+      "(b) Speaking",
+      "(c) Reading",
+      "(d) Writing"
+     ],
+     "answer": "(a) Listening\nOn a call the receiver gets the message by listening; speaking is how the sender gives it.",
+     "sources": [
+      "ncert-es9-book"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-it-01-009",
+     "marks": 2,
+     "type": "short",
+     "q": "Effective communication is essential in both personal and professional settings. However, certain obstacles can hinder the clarity and accuracy of messages exchanged between individuals. Describe any two barriers to effective communication and support your answer with suitable examples.",
+     "answer": "Language barrier: sender and receiver do not share a language or proficiency. Example: a manager gives instructions in English to team members who are not fluent, so they misread the task.\nPhysical barrier: noise, distance or faulty equipment blocks the message. Example: poor internet and background noise in a video call make speech hard to follow.",
+     "sources": [
+      "sqp-2025-26"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-it-01-010",
+     "marks": 2,
+     "type": "short",
+     "q": "Sarah enjoys playing the guitar and painting. Describe how her interest in these activities differs from her abilities in them.",
+     "answer": "Interests are the things we enjoy doing; Sarah likes the guitar and painting.\nAbility is a natural or acquired capacity to do a task with considerable proficiency.\nSo interest is about liking an activity, ability is about how well one can do it.",
+     "sources": [
+      "sqp-2025-26"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-it-01-011",
+     "marks": 2,
+     "type": "short",
+     "q": "What are the benefits of Positive Thinking?",
+     "answer": "It helps in overcoming challenges.\nIt makes a person energetic and helps one do well.\nIt helps one get better at work.\nIt makes the person and the people around happy.",
+     "sources": [
+      "sqp-2025-26"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-it-01-012",
+     "marks": 2,
+     "type": "short",
+     "q": "Prisha lives in a small coastal town where fishing is the primary livelihood. She noticed that many fishermen were struggling to sell their catch at fair prices due to a lack of proper market access. Prisha decided to start a cooperative that buys fish directly from the fishermen at fair prices and sells it to larger markets and restaurants in nearby cities. She also provided training to the fishermen on sustainable fishing practices to ensure the long-term viability of their trade. How do you think Prisha is benefiting her society as an entrepreneur?",
+     "answer": "Economic empowerment: fishermen get fair prices and no middlemen exploit them.\nMarket access: she connects them to larger markets, raising demand and income.\nSustainable practice: training protects fish stocks and the environment.\nCommunity and skills: the cooperative builds cooperation and improves the fishermen's skills.",
+     "sources": [
+      "sqp-2025-26"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-it-01-013",
+     "marks": 2,
+     "type": "short",
+     "q": "Explain Entrepreneurship using example. State one difference between an entrepreneur and entrepreneurship.",
+     "answer": "Entrepreneurship is the process of developing a business plan, launching and running a business using innovation to meet customer needs and make a profit. Example: a college student notices demand for healthy snacks, starts making and selling them, and expands production with a small machine.\nDifference: an entrepreneur is a person who takes calculated risks and starts a business with a new idea; entrepreneurship is the process of setting up and running that business.",
+     "sources": [
+      "sqp-2025-26"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-it-01-014",
+     "marks": 3,
+     "type": "short",
+     "q": "What are the 3 types of business activities? Explain with examples.",
+     "answer": "Product-based business: makes or sells goods that can be seen, touched and stored. Example: a bakery selling bread.\nService-based business: gives a service that cannot be touched or stored. Example: a motorcycle repair shop or a hair salon.\nHybrid business: combines a product and a service. Example: a restaurant, which makes food (product) and serves it (service).",
+     "sources": [
+      "ncert-es9-book"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-it-01-015",
+     "marks": 3,
+     "type": "short",
+     "q": "Describe any three methods of water conservation.",
+     "answer": "Fix leaking taps and pipes and do not let water run while brushing or washing.\nHarvest rainwater from roofs and store or recharge groundwater with it.\nReuse water, for example use water used for washing vegetables to water plants.\nUse drip or sprinkler irrigation in farming so less water is wasted.",
+     "sources": [
+      "ncert-es9-book"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-it-01-016",
+     "marks": 2,
+     "type": "short",
+     "q": "What are green skills? Give two examples of green skills that you can start learning from now.",
+     "answer": "Green skills are the knowledge, abilities and attitudes needed to live in, support and build a sustainable and resource-efficient society.\nExamples: saving energy and water at home, segregating waste and recycling it, and planting and caring for trees.",
+     "sources": [
+      "ncert-es9-book"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-it-01-017",
+     "marks": 3,
+     "type": "short",
+     "q": "Write the four steps of entrepreneurship development. Give one example.",
+     "answer": "Step 1, business idea: decide what to sell, for example tea in front of the school.\nStep 2, identify customer needs: find what customers want, for example by giving tea samples to learn their taste.\nStep 3, get money: arrange funds, for example a bank loan for the shop.\nStep 4, attract customers: offer something extra, for example free biscuits with the tea.",
+     "sources": [
+      "ncert-es9-book"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-it-01-018",
+     "marks": 5,
+     "type": "long",
+     "q": "What are the key differences between product-based and service-based businesses?",
+     "answer": "Visibility: a product can be seen and touched; a service is intangible.\nStorage: a product can be stored for later sale; a service cannot be stored and is used as it is given.\nProduction: a product can be made in one place and transported; a service is produced and consumed at the same time and place.\nConsistency: the customer gets the same product each time; a service varies with the person giving it.\nOwnership: the buyer of a product owns it; the buyer of a service only gets its benefit.",
+     "sources": [
+      "ncert-es9-book"
+     ],
+     "asked": 1
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "title": "Introduction to IT-ITeS Industry",
+   "questions": [
+    {
+     "id": "9-it-02-001",
+     "marks": 1,
+     "type": "mcq",
+     "q": "In the IT-BPM sector, which organization type is designed to serve its parent company exclusively?",
+     "options": [
+      "a) Global In-house Centers (GIC)",
+      "b) Indian Service Providers (ISPs)",
+      "c) Multinational Companies (MNCs)",
+      "d) Domestic Service Providers (DSPs)"
+     ],
+     "answer": "(a) Global In-house Centers (GIC)\nA GIC caters only to its parent company and serves no external clients.",
+     "sources": [
+      "sqp-2025-26"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-it-02-002",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Ravi is setting up a customer support center that uses IT tools to handle queries, manage data, and provide services remotely. While preparing his business plan, he refers to this model as ITeS. What is another commonly used term for this type of service?",
+     "options": [
+      "a) E-commerce services",
+      "b) Web-enabled services",
+      "c) Software development services",
+      "d) Digital marketing services"
+     ],
+     "answer": "(b) Web-enabled services\nITeS is also called web-enabled or remote services.",
+     "sources": [
+      "sqp-2025-26"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-it-02-003",
+     "marks": 1,
+     "type": "mcq",
+     "q": "While shopping at a local supermarket, Meera pays for her groceries using a card that the cashier swipes through a machine. The card has a strip on the back, which stores her PIN and account number for processing the transaction. Based on this situation, what type of card is Meera using?",
+     "options": [
+      "a) Gift cards",
+      "b) Membership cards",
+      "c) Smart cards",
+      "d) Business cards"
+     ],
+     "answer": "(c) Smart cards\nCredit and debit cards with a strip storing the PIN and account number are smart cards.",
+     "sources": [
+      "sqp-2025-26"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-it-02-004",
+     "marks": 2,
+     "type": "short",
+     "q": "Suppose a mechanical engineer is working on designing a new automotive part who wants to use software for drawing, designing and for simulating and testing the designs. List the softwares that can be used by?",
+     "answer": "Computer Aided Design (CAD) software is used for drawing and designing.\nComputer Aided Manufacturing (CAM) software is used for manufacturing and for simulating and testing the designs.",
+     "sources": [
+      "sqp-2025-26"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-it-02-005",
+     "marks": 2,
+     "type": "short",
+     "q": "Ramit's school has recently adopted a Learning Management System (LMS) to support digital learning. Explain how this platform can improve Rahul's overall learning experience.",
+     "answer": "He can learn lessons anytime and anywhere.\nHe can submit queries, get replies and comment through forums.\nHe can take part in co-curricular activities through video.\nHis parents can monitor his progress.",
+     "sources": [
+      "sqp-2025-26"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-it-02-006",
+     "marks": 3,
+     "type": "short",
+     "q": "What do you understand by the term IT and ITeS?",
+     "answer": "Information Technology (IT) means creating, managing, storing and exchanging information using computer hardware and software.\nInformation Technology enabled Services (ITeS) is IT that improves the quality of a service; it is also called web-enabled or remote services.\nExamples of ITeS: call centres, medical transcription, data entry and back-office work.",
+     "sources": [
+      "ncert-it9-textbook"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-it-02-007",
+     "marks": 2,
+     "type": "short",
+     "q": "Give examples of use of IT in everyday life.",
+     "answer": "Appliances such as washing machines and microwave ovens use embedded software.\nWe store appointments, schedules and contacts on a computer or phone, and use it to chat, pay bills and book tickets.",
+     "sources": [
+      "ncert-it9-textbook"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-it-02-008",
+     "marks": 2,
+     "type": "short",
+     "q": "How is IT used in libraries?",
+     "answer": "Each book has a barcode, so the library can keep track of books and see whether a book is available.\nSoftware issues and returns books, and a magnetic strip on each book is deactivated before it is borrowed.",
+     "sources": [
+      "ncert-it9-textbook"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-it-02-009",
+     "marks": 3,
+     "type": "short",
+     "q": "What are the various processes of education where IT is used?",
+     "answer": "In the classroom: e-learning, smart boards, videos of experiments and educational games.\nAnywhere-anytime learning: online books and apps such as ePathshala and web-based training.\nAs a teaching aid: pictures, animations and presentations to explain difficult topics.\nManagement and assessment: Learning Management Systems and online assessment without bias.",
+     "sources": [
+      "ncert-it9-textbook"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-it-02-010",
+     "marks": 3,
+     "type": "short",
+     "q": "For what purpose is IT used in business?",
+     "answer": "Payroll calculation, budgeting, sales analysis, financial forecasting and stock management.\nE-commerce: marketing, product browsing, checkout, order processing and inventory.\nSmart cards (credit and debit cards) for payment, and airline reservation and insurance claim systems.",
+     "sources": [
+      "ncert-it9-textbook"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-it-02-011",
+     "marks": 2,
+     "type": "short",
+     "q": "Which are the prominent areas where IT is used in science and engineering?",
+     "answer": "Complex scientific calculations and storing large amounts of data.\nCAD and CAM for drawing, designing, simulating and testing designs, and for visualising 3-D objects.\nSpace exploration and rocket launching.",
+     "sources": [
+      "ncert-it9-textbook"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-it-02-012",
+     "marks": 3,
+     "type": "short",
+     "q": "List the various uses of IT in a banking system.",
+     "answer": "Customer data and transactions are recorded by computers.\nOnline services: e-RD, e-FD and money transfer through NEFT and RTGS.\nATMs for cash deposit, withdrawal and balance enquiry.\nCapital market transactions and financial analysis are available online.",
+     "sources": [
+      "ncert-it9-textbook"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-it-02-013",
+     "marks": 5,
+     "type": "long",
+     "q": "Which are the different areas of healthcare where IT is used? And how?",
+     "answer": "Hospital Management System: keeps patient records and manages hospital administration.\nDiagnosis machines: CAT scan makes 3-D images of body parts, MRI gives digital images of internal organs using magnetic fields and radio waves.\nECG records the heart's electrical impulses as a graph; EEG records brain activity; cardiac screening shows heart movement.\nBlood sugar and blood pressure machines measure glucose level and pressure digitally.\nExpert systems help diagnose diseases early; computers also run laboratories, dispensaries and the production of diagnostic tools.",
+     "sources": [
+      "ncert-it9-textbook"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-it-02-014",
+     "marks": 2,
+     "type": "short",
+     "q": "List any 5 websites of the Indian government which provide IT enabled services to the people.",
+     "answer": "india.gov.in (National Portal of India)\ndigilocker.gov.in (DigiLocker for documents)\numang.gov.in (UMANG app for many services)\nepathshala.nic.in (ePathshala for NCERT books)\nmygov.in (MyGov citizen engagement)",
+     "sources": [
+      "ncert-it9-textbook"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-it-02-015",
+     "marks": 3,
+     "type": "short",
+     "q": "Name and explain the three types of organisations in the IT-BPM industry.",
+     "answer": "Multinational Companies (MNCs): headquarters outside India but operate in India and worldwide, serving external clients.\nIndian Service Providers (ISPs): started in India with headquarters in India and offices abroad; clients are global and domestic.\nGlobal In-house Centers (GIC): serve only their parent company, not external clients.",
+     "sources": [
+      "ncert-it9-textbook"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-it-02-016",
+     "marks": 3,
+     "type": "short",
+     "q": "What is Business Process Outsourcing (BPO)? Give any four BPO services.",
+     "answer": "BPO means performing business operations through an outside service provider.\nBPO services include financial and accounting services, taxation and insurance services, document management, software testing, and health care services.",
+     "sources": [
+      "ncert-it9-textbook"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-it-02-017",
+     "marks": 3,
+     "type": "short",
+     "q": "What is e-governance? Give any two examples of services offered through it.",
+     "answer": "E-governance means governments and public agencies using ICT to communicate and give services to people.\nExamples: online payment of electricity bills and electronic voting.\nPeople can also enrol in the electoral roll through the State Election Commission portal.",
+     "sources": [
+      "ncert-it9-textbook"
+     ],
+     "asked": 1
+    }
+   ]
+  },
+  {
+   "no": 3,
+   "title": "Data Entry and Keyboarding Skills",
+   "questions": [
+    {
+     "id": "9-it-03-001",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Ritika is teaching her younger brother how to use a computer. She shows him how to click, drag, and scroll using the mouse. Later, he asks if he can use the mouse to type a message in a text editor. Based on this situation, which of the following operations is not performed by a mouse?",
+     "options": [
+      "a) Dragging",
+      "b) Clicking",
+      "c) Typing",
+      "d) Scrolling"
+     ],
+     "answer": "(c) Typing\nA mouse clicks, drags and scrolls; typing needs the keyboard.",
+     "sources": [
+      "sqp-2025-26"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-it-03-002",
+     "marks": 1,
+     "type": "mcq",
+     "q": "During an online training session, Priya wants to adjust the audio settings and visual elements of the lesson to suit her learning preferences. She accesses the lesson control panel to make these changes. Which of the following actions can she perform using the control panel?",
+     "options": [
+      "a) animation",
+      "b) enable or disable sounds",
+      "c) plain",
+      "d) background"
+     ],
+     "answer": "(b) enable or disable sounds\nThe lesson control panel of a typing tutor lets the user switch sounds on or off.",
+     "sources": [
+      "sqp-2025-26",
+      "ncert-it9-textbook"
+     ],
+     "asked": 2
+    },
+    {
+     "id": "9-it-03-003",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Aarav is practicing to become a touch typist so he can type faster without looking at the keyboard. Over time, he notices that his fingers automatically reach the correct keys even when his eyes are focused on the screen. What skill is helping Aarav locate the keys accurately?",
+     "options": [
+      "a) By looking at the keys",
+      "b) By using muscle memory",
+      "c) By listening to the sound of the keys",
+      "d) By following a guide"
+     ],
+     "answer": "(b) By using muscle memory\nA touch typist knows key positions through muscle memory.",
+     "sources": [
+      "sqp-2025-26",
+      "ncert-it9-textbook"
+     ],
+     "asked": 2
+    },
+    {
+     "id": "9-it-03-004",
+     "marks": 2,
+     "type": "case-based",
+     "q": "Aarav has recently enrolled in a typing course to improve his speed and accuracy. On the first day, his instructor introduces him to the concept of proper finger placement on the keyboard. Aarav is told to place his fingers on specific keys that serve as the base position for touch typing. He also learns that two keys on the keyboard have small raised bumps to help him position his index fingers correctly without looking. Later, Aarav is asked to explain the difference between the keys where his fingers rest and the keys that help him find that position.\na) Identify the two types of keys being referred to in the case study.\nb) Explain the difference between these two types of keys in terms of their function and placement.",
+     "answer": "a) Home keys and guide keys.\nb) Home keys (A, S, D, F for the left hand and J, K, L, ; for the right hand) are the resting position for the fingers and improve speed and accuracy; they have no bumps.\nGuide keys (F and J) have small raised bumps so the index fingers can find the correct position without looking.",
+     "sources": [
+      "sqp-2025-26"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-it-03-005",
+     "marks": 4,
+     "type": "case-based",
+     "q": "Ragini is a student who also writes for work. She spends many hours on her laptop every day. Now, her wrists hurt and her shoulders feel stiff. Her teacher tells her to learn about typing ergonomics to stay healthy and work better.\nWhy is typing ergonomics important for Ragini's health and productivity? Mention any three key factors that contribute to good typing ergonomics. (1+3)",
+     "answer": "Importance: ergonomics keeps speed and accuracy high while reducing fatigue, strain and injury, so it protects health and productivity.\nFactors (any three):\nSitting posture: sit straight, lower back on the backrest, both feet on the floor.\nPosition of hands: forearms level with the keyboard, wrists straight, elbows bent at about 90 degrees.\nMonitor placement: top of the screen at eye level, about 60-65 cm away.\nMouse and keyboard placement: kept together at the same height as the elbows.",
+     "sources": [
+      "sqp-2025-26"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-it-03-006",
+     "marks": 3,
+     "type": "short",
+     "q": "Explain the role of typing ergonomics.",
+     "answer": "Typing ergonomics is the correct arrangement of body posture, equipment and workplace for typing.\nIt helps to reach and keep speed and accuracy.\nIt reduces tiredness, discomfort and injuries such as wrist and shoulder pain.",
+     "sources": [
+      "ncert-it9-textbook"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-it-03-007",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Which of the following is not an arrow key?",
+     "options": [
+      "(a) top (^)",
+      "(b) down (↓)",
+      "(c) right (→)",
+      "(d) left (←)"
+     ],
+     "answer": "(a) top (^)\nThe arrow keys point up, down, left and right; the up key shows an upward arrow, not a caret.",
+     "sources": [
+      "ncert-it9-textbook"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-it-03-008",
+     "marks": 1,
+     "type": "very-short",
+     "q": "State whether True or False: The Backspace key is used to delete the character on the right of the cursor.",
+     "answer": "False. Backspace deletes the character to the left of the cursor; the Delete key removes the character at the cursor position (to its right).",
+     "sources": [
+      "ncert-it9-textbook"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-it-03-009",
+     "marks": 1,
+     "type": "very-short",
+     "q": "State whether True or False: The Caps Lock key is a toggle key.",
+     "answer": "True. Pressing it once turns capital letters on and pressing it again turns them off.",
+     "sources": [
+      "ncert-it9-textbook"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-it-03-010",
+     "marks": 1,
+     "type": "very-short",
+     "q": "State whether True or False: On a numeric keypad, the number 8 is the guide key.",
+     "answer": "False. The guide key on the numeric keypad is 5, which has a raised bump.",
+     "sources": [
+      "ncert-it9-textbook"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-it-03-011",
+     "marks": 1,
+     "type": "very-short",
+     "q": "Fill in the blank: The typing speed is measured in ________________.",
+     "answer": "Words per minute (WPM).",
+     "sources": [
+      "ncert-it9-textbook"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-it-03-012",
+     "marks": 5,
+     "type": "long",
+     "q": "Discuss the various types of keys available on a computer keyboard.",
+     "answer": "Alphanumeric keys: letters A-Z and numbers 0-9.\nPunctuation and symbol keys: comma, period, semicolon and similar keys.\nNavigation keys: the four arrow keys, Home, End, Page Up and Page Down.\nFunction keys: F1 to F12, whose use differs in different software.\nModifier keys: Shift, Ctrl and Alt work together with other keys; Caps Lock and Num Lock are toggle keys.\nNumeric keypad: used to enter numeric data quickly.\nSpecial keys: Enter (Return), Backspace, Delete, Esc, Tab and Space bar.",
+     "sources": [
+      "ncert-it9-textbook"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-it-03-013",
+     "marks": 3,
+     "type": "short",
+     "q": "Differentiate between Home Keys and Guide Keys.",
+     "answer": "Home keys: A, S, D, F and J, K, L, ; are where the fingers rest in touch typing; they have no bumps.\nGuide keys: F and J have small raised bumps so that the index fingers find the home position without looking.\nHome keys are eight keys; guide keys are two of them.",
+     "sources": [
+      "ncert-it9-textbook"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-it-03-014",
+     "marks": 3,
+     "type": "short",
+     "q": "Why is the use of various typing software common nowadays?",
+     "answer": "Typing tutors teach finger placement and touch typing step by step.\nThey measure speed and accuracy and show mistakes (for example by colour) so the learner can improve.\nThey give practice lessons at any time without a teacher, which saves time and effort.",
+     "sources": [
+      "ncert-it9-textbook"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-it-03-015",
+     "marks": 3,
+     "type": "short",
+     "q": "Mention the finger allocation of keys of the Bottom Row of computer keyboard.",
+     "answer": "Left hand: Z with the little finger, X with the ring finger, C with the middle finger, V and B with the index finger.\nRight hand: N and M with the index finger, comma with the middle finger, period with the ring finger, slash with the little finger.",
+     "sources": [
+      "ncert-it9-textbook"
+     ],
+     "asked": 1
+    }
+   ]
+  },
+  {
+   "no": 4,
+   "title": "Digital Documentation",
+   "questions": [
+    {
+     "id": "9-it-04-001",
+     "marks": 1,
+     "type": "mcq",
+     "q": "While working on a school project, Neha uses LibreOffice Writer to draft her report. After completing the document, she saves it to her computer. Later, when she tries to locate the file, she notices its extension is different from the one used by Microsoft Word. Which file extension should Neha expect to see for her LibreOffice Writer document?",
+     "options": [
+      "a) .docx",
+      "b) .odt",
+      "c) .xps",
+      "d) .rtf"
+     ],
+     "answer": "(b) .odt\n.odt is the default extension of a Writer document; Word uses .docx.",
+     "sources": [
+      "sqp-2025-26",
+      "ncert-it9-textbook"
+     ],
+     "asked": 2
+    },
+    {
+     "id": "9-it-04-002",
+     "marks": 1,
+     "type": "mcq",
+     "q": "______ is positioned at the left bottom of the Writer window and displays the number of pages, words, the language used, zooming, etc. It is located at the bottom of the workspace.",
+     "options": [
+      "a) Title Bar",
+      "b) Menu Bar",
+      "c) Toolbar",
+      "d) Status Bar"
+     ],
+     "answer": "(d) Status Bar\nThe status bar at the bottom shows page count, word count, language and zoom.",
+     "sources": [
+      "sqp-2025-26"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-it-04-003",
+     "marks": 1,
+     "type": "mcq",
+     "q": "While editing a document in LibreOffice Writer, Rohan needs to highlight multiple non-contiguous pieces of text from a paragraph to apply formatting. What method should he use to select separate portions of text efficiently?",
+     "options": [
+      "a) Select the first piece of text → hold down the Ctrl key and use the mouse to select the next piece of text → Repeat",
+      "b) Edit → Selection Mode → Block Area",
+      "c) Hold the Ctrl key down and press the A key",
+      "d) Position the mouse pointer anywhere on that word and double click"
+     ],
+     "answer": "(a) Select the first piece of text, then hold Ctrl and select the next piece, and repeat.\nCtrl lets you add separate selections; Ctrl+A selects everything.",
+     "sources": [
+      "sqp-2025-26"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-it-04-004",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Riya is working on her research paper about Global Warming using LibreOffice Writer. After copying some content from a website, she notices that the text has unwanted formatting like bold, italics, and different fonts. To make her document clean and consistent, she wants to remove all direct formatting from the copied text. Which option should Riya choose to do this?",
+     "options": [
+      "a) Format → Paragraph",
+      "b) Format → Text",
+      "c) Format → Clear Direct Formatting",
+      "d) Format → Paragraph → Area"
+     ],
+     "answer": "(c) Format → Clear Direct Formatting\nThis removes manual formatting and returns the text to its style.",
+     "sources": [
+      "sqp-2025-26"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-it-04-005",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Amit is compiling a quarterly performance review in LibreOffice Writer for his company's internal report. The document includes a lengthy table listing employee metrics across various departments. As the table stretches across multiple pages, Amit decides to split the table into two separate sections. What should Amit do to split the table properly?",
+     "options": [
+      "a) Place the cursor in the last cell of the table and choose Table → Split Table from the Menu bar.",
+      "b) Place the cursor in a cell that will be in the bottom row of the first table after the split, then choose Table → Split Table from the Menu bar.",
+      "c) Place the cursor in a cell that will be in the top row of the second table after the split, then choose Table → Split Table from the Menu bar.",
+      "d) Copy the entire table, paste it into a new document, and manually delete rows to split it into two tables."
+     ],
+     "answer": "(b) Place the cursor in a cell that will be in the bottom row of the first table after the split, then choose Table → Split Table.\nThe row holding the cursor stays in the first table.",
+     "sources": [
+      "sqp-2025-26"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-it-04-006",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Priya is finalizing a multi-page project report in LibreOffice Writer. Before submitting it, she needs to print only pages 2, 5, and 7 to share with her supervisor for review. She opens the Print dialog and wants to ensure that only those specific, nonconsecutive pages are printed. Which option should Priya select to do this?",
+     "options": [
+      "a) All pages",
+      "b) Pages",
+      "c) Selection",
+      "d) Print Preview"
+     ],
+     "answer": "(b) Pages\nIn the Print dialog, the Pages box accepts a list such as 2,5,7.",
+     "sources": [
+      "sqp-2025-26"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-it-04-007",
+     "marks": 2,
+     "type": "short",
+     "q": "Suppose you are editing a project report in LibreOffice Writer. Your supervisor asks to replace every instance of the word \"Global\" with \"Local\" throughout the document. Instead of manually searching and changing each word, you want to use a quicker method. Which feature should you use to perform this task efficiently, and what is the shortcut command to access it?",
+     "answer": "Use the Find and Replace feature, which searches for text and replaces it with other text.\nOpen it from Edit → Find & Replace or press Ctrl+F (the marking scheme gives Ctrl+F).",
+     "sources": [
+      "sqp-2025-26",
+      "ncert-it9-textbook"
+     ],
+     "asked": 2
+    },
+    {
+     "id": "9-it-04-008",
+     "marks": 4,
+     "type": "case-based",
+     "q": "Ayesha is planning a birthday party and wants to send out personalized invitations to her guests. She has a list of names and addresses saved in a spreadsheet and wants each invite to automatically include the correct guest details. She decides to use LibreOffice Writer to create and print these customized invites efficiently.\nWhich process should Ayesha use to automatically insert each guest's name and address into the birthday invitations? Write down the steps she should follow to create personalized birthday invites using LibreOffice Writer.",
+     "answer": "Process: Mail Merge.\n1. Prepare the guest list in Calc with columns for name and address, and save it.\n2. Create the invitation in Writer with space for the name and address, and save it as the main document.\n3. Open Tools → Mail Merge Wizard, choose the current document and Letter, and select the address list (the spreadsheet).\n4. Insert the fields (Name, Address) into the invitation using Insert → Field → More Fields.\n5. Preview the invitations to check the data, then print them or save each as a separate document.",
+     "sources": [
+      "sqp-2025-26"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-it-04-009",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Which of the following is not a component of the Office Suite?",
+     "options": [
+      "(a) Writer",
+      "(b) Impress",
+      "(c) Internet Explorer",
+      "(d) Base"
+     ],
+     "answer": "(c) Internet Explorer\nInternet Explorer is a web browser; Writer, Impress and Base are LibreOffice components.",
+     "sources": [
+      "ncert-it9-textbook"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-it-04-010",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Header and Footer is available in which of the following menus?",
+     "options": [
+      "(a) File Menu",
+      "(b) Insert Menu",
+      "(c) View Menu",
+      "(d) Edit Menu"
+     ],
+     "answer": "(b) Insert Menu\nInsert → Header and Footer adds repeating text at the top and bottom of pages.",
+     "sources": [
+      "ncert-it9-textbook"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-it-04-011",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Which of the following technique selects a sentence in Writer?",
+     "options": [
+      "(a) Single click (Pressing left button of mouse)",
+      "(b) Double Click",
+      "(c) Triple Click",
+      "(d) None of the above"
+     ],
+     "answer": "(c) Triple Click\nDouble click selects a word, triple click a sentence and four clicks a paragraph.",
+     "sources": [
+      "ncert-it9-textbook"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-it-04-012",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Which option should be used to type H2O, to get 2 at its proper place?",
+     "options": [
+      "(a) Bold",
+      "(b) Superscript",
+      "(c) Underline",
+      "(d) Subscript"
+     ],
+     "answer": "(d) Subscript\nSubscript lowers the 2 below the baseline.",
+     "sources": [
+      "ncert-it9-textbook"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-it-04-013",
+     "marks": 2,
+     "type": "short",
+     "q": "Which two documents are essential for mail merge?",
+     "answer": "The main document (form letter) that holds the common text and the merge fields.\nThe data source, such as a spreadsheet or address list, that holds the mailing details (names and addresses).",
+     "sources": [
+      "ncert-it9-textbook"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-it-04-014",
+     "marks": 3,
+     "type": "short",
+     "q": "Write difference between a text editor and a word processor software. Write the name of any text editor or word processor available in the market.",
+     "answer": "A text editor (for example Notepad) only creates plain text with no formatting.\nA word processor (for example LibreOffice Writer or MS Word) also formats text, inserts tables and pictures, checks spelling and prints.\nSo a word processor does much more than a text editor.",
+     "sources": [
+      "ncert-it9-textbook"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-it-04-015",
+     "marks": 3,
+     "type": "short",
+     "q": "What are the various methods for selecting the text in a document? Give the steps to select a paragraph.",
+     "answer": "Methods: drag with the mouse; double click for a word; triple click for a sentence; Shift with arrow keys; Ctrl+A for all text.\nTo select a paragraph: click four times inside it, or click at its start and Shift+click at its end.",
+     "sources": [
+      "ncert-it9-textbook"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-it-04-016",
+     "marks": 2,
+     "type": "short",
+     "q": "How will you count the total words of a document?",
+     "answer": "Choose Tools → Word Count to see the words and characters of the document or selection.\nThe status bar at the bottom of the Writer window also shows the word count.",
+     "sources": [
+      "ncert-it9-textbook"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-it-04-017",
+     "marks": 3,
+     "type": "short",
+     "q": "What is the default extension assigned to the document in Writer when you save it? Write down the steps to save the document to Microsoft Word document.",
+     "answer": "The default extension is .odt.\nChoose File → Save As.\nIn the Save as type list, select Word 97-2003 (.doc) or Word (.docx).\nType the file name and click Save, then choose Keep Current Format.",
+     "sources": [
+      "ncert-it9-textbook"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-it-04-018",
+     "marks": 3,
+     "type": "short",
+     "q": "What is the importance of password in the document? How will you protect the document using password in Writer?",
+     "answer": "A password stops unauthorised people from opening or changing the document and keeps its data safe.\nChoose File → Save As, tick Save with password and click Save.\nEnter the password twice and click OK.",
+     "sources": [
+      "ncert-it9-textbook"
+     ],
+     "asked": 1
+    }
+   ]
+  },
+  {
+   "no": 5,
+   "title": "Electronic Spreadsheet",
+   "questions": [
+    {
+     "id": "9-it-05-001",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Suppose Raavi is analyzing a large spreadsheet of customer feedback in LibreOffice Calc. The dataset includes hundreds of responses covering various topics like delivery, pricing, customer service, and product quality. Raavi wants to focus only on the comments that mention product quality issues so she can prepare a report for the manufacturing team. Which feature should Raavi use to display only the relevant comments?",
+     "options": [
+      "a) Sorting",
+      "b) Searching",
+      "c) Filtering",
+      "d) Validating"
+     ],
+     "answer": "(c) Filtering\nFiltering hides the rows that do not match a condition and shows only the relevant ones.",
+     "sources": [
+      "sqp-2025-26",
+      "ncert-it9-textbook"
+     ],
+     "asked": 2
+    },
+    {
+     "id": "9-it-05-002",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Meer is working on a monthly expense tracker in LibreOffice Calc. He has entered all her grocery expenses in one column and now wants to calculate the total amount spent. To do this quickly and accurately, which method should Meer use to find the sum of the values in that column?",
+     "options": [
+      "a) By manual entry",
+      "b) By auto-sum",
+      "c) By formula",
+      "d) By sum function"
+     ],
+     "answer": "(d) By sum function\nThe marking scheme gives the SUM function as the answer.",
+     "sources": [
+      "sqp-2025-26",
+      "ncert-it9-textbook"
+     ],
+     "asked": 2
+    },
+    {
+     "id": "9-it-05-003",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Anjali is working on a budget spreadsheet in LibreOffice Calc. One of her cells contains a formula that references another cell in the worksheet. While reorganizing the layout, she moves the formula cell to a new location. What will happen to the cell numbers in the formula after the move?",
+     "options": [
+      "a) The cell row and columns are changed at destination.",
+      "b) The cell row change at destination.",
+      "c) The cell columns are changed at destination.",
+      "d) No change will occur."
+     ],
+     "answer": "(a) The cell row and columns are changed at destination.\nThis is the answer in the marking scheme and the textbook exercise.",
+     "sources": [
+      "sqp-2025-26",
+      "ncert-it9-textbook"
+     ],
+     "asked": 2
+    },
+    {
+     "id": "9-it-05-004",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Sana is updating a spreadsheet in LibreOffice Calc that contains several cells with data validation rules, such as dropdown lists and restricted input types. She wants to remove all these validation settings to allow free data entry in those cells. Which option should Sana choose to delete all data validation from the selected cells?",
+     "options": [
+      "a) Delete formatting",
+      "b) Delete all",
+      "c) Delete formula",
+      "d) Delete me"
+     ],
+     "answer": "(b) Delete all\nDelete all removes everything in the selected cells, including validation.",
+     "sources": [
+      "sqp-2025-26",
+      "ncert-it9-textbook"
+     ],
+     "asked": 2
+    },
+    {
+     "id": "9-it-05-005",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Ronit is creating a financial calculator in LibreOffice Calc to track his monthly expenses. He wants to use a function to automatically calculate the total amount spent. Before entering the function, he wonders what symbol he should begin with so Calc recognizes it as a formula. What should Ronit start his function with?",
+     "options": [
+      "a) '=' sign",
+      "b) alphabets",
+      "c) numbers",
+      "d) All of the these"
+     ],
+     "answer": "(a) '=' sign\nEvery formula or function in Calc starts with =.",
+     "sources": [
+      "sqp-2025-26",
+      "ncert-it9-textbook"
+     ],
+     "asked": 2
+    },
+    {
+     "id": "9-it-05-006",
+     "marks": 2,
+     "type": "case-based",
+     "q": "Someone is working on a monthly sales report using LibreOffice Calc with a large dataset showing sales figures across different regions. The manager suggests the person to use a chart to make the data easier to understand and more visually appealing for the upcoming team meeting.\na) Identify the tool that should be used in Calc to visually represent the data.\nb) Explain the advantages of using this tool in the report.",
+     "answer": "a) The Chart tool of Calc (Insert → Chart).\nb) Advantages:\nVisual clarity: complex data is easy to read at a glance.\nBetter decisions: trends and patterns stand out.\nCustomisation: chart type, colours and labels can be chosen.\nAuto-update: the chart changes when the data in the cells changes.",
+     "sources": [
+      "sqp-2025-26"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-it-05-008",
+     "marks": 4,
+     "type": "case-based",
+     "q": "Rashi is preparing a financial report using LibreOffice Calc. She uses formulas to add numbers and connect different cells. She notices that some formulas automatically adjust when copied, while others stay fixed. Her teacher explains that this behavior is due to different types of referencing used in spreadsheet software.\nWhy do some formulas change and others stay the same when copied? List and explain three types of cell referencing used in spreadsheet software. (1+3)",
+     "answer": "Reason: a reference is either relative, absolute or mixed, and this decides whether it changes when copied.\nRelative reference: changes with the position where the formula is copied. =A1+B1 in C1 becomes =A2+B2 in C2.\nAbsolute reference: stays fixed wherever copied. =$A$1+$B$1 always refers to A1 and B1.\nMixed reference: either the row or the column is fixed. =A$1+B1 copied from C1 to C2 becomes =A$1+B2.",
+     "sources": [
+      "sqp-2025-26"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-it-05-009",
+     "marks": 1,
+     "type": "mcq",
+     "q": "What is the name of mechanism to arrange the data in a particular order?",
+     "options": [
+      "(a) Sorting",
+      "(b) Searching",
+      "(c) Filtering",
+      "(d) Validating"
+     ],
+     "answer": "(a) Sorting\nSorting arranges data in ascending or descending order.",
+     "sources": [
+      "ncert-it9-textbook"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-it-05-010",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Which of the following is an extension of a worksheet created in Calc?",
+     "options": [
+      "(a) .ods",
+      "(b) .odd",
+      "(c) .xls",
+      "(d) .obj"
+     ],
+     "answer": "(a) .ods\n.ods (OpenDocument Spreadsheet) is the default Calc extension.",
+     "sources": [
+      "ncert-it9-textbook"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-it-05-011",
+     "marks": 2,
+     "type": "short",
+     "q": "Cell A1 contains the number 10 and B1 contains 5. What will be the contents of cell C1, if the formula =A1+B1*2^3 is entered in cell C1?",
+     "answer": "Power first: 2^3 = 8\nThen multiplication: B1 × 8 = 5 × 8 = 40\nThen addition: 10 + 40 = 50\nC1 shows 50.",
+     "sources": [
+      "ncert-it9-textbook"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-it-05-012",
+     "marks": 2,
+     "type": "short",
+     "q": "The contents of Cell A1, B1, C1 and D1 are 5, -25, 30 and -35, respectively. What will be the value displayed in cell E1 which contains the formula =MIN(A1:D1)?",
+     "answer": "MIN returns the smallest value in A1:D1.\nThe values are 5, -25, 30 and -35; the smallest is -35.\nE1 shows -35.",
+     "sources": [
+      "ncert-it9-textbook"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-it-05-013",
+     "marks": 2,
+     "type": "short",
+     "q": "Cell D5 contains the formula =$B$5+C5 and this formula is copied to cell E5. What will be the copied formula in cell E5?",
+     "answer": "$B$5 is absolute, so it stays $B$5.\nC5 is relative; moving one column right makes it D5.\nThe formula in E5 is =$B$5+D5.",
+     "sources": [
+      "ncert-it9-textbook"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-it-05-014",
+     "marks": 2,
+     "type": "short",
+     "q": "Cell D5 contains the formula =$B5 + C$5 and this formula is copied to cell E6. What will be the copied formula in cell E6?",
+     "answer": "$B5: column fixed, row relative; moving one row down gives $B6.\nC$5: column relative, row fixed; moving one column right gives D$5.\nThe formula in E6 is =$B6+D$5.",
+     "sources": [
+      "ncert-it9-textbook"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-it-05-015",
+     "marks": 2,
+     "type": "short",
+     "q": "If A1:A5 contain the numbers 16, 10, 3, 25 and 6, what will =AVERAGE(A1:A5;60) display?",
+     "answer": "The numbers are 16, 10, 3, 25, 6 and 60.\nSum = 120 and the count is 6.\nAverage = 120/6 = 20.",
+     "sources": [
+      "ncert-it9-textbook"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-it-05-016",
+     "marks": 3,
+     "type": "short",
+     "q": "What is the difference between spreadsheet, worksheet and sheet?",
+     "answer": "A spreadsheet is the application (or the file) used to enter and calculate data in rows and columns.\nA worksheet is a single page (sheet) of rows and columns inside the spreadsheet file.\nA workbook or spreadsheet file can hold many sheets; sheet and worksheet mean the same thing.",
+     "sources": [
+      "ncert-it9-textbook"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-it-05-017",
+     "marks": 3,
+     "type": "short",
+     "q": "What is relative and absolute cell address in the spreadsheet?",
+     "answer": "Relative address (for example B3) changes when the formula is copied to another cell.\nAbsolute address (for example $B$3) does not change when copied, because the $ sign fixes the column and row.",
+     "sources": [
+      "ncert-it9-textbook"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-it-05-018",
+     "marks": 3,
+     "type": "short",
+     "q": "Give the syntax and example of any three statistical functions in spreadsheet.",
+     "answer": "=AVERAGE(range): mean of the values. Example =AVERAGE(A1:A5).\n=MAX(range): largest value. Example =MAX(B1:B10).\n=MIN(range): smallest value. Example =MIN(C1:C5).",
+     "sources": [
+      "ncert-it9-textbook"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-it-05-019",
+     "marks": 5,
+     "type": "long",
+     "q": "Write the steps to insert a chart in Calc.",
+     "answer": "Select the data (with its headings) that is to be charted.\nChoose Insert → Chart (or click the Chart icon); the Chart Wizard opens.\nStep 1: choose the chart type (column, bar, pie, line and so on).\nStep 2: check the data range and whether the first row or column is used as label.\nStep 3: set the data series, then Step 4: enter the chart title, subtitle and axis titles and the legend.\nClick Finish and move or resize the chart in the sheet.",
+     "sources": [
+      "ncert-it9-textbook"
+     ],
+     "asked": 1
+    }
+   ]
+  },
+  {
+   "no": 6,
+   "title": "Digital Presentation",
+   "questions": [
+    {
+     "id": "9-it-06-001",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Assume that you are creating a presentation in LibreOffice Impress for your college seminar. As you explore the interface, you notice several sections like the Slides pane, Workspace, and Task pane that help you organize and edit slides. However, one of the listed options seems unfamiliar and does not appear to be part of the main Impress window. Which of the following is not a component of the main Impress window interface?",
+     "options": [
+      "a) Slides pane",
+      "b) Workspace",
+      "c) Work pane",
+      "d) Task pane"
+     ],
+     "answer": "(c) Work pane\nThe main window has the Slides pane, Workspace and Tasks pane; there is no Work pane.",
+     "sources": [
+      "sqp-2025-26",
+      "ncert-it9-textbook"
+     ],
+     "asked": 2
+    },
+    {
+     "id": "9-it-06-002",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Riya is designing a presentation in LibreOffice Impress for her class project. She wants all her slides to have the same transition effect for a consistent look. After opening the Slide Transition section in the Sidebar, which option should she choose to apply the transition uniformly across all slides?",
+     "options": [
+      "a) Apply to Selected Slides",
+      "b) Apply to All Slides",
+      "c) Modify Transition",
+      "d) Loop until Next Sound"
+     ],
+     "answer": "(b) Apply to All Slides\nThis gives every slide the same transition.",
+     "sources": [
+      "sqp-2025-26"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-it-06-003",
+     "marks": 1,
+     "type": "mcq",
+     "q": "During a classroom presentation, Neha wants her slides to advance automatically while she speaks, so she does not have to click through each one manually. Which feature should Neha use to ensure her slideshow progresses automatically as she presents?",
+     "options": [
+      "a) Custom Animation",
+      "b) Rehearse Timing",
+      "c) Slide Transition",
+      "d) Either (a) or (b)"
+     ],
+     "answer": "(b) Rehearse Timing\nRehearse Timing records the time spent on each slide so the show advances by itself.",
+     "sources": [
+      "sqp-2025-26",
+      "ncert-it9-textbook"
+     ],
+     "asked": 2
+    },
+    {
+     "id": "9-it-06-004",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Arjun is organizing a workshop for school teachers on effective classroom strategies. While preparing his presentation in LibreOffice Impress, he wants to ensure that all slides follow a consistent design and that any updates to content will not disrupt the overall layout. Which feature of LibreOffice Impress would best support Arjun's goal?",
+     "options": [
+      "a) Dynamic slide transitions and animations",
+      "b) Slide master and layout templates",
+      "c) Integration with online collaboration tools",
+      "d) Real-time audience feedback monitoring"
+     ],
+     "answer": "(b) Slide master and layout templates\nA slide master keeps design and colour the same across all slides.",
+     "sources": [
+      "sqp-2025-26"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-it-06-005",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Priya is giving a lecture using a presentation she created in LibreOffice Impress. Just before starting, she realizes she needs to begin the slideshow from the current slide instead of the beginning. To do this quickly using the keyboard, which shortcut should she use?",
+     "options": [
+      "a) Shift+ F5",
+      "b) F5",
+      "c) Ctrl+ F5",
+      "d) Esc+F5"
+     ],
+     "answer": "(a) Shift+F5\nF5 starts the show from the first slide; Shift+F5 starts it from the current slide.",
+     "sources": [
+      "sqp-2025-26"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-it-06-006",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Rajeet is preparing a presentation for two different audiences using LibreOffice Impress. He wants to use the same set of slides but rearrange them to suit each group's interests, without creating a separate file. Which feature should Rajeet use to achieve this?",
+     "options": [
+      "a) Rehearsal",
+      "b) Custom Slide show",
+      "c) Slide Show Setup",
+      "d) Slide Show View"
+     ],
+     "answer": "(b) Custom Slide show\nA custom slide show presents the current slides in a different order.",
+     "sources": [
+      "sqp-2025-26",
+      "ncert-it9-textbook"
+     ],
+     "asked": 2
+    },
+    {
+     "id": "9-it-06-007",
+     "marks": 2,
+     "type": "short",
+     "q": "Priya is designing a visual presentation for her college entrepreneurship competition using presentation software. She wants to make sure her slides are clear, professional, and impactful to impress the judges. Mention any four key guidelines Priya should follow to create a high-quality presentation.",
+     "answer": "Keep 5 to 8 lines per slide and avoid long paragraphs.\nUse a large font (32 points or more) that suits the room size.\nCheck grammar and spelling, and use dark fonts on light backgrounds.\nUse at most two graphics and one animation or video per slide.\nTailor the content to the audience.",
+     "sources": [
+      "sqp-2025-26",
+      "ncert-it9-textbook"
+     ],
+     "asked": 2
+    },
+    {
+     "id": "9-it-06-008",
+     "marks": 4,
+     "type": "case-based",
+     "q": "Tanya is designing a presentation in LibreOffice Impress for her school project on climate change. As she works through her slides, she wants to switch between different workspace views to organize her content, add speaker notes, and review the overall structure of her presentation. She is exploring the available views to make her workflow more efficient.\nExplain the different workspace views available in LibreOffice Impress that Tanya can use while creating and refining her presentation.",
+     "answer": "Views are chosen from the View menu.\nNormal view: the main view for creating, formatting and designing one slide; slide thumbnails are on the left.\nOutline view: shows all slides in sequence with only their text.\nNotes view: used to add presenter notes, which the audience does not see.\nSlide Sorter view: shows all slide thumbnails so the order can be changed by drag and drop.",
+     "sources": [
+      "sqp-2025-26"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-it-06-009",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Which view button listed below is not one of those available in the workspace?",
+     "options": [
+      "(a) Normal view",
+      "(b) Outline view",
+      "(c) Thumbnail view",
+      "(d) Notes"
+     ],
+     "answer": "(c) Thumbnail view\nThe workspace views are Normal, Outline, Notes, Slide Sorter and Handout.",
+     "sources": [
+      "ncert-it9-textbook"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-it-06-010",
+     "marks": 1,
+     "type": "mcq",
+     "q": "Which view is generally used for creating, formatting and designing slides?",
+     "options": [
+      "(a) Normal view",
+      "(b) Outline view",
+      "(c) Notes",
+      "(d) Slide Sorter view"
+     ],
+     "answer": "(a) Normal view\nNormal view shows the single slide being edited.",
+     "sources": [
+      "ncert-it9-textbook"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-it-06-011",
+     "marks": 1,
+     "type": "mcq",
+     "q": "The slide show can be exited at any time during the show by pressing which of the following keys?",
+     "options": [
+      "(a) Space bar",
+      "(b) End key",
+      "(c) Break key",
+      "(d) Esc key"
+     ],
+     "answer": "(d) Esc key\nEsc ends the slide show.",
+     "sources": [
+      "ncert-it9-textbook"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-it-06-012",
+     "marks": 1,
+     "type": "very-short",
+     "q": "Fill in the blank: ________________ is used to maintain consistency in design and colour in the presentation.",
+     "answer": "Slide master (master page).",
+     "sources": [
+      "ncert-it9-textbook"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-it-06-013",
+     "marks": 1,
+     "type": "very-short",
+     "q": "Fill in the blank: In LibreOffice Impress, by default the presentation is saved with ________ extension.",
+     "answer": ".odp (OpenDocument Presentation).",
+     "sources": [
+      "ncert-it9-textbook"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-it-06-014",
+     "marks": 1,
+     "type": "very-short",
+     "q": "Fill in the blank: A paper copy of presentation given to the audience is known as ________________.",
+     "answer": "A handout.",
+     "sources": [
+      "ncert-it9-textbook"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-it-06-015",
+     "marks": 2,
+     "type": "short",
+     "q": "What are the five views of presentation?",
+     "answer": "Normal view and Outline view.\nSlide Sorter view and Notes view.\nHandout view.",
+     "sources": [
+      "ncert-it9-textbook"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-it-06-016",
+     "marks": 3,
+     "type": "short",
+     "q": "What are the advantages of using a presentation?",
+     "answer": "It presents information in a clear and interesting way with text, pictures, audio and video.\nIt helps the audience understand and remember the points.\nSlides can be reused, edited and shared easily, and the presenter stays organised.",
+     "sources": [
+      "ncert-it9-textbook"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-it-06-017",
+     "marks": 3,
+     "type": "short",
+     "q": "Write down the steps to add slide transition in your presentation.",
+     "answer": "Select the slide (or slides) in the Slides pane.\nOpen the Slide Transition section in the Tasks pane or sidebar.\nChoose a transition effect and set its speed.\nOptionally choose a sound and set whether it advances on mouse click or automatically after a time.\nClick Apply to All Slides to use it on every slide.",
+     "sources": [
+      "ncert-it9-textbook"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-it-06-018",
+     "marks": 3,
+     "type": "short",
+     "q": "How will you add the slide number at the bottom of each slide?",
+     "answer": "Choose Insert → Slide Number (or Header and Footer).\nTick the Slide number box.\nClick Apply to All to show it on every slide.",
+     "sources": [
+      "ncert-it9-textbook"
+     ],
+     "asked": 1
+    },
+    {
+     "id": "9-it-06-019",
+     "marks": 3,
+     "type": "short",
+     "q": "Write down the steps to create a table in a presentation.",
+     "answer": "Select the slide and choose Insert → Table.\nEnter the number of columns and rows and click OK.\nType the data in the cells and format the table with the Table Design or Table toolbar.",
+     "sources": [
+      "ncert-it9-textbook"
+     ],
+     "asked": 1
+    }
+   ]
+  }
+ ]
+}

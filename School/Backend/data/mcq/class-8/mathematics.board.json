@@ -1,0 +1,934 @@
+{
+ "class": "8",
+ "subject": "Mathematics",
+ "questions": [
+  {
+   "id": "8-math-01-001-mcq",
+   "chapterNo": 1,
+   "chapterTitle": "A Square and A Cube",
+   "stem": "Given 125² = 15625, what is the value of 126²?",
+   "options": [
+    {
+     "text": "15625 + 126",
+     "distractorNote": ""
+    },
+    {
+     "text": "15625 + 262",
+     "distractorNote": ""
+    },
+    {
+     "text": "15625 + 253",
+     "distractorNote": ""
+    },
+    {
+     "text": "15625 + 251",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "The next square is obtained by adding the next odd number: 126² = 125² + (125 + 126) = 15625 + 251.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT 2025"
+   ]
+  },
+  {
+   "id": "8-math-01-002-mcq",
+   "chapterNo": 1,
+   "chapterTitle": "A Square and A Cube",
+   "stem": "Which of the following numbers is NOT a perfect square?",
+   "options": [
+    {
+     "text": "1089",
+     "distractorNote": ""
+    },
+    {
+     "text": "2048",
+     "distractorNote": ""
+    },
+    {
+     "text": "1296",
+     "distractorNote": ""
+    },
+    {
+     "text": "441",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "45² = 2025 and 46² = 2116, so 2048 lies between two consecutive squares.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT 2025"
+   ]
+  },
+  {
+   "id": "8-math-02-001-mcq",
+   "chapterNo": 2,
+   "chapterTitle": "Power Play",
+   "stem": "The worldwide population of sheep (2024) is about 10⁹, and that of goats is also about the same. What is the total population of sheep and goats?",
+   "options": [
+    {
+     "text": "20⁹",
+     "distractorNote": ""
+    },
+    {
+     "text": "10¹¹",
+     "distractorNote": ""
+    },
+    {
+     "text": "10¹⁸",
+     "distractorNote": ""
+    },
+    {
+     "text": "2 × 10⁹",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Total = 10⁹ + 10⁹ = 2 × 10⁹; it is not 20⁹ or 10¹⁸, because adding equal powers only doubles the number.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT 2025"
+   ]
+  },
+  {
+   "id": "8-math-03-001-mcq",
+   "chapterNo": 3,
+   "chapterTitle": "A Story of Numbers",
+   "stem": "In the Roman number system, which numeral represents 715?",
+   "options": [
+    {
+     "text": "CCCXV",
+     "distractorNote": ""
+    },
+    {
+     "text": "DCCXV",
+     "distractorNote": ""
+    },
+    {
+     "text": "DCCLV",
+     "distractorNote": ""
+    },
+    {
+     "text": "DCXV",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "D = 500, CC = 200, X = 10, V = 5, so 500 + 200 + 10 + 5 = 715.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT 2025"
+   ]
+  },
+  {
+   "id": "8-math-03-002-mcq",
+   "chapterNo": 3,
+   "chapterTitle": "A Story of Numbers",
+   "stem": "What is the base of the Egyptian number system?",
+   "options": [
+    {
+     "text": "5",
+     "distractorNote": ""
+    },
+    {
+     "text": "60",
+     "distractorNote": ""
+    },
+    {
+     "text": "10",
+     "distractorNote": ""
+    },
+    {
+     "text": "2",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "Each landmark number is 10 times the previous one: 1, 10, 100, 1000, ...",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT 2025"
+   ]
+  },
+  {
+   "id": "8-math-04-001-mcq",
+   "chapterNo": 4,
+   "chapterTitle": "Quadrilaterals",
+   "stem": "The sum of all the angles of any quadrilateral is",
+   "options": [
+    {
+     "text": "180°",
+     "distractorNote": ""
+    },
+    {
+     "text": "270°",
+     "distractorNote": ""
+    },
+    {
+     "text": "360°",
+     "distractorNote": ""
+    },
+    {
+     "text": "540°",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "A diagonal splits the quadrilateral into two triangles, each with angle sum 180°, so the total is 2 × 180° = 360°.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT 2025"
+   ]
+  },
+  {
+   "id": "8-math-04-002-mcq",
+   "chapterNo": 4,
+   "chapterTitle": "Quadrilaterals",
+   "stem": "Consider a circle with centre O. PL and AM are two perpendicular diameters. The figure APML is a",
+   "options": [
+    {
+     "text": "rhombus that is not a square",
+     "distractorNote": ""
+    },
+    {
+     "text": "rectangle that is not a square",
+     "distractorNote": ""
+    },
+    {
+     "text": "kite",
+     "distractorNote": ""
+    },
+    {
+     "text": "square",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "The diameters are equal and bisect each other (so the figure is a rectangle), and they are perpendicular (so all sides are equal).",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT 2025"
+   ]
+  },
+  {
+   "id": "8-math-05-001-mcq",
+   "chapterNo": 5,
+   "chapterTitle": "Number Play",
+   "stem": "The sum of four consecutive numbers is 34. The numbers are",
+   "options": [
+    {
+     "text": "6, 7, 8, 9",
+     "distractorNote": ""
+    },
+    {
+     "text": "7, 8, 9, 10",
+     "distractorNote": ""
+    },
+    {
+     "text": "8, 9, 10, 11",
+     "distractorNote": ""
+    },
+    {
+     "text": "5, 6, 7, 8",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Let the numbers be n, n+1, n+2, n+3; then 4n + 6 = 34, so n = 7.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT 2025"
+   ]
+  },
+  {
+   "id": "8-math-06-001-mcq",
+   "chapterNo": 6,
+   "chapterTitle": "We Distribute, Yet Things Multiply",
+   "stem": "Which of the following is equal to (a − b)(a + b)?",
+   "options": [
+    {
+     "text": "a² + b²",
+     "distractorNote": ""
+    },
+    {
+     "text": "a² − b²",
+     "distractorNote": ""
+    },
+    {
+     "text": "a² − 2ab + b²",
+     "distractorNote": ""
+    },
+    {
+     "text": "(a − b)²",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Expanding: a² + ab − ab − b² = a² − b².",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT 2025"
+   ]
+  },
+  {
+   "id": "8-math-06-002-mcq",
+   "chapterNo": 6,
+   "chapterTitle": "We Distribute, Yet Things Multiply",
+   "stem": "Which is greater: (a − b)² or (b − a)²?",
+   "options": [
+    {
+     "text": "(a − b)²",
+     "distractorNote": ""
+    },
+    {
+     "text": "(b − a)²",
+     "distractorNote": ""
+    },
+    {
+     "text": "They are equal",
+     "distractorNote": ""
+    },
+    {
+     "text": "It depends on a and b only",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "b − a = −(a − b), and the square of a number and of its negative are the same.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT 2025"
+   ]
+  },
+  {
+   "id": "8-math-07-001-mcq",
+   "chapterNo": 7,
+   "chapterTitle": "Proportional Reasoning-1",
+   "stem": "Which of the following statements of proportion is true?",
+   "options": [
+    {
+     "text": "8 : 3 :: 24 : 6",
+     "distractorNote": ""
+    },
+    {
+     "text": "7 : 12 :: 12 : 7",
+     "distractorNote": ""
+    },
+    {
+     "text": "24 : 8 :: 9 : 3",
+     "distractorNote": ""
+    },
+    {
+     "text": "12 : 18 :: 28 : 12",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "Two ratios a : b and c : d are proportional if ad = bc. Here 24 × 3 = 72 and 8 × 9 = 72.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT 2025"
+   ]
+  },
+  {
+   "id": "8-math-07-002-mcq",
+   "chapterNo": 7,
+   "chapterTitle": "Proportional Reasoning-1",
+   "stem": "Two ratios a : b and c : d are proportional if",
+   "options": [
+    {
+     "text": "a + d = b + c",
+     "distractorNote": ""
+    },
+    {
+     "text": "ad = bc",
+     "distractorNote": ""
+    },
+    {
+     "text": "ab = cd",
+     "distractorNote": ""
+    },
+    {
+     "text": "a − b = c − d",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "The terms change by the same factor, which means a/b = c/d, i.e. ad = bc.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT 2025"
+   ]
+  },
+  {
+   "id": "8-math-08-001-mcq",
+   "chapterNo": 8,
+   "chapterTitle": "Fractions in Disguise",
+   "stem": "Nandini has 25 marbles, of which 15 are white. What percentage of her marbles are white?",
+   "options": [
+    {
+     "text": "10%",
+     "distractorNote": ""
+    },
+    {
+     "text": "15%",
+     "distractorNote": ""
+    },
+    {
+     "text": "40%",
+     "distractorNote": ""
+    },
+    {
+     "text": "60%",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "15/25 = 60/100 = 60%.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT 2025"
+   ]
+  },
+  {
+   "id": "8-math-08-002-mcq",
+   "chapterNo": 8,
+   "chapterTitle": "Fractions in Disguise",
+   "stem": "The population of elephants in a national park increased by 5% in the last decade. If the population last decade was p, the population now is",
+   "options": [
+    {
+     "text": "p × 0.05",
+     "distractorNote": ""
+    },
+    {
+     "text": "p × 1.5",
+     "distractorNote": ""
+    },
+    {
+     "text": "p × 1.05",
+     "distractorNote": ""
+    },
+    {
+     "text": "p + 1.50",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "A 5% increase gives p + 0.05p = 1.05p.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT 2025"
+   ]
+  },
+  {
+   "id": "8-math-08-003-mcq",
+   "chapterNo": 8,
+   "chapterTitle": "Fractions in Disguise",
+   "stem": "Which statement means the same as 'The demand for cameras has fallen by 85% in the last decade'?",
+   "options": [
+    {
+     "text": "The demand now is 85% of the demand a decade ago.",
+     "distractorNote": ""
+    },
+    {
+     "text": "The demand now is 15% of the demand a decade ago.",
+     "distractorNote": ""
+    },
+    {
+     "text": "The demand a decade ago was 85% of the demand now.",
+     "distractorNote": ""
+    },
+    {
+     "text": "The demand a decade ago was 15% of the demand now.",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "A fall of 85% leaves 100% − 85% = 15% of the earlier demand.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT 2025"
+   ]
+  },
+  {
+   "id": "8-math-09-001-mcq",
+   "chapterNo": 9,
+   "chapterTitle": "The Baudhayana-Pythagoras Theorem",
+   "stem": "If a right-angled triangle has shorter sides 5 cm and 12 cm, its hypotenuse is",
+   "options": [
+    {
+     "text": "11 cm",
+     "distractorNote": ""
+    },
+    {
+     "text": "12.5 cm",
+     "distractorNote": ""
+    },
+    {
+     "text": "13 cm",
+     "distractorNote": ""
+    },
+    {
+     "text": "17 cm",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "c² = 5² + 12² = 25 + 144 = 169, so c = 13.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT 2025"
+   ]
+  },
+  {
+   "id": "8-math-09-002-mcq",
+   "chapterNo": 9,
+   "chapterTitle": "The Baudhayana-Pythagoras Theorem",
+   "stem": "Which of the following is a Baudhāyana (Pythagorean) triple?",
+   "options": [
+    {
+     "text": "(6, 8, 12)",
+     "distractorNote": ""
+    },
+    {
+     "text": "(8, 15, 17)",
+     "distractorNote": ""
+    },
+    {
+     "text": "(5, 10, 12)",
+     "distractorNote": ""
+    },
+    {
+     "text": "(7, 12, 15)",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "8² + 15² = 64 + 225 = 289 = 17².",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT 2025"
+   ]
+  },
+  {
+   "id": "8-math-09-003-mcq",
+   "chapterNo": 9,
+   "chapterTitle": "The Baudhayana-Pythagoras Theorem",
+   "stem": "In a right triangle the hypotenuse is",
+   "options": [
+    {
+     "text": "the longest side",
+     "distractorNote": ""
+    },
+    {
+     "text": "the shortest side",
+     "distractorNote": ""
+    },
+    {
+     "text": "equal to the sum of the other two sides",
+     "distractorNote": ""
+    },
+    {
+     "text": "the side opposite the smallest angle",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "c² = a² + b² is greater than a² and than b², so c is longer than each of the other two sides.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT 2025"
+   ]
+  },
+  {
+   "id": "8-math-10-001-mcq",
+   "chapterNo": 10,
+   "chapterTitle": "Proportional Reasoning-2",
+   "stem": "Two quantities x and y are in inverse proportion. If x is doubled, y becomes",
+   "options": [
+    {
+     "text": "double",
+     "distractorNote": ""
+    },
+    {
+     "text": "half",
+     "distractorNote": ""
+    },
+    {
+     "text": "the same",
+     "distractorNote": ""
+    },
+    {
+     "text": "four times",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "In inverse proportion x × y is constant, so when x changes by a factor n, y changes by the factor 1/n.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT 2025"
+   ]
+  },
+  {
+   "id": "8-math-10-002-mcq",
+   "chapterNo": 10,
+   "chapterTitle": "Proportional Reasoning-2",
+   "stem": "Which pair of quantities is in inverse proportion?",
+   "options": [
+    {
+     "text": "The length of cloth bought and the price paid at a fixed rate per metre",
+     "distractorNote": ""
+    },
+    {
+     "text": "The number of pages in a book and the time to read it at a fixed speed",
+     "distractorNote": ""
+    },
+    {
+     "text": "The number of painters hired and the days needed to paint a wall of fixed size",
+     "distractorNote": ""
+    },
+    {
+     "text": "The distance a car travels and the petrol used",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "More painters finish the same job in fewer days; the product painters × days stays constant.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT 2025"
+   ]
+  },
+  {
+   "id": "8-math-11-001-mcq",
+   "chapterNo": 11,
+   "chapterTitle": "Exploring Some Geometric Themes",
+   "stem": "How many different nets does a cube have (counting nets that are rotations or flips of each other as the same)?",
+   "options": [
+    {
+     "text": "6",
+     "distractorNote": ""
+    },
+    {
+     "text": "8",
+     "distractorNote": ""
+    },
+    {
+     "text": "11",
+     "distractorNote": ""
+    },
+    {
+     "text": "14",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "A cube has 11 distinct net structures.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT 2025"
+   ]
+  },
+  {
+   "id": "8-math-11-002-mcq",
+   "chapterNo": 11,
+   "chapterTitle": "Exploring Some Geometric Themes",
+   "stem": "The net of a cylinder, when cut along its height, consists of two circles and a rectangle. The length of the rectangle is",
+   "options": [
+    {
+     "text": "the radius of the base",
+     "distractorNote": ""
+    },
+    {
+     "text": "the circumference of the base circle",
+     "distractorNote": ""
+    },
+    {
+     "text": "the diameter of the base",
+     "distractorNote": ""
+    },
+    {
+     "text": "the area of the base",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "The curved surface unrolls into a rectangle whose length equals the circumference 2πr of the base and whose width equals the height.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT 2025"
+   ]
+  },
+  {
+   "id": "8-math-12-001-mcq",
+   "chapterNo": 12,
+   "chapterTitle": "Tales by Dots and Lines",
+   "stem": "The average height of 24 students, measured with uniform shoes that add 1 cm to each height, is 150.2 cm. The correct average height is",
+   "options": [
+    {
+     "text": "174.2 cm",
+     "distractorNote": ""
+    },
+    {
+     "text": "126.2 cm",
+     "distractorNote": ""
+    },
+    {
+     "text": "150.2 cm",
+     "distractorNote": ""
+    },
+    {
+     "text": "149.2 cm",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Every height is 1 cm too large, so the mean is 1 cm too large; subtract 1 from the mean. No remeasuring is needed.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT 2025"
+   ]
+  },
+  {
+   "id": "8-math-12-002-mcq",
+   "chapterNo": 12,
+   "chapterTitle": "Tales by Dots and Lines",
+   "stem": "The median of 8, 10, 19, 23, 26, 34, 40, 41, 41, 48, 51, 55, 70, 84, 91, 92 is",
+   "options": [
+    {
+     "text": "40",
+     "distractorNote": ""
+    },
+    {
+     "text": "41",
+     "distractorNote": ""
+    },
+    {
+     "text": "44.5",
+     "distractorNote": ""
+    },
+    {
+     "text": "48",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "There are 16 values; the median is the mean of the 8th and 9th values, (41 + 41)/2 = 41.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT 2025"
+   ]
+  },
+  {
+   "id": "8-math-13-001-mcq",
+   "chapterNo": 13,
+   "chapterTitle": "Algebra Play",
+   "stem": "In Mukta's trick, a 2-digit number ab is reversed to give ba, and the difference is divided by 9. If b > a, the quotient is",
+   "options": [
+    {
+     "text": "a + b",
+     "distractorNote": ""
+    },
+    {
+     "text": "b − a",
+     "distractorNote": ""
+    },
+    {
+     "text": "11",
+     "distractorNote": ""
+    },
+    {
+     "text": "ab",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "(10b + a) − (10a + b) = 9b − 9a = 9(b − a).",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT 2025"
+   ]
+  },
+  {
+   "id": "8-math-13-002-mcq",
+   "chapterNo": 13,
+   "chapterTitle": "Algebra Play",
+   "stem": "The sum of a 2-digit number and the number formed by reversing its digits is always divisible by",
+   "options": [
+    {
+     "text": "9",
+     "distractorNote": ""
+    },
+    {
+     "text": "10",
+     "distractorNote": ""
+    },
+    {
+     "text": "11",
+     "distractorNote": ""
+    },
+    {
+     "text": "7",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "(10a + b) + (10b + a) = 11a + 11b = 11(a + b).",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT 2025"
+   ]
+  },
+  {
+   "id": "8-math-14-001-mcq",
+   "chapterNo": 14,
+   "chapterTitle": "Area",
+   "stem": "The area of a rhombus with diagonals 20 cm and 15 cm is",
+   "options": [
+    {
+     "text": "300 cm²",
+     "distractorNote": ""
+    },
+    {
+     "text": "150 cm²",
+     "distractorNote": ""
+    },
+    {
+     "text": "35 cm²",
+     "distractorNote": ""
+    },
+    {
+     "text": "75 cm²",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Area = ½ × d₁ × d₂ = ½ × 20 × 15 = 150 cm².",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT 2025"
+   ]
+  },
+  {
+   "id": "8-math-14-002-mcq",
+   "chapterNo": 14,
+   "chapterTitle": "Area",
+   "stem": "The area of a trapezium with parallel sides a and b and height h is",
+   "options": [
+    {
+     "text": "a × b × h",
+     "distractorNote": ""
+    },
+    {
+     "text": "½ × a × b",
+     "distractorNote": ""
+    },
+    {
+     "text": "½ × h × (a + b)",
+     "distractorNote": ""
+    },
+    {
+     "text": "h × (a + b)",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "It equals the area of a rectangle of width (a + b)/2 and height h.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT 2025"
+   ]
+  },
+  {
+   "id": "8-math-14-003-mcq",
+   "chapterNo": 14,
+   "chapterTitle": "Area",
+   "stem": "Two parallelograms stand on the same base and between the same two parallel lines. Which is true?",
+   "options": [
+    {
+     "text": "They have equal areas.",
+     "distractorNote": ""
+    },
+    {
+     "text": "They have equal perimeters.",
+     "distractorNote": ""
+    },
+    {
+     "text": "They are congruent.",
+     "distractorNote": ""
+    },
+    {
+     "text": "The slanted one has more area.",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Area = base × height, and both have the same base and the same height. Their perimeters can differ.",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT 2025"
+   ]
+  }
+ ]
+}

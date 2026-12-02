@@ -51,6 +51,7 @@ const PracticeStudio = lazy(() => import("./pages/PracticeStudio"));
 const McqPractice = lazy(() => import("./pages/McqPractice"));
 const FlashcardPractice = lazy(() => import("./pages/FlashcardPractice"));
 const VivaPractice = lazy(() => import("./pages/VivaPractice"));
+const BoardQuestions = lazy(() => import("./pages/BoardQuestions"));
 
 const hasAuth = () =>
   Boolean(localStorage.getItem("kanthastSchoolToken") && localStorage.getItem("kanthastSchoolUser"));
@@ -356,6 +357,7 @@ function App() {
                     navigation switches instead of resetting back to the feed. */}
                 <Route path="/doubts" element={<DoubtsIndexRedirect />} />
                 <Route path="/doubts/ask" element={<RequireAuth><Doubts section="ask" /></RequireAuth>} />
+                <Route path="/doubts/explain" element={<RequireAuth><Doubts section="explain" /></RequireAuth>} />
                 <Route path="/doubts/class" element={<RequireAuth><Doubts section="class" /></RequireAuth>} />
                 <Route path="/doubts/mine" element={<RequireAuth><Doubts section="mine" /></RequireAuth>} />
                 <Route path="/doubts/:id" element={<RequireAuth><Doubts /></RequireAuth>} />
@@ -364,6 +366,7 @@ function App() {
                 <Route path="/practice/flashcards" element={<RequireAuth><FlashcardPractice /></RequireAuth>} />
                 <Route path="/practice/voice" element={<RequireAuth><VivaPractice /></RequireAuth>} />
                 <Route path="/practice/viva" element={<RequireAuth><VivaPractice /></RequireAuth>} />
+                <Route path="/practice/questions" element={<RequireAuth><BoardQuestions /></RequireAuth>} />
                 <Route path="/subscription" element={webOnly(<RequireAuth><SubscriptionPage /></RequireAuth>, <Navigate to="/profile" replace />)} />
                 <Route path="/adminlogin" element={<AdminGuestOnly><AdminLogin /></AdminGuestOnly>} />
                 <Route path="/admin" element={<RequireAdmin><AdminPanel /></RequireAdmin>} />

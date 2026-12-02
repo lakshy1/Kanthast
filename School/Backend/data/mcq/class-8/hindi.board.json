@@ -1,0 +1,486 @@
+{
+ "class": "8",
+ "subject": "Hindi",
+ "questions": [
+  {
+   "id": "8-hin-01-001-mcq",
+   "chapterNo": 1,
+   "chapterTitle": "मल्हार: पाठ",
+   "stem": "“वह हृदय नहीं है पत्थर है” — इस पंक्ति में हृदय के पत्थर होने से क्या तात्पर्य है? ('स्वदेश')",
+   "options": [
+    {
+     "text": "सामाजिकता से",
+     "distractorNote": ""
+    },
+    {
+     "text": "संवेदनहीनता से",
+     "distractorNote": ""
+    },
+    {
+     "text": "उदारता से",
+     "distractorNote": ""
+    },
+    {
+     "text": "नैतिकता से",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "जिस हृदय में देश के प्रति प्रेम की भावना नहीं है, वह भावशून्य और कठोर पत्थर के समान है।",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT 2025"
+   ]
+  },
+  {
+   "id": "8-hin-01-002-mcq",
+   "chapterNo": 1,
+   "chapterTitle": "मल्हार: पाठ",
+   "stem": "“हम हैं जिसके राजा-रानी” — इस पंक्ति में ‘हम’ शब्द किसके लिए आया है? ('स्वदेश')",
+   "options": [
+    {
+     "text": "देश के प्राकृतिक संसाधनों के लिए",
+     "distractorNote": ""
+    },
+    {
+     "text": "देश की शासन व्यवस्था के लिए",
+     "distractorNote": ""
+    },
+    {
+     "text": "देश के समस्त नागरिकों के लिए",
+     "distractorNote": ""
+    },
+    {
+     "text": "देश के सभी प्राणियों के लिए",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "देश की धरती पर सभी नागरिकों का समान अधिकार है, इसलिए कवि सबको देश का राजा-रानी कहता है।",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT 2025"
+   ]
+  },
+  {
+   "id": "8-hin-01-011-mcq",
+   "chapterNo": 1,
+   "chapterTitle": "मल्हार: पाठ",
+   "stem": "“अपने पाँवों पर खड़े हों” पंक्ति से क्या आशय है? ('एक आशीर्वाद')",
+   "options": [
+    {
+     "text": "बहुत ऊँचाई पर खड़े होना",
+     "distractorNote": ""
+    },
+    {
+     "text": "सहारा लेकर चलना",
+     "distractorNote": ""
+    },
+    {
+     "text": "अपनी जगह स्थिर रहना",
+     "distractorNote": ""
+    },
+    {
+     "text": "आत्मनिर्भर होना",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "अपने पाँवों पर खड़े होने का अर्थ है दूसरों पर निर्भर न रहकर स्वयं सक्षम और आत्मनिर्भर बनना।",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT 2025"
+   ]
+  },
+  {
+   "id": "8-hin-01-017-mcq",
+   "chapterNo": 1,
+   "chapterTitle": "मल्हार: पाठ",
+   "stem": "“गुरु गोविंद दोऊ खड़े, काके लागौं पाँय। बलिहारी गुरु आपने, गोविंद दियो बताय॥” — इस दोहे में किसके विषय में बताया गया है? ('कबीर के दोहे')",
+   "options": [
+    {
+     "text": "श्रम का महत्व",
+     "distractorNote": ""
+    },
+    {
+     "text": "गुरु का महत्व",
+     "distractorNote": ""
+    },
+    {
+     "text": "ज्ञान का महत्व",
+     "distractorNote": ""
+    },
+    {
+     "text": "भक्ति का महत्व",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "गुरु ही ईश्वर तक पहुँचने का मार्ग दिखाते हैं, इसलिए कबीर ने गुरु को ईश्वर से भी ऊपर माना है।",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT 2025"
+   ]
+  },
+  {
+   "id": "8-hin-01-018-mcq",
+   "chapterNo": 1,
+   "chapterTitle": "मल्हार: पाठ",
+   "stem": "“अति का भला न बोलना, अति का भला न चूप। अति का भला न बरसना, अति की भली न धूप॥” — इस दोहे का मूल संदेश क्या है? ('कबीर के दोहे')",
+   "options": [
+    {
+     "text": "हमेशा चुप रहने में ही भलाई है",
+     "distractorNote": ""
+    },
+    {
+     "text": "बारिश और धूप से बचना चाहिए",
+     "distractorNote": ""
+    },
+    {
+     "text": "हर परिस्थिति में संतुलन होना आवश्यक है",
+     "distractorNote": ""
+    },
+    {
+     "text": "हमेशा मधुर वाणी बोलनी चाहिए",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "बहुत बोलना या बहुत चुप रहना, अधिक वर्षा या अधिक धूप — हर अति हानिकारक है।",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT 2025"
+   ]
+  },
+  {
+   "id": "8-hin-01-019-mcq",
+   "chapterNo": 1,
+   "chapterTitle": "मल्हार: पाठ",
+   "stem": "“साधू ऐसा चाहिए, जैसा सूप सुभाय” — इस दोहे में ‘सूप’ किसका प्रतीक है? ('कबीर के दोहे')",
+   "options": [
+    {
+     "text": "मन की कल्पनाओं का",
+     "distractorNote": ""
+    },
+    {
+     "text": "सुख-सुविधाओं का",
+     "distractorNote": ""
+    },
+    {
+     "text": "विवेक और सूझबूझ का",
+     "distractorNote": ""
+    },
+    {
+     "text": "कठोर और क्रोधी स्वभाव का",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "सूप सार (अनाज) को रख लेता है और थोथा (भूसा) उड़ा देता है; साधु भी अच्छी बातें ग्रहण कर बुरी छोड़ देता है।",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT 2025"
+   ]
+  },
+  {
+   "id": "8-hin-01-020-mcq",
+   "chapterNo": 1,
+   "chapterTitle": "मल्हार: पाठ",
+   "stem": "“निंदक नियरे राखिए, आँगन कुटी छवाय” — इस दोहे में जीवन में किस दृष्टिकोण को अपनाने की सलाह दी गई है? ('कबीर के दोहे')",
+   "options": [
+    {
+     "text": "आलोचना से बचना चाहिए",
+     "distractorNote": ""
+    },
+    {
+     "text": "आलोचकों को दूर रखना चाहिए",
+     "distractorNote": ""
+    },
+    {
+     "text": "आलोचकों को पास रखना चाहिए",
+     "distractorNote": ""
+    },
+    {
+     "text": "आलोचकों की निंदा करनी चाहिए",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "निंदक हमारी कमियाँ बताकर बिना पानी-साबुन के हमारा स्वभाव निर्मल कर देता है।",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT 2025"
+   ]
+  },
+  {
+   "id": "8-hin-01-025-mcq",
+   "chapterNo": 1,
+   "chapterTitle": "मल्हार: पाठ",
+   "stem": "ज़मींदार को वृद्धा की झोंपड़ी हटाने की आवश्यकता क्यों लगी? ('एक टोकरी भर मिट्टी')",
+   "options": [
+    {
+     "text": "झोंपड़ी जर्जर हो चुकी थी",
+     "distractorNote": ""
+    },
+    {
+     "text": "झोंपड़ी रास्ते में बाधा थी",
+     "distractorNote": ""
+    },
+    {
+     "text": "वह अहाते का विस्तार करना चाहता था",
+     "distractorNote": ""
+    },
+    {
+     "text": "वृद्धा से उसका कोई पुराना झगड़ा था",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "झोंपड़ी उसके महल के पास थी और वह अहाता उस तक बढ़ाना चाहता था।",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT 2025"
+   ]
+  },
+  {
+   "id": "8-hin-01-026-mcq",
+   "chapterNo": 1,
+   "chapterTitle": "मल्हार: पाठ",
+   "stem": "वृद्धा ने झोंपड़ी से मिट्टी ले जाने की अनुमति कैसे माँगी? ('एक टोकरी भर मिट्टी')",
+   "options": [
+    {
+     "text": "क्रोध और झगड़ा करके",
+     "distractorNote": ""
+    },
+    {
+     "text": "अदालत से अनुमति लेकर",
+     "distractorNote": ""
+    },
+    {
+     "text": "विनती और नम्रता से",
+     "distractorNote": ""
+    },
+    {
+     "text": "चुपचाप उठाकर ले गई",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "उसने हाथ जोड़कर और गिड़गिड़ाकर ज़मींदार से आज्ञा माँगी।",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT 2025"
+   ]
+  },
+  {
+   "id": "8-hin-01-032-mcq",
+   "chapterNo": 1,
+   "chapterTitle": "मल्हार: पाठ",
+   "stem": "‘मत बाँधो’ कविता किसकी स्वतंत्रता की बात करती है? ('मत बाँधो')",
+   "options": [
+    {
+     "text": "प्रेम की",
+     "distractorNote": ""
+    },
+    {
+     "text": "शिक्षा की",
+     "distractorNote": ""
+    },
+    {
+     "text": "सपनों की",
+     "distractorNote": ""
+    },
+    {
+     "text": "अधिकारों की",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "कवयित्री ने सपनों के पंख न काटने और उनकी गति न बाँधने की बात कही है।",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT 2025"
+   ]
+  },
+  {
+   "id": "8-hin-01-033-mcq",
+   "chapterNo": 1,
+   "chapterTitle": "मल्हार: पाठ",
+   "stem": "‘मत बाँधो’ कविता का मुख्य भाव क्या है? ('मत बाँधो')",
+   "options": [
+    {
+     "text": "सपने मात्र कल्पनाएँ हैं",
+     "distractorNote": ""
+    },
+    {
+     "text": "सपनों को भूल जाना चाहिए",
+     "distractorNote": ""
+    },
+    {
+     "text": "सपनों की स्वतंत्रता बनी रहनी चाहिए",
+     "distractorNote": ""
+    },
+    {
+     "text": "सपने केवल रात में देखे जाते हैं",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "कविता में सपनों को ऊँचाई तक जाने देने और बाधा न डालने का संदेश है।",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT 2025"
+   ]
+  },
+  {
+   "id": "8-hin-01-043-mcq",
+   "chapterNo": 1,
+   "chapterTitle": "मल्हार: पाठ",
+   "stem": "‘आदमी का अनुपात’ कविता में मुख्य रूप से किन दो वस्तुओं का अनुपात दिखाया गया है? ('आदमी का अनुपात')",
+   "options": [
+    {
+     "text": "पृथ्वी और सूर्य",
+     "distractorNote": ""
+    },
+    {
+     "text": "देश और नगर",
+     "distractorNote": ""
+    },
+    {
+     "text": "घर और कमरा",
+     "distractorNote": ""
+    },
+    {
+     "text": "मानव और ब्रह्मांड",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "कवि ने ब्रह्मांड की विशालता के सामने मनुष्य की लघुता दिखाई है।",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT 2025"
+   ]
+  },
+  {
+   "id": "8-hin-01-044-mcq",
+   "chapterNo": 1,
+   "chapterTitle": "मल्हार: पाठ",
+   "stem": "कविता के अनुसार मनुष्य किन भावों में लिप्त रहता है? ('आदमी का अनुपात')",
+   "options": [
+    {
+     "text": "त्याग, ज्ञान और प्रेम में",
+     "distractorNote": ""
+    },
+    {
+     "text": "सेवा और परोपकार में",
+     "distractorNote": ""
+    },
+    {
+     "text": "ईर्ष्या, अहं, स्वार्थ और घृणा में",
+     "distractorNote": ""
+    },
+    {
+     "text": "उदारता, धर्म और न्याय में",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "इन्हीं भावों के कारण वह दूसरों से अलग होकर दीवारें खड़ी करता है।",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT 2025"
+   ]
+  },
+  {
+   "id": "8-hin-01-048-mcq",
+   "chapterNo": 1,
+   "chapterTitle": "मल्हार: पाठ",
+   "stem": "“उनके स्वप्न के उत्तराधिकारी आज हम हैं” — ‘उत्तराधिकारी’ होने से क्या अभिप्राय है? ('तरुण के स्वप्न')",
+   "options": [
+    {
+     "text": "हमें उनके स्वप्नों को संजोकर रखना है",
+     "distractorNote": ""
+    },
+    {
+     "text": "हमें भी उनकी तरह स्वप्न देखने का अधिकार है",
+     "distractorNote": ""
+    },
+    {
+     "text": "उनके स्वप्नों को पूरा करने के लिए हमें ही कर्म करना है",
+     "distractorNote": ""
+    },
+    {
+     "text": "उनके स्वप्नों पर चर्चा करने का दायित्व हमारा ही है",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "उत्तराधिकारी पर पूर्वजों के कार्य को आगे बढ़ाने का दायित्व होता है।",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT 2025"
+   ]
+  },
+  {
+   "id": "8-hin-01-049-mcq",
+   "chapterNo": 1,
+   "chapterTitle": "मल्हार: पाठ",
+   "stem": "सुभाषचंद्र बोस के अनुसार स्वाधीन राष्ट्र का स्वप्न किससे साकार होगा? ('तरुण के स्वप्न')",
+   "options": [
+    {
+     "text": "आर्थिक असमानता से",
+     "distractorNote": ""
+    },
+    {
+     "text": "स्त्री-पुरुष के भिन्न अधिकारों से",
+     "distractorNote": ""
+    },
+    {
+     "text": "श्रम और कर्म की मर्यादा से",
+     "distractorNote": ""
+    },
+    {
+     "text": "जातिभेद से",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "उनके अनुसार जिस समाज में श्रम और कर्म की पूरी मर्यादा होगी, वही आदर्श राष्ट्र बनेगा।",
+   "keyConcept": "",
+   "difficulty": 2,
+   "tags": [
+    "board",
+    "NCERT 2025"
+   ]
+  }
+ ]
+}

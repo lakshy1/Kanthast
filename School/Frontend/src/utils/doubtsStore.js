@@ -322,7 +322,7 @@ export function setAskSessionMessages(sessionId, messages) {
   persistStore();
 }
 
-const VALID_SECTIONS = new Set(["class", "ask", "mine"]);
+const VALID_SECTIONS = new Set(["class", "ask", "explain", "mine"]);
 
 export function setLastDoubtsSection(section) {
   if (!VALID_SECTIONS.has(section)) return;

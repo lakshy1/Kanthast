@@ -3,33 +3,54 @@
 import McqQuestion from "../models/McqQuestion.js";
 import McqSession from "../models/McqSession.js";
 import McqProgress from "../models/McqProgress.js";
+import fs from "node:fs";
+import path from "node:path";
+import { fileURLToPath } from "node:url";
 import { CLASS_10_MCQ_QUESTIONS } from "../data/class10McqSeed.js";
 
-// Ensure questions are synced safely without duplicates
-let mcqSeedPromise = null;
-async function ensureSeedQuestions() {
-  if (mcqSeedPromise) return mcqSeedPromise;
-
-  mcqSeedPromise = (async () => {
-    try {
-      const existing = await McqQuestion.find({ schoolClass: "10" }).select("stem").lean();
-      const seen = new Set(existing.map((q) => String(q.stem || "").trim().toLowerCase()));
-      const missing = (CLASS_10_MCQ_QUESTIONS || []).filter(
-        (q) => !seen.has(String(q.stem || "").trim().toLowerCase())
-      );
-      if (missing.length > 0) {
-        await McqQuestion.insertMany(missing);
-        console.log(`Auto-synced ${missing.length} Class X MCQ questions`);
-      }
-    } catch (err) {
-      console.error("Auto-seed error in Mcq controller:", err);
-    } finally {
-      mcqSeedPromise = null;
+// The question bank ships with the code: the old Class X seed plus data/mcq/class-<n>/*.json (see scripts/mcq-bank.mjs).
+// Once per process it is written into the collection: new questions are added, edited ones updated (matched by
+// class, subject and stem), and bank questions that left the files are unpublished.
+const BANK_DIR = fileURLToPath(new URL("../data/mcq/", import.meta.url));
+export function bankQuestions() {
+  const out = (CLASS_10_MCQ_QUESTIONS || []).map((q) => ({ ...q, createdBy: "seed" }));
+  const files = fs.existsSync(BANK_DIR) ? fs.readdirSync(BANK_DIR, { recursive: true }).filter((f) => f.endsWith(".json")) : [];
+  for (const file of files) {
+    const data = JSON.parse(fs.readFileSync(path.join(BANK_DIR, file), "utf8"));
+    for (const q of data.questions || []) {
+      out.push({
+        schoolClass: String(data.class), subject: data.subject, chapterNo: q.chapterNo, chapterTitle: q.chapterTitle,
+        topicNo: q.topicNo ?? null, topicTitle: q.topicTitle || "", stem: q.stem.trim(), options: q.options,
+        correctIndex: q.correctIndex, explanation: q.explanation, keyConcept: q.keyConcept || "",
+        difficulty: q.difficulty || 2, tags: q.tags || [], isPublished: true, createdBy: "bank",
+      });
     }
-  })();
-
-  return mcqSeedPromise;
+  }
+  return out;
 }
+
+let synced = null;
+function ensureSeedQuestions() {
+  synced ||= (async () => {
+    const all = bankQuestions();
+    const key = (q) => `${q.schoolClass}|${q.subject}|${String(q.stem).trim().toLowerCase()}`;
+    const unique = [...new Map(all.map((q) => [key(q), q])).values()];
+    await McqQuestion.bulkWrite(
+      unique.map((q) => ({ updateOne: { filter: { schoolClass: q.schoolClass, subject: q.subject, stem: q.stem }, update: { $set: q }, upsert: true } })),
+      { ordered: false }
+    );
+    const keep = new Set(unique.map(key));
+    const stale = (await McqQuestion.find({ createdBy: "bank", isPublished: true }).select("schoolClass subject stem").lean()).filter((q) => !keep.has(key(q)));
+    if (stale.length) await McqQuestion.updateMany({ _id: { $in: stale.map((q) => q._id) } }, { isPublished: false });
+  })().catch((err) => {
+    synced = null; // try again on the next request
+    console.error("MCQ bank sync failed:", err);
+  });
+  return synced;
+}
+
+const CLASSES = ["8", "9", "10"];
+const classOf = (value) => (CLASSES.includes(String(value)) ? String(value) : "10");
 
 // ── helpers ──────────────────────────────────────────────────────────────────
 
@@ -54,6 +75,7 @@ function safeQuestion(q, shuffleSeed) {
     topicNo: q.topicNo,
     topicTitle: q.topicTitle,
     difficulty: q.difficulty,
+    source: q.tags?.[0] === "board" ? q.tags[1] || "" : "", // e.g. "CBSE Board 2025"
     shuffleSeed, // the index permutation: opts[0] = original options[shuffleSeed[0]]
   };
 }
@@ -71,13 +93,8 @@ function shuffleIndices() {
 // ── GET /api/v1/mcq/subjects?class=10 ────────────────────────────────────────
 // Lists subjects that have published questions for a given class.
 export const getSubjects = async (req, res) => {
-  let { class: schoolClass = "10" } = req.query;
+  const schoolClass = classOf(req.query.class);
   await ensureSeedQuestions();
-
-  // If requested class has no questions yet, default to Class 10 so content is always accessible
-  if (schoolClass !== "10") {
-    schoolClass = "10";
-  }
 
   try {
     const subjects = await McqQuestion.distinct("subject", {
@@ -108,28 +125,26 @@ export const getSubjects = async (req, res) => {
 
 // ── GET /api/v1/mcq/chapters?class=10&subject=Science ────────────────────────
 export const getChapters = async (req, res) => {
-  let { class: schoolClass = "10", subject } = req.query;
+  const schoolClass = classOf(req.query.class);
+  const { subject } = req.query;
   if (!subject) return fail(res, 400, "subject is required");
   await ensureSeedQuestions();
-
-  if (schoolClass !== "10") {
-    schoolClass = "10";
-  }
 
   try {
     const rows = await McqQuestion.aggregate([
       { $match: { schoolClass, subject, isPublished: true } },
       {
         $group: {
-          _id: { chapterNo: "$chapterNo", chapterTitle: "$chapterTitle" },
+          _id: "$chapterNo",
+          chapterTitle: { $last: "$chapterTitle" },
           questionCount: { $sum: 1 },
         },
       },
-      { $sort: { "_id.chapterNo": 1 } },
+      { $sort: { _id: 1 } },
     ]);
     const chapters = rows.map((r) => ({
-      chapterNo: r._id.chapterNo,
-      chapterTitle: r._id.chapterTitle,
+      chapterNo: r._id,
+      chapterTitle: r.chapterTitle,
       questionCount: r.questionCount,
     }));
     return res.json({ success: true, chapters });
@@ -143,8 +158,8 @@ export const getChapters = async (req, res) => {
 // Returns the first question (with shuffled options) + session id.
 export const startSession = async (req, res) => {
   const userId = req.user._id;
+  const schoolClass = classOf(req.body.class);
   let {
-    class: schoolClass = "10",
     subject,
     chapterNo,
     mode = "practice",
@@ -153,11 +168,6 @@ export const startSession = async (req, res) => {
   } = req.body;
 
   if (!subject) return fail(res, 400, "subject is required");
-
-  // Practice tests are currently live for Class X — allow all enrolled students to access
-  if (schoolClass !== "10") {
-    schoolClass = "10";
-  }
 
   await ensureSeedQuestions();
 

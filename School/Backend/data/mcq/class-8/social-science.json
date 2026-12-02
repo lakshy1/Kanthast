@@ -1,0 +1,5197 @@
+{
+ "class": "8",
+ "subject": "Social Science",
+ "questions": [
+  {
+   "id": "8-sst-mcq-01-001",
+   "chapterNo": 1,
+   "chapterTitle": "Natural Resources and Their Use",
+   "topicTitle": "Resources and Nature",
+   "stem": "An element of Nature becomes a 'resource' when",
+   "options": [
+    {
+     "text": "humans use it for sustenance or to make new things",
+     "distractorNote": ""
+    },
+    {
+     "text": "it is found in large quantity on Earth",
+     "distractorNote": "Quantity does not matter; a plentiful but unused element is not yet a resource."
+    },
+    {
+     "text": "it is protected by law from being used",
+     "distractorNote": "Protection is about conservation; a resource is defined by human use."
+    },
+    {
+     "text": "it forms naturally without human effort",
+     "distractorNote": "Everything in Nature forms naturally; use makes it a resource."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Trees, water or minerals become resources only when people use them for living or for making things.",
+   "keyConcept": "Nature turns into a resource through human use.",
+   "difficulty": 1
+  },
+  {
+   "id": "8-sst-mcq-01-002",
+   "chapterNo": 1,
+   "chapterTitle": "Natural Resources and Their Use",
+   "topicTitle": "Resources and Nature",
+   "stem": "Which set of conditions must an entity meet to be called a resource?",
+   "options": [
+    {
+     "text": "Renewable, plentiful and found within the country",
+     "distractorNote": "Renewability is a way to classify resources, not a condition for being one."
+    },
+    {
+     "text": "Technologically accessible, economically feasible and culturally acceptable",
+     "distractorNote": ""
+    },
+    {
+     "text": "Owned by the government, taxed and traded",
+     "distractorNote": "Ownership and tax are not the tests in the chapter."
+    },
+    {
+     "text": "Visible, portable and found on land",
+     "distractorNote": "Many resources, such as groundwater or sunlight, fail these tests yet are resources."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "An entity is a resource only if we have the technology to reach it, it is affordable to use, and the society accepts its use.",
+   "keyConcept": "Resource = technology + economy + culture.",
+   "difficulty": 2
+  },
+  {
+   "id": "8-sst-mcq-01-003",
+   "chapterNo": 1,
+   "chapterTitle": "Natural Resources and Their Use",
+   "topicTitle": "Categories of resources",
+   "stem": "Air, water, food and soil are grouped as resources that are",
+   "options": [
+    {
+     "text": "used mainly for energy",
+     "distractorNote": "Energy resources are coal, petroleum, sunlight and wind."
+    },
+    {
+     "text": "used for making materials",
+     "distractorNote": "Material resources are wood, marble, coal or gold used to make objects."
+    },
+    {
+     "text": "essential for life",
+     "distractorNote": ""
+    },
+    {
+     "text": "found only in non-renewable form",
+     "distractorNote": "Air and water are renewable; this is a different classification."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "Categorising by use, air, water, food and soil sustain life itself.",
+   "keyConcept": "Resources can be classed by use: life, materials, energy.",
+   "difficulty": 1
+  },
+  {
+   "id": "8-sst-mcq-01-004",
+   "chapterNo": 1,
+   "chapterTitle": "Natural Resources and Their Use",
+   "topicTitle": "Categories of resources",
+   "stem": "Which pair consists of resources used mainly for energy?",
+   "options": [
+    {
+     "text": "Marble and gold",
+     "distractorNote": "These are used as materials to make objects."
+    },
+    {
+     "text": "Soil and food",
+     "distractorNote": "These are essential for life, not energy resources."
+    },
+    {
+     "text": "Iron and copper",
+     "distractorNote": "These are metals used for materials."
+    },
+    {
+     "text": "Petroleum and natural gas",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Coal, petroleum, natural gas, flowing water, sunlight and wind are energy resources; marble, gold, iron and copper are material resources.",
+   "keyConcept": "Energy resources power machines and homes.",
+   "difficulty": 2
+  },
+  {
+   "id": "8-sst-mcq-01-005",
+   "chapterNo": 1,
+   "chapterTitle": "Natural Resources and Their Use",
+   "topicTitle": "Renewable and non-renewable",
+   "stem": "Which of these is a non-renewable resource?",
+   "options": [
+    {
+     "text": "Coal",
+     "distractorNote": ""
+    },
+    {
+     "text": "Wind",
+     "distractorNote": "Wind is renewed continuously."
+    },
+    {
+     "text": "Flowing water",
+     "distractorNote": "Water is renewed by the water cycle."
+    },
+    {
+     "text": "Sunlight",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Coal forms over a very long time and cannot be replaced at the rate we use it.",
+   "keyConcept": "Fossil fuels and minerals do not renew within human timescales.",
+   "difficulty": 1
+  },
+  {
+   "id": "8-sst-mcq-01-006",
+   "chapterNo": 1,
+   "chapterTitle": "Natural Resources and Their Use",
+   "topicTitle": "Renewable and non-renewable",
+   "stem": "A forest is usually called a renewable resource. It can still be 'lost' for practical purposes when",
+   "options": [
+    {
+     "text": "rain falls in the forest throughout the year",
+     "distractorNote": "Rain helps regrowth and does not harm renewability."
+    },
+    {
+     "text": "trees are cut faster than the forest can regrow",
+     "distractorNote": ""
+    },
+    {
+     "text": "only a few trees are cut and others are planted",
+     "distractorNote": "Limited cutting with replanting keeps the forest renewable."
+    },
+    {
+     "text": "the forest is protected as a sacred grove",
+     "distractorNote": "Protection allows the forest to regenerate."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "A resource stays renewable only while Nature's rhythm of restoration and regeneration is not disturbed; using it faster than it renews makes it effectively non-renewable.",
+   "keyConcept": "Renewable only if use is slower than regeneration.",
+   "difficulty": 2
+  },
+  {
+   "id": "8-sst-mcq-01-007",
+   "chapterNo": 1,
+   "chapterTitle": "Natural Resources and Their Use",
+   "topicTitle": "Ecosystem functions and services",
+   "stem": "A forest filters water and holds soil in place. When people benefit from this, these functions are called",
+   "options": [
+    {
+     "text": "natural disasters",
+     "distractorNote": "Disasters harm people; this describes benefits."
+    },
+    {
+     "text": "resource curses",
+     "distractorNote": "The curse is about slow growth in resource-rich regions."
+    },
+    {
+     "text": "ecosystem services",
+     "distractorNote": ""
+    },
+    {
+     "text": "renewable resources",
+     "distractorNote": "That term classifies resources, not benefits from ecosystem working."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "Ecosystem functions are Nature's inherent workings; when humans gain from them, they are ecosystem services.",
+   "keyConcept": "Function is Nature's work; service is the human benefit.",
+   "difficulty": 2
+  },
+  {
+   "id": "8-sst-mcq-01-008",
+   "chapterNo": 1,
+   "chapterTitle": "Natural Resources and Their Use",
+   "topicTitle": "Ecosystem functions and services",
+   "stem": "Which of these is an ecosystem service for farmers?",
+   "options": [
+    {
+     "text": "A tractor ploughing the field",
+     "distractorNote": "This is human technology, not an ecosystem function."
+    },
+    {
+     "text": "A canal built by the government",
+     "distractorNote": "This is a human-made structure."
+    },
+    {
+     "text": "A chemical pesticide killing pests",
+     "distractorNote": "This is a human input, not Nature's own working."
+    },
+    {
+     "text": "Bees and birds pollinating crops",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Pollinators are part of the ecosystem; their work helps crops produce fruit and seed.",
+   "keyConcept": "Pollination is a service provided by ecosystems.",
+   "difficulty": 2
+  },
+  {
+   "id": "8-sst-mcq-01-009",
+   "chapterNo": 1,
+   "chapterTitle": "Natural Resources and Their Use",
+   "topicTitle": "Distribution of resources",
+   "stem": "Which statement best shows why sharing a river can cause conflict between regions?",
+   "options": [
+    {
+     "text": "Rivers flow across political boundaries, so use upstream affects those downstream",
+     "distractorNote": ""
+    },
+    {
+     "text": "Rivers belong only to the region where they begin",
+     "distractorNote": "Rivers do not respect political boundaries; no one region owns them."
+    },
+    {
+     "text": "Rivers have the same flow everywhere along the course",
+     "distractorNote": "Flow differs; the dispute arises because one user's share changes another's."
+    },
+    {
+     "text": "Rivers are non-renewable and can be exhausted by one state",
+     "distractorNote": "Rivers are renewable; the issue is sharing, not exhaustion of the resource itself."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Nature ignores political boundaries, so the Kaveri among Karnataka, Tamil Nadu, Kerala and Puducherry needed negotiation.",
+   "keyConcept": "Shared resources need negotiated sharing.",
+   "difficulty": 3
+  },
+  {
+   "id": "8-sst-mcq-01-010",
+   "chapterNo": 1,
+   "chapterTitle": "Natural Resources and Their Use",
+   "topicTitle": "Distribution of resources",
+   "stem": "Which statement about the distribution of natural resources is correct?",
+   "options": [
+    {
+     "text": "They are spread equally over every region",
+     "distractorNote": "Coal, oil, iron ore and bauxite are found only in specific regions."
+    },
+    {
+     "text": "They are unevenly distributed, which shapes settlements, jobs and trade",
+     "distractorNote": ""
+    },
+    {
+     "text": "They affect only the countries that export them",
+     "distractorNote": "They affect settlements, employment and trade everywhere."
+    },
+    {
+     "text": "They have no link with where people settle",
+     "distractorNote": "Townships grow around mines and industries."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Uneven distribution shapes where people live, the work available, trade patterns and relations between countries.",
+   "keyConcept": "Resource location shapes human life and trade.",
+   "difficulty": 2
+  },
+  {
+   "id": "8-sst-mcq-01-011",
+   "chapterNo": 1,
+   "chapterTitle": "Natural Resources and Their Use",
+   "topicTitle": "Natural resource curse",
+   "stem": "The 'natural resource curse' refers to regions that",
+   "options": [
+    {
+     "text": "have run out of all their resources",
+     "distractorNote": "The curse is about plenty, not exhaustion."
+    },
+    {
+     "text": "sell resources at very high prices and grow fast",
+     "distractorNote": "That is the opposite of the curse."
+    },
+    {
+     "text": "are rich in resources but grow slowly because they cannot build industries around them",
+     "distractorNote": ""
+    },
+    {
+     "text": "are cursed by the loss of renewable resources",
+     "distractorNote": "It is an economic paradox, not about renewability."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "Also called the paradox of plenty: without industries that make higher-value products, resource wealth does not turn into growth.",
+   "keyConcept": "Resources alone do not ensure growth; industry and governance matter.",
+   "difficulty": 3
+  },
+  {
+   "id": "8-sst-mcq-01-012",
+   "chapterNo": 1,
+   "chapterTitle": "Natural Resources and Their Use",
+   "topicTitle": "Natural resource curse",
+   "stem": "India has generally avoided the resource curse mainly because it",
+   "options": [
+    {
+     "text": "stopped using minerals and fuels",
+     "distractorNote": "India continues to use them."
+    },
+    {
+     "text": "exported all raw materials unprocessed",
+     "distractorNote": "Exporting only raw materials is what leads to the curse."
+    },
+    {
+     "text": "has no coal or iron ore",
+     "distractorNote": "India has coal, iron ore and bauxite."
+    },
+    {
+     "text": "invested in industries that turn resources into products for growing needs",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Building industries to convert resources into higher-value goods has helped India avoid the paradox of plenty.",
+   "keyConcept": "Value addition prevents the resource curse.",
+   "difficulty": 3
+  },
+  {
+   "id": "8-sst-mcq-01-013",
+   "chapterNo": 1,
+   "chapterTitle": "Natural Resources and Their Use",
+   "topicTitle": "Over-exploitation: Punjab",
+   "stem": "Why did groundwater in Punjab fall to levels that are inaccessible in many areas?",
+   "options": [
+    {
+     "text": "High-yielding wheat and paddy needed much water, and free power encouraged over-pumping",
+     "distractorNote": ""
+    },
+    {
+     "text": "Rivers in Punjab dried up because of earthquakes",
+     "distractorNote": "The text links it to farming and pumping."
+    },
+    {
+     "text": "Farmers shifted to organic farming that needs more water",
+     "distractorNote": "Organic farming was Sikkim's route; the Punjab shift was to chemical-heavy HYV crops."
+    },
+    {
+     "text": "Groundwater was sold to other countries",
+     "distractorNote": "No such trade is described; the cause was irrigation demand."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "From the 1960s water-hungry HYV crops and free electricity led to over-pumping; about 80% of Punjab is classed over-exploited.",
+   "keyConcept": "Over-extraction of groundwater harms long-term food security.",
+   "difficulty": 2
+  },
+  {
+   "id": "8-sst-mcq-01-014",
+   "chapterNo": 1,
+   "chapterTitle": "Natural Resources and Their Use",
+   "topicTitle": "Over-exploitation: Punjab",
+   "stem": "The case of Punjab shows that",
+   "options": [
+    {
+     "text": "chemicals in groundwater are harmless to health",
+     "distractorNote": "The text notes chemicals in groundwater cause health hazards."
+    },
+    {
+     "text": "short-term food security can come at the cost of long-term resource damage",
+     "distractorNote": ""
+    },
+    {
+     "text": "groundwater is a non-renewable resource everywhere",
+     "distractorNote": "The issue was use faster than recharge."
+    },
+    {
+     "text": "high-yielding crops need less water than traditional crops",
+     "distractorNote": "They needed more water."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Food security was secured but at the cost of falling water tables and chemical contamination, and the effects will take effort to heal.",
+   "keyConcept": "Unsustainable use trades the future for the present.",
+   "difficulty": 3
+  },
+  {
+   "id": "8-sst-mcq-01-015",
+   "chapterNo": 1,
+   "chapterTitle": "Natural Resources and Their Use",
+   "topicTitle": "Sikkim: organic farming",
+   "stem": "Sikkim became India's first fully organic state when all its farmland was certified organic in",
+   "options": [
+    {
+     "text": "2006",
+     "distractorNote": "Farmers began switching earlier, but certification of all land came later."
+    },
+    {
+     "text": "1996",
+     "distractorNote": "Too early; the policy was announced much later."
+    },
+    {
+     "text": "2016",
+     "distractorNote": ""
+    },
+    {
+     "text": "2026",
+     "distractorNote": "This is in the future."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "After the state policy to promote organic farming, all of Sikkim's farmland was certified organic in 2016.",
+   "keyConcept": "Sikkim shows a state-wide shift to organic farming is possible.",
+   "difficulty": 1
+  },
+  {
+   "id": "8-sst-mcq-01-016",
+   "chapterNo": 1,
+   "chapterTitle": "Natural Resources and Their Use",
+   "topicTitle": "Sikkim: organic farming",
+   "stem": "What happened to yields when Sikkim's farmers first switched to organic methods?",
+   "options": [
+    {
+     "text": "Yields rose sharply in the first year",
+     "distractorNote": "The text says they fell at first."
+    },
+    {
+     "text": "Yields stayed high but biodiversity fell",
+     "distractorNote": "Biodiversity flourished, with insects and birds returning."
+    },
+    {
+     "text": "Farms stopped producing for good",
+     "distractorNote": "After about five years farms thrived."
+    },
+    {
+     "text": "Yields fell at first while the soil recovered, then farms thrived after about five years",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Compost, neem and garlic pest repellents and multi-cropping let the soil recover; insects and birds returned and tourism grew.",
+   "keyConcept": "Sustainable practices may cost short-term yield but pay off.",
+   "difficulty": 2
+  },
+  {
+   "id": "8-sst-mcq-01-017",
+   "chapterNo": 1,
+   "chapterTitle": "Natural Resources and Their Use",
+   "topicTitle": "Pollution and sustainable choices",
+   "stem": "Cement production is considered highly polluting mainly because it",
+   "options": [
+    {
+     "text": "releases fine dust that harms lungs, settles on leaves and pollutes soil and water",
+     "distractorNote": ""
+    },
+    {
+     "text": "uses sunlight to bake the cement",
+     "distractorNote": "Production uses fuels; sunlight is not the problem."
+    },
+    {
+     "text": "makes the soil more fertile",
+     "distractorNote": "The dust lowers plant yields."
+    },
+    {
+     "text": "creates large amounts of liquid waste only",
+     "distractorNote": "The main problem described is fine dust."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "The Central Pollution Control Board has issued guidelines, and alternatives such as stone, mud and recycled plastic are being tried.",
+   "keyConcept": "Industrial dust damages health and crops.",
+   "difficulty": 2
+  },
+  {
+   "id": "8-sst-mcq-01-018",
+   "chapterNo": 1,
+   "chapterTitle": "Natural Resources and Their Use",
+   "topicTitle": "Renewable energy",
+   "stem": "The International Solar Alliance, a coalition of sunshine-rich countries, was launched in 2015 by India and",
+   "options": [
+    {
+     "text": "Germany",
+     "distractorNote": "Germany is not the co-founding country."
+    },
+    {
+     "text": "France",
+     "distractorNote": ""
+    },
+    {
+     "text": "Japan",
+     "distractorNote": "Japan is not the co-founding country."
+    },
+    {
+     "text": "Australia",
+     "distractorNote": "Australia is not the co-founding country."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "India and France launched the ISA to harness solar power; the Bhadla Solar Park symbolises India's solar ambitions.",
+   "keyConcept": "India leads global cooperation on solar power.",
+   "difficulty": 2
+  },
+  {
+   "id": "8-sst-mcq-01-019",
+   "chapterNo": 1,
+   "chapterTitle": "Natural Resources and Their Use",
+   "topicTitle": "Resource use",
+   "stem": "Assertion (A): A resource that is renewable today can become non-renewable tomorrow.\nReason (R): Using it faster than Nature can restore it breaks its regeneration cycle.",
+   "options": [
+    {
+     "text": "Both A and R are true, and R is the correct explanation of A.",
+     "distractorNote": ""
+    },
+    {
+     "text": "Both A and R are true, but R is not the correct explanation of A.",
+     "distractorNote": "R is not just true; it is exactly why A holds."
+    },
+    {
+     "text": "A is true, but R is false.",
+     "distractorNote": "R is true: it is the reason behind A."
+    },
+    {
+     "text": "A is false, but R is true.",
+     "distractorNote": "A is true, as shown by groundwater and forests."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Renewal depends on the rate of use; faster use than regeneration depletes the resource, so R correctly explains A.",
+   "keyConcept": "Renewability depends on the rate of use.",
+   "difficulty": 3
+  },
+  {
+   "id": "8-sst-mcq-01-020",
+   "chapterNo": 1,
+   "chapterTitle": "Natural Resources and Their Use",
+   "topicTitle": "Resource distribution and culture",
+   "stem": "Offering water to the Sun and protecting sacred groves are examples of",
+   "options": [
+    {
+     "text": "methods of exploiting non-renewable resources",
+     "distractorNote": "They protect and respect Nature rather than exploit it."
+    },
+    {
+     "text": "signs of the natural resource curse",
+     "distractorNote": "The curse is an economic idea, not a cultural one."
+    },
+    {
+     "text": "cultural practices that reflect respect for Nature",
+     "distractorNote": ""
+    },
+    {
+     "text": "industrial waste treatment methods",
+     "distractorNote": "They are traditional beliefs, not treatment technology."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "Such practices show gratitude and mindfulness in using natural resources.",
+   "keyConcept": "Traditional practices can support sustainable use.",
+   "difficulty": 3
+  },
+  {
+   "id": "8-sst-mcq-02-001",
+   "chapterNo": 2,
+   "chapterTitle": "Reshaping India's Political Map",
+   "topicTitle": "Delhi Sultanate",
+   "stem": "Which title did Ala-ud-din Khilji take on his coins?",
+   "options": [
+    {
+     "text": "Chhatrapati",
+     "distractorNote": "This is the title of Shivaji."
+    },
+    {
+     "text": "Shah Jahan",
+     "distractorNote": "This is a later Mughal emperor's name."
+    },
+    {
+     "text": "Sulh-i-kul",
+     "distractorNote": "This is Akbar's policy of peace with all, not a title."
+    },
+    {
+     "text": "Sikander Sani, the second Alexander",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "By calling himself the second Alexander he claimed a world conqueror's glory.",
+   "keyConcept": "Ala-ud-din's coins proclaimed his conquests.",
+   "difficulty": 1
+  },
+  {
+   "id": "8-sst-mcq-02-002",
+   "chapterNo": 2,
+   "chapterTitle": "Reshaping India's Political Map",
+   "topicTitle": "Delhi Sultanate",
+   "stem": "Muhammad bin Tughlaq's plans failed largely because",
+   "options": [
+    {
+     "text": "bold ideas such as shifting the capital and token coins were poorly executed",
+     "distractorNote": ""
+    },
+    {
+     "text": "he refused to try any new idea",
+     "distractorNote": "He tried several bold ideas."
+    },
+    {
+     "text": "he lost every battle against the Mongols",
+     "distractorNote": "His failures are attributed to the execution of his plans."
+    },
+    {
+     "text": "he gave up the throne early in life",
+     "distractorNote": "The text links failures to the plans, not to abdication."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Moving the capital to Daulatabad caused great suffering, and copper token coins led to forgery and confusion in trade.",
+   "keyConcept": "Ambitious plans fail without careful execution.",
+   "difficulty": 2
+  },
+  {
+   "id": "8-sst-mcq-02-003",
+   "chapterNo": 2,
+   "chapterTitle": "Reshaping India's Political Map",
+   "topicTitle": "Delhi Sultanate",
+   "stem": "In Muhammad bin Tughlaq's token currency experiment, copper coins were declared to have the value of",
+   "options": [
+    {
+     "text": "iron nails",
+     "distractorNote": "No such value was set."
+    },
+    {
+     "text": "silver or gold coins",
+     "distractorNote": ""
+    },
+    {
+     "text": "grain by weight",
+     "distractorNote": "The value was tied to metal coins."
+    },
+    {
+     "text": "land revenue receipts",
+     "distractorNote": "Coins were not tied to revenue receipts."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "People forged the copper tokens, trade was confused and the economy declined.",
+   "keyConcept": "Token money needs trust and control.",
+   "difficulty": 2
+  },
+  {
+   "id": "8-sst-mcq-02-004",
+   "chapterNo": 2,
+   "chapterTitle": "Reshaping India's Political Map",
+   "topicTitle": "Resisting the Sultanate",
+   "stem": "The confederacy of over 75 Telugu chieftains that drove the Sultanate's army out of Warangal was led by the",
+   "options": [
+    {
+     "text": "Eastern Gangas",
+     "distractorNote": "They resisted from Kalinga in the east, under Narasimhadeva I."
+    },
+    {
+     "text": "Ahoms",
+     "distractorNote": "The Ahoms were in the Brahmaputra valley."
+    },
+    {
+     "text": "Musunuri Nayakas",
+     "distractorNote": ""
+    },
+    {
+     "text": "Marathas",
+     "distractorNote": "The Marathas rose much later."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "The Musunuri Nayakas expelled Muhammad bin Tughlaq's army from Warangal in the 1330s.",
+   "keyConcept": "Regional powers resisted the Delhi Sultanate.",
+   "difficulty": 2
+  },
+  {
+   "id": "8-sst-mcq-02-005",
+   "chapterNo": 2,
+   "chapterTitle": "Reshaping India's Political Map",
+   "topicTitle": "Resisting the Sultanate",
+   "stem": "Narasimhadeva I of the Eastern Gangas is remembered for repelling Sultanate attacks and for building the",
+   "options": [
+    {
+     "text": "Vitthala temple at Hampi",
+     "distractorNote": "Hampi is in Vijayanagara."
+    },
+    {
+     "text": "Gurudwara Sis Ganj Sahib",
+     "distractorNote": "This marks Guru Tegh Bahadur's martyrdom in Delhi."
+    },
+    {
+     "text": "Fatehpur Sikri palace",
+     "distractorNote": "This was built by Akbar."
+    },
+    {
+     "text": "Sun temple at Konark",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "The Eastern Gangas of Kalinga held out against the Sultanate and built the Konark Sun temple.",
+   "keyConcept": "Konark is a legacy of the Eastern Gangas.",
+   "difficulty": 2
+  },
+  {
+   "id": "8-sst-mcq-02-006",
+   "chapterNo": 2,
+   "chapterTitle": "Reshaping India's Political Map",
+   "topicTitle": "Vijayanagara Empire",
+   "stem": "Who founded the Vijayanagara Empire in the 14th century?",
+   "options": [
+    {
+     "text": "Harihara and Bukka",
+     "distractorNote": ""
+    },
+    {
+     "text": "Krishnadevaraya",
+     "distractorNote": "He was the greatest ruler, not the founder."
+    },
+    {
+     "text": "Lachit Borphukan",
+     "distractorNote": "He was an Ahom commander."
+    },
+    {
+     "text": "Malik Kafur",
+     "distractorNote": "He was Ala-ud-din's general."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Harihara and Bukka, former governors under Muhammad bin Tughlaq, rejected Delhi's authority; their capital was Hampi.",
+   "keyConcept": "Vijayanagara began as a breakaway from the Sultanate.",
+   "difficulty": 1
+  },
+  {
+   "id": "8-sst-mcq-02-007",
+   "chapterNo": 2,
+   "chapterTitle": "Reshaping India's Political Map",
+   "topicTitle": "Vijayanagara Empire",
+   "stem": "Krishnadevaraya, who took Vijayanagara to its peak, wrote the Telugu epic",
+   "options": [
+    {
+     "text": "Razmnama",
+     "distractorNote": "This is the Persian translation of the Mahabharata."
+    },
+    {
+     "text": "Amuktamalyada",
+     "distractorNote": ""
+    },
+    {
+     "text": "Panchatantra",
+     "distractorNote": "This is an ancient collection of stories."
+    },
+    {
+     "text": "Ramcharitmanas",
+     "distractorNote": "This is a Hindi epic by Tulsidas."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "He patronised Sanskrit, Telugu and Kannada poets and wrote Amuktamalyada himself.",
+   "keyConcept": "Krishnadevaraya was both ruler and poet.",
+   "difficulty": 2
+  },
+  {
+   "id": "8-sst-mcq-02-008",
+   "chapterNo": 2,
+   "chapterTitle": "Reshaping India's Political Map",
+   "topicTitle": "Vijayanagara Empire",
+   "stem": "The Vijayanagara Empire was defeated by the Deccan Sultanates in the Battle of",
+   "options": [
+    {
+     "text": "Saraighat",
+     "distractorNote": "This was the Ahom victory over the Mughals."
+    },
+    {
+     "text": "Panipat",
+     "distractorNote": "The Panipat battles were fought in the north."
+    },
+    {
+     "text": "Talikota",
+     "distractorNote": ""
+    },
+    {
+     "text": "Colachel",
+     "distractorNote": "This was Travancore's victory over the Dutch."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "After Talikota in 1565, Hampi was sacked and the empire broke into Nayaka states.",
+   "keyConcept": "Talikota (1565) ended Vijayanagara's power.",
+   "difficulty": 2
+  },
+  {
+   "id": "8-sst-mcq-02-009",
+   "chapterNo": 2,
+   "chapterTitle": "Reshaping India's Political Map",
+   "topicTitle": "Ahom Kingdom",
+   "stem": "The Ahom commander who defeated a larger Mughal force at Saraighat in 1671 was",
+   "options": [
+    {
+     "text": "Harihara",
+     "distractorNote": ""
+    },
+    {
+     "text": "Shivaji",
+     "distractorNote": "He was a Maratha ruler."
+    },
+    {
+     "text": "Mir Jafar",
+     "distractorNote": "He is linked with Plassey."
+    },
+    {
+     "text": "Lachit Borphukan",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "With about 10,000 men he used his knowledge of the Brahmaputra and the terrain to defeat about 30,000 Mughals.",
+   "keyConcept": "Local knowledge can defeat larger forces.",
+   "difficulty": 1
+  },
+  {
+   "id": "8-sst-mcq-02-010",
+   "chapterNo": 2,
+   "chapterTitle": "Reshaping India's Political Map",
+   "topicTitle": "Ahom Kingdom",
+   "stem": "Under the Ahom paik system, every able-bodied man had to",
+   "options": [
+    {
+     "text": "give labour or military service to the state in return for land rights",
+     "distractorNote": ""
+    },
+    {
+     "text": "pay all his income as tax to the king",
+     "distractorNote": "Service, not money, was the duty."
+    },
+    {
+     "text": "serve only in the navy for life",
+     "distractorNote": "Service could be labour or military."
+    },
+    {
+     "text": "leave his land to join the army permanently",
+     "distractorNote": "Men received land in return for service."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "The system gave the Ahoms a large standing force and workers for public works at little cost.",
+   "keyConcept": "Land-for-service gave the Ahoms a strong army.",
+   "difficulty": 3
+  },
+  {
+   "id": "8-sst-mcq-02-011",
+   "chapterNo": 2,
+   "chapterTitle": "Reshaping India's Political Map",
+   "topicTitle": "Mughal Empire",
+   "stem": "Which policy of Akbar promoted 'peace with all' faiths?",
+   "options": [
+    {
+     "text": "Doctrine of Lapse",
+     "distractorNote": "This was a British policy."
+    },
+    {
+     "text": "Sulh-i-kul",
+     "distractorNote": ""
+    },
+    {
+     "text": "Paik system",
+     "distractorNote": "This was an Ahom system."
+    },
+    {
+     "text": "Chauth",
+     "distractorNote": "This was a Maratha tax."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Akbar also made marriage alliances with Rajput princesses and abolished the jizya.",
+   "keyConcept": "Akbar's tolerance made the Mughal state stable.",
+   "difficulty": 2
+  },
+  {
+   "id": "8-sst-mcq-02-012",
+   "chapterNo": 2,
+   "chapterTitle": "Reshaping India's Political Map",
+   "topicTitle": "Mughal Empire",
+   "stem": "Which change did Aurangzeb make that reversed policies of Akbar?",
+   "options": [
+    {
+     "text": "He abolished the jizya",
+     "distractorNote": "Akbar had abolished it."
+    },
+    {
+     "text": "He moved the capital to Daulatabad",
+     "distractorNote": "This was Muhammad bin Tughlaq."
+    },
+    {
+     "text": "He reimposed the jizya",
+     "distractorNote": ""
+    },
+    {
+     "text": "He introduced the paik system",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "He also banned music in the court; his long Deccan wars drained the treasury and caused rebellions.",
+   "keyConcept": "Reversing tolerance and overstretching weakened the Mughals.",
+   "difficulty": 3
+  },
+  {
+   "id": "8-sst-mcq-02-013",
+   "chapterNo": 2,
+   "chapterTitle": "Reshaping India's Political Map",
+   "topicTitle": "Mughal Empire",
+   "stem": "About how many civilians did Akbar order massacred after taking Chittor?",
+   "options": [
+    {
+     "text": "About 300",
+     "distractorNote": ""
+    },
+    {
+     "text": "About 3,000",
+     "distractorNote": ""
+    },
+    {
+     "text": "About 3,00,000",
+     "distractorNote": ""
+    },
+    {
+     "text": "About 30,000",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "The massacre shows his ruthlessness in early years before he turned towards tolerance.",
+   "keyConcept": "Akbar changed from ruthless conqueror to tolerant ruler.",
+   "difficulty": 2
+  },
+  {
+   "id": "8-sst-mcq-02-014",
+   "chapterNo": 2,
+   "chapterTitle": "Reshaping India's Political Map",
+   "topicTitle": "Resistance and regional pride",
+   "stem": "Rani Durgavati, who fought Akbar's general in 1564, ruled which kingdom?",
+   "options": [
+    {
+     "text": "Garha (Gond)",
+     "distractorNote": ""
+    },
+    {
+     "text": "Ullal",
+     "distractorNote": "Rani Abbakka ruled Ullal."
+    },
+    {
+     "text": "Jhansi",
+     "distractorNote": "Rani Lakshmibai ruled Jhansi."
+    },
+    {
+     "text": "Travancore",
+     "distractorNote": "Marthanda Varma ruled Travancore."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Outnumbered and wounded, she took her own life rather than be captured.",
+   "keyConcept": "Regional rulers resisted Mughal expansion.",
+   "difficulty": 2
+  },
+  {
+   "id": "8-sst-mcq-02-015",
+   "chapterNo": 2,
+   "chapterTitle": "Reshaping India's Political Map",
+   "topicTitle": "Sikh Gurus",
+   "stem": "Guru Tegh Bahadur was executed on Aurangzeb's orders at",
+   "options": [
+    {
+     "text": "Amritsar",
+     "distractorNote": "Amritsar is the Golden Temple's city, not the place of execution."
+    },
+    {
+     "text": "Chandni Chowk, Delhi",
+     "distractorNote": ""
+    },
+    {
+     "text": "Lahore",
+     "distractorNote": "He was not executed there."
+    },
+    {
+     "text": "Hampi",
+     "distractorNote": "This is Vijayanagara's capital."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "He stood with Kashmiri Pandits against forced conversion; Gurudwara Sis Ganj Sahib marks the place.",
+   "keyConcept": "Guru Tegh Bahadur sacrificed himself for religious freedom.",
+   "difficulty": 1
+  },
+  {
+   "id": "8-sst-mcq-02-016",
+   "chapterNo": 2,
+   "chapterTitle": "Reshaping India's Political Map",
+   "topicTitle": "Sikh Gurus",
+   "stem": "After Guru Tegh Bahadur's martyrdom, his son founded the Khalsa. Who was he?",
+   "options": [
+    {
+     "text": "Guru Nanak",
+     "distractorNote": "He was the first Guru, long before."
+    },
+    {
+     "text": "Guru Arjan",
+     "distractorNote": "He was an earlier Guru."
+    },
+    {
+     "text": "Guru Gobind Singh",
+     "distractorNote": ""
+    },
+    {
+     "text": "Banda Singh",
+     "distractorNote": "He was a later leader, not the Guru's founder of the Khalsa."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "The Khalsa was a martial brotherhood committed to justice, equality and defence of faith.",
+   "keyConcept": "The Khalsa arose from persecution.",
+   "difficulty": 2
+  },
+  {
+   "id": "8-sst-mcq-02-017",
+   "chapterNo": 2,
+   "chapterTitle": "Reshaping India's Political Map",
+   "topicTitle": "Statements on powers",
+   "stem": "Which statements about medieval resistance are correct?\nI. The Ahoms used boats, forests and the Brahmaputra for defence.\nII. Vijayanagara's capital was Hampi on the Tungabhadra.\nIII. Rani Durgavati was a ruler of Vijayanagara.\nIV. Lachit Borphukan fought at Saraighat.",
+   "options": [
+    {
+     "text": "I and II only",
+     "distractorNote": "Statement IV is also true."
+    },
+    {
+     "text": "I, II and IV only",
+     "distractorNote": ""
+    },
+    {
+     "text": "II and III only",
+     "distractorNote": "Statement III is false and I and IV are missing."
+    },
+    {
+     "text": "I, III and IV only",
+     "distractorNote": "Statement III is false."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Rani Durgavati ruled Garha, not Vijayanagara; the other three statements are true.",
+   "keyConcept": "Match each ruler with the right kingdom.",
+   "difficulty": 2
+  },
+  {
+   "id": "8-sst-mcq-02-018",
+   "chapterNo": 2,
+   "chapterTitle": "Reshaping India's Political Map",
+   "topicTitle": "Ahom Kingdom",
+   "stem": "Assertion (A): The Ahoms resisted Mughal conquest for a long time.\nReason (R): The Ahoms had skilled soldiers and used forests and rivers for guerrilla warfare.",
+   "options": [
+    {
+     "text": "Both A and R are true, and R is the correct explanation of A.",
+     "distractorNote": ""
+    },
+    {
+     "text": "Both A and R are true, but R is not the correct explanation of A.",
+     "distractorNote": "R directly explains A, so it is more than just true."
+    },
+    {
+     "text": "A is true, but R is false.",
+     "distractorNote": ""
+    },
+    {
+     "text": "A is false, but R is true.",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Skilled soldiers and use of terrain explain why the Ahoms held out.",
+   "keyConcept": "Geography and skill explain Ahom resistance.",
+   "difficulty": 3
+  },
+  {
+   "id": "8-sst-mcq-02-019",
+   "chapterNo": 2,
+   "chapterTitle": "Reshaping India's Political Map",
+   "topicTitle": "Why Vijayanagara and Ahoms resisted",
+   "stem": "A key reason both Vijayanagara and the Ahom Kingdom resisted conquest for long was that",
+   "options": [
+    {
+     "text": "neither state had any army",
+     "distractorNote": "Both had strong armies."
+    },
+    {
+     "text": "they paid heavy tribute to the Mughals",
+     "distractorNote": "Both resisted rather than paying."
+    },
+    {
+     "text": "they were located on open plains",
+     "distractorNote": "Both used hills, rivers and forests."
+    },
+    {
+     "text": "rulers could unite local leaders and people, and the terrain favoured defence",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Strategic geography, strong armies and popular support helped them withstand attacks.",
+   "keyConcept": "Terrain plus popular support strengthen defence.",
+   "difficulty": 3
+  },
+  {
+   "id": "8-sst-mcq-02-020",
+   "chapterNo": 2,
+   "chapterTitle": "Reshaping India's Political Map",
+   "topicTitle": "Forts",
+   "stem": "A disadvantage of forts built on hills and in forests, like Kumbhalgarh, was that",
+   "options": [
+    {
+     "text": "they could be besieged and cut off from food and water",
+     "distractorNote": ""
+    },
+    {
+     "text": "they were easy to attack from below",
+     "distractorNote": "Steep slopes made attack difficult."
+    },
+    {
+     "text": "they had no view of approaching enemies",
+     "distractorNote": "Heights gave a clear view."
+    },
+    {
+     "text": "they could not store any weapons",
+     "distractorNote": "Storage was possible; supply was the weakness."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Hill forts were strong but a siege could starve them and they were far from trade routes.",
+   "keyConcept": "Defensive strength came with supply risk.",
+   "difficulty": 2
+  },
+  {
+   "id": "8-sst-mcq-03-001",
+   "chapterNo": 3,
+   "chapterTitle": "The Rise of the Marathas",
+   "topicTitle": "Shivaji and Swarajya",
+   "stem": "Shivaji was crowned Chhatrapati in 1674 at the fort of",
+   "options": [
+    {
+     "text": "Sindhudurg",
+     "distractorNote": "This was a sea fort on the coast."
+    },
+    {
+     "text": "Raigad",
+     "distractorNote": ""
+    },
+    {
+     "text": "Gingee",
+     "distractorNote": "Rajaram fled to Gingee later."
+    },
+    {
+     "text": "Pratapgad",
+     "distractorNote": "This is where Afzal Khan was killed."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Raigad, his capital, was where he took the title Shri Raja Shiva Chhatrapati.",
+   "keyConcept": "Raigad was the Maratha capital under Shivaji.",
+   "difficulty": 1
+  },
+  {
+   "id": "8-sst-mcq-03-002",
+   "chapterNo": 3,
+   "chapterTitle": "The Rise of the Marathas",
+   "topicTitle": "Shivaji and Swarajya",
+   "stem": "Afzal Khan, a general of Bijapur, was killed by Shivaji at",
+   "options": [
+    {
+     "text": "Raigad",
+     "distractorNote": "This was the capital."
+    },
+    {
+     "text": "Agra",
+     "distractorNote": "This is where he was held under house arrest."
+    },
+    {
+     "text": "Pratapgad",
+     "distractorNote": ""
+    },
+    {
+     "text": "Surat",
+     "distractorNote": "He sacked this Mughal port city."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "The thick forests around Pratapgad suited Shivaji's guerrilla tactics.",
+   "keyConcept": "Guerrilla tactics won against bigger forces.",
+   "difficulty": 2
+  },
+  {
+   "id": "8-sst-mcq-03-003",
+   "chapterNo": 3,
+   "chapterTitle": "The Rise of the Marathas",
+   "topicTitle": "Guerrilla warfare",
+   "stem": "Guerrilla warfare is a tactic in which",
+   "options": [
+    {
+     "text": "a huge army fights in an open field",
+     "distractorNote": "That is conventional warfare."
+    },
+    {
+     "text": "navies blockade enemy ports",
+     "distractorNote": "That is naval warfare."
+    },
+    {
+     "text": "peace treaties replace fighting",
+     "distractorNote": "It is a form of fighting."
+    },
+    {
+     "text": "small groups use speed, surprise and knowledge of terrain to defeat a bigger army",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "The Marathas used the hills and forests of the Sahyadris for such warfare.",
+   "keyConcept": "Terrain knowledge and surprise beat numbers.",
+   "difficulty": 1
+  },
+  {
+   "id": "8-sst-mcq-03-004",
+   "chapterNo": 3,
+   "chapterTitle": "The Rise of the Marathas",
+   "topicTitle": "Shivaji's administration",
+   "stem": "Shivaji paid his officials",
+   "options": [
+    {
+     "text": "a salary from the treasury, and abolished hereditary posts",
+     "distractorNote": ""
+    },
+    {
+     "text": "by land grants that passed to their sons",
+     "distractorNote": "He abolished such hereditary land assignments."
+    },
+    {
+     "text": "only in the form of gifts",
+     "distractorNote": ""
+    },
+    {
+     "text": "a share of whatever they could collect",
+     "distractorNote": "He forbade seizing things by force."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Officials were also transferred periodically, which made the administration more centralised.",
+   "keyConcept": "Salaried, transferable officials strengthened the state.",
+   "difficulty": 2
+  },
+  {
+   "id": "8-sst-mcq-03-005",
+   "chapterNo": 3,
+   "chapterTitle": "The Rise of the Marathas",
+   "topicTitle": "Shivaji's administration",
+   "stem": "The council of eight ministers who assisted Shivaji was called the",
+   "options": [
+    {
+     "text": "Navaratna",
+     "distractorNote": "This refers to the nine gems of a court."
+    },
+    {
+     "text": "Ashta Pradhana Mandala",
+     "distractorNote": ""
+    },
+    {
+     "text": "Mansabdari",
+     "distractorNote": "This was a Mughal ranking system."
+    },
+    {
+     "text": "Peshwa Sabha",
+     "distractorNote": "No council of this name is mentioned."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "It helped him run a centralised administration.",
+   "keyConcept": "The Ashta Pradhana Mandala was his ministerial council.",
+   "difficulty": 2
+  },
+  {
+   "id": "8-sst-mcq-03-006",
+   "chapterNo": 3,
+   "chapterTitle": "The Rise of the Marathas",
+   "topicTitle": "Taxes",
+   "stem": "Chauth and sardeshmukhi were levied by the Marathas at what rates?",
+   "options": [
+    {
+     "text": "10 per cent and 25 per cent",
+     "distractorNote": "The rates are reversed."
+    },
+    {
+     "text": "50 per cent and 25 per cent",
+     "distractorNote": ""
+    },
+    {
+     "text": "25 per cent and 10 per cent",
+     "distractorNote": ""
+    },
+    {
+     "text": "5 per cent and 2 per cent",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "They were charged on provinces not directly under Maratha rule, in return for protection and non-interference.",
+   "keyConcept": "Chauth was 25%, sardeshmukhi 10%.",
+   "difficulty": 3
+  },
+  {
+   "id": "8-sst-mcq-03-007",
+   "chapterNo": 3,
+   "chapterTitle": "The Rise of the Marathas",
+   "topicTitle": "Military",
+   "stem": "In the Maratha cavalry, the shiledars were soldiers who",
+   "options": [
+    {
+     "text": "received horses from the state",
+     "distractorNote": "These were the bargirs."
+    },
+    {
+     "text": "served only in the navy",
+     "distractorNote": ""
+    },
+    {
+     "text": "guarded forts only",
+     "distractorNote": "They served as cavalry."
+    },
+    {
+     "text": "paid for their own horses and equipment",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Bargirs were equipped by the state; shiledars supplied their own.",
+   "keyConcept": "Bargir: state-equipped; shiledar: self-equipped.",
+   "difficulty": 2
+  },
+  {
+   "id": "8-sst-mcq-03-008",
+   "chapterNo": 3,
+   "chapterTitle": "The Rise of the Marathas",
+   "topicTitle": "Forts",
+   "stem": "Why were forts called the 'core of the state' for the Marathas?",
+   "options": [
+    {
+     "text": "They were hard to besiege, held treasure and supplies, and helped the state survive for decades",
+     "distractorNote": ""
+    },
+    {
+     "text": "They were mainly used as palaces for festivals",
+     "distractorNote": "They had a military role."
+    },
+    {
+     "text": "They were built on plains for farming",
+     "distractorNote": "They stood on hills and the coast."
+    },
+    {
+     "text": "They replaced the need for an army",
+     "distractorNote": "They supported the army, not replaced it."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Forts such as Raigad and Sindhudurg protected the land and bases for guerrilla warfare.",
+   "keyConcept": "Forts sustained Maratha resistance.",
+   "difficulty": 3
+  },
+  {
+   "id": "8-sst-mcq-03-009",
+   "chapterNo": 3,
+   "chapterTitle": "The Rise of the Marathas",
+   "topicTitle": "Navy",
+   "stem": "Which Maratha admiral challenged the European practice of naval passes (cartaz)?",
+   "options": [
+    {
+     "text": "Mahadji Shinde",
+     "distractorNote": "He recaptured Delhi in 1771."
+    },
+    {
+     "text": "Kanhoji Angre",
+     "distractorNote": ""
+    },
+    {
+     "text": "Bajirao I",
+     "distractorNote": "He was a Peshwa."
+    },
+    {
+     "text": "Tarabai",
+     "distractorNote": "She led the Marathas after Rajaram."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Angre demanded passes from Europeans and won many naval battles using geography and tactics.",
+   "keyConcept": "Kanhoji Angre defended the west coast.",
+   "difficulty": 2
+  },
+  {
+   "id": "8-sst-mcq-03-010",
+   "chapterNo": 3,
+   "chapterTitle": "The Rise of the Marathas",
+   "topicTitle": "Agra escape",
+   "stem": "Shivaji escaped from Agra by",
+   "options": [
+    {
+     "text": "fighting his way out with his army",
+     "distractorNote": ""
+    },
+    {
+     "text": "bribing the Mughal emperor",
+     "distractorNote": "The escape was by the baskets."
+    },
+    {
+     "text": "hiding in baskets sent out as gifts of fruit and sweets",
+     "distractorNote": ""
+    },
+    {
+     "text": "being released by treaty",
+     "distractorNote": "He was under house arrest and escaped."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "Guards stopped checking the baskets he kept sending; he and Sambhaji hid in them.",
+   "keyConcept": "Shivaji escaped through clever planning.",
+   "difficulty": 1
+  },
+  {
+   "id": "8-sst-mcq-03-011",
+   "chapterNo": 3,
+   "chapterTitle": "The Rise of the Marathas",
+   "topicTitle": "Maratha leaders",
+   "stem": "Who led the Marathas after Rajaram's death while Aurangzeb was still in the Deccan?",
+   "options": [
+    {
+     "text": "Ahilyabai Holkar",
+     "distractorNote": "She ruled Indore later."
+    },
+    {
+     "text": "Sambhaji",
+     "distractorNote": "He died before Rajaram."
+    },
+    {
+     "text": "Kanhoji Angre",
+     "distractorNote": "He was an admiral."
+    },
+    {
+     "text": "Tarabai",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Tarabai kept resistance alive and moved from defence to attack.",
+   "keyConcept": "Tarabai led Maratha resistance.",
+   "difficulty": 2
+  },
+  {
+   "id": "8-sst-mcq-03-012",
+   "chapterNo": 3,
+   "chapterTitle": "The Rise of the Marathas",
+   "topicTitle": "Maratha expansion",
+   "stem": "Which Maratha leader recaptured Delhi in 1771?",
+   "options": [
+    {
+     "text": "Mahadji Shinde",
+     "distractorNote": ""
+    },
+    {
+     "text": "Madhavrao I",
+     "distractorNote": "He led the recovery but not the recapture."
+    },
+    {
+     "text": "Shivaji",
+     "distractorNote": "He died in 1680."
+    },
+    {
+     "text": "Bajirao I",
+     "distractorNote": "He died earlier, in 1740."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "The Marathas recovered from the defeat of 1761 and rose again.",
+   "keyConcept": "The Marathas rebounded after Panipat.",
+   "difficulty": 2
+  },
+  {
+   "id": "8-sst-mcq-03-013",
+   "chapterNo": 3,
+   "chapterTitle": "The Rise of the Marathas",
+   "topicTitle": "Panipat 1761",
+   "stem": "In the Battle of Panipat in 1761 the Marathas were defeated by the",
+   "options": [
+    {
+     "text": "British",
+     "distractorNote": "The three Anglo-Maratha wars came later."
+    },
+    {
+     "text": "Afghans",
+     "distractorNote": ""
+    },
+    {
+     "text": "Portuguese",
+     "distractorNote": "They were not involved."
+    },
+    {
+     "text": "Dutch",
+     "distractorNote": "They were not involved."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "They quickly recovered under Peshwa Madhavrao I.",
+   "keyConcept": "Panipat 1761 was a Maratha setback, not the end.",
+   "difficulty": 1
+  },
+  {
+   "id": "8-sst-mcq-03-014",
+   "chapterNo": 3,
+   "chapterTitle": "The Rise of the Marathas",
+   "topicTitle": "Fall of the Marathas",
+   "stem": "The Marathas finally lost power to the British after",
+   "options": [
+    {
+     "text": "one battle at Plassey in 1757",
+     "distractorNote": "Plassey was fought in Bengal against the Nawab."
+    },
+    {
+     "text": "the Great Rebellion of 1857",
+     "distractorNote": "They had lost power much earlier."
+    },
+    {
+     "text": "three Anglo-Maratha wars between 1775 and 1818",
+     "distractorNote": ""
+    },
+    {
+     "text": "the Battle of Colachel in 1741",
+     "distractorNote": "This was Travancore against the Dutch."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "The British took India more from the Marathas than from the Mughals because the Marathas were the main power then.",
+   "keyConcept": "Maratha defeat gave Britain control of India.",
+   "difficulty": 3
+  },
+  {
+   "id": "8-sst-mcq-03-015",
+   "chapterNo": 3,
+   "chapterTitle": "The Rise of the Marathas",
+   "topicTitle": "Religious tolerance",
+   "stem": "During the sack of Surat, Shivaji spared the house of Mohandas Parekh because he was",
+   "options": [
+    {
+     "text": "a Mughal governor",
+     "distractorNote": "He was spared for his charity."
+    },
+    {
+     "text": "an English trader",
+     "distractorNote": "He was a local merchant."
+    },
+    {
+     "text": "a Bijapur general",
+     "distractorNote": "He was not an enemy general."
+    },
+    {
+     "text": "a charitable man, and he did not attack religious places",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "This shows restraint and respect towards religion.",
+   "keyConcept": "Shivaji disciplined his troops.",
+   "difficulty": 3
+  },
+  {
+   "id": "8-sst-mcq-03-016",
+   "chapterNo": 3,
+   "chapterTitle": "The Rise of the Marathas",
+   "topicTitle": "Bhakti and culture",
+   "stem": "Which saint wrote devotional songs in Marathi and was part of Maharashtra's bhakti tradition?",
+   "options": [
+    {
+     "text": "Tukaram",
+     "distractorNote": ""
+    },
+    {
+     "text": "Kabir",
+     "distractorNote": "He is associated with north India."
+    },
+    {
+     "text": "Guru Nanak",
+     "distractorNote": ""
+    },
+    {
+     "text": "Ramanuja",
+     "distractorNote": "He was a south Indian philosopher."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Dnyaneshwar, Namdev, Tukaram and Ramdas gave a cultural base for the Marathas.",
+   "keyConcept": "Bhakti saints strengthened Maratha society.",
+   "difficulty": 2
+  },
+  {
+   "id": "8-sst-mcq-03-017",
+   "chapterNo": 3,
+   "chapterTitle": "The Rise of the Marathas",
+   "topicTitle": "Navy",
+   "stem": "Why did Shivaji create a navy, unlike Bijapur or the Mughals?",
+   "options": [
+    {
+     "text": "To invade Europe",
+     "distractorNote": ""
+    },
+    {
+     "text": "To secure the west coast and its resources",
+     "distractorNote": ""
+    },
+    {
+     "text": "To fight on rivers inland",
+     "distractorNote": "The aim was coastal security."
+    },
+    {
+     "text": "To hold Agra",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "A full-time navy was a revolutionary step in Indian state-building.",
+   "keyConcept": "Coast needed protection.",
+   "difficulty": 2
+  },
+  {
+   "id": "8-sst-mcq-03-018",
+   "chapterNo": 3,
+   "chapterTitle": "The Rise of the Marathas",
+   "topicTitle": "Statements on Marathas",
+   "stem": "Which statements are correct?\nI. Shivaji's coins were issued in Devanagari script.\nII. Raigad was Shivaji's capital.\nIII. Mahadji Shinde founded the Maratha Navy.\nIV. Chauth was 25 per cent.",
+   "options": [
+    {
+     "text": "I, II and IV only",
+     "distractorNote": ""
+    },
+    {
+     "text": "I and III only",
+     "distractorNote": "III is false: Shivaji founded the navy."
+    },
+    {
+     "text": "II and III only",
+     "distractorNote": "III is false; I and IV are true."
+    },
+    {
+     "text": "I, II, III and IV",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Shivaji created the navy; Mahadji Shinde was a later general.",
+   "keyConcept": "Navy: Shivaji. Delhi 1771: Mahadji Shinde.",
+   "difficulty": 2
+  },
+  {
+   "id": "8-sst-mcq-03-019",
+   "chapterNo": 3,
+   "chapterTitle": "The Rise of the Marathas",
+   "topicTitle": "Forts",
+   "stem": "Assertion (A): Maratha forts were mostly on hills and the coast.\nReason (R): Such positions made the forts hard to attack and suited guerrilla warfare.",
+   "options": [
+    {
+     "text": "Both A and R are true, and R is the correct explanation of A.",
+     "distractorNote": ""
+    },
+    {
+     "text": "Both A and R are true, but R is not the correct explanation of A.",
+     "distractorNote": "R explains A directly."
+    },
+    {
+     "text": "A is true, but R is false.",
+     "distractorNote": ""
+    },
+    {
+     "text": "A is false, but R is true.",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Height and coastal locations made sieges hard and were central to the strategy.",
+   "keyConcept": "Location made Maratha forts strong.",
+   "difficulty": 3
+  },
+  {
+   "id": "8-sst-mcq-03-020",
+   "chapterNo": 3,
+   "chapterTitle": "The Rise of the Marathas",
+   "topicTitle": "Forts",
+   "stem": "Which of these Maratha forts guarded the coast?",
+   "options": [
+    {
+     "text": "Pratapgad",
+     "distractorNote": "It stood in thick forest hills inland."
+    },
+    {
+     "text": "Raigad",
+     "distractorNote": "It was a mountain fortress."
+    },
+    {
+     "text": "Sindhudurg",
+     "distractorNote": ""
+    },
+    {
+     "text": "Gingee",
+     "distractorNote": "It lay in the far south in Tamil Nadu."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "Sindhudurg was a sea fort that protected the coast and Maratha trade.",
+   "keyConcept": "Forts defended both hills and coast.",
+   "difficulty": 1
+  },
+  {
+   "id": "8-sst-mcq-04-001",
+   "chapterNo": 4,
+   "chapterTitle": "The Colonial Era in India",
+   "topicTitle": "Meaning of colonialism",
+   "stem": "Colonialism means",
+   "options": [
+    {
+     "text": "trade between two equal countries",
+     "distractorNote": "Colonialism is control, not equal trade."
+    },
+    {
+     "text": "a country freely joining another",
+     "distractorNote": "It is imposed, not voluntary."
+    },
+    {
+     "text": "the spread of a language to other lands",
+     "distractorNote": "It is rule and exploitation, beyond language."
+    },
+    {
+     "text": "control of one country or people by a more powerful foreign power for its own benefit",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "The colonial power takes political and economic control of another land for its own gain.",
+   "keyConcept": "Colonialism = foreign control for the coloniser's benefit.",
+   "difficulty": 1
+  },
+  {
+   "id": "8-sst-mcq-04-002",
+   "chapterNo": 4,
+   "chapterTitle": "The Colonial Era in India",
+   "topicTitle": "Europeans in India",
+   "stem": "The Portuguese in India relied mainly on",
+   "options": [
+    {
+     "text": "naval power, cartaz passes and religious persecution",
+     "distractorNote": ""
+    },
+    {
+     "text": "subsidiary alliances and the Doctrine of Lapse",
+     "distractorNote": "These were British policies."
+    },
+    {
+     "text": "the paik system",
+     "distractorNote": ""
+    },
+    {
+     "text": "chauth and sardeshmukhi",
+     "distractorNote": "These were Maratha taxes."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "The Portuguese forced conversions (the Goa Inquisition); the British takeover was gradual and disguised as commerce.",
+   "keyConcept": "Different colonisers used different methods.",
+   "difficulty": 2
+  },
+  {
+   "id": "8-sst-mcq-04-003",
+   "chapterNo": 4,
+   "chapterTitle": "The Colonial Era in India",
+   "topicTitle": "Battle of Plassey",
+   "stem": "The Battle of Plassey (1757) was fought between the East India Company under Robert Clive and the",
+   "options": [
+    {
+     "text": "Nizam of Hyderabad",
+     "distractorNote": "Hyderabad was linked to subsidiary alliance, not Plassey."
+    },
+    {
+     "text": "Nawab of Bengal",
+     "distractorNote": ""
+    },
+    {
+     "text": "Marathas",
+     "distractorNote": "The Anglo-Maratha wars were later."
+    },
+    {
+     "text": "Ahoms",
+     "distractorNote": "The Ahoms fought the Mughals."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "The Company bribed Mir Jafar, whose forces stood aside; the Company became a kingmaker in Bengal.",
+   "keyConcept": "Plassey made the Company a power in Bengal.",
+   "difficulty": 1
+  },
+  {
+   "id": "8-sst-mcq-04-004",
+   "chapterNo": 4,
+   "chapterTitle": "The Colonial Era in India",
+   "topicTitle": "Battle of Plassey",
+   "stem": "What was the most important reason for the Company's win at Plassey?",
+   "options": [
+    {
+     "text": "The Company had a far larger army",
+     "distractorNote": "The Company's force was smaller."
+    },
+    {
+     "text": "The Nawab fled before the battle began",
+     "distractorNote": "The text stresses the betrayal by Mir Jafar."
+    },
+    {
+     "text": "Mir Jafar, the Nawab's commander, was bribed and his forces stood aside",
+     "distractorNote": ""
+    },
+    {
+     "text": "French forces joined the Nawab",
+     "distractorNote": "This is not mentioned."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "Divide and rule worked: buying over a commander won the battle.",
+   "keyConcept": "Divide and rule helped the British.",
+   "difficulty": 2
+  },
+  {
+   "id": "8-sst-mcq-04-005",
+   "chapterNo": 4,
+   "chapterTitle": "The Colonial Era in India",
+   "topicTitle": "Policies of control",
+   "stem": "Under the subsidiary alliance, an Indian ruler had to",
+   "options": [
+    {
+     "text": "hand over his throne to the British at once",
+     "distractorNote": "He kept the throne but lost real power."
+    },
+    {
+     "text": "send his army to Britain",
+     "distractorNote": "No such rule existed."
+    },
+    {
+     "text": "pay no taxes to anyone",
+     "distractorNote": "He paid for the troops."
+    },
+    {
+     "text": "maintain British troops at his own cost and conduct foreign relations only through the British",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "A British Resident was placed at the court; the first such state was Hyderabad in 1798.",
+   "keyConcept": "Subsidiary alliance = dependence on British troops.",
+   "difficulty": 2
+  },
+  {
+   "id": "8-sst-mcq-04-006",
+   "chapterNo": 4,
+   "chapterTitle": "The Colonial Era in India",
+   "topicTitle": "Policies of control",
+   "stem": "The Doctrine of Lapse allowed the British to annex a princely state if its ruler",
+   "options": [
+    {
+     "text": "died without a natural male heir",
+     "distractorNote": ""
+    },
+    {
+     "text": "lost a battle",
+     "distractorNote": "It did not depend on battle."
+    },
+    {
+     "text": "refused to pay tribute",
+     "distractorNote": "It depended on succession."
+    },
+    {
+     "text": "converted to another religion",
+     "distractorNote": "Religion was not the test."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "It ignored the tradition of adoption; the annexations caused resentment leading to 1857.",
+   "keyConcept": "Lapse ignored adoption.",
+   "difficulty": 2
+  },
+  {
+   "id": "8-sst-mcq-04-007",
+   "chapterNo": 4,
+   "chapterTitle": "The Colonial Era in India",
+   "topicTitle": "Economic impact",
+   "stem": "Why did India's textile industry decline under colonial rule?",
+   "options": [
+    {
+     "text": "Indian textiles became unfashionable all over the world",
+     "distractorNote": "The decline was due to unfair policies."
+    },
+    {
+     "text": "Britain imposed heavy duties on Indian textiles while Indian markets were opened to British goods with minimal tariffs",
+     "distractorNote": ""
+    },
+    {
+     "text": "Indian weavers stopped producing by choice",
+     "distractorNote": "Artisans were reduced to poverty by policy."
+    },
+    {
+     "text": "Britain banned all trade with India",
+     "distractorNote": "Trade continued, on unfair terms."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Artisans lost work; Bentinck wrote in 1834 that the bones of cotton weavers were bleaching the plains of India.",
+   "keyConcept": "Colonial trade rules ruined India's crafts.",
+   "difficulty": 3
+  },
+  {
+   "id": "8-sst-mcq-04-008",
+   "chapterNo": 4,
+   "chapterTitle": "The Colonial Era in India",
+   "topicTitle": "Economic impact",
+   "stem": "The Bengal famine of 1770 followed harsh revenue extraction and caused the death of about",
+   "options": [
+    {
+     "text": "one per cent of Bengal's people",
+     "distractorNote": "Far fewer than the text states."
+    },
+    {
+     "text": "all farmers in Bengal",
+     "distractorNote": ""
+    },
+    {
+     "text": "a third of the population of Bengal",
+     "distractorNote": ""
+    },
+    {
+     "text": "nobody, as the Company gave relief",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "The text uses this to question the claim of a 'civilising mission'.",
+   "keyConcept": "Famine shows harm of heavy revenue demands.",
+   "difficulty": 2
+  },
+  {
+   "id": "8-sst-mcq-04-009",
+   "chapterNo": 4,
+   "chapterTitle": "The Colonial Era in India",
+   "topicTitle": "Economic impact",
+   "stem": "'Indians funded their own subjugation' in the context of railways means",
+   "options": [
+    {
+     "text": "Indians donated money for railways to help the poor",
+     "distractorNote": "Funding came from taxes, not donations."
+    },
+    {
+     "text": "Railways were built to move Indian goods across India",
+     "distractorNote": "They carried raw materials to ports and troops."
+    },
+    {
+     "text": "The British paid fully for railways from Britain",
+     "distractorNote": "Indian revenue paid for them."
+    },
+    {
+     "text": "Indian taxes paid for rail and telegraph lines that mainly served British interests",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Routes carried raw materials to ports and British goods inland and let troops move quickly.",
+   "keyConcept": "Infrastructure served colonial needs.",
+   "difficulty": 3
+  },
+  {
+   "id": "8-sst-mcq-04-010",
+   "chapterNo": 4,
+   "chapterTitle": "The Colonial Era in India",
+   "topicTitle": "Education",
+   "stem": "Macaulay's Minute of 1835 aimed to create Indians who were",
+   "options": [
+    {
+     "text": "English in taste, opinions, morals and intellect",
+     "distractorNote": ""
+    },
+    {
+     "text": "skilled in traditional crafts",
+     "distractorNote": "The aim was English-style education."
+    },
+    {
+     "text": "experts in Persian and Sanskrit",
+     "distractorNote": "The Minute promoted English."
+    },
+    {
+     "text": "independent leaders of local schools",
+     "distractorNote": "It aimed at clerks for the administration."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "English became the language of prestige and traditional schools faded; clerks were created cheaply.",
+   "keyConcept": "Colonial education was reshaped.",
+   "difficulty": 2
+  },
+  {
+   "id": "8-sst-mcq-04-011",
+   "chapterNo": 4,
+   "chapterTitle": "The Colonial Era in India",
+   "topicTitle": "1857 Rebellion",
+   "stem": "Which event is described as the immediate spark of the 1857 Rebellion?",
+   "options": [
+    {
+     "text": "The Battle of Plassey",
+     "distractorNote": ""
+    },
+    {
+     "text": "The rumour that cartridges were greased with cow and pig fat",
+     "distractorNote": ""
+    },
+    {
+     "text": "The Santhal Rebellion",
+     "distractorNote": "This was 1855-56 and separate."
+    },
+    {
+     "text": "The Poona Pact",
+     "distractorNote": "This was in 1932."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Mangal Pandey at Barrackpore and the sepoys of Meerut began the revolt.",
+   "keyConcept": "Cartridges triggered the rebellion.",
+   "difficulty": 3
+  },
+  {
+   "id": "8-sst-mcq-04-012",
+   "chapterNo": 4,
+   "chapterTitle": "The Colonial Era in India",
+   "topicTitle": "1857 Rebellion",
+   "stem": "After rising at Meerut, the sepoys marched to Delhi and proclaimed which leader?",
+   "options": [
+    {
+     "text": "Nana Saheb",
+     "distractorNote": "He led at Kanpur."
+    },
+    {
+     "text": "Tatia Tope",
+     "distractorNote": "He fought with Rani Lakshmibai."
+    },
+    {
+     "text": "Bahadur Shah Zafar",
+     "distractorNote": ""
+    },
+    {
+     "text": "Begum Hazrat Mahal",
+     "distractorNote": "She led at Lucknow."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "The revolt spread to Kanpur, Lucknow and Jhansi.",
+   "keyConcept": "Delhi's symbolic leader was Bahadur Shah Zafar.",
+   "difficulty": 2
+  },
+  {
+   "id": "8-sst-mcq-04-013",
+   "chapterNo": 4,
+   "chapterTitle": "The Colonial Era in India",
+   "topicTitle": "1857 Rebellion",
+   "stem": "Who led the rebels at Kanpur?",
+   "options": [
+    {
+     "text": "Rani Lakshmibai",
+     "distractorNote": "She led at Jhansi."
+    },
+    {
+     "text": "Bahadur Shah Zafar",
+     "distractorNote": "He was in Delhi."
+    },
+    {
+     "text": "Lachit Borphukan",
+     "distractorNote": ""
+    },
+    {
+     "text": "Nana Saheb",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Begum Hazrat Mahal led at Lucknow.",
+   "keyConcept": "Know the leaders of 1857.",
+   "difficulty": 2
+  },
+  {
+   "id": "8-sst-mcq-04-014",
+   "chapterNo": 4,
+   "chapterTitle": "The Colonial Era in India",
+   "topicTitle": "1857 Rebellion",
+   "stem": "A major result of the 1857 Rebellion was that",
+   "options": [
+    {
+     "text": "the Crown took direct control of India from the Company in 1858",
+     "distractorNote": ""
+    },
+    {
+     "text": "Britain left India in 1858",
+     "distractorNote": "India became independent in 1947."
+    },
+    {
+     "text": "the Company's rule was extended",
+     "distractorNote": "The Company was replaced."
+    },
+    {
+     "text": "the rebels set up a lasting government",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "The army was reorganised to prevent unified resistance.",
+   "keyConcept": "1858 began direct Crown rule.",
+   "difficulty": 3
+  },
+  {
+   "id": "8-sst-mcq-04-015",
+   "chapterNo": 4,
+   "chapterTitle": "The Colonial Era in India",
+   "topicTitle": "1857 Rebellion",
+   "stem": "Historians now prefer 'Great Rebellion of 1857' to 'Sepoy Mutiny' because it",
+   "options": [
+    {
+     "text": "was confined to a few soldiers",
+     "distractorNote": "It was much wider."
+    },
+    {
+     "text": "involved peasants, rulers, tribals and civilians, not only soldiers",
+     "distractorNote": ""
+    },
+    {
+     "text": "took place only in Bengal",
+     "distractorNote": "It spread across north and central India."
+    },
+    {
+     "text": "had no economic causes",
+     "distractorNote": "There were deep economic and political causes."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "'Mutiny' treats it as a soldiers' revolt from the British view.",
+   "keyConcept": "Name reflects its wide base.",
+   "difficulty": 3
+  },
+  {
+   "id": "8-sst-mcq-04-016",
+   "chapterNo": 4,
+   "chapterTitle": "The Colonial Era in India",
+   "topicTitle": "Other revolts",
+   "stem": "The Santhal Rebellion of 1855-56 was led by",
+   "options": [
+    {
+     "text": "Mangal Pandey",
+     "distractorNote": "He is linked to Barrackpore, 1857."
+    },
+    {
+     "text": "Nana Saheb",
+     "distractorNote": "He was at Kanpur."
+    },
+    {
+     "text": "Sidhu and Kanhu Murmu",
+     "distractorNote": ""
+    },
+    {
+     "text": "Tatia Tope",
+     "distractorNote": "He fought for Jhansi."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "They rose against moneylenders and landlords who took Santhal lands.",
+   "keyConcept": "Santhals revolted against exploitation.",
+   "difficulty": 2
+  },
+  {
+   "id": "8-sst-mcq-04-017",
+   "chapterNo": 4,
+   "chapterTitle": "The Colonial Era in India",
+   "topicTitle": "Other revolts",
+   "stem": "The Indigo Revolt of 1859-62 was against",
+   "options": [
+    {
+     "text": "Maratha tax collectors",
+     "distractorNote": "They were not involved."
+    },
+    {
+     "text": "The Portuguese in Goa",
+     "distractorNote": "This was in Bengal."
+    },
+    {
+     "text": "Mughal revenue officers",
+     "distractorNote": ""
+    },
+    {
+     "text": "European planters who forced Bengal peasants to grow indigo for little pay",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Peasants rose against the planters, supported by educated Bengalis and the press.",
+   "keyConcept": "The Indigo Revolt was an agrarian revolt.",
+   "difficulty": 2
+  },
+  {
+   "id": "8-sst-mcq-04-018",
+   "chapterNo": 4,
+   "chapterTitle": "The Colonial Era in India",
+   "topicTitle": "Resistance to Europeans",
+   "stem": "At the Battle of Colachel in 1741, Marthanda Varma of Travancore defeated the",
+   "options": [
+    {
+     "text": "Dutch",
+     "distractorNote": ""
+    },
+    {
+     "text": "British",
+     "distractorNote": "The Dutch were defeated here."
+    },
+    {
+     "text": "French",
+     "distractorNote": ""
+    },
+    {
+     "text": "Portuguese",
+     "distractorNote": "Rani Abbakka opposed the Portuguese."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "It was a rare victory of an Asian power over a European one.",
+   "keyConcept": "Colachel ended Dutch ambitions.",
+   "difficulty": 2
+  },
+  {
+   "id": "8-sst-mcq-04-019",
+   "chapterNo": 4,
+   "chapterTitle": "The Colonial Era in India",
+   "topicTitle": "Critics of colonialism",
+   "stem": "Dadabhai Naoroji's book, which argued that Britain was draining India's wealth, was titled",
+   "options": [
+    {
+     "text": "Discovery of India",
+     "distractorNote": "This was by Nehru."
+    },
+    {
+     "text": "Poverty and Un-British Rule in India",
+     "distractorNote": ""
+    },
+    {
+     "text": "Hind Swaraj",
+     "distractorNote": "This was by Gandhi."
+    },
+    {
+     "text": "The Wealth of Nations",
+     "distractorNote": "This was by Adam Smith."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "He called it 'un-British' since it did not follow the justice Britain claimed.",
+   "keyConcept": "Naoroji explained the drain of wealth.",
+   "difficulty": 3
+  },
+  {
+   "id": "8-sst-mcq-04-020",
+   "chapterNo": 4,
+   "chapterTitle": "The Colonial Era in India",
+   "topicTitle": "Policies of control",
+   "stem": "Assertion (A): The British called their rule a 'civilising mission'.\nReason (R): Indian villages had schools, self-government and crafts long before British rule.",
+   "options": [
+    {
+     "text": "Both A and R are true, and R is the correct explanation of A.",
+     "distractorNote": "R shows the claim was false; it does not explain why they made it."
+    },
+    {
+     "text": "Both A and R are true, but R is not the correct explanation of A.",
+     "distractorNote": ""
+    },
+    {
+     "text": "A is true, but R is false.",
+     "distractorNote": "A is true as a claim made by colonial rulers."
+    },
+    {
+     "text": "A is false, but R is true.",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "A is true as they claimed it; R is true too, but R is not the explanation of why they said it. It refutes A rather than explains it.",
+   "keyConcept": "The civilising claim hid exploitation.",
+   "difficulty": 3
+  },
+  {
+   "id": "8-sst-mcq-05-001",
+   "chapterNo": 5,
+   "chapterTitle": "Universal Franchise and India's Electoral System",
+   "topicTitle": "Universal adult franchise",
+   "stem": "Under universal adult franchise in India, a citizen can vote from the age of",
+   "options": [
+    {
+     "text": "21 years",
+     "distractorNote": "This was the earlier voting age; it is now 18."
+    },
+    {
+     "text": "25 years",
+     "distractorNote": "This is the minimum age for Lok Sabha candidates."
+    },
+    {
+     "text": "18 years",
+     "distractorNote": ""
+    },
+    {
+     "text": "16 years",
+     "distractorNote": "Not the voting age."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "Every adult citizen aged 18 and above has one vote of equal value (Article 326).",
+   "keyConcept": "Universal franchise: one adult, one vote.",
+   "difficulty": 1
+  },
+  {
+   "id": "8-sst-mcq-05-002",
+   "chapterNo": 5,
+   "chapterTitle": "Universal Franchise and India's Electoral System",
+   "topicTitle": "Universal adult franchise",
+   "stem": "Universal adult franchise means that voting rights",
+   "options": [
+    {
+     "text": "are given only to those who can read and write",
+     "distractorNote": "Literacy is not required."
+    },
+    {
+     "text": "are given only to property owners",
+     "distractorNote": "Property is not a condition."
+    },
+    {
+     "text": "are given first to men and later to women",
+     "distractorNote": "Women voted from the start."
+    },
+    {
+     "text": "do not depend on caste, religion, gender, education or income",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Even though literacy in 1947 was only about 14%, India gave all adults the vote.",
+   "keyConcept": "Equal vote for all adults.",
+   "difficulty": 2
+  },
+  {
+   "id": "8-sst-mcq-05-003",
+   "chapterNo": 5,
+   "chapterTitle": "Universal Franchise and India's Electoral System",
+   "topicTitle": "Secret ballot",
+   "stem": "The main purpose of a secret ballot is to",
+   "options": [
+    {
+     "text": "let voters choose freely without pressure or fear of revenge",
+     "distractorNote": ""
+    },
+    {
+     "text": "hide election results from the public",
+     "distractorNote": ""
+    },
+    {
+     "text": "let parties know who voted for them",
+     "distractorNote": "This would defeat the purpose."
+    },
+    {
+     "text": "reduce the number of voters",
+     "distractorNote": "It does not affect numbers."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "No one can trace a vote to the voter, so threats and bribes lose their power.",
+   "keyConcept": "Secrecy protects free choice.",
+   "difficulty": 2
+  },
+  {
+   "id": "8-sst-mcq-05-004",
+   "chapterNo": 5,
+   "chapterTitle": "Universal Franchise and India's Electoral System",
+   "topicTitle": "Direct and indirect elections",
+   "stem": "Which body is elected directly by the people?",
+   "options": [
+    {
+     "text": "Rajya Sabha",
+     "distractorNote": "Elected by state MLAs."
+    },
+    {
+     "text": "Lok Sabha",
+     "distractorNote": ""
+    },
+    {
+     "text": "The office of the President",
+     "distractorNote": "Elected by an electoral college."
+    },
+    {
+     "text": "The office of the Vice President",
+     "distractorNote": "Elected by members of Parliament."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Lok Sabha members are elected from 543 constituencies by voters.",
+   "keyConcept": "The Lok Sabha is the directly elected house.",
+   "difficulty": 2
+  },
+  {
+   "id": "8-sst-mcq-05-005",
+   "chapterNo": 5,
+   "chapterTitle": "Universal Franchise and India's Electoral System",
+   "topicTitle": "Rajya Sabha",
+   "stem": "The elected members of the Rajya Sabha are chosen by",
+   "options": [
+    {
+     "text": "all voters of the country directly",
+     "distractorNote": "That is the Lok Sabha."
+    },
+    {
+     "text": "the Prime Minister alone",
+     "distractorNote": "The PM does not choose them."
+    },
+    {
+     "text": "the elected MLAs of each state, using the single transferable vote",
+     "distractorNote": ""
+    },
+    {
+     "text": "the Election Commission",
+     "distractorNote": "The ECI only conducts elections."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "The President nominates 12 members; it is a permanent house with one-third of members retiring every two years.",
+   "keyConcept": "Rajya Sabha is indirectly elected.",
+   "difficulty": 2
+  },
+  {
+   "id": "8-sst-mcq-05-006",
+   "chapterNo": 5,
+   "chapterTitle": "Universal Franchise and India's Electoral System",
+   "topicTitle": "Rajya Sabha",
+   "stem": "The term of a Rajya Sabha member is",
+   "options": [
+    {
+     "text": "five years",
+     "distractorNote": "This is the Lok Sabha's term."
+    },
+    {
+     "text": "two years",
+     "distractorNote": "One-third retire every two years."
+    },
+    {
+     "text": "ten years",
+     "distractorNote": "No term is that long."
+    },
+    {
+     "text": "six years",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Every two years one-third of members retire, so the House is never dissolved.",
+   "keyConcept": "Rajya Sabha is permanent.",
+   "difficulty": 1
+  },
+  {
+   "id": "8-sst-mcq-05-007",
+   "chapterNo": 5,
+   "chapterTitle": "Universal Franchise and India's Electoral System",
+   "topicTitle": "Lok Sabha",
+   "stem": "How many elected constituencies are there for the Lok Sabha?",
+   "options": [
+    {
+     "text": "543",
+     "distractorNote": ""
+    },
+    {
+     "text": "233",
+     "distractorNote": "This is the elected Rajya Sabha strength."
+    },
+    {
+     "text": "550",
+     "distractorNote": "This is the maximum strength allowed."
+    },
+    {
+     "text": "245",
+     "distractorNote": "Rajya Sabha's total is 245."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Each constituency elects one member by first-past-the-post.",
+   "keyConcept": "543 Lok Sabha seats.",
+   "difficulty": 2
+  },
+  {
+   "id": "8-sst-mcq-05-008",
+   "chapterNo": 5,
+   "chapterTitle": "Universal Franchise and India's Electoral System",
+   "topicTitle": "First-Past-the-Post",
+   "stem": "In the first-past-the-post system, the winner is",
+   "options": [
+    {
+     "text": "the candidate with more than half of all votes",
+     "distractorNote": ""
+    },
+    {
+     "text": "the candidate with the most votes, even if below 50 per cent",
+     "distractorNote": ""
+    },
+    {
+     "text": "the candidate chosen by the Election Commission",
+     "distractorNote": ""
+    },
+    {
+     "text": "the candidate who has contested most elections",
+     "distractorNote": "Experience is not the criterion."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "It is used for Lok Sabha and State Assembly elections.",
+   "keyConcept": "Highest votes wins.",
+   "difficulty": 2
+  },
+  {
+   "id": "8-sst-mcq-05-009",
+   "chapterNo": 5,
+   "chapterTitle": "Universal Franchise and India's Electoral System",
+   "topicTitle": "Election Commission",
+   "stem": "The Election Commission of India is",
+   "options": [
+    {
+     "text": "a department of the Prime Minister's office",
+     "distractorNote": ""
+    },
+    {
+     "text": "a court of law",
+     "distractorNote": "It conducts elections; it is not a court."
+    },
+    {
+     "text": "an independent constitutional body set up in 1950",
+     "distractorNote": ""
+    },
+    {
+     "text": "a political party's wing",
+     "distractorNote": "It must be impartial."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "It conducts Lok Sabha, Rajya Sabha, State Assembly, President and Vice President elections; State Election Commissions conduct local body elections.",
+   "keyConcept": "ECI ensures free and fair elections.",
+   "difficulty": 2
+  },
+  {
+   "id": "8-sst-mcq-05-010",
+   "chapterNo": 5,
+   "chapterTitle": "Universal Franchise and India's Electoral System",
+   "topicTitle": "Model Code of Conduct",
+   "stem": "Under the Model Code of Conduct, during an election the government cannot",
+   "options": [
+    {
+     "text": "conduct ordinary administration",
+     "distractorNote": ""
+    },
+    {
+     "text": "allow people to vote",
+     "distractorNote": "Voting is the point of the election."
+    },
+    {
+     "text": "publish the electoral rolls",
+     "distractorNote": "The ECI prepares rolls."
+    },
+    {
+     "text": "announce new schemes or use official resources for campaigning",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "The MCC is a set of dos and don'ts for parties and candidates to keep elections fair.",
+   "keyConcept": "MCC protects fairness.",
+   "difficulty": 2
+  },
+  {
+   "id": "8-sst-mcq-05-011",
+   "chapterNo": 5,
+   "chapterTitle": "Universal Franchise and India's Electoral System",
+   "topicTitle": "NOTA",
+   "stem": "NOTA allows a voter to",
+   "options": [
+    {
+     "text": "reject all the candidates",
+     "distractorNote": ""
+    },
+    {
+     "text": "vote twice",
+     "distractorNote": "One person, one vote."
+    },
+    {
+     "text": "vote from home always",
+     "distractorNote": "This is a separate facility."
+    },
+    {
+     "text": "select the winner",
+     "distractorNote": "NOTA does not change the result."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "NOTA means 'None Of The Above'; it sends a message that voters want better choices.",
+   "keyConcept": "NOTA is a way to express rejection.",
+   "difficulty": 1
+  },
+  {
+   "id": "8-sst-mcq-05-012",
+   "chapterNo": 5,
+   "chapterTitle": "Universal Franchise and India's Electoral System",
+   "topicTitle": "EVM and VVPAT",
+   "stem": "The VVPAT is used to",
+   "options": [
+    {
+     "text": "count all votes automatically in the booth",
+     "distractorNote": ""
+    },
+    {
+     "text": "print a paper slip so a voter can verify the vote and recounts can be done",
+     "distractorNote": ""
+    },
+    {
+     "text": "register new voters",
+     "distractorNote": "It is a verification device."
+    },
+    {
+     "text": "announce the winners",
+     "distractorNote": "It does not declare results."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Voter Verifiable Paper Audit Trail is a backup for disputes.",
+   "keyConcept": "VVPAT adds verification.",
+   "difficulty": 2
+  },
+  {
+   "id": "8-sst-mcq-05-013",
+   "chapterNo": 5,
+   "chapterTitle": "Universal Franchise and India's Electoral System",
+   "topicTitle": "EVM and VVPAT",
+   "stem": "Which is an advantage of EVMs over paper ballots?",
+   "options": [
+    {
+     "text": "They need no electricity or machines at all",
+     "distractorNote": ""
+    },
+    {
+     "text": "They remove the need for polling stations",
+     "distractorNote": ""
+    },
+    {
+     "text": "Faster, more accurate counting and no ballot-box capturing of paper votes",
+     "distractorNote": ""
+    },
+    {
+     "text": "They guarantee higher turnout",
+     "distractorNote": "Turnout depends on voters."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "They also avoid invalid votes from wrong marking and are easy to transport.",
+   "keyConcept": "EVMs improve speed and accuracy.",
+   "difficulty": 3
+  },
+  {
+   "id": "8-sst-mcq-05-014",
+   "chapterNo": 5,
+   "chapterTitle": "Universal Franchise and India's Electoral System",
+   "topicTitle": "Reservation of seats",
+   "stem": "In the Lok Sabha, constituencies are reserved for",
+   "options": [
+    {
+     "text": "all women only",
+     "distractorNote": "The Women's Reservation Act came later."
+    },
+    {
+     "text": "only the Prime Minister's party",
+     "distractorNote": ""
+    },
+    {
+     "text": "military officers",
+     "distractorNote": ""
+    },
+    {
+     "text": "Scheduled Castes and Scheduled Tribes",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "84 seats are reserved for SCs and 47 for STs to ensure representation of groups long excluded.",
+   "keyConcept": "Reservation promotes inclusion.",
+   "difficulty": 2
+  },
+  {
+   "id": "8-sst-mcq-05-015",
+   "chapterNo": 5,
+   "chapterTitle": "Universal Franchise and India's Electoral System",
+   "topicTitle": "President's election",
+   "stem": "Who forms the electoral college that elects the President?",
+   "options": [
+    {
+     "text": "Elected members of both Houses of Parliament and the State Legislative Assemblies",
+     "distractorNote": ""
+    },
+    {
+     "text": "All citizens over 18",
+     "distractorNote": "The President is not elected directly."
+    },
+    {
+     "text": "Only Lok Sabha members",
+     "distractorNote": "State assemblies are also included."
+    },
+    {
+     "text": "Nominated members and Council members",
+     "distractorNote": "Nominated members and Council members do not vote."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "The single transferable vote is used, and the Delhi and Puducherry assemblies are included.",
+   "keyConcept": "The President is indirectly elected.",
+   "difficulty": 3
+  },
+  {
+   "id": "8-sst-mcq-05-016",
+   "chapterNo": 5,
+   "chapterTitle": "Universal Franchise and India's Electoral System",
+   "topicTitle": "Vice President",
+   "stem": "The Vice President of India is also the",
+   "options": [
+    {
+     "text": "Speaker of the Lok Sabha",
+     "distractorNote": "The Speaker is elected by Lok Sabha members."
+    },
+    {
+     "text": "chairperson of the Rajya Sabha",
+     "distractorNote": ""
+    },
+    {
+     "text": "Chief Election Commissioner",
+     "distractorNote": ""
+    },
+    {
+     "text": "head of the judiciary",
+     "distractorNote": "The Chief Justice leads the judiciary."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "The Vice President is elected by members of both Houses of Parliament.",
+   "keyConcept": "VP presides over Rajya Sabha.",
+   "difficulty": 2
+  },
+  {
+   "id": "8-sst-mcq-05-017",
+   "chapterNo": 5,
+   "chapterTitle": "Universal Franchise and India's Electoral System",
+   "topicTitle": "Accessibility",
+   "stem": "In 2024, for the first time, which facility was provided in the Lok Sabha election?",
+   "options": [
+    {
+     "text": "Voting through social media",
+     "distractorNote": ""
+    },
+    {
+     "text": "Voting with no identity proof",
+     "distractorNote": ""
+    },
+    {
+     "text": "Voting from home for the elderly and persons with disabilities",
+     "distractorNote": ""
+    },
+    {
+     "text": "Voting only through postal ballots for all",
+     "distractorNote": "Postal voting was for a specific category."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "The ECI also offered braille voter cards and special polling stations.",
+   "keyConcept": "ECI works to make voting accessible.",
+   "difficulty": 3
+  },
+  {
+   "id": "8-sst-mcq-05-018",
+   "chapterNo": 5,
+   "chapterTitle": "Universal Franchise and India's Electoral System",
+   "topicTitle": "Universal franchise",
+   "stem": "Assertion (A): In India, even poor and illiterate citizens could vote in the first general elections.\nReason (R): The Constitution gave every adult citizen one vote of equal value.",
+   "options": [
+    {
+     "text": "Both A and R are true, and R is the correct explanation of A.",
+     "distractorNote": ""
+    },
+    {
+     "text": "Both A and R are true, but R is not the correct explanation of A.",
+     "distractorNote": "R is the reason for A."
+    },
+    {
+     "text": "A is true, but R is false.",
+     "distractorNote": ""
+    },
+    {
+     "text": "A is false, but R is true.",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Article 326 guaranteed universal adult franchise regardless of literacy or income.",
+   "keyConcept": "Every adult has a vote.",
+   "difficulty": 3
+  },
+  {
+   "id": "8-sst-mcq-05-019",
+   "chapterNo": 5,
+   "chapterTitle": "Universal Franchise and India's Electoral System",
+   "topicTitle": "Challenges",
+   "stem": "Which is a challenge to India's electoral system mentioned in the chapter?",
+   "options": [
+    {
+     "text": "Too many women candidates",
+     "distractorNote": "Not mentioned as a challenge."
+    },
+    {
+     "text": "The use of secret ballot",
+     "distractorNote": "Secret ballot is a strength."
+    },
+    {
+     "text": "Elections held every five years",
+     "distractorNote": "Regular elections are the system itself."
+    },
+    {
+     "text": "Influence of money and candidates with criminal records",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "An informed and vigilant voter is the strongest safeguard.",
+   "keyConcept": "Informed voters guard democracy.",
+   "difficulty": 2
+  },
+  {
+   "id": "8-sst-mcq-06-001",
+   "chapterNo": 6,
+   "chapterTitle": "The Parliamentary System: Legislature and Executive",
+   "topicTitle": "Parliament",
+   "stem": "The Parliament of India consists of",
+   "options": [
+    {
+     "text": "the President, the Lok Sabha and the Rajya Sabha",
+     "distractorNote": ""
+    },
+    {
+     "text": "the Prime Minister and the Cabinet only",
+     "distractorNote": "These form the Executive."
+    },
+    {
+     "text": "the Supreme Court and the High Courts",
+     "distractorNote": "These form the Judiciary."
+    },
+    {
+     "text": "the Lok Sabha and the State Assemblies",
+     "distractorNote": "State Assemblies are not part of Parliament."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Parliament is bicameral, with a Lower House and an Upper House.",
+   "keyConcept": "Parliament = President + two Houses.",
+   "difficulty": 1
+  },
+  {
+   "id": "8-sst-mcq-06-002",
+   "chapterNo": 6,
+   "chapterTitle": "The Parliamentary System: Legislature and Executive",
+   "topicTitle": "Houses of Parliament",
+   "stem": "The Lower House of Parliament is the",
+   "options": [
+    {
+     "text": "Rajya Sabha",
+     "distractorNote": "This is the Upper House."
+    },
+    {
+     "text": "Lok Sabha",
+     "distractorNote": ""
+    },
+    {
+     "text": "Vidhan Sabha",
+     "distractorNote": "This is a State Assembly."
+    },
+    {
+     "text": "Gram Sabha",
+     "distractorNote": "This is a village body."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Lok Sabha, the House of the People, is directly elected.",
+   "keyConcept": "Lok Sabha = House of the People.",
+   "difficulty": 1
+  },
+  {
+   "id": "8-sst-mcq-06-003",
+   "chapterNo": 6,
+   "chapterTitle": "The Parliamentary System: Legislature and Executive",
+   "topicTitle": "Houses of Parliament",
+   "stem": "The maximum strength of the Lok Sabha fixed by the Constitution is",
+   "options": [
+    {
+     "text": "543",
+     "distractorNote": "This is the present number of elected seats."
+    },
+    {
+     "text": "245",
+     "distractorNote": "This is the Rajya Sabha strength."
+    },
+    {
+     "text": "550",
+     "distractorNote": ""
+    },
+    {
+     "text": "250",
+     "distractorNote": "This is not the constitutional maximum for Lok Sabha."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "The presiding officer of the Lok Sabha is the Speaker, elected by members.",
+   "keyConcept": "Lok Sabha maximum is 550.",
+   "difficulty": 2
+  },
+  {
+   "id": "8-sst-mcq-06-004",
+   "chapterNo": 6,
+   "chapterTitle": "The Parliamentary System: Legislature and Executive",
+   "topicTitle": "Houses of Parliament",
+   "stem": "The presiding officer of the Rajya Sabha is the",
+   "options": [
+    {
+     "text": "Speaker",
+     "distractorNote": "Speaker presides over the Lok Sabha."
+    },
+    {
+     "text": "Prime Minister",
+     "distractorNote": "The PM is the head of government."
+    },
+    {
+     "text": "Chief Justice of India",
+     "distractorNote": "He heads the Judiciary."
+    },
+    {
+     "text": "Vice President of India",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "The Vice President is the ex officio chairperson.",
+   "keyConcept": "VP chairs Rajya Sabha.",
+   "difficulty": 2
+  },
+  {
+   "id": "8-sst-mcq-06-005",
+   "chapterNo": 6,
+   "chapterTitle": "The Parliamentary System: Legislature and Executive",
+   "topicTitle": "Federalism",
+   "stem": "The Rajya Sabha reflects the spirit of",
+   "options": [
+    {
+     "text": "federalism, because it represents the states",
+     "distractorNote": ""
+    },
+    {
+     "text": "monarchy, because members are hereditary",
+     "distractorNote": "India has no monarchy."
+    },
+    {
+     "text": "direct democracy, because all citizens vote",
+     "distractorNote": "Members are indirectly elected."
+    },
+    {
+     "text": "military rule, because the army chooses it",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Federalism distributes power between the centre, states and local governments.",
+   "keyConcept": "The Rajya Sabha represents states.",
+   "difficulty": 2
+  },
+  {
+   "id": "8-sst-mcq-06-006",
+   "chapterNo": 6,
+   "chapterTitle": "The Parliamentary System: Legislature and Executive",
+   "topicTitle": "Lawmaking",
+   "stem": "A bill becomes an act when it is passed by Parliament and",
+   "options": [
+    {
+     "text": "is approved by the Chief Justice",
+     "distractorNote": "The Judiciary is not part of the process."
+    },
+    {
+     "text": "receives the President's assent",
+     "distractorNote": ""
+    },
+    {
+     "text": "is signed by the Speaker alone",
+     "distractorNote": "The President's assent is needed."
+    },
+    {
+     "text": "is announced on television",
+     "distractorNote": "Publication is not the legal step."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "After assent it is notified in the Gazette.",
+   "keyConcept": "Presidential assent makes a bill law.",
+   "difficulty": 2
+  },
+  {
+   "id": "8-sst-mcq-06-007",
+   "chapterNo": 6,
+   "chapterTitle": "The Parliamentary System: Legislature and Executive",
+   "topicTitle": "Lawmaking",
+   "stem": "A Money Bill can be introduced only in the",
+   "options": [
+    {
+     "text": "Rajya Sabha, with the Speaker's consent",
+     "distractorNote": "It cannot start there."
+    },
+    {
+     "text": "Supreme Court, with the Chief Justice's consent",
+     "distractorNote": "The Judiciary does not introduce bills."
+    },
+    {
+     "text": "Lok Sabha, with the President's prior recommendation",
+     "distractorNote": ""
+    },
+    {
+     "text": "either House, like any other bill",
+     "distractorNote": "Ordinary bills may start in either; Money Bills cannot."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "A Money Bill deals with taxation, borrowing and spending.",
+   "keyConcept": "Money Bills begin in the Lok Sabha.",
+   "difficulty": 3
+  },
+  {
+   "id": "8-sst-mcq-06-008",
+   "chapterNo": 6,
+   "chapterTitle": "The Parliamentary System: Legislature and Executive",
+   "topicTitle": "Lawmaking",
+   "stem": "Which Article, added by the 86th Amendment of 2002, led to the Right to Education Act of 2009?",
+   "options": [
+    {
+     "text": "Article 14",
+     "distractorNote": "This covers equality before law."
+    },
+    {
+     "text": "Article 32",
+     "distractorNote": "This covers constitutional remedies."
+    },
+    {
+     "text": "Article 326",
+     "distractorNote": "This covers universal adult franchise."
+    },
+    {
+     "text": "Article 21A",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Article 21A gives free and compulsory education to children aged 6-14.",
+   "keyConcept": "RTE grew from Article 21A.",
+   "difficulty": 3
+  },
+  {
+   "id": "8-sst-mcq-06-009",
+   "chapterNo": 6,
+   "chapterTitle": "The Parliamentary System: Legislature and Executive",
+   "topicTitle": "Executive",
+   "stem": "The Union Executive consists of",
+   "options": [
+    {
+     "text": "the President, the Vice President and the Council of Ministers headed by the Prime Minister",
+     "distractorNote": ""
+    },
+    {
+     "text": "Lok Sabha and Rajya Sabha",
+     "distractorNote": "These form the Legislature."
+    },
+    {
+     "text": "The Supreme Court and High Courts",
+     "distractorNote": "These form the Judiciary."
+    },
+    {
+     "text": "The Election Commission and CAG",
+     "distractorNote": "They are independent bodies."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "The Executive implements laws and runs the government.",
+   "keyConcept": "Executive implements laws.",
+   "difficulty": 2
+  },
+  {
+   "id": "8-sst-mcq-06-010",
+   "chapterNo": 6,
+   "chapterTitle": "The Parliamentary System: Legislature and Executive",
+   "topicTitle": "Executive accountability",
+   "stem": "The Council of Ministers is collectively responsible to the",
+   "options": [
+    {
+     "text": "Rajya Sabha",
+     "distractorNote": "Responsibility is to the Lok Sabha."
+    },
+    {
+     "text": "Lok Sabha",
+     "distractorNote": ""
+    },
+    {
+     "text": "Supreme Court",
+     "distractorNote": "The Court reviews, but the Ministers answer to the Lok Sabha."
+    },
+    {
+     "text": "Election Commission",
+     "distractorNote": "It does not hold the Ministers responsible."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "If the government loses the majority, it can be removed.",
+   "keyConcept": "Executive answers to the Lok Sabha.",
+   "difficulty": 3
+  },
+  {
+   "id": "8-sst-mcq-06-011",
+   "chapterNo": 6,
+   "chapterTitle": "The Parliamentary System: Legislature and Executive",
+   "topicTitle": "Question Hour",
+   "stem": "Question Hour is the time in Parliament when",
+   "options": [
+    {
+     "text": "ministers question the MPs",
+     "distractorNote": "It is the other way round."
+    },
+    {
+     "text": "the Speaker tests new MPs",
+     "distractorNote": ""
+    },
+    {
+     "text": "MPs ask ministers about government policies and work",
+     "distractorNote": ""
+    },
+    {
+     "text": "judges question the ministers",
+     "distractorNote": "Judges do not take part."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "It holds the Executive accountable by making ministers justify actions.",
+   "keyConcept": "Question Hour checks the government.",
+   "difficulty": 2
+  },
+  {
+   "id": "8-sst-mcq-06-012",
+   "chapterNo": 6,
+   "chapterTitle": "The Parliamentary System: Legislature and Executive",
+   "topicTitle": "Symbols",
+   "stem": "The Sengol, placed near the Speaker's chair in the new Lok Sabha, is a symbol of",
+   "options": [
+    {
+     "text": "military victory over the Mughals",
+     "distractorNote": ""
+    },
+    {
+     "text": "the Maratha navy",
+     "distractorNote": ""
+    },
+    {
+     "text": "the British Crown's authority",
+     "distractorNote": "It is of Chola origin."
+    },
+    {
+     "text": "righteous rule guided by dharma and of the transfer of power",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "It was handed to Nehru on 14 August 1947.",
+   "keyConcept": "Sengol = righteous rule.",
+   "difficulty": 2
+  },
+  {
+   "id": "8-sst-mcq-06-013",
+   "chapterNo": 6,
+   "chapterTitle": "The Parliamentary System: Legislature and Executive",
+   "topicTitle": "Bicameralism",
+   "stem": "One reason for a bicameral Parliament at the Union level is that",
+   "options": [
+    {
+     "text": "a second House allows careful review of bills and represents states",
+     "distractorNote": ""
+    },
+    {
+     "text": "one House cannot pass laws",
+     "distractorNote": "The Lok Sabha can pass laws."
+    },
+    {
+     "text": "the Rajya Sabha elects the Prime Minister's party",
+     "distractorNote": ""
+    },
+    {
+     "text": "it reduces the need for a Constitution",
+     "distractorNote": "The Constitution remains supreme."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "The Rajya Sabha balances national unity with local interests.",
+   "keyConcept": "Second house reviews and revises bills.",
+   "difficulty": 3
+  },
+  {
+   "id": "8-sst-mcq-06-014",
+   "chapterNo": 6,
+   "chapterTitle": "The Parliamentary System: Legislature and Executive",
+   "topicTitle": "Executive accountability",
+   "stem": "Assertion (A): The Lok Sabha is called the voice of the people.\nReason (R): Its members are directly elected by adult citizens through universal franchise.",
+   "options": [
+    {
+     "text": "Both A and R are true, and R is the correct explanation of A.",
+     "distractorNote": ""
+    },
+    {
+     "text": "Both A and R are true, but R is not the correct explanation of A.",
+     "distractorNote": "R directly explains A."
+    },
+    {
+     "text": "A is true, but R is false.",
+     "distractorNote": ""
+    },
+    {
+     "text": "A is false, but R is true.",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Because the people elect its members directly, the House speaks for them.",
+   "keyConcept": "Direct election makes the Lok Sabha the voice of the people.",
+   "difficulty": 3
+  },
+  {
+   "id": "8-sst-mcq-06-015",
+   "chapterNo": 6,
+   "chapterTitle": "The Parliamentary System: Legislature and Executive",
+   "topicTitle": "Role of the Legislature",
+   "stem": "Which is a legislative function of Parliament?",
+   "options": [
+    {
+     "text": "Deciding court cases",
+     "distractorNote": "This is the Judiciary's work."
+    },
+    {
+     "text": "Making laws and passing the budget",
+     "distractorNote": ""
+    },
+    {
+     "text": "Conducting elections",
+     "distractorNote": "This is the ECI's work."
+    },
+    {
+     "text": "Enforcing laws through police",
+     "distractorNote": "This is Executive work."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Parliament also amends the Constitution and oversees the government.",
+   "keyConcept": "Legislature makes laws.",
+   "difficulty": 2
+  },
+  {
+   "id": "8-sst-mcq-06-016",
+   "chapterNo": 6,
+   "chapterTitle": "The Parliamentary System: Legislature and Executive",
+   "topicTitle": "Separation of powers",
+   "stem": "The system in which the Legislature, Executive and Judiciary have separate roles is called",
+   "options": [
+    {
+     "text": "federalism",
+     "distractorNote": "This divides power between centre and states."
+    },
+    {
+     "text": "universal franchise",
+     "distractorNote": "This is about voting."
+    },
+    {
+     "text": "separation of powers",
+     "distractorNote": ""
+    },
+    {
+     "text": "secularism",
+     "distractorNote": "This is about religion."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "It prevents any one organ from becoming too powerful.",
+   "keyConcept": "Three organs, separate roles.",
+   "difficulty": 3
+  },
+  {
+   "id": "8-sst-mcq-06-017",
+   "chapterNo": 6,
+   "chapterTitle": "The Parliamentary System: Legislature and Executive",
+   "topicTitle": "Role of Parliament",
+   "stem": "MPs from different parties debate bills and sit on committees. This shows that Parliament",
+   "options": [
+    {
+     "text": "is controlled by one party only",
+     "distractorNote": "Different parties take part."
+    },
+    {
+     "text": "does not need public opinion",
+     "distractorNote": "It represents the people."
+    },
+    {
+     "text": "cannot question the government",
+     "distractorNote": "It can, through Question Hour and committees."
+    },
+    {
+     "text": "provides a forum where varied opinions are heard",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Parliament is called the voice of the people.",
+   "keyConcept": "Parliament is the people's voice.",
+   "difficulty": 2
+  },
+  {
+   "id": "8-sst-mcq-06-018",
+   "chapterNo": 6,
+   "chapterTitle": "The Parliamentary System: Legislature and Executive",
+   "topicTitle": "Women's reservation",
+   "stem": "The Women's Reservation Bill of 2023 required a Constitution amendment, so it needed",
+   "options": [
+    {
+     "text": "wide agreement among parties",
+     "distractorNote": ""
+    },
+    {
+     "text": "only the President's signature",
+     "distractorNote": "Parliament must pass it first."
+    },
+    {
+     "text": "only a vote in the Rajya Sabha",
+     "distractorNote": "Both houses must pass it."
+    },
+    {
+     "text": "no vote at all",
+     "distractorNote": "A vote is needed."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "It had been discussed for over 25 years before passing.",
+   "keyConcept": "Amendments need broad consensus.",
+   "difficulty": 3
+  },
+  {
+   "id": "8-sst-mcq-06-019",
+   "chapterNo": 6,
+   "chapterTitle": "The Parliamentary System: Legislature and Executive",
+   "topicTitle": "Houses of Parliament",
+   "stem": "Rajya Sabha is also called the",
+   "options": [
+    {
+     "text": "House of the People",
+     "distractorNote": "This is Lok Sabha."
+    },
+    {
+     "text": "Council of States",
+     "distractorNote": ""
+    },
+    {
+     "text": "Council of Ministers",
+     "distractorNote": "This is the Executive."
+    },
+    {
+     "text": "Legislative Council",
+     "distractorNote": "This is a state-level body."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "It is the Upper House.",
+   "keyConcept": "Rajya Sabha = Council of States.",
+   "difficulty": 1
+  },
+  {
+   "id": "8-sst-mcq-06-020",
+   "chapterNo": 6,
+   "chapterTitle": "The Parliamentary System: Legislature and Executive",
+   "topicTitle": "Role of the Speaker",
+   "stem": "The Speaker of the Lok Sabha",
+   "options": [
+    {
+     "text": "is appointed by the Prime Minister",
+     "distractorNote": ""
+    },
+    {
+     "text": "is the head of the Executive",
+     "distractorNote": "The PM leads the government."
+    },
+    {
+     "text": "conducts sessions and maintains discipline in the House",
+     "distractorNote": ""
+    },
+    {
+     "text": "decides court cases",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "The Speaker is elected by Lok Sabha members.",
+   "keyConcept": "Speaker presides over Lok Sabha.",
+   "difficulty": 2
+  },
+  {
+   "id": "8-sst-mcq-07-001",
+   "chapterNo": 7,
+   "chapterTitle": "Factors of Production",
+   "topicTitle": "Four factors",
+   "stem": "Which of these is NOT counted as a factor of production in the chapter?",
+   "options": [
+    {
+     "text": "Land",
+     "distractorNote": "Land is a factor."
+    },
+    {
+     "text": "Labour",
+     "distractorNote": "Labour is a factor."
+    },
+    {
+     "text": "Entrepreneurship",
+     "distractorNote": "Entrepreneurship is a factor."
+    },
+    {
+     "text": "Advertising",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "The four factors are land, labour, capital and entrepreneurship; technology acts as a facilitator.",
+   "keyConcept": "Four factors plus technology.",
+   "difficulty": 1
+  },
+  {
+   "id": "8-sst-mcq-07-002",
+   "chapterNo": 7,
+   "chapterTitle": "Factors of Production",
+   "topicTitle": "Land",
+   "stem": "In economics, 'land' includes",
+   "options": [
+    {
+     "text": "soil, forests, water, air, sunlight and minerals",
+     "distractorNote": ""
+    },
+    {
+     "text": "only the ground under a building",
+     "distractorNote": ""
+    },
+    {
+     "text": "only farmland",
+     "distractorNote": "It includes all natural resources."
+    },
+    {
+     "text": "machinery on the land",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Businesses buy or rent land.",
+   "keyConcept": "Land = natural resources.",
+   "difficulty": 1
+  },
+  {
+   "id": "8-sst-mcq-07-003",
+   "chapterNo": 7,
+   "chapterTitle": "Factors of Production",
+   "topicTitle": "Labour",
+   "stem": "Which of these is an example of labour as a factor of production?",
+   "options": [
+    {
+     "text": "A sewing machine in a tailor's shop",
+     "distractorNote": ""
+    },
+    {
+     "text": "A teacher's mental effort in a school",
+     "distractorNote": ""
+    },
+    {
+     "text": "A plot of land for a factory",
+     "distractorNote": ""
+    },
+    {
+     "text": "The idea to open a new restaurant",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Labour is the physical and mental effort of people in production.",
+   "keyConcept": "Labour = human effort.",
+   "difficulty": 2
+  },
+  {
+   "id": "8-sst-mcq-07-004",
+   "chapterNo": 7,
+   "chapterTitle": "Factors of Production",
+   "topicTitle": "Capital",
+   "stem": "Which of these is capital?",
+   "options": [
+    {
+     "text": "A river used for irrigation",
+     "distractorNote": ""
+    },
+    {
+     "text": "The skill of a farmer",
+     "distractorNote": "This is human capital, not physical capital."
+    },
+    {
+     "text": "A machine used to stitch clothes",
+     "distractorNote": ""
+    },
+    {
+     "text": "The idea for a business",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "Capital includes money and human-made durable assets like machinery, tools and factories.",
+   "keyConcept": "Physical capital = human-made durable assets.",
+   "difficulty": 2
+  },
+  {
+   "id": "8-sst-mcq-07-005",
+   "chapterNo": 7,
+   "chapterTitle": "Factors of Production",
+   "topicTitle": "Human capital",
+   "stem": "Human capital is",
+   "options": [
+    {
+     "text": "money kept in a bank",
+     "distractorNote": "This is financial capital."
+    },
+    {
+     "text": "machines in a factory",
+     "distractorNote": "This is physical capital."
+    },
+    {
+     "text": "land owned by workers",
+     "distractorNote": ""
+    },
+    {
+     "text": "the skills, knowledge and health of people that improve the quality of labour",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "It grows through education, training and health and stays with the person.",
+   "keyConcept": "Human capital lives in people.",
+   "difficulty": 2
+  },
+  {
+   "id": "8-sst-mcq-07-006",
+   "chapterNo": 7,
+   "chapterTitle": "Factors of Production",
+   "topicTitle": "Human capital",
+   "stem": "How does human capital differ from physical capital?",
+   "options": [
+    {
+     "text": "Physical capital can be bought and sold, while human capital lives in people and grows by learning",
+     "distractorNote": ""
+    },
+    {
+     "text": "Human capital is made of machines",
+     "distractorNote": "Machines are physical capital."
+    },
+    {
+     "text": "Physical capital improves with schooling",
+     "distractorNote": "Education improves human capital."
+    },
+    {
+     "text": "They are exactly the same",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "A machine can be sold; a person's skill stays with the person.",
+   "keyConcept": "Physical and human capital differ.",
+   "difficulty": 3
+  },
+  {
+   "id": "8-sst-mcq-07-007",
+   "chapterNo": 7,
+   "chapterTitle": "Factors of Production",
+   "topicTitle": "Entrepreneurship",
+   "stem": "The factor that brings land, labour and capital together by taking risk and organising is",
+   "options": [
+    {
+     "text": "technology",
+     "distractorNote": "Technology is a facilitator."
+    },
+    {
+     "text": "entrepreneurship",
+     "distractorNote": ""
+    },
+    {
+     "text": "land",
+     "distractorNote": "Land is a resource."
+    },
+    {
+     "text": "interest",
+     "distractorNote": "Interest is a payment for capital, not a factor."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Without the entrepreneur the other factors lie idle.",
+   "keyConcept": "Entrepreneur organises production.",
+   "difficulty": 2
+  },
+  {
+   "id": "8-sst-mcq-07-008",
+   "chapterNo": 7,
+   "chapterTitle": "Factors of Production",
+   "topicTitle": "Technology",
+   "stem": "In the chapter, technology is described as",
+   "options": [
+    {
+     "text": "a fifth type of land",
+     "distractorNote": "Technology is not land."
+    },
+    {
+     "text": "a replacement for all entrepreneurs",
+     "distractorNote": "It cannot replace creativity or decisions."
+    },
+    {
+     "text": "a facilitator that helps produce more with the same or fewer inputs",
+     "distractorNote": ""
+    },
+    {
+     "text": "a payment given to workers",
+     "distractorNote": "It is not a payment."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "Machines and robots can replace some labour, but humans still decide and create.",
+   "keyConcept": "Technology enhances productivity.",
+   "difficulty": 2
+  },
+  {
+   "id": "8-sst-mcq-07-009",
+   "chapterNo": 7,
+   "chapterTitle": "Factors of Production",
+   "topicTitle": "Technology",
+   "stem": "A risk of using technology that replaces labour is that",
+   "options": [
+    {
+     "text": "production always falls",
+     "distractorNote": ""
+    },
+    {
+     "text": "costs always increase",
+     "distractorNote": ""
+    },
+    {
+     "text": "land becomes useless",
+     "distractorNote": ""
+    },
+    {
+     "text": "workers may lose jobs unless they are retrained",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Skill development lets labour be upgraded rather than discarded.",
+   "keyConcept": "Technology needs skill development.",
+   "difficulty": 3
+  },
+  {
+   "id": "8-sst-mcq-07-010",
+   "chapterNo": 7,
+   "chapterTitle": "Factors of Production",
+   "topicTitle": "Raising capital",
+   "stem": "The first source of capital for a small business is usually",
+   "options": [
+    {
+     "text": "personal savings, family and friends",
+     "distractorNote": ""
+    },
+    {
+     "text": "the stock market",
+     "distractorNote": "Large companies use it."
+    },
+    {
+     "text": "selling land to the government",
+     "distractorNote": "Not the first source."
+    },
+    {
+     "text": "foreign aid",
+     "distractorNote": "Not typical for small business."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Then bank loans are used, on which interest is paid.",
+   "keyConcept": "Small businesses start with savings.",
+   "difficulty": 2
+  },
+  {
+   "id": "8-sst-mcq-07-011",
+   "chapterNo": 7,
+   "chapterTitle": "Factors of Production",
+   "topicTitle": "Raising capital",
+   "stem": "A company that raises money by selling shares to the public uses the",
+   "options": [
+    {
+     "text": "barter market",
+     "distractorNote": "No shares in a barter."
+    },
+    {
+     "text": "stock market",
+     "distractorNote": ""
+    },
+    {
+     "text": "labour market",
+     "distractorNote": "This is for hiring."
+    },
+    {
+     "text": "land market",
+     "distractorNote": "This is for land."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Shareholders receive part of the profit as a dividend.",
+   "keyConcept": "Shares raise capital.",
+   "difficulty": 3
+  },
+  {
+   "id": "8-sst-mcq-07-012",
+   "chapterNo": 7,
+   "chapterTitle": "Factors of Production",
+   "topicTitle": "Demographic dividend",
+   "stem": "The demographic dividend is the benefit when a country has",
+   "options": [
+    {
+     "text": "many elderly people",
+     "distractorNote": ""
+    },
+    {
+     "text": "rich natural resources",
+     "distractorNote": "This is about people."
+    },
+    {
+     "text": "a large share of young working people and fewer dependants",
+     "distractorNote": ""
+    },
+    {
+     "text": "very high taxes",
+     "distractorNote": "Taxes are not the dividend."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "India has about 65% of people under 35; to gain, it must invest in skills.",
+   "keyConcept": "Young population needs skilling.",
+   "difficulty": 2
+  },
+  {
+   "id": "8-sst-mcq-07-013",
+   "chapterNo": 7,
+   "chapterTitle": "Factors of Production",
+   "topicTitle": "Demographic dividend",
+   "stem": "For India to gain from its demographic dividend it must",
+   "options": [
+    {
+     "text": "reduce the working age",
+     "distractorNote": "Working people drive growth."
+    },
+    {
+     "text": "stop all technology",
+     "distractorNote": ""
+    },
+    {
+     "text": "depend only on imports",
+     "distractorNote": ""
+    },
+    {
+     "text": "give youth quality education, health and skill training",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Skilled youth raise productivity and growth.",
+   "keyConcept": "Invest in youth.",
+   "difficulty": 3
+  },
+  {
+   "id": "8-sst-mcq-07-014",
+   "chapterNo": 7,
+   "chapterTitle": "Factors of Production",
+   "topicTitle": "Skill heritage",
+   "stem": "Which feature of ancient Indian shipping supported Indian Ocean trade for over 2,000 years?",
+   "options": [
+    {
+     "text": "Stitched ships using cords instead of nails",
+     "distractorNote": ""
+    },
+    {
+     "text": "Steel-hulled steamships",
+     "distractorNote": ""
+    },
+    {
+     "text": "Ships powered by petrol",
+     "distractorNote": ""
+    },
+    {
+     "text": "Rafts made of glass",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Skills passed through generations combined art and knowledge.",
+   "keyConcept": "India's skills were highly developed.",
+   "difficulty": 2
+  },
+  {
+   "id": "8-sst-mcq-07-015",
+   "chapterNo": 7,
+   "chapterTitle": "Factors of Production",
+   "topicTitle": "Skill heritage",
+   "stem": "In ancient India, tools were worshipped on occasions like Vishwakarma or Ayudha puja because work was seen as",
+   "options": [
+    {
+     "text": "a punishment",
+     "distractorNote": ""
+    },
+    {
+     "text": "an offering done with devotion",
+     "distractorNote": ""
+    },
+    {
+     "text": "a task only for kings",
+     "distractorNote": ""
+    },
+    {
+     "text": "a sport",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Work blended kala (art) and vidya (knowledge).",
+   "keyConcept": "Work was respected.",
+   "difficulty": 2
+  },
+  {
+   "id": "8-sst-mcq-07-016",
+   "chapterNo": 7,
+   "chapterTitle": "Factors of Production",
+   "topicTitle": "Ratna's restaurant",
+   "stem": "The rent of Ratna's restaurant doubles. The most direct effect is that",
+   "options": [
+    {
+     "text": "her labour cost drops",
+     "distractorNote": "Rent affects land cost."
+    },
+    {
+     "text": "customers must increase",
+     "distractorNote": ""
+    },
+    {
+     "text": "her cost of production rises and profit falls",
+     "distractorNote": ""
+    },
+    {
+     "text": "her capital gets cheaper",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "She may raise prices, shift, or cut other costs.",
+   "keyConcept": "Higher rent raises costs.",
+   "difficulty": 3
+  },
+  {
+   "id": "8-sst-mcq-07-017",
+   "chapterNo": 7,
+   "chapterTitle": "Factors of Production",
+   "topicTitle": "Ratna's restaurant",
+   "stem": "A new restaurant opens next to Ratna's. This is an example of",
+   "options": [
+    {
+     "text": "a loan",
+     "distractorNote": ""
+    },
+    {
+     "text": "technology",
+     "distractorNote": ""
+    },
+    {
+     "text": "human capital",
+     "distractorNote": ""
+    },
+    {
+     "text": "competition",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "She must attract customers through service, quality or price.",
+   "keyConcept": "Competition affects businesses.",
+   "difficulty": 2
+  },
+  {
+   "id": "8-sst-mcq-07-018",
+   "chapterNo": 7,
+   "chapterTitle": "Factors of Production",
+   "topicTitle": "Entrepreneurship",
+   "stem": "Assertion (A): Entrepreneurship is called the driving force of production.\nReason (R): Entrepreneurs bring land, labour and capital together and bear the risk.",
+   "options": [
+    {
+     "text": "Both A and R are true, and R is the correct explanation of A.",
+     "distractorNote": ""
+    },
+    {
+     "text": "Both A and R are true, but R is not the correct explanation of A.",
+     "distractorNote": ""
+    },
+    {
+     "text": "A is true, but R is false.",
+     "distractorNote": ""
+    },
+    {
+     "text": "A is false, but R is true.",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "They organise the factors, so R explains A.",
+   "keyConcept": "Entrepreneurs drive production.",
+   "difficulty": 3
+  },
+  {
+   "id": "8-sst-mcq-07-019",
+   "chapterNo": 7,
+   "chapterTitle": "Factors of Production",
+   "topicTitle": "Education and training",
+   "stem": "Education and training in building human capital are best described as",
+   "options": [
+    {
+     "text": "complementary, since knowledge needs practice to be useful",
+     "distractorNote": ""
+    },
+    {
+     "text": "substitutes, so one is enough",
+     "distractorNote": "They complement each other."
+    },
+    {
+     "text": "unrelated to labour quality",
+     "distractorNote": "They raise labour quality."
+    },
+    {
+     "text": "harmful to production",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "A civil engineer learns design in college and then learns on site.",
+   "keyConcept": "Education plus training.",
+   "difficulty": 3
+  },
+  {
+   "id": "8-sst-mcq-07-020",
+   "chapterNo": 7,
+   "chapterTitle": "Factors of Production",
+   "topicTitle": "Raising capital",
+   "stem": "The amount a borrower pays to a lender for using the lender's money for a period is called",
+   "options": [
+    {
+     "text": "dividend",
+     "distractorNote": "A dividend is paid by a company to its shareholders out of profits."
+    },
+    {
+     "text": "interest",
+     "distractorNote": ""
+    },
+    {
+     "text": "rent",
+     "distractorNote": "Rent is paid for using land or space."
+    },
+    {
+     "text": "wage",
+     "distractorNote": "A wage is paid for labour."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "A bank loan must be repaid with interest, while shareholders receive a dividend.",
+   "keyConcept": "Interest is the price of borrowed money.",
+   "difficulty": 1
+  },
+  {
+   "id": "8-sst-mcq-09-001",
+   "chapterNo": 9,
+   "chapterTitle": "India's Long Road to Independence",
+   "topicTitle": "Early Congress",
+   "stem": "When the Indian National Congress was founded in 1885, it mainly",
+   "options": [
+    {
+     "text": "demanded complete independence at once",
+     "distractorNote": "Purna Swaraj came in 1929."
+    },
+    {
+     "text": "began an armed revolt",
+     "distractorNote": ""
+    },
+    {
+     "text": "asked for administrative concessions and gradual self-government within the Empire",
+     "distractorNote": ""
+    },
+    {
+     "text": "boycotted all British goods",
+     "distractorNote": "This came later with Swadeshi."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "It endorsed Swaraj in 1906 and Purna Swaraj in 1929.",
+   "keyConcept": "Early Congress was moderate.",
+   "difficulty": 1
+  },
+  {
+   "id": "8-sst-mcq-09-002",
+   "chapterNo": 9,
+   "chapterTitle": "India's Long Road to Independence",
+   "topicTitle": "Partition of Bengal",
+   "stem": "Viceroy Curzon's partition of Bengal in 1905 led to",
+   "options": [
+    {
+     "text": "the Quit India Movement",
+     "distractorNote": "This was in 1942."
+    },
+    {
+     "text": "the Poona Pact",
+     "distractorNote": "This was in 1932."
+    },
+    {
+     "text": "the Dandi March",
+     "distractorNote": "This was in 1930."
+    },
+    {
+     "text": "the Swadeshi and Boycott movements",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "The partition was annulled in 1911 and the capital shifted to Delhi.",
+   "keyConcept": "Partition sparked a national awakening.",
+   "difficulty": 2
+  },
+  {
+   "id": "8-sst-mcq-09-003",
+   "chapterNo": 9,
+   "chapterTitle": "India's Long Road to Independence",
+   "topicTitle": "Nationalists",
+   "stem": "Who said, 'Swaraj is my birthright, and I shall have it'?",
+   "options": [
+    {
+     "text": "Bal Gangadhar Tilak",
+     "distractorNote": ""
+    },
+    {
+     "text": "Gopal Krishna Gokhale",
+     "distractorNote": "He was a Moderate."
+    },
+    {
+     "text": "Mahatma Gandhi",
+     "distractorNote": "He used 'Do or Die'."
+    },
+    {
+     "text": "Lala Lajpat Rai",
+     "distractorNote": "He is called Lion of Punjab."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Tilak used the Kesari and festivals like Ganesh Chaturthi to awaken people.",
+   "keyConcept": "Tilak voiced the demand for Swaraj.",
+   "difficulty": 2
+  },
+  {
+   "id": "8-sst-mcq-09-004",
+   "chapterNo": 9,
+   "chapterTitle": "India's Long Road to Independence",
+   "topicTitle": "Nationalists",
+   "stem": "The 'Lion of Punjab', injured in a lathi charge protesting the Simon Commission, was",
+   "options": [
+    {
+     "text": "Bhagat Singh",
+     "distractorNote": "He was hanged in 1931."
+    },
+    {
+     "text": "Lala Lajpat Rai",
+     "distractorNote": ""
+    },
+    {
+     "text": "Sardar Patel",
+     "distractorNote": ""
+    },
+    {
+     "text": "Bagha Jatin",
+     "distractorNote": "He was a Bengal revolutionary."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "The Simon Commission had no Indian member.",
+   "keyConcept": "Lajpat Rai was injured in 1928.",
+   "difficulty": 2
+  },
+  {
+   "id": "8-sst-mcq-09-005",
+   "chapterNo": 9,
+   "chapterTitle": "India's Long Road to Independence",
+   "topicTitle": "Revolutionaries",
+   "stem": "Which party, founded by Indian migrants in North America, tried to start a mutiny in the British Indian Army during World War I?",
+   "options": [
+    {
+     "text": "The Swaraj Party",
+     "distractorNote": "It was a political party within Indian politics."
+    },
+    {
+     "text": "The Khilafat Committee",
+     "distractorNote": "It was linked with Khilafat."
+    },
+    {
+     "text": "The Ghadar Party",
+     "distractorNote": ""
+    },
+    {
+     "text": "The Anushilan Samiti",
+     "distractorNote": "It was in Bengal."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "Ghadar tried to exploit Britain's involvement in the war.",
+   "keyConcept": "Ghadar aimed at mutiny.",
+   "difficulty": 2
+  },
+  {
+   "id": "8-sst-mcq-09-006",
+   "chapterNo": 9,
+   "chapterTitle": "India's Long Road to Independence",
+   "topicTitle": "Revolutionaries",
+   "stem": "Who is nicknamed 'Bagha' after wrestling a tiger bare-handed?",
+   "options": [
+    {
+     "text": "Rash Behari Bose",
+     "distractorNote": "He planned the 1912 bomb attack."
+    },
+    {
+     "text": "Khudiram Bose",
+     "distractorNote": "He was hanged at 18."
+    },
+    {
+     "text": "Chandrashekhar Azad",
+     "distractorNote": "A revolutionary, but not this nickname."
+    },
+    {
+     "text": "Jatin Mukherjee (Bagha Jatin)",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "He belonged to the Anushilan Samiti.",
+   "keyConcept": "Bagha Jatin was a Bengal revolutionary.",
+   "difficulty": 2
+  },
+  {
+   "id": "8-sst-mcq-09-007",
+   "chapterNo": 9,
+   "chapterTitle": "India's Long Road to Independence",
+   "topicTitle": "Gandhi's movements",
+   "stem": "The 'Sardar' title was given to Vallabhbhai Patel for leading the",
+   "options": [
+    {
+     "text": "Bardoli satyagraha of 1928",
+     "distractorNote": ""
+    },
+    {
+     "text": "Dandi March",
+     "distractorNote": ""
+    },
+    {
+     "text": "Quit India Movement",
+     "distractorNote": ""
+    },
+    {
+     "text": "Poona Pact talks",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "He led peasants refusing to pay increased taxes.",
+   "keyConcept": "Patel led Bardoli.",
+   "difficulty": 2
+  },
+  {
+   "id": "8-sst-mcq-09-008",
+   "chapterNo": 9,
+   "chapterTitle": "India's Long Road to Independence",
+   "topicTitle": "Gandhi's movements",
+   "stem": "Which event in 1919 allowed detention without trial and led to protests?",
+   "options": [
+    {
+     "text": "The Cripps Mission",
+     "distractorNote": "It came in 1942."
+    },
+    {
+     "text": "The Rowlatt Act",
+     "distractorNote": ""
+    },
+    {
+     "text": "The Poona Pact",
+     "distractorNote": ""
+    },
+    {
+     "text": "The Radcliffe Award",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "The Jallianwala Bagh massacre followed on 13 April 1919.",
+   "keyConcept": "Rowlatt Act triggered protests.",
+   "difficulty": 3
+  },
+  {
+   "id": "8-sst-mcq-09-009",
+   "chapterNo": 9,
+   "chapterTitle": "India's Long Road to Independence",
+   "topicTitle": "Gandhi's movements",
+   "stem": "The Jallianwala Bagh massacre took place in",
+   "options": [
+    {
+     "text": "Delhi",
+     "distractorNote": ""
+    },
+    {
+     "text": "Lahore",
+     "distractorNote": ""
+    },
+    {
+     "text": "Amritsar",
+     "distractorNote": ""
+    },
+    {
+     "text": "Kanpur",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "On 13 April 1919, General Dyer's troops fired on a gathering.",
+   "keyConcept": "Jallianwala Bagh was in Amritsar.",
+   "difficulty": 1
+  },
+  {
+   "id": "8-sst-mcq-09-010",
+   "chapterNo": 9,
+   "chapterTitle": "India's Long Road to Independence",
+   "topicTitle": "Gandhi's movements",
+   "stem": "Gandhi called off the Non-Cooperation Movement in 1922 after",
+   "options": [
+    {
+     "text": "the Rowlatt Act was withdrawn",
+     "distractorNote": ""
+    },
+    {
+     "text": "India became independent",
+     "distractorNote": ""
+    },
+    {
+     "text": "the Simon Commission arrived",
+     "distractorNote": ""
+    },
+    {
+     "text": "a mob burnt a police station at Chauri Chaura",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "He saw the violence as inhuman and abruptly ended the movement.",
+   "keyConcept": "Gandhi insisted on non-violence.",
+   "difficulty": 3
+  },
+  {
+   "id": "8-sst-mcq-09-011",
+   "chapterNo": 9,
+   "chapterTitle": "India's Long Road to Independence",
+   "topicTitle": "Civil Disobedience",
+   "stem": "The Salt March of 1930 led by Gandhi ended at",
+   "options": [
+    {
+     "text": "Dandi",
+     "distractorNote": ""
+    },
+    {
+     "text": "Bardoli",
+     "distractorNote": "Bardoli is linked with Patel's satyagraha."
+    },
+    {
+     "text": "Chauri Chaura",
+     "distractorNote": "Violence there ended an earlier movement."
+    },
+    {
+     "text": "Sabarmati",
+     "distractorNote": "He started from there."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "He covered about 380 km and made salt, breaking the salt law.",
+   "keyConcept": "Dandi was the salt march's end.",
+   "difficulty": 2
+  },
+  {
+   "id": "8-sst-mcq-09-012",
+   "chapterNo": 9,
+   "chapterTitle": "India's Long Road to Independence",
+   "topicTitle": "Civil Disobedience",
+   "stem": "Salt was chosen as the symbol of protest because",
+   "options": [
+    {
+     "text": "salt was exported to Britain",
+     "distractorNote": "The issue was a monopoly on a daily need."
+    },
+    {
+     "text": "the government held a monopoly and taxed an item every Indian needed",
+     "distractorNote": ""
+    },
+    {
+     "text": "salt was rare and costly in coastal areas",
+     "distractorNote": "It was common but taxed."
+    },
+    {
+     "text": "salt was a luxury",
+     "distractorNote": "Every person needed it."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "The act began the Civil Disobedience Movement.",
+   "keyConcept": "A common item united all Indians.",
+   "difficulty": 3
+  },
+  {
+   "id": "8-sst-mcq-09-013",
+   "chapterNo": 9,
+   "chapterTitle": "India's Long Road to Independence",
+   "topicTitle": "Quit India",
+   "stem": "The call of 'Do or Die' was given by Gandhi in",
+   "options": [
+    {
+     "text": "the Non-Cooperation Movement of 1920",
+     "distractorNote": ""
+    },
+    {
+     "text": "the Dandi March of 1930",
+     "distractorNote": ""
+    },
+    {
+     "text": "the Quit India Movement of 1942",
+     "distractorNote": ""
+    },
+    {
+     "text": "the Swadeshi Movement of 1905",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "He demanded that the British leave India.",
+   "keyConcept": "Quit India: Do or Die.",
+   "difficulty": 1
+  },
+  {
+   "id": "8-sst-mcq-09-014",
+   "chapterNo": 9,
+   "chapterTitle": "India's Long Road to Independence",
+   "topicTitle": "Cripps Mission",
+   "stem": "The Cripps Mission of 1942 offered India",
+   "options": [
+    {
+     "text": "complete independence at once",
+     "distractorNote": ""
+    },
+    {
+     "text": "nothing at all",
+     "distractorNote": "It offered dominion status."
+    },
+    {
+     "text": "Purna Swaraj in a year",
+     "distractorNote": ""
+    },
+    {
+     "text": "dominion status after the war, with a clause allowing provinces to opt out",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Indian leaders rejected it.",
+   "keyConcept": "Cripps gave a limited offer.",
+   "difficulty": 3
+  },
+  {
+   "id": "8-sst-mcq-09-015",
+   "chapterNo": 9,
+   "chapterTitle": "India's Long Road to Independence",
+   "topicTitle": "Separate electorates",
+   "stem": "The Poona Pact was a compromise between Gandhi and Ambedkar giving",
+   "options": [
+    {
+     "text": "reserved seats for the Depressed Classes instead of separate electorates",
+     "distractorNote": ""
+    },
+    {
+     "text": "separate electorates for all religions",
+     "distractorNote": ""
+    },
+    {
+     "text": "full independence",
+     "distractorNote": ""
+    },
+    {
+     "text": "end of the salt tax",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Ambedkar sought separate electorates for Dalits; Gandhi opposed them.",
+   "keyConcept": "Poona Pact: reserved seats.",
+   "difficulty": 3
+  },
+  {
+   "id": "8-sst-mcq-09-016",
+   "chapterNo": 9,
+   "chapterTitle": "India's Long Road to Independence",
+   "topicTitle": "Independence and Partition",
+   "stem": "Cyril Radcliffe is remembered as the lawyer who",
+   "options": [
+    {
+     "text": "founded the Congress",
+     "distractorNote": ""
+    },
+    {
+     "text": "drew the boundary line dividing India and Pakistan",
+     "distractorNote": ""
+    },
+    {
+     "text": "led the Salt March",
+     "distractorNote": ""
+    },
+    {
+     "text": "planned the Cripps Mission",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "He had about five weeks to draw the line splitting Punjab and Bengal.",
+   "keyConcept": "Radcliffe drew the boundary.",
+   "difficulty": 2
+  },
+  {
+   "id": "8-sst-mcq-09-017",
+   "chapterNo": 9,
+   "chapterTitle": "India's Long Road to Independence",
+   "topicTitle": "Independence and Partition",
+   "stem": "Which leader is credited with integrating the princely states into India?",
+   "options": [
+    {
+     "text": "Jawaharlal Nehru",
+     "distractorNote": ""
+    },
+    {
+     "text": "B. R. Ambedkar",
+     "distractorNote": "He was Constitution's chair."
+    },
+    {
+     "text": "Sardar Vallabhbhai Patel",
+     "distractorNote": ""
+    },
+    {
+     "text": "C. R. Das",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "He used persuasion and firmness.",
+   "keyConcept": "Patel unified states.",
+   "difficulty": 3
+  },
+  {
+   "id": "8-sst-mcq-09-018",
+   "chapterNo": 9,
+   "chapterTitle": "India's Long Road to Independence",
+   "topicTitle": "Role of revolutionaries",
+   "stem": "Rash Behari Bose is linked with an attempt in 1912 to",
+   "options": [
+    {
+     "text": "lead the Salt March",
+     "distractorNote": ""
+    },
+    {
+     "text": "negotiate the Poona Pact",
+     "distractorNote": ""
+    },
+    {
+     "text": "found the Congress",
+     "distractorNote": ""
+    },
+    {
+     "text": "throw a bomb at the Viceroy",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "He later escaped to Japan.",
+   "keyConcept": "Rash Behari Bose.",
+   "difficulty": 2
+  },
+  {
+   "id": "8-sst-mcq-09-019",
+   "chapterNo": 9,
+   "chapterTitle": "India's Long Road to Independence",
+   "topicTitle": "Statements",
+   "stem": "Which statements are correct?\nI. Tilak used the Ganesh Chaturthi and Shivaji festivals to awaken people.\nII. Gandhi called off the Non-Cooperation Movement after Chauri Chaura.\nIII. The Quit India Movement was launched in 1930.\nIV. Dandi March broke the salt law.",
+   "options": [
+    {
+     "text": "I, II and III only",
+     "distractorNote": "III is false: it was in 1942."
+    },
+    {
+     "text": "I and IV only",
+     "distractorNote": "II is also true."
+    },
+    {
+     "text": "II and III only",
+     "distractorNote": ""
+    },
+    {
+     "text": "I, II and IV only",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Quit India began in August 1942, not 1930.",
+   "keyConcept": "Remember the dates.",
+   "difficulty": 3
+  },
+  {
+   "id": "8-sst-mcq-09-020",
+   "chapterNo": 9,
+   "chapterTitle": "India's Long Road to Independence",
+   "topicTitle": "Civil Disobedience",
+   "stem": "Assertion (A): Gandhi ended the Non-Cooperation Movement after Chauri Chaura.\nReason (R): Gandhi insisted on non-violence in the freedom struggle.",
+   "options": [
+    {
+     "text": "Both A and R are true, and R is the correct explanation of A.",
+     "distractorNote": ""
+    },
+    {
+     "text": "Both A and R are true, but R is not the correct explanation of A.",
+     "distractorNote": "R is the reason."
+    },
+    {
+     "text": "A is true, but R is false.",
+     "distractorNote": ""
+    },
+    {
+     "text": "A is false, but R is true.",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "The violence at Chauri Chaura conflicted with his principle of non-violence.",
+   "keyConcept": "Non-violence was central to Gandhi.",
+   "difficulty": 3
+  },
+  {
+   "id": "8-sst-mcq-12-001",
+   "chapterNo": 12,
+   "chapterTitle": "Citizenship: Rights and Duties",
+   "topicTitle": "Citizen",
+   "stem": "A citizen is a person who",
+   "options": [
+    {
+     "text": "legally belongs to a country and is a member of its political community",
+     "distractorNote": ""
+    },
+    {
+     "text": "only lives in a place for some time",
+     "distractorNote": "This describes a resident."
+    },
+    {
+     "text": "is a visitor on a tourist visa",
+     "distractorNote": "A visitor is not a citizen."
+    },
+    {
+     "text": "owns land in the country",
+     "distractorNote": "Ownership does not give citizenship."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "A citizen has rights like voting and duties like obeying laws; not every resident is a citizen.",
+   "keyConcept": "Citizen differs from resident.",
+   "difficulty": 1
+  },
+  {
+   "id": "8-sst-mcq-12-002",
+   "chapterNo": 12,
+   "chapterTitle": "Citizenship: Rights and Duties",
+   "topicTitle": "Citizen",
+   "stem": "Which statement about a citizen and a resident is correct?",
+   "options": [
+    {
+     "text": "Every resident is a citizen",
+     "distractorNote": "Residents may be foreigners."
+    },
+    {
+     "text": "Not every resident is a citizen, and a citizen can live in another country",
+     "distractorNote": ""
+    },
+    {
+     "text": "A citizen must always live in the country",
+     "distractorNote": "Citizens may live abroad."
+    },
+    {
+     "text": "Residents have the right to vote",
+     "distractorNote": "Voting is a citizen's right."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Citizenship is legal membership; residence is where one lives.",
+   "keyConcept": "Citizenship is legal membership.",
+   "difficulty": 2
+  },
+  {
+   "id": "8-sst-mcq-12-003",
+   "chapterNo": 12,
+   "chapterTitle": "Citizenship: Rights and Duties",
+   "topicTitle": "Fundamental Rights",
+   "stem": "How many categories of Fundamental Rights does the Constitution list?",
+   "options": [
+    {
+     "text": "Four",
+     "distractorNote": ""
+    },
+    {
+     "text": "Eight",
+     "distractorNote": ""
+    },
+    {
+     "text": "Six",
+     "distractorNote": ""
+    },
+    {
+     "text": "Eleven",
+     "distractorNote": "This is the number of Fundamental Duties."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "They are in Articles 14 to 32.",
+   "keyConcept": "Six Fundamental Rights.",
+   "difficulty": 1
+  },
+  {
+   "id": "8-sst-mcq-12-004",
+   "chapterNo": 12,
+   "chapterTitle": "Citizenship: Rights and Duties",
+   "topicTitle": "Fundamental Rights",
+   "stem": "Abolition of untouchability belongs to the",
+   "options": [
+    {
+     "text": "Right to Freedom",
+     "distractorNote": "Covers speech, movement, etc."
+    },
+    {
+     "text": "Right against Exploitation",
+     "distractorNote": "Covers trafficking and forced labour."
+    },
+    {
+     "text": "Cultural and Educational Rights",
+     "distractorNote": "Covers language and minorities."
+    },
+    {
+     "text": "Right to Equality",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Equality before law, no discrimination, equal opportunity and end of untouchability are in this right.",
+   "keyConcept": "Untouchability ended under equality.",
+   "difficulty": 2
+  },
+  {
+   "id": "8-sst-mcq-12-005",
+   "chapterNo": 12,
+   "chapterTitle": "Citizenship: Rights and Duties",
+   "topicTitle": "Fundamental Rights",
+   "stem": "The Right against Exploitation prohibits",
+   "options": [
+    {
+     "text": "trafficking, forced labour and child labour in hazardous work",
+     "distractorNote": ""
+    },
+    {
+     "text": "freedom of speech",
+     "distractorNote": "This is Right to Freedom."
+    },
+    {
+     "text": "practising any religion",
+     "distractorNote": "This is Right to Religion."
+    },
+    {
+     "text": "setting up minority schools",
+     "distractorNote": "This is under cultural rights."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Children below 14 cannot be employed in hazardous places.",
+   "keyConcept": "Right against exploitation.",
+   "difficulty": 2
+  },
+  {
+   "id": "8-sst-mcq-12-006",
+   "chapterNo": 12,
+   "chapterTitle": "Citizenship: Rights and Duties",
+   "topicTitle": "Fundamental Rights",
+   "stem": "Which right allows a citizen to approach the Supreme Court when a Fundamental Right is violated?",
+   "options": [
+    {
+     "text": "Right to Equality",
+     "distractorNote": ""
+    },
+    {
+     "text": "Right to Constitutional Remedies",
+     "distractorNote": ""
+    },
+    {
+     "text": "Right to Freedom of Religion",
+     "distractorNote": ""
+    },
+    {
+     "text": "Right to Property",
+     "distractorNote": "Not a Fundamental Right now."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Ambedkar called it the very soul of the Constitution.",
+   "keyConcept": "Remedies make rights enforceable.",
+   "difficulty": 2
+  },
+  {
+   "id": "8-sst-mcq-12-007",
+   "chapterNo": 12,
+   "chapterTitle": "Citizenship: Rights and Duties",
+   "topicTitle": "Fundamental Rights",
+   "stem": "Dr B. R. Ambedkar called the Right to Constitutional Remedies 'the very soul of the Constitution' because",
+   "options": [
+    {
+     "text": "it gives the right to vote",
+     "distractorNote": "Voting is a different right."
+    },
+    {
+     "text": "it abolishes the Parliament",
+     "distractorNote": ""
+    },
+    {
+     "text": "without it, other rights would be only promises on paper",
+     "distractorNote": ""
+    },
+    {
+     "text": "it provides free education",
+     "distractorNote": "That is Article 21A."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "It makes the other rights enforceable in courts.",
+   "keyConcept": "Rights need remedies.",
+   "difficulty": 3
+  },
+  {
+   "id": "8-sst-mcq-12-008",
+   "chapterNo": 12,
+   "chapterTitle": "Citizenship: Rights and Duties",
+   "topicTitle": "Fundamental Rights",
+   "stem": "Minorities can set up and run their own educational institutions under the",
+   "options": [
+    {
+     "text": "Right to Equality",
+     "distractorNote": ""
+    },
+    {
+     "text": "Right against Exploitation",
+     "distractorNote": ""
+    },
+    {
+     "text": "Right to Constitutional Remedies",
+     "distractorNote": ""
+    },
+    {
+     "text": "Cultural and Educational Rights",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "These rights protect language, script and culture.",
+   "keyConcept": "Cultural rights protect minorities.",
+   "difficulty": 2
+  },
+  {
+   "id": "8-sst-mcq-12-009",
+   "chapterNo": 12,
+   "chapterTitle": "Citizenship: Rights and Duties",
+   "topicTitle": "Fundamental Duties",
+   "stem": "Fundamental Duties are listed in",
+   "options": [
+    {
+     "text": "Article 51A",
+     "distractorNote": ""
+    },
+    {
+     "text": "Article 14",
+     "distractorNote": ""
+    },
+    {
+     "text": "Article 32",
+     "distractorNote": ""
+    },
+    {
+     "text": "Article 326",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Added in 1976; an 11th duty on education of children aged 6-14 was added in 2002.",
+   "keyConcept": "Duties: Article 51A.",
+   "difficulty": 2
+  },
+  {
+   "id": "8-sst-mcq-12-010",
+   "chapterNo": 12,
+   "chapterTitle": "Citizenship: Rights and Duties",
+   "topicTitle": "Fundamental Duties",
+   "stem": "Fundamental Duties were added to the Constitution by an amendment in",
+   "options": [
+    {
+     "text": "1950",
+     "distractorNote": "Not in the original."
+    },
+    {
+     "text": "1976",
+     "distractorNote": ""
+    },
+    {
+     "text": "2002",
+     "distractorNote": "The 11th duty was added then."
+    },
+    {
+     "text": "1991",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "They were not present in 1950.",
+   "keyConcept": "Duties added in 1976.",
+   "difficulty": 3
+  },
+  {
+   "id": "8-sst-mcq-12-011",
+   "chapterNo": 12,
+   "chapterTitle": "Citizenship: Rights and Duties",
+   "topicTitle": "Rights and duties",
+   "stem": "Which of these is a Fundamental Duty?",
+   "options": [
+    {
+     "text": "To vote in secret",
+     "distractorNote": ""
+    },
+    {
+     "text": "To demand free speech",
+     "distractorNote": "This is a right."
+    },
+    {
+     "text": "To respect the Constitution, the National Flag and the National Anthem",
+     "distractorNote": ""
+    },
+    {
+     "text": "To approach the Supreme Court",
+     "distractorNote": "This is a remedy."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "Other duties include protecting the environment and public property.",
+   "keyConcept": "Duties are responsibilities.",
+   "difficulty": 2
+  },
+  {
+   "id": "8-sst-mcq-12-012",
+   "chapterNo": 12,
+   "chapterTitle": "Citizenship: Rights and Duties",
+   "topicTitle": "Rights and duties",
+   "stem": "Rights and duties are best seen as",
+   "options": [
+    {
+     "text": "opposed: duties reduce all rights",
+     "distractorNote": ""
+    },
+    {
+     "text": "unrelated",
+     "distractorNote": ""
+    },
+    {
+     "text": "equal to each other",
+     "distractorNote": "They differ but go together."
+    },
+    {
+     "text": "linked: every right must be used responsibly",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Rights have reasonable restrictions so that they do not harm others.",
+   "keyConcept": "Rights come with duties.",
+   "difficulty": 3
+  },
+  {
+   "id": "8-sst-mcq-12-013",
+   "chapterNo": 12,
+   "chapterTitle": "Citizenship: Rights and Duties",
+   "topicTitle": "Inclusion and discrimination",
+   "stem": "Treating a person unfairly because of caste, religion or gender is called",
+   "options": [
+    {
+     "text": "discrimination",
+     "distractorNote": ""
+    },
+    {
+     "text": "inclusion",
+     "distractorNote": "Inclusion is the opposite."
+    },
+    {
+     "text": "equity",
+     "distractorNote": "Equity means support as needed."
+    },
+    {
+     "text": "citizenship",
+     "distractorNote": "It is membership of a country."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "The Constitution prohibits discrimination.",
+   "keyConcept": "Discrimination is unfair treatment.",
+   "difficulty": 1
+  },
+  {
+   "id": "8-sst-mcq-12-014",
+   "chapterNo": 12,
+   "chapterTitle": "Citizenship: Rights and Duties",
+   "topicTitle": "Inclusion and discrimination",
+   "stem": "Inclusion means ensuring that",
+   "options": [
+    {
+     "text": "everyone is treated exactly alike regardless of need",
+     "distractorNote": "That is equality, not equity."
+    },
+    {
+     "text": "no one is left out because of language, religion, culture, ethnicity, caste or gender",
+     "distractorNote": ""
+    },
+    {
+     "text": "only the majority takes part",
+     "distractorNote": ""
+    },
+    {
+     "text": "rules are never needed",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "It gives everyone a sense of belonging.",
+   "keyConcept": "Inclusion = no one left out.",
+   "difficulty": 2
+  },
+  {
+   "id": "8-sst-mcq-12-015",
+   "chapterNo": 12,
+   "chapterTitle": "Citizenship: Rights and Duties",
+   "topicTitle": "Equality and equity",
+   "stem": "The difference between equality and equity is that",
+   "options": [
+    {
+     "text": "equity gives everyone the same",
+     "distractorNote": ""
+    },
+    {
+     "text": "equality gives more to the disadvantaged",
+     "distractorNote": ""
+    },
+    {
+     "text": "equity gives each person the support they need, while equality gives everyone the same",
+     "distractorNote": ""
+    },
+    {
+     "text": "they mean the same",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "Beti Bachao Beti Padhao is an equity initiative.",
+   "keyConcept": "Equity addresses unequal starting points.",
+   "difficulty": 3
+  },
+  {
+   "id": "8-sst-mcq-12-016",
+   "chapterNo": 12,
+   "chapterTitle": "Citizenship: Rights and Duties",
+   "topicTitle": "Childline",
+   "stem": "Childline, a national helpline for children in trouble, has the number",
+   "options": [
+    {
+     "text": "100",
+     "distractorNote": ""
+    },
+    {
+     "text": "108",
+     "distractorNote": ""
+    },
+    {
+     "text": "1091",
+     "distractorNote": ""
+    },
+    {
+     "text": "1098",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "It is easy to remember by counting backwards from 10.",
+   "keyConcept": "Childline = 1098.",
+   "difficulty": 2
+  },
+  {
+   "id": "8-sst-mcq-12-017",
+   "chapterNo": 12,
+   "chapterTitle": "Citizenship: Rights and Duties",
+   "topicTitle": "Nature's rights",
+   "stem": "The Whanganui River in New Zealand is an example of",
+   "options": [
+    {
+     "text": "Nature being given legal rights, treated as a living entity",
+     "distractorNote": ""
+    },
+    {
+     "text": "a river owned by a private company",
+     "distractorNote": ""
+    },
+    {
+     "text": "a river polluted beyond use",
+     "distractorNote": ""
+    },
+    {
+     "text": "a river used only for trade",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "A guardian can go to court to protect it.",
+   "keyConcept": "Nature can have legal standing.",
+   "difficulty": 3
+  },
+  {
+   "id": "8-sst-mcq-12-018",
+   "chapterNo": 12,
+   "chapterTitle": "Citizenship: Rights and Duties",
+   "topicTitle": "Fundamental Rights",
+   "stem": "Assertion (A): Citizens can approach the Supreme Court if their Fundamental Rights are violated.\nReason (R): The Right to Constitutional Remedies makes Fundamental Rights enforceable.",
+   "options": [
+    {
+     "text": "Both A and R are true, and R is the correct explanation of A.",
+     "distractorNote": ""
+    },
+    {
+     "text": "Both A and R are true, but R is not the correct explanation of A.",
+     "distractorNote": ""
+    },
+    {
+     "text": "A is true, but R is false.",
+     "distractorNote": ""
+    },
+    {
+     "text": "A is false, but R is true.",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "The Right to Constitutional Remedies gives this power.",
+   "keyConcept": "Rights are enforceable.",
+   "difficulty": 3
+  },
+  {
+   "id": "8-sst-mcq-12-019",
+   "chapterNo": 12,
+   "chapterTitle": "Citizenship: Rights and Duties",
+   "topicTitle": "Respect for diversity",
+   "stem": "Respecting other religions is important because",
+   "options": [
+    {
+     "text": "only the majority religion has rights",
+     "distractorNote": ""
+    },
+    {
+     "text": "the Constitution guarantees freedom of religion and it promotes harmony",
+     "distractorNote": ""
+    },
+    {
+     "text": "it removes the need for a Constitution",
+     "distractorNote": ""
+    },
+    {
+     "text": "it ends all differences",
+     "distractorNote": "Differences remain but are respected."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "It is also a Fundamental Duty to promote harmony.",
+   "keyConcept": "Unity in diversity.",
+   "difficulty": 2
+  },
+  {
+   "id": "8-sst-mcq-12-020",
+   "chapterNo": 12,
+   "chapterTitle": "Citizenship: Rights and Duties",
+   "topicTitle": "Fundamental Rights",
+   "stem": "Which right lets citizens speak freely, move freely and choose an occupation?",
+   "options": [
+    {
+     "text": "Right to Equality",
+     "distractorNote": ""
+    },
+    {
+     "text": "Right against Exploitation",
+     "distractorNote": ""
+    },
+    {
+     "text": "Right to Freedom",
+     "distractorNote": ""
+    },
+    {
+     "text": "Right to Constitutional Remedies",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "It also protects life and personal liberty, with reasonable restrictions.",
+   "keyConcept": "Freedom includes speech and movement.",
+   "difficulty": 2
+  }
+ ]
+}

@@ -1,0 +1,4037 @@
+{
+ "class": "9",
+ "subject": "Information Technology",
+ "questions": [
+  {
+   "id": "9-it-mcq-01-001",
+   "chapterNo": 1,
+   "chapterTitle": "Employability Skills",
+   "topicTitle": "Communication process",
+   "stem": "In the communication process, the person who originates the message is called the",
+   "options": [
+    {
+     "text": "sender",
+     "distractorNote": ""
+    },
+    {
+     "text": "receiver",
+     "distractorNote": "The receiver gets the message; it does not start it."
+    },
+    {
+     "text": "channel",
+     "distractorNote": "The channel is the medium that carries the message."
+    },
+    {
+     "text": "feedback",
+     "distractorNote": "Feedback is the receiver's response, sent after the message arrives."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "The sender creates and sends the message; the receiver decodes it and gives feedback.",
+   "keyConcept": "Sender, message, channel, receiver and feedback make up the communication cycle.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-it-mcq-01-002",
+   "chapterNo": 1,
+   "chapterTitle": "Employability Skills",
+   "topicTitle": "Communication process",
+   "stem": "After a teacher explains a task, a student says, \"So I must submit the report on Friday, right?\" This reply works as",
+   "options": [
+    {
+     "text": "the message",
+     "distractorNote": "The message is what the teacher originally said."
+    },
+    {
+     "text": "feedback",
+     "distractorNote": ""
+    },
+    {
+     "text": "noise",
+     "distractorNote": "Noise is something that disturbs the message; this reply helps it."
+    },
+    {
+     "text": "the channel",
+     "distractorNote": "The channel is the medium, such as speech or email."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "The student's reply tells the sender whether the message was understood, which is feedback.",
+   "keyConcept": "Feedback completes the communication cycle.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-it-mcq-01-003",
+   "chapterNo": 1,
+   "chapterTitle": "Employability Skills",
+   "topicTitle": "Methods of communication",
+   "stem": "Which of the following is an example of non-verbal communication?",
+   "options": [
+    {
+     "text": "Reading aloud a notice to the class",
+     "distractorNote": "Reading aloud uses words, so it is verbal."
+    },
+    {
+     "text": "Sending a text message to a friend",
+     "distractorNote": "Text uses words, so it is verbal."
+    },
+    {
+     "text": "Nodding the head to show agreement",
+     "distractorNote": ""
+    },
+    {
+     "text": "Giving a speech at the school assembly",
+     "distractorNote": "A speech is spoken words, so it is verbal."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "Gestures, facial expressions and posture carry meaning without words.",
+   "keyConcept": "Body language is non-verbal communication.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-it-mcq-01-004",
+   "chapterNo": 1,
+   "chapterTitle": "Employability Skills",
+   "topicTitle": "Methods of communication",
+   "stem": "A bar graph in a presentation shows the rise in sales over four years. This is an example of",
+   "options": [
+    {
+     "text": "oral communication",
+     "distractorNote": "No spoken words are needed to read a graph."
+    },
+    {
+     "text": "written communication",
+     "distractorNote": "A graph is a picture of data, not written text."
+    },
+    {
+     "text": "telephonic communication",
+     "distractorNote": "No phone call is involved."
+    },
+    {
+     "text": "visual communication",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Charts, graphs, maps and images pass on information by sight, which is visual communication.",
+   "keyConcept": "Visual communication uses pictures, charts and graphs.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-it-mcq-01-005",
+   "chapterNo": 1,
+   "chapterTitle": "Employability Skills",
+   "topicTitle": "Barriers to communication",
+   "stem": "A technician explains a router fault to a customer using many technical terms the customer does not know. The main barrier is",
+   "options": [
+    {
+     "text": "language (jargon) barrier",
+     "distractorNote": ""
+    },
+    {
+     "text": "physical barrier",
+     "distractorNote": "A physical barrier is noise or distance; none is mentioned."
+    },
+    {
+     "text": "emotional barrier",
+     "distractorNote": "Nothing suggests anger or fear in the customer."
+    },
+    {
+     "text": "cultural barrier",
+     "distractorNote": "Nothing suggests different customs; the issue is difficult words."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Technical terms the listener cannot follow block understanding.",
+   "keyConcept": "Use simple words suited to the listener.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-it-mcq-01-006",
+   "chapterNo": 1,
+   "chapterTitle": "Employability Skills",
+   "topicTitle": "Active listening",
+   "stem": "Which behaviour shows good listening during a team discussion?",
+   "options": [
+    {
+     "text": "Completing the speaker's sentences to save time",
+     "distractorNote": "Interrupting shows impatience and breaks the speaker's flow."
+    },
+    {
+     "text": "Looking at the speaker and waiting until they finish before replying",
+     "distractorNote": ""
+    },
+    {
+     "text": "Checking your phone while noting key points mentally",
+     "distractorNote": "Distraction means you may miss important information."
+    },
+    {
+     "text": "Planning your own reply while the speaker is still talking",
+     "distractorNote": "You stop listening to the speaker's message."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Good listeners give attention, avoid interrupting and respond after the speaker has finished.",
+   "keyConcept": "Listening is an active skill.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-it-mcq-01-007",
+   "chapterNo": 1,
+   "chapterTitle": "Employability Skills",
+   "topicTitle": "Self-management skills",
+   "stem": "Self-confidence means",
+   "options": [
+    {
+     "text": "feeling that others are always better than you",
+     "distractorNote": "That is low self-esteem, the opposite of confidence."
+    },
+    {
+     "text": "never accepting any help or advice",
+     "distractorNote": "That is stubbornness, not confidence."
+    },
+    {
+     "text": "belief in one's own abilities",
+     "distractorNote": ""
+    },
+    {
+     "text": "speaking louder than everyone else",
+     "distractorNote": "Loudness is not confidence."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "A self-confident person trusts their abilities and is willing to try.",
+   "keyConcept": "Self-confidence is belief in your own abilities.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-it-mcq-01-008",
+   "chapterNo": 1,
+   "chapterTitle": "Employability Skills",
+   "topicTitle": "Self-management skills",
+   "stem": "After losing a quiz round, Sana says, \"I will revise the weak topics and do better next time.\" Her response shows",
+   "options": [
+    {
+     "text": "an aggressive attitude",
+     "distractorNote": "She is not blaming or attacking anyone."
+    },
+    {
+     "text": "a careless attitude",
+     "distractorNote": "She is planning to improve, which is not careless."
+    },
+    {
+     "text": "a negative attitude",
+     "distractorNote": "A negative attitude would give up or blame others."
+    },
+    {
+     "text": "a positive attitude",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "She looks at the setback as a chance to improve.",
+   "keyConcept": "A positive attitude treats failure as a chance to learn.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-it-mcq-01-009",
+   "chapterNo": 1,
+   "chapterTitle": "Employability Skills",
+   "topicTitle": "Self-management skills",
+   "stem": "Which habit is part of good personal grooming at the workplace?",
+   "options": [
+    {
+     "text": "Wearing clean, neat and suitable clothes",
+     "distractorNote": ""
+    },
+    {
+     "text": "Wearing the same unwashed uniform for several days",
+     "distractorNote": "This breaks personal hygiene rules."
+    },
+    {
+     "text": "Wearing very casual beachwear to a meeting",
+     "distractorNote": "The dress should suit the workplace."
+    },
+    {
+     "text": "Ignoring nail and hair care to save time",
+     "distractorNote": "Neat grooming includes hair and nails."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Cleanliness and appropriate dress create a good impression.",
+   "keyConcept": "Hygiene and grooming build a professional image.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-it-mcq-01-010",
+   "chapterNo": 1,
+   "chapterTitle": "Employability Skills",
+   "topicTitle": "Self-management skills",
+   "stem": "Meera has four tasks. She lists them and does the most urgent one first. This is an example of",
+   "options": [
+    {
+     "text": "guesswork",
+     "distractorNote": "She is using a plan, not guessing."
+    },
+    {
+     "text": "time management",
+     "distractorNote": ""
+    },
+    {
+     "text": "multitasking only",
+     "distractorNote": "Multitasking means doing tasks together; she is ordering them by urgency."
+    },
+    {
+     "text": "delegation",
+     "distractorNote": "Delegation means giving the work to someone else."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Prioritising tasks by urgency and importance is a basic time-management method.",
+   "keyConcept": "Plan and prioritise to manage time.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-it-mcq-01-011",
+   "chapterNo": 1,
+   "chapterTitle": "Employability Skills",
+   "topicTitle": "ICT skills",
+   "stem": "ICT stands for",
+   "options": [
+    {
+     "text": "Internet and Computer Technology",
+     "distractorNote": "The correct word is Information, not Internet."
+    },
+    {
+     "text": "Information and Computer Training",
+     "distractorNote": "'Training' is not part of the term."
+    },
+    {
+     "text": "Information and Communication Technology",
+     "distractorNote": ""
+    },
+    {
+     "text": "Integrated Communication Tools",
+     "distractorNote": "This is not the standard full form."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "ICT covers the technologies used to handle information and communicate.",
+   "keyConcept": "ICT = Information and Communication Technology.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-it-mcq-01-012",
+   "chapterNo": 1,
+   "chapterTitle": "Employability Skills",
+   "topicTitle": "Entrepreneurial skills",
+   "stem": "An entrepreneur is a person who",
+   "options": [
+    {
+     "text": "works for a fixed salary in a company",
+     "distractorNote": "That describes an employee."
+    },
+    {
+     "text": "only invests money without any involvement",
+     "distractorNote": "That describes a passive investor."
+    },
+    {
+     "text": "makes government policy",
+     "distractorNote": "That is a lawmaker's role."
+    },
+    {
+     "text": "starts a business and takes the risk of running it",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "An entrepreneur identifies an opportunity, organises resources and bears the risk.",
+   "keyConcept": "Entrepreneurs start and run ventures, accepting risk.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-it-mcq-01-013",
+   "chapterNo": 1,
+   "chapterTitle": "Employability Skills",
+   "topicTitle": "Entrepreneurial skills",
+   "stem": "A shopkeeper buys shoes in bulk from a factory and sells them to customers at a profit. The business type is",
+   "options": [
+    {
+     "text": "trading",
+     "distractorNote": ""
+    },
+    {
+     "text": "manufacturing",
+     "distractorNote": "Manufacturing means making goods; the shopkeeper does not make shoes."
+    },
+    {
+     "text": "service-based",
+     "distractorNote": "Service businesses sell work or help, not goods."
+    },
+    {
+     "text": "agricultural",
+     "distractorNote": "No farming is involved."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Buying and selling ready goods is trading.",
+   "keyConcept": "Trading = buying and selling goods.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-it-mcq-01-014",
+   "chapterNo": 1,
+   "chapterTitle": "Employability Skills",
+   "topicTitle": "Entrepreneurial skills",
+   "stem": "A unit turns raw cotton into cloth and sells it. This is a",
+   "options": [
+    {
+     "text": "trading business",
+     "distractorNote": "Trading sells goods without changing them."
+    },
+    {
+     "text": "manufacturing business",
+     "distractorNote": ""
+    },
+    {
+     "text": "service business",
+     "distractorNote": "Service businesses provide work, not made goods."
+    },
+    {
+     "text": "consulting business",
+     "distractorNote": "Consulting gives advice."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Converting raw materials into finished goods is manufacturing.",
+   "keyConcept": "Manufacturing converts raw materials into goods.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-it-mcq-01-015",
+   "chapterNo": 1,
+   "chapterTitle": "Employability Skills",
+   "topicTitle": "Entrepreneurial skills",
+   "stem": "Which quality is most important for an entrepreneur when launching a new product?",
+   "options": [
+    {
+     "text": "Fear of trying new ideas",
+     "distractorNote": "Fear stops innovation."
+    },
+    {
+     "text": "Avoiding all planning",
+     "distractorNote": "Poor planning raises the chance of failure."
+    },
+    {
+     "text": "Willingness to take calculated risks",
+     "distractorNote": ""
+    },
+    {
+     "text": "Waiting for others to decide",
+     "distractorNote": "Entrepreneurs act on their own initiative."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "Entrepreneurs weigh the risks carefully and then act.",
+   "keyConcept": "Calculated risk-taking is a core entrepreneurial trait.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-it-mcq-01-016",
+   "chapterNo": 1,
+   "chapterTitle": "Employability Skills",
+   "topicTitle": "Green skills",
+   "stem": "Melting used aluminium cans to make new products is an example of",
+   "options": [
+    {
+     "text": "reducing",
+     "distractorNote": "Reducing means using less in the first place."
+    },
+    {
+     "text": "reusing",
+     "distractorNote": "Reusing means using the item again without reprocessing."
+    },
+    {
+     "text": "refusing",
+     "distractorNote": "Refusing means not accepting the item at all."
+    },
+    {
+     "text": "recycling",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Recycling processes waste material into new products.",
+   "keyConcept": "Recycle = reprocess waste into new items.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-it-mcq-01-017",
+   "chapterNo": 1,
+   "chapterTitle": "Employability Skills",
+   "topicTitle": "Green skills",
+   "stem": "Using the blank back side of printed sheets for rough work is an example of",
+   "options": [
+    {
+     "text": "reuse",
+     "distractorNote": ""
+    },
+    {
+     "text": "recycle",
+     "distractorNote": "No reprocessing takes place; the paper is used again as it is."
+    },
+    {
+     "text": "reduce",
+     "distractorNote": "Reduce would mean printing less."
+    },
+    {
+     "text": "refuse",
+     "distractorNote": "Refuse would mean not taking the paper."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Using the same item again for another purpose is reuse.",
+   "keyConcept": "Reuse = use again without reprocessing.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-it-mcq-01-018",
+   "chapterNo": 1,
+   "chapterTitle": "Employability Skills",
+   "topicTitle": "Green skills",
+   "stem": "Sustainable development means",
+   "options": [
+    {
+     "text": "using all available resources quickly for faster growth",
+     "distractorNote": "This leaves nothing for the future."
+    },
+    {
+     "text": "meeting present needs without harming the ability of future generations to meet theirs",
+     "distractorNote": ""
+    },
+    {
+     "text": "stopping all industrial activity",
+     "distractorNote": "Sustainable development allows growth, with care for resources."
+    },
+    {
+     "text": "development limited only to cities",
+     "distractorNote": "It is not restricted to place."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Development must balance present needs with protecting resources for the future.",
+   "keyConcept": "Sustainability protects the future while meeting present needs.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-it-mcq-01-019",
+   "chapterNo": 1,
+   "chapterTitle": "Employability Skills",
+   "topicTitle": "Green skills",
+   "stem": "Which of the following is a green job?",
+   "options": [
+    {
+     "text": "Running a coal power plant boiler",
+     "distractorNote": "Coal burning adds pollution."
+    },
+    {
+     "text": "Making disposable plastic bags",
+     "distractorNote": "This adds plastic waste."
+    },
+    {
+     "text": "Installing and maintaining solar panels",
+     "distractorNote": ""
+    },
+    {
+     "text": "Selling diesel generators",
+     "distractorNote": "These add pollution."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "Green jobs help protect the environment, such as renewable energy work.",
+   "keyConcept": "Green jobs reduce harm to the environment.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-it-mcq-01-020",
+   "chapterNo": 1,
+   "chapterTitle": "Employability Skills",
+   "topicTitle": "Green skills",
+   "stem": "Rohit has an old mobile phone that no longer works. The most responsible way to dispose of it is to",
+   "options": [
+    {
+     "text": "throw it into a household dustbin",
+     "distractorNote": "E-waste contains harmful metals that pollute the soil."
+    },
+    {
+     "text": "burn it in an open area",
+     "distractorNote": "Burning releases toxic fumes."
+    },
+    {
+     "text": "bury it in a garden",
+     "distractorNote": "Harmful substances can seep into the soil and water."
+    },
+    {
+     "text": "hand it to an authorised e-waste recycler",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "E-waste should be given to authorised recyclers who recover materials safely.",
+   "keyConcept": "Dispose of e-waste through authorised recyclers.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-it-mcq-01-021",
+   "chapterNo": 1,
+   "chapterTitle": "Employability Skills",
+   "topicTitle": "Communication process",
+   "stem": "Consider these statements. I. Communication is a two-way process. II. Feedback completes the communication cycle. III. Body language is not a part of communication. IV. Listening helps in receiving information. Which statements are correct?",
+   "options": [
+    {
+     "text": "I, II and IV only",
+     "distractorNote": ""
+    },
+    {
+     "text": "I and III only",
+     "distractorNote": "III is false; body language carries messages."
+    },
+    {
+     "text": "II and III only",
+     "distractorNote": "III is false, and I and IV are also true."
+    },
+    {
+     "text": "I, III and IV only",
+     "distractorNote": "III is false, and II is also true."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Body language is non-verbal communication, so III is false; the rest are true.",
+   "keyConcept": "Communication is two-way and includes non-verbal signals.",
+   "difficulty": 3
+  },
+  {
+   "id": "9-it-mcq-01-022",
+   "chapterNo": 1,
+   "chapterTitle": "Employability Skills",
+   "topicTitle": "Green skills",
+   "stem": "Assertion (A): In waste management, 'Reduce' is preferred over 'Recycle'. Reason (R): Reducing prevents waste from being created, whereas recycling still needs energy to reprocess it.",
+   "options": [
+    {
+     "text": "Both A and R are true and R is the correct explanation of A",
+     "distractorNote": ""
+    },
+    {
+     "text": "Both A and R are true but R is not the correct explanation of A",
+     "distractorNote": "R does explain why reducing is preferred."
+    },
+    {
+     "text": "A is true but R is false",
+     "distractorNote": "R is true."
+    },
+    {
+     "text": "A is false but R is true",
+     "distractorNote": "A is true; the 3R order puts reduce first."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Reducing avoids waste and the energy cost of reprocessing, so it ranks above recycling.",
+   "keyConcept": "Reduce, reuse, recycle: in that order of preference.",
+   "difficulty": 3
+  },
+  {
+   "id": "9-it-mcq-02-001",
+   "chapterNo": 2,
+   "chapterTitle": "Introduction to IT-ITeS Industry",
+   "topicTitle": "IT and ITeS",
+   "stem": "ITeS stands for",
+   "options": [
+    {
+     "text": "Information Transfer electronic Services",
+     "distractorNote": "'Transfer' is not part of the term."
+    },
+    {
+     "text": "Information Technology enabled Services",
+     "distractorNote": ""
+    },
+    {
+     "text": "Internet Technology and e-Services",
+     "distractorNote": "This is not the standard full form."
+    },
+    {
+     "text": "Integrated Telecom Services",
+     "distractorNote": "This is not the standard full form."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "ITeS covers services that are delivered using information technology.",
+   "keyConcept": "ITeS = Information Technology enabled Services.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-it-mcq-02-002",
+   "chapterNo": 2,
+   "chapterTitle": "Introduction to IT-ITeS Industry",
+   "topicTitle": "IT and ITeS",
+   "stem": "BPO stands for",
+   "options": [
+    {
+     "text": "Basic Program Operation",
+     "distractorNote": "Not a real term in this context."
+    },
+    {
+     "text": "Binary Processing Organisation",
+     "distractorNote": "Not a real term in this context."
+    },
+    {
+     "text": "Business Process Outsourcing",
+     "distractorNote": ""
+    },
+    {
+     "text": "Business Product Offering",
+     "distractorNote": "Not a real term in this context."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "A BPO hands over a business process such as customer support to an outside firm.",
+   "keyConcept": "BPO = Business Process Outsourcing.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-it-mcq-02-003",
+   "chapterNo": 2,
+   "chapterTitle": "Introduction to IT-ITeS Industry",
+   "topicTitle": "IT and ITeS",
+   "stem": "A company runs a centre where agents answer customer queries about another company's product by phone. This is an example of",
+   "options": [
+    {
+     "text": "hardware manufacturing",
+     "distractorNote": "No devices are made here."
+    },
+    {
+     "text": "software testing",
+     "distractorNote": "The agents handle customer queries, not program testing."
+    },
+    {
+     "text": "network installation",
+     "distractorNote": "No cables or networks are installed."
+    },
+    {
+     "text": "a call centre (BPO service)",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Call centres use phones and computers to handle customer queries, an ITeS service.",
+   "keyConcept": "Call centres are a common ITeS activity.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-it-mcq-02-004",
+   "chapterNo": 2,
+   "chapterTitle": "Introduction to IT-ITeS Industry",
+   "topicTitle": "IT and ITeS",
+   "stem": "Knowledge Process Outsourcing (KPO) differs from BPO mainly because KPO work",
+   "options": [
+    {
+     "text": "needs specialised knowledge, such as research and analysis",
+     "distractorNote": ""
+    },
+    {
+     "text": "is always done inside the same company",
+     "distractorNote": "That is not what KPO means."
+    },
+    {
+     "text": "never uses computers",
+     "distractorNote": "KPO also uses IT tools."
+    },
+    {
+     "text": "is limited to answering phone calls",
+     "distractorNote": "That is typical call-centre work."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "KPO covers knowledge-heavy tasks like market research and legal or financial analysis.",
+   "keyConcept": "KPO involves higher-level, knowledge-based work than routine BPO.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-it-mcq-02-005",
+   "chapterNo": 2,
+   "chapterTitle": "Introduction to IT-ITeS Industry",
+   "topicTitle": "IT and ITeS",
+   "stem": "Converting a doctor's recorded voice notes into written patient reports is called",
+   "options": [
+    {
+     "text": "data mining",
+     "distractorNote": "Data mining finds patterns in large data sets."
+    },
+    {
+     "text": "medical transcription",
+     "distractorNote": ""
+    },
+    {
+     "text": "e-commerce",
+     "distractorNote": "E-commerce is buying and selling online."
+    },
+    {
+     "text": "web hosting",
+     "distractorNote": "Web hosting stores websites on servers."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Medical transcription turns spoken medical records into text and is an ITeS service.",
+   "keyConcept": "Medical transcription is an ITeS activity.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-it-mcq-02-006",
+   "chapterNo": 2,
+   "chapterTitle": "Introduction to IT-ITeS Industry",
+   "topicTitle": "Indian IT industry",
+   "stem": "NASSCOM is best described as",
+   "options": [
+    {
+     "text": "a government ministry that makes IT laws",
+     "distractorNote": "It is an industry body, not a ministry."
+    },
+    {
+     "text": "a company that manufactures computers",
+     "distractorNote": "It does not make hardware."
+    },
+    {
+     "text": "a trade association of the Indian IT-BPM industry",
+     "distractorNote": ""
+    },
+    {
+     "text": "an Internet service provider",
+     "distractorNote": "It does not provide Internet connections."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "NASSCOM (National Association of Software and Service Companies) represents the Indian IT-BPM industry.",
+   "keyConcept": "NASSCOM is the industry body for IT-BPM in India.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-it-mcq-02-007",
+   "chapterNo": 2,
+   "chapterTitle": "Introduction to IT-ITeS Industry",
+   "topicTitle": "Indian IT industry",
+   "stem": "Which Indian city is popularly called the 'Silicon Valley of India'?",
+   "options": [
+    {
+     "text": "Jaipur",
+     "distractorNote": "It is not known as an IT hub in this sense."
+    },
+    {
+     "text": "Kolkata",
+     "distractorNote": "It is not the city usually given this name."
+    },
+    {
+     "text": "Lucknow",
+     "distractorNote": "It is not the city usually given this name."
+    },
+    {
+     "text": "Bengaluru",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Bengaluru hosts a large cluster of IT companies and start-ups.",
+   "keyConcept": "Bengaluru is known as India's Silicon Valley.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-it-mcq-02-008",
+   "chapterNo": 2,
+   "chapterTitle": "Introduction to IT-ITeS Industry",
+   "topicTitle": "Applications of IT",
+   "stem": "A person applies for a passport online through a government portal instead of visiting several offices. This is an example of",
+   "options": [
+    {
+     "text": "e-governance",
+     "distractorNote": ""
+    },
+    {
+     "text": "e-waste",
+     "distractorNote": "E-waste means discarded electronic equipment."
+    },
+    {
+     "text": "teleshopping",
+     "distractorNote": "That is shopping through television."
+    },
+    {
+     "text": "data corruption",
+     "distractorNote": "That is damage to data, not a service."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "e-governance delivers government services through IT.",
+   "keyConcept": "e-governance = government services delivered online.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-it-mcq-02-009",
+   "chapterNo": 2,
+   "chapterTitle": "Introduction to IT-ITeS Industry",
+   "topicTitle": "Applications of IT",
+   "stem": "An ATM is an example of IT used in the field of",
+   "options": [
+    {
+     "text": "agriculture",
+     "distractorNote": "Not the main field of an ATM."
+    },
+    {
+     "text": "banking",
+     "distractorNote": ""
+    },
+    {
+     "text": "entertainment",
+     "distractorNote": "Not the main field of an ATM."
+    },
+    {
+     "text": "transport",
+     "distractorNote": "Not the main field of an ATM."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "An ATM lets bank customers withdraw cash and check balances without visiting the branch.",
+   "keyConcept": "ATMs are an IT application in banking.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-it-mcq-02-010",
+   "chapterNo": 2,
+   "chapterTitle": "Introduction to IT-ITeS Industry",
+   "topicTitle": "Applications of IT",
+   "stem": "Buying a book through a shopping website and paying online is called",
+   "options": [
+    {
+     "text": "e-learning",
+     "distractorNote": "E-learning is education delivered online."
+    },
+    {
+     "text": "e-governance",
+     "distractorNote": "That is for government services."
+    },
+    {
+     "text": "e-commerce",
+     "distractorNote": ""
+    },
+    {
+     "text": "telemedicine",
+     "distractorNote": "That is for health care at a distance."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "E-commerce is buying and selling goods or services over the Internet.",
+   "keyConcept": "E-commerce = online buying and selling.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-it-mcq-02-011",
+   "chapterNo": 2,
+   "chapterTitle": "Introduction to IT-ITeS Industry",
+   "topicTitle": "Applications of IT",
+   "stem": "A patient in a village consults a city doctor through a video call. This use of IT is called",
+   "options": [
+    {
+     "text": "e-banking",
+     "distractorNote": "That is for banking services."
+    },
+    {
+     "text": "web publishing",
+     "distractorNote": "That is for putting content on websites."
+    },
+    {
+     "text": "data entry",
+     "distractorNote": "That is typing data into a system."
+    },
+    {
+     "text": "telemedicine",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Telemedicine gives medical advice at a distance using communication technology.",
+   "keyConcept": "Telemedicine brings health care to remote places through IT.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-it-mcq-02-012",
+   "chapterNo": 2,
+   "chapterTitle": "Introduction to IT-ITeS Industry",
+   "topicTitle": "Applications of IT",
+   "stem": "A school stores student marks in a computer database instead of paper registers. The main benefit is",
+   "options": [
+    {
+     "text": "faster searching and safer storage of records",
+     "distractorNote": ""
+    },
+    {
+     "text": "no need for any electricity",
+     "distractorNote": "Computers need power."
+    },
+    {
+     "text": "records can never be lost even without backup",
+     "distractorNote": "Backup is still needed."
+    },
+    {
+     "text": "only teachers can use the data in any case",
+     "distractorNote": "Access depends on permissions, not on this choice."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Digital records can be searched, updated and shared easily.",
+   "keyConcept": "Digitising records saves space and time.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-it-mcq-02-013",
+   "chapterNo": 2,
+   "chapterTitle": "Introduction to IT-ITeS Industry",
+   "topicTitle": "Outsourcing",
+   "stem": "Outsourcing means",
+   "options": [
+    {
+     "text": "hiring only family members",
+     "distractorNote": "That is not outsourcing."
+    },
+    {
+     "text": "getting work done by an outside company or team",
+     "distractorNote": ""
+    },
+    {
+     "text": "shutting down a department permanently",
+     "distractorNote": "Outsourcing hands the work to others."
+    },
+    {
+     "text": "moving the office to another floor",
+     "distractorNote": "That is relocation."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "A company gives certain tasks to an external party instead of doing them itself.",
+   "keyConcept": "Outsourcing = handing work to an outside party.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-it-mcq-02-014",
+   "chapterNo": 2,
+   "chapterTitle": "Introduction to IT-ITeS Industry",
+   "topicTitle": "Outsourcing",
+   "stem": "Why do many companies outsource their non-core tasks?",
+   "options": [
+    {
+     "text": "To increase the number of their own employees",
+     "distractorNote": "Outsourcing usually does the opposite."
+    },
+    {
+     "text": "Because they do not want any customers",
+     "distractorNote": "That makes no sense."
+    },
+    {
+     "text": "To reduce cost and focus on their main business",
+     "distractorNote": ""
+    },
+    {
+     "text": "To avoid using computers",
+     "distractorNote": "IT is often used heavily in outsourcing."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "Outsourcing can cut cost and free staff for the core business.",
+   "keyConcept": "Outsourcing cuts costs and saves effort on non-core work.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-it-mcq-02-015",
+   "chapterNo": 2,
+   "chapterTitle": "Introduction to IT-ITeS Industry",
+   "topicTitle": "Outsourcing",
+   "stem": "A company in the US gets its payroll processing done by a firm in India. This is an example of",
+   "options": [
+    {
+     "text": "in-house work",
+     "distractorNote": "The work is done by an outside firm."
+    },
+    {
+     "text": "local retailing",
+     "distractorNote": "No selling is mentioned."
+    },
+    {
+     "text": "hardware assembly",
+     "distractorNote": "No devices are built."
+    },
+    {
+     "text": "offshore outsourcing",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Outsourcing to a firm in another country is called offshore outsourcing.",
+   "keyConcept": "Offshoring = outsourcing to another country.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-it-mcq-02-016",
+   "chapterNo": 2,
+   "chapterTitle": "Introduction to IT-ITeS Industry",
+   "topicTitle": "Careers in IT",
+   "stem": "Which professional mainly designs and writes computer programs?",
+   "options": [
+    {
+     "text": "Software developer",
+     "distractorNote": ""
+    },
+    {
+     "text": "Data entry operator",
+     "distractorNote": "This role enters data; it does not design programs."
+    },
+    {
+     "text": "Network technician",
+     "distractorNote": "This role handles cables and connections."
+    },
+    {
+     "text": "Receptionist",
+     "distractorNote": "This role does not write programs."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "A software developer writes, tests and maintains programs.",
+   "keyConcept": "Software developers write programs.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-it-mcq-02-017",
+   "chapterNo": 2,
+   "chapterTitle": "Introduction to IT-ITeS Industry",
+   "topicTitle": "Careers in IT",
+   "stem": "Which job role is responsible for keeping an organisation's computer network working?",
+   "options": [
+    {
+     "text": "Graphic designer",
+     "distractorNote": "This role makes images and layouts."
+    },
+    {
+     "text": "Network administrator",
+     "distractorNote": ""
+    },
+    {
+     "text": "Content writer",
+     "distractorNote": "This role writes text."
+    },
+    {
+     "text": "Accountant",
+     "distractorNote": "This role handles finance records."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "A network administrator manages and troubleshoots networks.",
+   "keyConcept": "Network administrators keep networks running.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-it-mcq-02-018",
+   "chapterNo": 2,
+   "chapterTitle": "Introduction to IT-ITeS Industry",
+   "topicTitle": "Careers in IT",
+   "stem": "A data entry operator mainly",
+   "options": [
+    {
+     "text": "designs company logos",
+     "distractorNote": "That is a designer's job."
+    },
+    {
+     "text": "repairs computer hardware",
+     "distractorNote": "That is a technician's job."
+    },
+    {
+     "text": "types information from documents into computer systems",
+     "distractorNote": ""
+    },
+    {
+     "text": "writes operating systems",
+     "distractorNote": "That is a system programmer's job."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "Data entry operators enter and update records accurately.",
+   "keyConcept": "Data entry needs speed and accuracy.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-it-mcq-02-019",
+   "chapterNo": 2,
+   "chapterTitle": "Introduction to IT-ITeS Industry",
+   "topicTitle": "Emerging technologies",
+   "stem": "Using servers on the Internet to store and process data instead of the local computer is called",
+   "options": [
+    {
+     "text": "stand-alone computing",
+     "distractorNote": "That uses only the local computer."
+    },
+    {
+     "text": "desktop publishing",
+     "distractorNote": "That is for page layout."
+    },
+    {
+     "text": "spreadsheet modelling",
+     "distractorNote": "That is a Calc-style activity."
+    },
+    {
+     "text": "cloud computing",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Cloud computing gives access to storage and software over the Internet.",
+   "keyConcept": "Cloud computing means using remote servers over the Internet.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-it-mcq-02-020",
+   "chapterNo": 2,
+   "chapterTitle": "Introduction to IT-ITeS Industry",
+   "topicTitle": "Emerging technologies",
+   "stem": "A smart thermostat and a smart watch exchange data over the Internet. This network of connected everyday devices is called",
+   "options": [
+    {
+     "text": "Internet of Things (IoT)",
+     "distractorNote": ""
+    },
+    {
+     "text": "Local Area Network only",
+     "distractorNote": "That connects devices within a small area and is not the term used here."
+    },
+    {
+     "text": "Virtual reality",
+     "distractorNote": "That creates simulated environments."
+    },
+    {
+     "text": "Digital signature",
+     "distractorNote": "That verifies identity on documents."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "IoT links physical objects with sensors and software so they exchange data.",
+   "keyConcept": "IoT = everyday objects connected through the Internet.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-it-mcq-02-021",
+   "chapterNo": 2,
+   "chapterTitle": "Introduction to IT-ITeS Industry",
+   "topicTitle": "Emerging technologies",
+   "stem": "A phone assistant replies to the spoken command 'Set an alarm for 6 AM'. The technology behind it is mainly",
+   "options": [
+    {
+     "text": "manual typing",
+     "distractorNote": "No typing is involved."
+    },
+    {
+     "text": "artificial intelligence",
+     "distractorNote": ""
+    },
+    {
+     "text": "magnetic storage",
+     "distractorNote": "That is a type of storage."
+    },
+    {
+     "text": "dot-matrix printing",
+     "distractorNote": "That is a printing technology."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "AI lets machines understand speech and act on it.",
+   "keyConcept": "AI powers voice assistants.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-it-mcq-02-022",
+   "chapterNo": 2,
+   "chapterTitle": "Introduction to IT-ITeS Industry",
+   "topicTitle": "Emerging technologies",
+   "stem": "Protecting computers and data from unauthorised access and attacks is called",
+   "options": [
+    {
+     "text": "data entry",
+     "distractorNote": "That is typing data."
+    },
+    {
+     "text": "word processing",
+     "distractorNote": "That is document editing."
+    },
+    {
+     "text": "cyber security",
+     "distractorNote": ""
+    },
+    {
+     "text": "outsourcing",
+     "distractorNote": "That is giving work to others."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "Cyber security safeguards systems, networks and data.",
+   "keyConcept": "Cyber security protects digital assets.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-it-mcq-02-023",
+   "chapterNo": 2,
+   "chapterTitle": "Introduction to IT-ITeS Industry",
+   "topicTitle": "IT and ITeS",
+   "stem": "Consider these statements. I. IT-ITeS includes software as well as services delivered through IT. II. Call centres are ITeS. III. ITeS does not need computers. IV. Medical transcription is an ITeS activity. Which statements are correct?",
+   "options": [
+    {
+     "text": "I and III only",
+     "distractorNote": "III is false; ITeS depends on IT."
+    },
+    {
+     "text": "II and III only",
+     "distractorNote": "III is false; I and IV are also true."
+    },
+    {
+     "text": "III and IV only",
+     "distractorNote": "III is false; I and II are also true."
+    },
+    {
+     "text": "I, II and IV only",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "ITeS services rely on IT, so III is false.",
+   "keyConcept": "ITeS services are enabled by IT.",
+   "difficulty": 3
+  },
+  {
+   "id": "9-it-mcq-02-024",
+   "chapterNo": 2,
+   "chapterTitle": "Introduction to IT-ITeS Industry",
+   "topicTitle": "Outsourcing",
+   "stem": "Which of the following is a typical BPO activity?",
+   "options": [
+    {
+     "text": "Processing salaries for another company",
+     "distractorNote": ""
+    },
+    {
+     "text": "Making silicon chips",
+     "distractorNote": "That is hardware manufacturing."
+    },
+    {
+     "text": "Growing crops",
+     "distractorNote": "That is agriculture."
+    },
+    {
+     "text": "Building roads",
+     "distractorNote": "That is construction."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Payroll processing is a business process commonly outsourced.",
+   "keyConcept": "Back-office tasks are common BPO work.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-it-mcq-02-025",
+   "chapterNo": 2,
+   "chapterTitle": "Introduction to IT-ITeS Industry",
+   "topicTitle": "Indian IT industry",
+   "stem": "The Digital India initiative of the Government of India aims to",
+   "options": [
+    {
+     "text": "ban the use of paper in all offices",
+     "distractorNote": "It promotes digital services, not a ban on paper."
+    },
+    {
+     "text": "transform India into a digitally empowered society and knowledge economy",
+     "distractorNote": ""
+    },
+    {
+     "text": "stop the import of all electronics",
+     "distractorNote": "That is not its aim."
+    },
+    {
+     "text": "limit Internet access to cities",
+     "distractorNote": "It aims to extend connectivity, not limit it."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Digital India promotes online services, digital infrastructure and digital literacy.",
+   "keyConcept": "Digital India promotes digital services and literacy.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-it-mcq-02-026",
+   "chapterNo": 2,
+   "chapterTitle": "Introduction to IT-ITeS Industry",
+   "topicTitle": "IT and ITeS",
+   "stem": "Assertion (A): Call centres are examples of ITeS. Reason (R): They deliver customer support services using telephone and computer systems.",
+   "options": [
+    {
+     "text": "Both A and R are true and R is the correct explanation of A",
+     "distractorNote": ""
+    },
+    {
+     "text": "Both A and R are true but R is not the correct explanation of A",
+     "distractorNote": "R explains why call centres count as ITeS."
+    },
+    {
+     "text": "A is true but R is false",
+     "distractorNote": "R is true."
+    },
+    {
+     "text": "A is false but R is true",
+     "distractorNote": "A is true."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Call centres deliver a service that depends on IT systems, which is the definition of ITeS.",
+   "keyConcept": "ITeS = services enabled by IT.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-it-mcq-02-027",
+   "chapterNo": 2,
+   "chapterTitle": "Introduction to IT-ITeS Industry",
+   "topicTitle": "Outsourcing",
+   "stem": "Assertion (A): Outsourcing can help a company reduce its costs. Reason (R): Outsourcing always increases the number of employees in the company.",
+   "options": [
+    {
+     "text": "Both A and R are true and R is the correct explanation of A",
+     "distractorNote": "R is false, so it cannot explain A."
+    },
+    {
+     "text": "Both A and R are true but R is not the correct explanation of A",
+     "distractorNote": "R is false."
+    },
+    {
+     "text": "A is true but R is false",
+     "distractorNote": ""
+    },
+    {
+     "text": "A is false but R is true",
+     "distractorNote": "A is true; R is false."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "Outsourcing hands work to others, so the company usually keeps fewer staff for that work.",
+   "keyConcept": "Outsourcing saves cost, not adds staff.",
+   "difficulty": 3
+  },
+  {
+   "id": "9-it-mcq-03-001",
+   "chapterNo": 3,
+   "chapterTitle": "Data Entry and Keyboarding Skills",
+   "topicTitle": "Home row keys",
+   "stem": "In touch typing, the home keys for the left hand are",
+   "options": [
+    {
+     "text": "Q, W, E and R",
+     "distractorNote": "These are on the row above the home row."
+    },
+    {
+     "text": "Z, X, C and V",
+     "distractorNote": "These are on the row below the home row."
+    },
+    {
+     "text": "A, S, D and F",
+     "distractorNote": ""
+    },
+    {
+     "text": "G, H, J and K",
+     "distractorNote": "G and H are in the middle; J and K belong to the right hand."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "The left fingers rest on A S D F and the right fingers on J K L ;.",
+   "keyConcept": "Home keys: ASDF (left), JKL; (right).",
+   "difficulty": 1
+  },
+  {
+   "id": "9-it-mcq-03-002",
+   "chapterNo": 3,
+   "chapterTitle": "Data Entry and Keyboarding Skills",
+   "topicTitle": "Home row keys",
+   "stem": "Small raised bumps on a keyboard are usually found on the keys",
+   "options": [
+    {
+     "text": "A and ;",
+     "distractorNote": "These are the outer home keys and have no bumps."
+    },
+    {
+     "text": "G and H",
+     "distractorNote": "These are in the middle of the row."
+    },
+    {
+     "text": "S and L",
+     "distractorNote": "These are the ring fingers' keys."
+    },
+    {
+     "text": "F and J",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "The bumps on F and J let the index fingers find the home position without looking.",
+   "keyConcept": "Bumps on F and J mark the home position.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-it-mcq-03-003",
+   "chapterNo": 3,
+   "chapterTitle": "Data Entry and Keyboarding Skills",
+   "topicTitle": "Home row keys",
+   "stem": "The spacebar is pressed using the",
+   "options": [
+    {
+     "text": "thumb",
+     "distractorNote": ""
+    },
+    {
+     "text": "index finger",
+     "distractorNote": "The index fingers stay on F and J."
+    },
+    {
+     "text": "little finger",
+     "distractorNote": "The little fingers handle keys like A and ;."
+    },
+    {
+     "text": "ring finger",
+     "distractorNote": "The ring fingers handle S and L."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Either thumb presses the spacebar.",
+   "keyConcept": "Use the thumb for the spacebar.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-it-mcq-03-004",
+   "chapterNo": 3,
+   "chapterTitle": "Data Entry and Keyboarding Skills",
+   "topicTitle": "Home row keys",
+   "stem": "In touch typing, the letter U is pressed with the",
+   "options": [
+    {
+     "text": "right middle finger",
+     "distractorNote": "The middle finger types I."
+    },
+    {
+     "text": "right index finger",
+     "distractorNote": ""
+    },
+    {
+     "text": "left index finger",
+     "distractorNote": "The left index finger types R, T, F, G, V and B."
+    },
+    {
+     "text": "right ring finger",
+     "distractorNote": "The ring finger types O."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "The right index finger rests on J and reaches U above it.",
+   "keyConcept": "Each finger has its own set of keys.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-it-mcq-03-005",
+   "chapterNo": 3,
+   "chapterTitle": "Data Entry and Keyboarding Skills",
+   "topicTitle": "Home row keys",
+   "stem": "In touch typing, the letter E is pressed with the",
+   "options": [
+    {
+     "text": "left index finger",
+     "distractorNote": "The left index finger types R and T."
+    },
+    {
+     "text": "left ring finger",
+     "distractorNote": "The ring finger types W."
+    },
+    {
+     "text": "left middle finger",
+     "distractorNote": ""
+    },
+    {
+     "text": "right middle finger",
+     "distractorNote": "The right middle finger types I."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "The left middle finger rests on D and reaches E above it.",
+   "keyConcept": "Fingers reach keys from their home keys.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-it-mcq-03-006",
+   "chapterNo": 3,
+   "chapterTitle": "Data Entry and Keyboarding Skills",
+   "topicTitle": "Special keys",
+   "stem": "Pressing the Caps Lock key once",
+   "options": [
+    {
+     "text": "deletes the last word typed",
+     "distractorNote": "Delete keys do that."
+    },
+    {
+     "text": "turns the numeric keypad on",
+     "distractorNote": "That is Num Lock."
+    },
+    {
+     "text": "saves the file",
+     "distractorNote": "That is Ctrl+S."
+    },
+    {
+     "text": "makes letters appear in capitals until it is pressed again",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Caps Lock switches letter keys to capitals and stays on until toggled.",
+   "keyConcept": "Caps Lock is a toggle key.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-it-mcq-03-007",
+   "chapterNo": 3,
+   "chapterTitle": "Data Entry and Keyboarding Skills",
+   "topicTitle": "Special keys",
+   "stem": "The Shift key is used to",
+   "options": [
+    {
+     "text": "type capital letters and the upper symbols on keys",
+     "distractorNote": ""
+    },
+    {
+     "text": "delete a character to the right",
+     "distractorNote": "That is the Delete key."
+    },
+    {
+     "text": "start a new line",
+     "distractorNote": "That is the Enter key."
+    },
+    {
+     "text": "cancel an operation",
+     "distractorNote": "That is the Esc key."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Holding Shift gives capitals and the upper symbol on a key such as 5 (%).",
+   "keyConcept": "Shift gives capitals and upper symbols.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-it-mcq-03-008",
+   "chapterNo": 3,
+   "chapterTitle": "Data Entry and Keyboarding Skills",
+   "topicTitle": "Special keys",
+   "stem": "While editing, the cursor is in the middle of a word. Pressing Backspace removes the character",
+   "options": [
+    {
+     "text": "to the right of the cursor",
+     "distractorNote": "That is the Delete key."
+    },
+    {
+     "text": "to the left of the cursor",
+     "distractorNote": ""
+    },
+    {
+     "text": "above the cursor",
+     "distractorNote": "Keys do not delete across lines like this."
+    },
+    {
+     "text": "at the end of the word",
+     "distractorNote": "Backspace works next to the cursor."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Backspace deletes to the left; Delete removes to the right.",
+   "keyConcept": "Backspace erases backwards; Delete erases forwards.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-it-mcq-03-009",
+   "chapterNo": 3,
+   "chapterTitle": "Data Entry and Keyboarding Skills",
+   "topicTitle": "Special keys",
+   "stem": "The Num Lock key is used to",
+   "options": [
+    {
+     "text": "type capital letters",
+     "distractorNote": "That is Caps Lock."
+    },
+    {
+     "text": "print the screen",
+     "distractorNote": "That is Print Screen."
+    },
+    {
+     "text": "switch the numeric keypad between number entry and navigation functions",
+     "distractorNote": ""
+    },
+    {
+     "text": "open Help",
+     "distractorNote": "That is F1."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "With Num Lock on, the keypad types numbers; with it off, the keys move the cursor.",
+   "keyConcept": "Num Lock controls the numeric keypad.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-it-mcq-03-010",
+   "chapterNo": 3,
+   "chapterTitle": "Data Entry and Keyboarding Skills",
+   "topicTitle": "Special keys",
+   "stem": "In most applications, pressing F1 usually",
+   "options": [
+    {
+     "text": "saves the file",
+     "distractorNote": "That is Ctrl+S."
+    },
+    {
+     "text": "closes the window",
+     "distractorNote": "Closing uses Alt+F4 or the close button."
+    },
+    {
+     "text": "prints the page",
+     "distractorNote": "Printing uses Ctrl+P."
+    },
+    {
+     "text": "opens the Help",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "F1 is the standard shortcut for Help.",
+   "keyConcept": "F1 = Help.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-it-mcq-03-011",
+   "chapterNo": 3,
+   "chapterTitle": "Data Entry and Keyboarding Skills",
+   "topicTitle": "Shortcuts",
+   "stem": "Which shortcut is used to undo the last action?",
+   "options": [
+    {
+     "text": "Ctrl+Z",
+     "distractorNote": ""
+    },
+    {
+     "text": "Ctrl+C",
+     "distractorNote": "That copies the selection."
+    },
+    {
+     "text": "Ctrl+V",
+     "distractorNote": "That pastes the copied item."
+    },
+    {
+     "text": "Ctrl+A",
+     "distractorNote": "That selects everything."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Ctrl+Z reverses the latest action.",
+   "keyConcept": "Ctrl+Z = Undo.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-it-mcq-03-012",
+   "chapterNo": 3,
+   "chapterTitle": "Data Entry and Keyboarding Skills",
+   "topicTitle": "Shortcuts",
+   "stem": "To move a selected paragraph to another place in a document, the correct key sequence is",
+   "options": [
+    {
+     "text": "Ctrl+C, then Ctrl+X",
+     "distractorNote": "Copy followed by cut does not move it."
+    },
+    {
+     "text": "Ctrl+X, then Ctrl+V",
+     "distractorNote": ""
+    },
+    {
+     "text": "Ctrl+V, then Ctrl+C",
+     "distractorNote": "Nothing is cut or copied before the first paste."
+    },
+    {
+     "text": "Ctrl+Z, then Ctrl+Y",
+     "distractorNote": "These undo and redo."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Cut removes the text and puts it on the clipboard; paste places it at the new position.",
+   "keyConcept": "Cut + Paste moves content.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-it-mcq-03-013",
+   "chapterNo": 3,
+   "chapterTitle": "Data Entry and Keyboarding Skills",
+   "topicTitle": "Typing speed",
+   "stem": "WPM in typing tests stands for",
+   "options": [
+    {
+     "text": "write per minute",
+     "distractorNote": "Not the standard term."
+    },
+    {
+     "text": "words per month",
+     "distractorNote": "Speed is measured per minute."
+    },
+    {
+     "text": "words per minute",
+     "distractorNote": ""
+    },
+    {
+     "text": "wrong per minute",
+     "distractorNote": "Not the standard term."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "WPM measures how many words a typist types in one minute.",
+   "keyConcept": "WPM = words per minute.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-it-mcq-03-014",
+   "chapterNo": 3,
+   "chapterTitle": "Data Entry and Keyboarding Skills",
+   "topicTitle": "Typing speed",
+   "stem": "In typing tests, one 'word' is usually counted as",
+   "options": [
+    {
+     "text": "one dictionary word of any length",
+     "distractorNote": "Typing tests use a fixed length."
+    },
+    {
+     "text": "10 characters",
+     "distractorNote": "The standard is 5."
+    },
+    {
+     "text": "3 characters",
+     "distractorNote": "The standard is 5."
+    },
+    {
+     "text": "5 characters, including spaces",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Counting 5 characters as a word makes tests fair, whatever the word length.",
+   "keyConcept": "One word = 5 characters in WPM.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-it-mcq-03-015",
+   "chapterNo": 3,
+   "chapterTitle": "Data Entry and Keyboarding Skills",
+   "topicTitle": "Typing speed",
+   "stem": "Ravi types 300 words in 5 minutes. His typing speed is",
+   "options": [
+    {
+     "text": "60 WPM",
+     "distractorNote": ""
+    },
+    {
+     "text": "15 WPM",
+     "distractorNote": "That divides 300 by 20, not by 5."
+    },
+    {
+     "text": "150 WPM",
+     "distractorNote": "That is 300 divided by 2."
+    },
+    {
+     "text": "300 WPM",
+     "distractorNote": "That ignores the time."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Speed = 300 words / 5 minutes = 60 WPM.",
+   "keyConcept": "WPM = words / minutes.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-it-mcq-03-016",
+   "chapterNo": 3,
+   "chapterTitle": "Data Entry and Keyboarding Skills",
+   "topicTitle": "Typing speed",
+   "stem": "Anu types 1,500 characters (including spaces) in 10 minutes. Her speed in WPM is",
+   "options": [
+    {
+     "text": "150 WPM",
+     "distractorNote": "That divides characters by time without converting to words."
+    },
+    {
+     "text": "30 WPM",
+     "distractorNote": ""
+    },
+    {
+     "text": "15 WPM",
+     "distractorNote": "That uses a wrong divisor."
+    },
+    {
+     "text": "300 WPM",
+     "distractorNote": "That is the word count, not WPM."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Words = 1500 / 5 = 300; speed = 300 / 10 = 30 WPM.",
+   "keyConcept": "Words = characters / 5.",
+   "difficulty": 3
+  },
+  {
+   "id": "9-it-mcq-03-017",
+   "chapterNo": 3,
+   "chapterTitle": "Data Entry and Keyboarding Skills",
+   "topicTitle": "Typing speed",
+   "stem": "Kabir types 240 words in 4 minutes and makes 8 mistakes. His net speed (gross WPM minus errors per minute) is",
+   "options": [
+    {
+     "text": "60 WPM",
+     "distractorNote": "That is the gross speed, without subtracting errors."
+    },
+    {
+     "text": "52 WPM",
+     "distractorNote": "That subtracts all 8 errors, not errors per minute."
+    },
+    {
+     "text": "58 WPM",
+     "distractorNote": ""
+    },
+    {
+     "text": "56 WPM",
+     "distractorNote": "That subtracts 4 errors per minute."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "Gross = 240/4 = 60; errors per minute = 8/4 = 2; net = 60 - 2 = 58 WPM.",
+   "keyConcept": "Net speed = gross speed - errors per minute.",
+   "difficulty": 3
+  },
+  {
+   "id": "9-it-mcq-03-018",
+   "chapterNo": 3,
+   "chapterTitle": "Data Entry and Keyboarding Skills",
+   "topicTitle": "Typing technique",
+   "stem": "Touch typing means",
+   "options": [
+    {
+     "text": "typing with two fingers only",
+     "distractorNote": "That is the hunt-and-peck method."
+    },
+    {
+     "text": "typing on a touch screen only",
+     "distractorNote": "The term refers to the technique, not the device."
+    },
+    {
+     "text": "typing only capital letters",
+     "distractorNote": "It is unrelated to capitals."
+    },
+    {
+     "text": "typing without looking at the keys, using all fingers",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Touch typists use muscle memory and keep their eyes on the screen.",
+   "keyConcept": "Touch typing builds speed and accuracy.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-it-mcq-03-019",
+   "chapterNo": 3,
+   "chapterTitle": "Data Entry and Keyboarding Skills",
+   "topicTitle": "Ergonomics",
+   "stem": "For comfortable use of a computer, the top of the monitor should be",
+   "options": [
+    {
+     "text": "at or slightly below eye level",
+     "distractorNote": ""
+    },
+    {
+     "text": "well above eye level",
+     "distractorNote": "This strains the neck."
+    },
+    {
+     "text": "far below the desk",
+     "distractorNote": "This makes you bend the neck."
+    },
+    {
+     "text": "behind the keyboard at the floor",
+     "distractorNote": "This is uncomfortable."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "A screen at or slightly below eye level keeps the neck relaxed.",
+   "keyConcept": "Place the screen at eye level.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-it-mcq-03-020",
+   "chapterNo": 3,
+   "chapterTitle": "Data Entry and Keyboarding Skills",
+   "topicTitle": "Ergonomics",
+   "stem": "Which sitting posture is recommended while typing?",
+   "options": [
+    {
+     "text": "Leaning forward with bent wrists",
+     "distractorNote": "This strains the wrists and back."
+    },
+    {
+     "text": "Back supported, elbows bent at about 90 degrees, wrists straight",
+     "distractorNote": ""
+    },
+    {
+     "text": "Elbows raised above the keyboard",
+     "distractorNote": "This tires the shoulders."
+    },
+    {
+     "text": "Feet dangling without support",
+     "distractorNote": "Feet should rest flat on the floor."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "A neutral posture reduces strain on the body.",
+   "keyConcept": "Sit with a supported back and straight wrists.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-it-mcq-03-021",
+   "chapterNo": 3,
+   "chapterTitle": "Data Entry and Keyboarding Skills",
+   "topicTitle": "Ergonomics",
+   "stem": "The '20-20-20' rule to reduce eye strain says that every 20 minutes you should",
+   "options": [
+    {
+     "text": "type for 20 words and rest",
+     "distractorNote": "It is unrelated to typing speed."
+    },
+    {
+     "text": "close the screen for 20 minutes",
+     "distractorNote": "Too long; the rule is about short breaks."
+    },
+    {
+     "text": "look at something 20 feet away for 20 seconds",
+     "distractorNote": ""
+    },
+    {
+     "text": "increase screen brightness by 20%",
+     "distractorNote": "The rule is about breaks, not brightness."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "Short breaks that focus on distant objects relax the eye muscles.",
+   "keyConcept": "Take short breaks to rest your eyes.",
+   "difficulty": 3
+  },
+  {
+   "id": "9-it-mcq-03-022",
+   "chapterNo": 3,
+   "chapterTitle": "Data Entry and Keyboarding Skills",
+   "topicTitle": "Ergonomics",
+   "stem": "Typing for long hours with bent wrists and no breaks may cause",
+   "options": [
+    {
+     "text": "computer virus infection",
+     "distractorNote": "Viruses affect software, not hands."
+    },
+    {
+     "text": "faster typing speed",
+     "distractorNote": "Strain does not improve speed."
+    },
+    {
+     "text": "memory overflow",
+     "distractorNote": "That is a computer problem."
+    },
+    {
+     "text": "repetitive strain injury (RSI)",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Repeated movements with poor posture can damage muscles and nerves of the hand.",
+   "keyConcept": "Good posture and breaks prevent RSI.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-it-mcq-03-023",
+   "chapterNo": 3,
+   "chapterTitle": "Data Entry and Keyboarding Skills",
+   "topicTitle": "Typing technique",
+   "stem": "Consider these statements. I. The right little finger presses ; on the home row. II. Thumbs press the spacebar. III. Looking at the keyboard is essential for touch typing. IV. The left index finger rests on F. Which statements are correct?",
+   "options": [
+    {
+     "text": "I, II and IV only",
+     "distractorNote": ""
+    },
+    {
+     "text": "I and III only",
+     "distractorNote": "III is false; touch typing avoids looking at keys."
+    },
+    {
+     "text": "II and III only",
+     "distractorNote": "III is false."
+    },
+    {
+     "text": "III and IV only",
+     "distractorNote": "III is false."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Touch typing is done without looking at the keys, so III is false.",
+   "keyConcept": "Learn the finger positions to avoid looking at keys.",
+   "difficulty": 3
+  },
+  {
+   "id": "9-it-mcq-03-024",
+   "chapterNo": 3,
+   "chapterTitle": "Data Entry and Keyboarding Skills",
+   "topicTitle": "Special keys",
+   "stem": "The Tab key is mainly used to",
+   "options": [
+    {
+     "text": "delete the previous character",
+     "distractorNote": "That is Backspace."
+    },
+    {
+     "text": "move the cursor to the next tab stop or indent text",
+     "distractorNote": ""
+    },
+    {
+     "text": "change letters to capitals",
+     "distractorNote": "That is Caps Lock or Shift."
+    },
+    {
+     "text": "exit a program",
+     "distractorNote": "That is Alt+F4 or Esc."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Tab moves the cursor to the next tab stop, or to the next field in a form.",
+   "keyConcept": "Tab = indent or move to the next field.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-it-mcq-03-025",
+   "chapterNo": 3,
+   "chapterTitle": "Data Entry and Keyboarding Skills",
+   "topicTitle": "Data entry",
+   "stem": "After typing records from a printed form into a computer, the best step to ensure accuracy is to",
+   "options": [
+    {
+     "text": "delete the source form at once",
+     "distractorNote": "The source is needed to check the entries."
+    },
+    {
+     "text": "increase typing speed on the next record",
+     "distractorNote": "Speed does not remove errors."
+    },
+    {
+     "text": "proofread the entered data against the source",
+     "distractorNote": ""
+    },
+    {
+     "text": "switch off the spell check",
+     "distractorNote": "That would hide errors."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "Comparing entered data with the original catches errors.",
+   "keyConcept": "Verify data after entry.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-it-mcq-03-026",
+   "chapterNo": 3,
+   "chapterTitle": "Data Entry and Keyboarding Skills",
+   "topicTitle": "Typing technique",
+   "stem": "Assertion (A): Beginners should focus on accuracy before speed. Reason (R): Errors take time to correct and wrong habits are hard to change later.",
+   "options": [
+    {
+     "text": "Both A and R are true and R is the correct explanation of A",
+     "distractorNote": ""
+    },
+    {
+     "text": "Both A and R are true but R is not the correct explanation of A",
+     "distractorNote": "R explains why accuracy comes first."
+    },
+    {
+     "text": "A is true but R is false",
+     "distractorNote": "R is true."
+    },
+    {
+     "text": "A is false but R is true",
+     "distractorNote": "A is true."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Speed grows naturally once the correct finger movements become habit.",
+   "keyConcept": "Accuracy first, then speed.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-it-mcq-04-001",
+   "chapterNo": 4,
+   "chapterTitle": "Digital Documentation",
+   "topicTitle": "Writer basics",
+   "stem": "Which LibreOffice component is used for creating letters and reports?",
+   "options": [
+    {
+     "text": "Calc",
+     "distractorNote": "Calc is the spreadsheet program."
+    },
+    {
+     "text": "Impress",
+     "distractorNote": "Impress is for presentations."
+    },
+    {
+     "text": "Draw",
+     "distractorNote": "Draw is for drawings and diagrams."
+    },
+    {
+     "text": "Writer",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Writer is the word processor of LibreOffice.",
+   "keyConcept": "Writer = word processor.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-it-mcq-04-002",
+   "chapterNo": 4,
+   "chapterTitle": "Digital Documentation",
+   "topicTitle": "Shortcuts",
+   "stem": "Which shortcut opens the Save As dialog in Writer?",
+   "options": [
+    {
+     "text": "Ctrl+Shift+S",
+     "distractorNote": ""
+    },
+    {
+     "text": "Ctrl+S",
+     "distractorNote": "That saves with the current name."
+    },
+    {
+     "text": "Ctrl+Alt+S",
+     "distractorNote": "This is not the Save As shortcut."
+    },
+    {
+     "text": "Ctrl+O",
+     "distractorNote": "That opens an existing file."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Ctrl+Shift+S asks for a new name or location.",
+   "keyConcept": "Ctrl+Shift+S = Save As.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-it-mcq-04-003",
+   "chapterNo": 4,
+   "chapterTitle": "Digital Documentation",
+   "topicTitle": "Shortcuts",
+   "stem": "In Writer, the shortcut to redo an undone action is",
+   "options": [
+    {
+     "text": "Ctrl+Z",
+     "distractorNote": "That undoes an action."
+    },
+    {
+     "text": "Ctrl+Y",
+     "distractorNote": ""
+    },
+    {
+     "text": "Ctrl+R",
+     "distractorNote": "That right-aligns text."
+    },
+    {
+     "text": "Ctrl+X",
+     "distractorNote": "That cuts the selection."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Ctrl+Z undoes and Ctrl+Y redoes.",
+   "keyConcept": "Ctrl+Y = Redo.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-it-mcq-04-004",
+   "chapterNo": 4,
+   "chapterTitle": "Digital Documentation",
+   "topicTitle": "Shortcuts",
+   "stem": "Which shortcut opens the Find & Replace dialog in Writer?",
+   "options": [
+    {
+     "text": "Ctrl+B",
+     "distractorNote": "That makes text bold."
+    },
+    {
+     "text": "Ctrl+P",
+     "distractorNote": "That prints."
+    },
+    {
+     "text": "Ctrl+H",
+     "distractorNote": ""
+    },
+    {
+     "text": "Ctrl+K",
+     "distractorNote": "That inserts a hyperlink in Writer."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "Ctrl+H opens Find & Replace; Ctrl+F opens the Find toolbar.",
+   "keyConcept": "Ctrl+H = Find & Replace.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-it-mcq-04-005",
+   "chapterNo": 4,
+   "chapterTitle": "Digital Documentation",
+   "topicTitle": "Formatting",
+   "stem": "The shortcut to centre-align the selected text in Writer is",
+   "options": [
+    {
+     "text": "Ctrl+L",
+     "distractorNote": "That left-aligns."
+    },
+    {
+     "text": "Ctrl+R",
+     "distractorNote": "That right-aligns."
+    },
+    {
+     "text": "Ctrl+J",
+     "distractorNote": "That justifies."
+    },
+    {
+     "text": "Ctrl+E",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Ctrl+E centres a paragraph.",
+   "keyConcept": "Ctrl+E = Centre.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-it-mcq-04-006",
+   "chapterNo": 4,
+   "chapterTitle": "Digital Documentation",
+   "topicTitle": "Formatting",
+   "stem": "Which alignment makes both left and right edges of a paragraph even?",
+   "options": [
+    {
+     "text": "Justify",
+     "distractorNote": ""
+    },
+    {
+     "text": "Left",
+     "distractorNote": "Left aligns text to the left edge only."
+    },
+    {
+     "text": "Right",
+     "distractorNote": "Right aligns text to the right edge only."
+    },
+    {
+     "text": "Centre",
+     "distractorNote": "Centre places text in the middle."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Justified text is spaced so that both margins are straight.",
+   "keyConcept": "Justify = straight left and right margins.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-it-mcq-04-007",
+   "chapterNo": 4,
+   "chapterTitle": "Digital Documentation",
+   "topicTitle": "Formatting",
+   "stem": "To write the unit m² in Writer, the digit 2 should be formatted as",
+   "options": [
+    {
+     "text": "subscript",
+     "distractorNote": "Subscript lowers the text, as in H₂O."
+    },
+    {
+     "text": "superscript",
+     "distractorNote": ""
+    },
+    {
+     "text": "bold",
+     "distractorNote": "Bold only thickens text."
+    },
+    {
+     "text": "strikethrough",
+     "distractorNote": "Strikethrough draws a line through text."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Superscript raises text above the line; Ctrl+Shift+P applies it.",
+   "keyConcept": "Superscript = raised text; Ctrl+Shift+P.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-it-mcq-04-008",
+   "chapterNo": 4,
+   "chapterTitle": "Digital Documentation",
+   "topicTitle": "Formatting",
+   "stem": "Which Format menu option is used to change the line spacing and indent of a paragraph?",
+   "options": [
+    {
+     "text": "Character",
+     "distractorNote": "Character changes font properties."
+    },
+    {
+     "text": "Page Style",
+     "distractorNote": "Page Style sets paper size and margins."
+    },
+    {
+     "text": "Paragraph",
+     "distractorNote": ""
+    },
+    {
+     "text": "Bullets and Numbering",
+     "distractorNote": "That makes lists."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "The Paragraph dialog sets alignment, indents and spacing.",
+   "keyConcept": "Format > Paragraph controls paragraph layout.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-it-mcq-04-009",
+   "chapterNo": 4,
+   "chapterTitle": "Digital Documentation",
+   "topicTitle": "Formatting",
+   "stem": "The correct menu path to make a bulleted list is",
+   "options": [
+    {
+     "text": "File > Print",
+     "distractorNote": "This prints a document."
+    },
+    {
+     "text": "Tools > Word Count",
+     "distractorNote": "This counts words."
+    },
+    {
+     "text": "Table > Insert Table",
+     "distractorNote": "This inserts a table."
+    },
+    {
+     "text": "Format > Bullets and Numbering",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "The Bullets and Numbering command sets list style.",
+   "keyConcept": "Format > Bullets and Numbering makes lists.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-it-mcq-04-010",
+   "chapterNo": 4,
+   "chapterTitle": "Digital Documentation",
+   "topicTitle": "Page layout",
+   "stem": "Pressing Ctrl+Enter in Writer",
+   "options": [
+    {
+     "text": "inserts a page break",
+     "distractorNote": ""
+    },
+    {
+     "text": "inserts a blank line only",
+     "distractorNote": "A page break moves the text to a new page."
+    },
+    {
+     "text": "saves the document",
+     "distractorNote": "Saving uses Ctrl+S."
+    },
+    {
+     "text": "prints the document",
+     "distractorNote": "Printing uses Ctrl+P."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Ctrl+Enter forces the following text to start on a new page.",
+   "keyConcept": "Ctrl+Enter = page break.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-it-mcq-04-011",
+   "chapterNo": 4,
+   "chapterTitle": "Digital Documentation",
+   "topicTitle": "Tables",
+   "stem": "The shortcut Ctrl+F12 in Writer opens the dialog to",
+   "options": [
+    {
+     "text": "insert an image",
+     "distractorNote": "Images use Insert > Image."
+    },
+    {
+     "text": "insert a table",
+     "distractorNote": ""
+    },
+    {
+     "text": "check spelling",
+     "distractorNote": "Spelling check uses F7."
+    },
+    {
+     "text": "print the document",
+     "distractorNote": "Printing uses Ctrl+P."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Ctrl+F12 opens the Insert Table dialog, the same as Table > Insert Table.",
+   "keyConcept": "Table > Insert Table (Ctrl+F12).",
+   "difficulty": 3
+  },
+  {
+   "id": "9-it-mcq-04-012",
+   "chapterNo": 4,
+   "chapterTitle": "Digital Documentation",
+   "topicTitle": "Tools",
+   "stem": "Which Writer menu path shows the number of words and characters in a document?",
+   "options": [
+    {
+     "text": "Format > Character",
+     "distractorNote": "That changes the font."
+    },
+    {
+     "text": "File > Properties",
+     "distractorNote": "That shows file details."
+    },
+    {
+     "text": "Tools > Word Count",
+     "distractorNote": ""
+    },
+    {
+     "text": "View > Zoom",
+     "distractorNote": "That changes the display size."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "Tools > Word Count shows words and characters for the document and the selection.",
+   "keyConcept": "Tools > Word Count.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-it-mcq-04-013",
+   "chapterNo": 4,
+   "chapterTitle": "Digital Documentation",
+   "topicTitle": "Tools",
+   "stem": "The shortcut to start the spelling check in Writer is",
+   "options": [
+    {
+     "text": "F1",
+     "distractorNote": "That opens Help."
+    },
+    {
+     "text": "F5",
+     "distractorNote": "That opens the Navigator."
+    },
+    {
+     "text": "F12",
+     "distractorNote": "That toggles numbered lists."
+    },
+    {
+     "text": "F7",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "F7 opens Spelling and Grammar.",
+   "keyConcept": "F7 = Spelling check.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-it-mcq-04-014",
+   "chapterNo": 4,
+   "chapterTitle": "Digital Documentation",
+   "topicTitle": "Tools",
+   "stem": "In Writer, words that the AutoSpellcheck does not recognise are shown with",
+   "options": [
+    {
+     "text": "a red wavy underline",
+     "distractorNote": ""
+    },
+    {
+     "text": "a green box",
+     "distractorNote": "Not used for spelling errors."
+    },
+    {
+     "text": "a bold font",
+     "distractorNote": "Bold is not used for errors."
+    },
+    {
+     "text": "a strikethrough",
+     "distractorNote": "Strikethrough is not used for errors."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "AutoSpellcheck marks possible misspellings with a red wavy line.",
+   "keyConcept": "Red wavy line = possible spelling error.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-it-mcq-04-015",
+   "chapterNo": 4,
+   "chapterTitle": "Digital Documentation",
+   "topicTitle": "Files",
+   "stem": "To save a Writer document as a PDF file, use",
+   "options": [
+    {
+     "text": "File > Open",
+     "distractorNote": "This opens a file."
+    },
+    {
+     "text": "File > Export as PDF",
+     "distractorNote": ""
+    },
+    {
+     "text": "Edit > Paste",
+     "distractorNote": "This pastes copied content."
+    },
+    {
+     "text": "Insert > Table",
+     "distractorNote": "This inserts a table."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Export as PDF creates a PDF copy of the document.",
+   "keyConcept": "File > Export as PDF.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-it-mcq-04-016",
+   "chapterNo": 4,
+   "chapterTitle": "Digital Documentation",
+   "topicTitle": "Insert",
+   "stem": "The menu path to place a picture in a document is",
+   "options": [
+    {
+     "text": "Format > Paragraph",
+     "distractorNote": "This sets paragraph layout."
+    },
+    {
+     "text": "Tools > Options",
+     "distractorNote": "This sets program options."
+    },
+    {
+     "text": "Insert > Image",
+     "distractorNote": ""
+    },
+    {
+     "text": "Table > Sort",
+     "distractorNote": "This sorts a table."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "Insert > Image adds a picture from a file.",
+   "keyConcept": "Insert > Image.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-it-mcq-04-017",
+   "chapterNo": 4,
+   "chapterTitle": "Digital Documentation",
+   "topicTitle": "Selection",
+   "stem": "In Writer, quickly clicking four times on a word selects",
+   "options": [
+    {
+     "text": "the word only",
+     "distractorNote": "Double-click selects a word."
+    },
+    {
+     "text": "the sentence only",
+     "distractorNote": "Triple-click selects a sentence."
+    },
+    {
+     "text": "the whole document",
+     "distractorNote": "Ctrl+A selects the whole document."
+    },
+    {
+     "text": "the whole paragraph",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Double-click selects a word, triple-click a sentence and four clicks a paragraph.",
+   "keyConcept": "Clicks: 2 = word, 3 = sentence, 4 = paragraph.",
+   "difficulty": 3
+  },
+  {
+   "id": "9-it-mcq-04-018",
+   "chapterNo": 4,
+   "chapterTitle": "Digital Documentation",
+   "topicTitle": "Styles",
+   "stem": "Why is it better to apply paragraph styles to headings than to format each heading by hand?",
+   "options": [
+    {
+     "text": "A style change updates every heading that uses it",
+     "distractorNote": ""
+    },
+    {
+     "text": "Styles prevent the document from being saved",
+     "distractorNote": "Styles do not affect saving."
+    },
+    {
+     "text": "Styles remove the need for a title",
+     "distractorNote": "This is unrelated."
+    },
+    {
+     "text": "Hand formatting is faster for long documents",
+     "distractorNote": "It is slower and less consistent."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "With styles, one change in the style updates all headings that use it.",
+   "keyConcept": "Styles keep formatting consistent.",
+   "difficulty": 3
+  },
+  {
+   "id": "9-it-mcq-04-019",
+   "chapterNo": 4,
+   "chapterTitle": "Digital Documentation",
+   "topicTitle": "Page layout",
+   "stem": "Assertion (A): It is better to insert a page break (Ctrl+Enter) than to press Enter repeatedly to begin a new page. Reason (R): Blank lines move out of place when the text above is edited.",
+   "options": [
+    {
+     "text": "Both A and R are true and R is the correct explanation of A",
+     "distractorNote": ""
+    },
+    {
+     "text": "Both A and R are true but R is not the correct explanation of A",
+     "distractorNote": "R explains why a page break is more reliable."
+    },
+    {
+     "text": "A is true but R is false",
+     "distractorNote": "R is true."
+    },
+    {
+     "text": "A is false but R is true",
+     "distractorNote": "A is true."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "A page break always starts the next text on a new page, whatever is edited above.",
+   "keyConcept": "Use page breaks, not blank lines.",
+   "difficulty": 3
+  },
+  {
+   "id": "9-it-mcq-04-020",
+   "chapterNo": 4,
+   "chapterTitle": "Digital Documentation",
+   "topicTitle": "Header and footer",
+   "stem": "Assertion (A): A header, once inserted, appears on every page that uses the same page style. Reason (R): In Writer, headers and footers belong to the page style, not to a single page.",
+   "options": [
+    {
+     "text": "Both A and R are true and R is the correct explanation of A",
+     "distractorNote": ""
+    },
+    {
+     "text": "Both A and R are true but R is not the correct explanation of A",
+     "distractorNote": "R explains why the header repeats."
+    },
+    {
+     "text": "A is true but R is false",
+     "distractorNote": "R is true."
+    },
+    {
+     "text": "A is false but R is true",
+     "distractorNote": "A is true."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Because the header is part of the page style, all pages using that style show it.",
+   "keyConcept": "Headers and footers belong to page styles.",
+   "difficulty": 3
+  },
+  {
+   "id": "9-it-mcq-05-001",
+   "chapterNo": 5,
+   "chapterTitle": "Electronic Spreadsheet",
+   "topicTitle": "Cells and references",
+   "stem": "The cell address at the intersection of column C and row 5 is",
+   "options": [
+    {
+     "text": "5C",
+     "distractorNote": "In Calc the column letter comes first."
+    },
+    {
+     "text": "C5",
+     "distractorNote": ""
+    },
+    {
+     "text": "C:5",
+     "distractorNote": "A colon is used for ranges, not for a single cell."
+    },
+    {
+     "text": "R5C",
+     "distractorNote": "That is not the cell address format in Calc."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "A cell address is the column letter followed by the row number.",
+   "keyConcept": "Cell address = column letter + row number.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-it-mcq-05-002",
+   "chapterNo": 5,
+   "chapterTitle": "Electronic Spreadsheet",
+   "topicTitle": "Cells and references",
+   "stem": "The range A1:B3 contains how many cells?",
+   "options": [
+    {
+     "text": "3",
+     "distractorNote": "That counts only one column."
+    },
+    {
+     "text": "5",
+     "distractorNote": "That adds the end cells wrongly."
+    },
+    {
+     "text": "6",
+     "distractorNote": ""
+    },
+    {
+     "text": "4",
+     "distractorNote": "That counts only the corners."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "The range covers 2 columns (A, B) and 3 rows, so 2 x 3 = 6 cells.",
+   "keyConcept": "Range cells = columns x rows.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-it-mcq-05-003",
+   "chapterNo": 5,
+   "chapterTitle": "Electronic Spreadsheet",
+   "topicTitle": "Cells and references",
+   "stem": "The box at the left of the formula bar that shows the address of the selected cell is called the",
+   "options": [
+    {
+     "text": "Status Bar",
+     "distractorNote": "The status bar is at the bottom."
+    },
+    {
+     "text": "Title Bar",
+     "distractorNote": "The title bar shows the file name."
+    },
+    {
+     "text": "Ruler",
+     "distractorNote": "The ruler is not used for this."
+    },
+    {
+     "text": "Name Box",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "The Name Box shows the active cell address and lets you jump to a cell.",
+   "keyConcept": "Name Box = current cell address.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-it-mcq-05-004",
+   "chapterNo": 5,
+   "chapterTitle": "Electronic Spreadsheet",
+   "topicTitle": "Formulas",
+   "stem": "Cells B2 to B6 contain 10, 20, 30, 40 and 50. The result of =AVERAGE(B2:B6) is",
+   "options": [
+    {
+     "text": "30",
+     "distractorNote": ""
+    },
+    {
+     "text": "150",
+     "distractorNote": "That is the sum, not the average."
+    },
+    {
+     "text": "50",
+     "distractorNote": "That is the largest value."
+    },
+    {
+     "text": "10",
+     "distractorNote": "That is the smallest value."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Sum = 150; 150 / 5 values = 30.",
+   "keyConcept": "AVERAGE = sum / count.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-it-mcq-05-005",
+   "chapterNo": 5,
+   "chapterTitle": "Electronic Spreadsheet",
+   "topicTitle": "Functions",
+   "stem": "Cells A1 to A4 contain 12, 45, 7 and 30. The result of =MAX(A1:A4) is",
+   "options": [
+    {
+     "text": "94",
+     "distractorNote": "That is the sum."
+    },
+    {
+     "text": "45",
+     "distractorNote": ""
+    },
+    {
+     "text": "7",
+     "distractorNote": "That is the minimum."
+    },
+    {
+     "text": "23.5",
+     "distractorNote": "That is the average."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "MAX returns the largest value in the range, which is 45.",
+   "keyConcept": "MAX gives the largest value.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-it-mcq-05-006",
+   "chapterNo": 5,
+   "chapterTitle": "Electronic Spreadsheet",
+   "topicTitle": "Functions",
+   "stem": "Cells A1 to A5 contain 5, the text 'ab', 8, an empty cell and 3. What does =COUNT(A1:A5) return?",
+   "options": [
+    {
+     "text": "5",
+     "distractorNote": "That counts all cells, including text and the empty one."
+    },
+    {
+     "text": "4",
+     "distractorNote": "That also counts the text."
+    },
+    {
+     "text": "3",
+     "distractorNote": ""
+    },
+    {
+     "text": "16",
+     "distractorNote": "That is the sum of the numbers."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "COUNT counts only numeric entries: 5, 8 and 3.",
+   "keyConcept": "COUNT counts numbers only.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-it-mcq-05-007",
+   "chapterNo": 5,
+   "chapterTitle": "Electronic Spreadsheet",
+   "topicTitle": "Formulas",
+   "stem": "What is the value of the formula =2+3*4 in Calc?",
+   "options": [
+    {
+     "text": "20",
+     "distractorNote": "That adds first, ignoring operator precedence."
+    },
+    {
+     "text": "24",
+     "distractorNote": "That multiplies all numbers."
+    },
+    {
+     "text": "9",
+     "distractorNote": "That is not a result of this formula."
+    },
+    {
+     "text": "14",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Multiplication is done before addition: 3 x 4 = 12, then 2 + 12 = 14.",
+   "keyConcept": "Calc follows operator precedence.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-it-mcq-05-008",
+   "chapterNo": 5,
+   "chapterTitle": "Electronic Spreadsheet",
+   "topicTitle": "Cell references",
+   "stem": "The formula =A1+B1 is in C1 and is copied to C2. The copied formula is",
+   "options": [
+    {
+     "text": "=A2+B2",
+     "distractorNote": ""
+    },
+    {
+     "text": "=A1+B1",
+     "distractorNote": "That would need absolute references."
+    },
+    {
+     "text": "=$A$1+$B$1",
+     "distractorNote": "That is the absolute form."
+    },
+    {
+     "text": "=A2+B1",
+     "distractorNote": "Both references are relative, so both change."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Relative references move with the formula, so row 1 becomes row 2.",
+   "keyConcept": "Relative references change on copying.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-it-mcq-05-009",
+   "chapterNo": 5,
+   "chapterTitle": "Electronic Spreadsheet",
+   "topicTitle": "Cell references",
+   "stem": "Cell C1 holds =A1*$B$1. It is copied to C2. The new formula is",
+   "options": [
+    {
+     "text": "=A2*B2",
+     "distractorNote": "The $ signs keep B1 fixed."
+    },
+    {
+     "text": "=A2*$B$1",
+     "distractorNote": ""
+    },
+    {
+     "text": "=A1*$B$1",
+     "distractorNote": "A1 is relative and changes."
+    },
+    {
+     "text": "=$A$2*$B$1",
+     "distractorNote": "A1 is not absolute."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "A1 is relative and becomes A2; $B$1 is absolute and does not change.",
+   "keyConcept": "$ locks a reference.",
+   "difficulty": 3
+  },
+  {
+   "id": "9-it-mcq-05-010",
+   "chapterNo": 5,
+   "chapterTitle": "Electronic Spreadsheet",
+   "topicTitle": "Cell references",
+   "stem": "While editing a formula in Calc, which key cycles a reference through relative, absolute and mixed forms?",
+   "options": [
+    {
+     "text": "F2",
+     "distractorNote": "That puts a cell in edit mode."
+    },
+    {
+     "text": "F5",
+     "distractorNote": "That opens the Navigator."
+    },
+    {
+     "text": "F4",
+     "distractorNote": ""
+    },
+    {
+     "text": "F7",
+     "distractorNote": "That starts the spelling check."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "Pressing F4 adds or removes $ signs on the selected reference.",
+   "keyConcept": "F4 toggles reference types.",
+   "difficulty": 3
+  },
+  {
+   "id": "9-it-mcq-05-011",
+   "chapterNo": 5,
+   "chapterTitle": "Electronic Spreadsheet",
+   "topicTitle": "Cell references",
+   "stem": "In Calc, the reference to cell A1 on the sheet named Sheet2 is written as",
+   "options": [
+    {
+     "text": "Sheet2!A1",
+     "distractorNote": "This is Excel style, not default in Calc."
+    },
+    {
+     "text": "Sheet2:A1",
+     "distractorNote": "A colon denotes a range."
+    },
+    {
+     "text": "Sheet2#A1",
+     "distractorNote": "This is not valid syntax."
+    },
+    {
+     "text": "Sheet2.A1",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Calc uses a full stop between the sheet name and the cell address.",
+   "keyConcept": "Calc syntax is Sheet2.A1.",
+   "difficulty": 3
+  },
+  {
+   "id": "9-it-mcq-05-012",
+   "chapterNo": 5,
+   "chapterTitle": "Electronic Spreadsheet",
+   "topicTitle": "Functions",
+   "stem": "If A1 contains 28, what does =IF(A1>=33,\"Pass\",\"Fail\") display?",
+   "options": [
+    {
+     "text": "Fail",
+     "distractorNote": ""
+    },
+    {
+     "text": "Pass",
+     "distractorNote": "28 is below 33, so the condition is false."
+    },
+    {
+     "text": "28",
+     "distractorNote": "IF returns the text, not the cell value."
+    },
+    {
+     "text": "TRUE",
+     "distractorNote": "IF returns one of the two given values, not TRUE."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "28 is less than 33, so the false value, 'Fail', is shown.",
+   "keyConcept": "IF(condition, true value, false value).",
+   "difficulty": 2
+  },
+  {
+   "id": "9-it-mcq-05-013",
+   "chapterNo": 5,
+   "chapterTitle": "Electronic Spreadsheet",
+   "topicTitle": "Cell display",
+   "stem": "A cell shows ##### instead of a number. The most likely reason is that",
+   "options": [
+    {
+     "text": "the number is negative",
+     "distractorNote": "Negative numbers are shown with a minus sign."
+    },
+    {
+     "text": "the column is too narrow to display the number",
+     "distractorNote": ""
+    },
+    {
+     "text": "the sheet is protected",
+     "distractorNote": "Protection does not change display like this."
+    },
+    {
+     "text": "the formula is wrong",
+     "distractorNote": "A wrong formula shows an error name."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Widening the column shows the full value.",
+   "keyConcept": "##### means the column is too narrow.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-it-mcq-05-014",
+   "chapterNo": 5,
+   "chapterTitle": "Electronic Spreadsheet",
+   "topicTitle": "Cell display",
+   "stem": "A cell shows #DIV/0!. This error means",
+   "options": [
+    {
+     "text": "the sheet name is wrong",
+     "distractorNote": "That gives a different error."
+    },
+    {
+     "text": "the file is not saved",
+     "distractorNote": "Saving is not related."
+    },
+    {
+     "text": "the formula divides by zero",
+     "distractorNote": ""
+    },
+    {
+     "text": "text was typed in the cell",
+     "distractorNote": "Text does not cause this error."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "Dividing a number by zero or an empty cell gives #DIV/0!.",
+   "keyConcept": "#DIV/0! = division by zero.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-it-mcq-05-015",
+   "chapterNo": 5,
+   "chapterTitle": "Electronic Spreadsheet",
+   "topicTitle": "Data entry",
+   "stem": "If you type 250 in a cell and apply no formatting, it is by default aligned",
+   "options": [
+    {
+     "text": "to the left",
+     "distractorNote": "Text is left-aligned by default."
+    },
+    {
+     "text": "at the centre",
+     "distractorNote": "Centre needs explicit formatting."
+    },
+    {
+     "text": "at the top",
+     "distractorNote": "Vertical placement is not the default horizontal alignment."
+    },
+    {
+     "text": "to the right",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Numbers align right and text aligns left by default.",
+   "keyConcept": "Numbers right, text left.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-it-mcq-05-016",
+   "chapterNo": 5,
+   "chapterTitle": "Electronic Spreadsheet",
+   "topicTitle": "Data entry",
+   "stem": "In two cells you type 1 and 2, select both and drag the fill handle downwards. The next cells will contain",
+   "options": [
+    {
+     "text": "3, 4, 5 and so on",
+     "distractorNote": ""
+    },
+    {
+     "text": "1, 1, 1 and so on",
+     "distractorNote": "That happens when only one value is selected and copied."
+    },
+    {
+     "text": "2, 2, 2 and so on",
+     "distractorNote": "The series continues, it does not repeat 2."
+    },
+    {
+     "text": "1, 2, 1, 2 and so on",
+     "distractorNote": "The series continues the pattern of increase."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Calc detects the step of 1 and continues the series.",
+   "keyConcept": "Fill handle continues a series.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-it-mcq-05-017",
+   "chapterNo": 5,
+   "chapterTitle": "Electronic Spreadsheet",
+   "topicTitle": "Charts",
+   "stem": "Which chart type is best for showing the share of each category in a whole, such as the part of the budget spent on each item?",
+   "options": [
+    {
+     "text": "Line chart",
+     "distractorNote": "A line chart shows change over time."
+    },
+    {
+     "text": "Pie chart",
+     "distractorNote": ""
+    },
+    {
+     "text": "XY scatter chart",
+     "distractorNote": "That shows the relation between two numbers."
+    },
+    {
+     "text": "Area chart",
+     "distractorNote": "That shows change over time with a filled area."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "A pie chart divides a circle into slices that show proportion.",
+   "keyConcept": "Pie chart = parts of a whole.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-it-mcq-05-018",
+   "chapterNo": 5,
+   "chapterTitle": "Electronic Spreadsheet",
+   "topicTitle": "Charts",
+   "stem": "Which chart is best for showing the change in temperature of a city every month for a year?",
+   "options": [
+    {
+     "text": "Pie chart",
+     "distractorNote": "That is for parts of a whole."
+    },
+    {
+     "text": "Stock chart",
+     "distractorNote": "A stock chart is for share price data."
+    },
+    {
+     "text": "Line chart",
+     "distractorNote": ""
+    },
+    {
+     "text": "Bubble chart",
+     "distractorNote": "That is for three-variable data."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "A line chart joins points in order and shows the trend.",
+   "keyConcept": "Line chart = trends over time.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-it-mcq-05-019",
+   "chapterNo": 5,
+   "chapterTitle": "Electronic Spreadsheet",
+   "topicTitle": "Charts",
+   "stem": "To compare the sales of four shops in the same month using bars of different heights, the best chart is a",
+   "options": [
+    {
+     "text": "pie chart",
+     "distractorNote": "A pie chart shows slices of one whole, not bars."
+    },
+    {
+     "text": "line chart",
+     "distractorNote": "A line chart is for trends over time."
+    },
+    {
+     "text": "stock chart",
+     "distractorNote": "A stock chart shows open and close values of share prices."
+    },
+    {
+     "text": "column chart",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Columns of different heights make it easy to compare categories.",
+   "keyConcept": "Column chart = comparison between categories.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-it-mcq-05-020",
+   "chapterNo": 5,
+   "chapterTitle": "Electronic Spreadsheet",
+   "topicTitle": "Charts",
+   "stem": "The menu path to add a chart in Calc is",
+   "options": [
+    {
+     "text": "Insert > Chart",
+     "distractorNote": ""
+    },
+    {
+     "text": "Data > Sort",
+     "distractorNote": "This orders data."
+    },
+    {
+     "text": "Format > Cells",
+     "distractorNote": "This formats cells."
+    },
+    {
+     "text": "Tools > Macros",
+     "distractorNote": "This runs macros."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Insert > Chart opens the Chart Wizard for the selected data.",
+   "keyConcept": "Insert > Chart.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-it-mcq-05-021",
+   "chapterNo": 5,
+   "chapterTitle": "Electronic Spreadsheet",
+   "topicTitle": "Data tools",
+   "stem": "Which Calc option adds drop-down arrows to the column headers so that rows can be filtered?",
+   "options": [
+    {
+     "text": "Insert > Sheet",
+     "distractorNote": "This adds a worksheet."
+    },
+    {
+     "text": "Data > AutoFilter",
+     "distractorNote": ""
+    },
+    {
+     "text": "Format > Merge Cells",
+     "distractorNote": "This merges cells."
+    },
+    {
+     "text": "Tools > Spelling",
+     "distractorNote": "This checks spelling."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "AutoFilter lets you show only rows that meet a condition.",
+   "keyConcept": "Data > AutoFilter.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-it-mcq-05-022",
+   "chapterNo": 5,
+   "chapterTitle": "Electronic Spreadsheet",
+   "topicTitle": "Formulas",
+   "stem": "Consider these statements. I. The range A1:A5 contains 5 cells. II. SUM adds the numbers in a range. III. COUNT also counts text cells. IV. A formula in Calc begins with =. Which statements are correct?",
+   "options": [
+    {
+     "text": "I and III only",
+     "distractorNote": "III is false; COUNT counts numbers only."
+    },
+    {
+     "text": "II and III only",
+     "distractorNote": "III is false."
+    },
+    {
+     "text": "I, II and IV only",
+     "distractorNote": ""
+    },
+    {
+     "text": "III and IV only",
+     "distractorNote": "III is false."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "COUNT counts numbers only, so III is false.",
+   "keyConcept": "COUNT works on numbers only.",
+   "difficulty": 3
+  },
+  {
+   "id": "9-it-mcq-05-023",
+   "chapterNo": 5,
+   "chapterTitle": "Electronic Spreadsheet",
+   "topicTitle": "Formulas",
+   "stem": "Assertion (A): The result of =A1+B1 changes when the value in A1 is changed. Reason (R): Calc recalculates formulas automatically when the cells they refer to change.",
+   "options": [
+    {
+     "text": "Both A and R are true and R is the correct explanation of A",
+     "distractorNote": ""
+    },
+    {
+     "text": "Both A and R are true but R is not the correct explanation of A",
+     "distractorNote": "R explains why the result changes."
+    },
+    {
+     "text": "A is true but R is false",
+     "distractorNote": "R is true."
+    },
+    {
+     "text": "A is false but R is true",
+     "distractorNote": "A is true."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Formula results are linked to the referenced cells and update automatically.",
+   "keyConcept": "Formulas update when inputs change.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-it-mcq-06-001",
+   "chapterNo": 6,
+   "chapterTitle": "Digital Presentation",
+   "topicTitle": "Impress basics",
+   "stem": "The default file extension of a presentation created in Impress is",
+   "options": [
+    {
+     "text": "ods",
+     "distractorNote": "That is the Calc spreadsheet format."
+    },
+    {
+     "text": "odt",
+     "distractorNote": "That is the Writer document format."
+    },
+    {
+     "text": "ppt",
+     "distractorNote": "That is the older PowerPoint format."
+    },
+    {
+     "text": "odp",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Impress saves files as OpenDocument Presentation, .odp.",
+   "keyConcept": "Impress = .odp.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-it-mcq-06-002",
+   "chapterNo": 6,
+   "chapterTitle": "Digital Presentation",
+   "topicTitle": "Impress basics",
+   "stem": "Which key starts the slide show from the first slide in Impress?",
+   "options": [
+    {
+     "text": "F5",
+     "distractorNote": ""
+    },
+    {
+     "text": "F7",
+     "distractorNote": "That starts the spelling check."
+    },
+    {
+     "text": "F1",
+     "distractorNote": "That opens Help."
+    },
+    {
+     "text": "F12",
+     "distractorNote": "Not used for starting a show."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "F5 begins the show from the first slide.",
+   "keyConcept": "F5 = start from first slide.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-it-mcq-06-003",
+   "chapterNo": 6,
+   "chapterTitle": "Digital Presentation",
+   "topicTitle": "Slides and layouts",
+   "stem": "The shortcut to insert a new slide in Impress is",
+   "options": [
+    {
+     "text": "Ctrl+N",
+     "distractorNote": "That creates a new presentation file."
+    },
+    {
+     "text": "Ctrl+M",
+     "distractorNote": ""
+    },
+    {
+     "text": "Ctrl+S",
+     "distractorNote": "That saves the file."
+    },
+    {
+     "text": "Ctrl+P",
+     "distractorNote": "That prints the presentation."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Ctrl+M adds a new slide after the current one.",
+   "keyConcept": "Ctrl+M = new slide.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-it-mcq-06-004",
+   "chapterNo": 6,
+   "chapterTitle": "Digital Presentation",
+   "topicTitle": "Slides and layouts",
+   "stem": "A slide layout is",
+   "options": [
+    {
+     "text": "the file in which the presentation is saved",
+     "distractorNote": "That is the .odp file."
+    },
+    {
+     "text": "the speed at which slides change",
+     "distractorNote": "That relates to transitions."
+    },
+    {
+     "text": "a preset arrangement of placeholders for title, text and objects",
+     "distractorNote": ""
+    },
+    {
+     "text": "a type of animation",
+     "distractorNote": "Animations apply to objects."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "A layout decides where title, content and pictures sit on a slide.",
+   "keyConcept": "Layout = arrangement of placeholders.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-it-mcq-06-005",
+   "chapterNo": 6,
+   "chapterTitle": "Digital Presentation",
+   "topicTitle": "Slides and layouts",
+   "stem": "Which layout would you pick to place a full-slide picture with no title or text placeholders?",
+   "options": [
+    {
+     "text": "Title Slide",
+     "distractorNote": "That has a title and subtitle placeholders."
+    },
+    {
+     "text": "Title, Content",
+     "distractorNote": "That has a title and content placeholders."
+    },
+    {
+     "text": "Title and 2 Content",
+     "distractorNote": "That has a title and two content placeholders."
+    },
+    {
+     "text": "Blank Slide",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "The Blank Slide layout has no placeholders.",
+   "keyConcept": "Blank layout = no placeholders.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-it-mcq-06-006",
+   "chapterNo": 6,
+   "chapterTitle": "Digital Presentation",
+   "topicTitle": "Slides and layouts",
+   "stem": "Which menu path creates a copy of the selected slide?",
+   "options": [
+    {
+     "text": "Slide > Duplicate Slide",
+     "distractorNote": ""
+    },
+    {
+     "text": "Slide > New Slide",
+     "distractorNote": "This adds a blank slide."
+    },
+    {
+     "text": "Edit > Find",
+     "distractorNote": "This searches for text."
+    },
+    {
+     "text": "View > Normal",
+     "distractorNote": "This switches the view."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Duplicate Slide places a copy of the slide next to the original.",
+   "keyConcept": "Slide > Duplicate Slide.",
+   "difficulty": 3
+  },
+  {
+   "id": "9-it-mcq-06-007",
+   "chapterNo": 6,
+   "chapterTitle": "Digital Presentation",
+   "topicTitle": "Views",
+   "stem": "Which view is best for changing the order of slides by dragging them?",
+   "options": [
+    {
+     "text": "Outline",
+     "distractorNote": "Outline shows text only."
+    },
+    {
+     "text": "Slide Sorter",
+     "distractorNote": ""
+    },
+    {
+     "text": "Notes",
+     "distractorNote": "Notes lets you type speaker notes."
+    },
+    {
+     "text": "Normal",
+     "distractorNote": "Normal is used for editing one slide at a time."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Slide Sorter shows thumbnails of all slides, which can be dragged into a new order.",
+   "keyConcept": "Slide Sorter = rearranging slides.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-it-mcq-06-008",
+   "chapterNo": 6,
+   "chapterTitle": "Digital Presentation",
+   "topicTitle": "Views",
+   "stem": "The Outline view of Impress shows",
+   "options": [
+    {
+     "text": "only the slide thumbnails",
+     "distractorNote": "That is Slide Sorter."
+    },
+    {
+     "text": "the speaker notes only",
+     "distractorNote": "That is Notes view."
+    },
+    {
+     "text": "the titles and main text of all slides as a list",
+     "distractorNote": ""
+    },
+    {
+     "text": "the master slide only",
+     "distractorNote": "That is Master view."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "Outline view helps in typing and organising the text of a presentation.",
+   "keyConcept": "Outline = text list of slides.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-it-mcq-06-009",
+   "chapterNo": 6,
+   "chapterTitle": "Digital Presentation",
+   "topicTitle": "Views",
+   "stem": "The speaker's reminders for each slide are typed in",
+   "options": [
+    {
+     "text": "Slide Sorter view",
+     "distractorNote": "This only shows thumbnails."
+    },
+    {
+     "text": "Outline view",
+     "distractorNote": "This shows slide text only."
+    },
+    {
+     "text": "Handout view",
+     "distractorNote": "This is for printing several slides on a page."
+    },
+    {
+     "text": "Notes view",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Notes view gives a text area below each slide.",
+   "keyConcept": "Notes view = speaker notes.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-it-mcq-06-010",
+   "chapterNo": 6,
+   "chapterTitle": "Digital Presentation",
+   "topicTitle": "Views",
+   "stem": "Handout view in Impress is mainly used to",
+   "options": [
+    {
+     "text": "print several slides on one page for the audience",
+     "distractorNote": ""
+    },
+    {
+     "text": "type speaker notes",
+     "distractorNote": "That is Notes view."
+    },
+    {
+     "text": "reorder slides",
+     "distractorNote": "That is Slide Sorter."
+    },
+    {
+     "text": "start the slide show",
+     "distractorNote": "That uses F5."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Handouts give the audience a paper copy of the slides.",
+   "keyConcept": "Handout = printed slides for the audience.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-it-mcq-06-011",
+   "chapterNo": 6,
+   "chapterTitle": "Digital Presentation",
+   "topicTitle": "Master slide",
+   "stem": "A school wants its logo to appear on every slide without inserting it again and again. The logo should be placed on the",
+   "options": [
+    {
+     "text": "last slide only",
+     "distractorNote": "It would show only on that slide."
+    },
+    {
+     "text": "master slide",
+     "distractorNote": ""
+    },
+    {
+     "text": "Notes page",
+     "distractorNote": "It would not show on the slides."
+    },
+    {
+     "text": "Handout page",
+     "distractorNote": "It would show on the handouts only."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Objects placed on the master slide appear on all slides that use it.",
+   "keyConcept": "Master slide = common elements for all slides.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-it-mcq-06-012",
+   "chapterNo": 6,
+   "chapterTitle": "Digital Presentation",
+   "topicTitle": "Transitions",
+   "stem": "A slide transition is an effect that",
+   "options": [
+    {
+     "text": "changes the font of a text box",
+     "distractorNote": "That is a formatting action."
+    },
+    {
+     "text": "makes one object move within a slide",
+     "distractorNote": "That is an animation."
+    },
+    {
+     "text": "plays as the show moves from one slide to the next",
+     "distractorNote": ""
+    },
+    {
+     "text": "prints the slide",
+     "distractorNote": "That is printing."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "Transitions such as Fade or Dissolve apply to the change between slides.",
+   "keyConcept": "Transition = between slides.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-it-mcq-06-013",
+   "chapterNo": 6,
+   "chapterTitle": "Digital Presentation",
+   "topicTitle": "Animations",
+   "stem": "An animation in Impress is applied to",
+   "options": [
+    {
+     "text": "a file on the disk",
+     "distractorNote": "Animations apply inside slides."
+    },
+    {
+     "text": "the printer",
+     "distractorNote": "Animations are not printer settings."
+    },
+    {
+     "text": "the whole presentation only",
+     "distractorNote": "Animations apply to individual objects."
+    },
+    {
+     "text": "an object (such as text or a picture) on a slide",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Animation effects control how an object enters, moves or exits.",
+   "keyConcept": "Animation = effects for objects.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-it-mcq-06-014",
+   "chapterNo": 6,
+   "chapterTitle": "Digital Presentation",
+   "topicTitle": "Animations",
+   "stem": "If a text box should disappear from the slide at a click, the effect type to choose is",
+   "options": [
+    {
+     "text": "Exit",
+     "distractorNote": ""
+    },
+    {
+     "text": "Entrance",
+     "distractorNote": "Entrance makes an object appear."
+    },
+    {
+     "text": "Emphasis",
+     "distractorNote": "Emphasis highlights an object that stays on screen."
+    },
+    {
+     "text": "Motion path",
+     "distractorNote": "Motion paths move an object along a path."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Exit effects remove an object from the slide.",
+   "keyConcept": "Entrance, Emphasis, Exit, Motion Paths.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-it-mcq-06-015",
+   "chapterNo": 6,
+   "chapterTitle": "Digital Presentation",
+   "topicTitle": "Animations",
+   "stem": "Which of the following is a slide transition, and not an object animation?",
+   "options": [
+    {
+     "text": "Fly In applied to a picture",
+     "distractorNote": "That is an animation of an object."
+    },
+    {
+     "text": "Dissolve applied when moving to the next slide",
+     "distractorNote": ""
+    },
+    {
+     "text": "Spin applied to a text box",
+     "distractorNote": "That is an animation of an object."
+    },
+    {
+     "text": "Fade Out applied to a title",
+     "distractorNote": "That is an exit animation of an object."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "A transition is applied to a slide, not to an object on it.",
+   "keyConcept": "Transitions belong to slides.",
+   "difficulty": 3
+  },
+  {
+   "id": "9-it-mcq-06-016",
+   "chapterNo": 6,
+   "chapterTitle": "Digital Presentation",
+   "topicTitle": "Slide show",
+   "stem": "During a slide show, which key moves to the next slide?",
+   "options": [
+    {
+     "text": "Home",
+     "distractorNote": "This jumps to the first slide."
+    },
+    {
+     "text": "Esc",
+     "distractorNote": "This ends the show."
+    },
+    {
+     "text": "Right arrow",
+     "distractorNote": ""
+    },
+    {
+     "text": "F5",
+     "distractorNote": "This starts the show."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "The Right arrow, Space bar, Enter and Page Down all advance the show.",
+   "keyConcept": "Right arrow = next slide.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-it-mcq-06-017",
+   "chapterNo": 6,
+   "chapterTitle": "Digital Presentation",
+   "topicTitle": "Good design",
+   "stem": "Which is the best practice for a clear slide?",
+   "options": [
+    {
+     "text": "Full paragraphs in a small font",
+     "distractorNote": "Too much text is hard to read from a distance."
+    },
+    {
+     "text": "Light text on a light background",
+     "distractorNote": "Poor contrast makes text hard to read."
+    },
+    {
+     "text": "Many different fonts and colours",
+     "distractorNote": "This makes the slide look messy."
+    },
+    {
+     "text": "Short bullet points in a readable font with good contrast",
+     "distractorNote": ""
+    }
+   ],
+   "correctIndex": 3,
+   "explanation": "Clear slides use brief text, large fonts and strong contrast.",
+   "keyConcept": "Keep slides simple and readable.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-it-mcq-06-018",
+   "chapterNo": 6,
+   "chapterTitle": "Digital Presentation",
+   "topicTitle": "Good design",
+   "stem": "Too many different animations and transitions in a presentation can",
+   "options": [
+    {
+     "text": "distract the audience from the message",
+     "distractorNote": ""
+    },
+    {
+     "text": "always make the file smaller",
+     "distractorNote": "File size is not reduced by effects."
+    },
+    {
+     "text": "improve every slide's clarity",
+     "distractorNote": "Too many effects reduce clarity."
+    },
+    {
+     "text": "stop the slide show from starting",
+     "distractorNote": "Effects do not stop the show."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Use a few consistent effects to support the message.",
+   "keyConcept": "Effects should support, not distract.",
+   "difficulty": 2
+  },
+  {
+   "id": "9-it-mcq-06-019",
+   "chapterNo": 6,
+   "chapterTitle": "Digital Presentation",
+   "topicTitle": "Views",
+   "stem": "Consider these statements. I. A transition applies between slides. II. An animation applies to an object. III. Slide Sorter view is used to edit the text inside a slide. IV. Normal view is used to design and edit a slide. Which statements are correct?",
+   "options": [
+    {
+     "text": "I and III only",
+     "distractorNote": "III is false; Slide Sorter does not edit text."
+    },
+    {
+     "text": "I, II and IV only",
+     "distractorNote": ""
+    },
+    {
+     "text": "II and III only",
+     "distractorNote": "III is false."
+    },
+    {
+     "text": "III and IV only",
+     "distractorNote": "III is false."
+    }
+   ],
+   "correctIndex": 1,
+   "explanation": "Slide Sorter shows thumbnails for reordering, so III is false.",
+   "keyConcept": "Use Normal view for editing slides.",
+   "difficulty": 3
+  },
+  {
+   "id": "9-it-mcq-06-020",
+   "chapterNo": 6,
+   "chapterTitle": "Digital Presentation",
+   "topicTitle": "Impress window",
+   "stem": "The pane at the left side of the Impress window that lists small previews of all slides is the",
+   "options": [
+    {
+     "text": "Tasks Pane",
+     "distractorNote": "The right-hand pane holds properties and layouts."
+    },
+    {
+     "text": "Status Bar",
+     "distractorNote": "The status bar is at the bottom."
+    },
+    {
+     "text": "Slide Pane",
+     "distractorNote": ""
+    },
+    {
+     "text": "Menu Bar",
+     "distractorNote": "The menu bar is at the top."
+    }
+   ],
+   "correctIndex": 2,
+   "explanation": "The Slide Pane shows thumbnails and lets you select or move slides.",
+   "keyConcept": "Slide Pane = slide thumbnails on the left.",
+   "difficulty": 1
+  },
+  {
+   "id": "9-it-mcq-06-021",
+   "chapterNo": 6,
+   "chapterTitle": "Digital Presentation",
+   "topicTitle": "Master slide",
+   "stem": "Assertion (A): Using a slide master helps keep a uniform look across slides. Reason (R): A change made on the master slide is reflected on all slides that use it.",
+   "options": [
+    {
+     "text": "Both A and R are true and R is the correct explanation of A",
+     "distractorNote": ""
+    },
+    {
+     "text": "Both A and R are true but R is not the correct explanation of A",
+     "distractorNote": "R explains why the look stays uniform."
+    },
+    {
+     "text": "A is true but R is false",
+     "distractorNote": "R is true."
+    },
+    {
+     "text": "A is false but R is true",
+     "distractorNote": "A is true."
+    }
+   ],
+   "correctIndex": 0,
+   "explanation": "Because every slide inherits from the master, one edit updates all of them.",
+   "keyConcept": "Master slide = one place to control the look.",
+   "difficulty": 2
+  }
+ ]
+}

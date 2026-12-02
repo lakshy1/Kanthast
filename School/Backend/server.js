@@ -25,6 +25,7 @@ import waitlistRoutes from "./routes/Waitlist.js";
 import mcqRoutes from "./routes/Mcq.js";
 import flashcardRoutes from "./routes/Flashcard.js";
 import vivaRoutes from "./routes/Viva.js";
+import explainRoutes from "./routes/Explain.js";
 import performanceRoutes from "./routes/Performance.js";
 import lessonProgressRoutes from "./routes/LessonProgress.js";
 
@@ -64,17 +65,25 @@ const allowedOrigins = [
   "capacitor://localhost",
 ].filter(Boolean);
 
+// The site calls its API on its own domain (kanthast.in, www.kanthast.com, ...), so a page asking from the same
+// host it is served on is always allowed; other origins must be listed.
+const sameHost = (origin, host) => {
+  try {
+    return Boolean(host) && new URL(origin).host === host;
+  } catch {
+    return false;
+  }
+};
 app.use(
-  cors({
-    origin: (origin, callback) => {
-      if (!origin || allowedOrigins.includes(origin)) {
-        return callback(null, true);
-      }
-      return callback(new Error("Not allowed by CORS"));
-    },
-    credentials: true,
-    methods: ["GET", "POST", "PUT", "PATCH", "DELETE", "OPTIONS"],
-    allowedHeaders: ["Content-Type", "Authorization"],
+  cors((req, callback) => {
+    const origin = req.header("Origin");
+    const allowed = !origin || allowedOrigins.includes(origin) || sameHost(origin, req.headers["x-forwarded-host"] || req.headers.host);
+    callback(allowed ? null : new Error("Not allowed by CORS"), {
+      origin: allowed,
+      credentials: true,
+      methods: ["GET", "POST", "PUT", "PATCH", "DELETE", "OPTIONS"],
+      allowedHeaders: ["Content-Type", "Authorization"],
+    });
   })
 );
 app.use(
@@ -111,6 +120,7 @@ app.use("/api/v1/waitlist", waitlistRoutes);
 app.use("/api/v1/mcq", mcqRoutes);
 app.use("/api/v1/flashcards", flashcardRoutes);
 app.use("/api/v1/viva", vivaRoutes);
+app.use("/api/v1/explain", explainRoutes);
 app.use("/api/v1/performance", performanceRoutes);
 app.use("/api/v1/progress", lessonProgressRoutes);
 

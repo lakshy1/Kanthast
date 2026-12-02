@@ -1,0 +1,1828 @@
+{
+  "class": "8",
+  "subject": "Social Science",
+  "updated": "2026-12-03",
+  "sources": [
+    {
+      "id": "ncert-8-sst-01",
+      "kind": "ncert",
+      "year": 2025,
+      "label": "NCERT Exploring Society: India and Beyond, Grade 8 Part 1, Chapter 1: Natural Resources and Their Use",
+      "url": "https://ncert.nic.in/textbook/pdf/hees101.pdf"
+    },
+    {
+      "id": "ncert-8-sst-02",
+      "kind": "ncert",
+      "year": 2025,
+      "label": "NCERT Exploring Society: India and Beyond, Grade 8 Part 1, Chapter 2: Reshaping India's Political Map",
+      "url": "https://ncert.nic.in/textbook/pdf/hees102.pdf"
+    },
+    {
+      "id": "ncert-8-sst-03",
+      "kind": "ncert",
+      "year": 2025,
+      "label": "NCERT Exploring Society: India and Beyond, Grade 8 Part 1, Chapter 3: The Rise of the Marathas",
+      "url": "https://ncert.nic.in/textbook/pdf/hees103.pdf"
+    },
+    {
+      "id": "ncert-8-sst-04",
+      "kind": "ncert",
+      "year": 2025,
+      "label": "NCERT Exploring Society: India and Beyond, Grade 8 Part 1, Chapter 4: The Colonial Era in India",
+      "url": "https://ncert.nic.in/textbook/pdf/hees104.pdf"
+    },
+    {
+      "id": "ncert-8-sst-05",
+      "kind": "ncert",
+      "year": 2025,
+      "label": "NCERT Exploring Society: India and Beyond, Grade 8 Part 1, Chapter 5: Universal Franchise and India's Electoral System",
+      "url": "https://ncert.nic.in/textbook/pdf/hees105.pdf"
+    },
+    {
+      "id": "ncert-8-sst-06",
+      "kind": "ncert",
+      "year": 2025,
+      "label": "NCERT Exploring Society: India and Beyond, Grade 8 Part 1, Chapter 6: The Parliamentary System: Legislature and Executive",
+      "url": "https://ncert.nic.in/textbook/pdf/hees106.pdf"
+    },
+    {
+      "id": "ncert-8-sst-07",
+      "kind": "ncert",
+      "year": 2025,
+      "label": "NCERT Exploring Society: India and Beyond, Grade 8 Part 1, Chapter 7: Factors of Production",
+      "url": "https://ncert.nic.in/textbook/pdf/hees107.pdf"
+    },
+    {
+      "id": "ncert-8-sst-09",
+      "kind": "ncert",
+      "year": 2025,
+      "label": "NCERT Exploring Society: India and Beyond, Grade 8 Part 2, Chapter 2: India's Long Road to Independence",
+      "url": "https://ncert.nic.in/textbook/pdf/hees202.pdf"
+    },
+    {
+      "id": "ncert-8-sst-12",
+      "kind": "ncert",
+      "year": 2025,
+      "label": "NCERT Exploring Society: India and Beyond, Grade 8 Part 2, Chapter 5: Citizenship: Rights and Duties",
+      "url": "https://ncert.nic.in/textbook/pdf/hees205.pdf"
+    }
+  ],
+  "chapters": [
+    {
+      "no": 1,
+      "title": "Natural Resources and Their Use",
+      "questions": [
+        {
+          "id": "8-sst-01-001",
+          "marks": 5,
+          "type": "long",
+          "q": "What can make what is today a renewable resource non-renewable tomorrow? Describe some actions that can prevent this from happening.",
+          "answer": "A resource is renewable only while Nature's rhythm of restoration and regeneration is not disturbed. It turns non-renewable in effect when we use it faster than it can renew.\nExamples: harvesting timber faster than the forest grows back depletes the forest; pumping groundwater faster than the water table is replenished dries it up; industrial waste poisons rivers so they cannot support life; fossil-fuel emissions and deforestation raise temperatures so Himalayan glaciers melt faster than snowfall replaces them; chemical fertilisers and pesticides degrade soil.\nActions to prevent this: cut timber only in limited quantities and replant native trees; harvest rain water and rejuvenate ponds and tanks; reduce wasteful use, treat and reuse water; treat factory waste before discharge; use compost, mulching and multi-cropping instead of heavy chemicals; shift to solar, wind and hydro energy.\nIn short, we must act as stewards and use resources within their capacity to regenerate.",
+          "sources": [
+            "ncert-8-sst-01"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-sst-01-002",
+          "marks": 3,
+          "type": "short",
+          "q": "Name five ecosystem functions that serve humans.",
+          "answer": "Ecosystem functions are the natural working of an ecosystem; when humans benefit from them they are called ecosystem services.\nFive functions that serve humans: (1) trees produce oxygen; (2) forests filter water; (3) forests and roots prevent soil erosion; (4) ecosystems provide habitat for animals, birds and pollinators, which pollinate crops; (5) decomposers recycle dead matter into soil nutrients (also: regulating climate and water cycles).",
+          "sources": [
+            "ncert-8-sst-01"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-sst-01-003",
+          "marks": 5,
+          "type": "long",
+          "q": "What are renewable resources? How are they different from non-renewable ones? What can people do to ensure that renewable resources continue to be available for our use and that of future generations? Give two examples.",
+          "answer": "Renewable resources are those that restore and regenerate naturally over time, such as sunlight, wind, flowing water, forests, soil and rivers.\nNon-renewable resources (coal, petroleum, minerals, metals like iron, copper and gold) form over very long periods and cannot be replaced at the rate we use them.\nDifference: renewables are replenished by natural cycles if managed sustainably; non-renewables get exhausted. India's coal reserves, for example, may last only about 50 more years.\nEnsuring continued availability: do not disturb the natural rhythm of restoration and regeneration; use renewables only as fast as they renew.\nExample 1: Water: harvest rain water, revive ponds and tanks, cut wasteful use, treat and reuse water so groundwater is replenished.\nExample 2: Forests and soil: take timber in limited quantities and replant; use natural fertilisers, mulching and multi-cropping as in traditional farming.",
+          "sources": [
+            "ncert-8-sst-01"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-sst-01-004",
+          "marks": 3,
+          "type": "short",
+          "q": "Identify cultural practices in your home and neighbourhood that point to mindfulness in the use of natural resources.",
+          "answer": "Model answer (examples will vary by region):\n(1) Offering water (arghyam) to the Sun and worshipping the Tulasi plant show respect and gratitude to Nature.\n(2) Traditional fishing was regulated or stopped in the spawning season so fish populations could recover.\n(3) Using cow dung and other natural manure, mulching and multi-cropping to keep soil healthy.\n(4) Protecting sacred groves and not cutting trees there.\n(5) Reusing water, cloth, containers and food leftovers rather than wasting them.",
+          "sources": [
+            "ncert-8-sst-01"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-sst-01-005",
+          "marks": 3,
+          "type": "short",
+          "q": "What are some considerations to keep in mind in the production of goods for our current use?",
+          "answer": "Key considerations:\n(1) Use resources in a way that allows renewable ones to regenerate and non-renewable ones to last long.\n(2) Reduce waste and pollution; treat industrial waste so it does not poison rivers, soil or air (cement dust is a good example, and guidelines exist to limit it).\n(3) Prefer sustainable, low-pollution materials and methods, e.g. mud, stone and recycled materials combined with modern technology.\n(4) Think of local employment and the climate of the place.\n(5) Keep the needs of future generations and fair access for all sections of society in mind.",
+          "sources": [
+            "ncert-8-sst-01"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-sst-01-006",
+          "marks": 2,
+          "type": "very-short",
+          "q": "When does Nature become a 'resource'? What conditions must an entity meet to be called a resource?",
+          "answer": "Elements of Nature (trees, water, minerals) become resources when humans use them for sustenance or make new things from them.\nTo be called a resource an entity must be technologically accessible, economically feasible to exploit, and culturally acceptable.",
+          "sources": [
+            "ncert-8-sst-01"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-sst-01-007",
+          "marks": 3,
+          "type": "short",
+          "q": "What different criteria can be used to categorise natural resources? Explain the categories based on use.",
+          "answer": "Natural resources can be categorised by use or by whether they renew.\nBy use: (1) resources essential for life: air, water, food and soil; (2) resources for materials: wood, marble, coal, gold used to make objects; (3) resources for energy: coal, water, petroleum, natural gas, sunlight and wind.\nBy renewal: renewable and non-renewable resources.",
+          "sources": [
+            "ncert-8-sst-01"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-sst-01-008",
+          "marks": 3,
+          "type": "short",
+          "q": "Identify human actions in your surroundings that make Nature lose her ability to restore and regenerate. What interventions can restore Nature's cycle?",
+          "answer": "Actions: clearing forests for housing and farming, over-fishing, over-pumping groundwater, discharging untreated industrial waste into rivers, excess chemical fertilisers and pesticides, burning fossil fuels.\nInterventions: plant native trees to restore ecosystems, regulate fishing in breeding seasons, recharge groundwater by water harvesting and reviving ponds, treat wastes before disposal, adopt organic farming, shift to renewable energy.",
+          "sources": [
+            "ncert-8-sst-01"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-sst-01-009",
+          "marks": 3,
+          "type": "short",
+          "q": "What non-renewable resources do you use daily, directly or indirectly? Suggest renewable substitutes and steps to transition to renewables.",
+          "answer": "Examples: petrol and diesel for transport, coal-based electricity, LPG, metals in vehicles and utensils.\nSubstitutes: solar and wind electricity, solar cookers and heaters, electric vehicles charged by renewable power, bicycles and public transport, recycled metals.\nSteps: save electricity, use public transport, install rooftop solar, support renewable energy projects and recycle.",
+          "sources": [
+            "ncert-8-sst-01"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-sst-01-010",
+          "marks": 5,
+          "type": "long",
+          "q": "How is the distribution of natural resources connected with different aspects of life? Discuss its implications.",
+          "answer": "Natural resources are unevenly distributed across the planet and within countries (e.g. coal, oil, iron ore and bauxite are found in specific regions of India).\nThis shapes: (1) human settlements: townships grow around mines and industries; (2) employment and economic opportunities for local people; (3) trade patterns, as with Wootz steel which fuelled trade and empires; (4) international relations and wars fought for control of resources.\nCosts: displacement of people from resource-rich areas, threats to sacred places, conflicts.\nNature ignores political boundaries, so sharing rivers causes tension, e.g. the Kaveri among Karnataka, Tamil Nadu, Kerala and Puducherry, which needed negotiation.",
+          "sources": [
+            "ncert-8-sst-01"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-sst-01-011",
+          "marks": 3,
+          "type": "short",
+          "q": "What is the 'natural resource curse'? Why has India generally avoided it?",
+          "answer": "The natural resource curse (paradox of plenty) is the situation where regions rich in natural resources show slower economic growth, because they cannot build industries to turn resources into higher-value products.\nIndia has generally avoided it by investing in industries that convert resources into products to meet growing needs.\nSustainability, human knowledge, good governance and planning decide whether resources are lasting benefits or temporary windfalls.",
+          "sources": [
+            "ncert-8-sst-01"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-sst-01-012",
+          "marks": 5,
+          "type": "long",
+          "q": "What are the implications of unsustainable use or over-exploitation of natural resources? Explain with the example of groundwater in Punjab.",
+          "answer": "Over-exploitation causes pollution, biodiversity loss, climate change, resource scarcity and long-term hardship.\nPunjab: in the 1960s farmers shifted to high-yielding wheat and paddy needing more water. Free power encouraged over-pumping, and chemical pesticides and fertilisers were needed.\nResults: groundwater became inaccessible to about 30 m depth in large areas; about 80% of Punjab is classed 'over-exploited'; chemicals dissolved in groundwater cause health hazards.\nFood security was ensured in the short term but the long-term consequences will take time and effort to heal; many other states face the same problem.",
+          "sources": [
+            "ncert-8-sst-01"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-sst-01-013",
+          "marks": 3,
+          "type": "short",
+          "q": "Describe how Sikkim became a 100 per cent organic state. What were the effects?",
+          "answer": "Sikkim's government announced a policy to promote organic farming; farmers like Pema's family switched to compost, neem and garlic pest repellents and multiple crops.\nYields fell at first while the soil recovered, but after about five years farms thrived.\nIn 2016 all farmland was certified organic. Effects: biodiversity flourished (insects and birds returned), tourism increased, farmers' incomes rose about 20% on average, and Sikkim became a global model.",
+          "sources": [
+            "ncert-8-sst-01"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-sst-01-014",
+          "marks": 3,
+          "type": "short",
+          "q": "Why is cement production considered highly polluting? What alternatives and controls are being tried?",
+          "answer": "Cement production releases fine dust that damages lungs of people and animals, settles on leaves and lowers plant yields, and pollutes soil and water.\nThe Central Pollution Control Board has issued guidelines to minimise pollution.\nAlternatives: traditional materials like stone and mud, plant-based materials and recycled waste plastic, used with modern technology (e.g. Auroville's earthen building), which are less polluting, create local jobs and suit the climate.",
+          "sources": [
+            "ncert-8-sst-01"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-sst-01-015",
+          "marks": 2,
+          "type": "very-short",
+          "q": "What is the International Solar Alliance? How does it show India's leadership in renewable energy?",
+          "answer": "It is a coalition of sunshine-rich countries launched by India and France in 2015 to harness solar power.\nIndia has helped channel billions of dollars into solar projects in developing nations, sharing technical expertise and affordable financing; the Bhadla Solar Park symbolises its solar ambitions.",
+          "sources": [
+            "ncert-8-sst-01"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-sst-01-016",
+          "marks": 2,
+          "type": "very-short",
+          "q": "Distinguish between ecosystem functions and ecosystem services.",
+          "answer": "Ecosystem functions are Nature's inherent workings, e.g. a forest filters water, prevents soil erosion and shelters animals.\nWhen humans benefit from these, such as clean water, protected farmland and pollinated crops, they are called ecosystem services.",
+          "sources": [
+            "ncert-8-sst-01"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-sst-01-017",
+          "marks": 2,
+          "type": "very-short",
+          "q": "Name one international conflict over the sharing of a natural resource and say why it arises.",
+          "answer": "Example: the sharing of the Nile waters among Egypt, Sudan and Ethiopia (also Indus or Brahmaputra waters in South Asia).\nIt arises because rivers and resources do not follow political boundaries, and an upstream country's use affects the downstream one.",
+          "sources": [
+            "ncert-8-sst-01"
+          ],
+          "asked": 1
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "title": "Reshaping India's Political Map",
+      "questions": [
+        {
+          "id": "8-sst-02-001",
+          "marks": 5,
+          "type": "long",
+          "q": "Compare the political strategies of the Delhi Sultanate and the Mughals. What similarities and differences existed between them?",
+          "answer": "Similarities: both expanded through military conquest, plunder and taxation; both faced violent successions and rebellions; rulers of both periods (e.g. Ala-ud-din Khilji, Babur, early Akbar) used brutal force and sacked cities.\nDifferences: the Sultanate was politically unstable, with an average reign of about 9 years, and relied mostly on military might and the jizya. Under the Mughals reigns averaged 27 years up to Aurangzeb.\nAkbar used varied strategies: marriage alliances with Rajput princesses, bringing regional leaders and Hindu officials into the court, abolishing the jizya and promoting sulh-i-kul (peace with all faiths), and interfaith dialogue.\nThis made the Mughal state more stable and widely supported, until Aurangzeb reversed several of these policies (reimposed jizya, banned music in court) and overstretched the empire in the Deccan.",
+          "sources": [
+            "ncert-8-sst-02"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-sst-02-002",
+          "marks": 5,
+          "type": "long",
+          "q": "Why did kingdoms like the Vijayanagara Empire and the Ahom Kingdom manage to resist conquest for a longer time compared to others? What geographical, military and social factors contributed to their success?",
+          "answer": "Geographical: Vijayanagara had a strong, well-chosen capital at Hampi among rocky hills and the Tungabhadra river. The Ahoms used dense forests, hills and the Brahmaputra and its rivers for defence and guerrilla warfare.\nMilitary: Vijayanagara had a strong army and able rulers like Krishnadevaraya. The Ahoms had skilled soldiers expert in boats, arrows, trenches and guns; at Saraighat (1671) Lachit Borphukan's 10,000 men defeated 30,000 Mughals.\nSocial and economic: the Ahom paik system required every able-bodied man to give labour or military service in return for land, giving a large standing force and public works. Vijayanagara had a rich economy and trade (horses via Portuguese), patronage of temples and the arts.\nPeople supported their rulers and the rulers were able to unite local leaders and communities.",
+          "sources": [
+            "ncert-8-sst-02"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-sst-02-003",
+          "marks": 5,
+          "type": "long",
+          "q": "Imagine you are a scholar in the court of Akbar or Krishnadevaraya. Write a letter to a friend describing the politics, trade, culture and society you are witnessing.",
+          "answer": "Model answer (Akbar's court):\nDear friend, I write from Fatehpur Sikri. Our emperor Akbar has stabilised the empire through marriage alliances with Rajput princesses and by welcoming Hindu officials; he has abolished the jizya and teaches sulh-i-kul, peace with all faiths.\nThe court is full of scholars, painters and poets. He has set up a house of translation where the Mahabharata (Razmnama), the Ramayana, the Gita and the Panchatantra are being rendered into Persian.\nTrade flourishes: ports like Surat bring merchants and goods from far away. Society is varied, with many faiths debating in the Ibadat Khana and Jesuits visiting the court.\nYours, a scholar of the court.\n(A letter on Krishnadevaraya's court may speak of Hampi's markets, Telugu, Kannada and Sanskrit poets, the Vitthala temple and Portuguese horse traders.)",
+          "sources": [
+            "ncert-8-sst-02"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-sst-02-004",
+          "marks": 3,
+          "type": "short",
+          "q": "How did Akbar, a ruthless conqueror in his young days, grow tolerant and benevolent after some years? What could have led to such a change?",
+          "answer": "In his early conquests, as at Chittor, Akbar showed no mercy and ordered the massacre of about 30,000 civilians.\nPossible reasons for the change: (1) as the empire grew he realised that lasting rule needed the support of his subjects, especially the Rajputs and Hindus; (2) his interest in Persian and Indian texts, and dialogue with scholars of many faiths and Jesuits, widened his outlook; (3) he came to feel that forcing conversion was wrong (Abul Fazl records his regret at having persecuted men into conformity); (4) tolerance made administration more stable.",
+          "sources": [
+            "ncert-8-sst-02"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-sst-02-005",
+          "marks": 5,
+          "type": "long",
+          "q": "What might have happened if the Vijayanagara Empire had won the Battle of Talikota? Imagine and describe how it could have changed the political and cultural history of south India.",
+          "answer": "Model answer:\nIn 1565 the Deccan Sultanates defeated Vijayanagara at Talikota, after which Hampi was sacked and the empire fragmented into Nayaka states.\nIf Vijayanagara had won: the empire would have kept control of the south and perhaps stopped the Deccan Sultanates from uniting; Hampi's temples, palaces and markets would have survived and grown; patronage of Telugu, Kannada, Tamil and Sanskrit literature, temple building and trade might have continued longer.\nIt might also have resisted Mughal expansion into the south for longer, and the later political map of the Deccan (Nayakas, Marathas, Mughals) could have been quite different.\n(Any reasoned answer is acceptable.)",
+          "sources": [
+            "ncert-8-sst-02"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-sst-02-006",
+          "marks": 3,
+          "type": "short",
+          "q": "Many values promoted by early Sikhism, including equality, seva and justice, remain relevant today. Select one and discuss how it remains relevant in contemporary society.",
+          "answer": "Model answer (equality):\nGuru Nanak taught the oneness of God (Ik Onkar) and the equality of all people; the langar, where everyone eats together regardless of caste or status, puts this into practice.\nToday this value is relevant in fighting discrimination on the basis of caste, religion, gender and class, and in ensuring equal rights and dignity as in our Constitution.\nSeva (selfless service) similarly inspires relief work, and justice inspires standing up for the oppressed, as Guru Tegh Bahadur did.",
+          "sources": [
+            "ncert-8-sst-02"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-sst-02-007",
+          "marks": 3,
+          "type": "short",
+          "q": "Imagine you are a trader in a port city (Surat, Calicut or Hooghly). Describe the scenes you see as regards goods, people you trade with, movement of ships, etc.",
+          "answer": "Model answer (Surat):\nShips of Arab, Persian, Indian and European (Portuguese, Dutch, English) traders crowd the harbour, loading and unloading.\nGoods: cotton cloth, silk, spices, indigo and pepper go out; horses, silver, gold and other goods come in.\nPeople: local merchants, bankers, brokers, sailors and foreign traders speak many languages and deal in several currencies.\nThe wharves are busy with porters, carts and bullocks, and the city is rich because of this trade.",
+          "sources": [
+            "ncert-8-sst-02"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-sst-02-008",
+          "marks": 2,
+          "type": "very-short",
+          "q": "Looking at the coin of Ala-ud-din Khilji, why do you think he called himself 'the second Alexander' (Sikander Sani)?",
+          "answer": "Alexander the Great was a famous world conqueror. By taking the title, Ala-ud-din showed his ambition and military success: he conquered large areas of north and central India, repelled Mongol invasions and sent Malik Kafur to the south.",
+          "sources": [
+            "ncert-8-sst-02"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-sst-02-009",
+          "marks": 3,
+          "type": "short",
+          "q": "What kind of resources were needed to maintain an army and wage war in medieval times?",
+          "answer": "Large amounts of wealth and supplies were needed: weapons, food and pay for soldiers, horses, elephants and other animals and their fodder, road and fort construction, boats and transport.\nThis wealth was raised by taxes on common people, plunder of conquered regions and the slave trade, which in turn affected agriculture and trade.",
+          "sources": [
+            "ncert-8-sst-02"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-sst-02-010",
+          "marks": 3,
+          "type": "short",
+          "q": "Why did Muhammad bin Tughlaq's plans fail? Give two examples.",
+          "answer": "He had ambitious ideas that were often poorly executed.\n(1) He moved his capital from Delhi to Daulatabad (over 1,000 km away) hoping for better central control; people suffered, there was great loss of life and resources, and he shifted back a few years later.\n(2) He declared copper coins to be tokens with the value of silver or gold coins; this created confusion in trade, people counterfeited coins, and the economy declined.",
+          "sources": [
+            "ncert-8-sst-02"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-sst-02-011",
+          "marks": 2,
+          "type": "very-short",
+          "q": "How did the Musunuri Nayakas and the Eastern Gangas resist the Delhi Sultanate?",
+          "answer": "The Musunuri Nayakas rallied over 75 Telugu chieftains into a confederacy and expelled Muhammad bin Tughlaq's army from Warangal (about 1330-1336).\nThe Eastern Gangas of Kalinga under Narasimhadeva I repelled the Sultanate's attacks, defeated its governor of Bengal and built the Sun temple at Konark.",
+          "sources": [
+            "ncert-8-sst-02"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-sst-02-012",
+          "marks": 2,
+          "type": "very-short",
+          "q": "Why were medieval forts like Kumbhalgarh built in hills and forests? Give one advantage and one disadvantage.",
+          "answer": "Such locations gave strategic advantage: steep slopes and forests made attack difficult, and the heights gave a view of approaching enemies.\nDisadvantage: they could be besieged and cut off from food and water supplies, and were far from towns and trade routes.",
+          "sources": [
+            "ncert-8-sst-02"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-sst-02-013",
+          "marks": 2,
+          "type": "very-short",
+          "q": "How was the Vijayanagara Empire founded? What was its peak under Krishnadevaraya?",
+          "answer": "Harihara and Bukka, former governors under Muhammad bin Tughlaq, rejected Delhi's authority and founded the empire in the 14th century; its capital was Hampi, chosen on their guru Vidyaranya's advice.\nUnder Krishnadevaraya in the 16th century it reached its peak in military power and culture; he patronised Sanskrit, Telugu and Kannada poets and wrote the Telugu epic Amuktamalyada.",
+          "sources": [
+            "ncert-8-sst-02"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-sst-02-014",
+          "marks": 3,
+          "type": "short",
+          "q": "Describe the Battle of Saraighat and the paik system of the Ahoms.",
+          "answer": "Paik system: every able-bodied man had to serve the state with labour or military duty in return for land rights; it let the king build public works and keep a large standing army without heavy cost.\nBattle of Saraighat (1671): fought on the Brahmaputra near Guwahati, where the Ahom commander Lachit Borphukan with 10,000 men defeated a Mughal force of 30,000, using knowledge of the river and terrain and guerrilla tactics.",
+          "sources": [
+            "ncert-8-sst-02"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-sst-02-015",
+          "marks": 3,
+          "type": "short",
+          "q": "Why did Aurangzeb's rule lead to the decline of the Mughal Empire?",
+          "answer": "Aurangzeb extended the empire to its greatest size but spent the last 25 years fighting wars in the Deccan, which drained the treasury and strained the administration.\nHe reimposed the jizya and a pilgrimage tax, banned practices like court music and ordered temples demolished, which alienated many subjects and caused rebellions (Jats, Rajputs, Sikhs, Marathas).\nAfter him the empire declined rapidly.",
+          "sources": [
+            "ncert-8-sst-02"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-sst-02-016",
+          "marks": 2,
+          "type": "very-short",
+          "q": "Who was Rani Durgavati, and why is she remembered?",
+          "answer": "She was a queen of the Garha (Gond) kingdom in central India who ruled prosperously with an army of 20,000 soldiers and 1,000 elephants.\nWhen Akbar's general attacked in 1564 she fought bravely though outnumbered, and when wounded she took her own life to avoid capture; she is a symbol of regional pride and resistance.",
+          "sources": [
+            "ncert-8-sst-02"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-sst-02-017",
+          "marks": 2,
+          "type": "very-short",
+          "q": "Why did Guru Tegh Bahadur sacrifice his life, and what did Guru Gobind Singh do in response?",
+          "answer": "In 1675 Kashmiri Pandits sought the Guru's protection from forced conversion; he stood with them and refused to convert even under torture, and was beheaded in Chandni Chowk, Delhi on Aurangzeb's orders (Gurudwara Sis Ganj Sahib marks the spot).\nHis son Guru Gobind Singh founded the Khalsa, a martial brotherhood committed to justice, equality and defence of the faith.",
+          "sources": [
+            "ncert-8-sst-02"
+          ],
+          "asked": 1
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "title": "The Rise of the Marathas",
+      "questions": [
+        {
+          "id": "8-sst-03-001",
+          "marks": 5,
+          "type": "long",
+          "q": "Analyse how geography (particularly mountains and coastlines) guided Maratha military strategy and state formation.",
+          "answer": "The Marathas lived on the Deccan plateau with the Sahyadri hills and the long west coast. Hills and forests suited guerrilla warfare: small groups used speed, surprise and knowledge of terrain to defeat bigger armies (as in the killing of Afzal Khan at Pratapgad amid thick forests).\nMountain forts were the core of the state: Shivaji captured and strengthened forts around Pune and later Raigad, Sindhudurg and Pratapgad; forts let the state survive decades of Mughal attacks.\nThe coastline gave access to coastal resources and trade, so Shivaji built a navy (a revolutionary step), and later Kanhoji Angre used the geography of the coast against European navies.\nThus geography shaped both how they fought and the Swarajya they built.",
+          "sources": [
+            "ncert-8-sst-03"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-sst-03-002",
+          "marks": 5,
+          "type": "long",
+          "q": "Write a short biography of a Maratha leader (Kanhoji Angre, Bajirao I, Mahadji Shinde, Ahilyabai Holkar or Tarabai) highlighting what makes them inspirational. Include one challenge they overcame.",
+          "answer": "Model answer (Tarabai):\nTarabai was the queen of Rajaram, who fled to Gingee after Sambhaji's death and the fall of Raigad.\nAfter Rajaram died she led the Marathas, when Aurangzeb was still in the Deccan with a huge army.\nChallenge: the Mughals had captured Raigad and the Maratha state was in danger; she kept the resistance alive.\nUnder her leadership the Marathas turned from defence to attack and made large-scale inroads into Mughal territory; Aurangzeb died without subduing them.\nShe inspires through courage, leadership and determination at a time of crisis.",
+          "sources": [
+            "ncert-8-sst-03"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-sst-03-003",
+          "marks": 3,
+          "type": "short",
+          "q": "If you could visit one Maratha fort today (Raigad, Sindhudurg, Gingee or Pratapgad), which would you choose and why?",
+          "answer": "Model answer (Raigad):\nHistory: it was Shivaji's capital where he was crowned in 1674 with Vedic rites as 'Shri Raja Shiva Chhatrapati'; Aurangzeb captured it after Sambhaji.\nArchitecture: a mountain fortress with a grand palace entrance.\nStrategic importance: its high hill position made it hard to attack, so forts like this formed the core of the Maratha state.",
+          "sources": [
+            "ncert-8-sst-03"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-sst-03-004",
+          "marks": 5,
+          "type": "long",
+          "q": "The chapter states, 'The British took India from the Marathas more than from the Mughals or any other power.' What does this mean? What evidence from the chapter supports it?",
+          "answer": "It means that the Marathas were the dominant power in India by the late 18th century, so the main contest for India was between them and the British, and their defeat gave the British control.\nEvidence: the Marathas expanded across much of India (up to Lahore, Attock and Peshawar), recaptured Delhi in 1771 under Mahadji Shinde, and collected chauth and sardeshmukhi from many provinces. They were the British's chief rivals in the latter half of the 18th century.\nThree Anglo-Maratha wars (1775-1818) ended Maratha power, helped by Maratha disunity and the British's superior organisation and technology. By then the Mughals were weak.",
+          "sources": [
+            "ncert-8-sst-03"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-sst-03-005",
+          "marks": 3,
+          "type": "short",
+          "q": "Compare how Shivaji and later Marathas treated religious places and people of different faiths. What evidence shows their approach to religious diversity?",
+          "answer": "Shivaji did not attack religious places while sacking Surat and even spared the house of a charitable man, Mohandas Parekh.\nThe Maratha saints (Dnyaneshwar, Tukaram) spread devotion in the language of the people.\nHe forbade the Dutch from trading slaves, showing concern for all subjects.\nHis officials were told not to mistreat subjects or seize anything by force, and his state respected all people; Maratha coins combined cultural symbols with the popular Mughal style.",
+          "sources": [
+            "ncert-8-sst-03"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-sst-03-006",
+          "marks": 3,
+          "type": "short",
+          "q": "The chapter describes forts as the 'core of the state' for the Marathas. Why were they so important? How did they help the Marathas survive against larger enemies?",
+          "answer": "Forts protected the land from invasion; without them the country is devastated.\nPlaced on hills and the coast, they were hard to besiege, and held treasure, armies and supplies and served as bases for guerrilla warfare.\nBecause of forts the Maratha state survived decades of Aurangzeb's onslaught; Sindhudurg and other sea forts also protected the coast.",
+          "sources": [
+            "ncert-8-sst-03"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-sst-03-007",
+          "marks": 3,
+          "type": "short",
+          "q": "Design a coin that represents Maratha achievements and values. Explain the symbols you chose.",
+          "answer": "Model answer:\nFront: a fort (Raigad) and a ship to stand for forts and the Navy; the words in Devanagari script, as on Shivaji's coins, showing cultural identity and sovereignty (Swarajya).\nBack: the title 'Chhatrapati' with a sun or the Ganapati symbol (as on the Ganapati-Pantapradhan rupee) for righteous rule.\nThe coin would show sovereignty, naval power, culture and justice.",
+          "sources": [
+            "ncert-8-sst-03"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-sst-03-008",
+          "marks": 5,
+          "type": "long",
+          "q": "After this introduction to the Maratha period, what do you think was their most important contribution to Indian history? Support your opinion with examples from the chapter.",
+          "answer": "Model answer: resistance to the Mughals and then the creation of a sovereign state (Swarajya).\nShivaji united the Marathas, built forts and a navy, used guerrilla tactics and created a centralised and just administration with salaried officials and the council of eight ministers (ashta pradhana mandala).\nAfter Aurangzeb, the Marathas became the strongest power and held much of India; they challenged European naval trade passes (Kanhoji Angre) and fought the British in three wars.\nTheir cultural contribution included promoting Marathi and bhakti traditions.",
+          "sources": [
+            "ncert-8-sst-03"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-sst-03-009",
+          "marks": 3,
+          "type": "short",
+          "q": "How did Shivaji organise his administration?",
+          "answer": "His administration was relatively centralised. He abolished hereditary posts and land assignments and paid each official a salary from the treasury; officials were transferred periodically.\nHe had a council of eight ministers (ashta pradhana mandala) to assist him.\nHe strictly instructed officials not to mistreat subjects or seize even a blade of grass, and to protect trees that people grew like their children.\nHe issued coins in Devanagari as an assertion of sovereignty and culture.",
+          "sources": [
+            "ncert-8-sst-03"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-sst-03-010",
+          "marks": 3,
+          "type": "short",
+          "q": "Explain chauth and sardeshmukhi.",
+          "answer": "Chauth was a tax of 25 per cent and sardeshmukhi an additional 10 per cent levied by the Marathas on provinces not directly under them.\nIn return the Marathas protected those provinces and did not interfere in their internal administration.\nThe Mughals approved this arrangement through treaties.",
+          "sources": [
+            "ncert-8-sst-03"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-sst-03-011",
+          "marks": 3,
+          "type": "short",
+          "q": "Describe the structure of the Maratha armed forces.",
+          "answer": "The forces had three parts: infantry, cavalry and navy.\nThe cavalry had bargirs (horses and equipment paid by the state) and shiledars (who paid for their own).\nSwords and lances were preferred but guns and rockets were also used; in the 18th century they tried to raise European-style disciplined troops and artillery (Mahadji Shinde had a large one).",
+          "sources": [
+            "ncert-8-sst-03"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-sst-03-012",
+          "marks": 3,
+          "type": "short",
+          "q": "What was the role of Kanhoji Angre and the Maratha navy?",
+          "answer": "Shivaji created the navy to secure the west coast and its resources, unlike Bijapur or the Mughals, who had no full-time navy.\nIn the 18th century Kanhoji Angre won many naval battles through clever use of geography and tactics, though Maratha ships were less advanced.\nHe challenged the European practice of selling naval passes (cartaz) and demanded passes from Europeans themselves.",
+          "sources": [
+            "ncert-8-sst-03"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-sst-03-013",
+          "marks": 3,
+          "type": "short",
+          "q": "How did Shivaji escape from Agra?",
+          "answer": "Shivaji was invited to Aurangzeb's court at Agra but insulted by being made to stand behind a Mughal general he had defeated; he stormed out and was placed under house arrest.\nHe began sending baskets of fruit and sweets as gifts to holy men and Mughal generals; guards stopped checking them.\nHe and his son Sambhaji hid in the baskets and escaped; Aurangzeb never captured him again.",
+          "sources": [
+            "ncert-8-sst-03"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-sst-03-014",
+          "marks": 2,
+          "type": "very-short",
+          "q": "What is guerrilla warfare?",
+          "answer": "A tactic in which small groups fight in a focused way, using speed, surprise and knowledge of the terrain to defeat bigger armies; Shivaji used it, as in the killing of Afzal Khan and the night raid on Shaista Khan.",
+          "sources": [
+            "ncert-8-sst-03"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-sst-03-015",
+          "marks": 2,
+          "type": "very-short",
+          "q": "What was the Battle of Panipat of 1761, and how did the Marathas recover?",
+          "answer": "The Marathas suffered a disastrous defeat against the Afghans at Panipat in 1761.\nThey quickly recovered under Peshwa Madhavrao I, and under Mahadji Shinde recaptured Delhi in 1771.",
+          "sources": [
+            "ncert-8-sst-03"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-sst-03-016",
+          "marks": 2,
+          "type": "very-short",
+          "q": "Why was the bhakti tradition important in the rise of the Marathas?",
+          "answer": "Bhakti saints of Maharashtra (Dnyaneshwar, Namdev, Tukaram, Ramdas) composed devotional songs in the language of the masses and translated the Upanishads and Gita into Marathi.\nThis gave society a solid cultural foundation and some of them also stressed social organisation and political awareness, which later helped the Marathas organise into a political power.",
+          "sources": [
+            "ncert-8-sst-03"
+          ],
+          "asked": 1
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "title": "The Colonial Era in India",
+      "questions": [
+        {
+          "id": "8-sst-04-001",
+          "marks": 3,
+          "type": "short",
+          "q": "What is colonialism? Give three different definitions based on the chapter or on your knowledge.",
+          "answer": "Colonialism is the control of one country or people by a more powerful foreign power for its own benefit.\n(1) Political: a foreign power takes over the government of another land and rules it, as the East India Company and later the British Crown did in India.\n(2) Economic: the colonised land is exploited for its wealth and resources; India became a supplier of raw materials and a market for British goods.\n(3) Cultural and social: the coloniser claims a 'civilising mission' and reshapes the education, law and culture of the colonised, as Macaulay's 1835 Minute did.",
+          "sources": [
+            "ncert-8-sst-04"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-sst-04-002",
+          "marks": 5,
+          "type": "long",
+          "q": "Colonial rulers often claimed that their mission was to 'civilise' the people they ruled. Based on the evidence in this chapter, do you think this was true in the case of India? Why or why not?",
+          "answer": "No. India's civilisation was much older than Europe's, with its own schools (100,000 to 150,000 village schools in Bengal and Bihar before 1830), village self-government, law and flourishing crafts.\nEvidence against the claim: the Company extracted revenue so harshly that the Bengal famine of 1770 killed about a third of the population, and later famines killed 50-100 million; the textile industry was ruined by unfair tariffs; the indigenous education system was replaced to create clerks; traditional governance and law were disrupted; art treasures were stolen.\nIndia's share of world GDP fell to about 5% at independence.\nThe 'civilising mission' was thus a cover for subjugation and exploitation; some positive effects like surveys and archaeology were unintended consequences.",
+          "sources": [
+            "ncert-8-sst-04"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-sst-04-003",
+          "marks": 3,
+          "type": "short",
+          "q": "How was the British approach to colonising India different from earlier European powers like the Portuguese or the French?",
+          "answer": "The Portuguese used naval power, cartaz passes, religious persecution and forced conversions (Goa Inquisition). The French (Dupleix) tried to build an empire with sepoys and puppet rulers but were checked in the Carnatic Wars, and like the Dutch they did not much interfere in social and religious life.\nThe British takeover was gradual, calculated and disguised as commerce: the East India Company posed as a trading firm, cultivated local rulers as kingmaker (Plassey 1757), used divide and rule, the Doctrine of Lapse and subsidiary alliances, and took over revenue collection and governance. They then reshaped India's economy, education and administration to serve imperial interests.",
+          "sources": [
+            "ncert-8-sst-04"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-sst-04-004",
+          "marks": 3,
+          "type": "short",
+          "q": "'Indians funded their own subjugation.' What does this mean in the context of British infrastructure projects in India like the railway and telegraph networks?",
+          "answer": "The railways and telegraph were mostly paid for by Indian tax revenue, yet they were designed mainly to serve British interests: moving raw materials from the interior to ports for export, distributing British manufactured goods, and moving troops quickly.\nRoutes ignored existing trade patterns.\nThe costs of colonial administration, military installations and officials' lifestyles were also met by Indian taxes.\nSo Indians paid for the very structures that strengthened British control and exploitation.",
+          "sources": [
+            "ncert-8-sst-04"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-sst-04-005",
+          "marks": 3,
+          "type": "short",
+          "q": "What does the phrase 'divide and rule' mean? Give examples of how this was used by the British in India.",
+          "answer": "It is the strategy of keeping a people divided, taking advantage of their rivalries so that they are easier to control.\nExamples: the Company supported one Indian ruler against another and became a power broker (at Plassey in 1757 it bought over Mir Jafar, the Nawab's commander); subsidiary alliances kept princely states dependent on a British Resident and troops; the Doctrine of Lapse and different treatment of princely and British-ruled territories; later divisions on religious lines.",
+          "sources": [
+            "ncert-8-sst-04"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-sst-04-006",
+          "marks": 5,
+          "type": "long",
+          "q": "Choose one area of Indian life (agriculture, education, trade or village life). How was it affected by colonial rule? Can you find signs of those changes still with us today?",
+          "answer": "Model answer (education):\nBefore colonial rule India had pathshalas, madrasas, viharas and apprenticeship learning, with 100,000 to 150,000 village schools in Bengal and Bihar by 1830.\nMacaulay's 1835 Minute declared European knowledge superior and aimed to create Indians 'English in taste, in opinions, in morals and in intellect'; English became the language of prestige and traditional schools slowly disappeared.\nThe system created clerks for the lower ranks of administration at low cost and disconnected people from their heritage.\nToday: English is a prestige language and there remains a divide between English-educated elites and others; the debate on reviving Indian-language and knowledge traditions continues.",
+          "sources": [
+            "ncert-8-sst-04"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-sst-04-007",
+          "marks": 5,
+          "type": "long",
+          "q": "Imagine you are a reporter in 1857. Write a brief news report on Rani Lakshmibai's resistance at Jhansi, with a timeline of how the rebellion began, spread and ended.",
+          "answer": "Headline: Rani of Jhansi takes up arms against the Company.\nReport: Rani Lakshmibai, whose kingdom the British had tried to annex, has refused to surrender Jhansi. She fought bravely, and a British officer called her the best and bravest of the rebels.\nTimeline: (1) 1857, rumours of cartridges greased with cow and pig fat; Mangal Pandey attacks officers at Barrackpore. (2) Sepoys at Meerut kill officers and march to Delhi, proclaiming Bahadur Shah Zafar leader. (3) The revolt spreads to Kanpur (Nana Saheb), Lucknow and Jhansi. (4) The British recapture Delhi in September 1857 with brutal reprisals. (5) Rani Lakshmibai, with Tatia Tope, resists but is eventually defeated and dies in battle; Tatia Tope fought until early 1859 and was betrayed. (6) In 1858 the Crown takes over India.",
+          "sources": [
+            "ncert-8-sst-04"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-sst-04-008",
+          "marks": 5,
+          "type": "long",
+          "q": "Imagine an alternate history where India was never colonised by European powers. Write a short story exploring how India might have developed on its own path.",
+          "answer": "Model answer:\nIndia would have continued as one of the world's richest economies, with its textile, iron and steel and paper industries flourishing; artisans would not have been ruined and the share in world GDP would not have fallen to 5%.\nVillage self-government and local education in many languages would have evolved, perhaps with modern science added.\nWealth drained from India (estimated trillions of dollars) would have stayed for roads, schools and industry, and the famines might have been avoided.\nCultural treasures would remain at home.\n(Any imaginative, reasoned story is acceptable.)",
+          "sources": [
+            "ncert-8-sst-04"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-sst-04-009",
+          "marks": 3,
+          "type": "short",
+          "q": "Role-play: summarise the views Dadabhai Naoroji would put to a British official on British colonial rule.",
+          "answer": "Naoroji, in Poverty and Un-British Rule in India (1901), argued that Britain was draining India's wealth by taxes, home charges and charging Indians for colonial expenditure; this impoverished the country.\nHe called it 'un-British' because it did not follow the principles of justice and fair play Britain claimed for itself.\nHe would ask for a stop to the drain, more Indian participation in administration and just treatment.",
+          "sources": [
+            "ncert-8-sst-04"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-sst-04-010",
+          "marks": 3,
+          "type": "short",
+          "q": "Explain the Doctrine of Lapse and the subsidiary alliance.",
+          "answer": "Doctrine of Lapse: a princely state was annexed if its ruler died without a natural male heir, ignoring the Hindu tradition of adoption. It led to annexations and resentment that contributed to the 1857 Rebellion.\nSubsidiary alliance: a British Resident was placed at an Indian ruler's court to protect him, in exchange the ruler maintained British troops at his own expense and conducted foreign relations only through the British. The first was Hyderabad in 1798. It transferred real power to the British, an 'empire on the cheap'.",
+          "sources": [
+            "ncert-8-sst-04"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-sst-04-011",
+          "marks": 3,
+          "type": "short",
+          "q": "How did the British policies ruin India's textile industry?",
+          "answer": "India had high-quality textiles (cotton, silk, wool, jute) in demand around the world.\nBritain imposed heavy duties on Indian textiles imported into Britain while forcing India to accept British goods at minimal tariffs, and controlled sea trade and exchange rates.\nIndian textile exports fell sharply and British imports into India grew; artisans were reduced to poverty and returned to overtaxed farming. Bentinck wrote in 1834: 'The bones of the cotton weavers are bleaching the plains of India.'",
+          "sources": [
+            "ncert-8-sst-04"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-sst-04-012",
+          "marks": 5,
+          "type": "long",
+          "q": "Describe the causes, course and consequences of the Great Rebellion of 1857.",
+          "answer": "Causes: annexations (Doctrine of Lapse), heavy land revenue hurting the farming families from which sepoys came, interference with religion, earlier mutinies such as Vellore (1806), and the 1857 rumour that cartridges were greased with cow and pig fat.\nCourse: Mangal Pandey at Barrackpore; sepoys at Meerut killed officers and reached Delhi, proclaiming Bahadur Shah Zafar leader; revolt spread to Kanpur (Nana Saheb), Lucknow (Begum Hazrat Mahal) and Jhansi (Rani Lakshmibai). The British recaptured Delhi in September 1857 with brutal reprisals.\nWhy it failed: lack of unified command and consistent strategy.\nConsequences: in 1858 the Crown took direct control from the Company (British Raj); policy shifted to consolidation; the Army was reorganised to prevent unified resistance; and the idea that foreign domination was unacceptable took root.",
+          "sources": [
+            "ncert-8-sst-04"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-sst-04-013",
+          "marks": 3,
+          "type": "short",
+          "q": "Why do you think the term 'Sepoy Mutiny' was rejected after Independence?",
+          "answer": "'Mutiny' suggests a revolt of disloyal soldiers, which treats it as a mere military rebellion by the British view.\nIt involved peasants, rulers, tribals and civilians across northern and central India, with deep economic and political causes, so it was a wider rebellion.\nHistorians prefer 'Great Rebellion of 1857' because it recognises it as a resistance to foreign rule.",
+          "sources": [
+            "ncert-8-sst-04"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-sst-04-014",
+          "marks": 3,
+          "type": "short",
+          "q": "Describe the Santhal Rebellion or the Indigo Revolt.",
+          "answer": "Santhal Rebellion (1855-56): led by brothers Sidhu and Kanhu Murmu against moneylenders and landlords who took Santhal lands with British support. The Santhals declared their own government. The British burned villages and killed thousands including the leaders, but the rebellion inspired other tribal groups.\nIndigo Revolt (1859-62): European planters forced Bengal peasants to grow indigo for little pay, trapping them in debt; refusal brought torture and imprisonment. The peasants rose against planters, supported by educated Bengalis and the press, and the British were forced to act.",
+          "sources": [
+            "ncert-8-sst-04"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-sst-04-015",
+          "marks": 2,
+          "type": "very-short",
+          "q": "Why was Rani Abbakka famous, and what was the significance of the Battle of Colachel (1741)?",
+          "answer": "Rani Abbakka I of Ullal repeatedly thwarted Portuguese attempts to take over her kingdom by forming alliances; Abbakka II reportedly burned Portuguese ships with fireballs made from coconut shells.\nAt Colachel (1741) Marthanda Varma of Travancore decisively defeated the Dutch on land and sea; it was a rare instance of an Asian power repelling a European colonial force and ended Dutch ambitions.",
+          "sources": [
+            "ncert-8-sst-04"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-sst-04-016",
+          "marks": 3,
+          "type": "short",
+          "q": "What was the Battle of Plassey (1757) and why was it important?",
+          "answer": "The East India Company under Robert Clive fought the Nawab of Bengal at Palashi (Plassey). The Company had bribed the Nawab's commander Mir Jafar, whose forces, the majority of the army, stood aside, so the smaller British force won.\nIt made the Company a kingmaker and then ruler of Bengal; soon it got the right to collect revenue in Bengal, Bihar and Odisha, and the plunder of Bengal helped fund Britain's Industrial Revolution.",
+          "sources": [
+            "ncert-8-sst-04"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-sst-04-017",
+          "marks": 3,
+          "type": "short",
+          "q": "What were the unintended consequences of colonial rule in India?",
+          "answer": "It opened India to the world and the world to India.\nThe British documented geography with meticulous surveys, listed ethnic groups (though with flawed ideas of race), studied and restored monuments and started archaeology.\nBut they also stole thousands of statues, paintings, jewels and manuscripts and sent them to European museums, a profound cultural loss, though it increased appreciation of Indian art abroad.",
+          "sources": [
+            "ncert-8-sst-04"
+          ],
+          "asked": 1
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "title": "Universal Franchise and India's Electoral System",
+      "questions": [
+        {
+          "id": "8-sst-05-001",
+          "marks": 5,
+          "type": "long",
+          "q": "Why is universal adult franchise important for a healthy democracy?",
+          "answer": "Universal adult franchise means every adult citizen (18 and above) has one vote of equal value, irrespective of caste, creed, race, religion, gender, education or income (Article 326).\nIt makes all citizens equal in political power, so no group is left out and the government rests on the consent of all.\nIt gives the people a voice to choose representatives and to remove them, making rulers accountable.\nIt helped women get voting rights from the start (Switzerland did so only in 1971) and gave faith in the 'common man' even when literacy in 1947 was only about 14% (8% for women).\nIt encourages participation, legitimacy and peaceful change of government.",
+          "sources": [
+            "ncert-8-sst-05"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-sst-05-002",
+          "marks": 3,
+          "type": "short",
+          "q": "What is the meaning of 'secret ballot'? Why is this important in a democracy?",
+          "answer": "A secret ballot means no one knows whom a voter has voted for; the voting is private, in a booth, and the choice cannot be traced to the voter.\nIt is important because it protects voters from pressure, threats, bribes or revenge, so they can vote freely according to their own conscience.\nIt makes elections fair and keeps the result true to people's will.",
+          "sources": [
+            "ncert-8-sst-05"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-sst-05-003",
+          "marks": 3,
+          "type": "short",
+          "q": "Give examples of direct and indirect elections.",
+          "answer": "Direct elections: the people vote for their representatives themselves, e.g. Lok Sabha, State Legislative Assemblies, gram panchayat and urban local body elections, and the class representative election in the school example.\nIndirect elections: elected representatives choose others, e.g. Rajya Sabha (elected by MLAs), the President and the Vice President (by an electoral college).",
+          "sources": [
+            "ncert-8-sst-05"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-sst-05-004",
+          "marks": 3,
+          "type": "short",
+          "q": "How is the election of members to the Lok Sabha different from that to the Rajya Sabha?",
+          "answer": "Lok Sabha: members are directly elected by the voters of 543 constituencies through universal adult franchise by the first-past-the-post system; term five years unless dissolved.\nRajya Sabha: 233 members are elected indirectly by the elected MLAs of each state using a single transferable vote, and the President nominates 12; seats depend on the state's population; it is a permanent house never dissolved, with a six-year term and one-third of members retiring every two years.",
+          "sources": [
+            "ncert-8-sst-05"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-sst-05-005",
+          "marks": 3,
+          "type": "short",
+          "q": "What, in your view, are the advantages of the EVM over paper ballots?",
+          "answer": "Faster and more accurate counting, giving results quickly.\nNo invalid or doubtful votes from wrong marking and no ballot-box capturing or tampering with paper.\nLess paper, easier to transport and use in remote areas, and the VVPAT slip lets voters verify their vote and gives a backup for recounts.\nAccessible features also help voters with disabilities.",
+          "sources": [
+            "ncert-8-sst-05"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-sst-05-006",
+          "marks": 3,
+          "type": "short",
+          "q": "Voter turnout has been declining in some urban areas of India. What could be the reasons, and what steps can be taken to encourage more people to vote?",
+          "answer": "About 34% of eligible voters did not vote in 2024.\nPossible reasons: apathy and feeling that one vote does not matter, lack of trust in candidates (money, criminal records), migration or being away from the registered constituency, holidays used for leisure, long queues, and busy work.\nSteps: voter awareness campaigns, registration drives, convenient polling stations, making it easy to vote when away, better candidates, and voter education in schools.",
+          "sources": [
+            "ncert-8-sst-05"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-sst-05-007",
+          "marks": 3,
+          "type": "short",
+          "q": "Why do you think a proportion of seats in the Lok Sabha is reserved for Scheduled Castes and Scheduled Tribes? Write a short note.",
+          "answer": "84 Lok Sabha constituencies are reserved for scheduled castes and 47 for scheduled tribes.\nThese groups faced centuries of discrimination and exclusion, and without reservation might not get their share of representation.\nReserved seats ensure that their voices and concerns reach Parliament and policy-making, supporting equality and inclusion.",
+          "sources": [
+            "ncert-8-sst-05"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-sst-05-008",
+          "marks": 3,
+          "type": "short",
+          "q": "Social media is changing the way we experience elections. Is this strengthening democracy or confusing it? Discuss the benefits and challenges.",
+          "answer": "Benefits: parties reach and engage young voters, voters get more information and can question leaders, and it increases participation and awareness.\nChallenges: fake news, misinformation and deepfakes, polarisation, paid campaigns hiding who is behind messages, and the influence of money.\nVoters must verify information and think critically; the Election Commission and platforms need rules.",
+          "sources": [
+            "ncert-8-sst-05"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-sst-05-009",
+          "marks": 3,
+          "type": "short",
+          "q": "What is the Election Commission of India? What are its functions?",
+          "answer": "The ECI is an independent constitutional body set up in 1950 to conduct free and fair elections.\nIt conducts elections to the Lok Sabha, Rajya Sabha, State Legislative Assemblies and the offices of the President and Vice President; the first general elections were held in 1951-52.\nIt enforces the Model Code of Conduct, prepares electoral rolls and takes accessibility measures; State Election Commissions conduct local body elections.",
+          "sources": [
+            "ncert-8-sst-05"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-sst-05-010",
+          "marks": 3,
+          "type": "short",
+          "q": "What is the Model Code of Conduct (MCC)? Why is it needed?",
+          "answer": "It is a set of dos and don'ts for leaders, parties and candidates during an election, followed to ensure free and fair elections.\nExamples: the government cannot announce new schemes or use official resources for campaigning; candidates must show restraint and maintain peace; bribing voters with gifts is forbidden.\nIt was adopted in Kerala in 1960 voluntarily by parties, circulated by the ECI in 1962, and made proactively enforced from 1991.",
+          "sources": [
+            "ncert-8-sst-05"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-sst-05-011",
+          "marks": 2,
+          "type": "very-short",
+          "q": "What is NOTA?",
+          "answer": "NOTA stands for 'None Of The Above'. It lets a voter reject all the candidates if not satisfied with any. It does not change the result but sends a message that voters want better choices.",
+          "sources": [
+            "ncert-8-sst-05"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-sst-05-012",
+          "marks": 2,
+          "type": "very-short",
+          "q": "What is the First-Past-the-Post system?",
+          "answer": "It is the electoral system in which the candidate who gets the most votes in a constituency wins, even without 50% of the total votes. India uses it for Lok Sabha and State Assembly elections.",
+          "sources": [
+            "ncert-8-sst-05"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-sst-05-013",
+          "marks": 3,
+          "type": "short",
+          "q": "How is the President of India elected? Why are common people not involved directly?",
+          "answer": "The President is elected by an electoral college consisting of the elected members of both Houses of Parliament and the elected members of the Legislative Assemblies of the states and of Delhi and Puducherry, by the single transferable vote system.\nNominated members and members of Legislative Councils do not vote.\nSince the President represents the whole country, this method ensures support of both the central and state governments while keeping democratic legitimacy through elected representatives.",
+          "sources": [
+            "ncert-8-sst-05"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-sst-05-014",
+          "marks": 2,
+          "type": "very-short",
+          "q": "How is the Vice President elected, and what is the role of the Vice President?",
+          "answer": "The Vice President is elected by an electoral college of the elected and nominated members of both Houses of Parliament, by the single transferable vote.\nThe Vice President is chairperson of the Rajya Sabha and steps in if the President cannot discharge the functions.",
+          "sources": [
+            "ncert-8-sst-05"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-sst-05-015",
+          "marks": 3,
+          "type": "short",
+          "q": "What measures has the Election Commission taken to make voting accessible?",
+          "answer": "Officials travel to remote locations so every citizen can vote; in 2024, for the first time, the elderly and persons with disabilities could vote from home, and postal voting was available for a specific category.\nAssistive technologies include braille-enabled voter cards, app-based requests for wheelchair and ramps, and special polling stations such as one for a single woman voter.\nThese ensure no voter is left out and increase participation.",
+          "sources": [
+            "ncert-8-sst-05"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-sst-05-016",
+          "marks": 2,
+          "type": "very-short",
+          "q": "What is VVPAT?",
+          "answer": "Voter Verifiable Paper Audit Trail: a system that prints a paper record so voters can verify that their electronic vote was cast correctly; it is a backup for verification and recounting in case of disputes.",
+          "sources": [
+            "ncert-8-sst-05"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-sst-05-017",
+          "marks": 3,
+          "type": "short",
+          "q": "What are the challenges faced by India's electoral system?",
+          "answer": "Growing influence of money in elections, a significant proportion of candidates with criminal records, and voter apathy, particularly in urban areas.\nThe way forward is to empower voters with information through media, education and awareness so that they vote wisely; an aware and vigilant voter is the strongest safeguard of democracy.",
+          "sources": [
+            "ncert-8-sst-05"
+          ],
+          "asked": 1
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "title": "The Parliamentary System: Legislature and Executive",
+      "questions": [
+        {
+          "id": "8-sst-06-001",
+          "marks": 3,
+          "type": "short",
+          "q": "What makes the Indian Parliament the 'voice of the people'? How does it ensure that different opinions are heard?",
+          "answer": "The people directly elect their representatives to the Lok Sabha by universal adult franchise, and the Rajya Sabha represents the states; the Parliament comprises elected representatives, so the government functions with the people's consent.\nMPs from different parties and regions debate bills, ask questions in Question Hour and sit on committees with members of different parties; the Rajya Sabha provides a second round of discussion.\nTranslation in 18 languages makes debates accessible to all.",
+          "sources": [
+            "ncert-8-sst-06"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-sst-06-002",
+          "marks": 3,
+          "type": "short",
+          "q": "Why do you think the Constitution made the Executive responsible to the Legislature?",
+          "answer": "The Executive (Council of Ministers) is chosen from MPs and is collectively responsible to the Lok Sabha, so the government stays accountable to the people's representatives.\nThis keeps the government under control: ministers must justify their actions through Question Hour and committees, and can be removed if they lose the majority.\nIt prevents misuse of power and ensures the government works with the people's consent.",
+          "sources": [
+            "ncert-8-sst-06"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-sst-06-003",
+          "marks": 3,
+          "type": "short",
+          "q": "Why do you think we have chosen the system of bicameral legislature at the Union level?",
+          "answer": "The Constitution makers felt that a single directly elected House would be inadequate for the challenges of independent India.\nIn the spirit of federalism, the Rajya Sabha (Council of States) represents states and is elected differently (indirectly), balancing national unity and local interests.\nThe second house also reviews and revises bills, allowing more careful law-making.",
+          "sources": [
+            "ncert-8-sst-06"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-sst-06-004",
+          "marks": 3,
+          "type": "short",
+          "q": "The Women's Reservation Bill, 2023, was passed with wide support. Why might it have taken over 25 years for this bill to be passed, despite being discussed for so long?",
+          "answer": "Model answer:\nIt needed a special majority as it amended the Constitution, so consensus among parties was needed.\nParties disagreed on details such as quotas within the reservation for particular groups, rotation of seats and its effect on sitting members.\nRepeated disruptions and shifting political priorities also delayed it; it finally passed when there was wide political support.",
+          "sources": [
+            "ncert-8-sst-06"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-sst-06-005",
+          "marks": 3,
+          "type": "short",
+          "q": "Sometimes Parliament is disrupted and does not function for the number of days it is supposed to. What impact does this have on the quality of laws and the trust people place in their representatives?",
+          "answer": "Disruptions waste time and public money and leave bills passed with little debate or scrutiny, lowering the quality of laws.\nQuestion Hour and committee work are lost, so the Executive is less accountable.\nPeople lose trust in their representatives if they see them failing to do the work they were elected for.",
+          "sources": [
+            "ncert-8-sst-06"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-sst-06-006",
+          "marks": 5,
+          "type": "long",
+          "q": "What is the role that the Judiciary plays in Indian democracy? What could happen if we didn't have an independent judiciary?",
+          "answer": "The Judiciary interprets the Constitution and laws, protects Fundamental Rights, settles disputes between citizens, between citizen and government and between governments, and checks whether the Legislature and Executive act within the Constitution.\nSeparation of powers between legislature, executive and judiciary keeps any one organ from becoming too powerful.\nWithout an independent judiciary the government could pass unfair laws or ignore the Constitution, rights could be violated with no remedy, and power would be misused, ending the rule of law.",
+          "sources": [
+            "ncert-8-sst-06"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-sst-06-007",
+          "marks": 5,
+          "type": "long",
+          "q": "Explain the composition of the Indian Parliament and how members of the two Houses are chosen.",
+          "answer": "Parliament consists of the President and two houses: the Lok Sabha (House of the People, Lower House) and the Rajya Sabha (Council of States, Upper House), so it is bicameral.\nLok Sabha members are directly elected by the people through universal adult suffrage; the maximum strength set by the Constitution is 550. The presiding officer is the Speaker, elected by members, who conducts sessions and maintains discipline.\nRajya Sabha members are elected indirectly by an electoral college; its chairperson is the Vice President of India.\nSeats in both Houses are allocated on the basis of each state's population.",
+          "sources": [
+            "ncert-8-sst-06"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-sst-06-008",
+          "marks": 5,
+          "type": "long",
+          "q": "Explain how a bill becomes an act, taking the example of the Right to Education Act (RTE).",
+          "answer": "A bill is a draft of a proposed law; after it passes Parliament and the President's assent it becomes an act.\nSteps: introduction in either House; reading of the bill; may be referred to a Standing Committee; consideration and clause-by-clause discussion with amendments voted; vote on the bill; the process is repeated in the other House; Presidential assent; Gazette notification.\nRTE: rooted in the Directive Principles; Article 21A was added by the 86th Amendment Act 2002 (free and compulsory education for ages 6-14); tabled as a bill in the Rajya Sabha in 2008, studied by a committee which suggested modifications; funding was the main debate; passed in the Lok Sabha and received the President's assent in August 2009.",
+          "sources": [
+            "ncert-8-sst-06"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-sst-06-009",
+          "marks": 3,
+          "type": "short",
+          "q": "What is a Money Bill? How is it different from other bills?",
+          "answer": "A Money Bill deals with taxation, borrowing and government spending.\nIt can be introduced only in the Lok Sabha, with the prior recommendation of the President, unlike other bills that can start in either House.",
+          "sources": [
+            "ncert-8-sst-06"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-sst-06-010",
+          "marks": 3,
+          "type": "short",
+          "q": "What is the Union Executive? What is its role and how is it held accountable?",
+          "answer": "The Union Executive consists of the President, the Vice President and the Council of Ministers headed by the Prime Minister, chosen from the MPs of both Houses and collectively responsible to the Lok Sabha.\nIt implements and enforces laws and runs the government day to day.\nAccountability: through Question Hour, in which MPs ask ministers about policies and activities, and through standing committees where ministries must explain their actions.",
+          "sources": [
+            "ncert-8-sst-06"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-sst-06-011",
+          "marks": 2,
+          "type": "very-short",
+          "q": "What is Question Hour?",
+          "answer": "Question Hour is the period, typically the first hour of a parliamentary sitting, when MPs ask ministers questions about government policies and activities; it holds the Executive accountable by making ministers justify their actions.",
+          "sources": [
+            "ncert-8-sst-06"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-sst-06-012",
+          "marks": 2,
+          "type": "very-short",
+          "q": "What is the Sengol and where is it placed?",
+          "answer": "The Sengol is a gold-plated silver sceptre of Chola origin, handed to Nehru on 14 August 1947 as a symbol of transfer of power and of righteous rule guided by dharma. It is now placed near the Speaker's chair in the new Lok Sabha.",
+          "sources": [
+            "ncert-8-sst-06"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-sst-06-013",
+          "marks": 2,
+          "type": "very-short",
+          "q": "What is federalism?",
+          "answer": "Federalism is a form of government in which power is distributed between the centre, the states and local governments, balancing national unity and local interests; the Rajya Sabha reflects it.",
+          "sources": [
+            "ncert-8-sst-06"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-sst-06-014",
+          "marks": 3,
+          "type": "short",
+          "q": "What are the legislative and executive functions of Parliament?",
+          "answer": "Legislative: making laws through bills, amending the Constitution, passing the budget and electing the President and Vice President.\nExecutive responsibility: ensuring laws are implemented, overseeing and holding the government accountable through Question Hour and committees.\nParliament also upholds the core values of the Constitution, including universal adult franchise, separation of powers and Fundamental Rights.",
+          "sources": [
+            "ncert-8-sst-06"
+          ],
+          "asked": 1
+        }
+      ]
+    },
+    {
+      "no": 7,
+      "title": "Factors of Production",
+      "questions": [
+        {
+          "id": "8-sst-07-001",
+          "marks": 5,
+          "type": "long",
+          "q": "How are the factors of production different from each other? Name and explain them.",
+          "answer": "Factors of production are the inputs used to produce goods and services. They are of four types, with technology as a facilitator.\nLand: geographical land and natural resources such as soil, forests, water, air, sunlight, minerals, oil and gas; businesses buy or rent it.\nLabour: the physical and mental effort of people in production (farmers, carpenters, teachers, doctors).\nCapital: money plus human-made durable assets like machinery, tools, vehicles, shops and factories used to produce goods.\nEntrepreneurship: the idea, risk-taking and organisation that bring the other factors together to start a business.\nDifficulty in classifying: some items fit more than one category (e.g. a shop building is land and capital), and an owner who works in the shop is both entrepreneur and labour.",
+          "sources": [
+            "ncert-8-sst-07"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-sst-07-002",
+          "marks": 3,
+          "type": "short",
+          "q": "How does human capital differ from physical capital?",
+          "answer": "Human capital is the skills, knowledge, abilities, health and expertise of people, which improve the quality and efficiency of labour; it is built through education, training and health, and stays with the person.\nPhysical capital is human-made durable assets like machines, tools, buildings and money used in production.\nPhysical capital can be bought and sold, while human capital lives in people and grows through learning.",
+          "sources": [
+            "ncert-8-sst-07"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-sst-07-003",
+          "marks": 3,
+          "type": "short",
+          "q": "How do you think technology is changing how people develop their skills and knowledge?",
+          "answer": "Model answer:\nOnline courses, videos, apps and digital libraries make learning available anywhere, anytime and often free.\nSimulations and AI tools give practice and instant feedback; remote training and collaboration are easier.\nThe pace of change also requires continuous upskilling, and those without access to technology may be left behind.",
+          "sources": [
+            "ncert-8-sst-07"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-sst-07-004",
+          "marks": 2,
+          "type": "very-short",
+          "q": "If you could learn one skill today, what would it be and why?",
+          "answer": "Model answer: Coding (or cooking, communication, a musical instrument, etc.).\nReason: coding is widely useful, builds logical thinking and opens opportunities for jobs and for creating solutions to problems. (Any skill with a sensible reason is acceptable.)",
+          "sources": [
+            "ncert-8-sst-07"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-sst-07-005",
+          "marks": 3,
+          "type": "short",
+          "q": "Do you think entrepreneurship is the 'driving force' of production? Why or why not?",
+          "answer": "Yes: an entrepreneur has the idea, takes the risk and gathers land, labour and capital; without this, the other factors lie idle.\nEntrepreneurs bring innovative products and services, create jobs and support livelihoods, and benefit society.\nHowever, entrepreneurs also need land, labour, capital and technology, so all factors are interdependent.",
+          "sources": [
+            "ncert-8-sst-07"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-sst-07-006",
+          "marks": 5,
+          "type": "long",
+          "q": "Can technology replace other factors like labour? Is this good or bad? Support your answer with an example.",
+          "answer": "Technology is a facilitator that lets businesses produce more with the same or fewer inputs, so it can replace some labour, e.g. machines and robots in factories or self-checkout counters.\nGood: higher productivity, lower costs, greater accuracy, safer work in hazardous tasks.\nBad: workers can lose jobs and need new skills; unemployment and inequality may rise if they are not retrained.\nTechnology cannot replace human creativity, decision-making and entrepreneurship, so the best path is to use it with skill development so that labour is upgraded rather than discarded.",
+          "sources": [
+            "ncert-8-sst-07"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-sst-07-007",
+          "marks": 5,
+          "type": "long",
+          "q": "How do education and skill training affect human capital? Can they substitute for each other, or do they complement each other?",
+          "answer": "Education gives knowledge, from basic literacy to expertise in a field; training gives hands-on practice, safety procedures and application of that knowledge. Together they raise the quality and efficiency of labour, i.e. human capital.\nExample: a civil engineering student learns design and materials in college (education) and then learns on construction sites by testing materials (training).\nThey complement each other rather than substitute: knowledge without practice cannot be applied, and training without understanding cannot solve new problems.\nGood health, a culture of hard work (kaizen) and infrastructure support human capital as well.",
+          "sources": [
+            "ncert-8-sst-07"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-sst-07-008",
+          "marks": 5,
+          "type": "long",
+          "q": "Imagine you want to start a business that produces steel water bottles. What kind of inputs are needed? How would you obtain them? Suppose one of the factors is missing; what happens to your business?",
+          "answer": "Land: space for a factory or workshop (buy or rent) and raw material (steel) from suppliers; also water and electricity.\nLabour: skilled workers, supervisors, designers and sales staff, hired and trained.\nCapital: money for rent, machines, tools and stock, from personal savings, family, a bank loan or by selling shares.\nEntrepreneurship: I supply the idea, take the risk and organise all inputs.\nTechnology: machines that cut, shape and finish steel.\nIf any factor is missing, production stops or falls: no steel or space means nothing to make, no workers or machines means no output, and no capital means the business cannot start.",
+          "sources": [
+            "ncert-8-sst-07"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-sst-07-009",
+          "marks": 3,
+          "type": "short",
+          "q": "Interview an entrepreneur: what questions would you ask to understand their motivation and the challenges they saw?",
+          "answer": "Sample questionnaire:\n(1) What motivated you to start this business? (2) How did you arrange the money? (3) How did you find workers and skills? (4) What problems or risks did you face and how did you solve them? (5) What advice would you give to a young entrepreneur?\nA report should summarise their answers: motivation (solving a problem, independence), opportunities seen, and the challenges.",
+          "sources": [
+            "ncert-8-sst-07"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-sst-07-010",
+          "marks": 3,
+          "type": "short",
+          "q": "Ratna's restaurant: the rent for her space suddenly doubles. What can she do and how does it affect the business?",
+          "answer": "Her cost of production rises, reducing profit.\nOptions: raise the price of food (risking loss of customers), move to a cheaper location (but highway travellers may not find her), or cut other costs.\nHer choice depends on how customers respond to higher prices and how important the location is.",
+          "sources": [
+            "ncert-8-sst-07"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-sst-07-011",
+          "marks": 3,
+          "type": "short",
+          "q": "Ratna's helper quits suddenly, or a new restaurant opens nearby. What should she do?",
+          "answer": "Helper quits: the remaining workers may not manage the same work, so she may hire a replacement, maybe offering a higher salary to attract skilled labour.\nNew restaurant opens: she must attract and keep customers by improving service and quality, reducing prices or offering something new, which is competition.",
+          "sources": [
+            "ncert-8-sst-07"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-sst-07-012",
+          "marks": 3,
+          "type": "short",
+          "q": "Ratna receives a small loan to invest in better technology for her restaurant. How might it help? What laws could improve the ease of doing business?",
+          "answer": "Better technology (e.g. modern kitchen equipment or online ordering) can increase production, improve quality and reach more customers.\nEase of doing business could be improved by simpler licences and permits, quicker approvals and registrations, easy access to credit and clear tax rules.",
+          "sources": [
+            "ncert-8-sst-07"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-sst-07-013",
+          "marks": 2,
+          "type": "very-short",
+          "q": "What is the difference between labour and human capital?",
+          "answer": "Labour is the physical and mental effort used in production.\nHuman capital is the specialised skills, knowledge, abilities and expertise needed to perform that labour; it is the quality and efficiency of labour.",
+          "sources": [
+            "ncert-8-sst-07"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-sst-07-014",
+          "marks": 3,
+          "type": "short",
+          "q": "How do businesses raise capital? What is the stock market?",
+          "answer": "Personal savings, family and friends are the first source; then bank loans, on which interest is paid.\nLarge companies raise money from the public through the stock market, a market where shares are bought and sold; they give shareholders a part of profits called a dividend.",
+          "sources": [
+            "ncert-8-sst-07"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-sst-07-015",
+          "marks": 3,
+          "type": "short",
+          "q": "What is a demographic dividend? Why is it important for India?",
+          "answer": "The demographic dividend is the benefit a country gets when it has a large number of young, working people and fewer dependants, so the economy can grow and living standards improve.\nIn India 65% of people are below 35 (Economic Survey 2024).\nTo gain from it, India must give quality education, health, training and skilling to its youth.",
+          "sources": [
+            "ncert-8-sst-07"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-sst-07-016",
+          "marks": 2,
+          "type": "very-short",
+          "q": "Describe India's ancient skill heritage with one example.",
+          "answer": "For ancient Indians work was an expression of one's nature and an offering with devotion, a blend of kala (art) and vidya (knowledge) passed on through generations; tools were worshipped (Vishwakarma or Ayudha puja).\nExample: Shilpa shastras guided sculpture and building; stitched ships (using cords instead of nails) supported Indian Ocean trade for over 2,000 years.",
+          "sources": [
+            "ncert-8-sst-07"
+          ],
+          "asked": 1
+        }
+      ]
+    },
+    {
+      "no": 8,
+      "title": "World Geography: Some Glimpses",
+      "questions": []
+    },
+    {
+      "no": 9,
+      "title": "India's Long Road to Independence",
+      "questions": [
+        {
+          "id": "8-sst-09-001",
+          "marks": 1,
+          "type": "very-short",
+          "q": "True or False: Right from its inception, the Indian National Congress called for India's independence.",
+          "answer": "False. When founded in 1885 the Congress was moderate and asked for administrative concessions and gradual self-government within the Empire; it endorsed Swaraj only in 1906 and Purna Swaraj in 1929.",
+          "sources": [
+            "ncert-8-sst-09"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-sst-09-002",
+          "marks": 1,
+          "type": "very-short",
+          "q": "True or False: Bal Gangadhar Tilak turned a Shivaji festival into a popular event.",
+          "answer": "True. Tilak used the Ganesh Chaturthi and Shivaji festivals, with religious and patriotic symbols, to awaken people against colonial oppression.",
+          "sources": [
+            "ncert-8-sst-09"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-sst-09-003",
+          "marks": 1,
+          "type": "very-short",
+          "q": "True or False: The Ghadar Movement of 1914-15 aimed to start a mutiny within the British Indian Army while British troops were busy with World War I.",
+          "answer": "True. The Ghadar Party, founded by Indian migrants in North America, tried to trigger a pan-Indian mutiny in the British Indian Army during World War I.",
+          "sources": [
+            "ncert-8-sst-09"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-sst-09-004",
+          "marks": 1,
+          "type": "very-short",
+          "q": "True or False: Vallabhbhai Patel earned the title 'Sardar' for his leadership during the Satyagraha agitation in Gujarat.",
+          "answer": "True. He led the Bardoli movement (1928) for peasant rights, and Gandhi gave him the title 'Sardar'.",
+          "sources": [
+            "ncert-8-sst-09"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-sst-09-005",
+          "marks": 1,
+          "type": "very-short",
+          "q": "True or False: The 'Do or Die' call was given by Mahatma Gandhi during the Non-Cooperation Movement in 1920.",
+          "answer": "False. 'Do or Die' was given in August 1942 at the launch of the Quit India Movement.",
+          "sources": [
+            "ncert-8-sst-09"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-sst-09-006",
+          "marks": 1,
+          "type": "very-short",
+          "q": "True or False: B.R. Ambedkar and Gandhi were in total agreement regarding the issue of 'separate electorates' for Dalits.",
+          "answer": "False. Ambedkar believed separate electorates were the only way to give the Depressed Classes a political voice; Gandhi opposed them. The Poona Pact was the compromise, giving reserved seats instead.",
+          "sources": [
+            "ncert-8-sst-09"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-sst-09-007",
+          "marks": 1,
+          "type": "very-short",
+          "q": "True or False: Sir Stafford Cripps was sent to India in 1942 because Winston Churchill supported immediate independence for India.",
+          "answer": "False. Under pressure to win India's support in the war, Churchill sent Cripps with an offer of dominion status after the war, with a clause that provinces could opt out; Indian leaders rejected it.",
+          "sources": [
+            "ncert-8-sst-09"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-sst-09-008",
+          "marks": 1,
+          "type": "very-short",
+          "q": "True or False: The Radcliffe Line, which divided India and Pakistan, was announced a few weeks before Independence Day.",
+          "answer": "False. Radcliffe was given about five weeks in July 1947 to draw the line, but it was announced only after Independence (on 17 August 1947).",
+          "sources": [
+            "ncert-8-sst-09"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-sst-09-009",
+          "marks": 3,
+          "type": "short",
+          "q": "Who Am I? (a) Known as the 'Lion of Punjab', I was severely injured in a lathi charge protesting against the Simon Commission. (b) I said 'Swaraj is my birthright, and I shall have it!' and used the Kesari newspaper and Ganesh Chaturthi to unite people. (c) I was nicknamed 'Bagha' after wrestling a tiger bare-handed. (d) I was a British lawyer given five weeks to draw the boundary line that partitioned the subcontinent.",
+          "answer": "(a) Lala Lajpat Rai (lathi-charged in Lahore in October 1928; he died two weeks later).\n(b) Bal Gangadhar Tilak.\n(c) Bagha Jatin (Jatin Mukherjee), a revolutionary of the Anushilan Samiti who died in a gunfight in Balasore waiting for German arms.\n(d) Cyril Radcliffe, whose Radcliffe Line split Punjab and Bengal.",
+          "sources": [
+            "ncert-8-sst-09"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-sst-09-010",
+          "marks": 3,
+          "type": "short",
+          "q": "Who Am I? (a) I organised the daring attempt to throw a bomb at the Viceroy in 1912 and later escaped to Japan. (b) I was martyred young after an attempt on the life of a British judge. (c) I was martyred young after throwing non-lethal bombs in the Central Legislative Assembly. (d) I wrote in the daily Bande Mataram on absolute autonomy for India. (e) I sought help from the Axis powers in World War II to organise the Indian National Army.",
+          "answer": "(a) Rash Behari Bose (he later laid the foundation of the Indian National Army in Japan).\n(b) Khudiram Bose (attempt on Judge Kingsford in 1908; hanged at 18).\n(c) Bhagat Singh (hanged in 1931 with Sukhdev and Rajguru).\n(d) Aurobindo Ghose.\n(e) Subhas Chandra Bose.",
+          "sources": [
+            "ncert-8-sst-09"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-sst-09-011",
+          "marks": 5,
+          "type": "long",
+          "q": "Describe the Non-Cooperation Movement: its causes, methods and why Gandhi called it off.",
+          "answer": "Causes: after World War I, Indians got no freedom; the Rowlatt Act (1919) allowed detention without trial; the Jallianwala Bagh massacre (13 April 1919); and the Khilafat issue.\nMethods: non-violent resistance by boycott of foreign goods, schools, courts and titles; promotion of Swadeshi and khadi (Gandhi spinning khadi became a symbol of self-reliance). Congress formally launched it at the Nagpur session in December 1920 after Tilak's death made Gandhi the undisputed mass leader. About 40,000 participants were jailed.\nEnd: in 1922 a mob burnt a police station at Chauri Chaura killing policemen; Gandhi, viewing this as inhuman conduct, abruptly called off the movement, though leaders like Motilal Nehru, Jawaharlal Nehru and C. R. Das disapproved.",
+          "sources": [
+            "ncert-8-sst-09"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-sst-09-012",
+          "marks": 5,
+          "type": "long",
+          "q": "Explain the Salt March (Dandi March) and the Civil Disobedience Movement. Why was salt chosen as a symbol?",
+          "answer": "In March-April 1930 Gandhi led a 380 km march from Sabarmati to Dandi, a coastal village in Gujarat, where he symbolically made salt, breaking the colonial salt law.\nSalt was chosen because the government held a monopoly on its production and charged a high tax on an item that every Indian, rich or poor, needed.\nThe act started the Civil Disobedience Movement, in which people made salt, boycotted foreign cloth and refused to pay taxes. Over 60,000 people were jailed in the Salt Satyagraha, and many were brutalised by police.\nIt came after the Lahore Congress (1929) demanded Purna Swaraj; the movement broadened to women and ordinary citizens.",
+          "sources": [
+            "ncert-8-sst-09"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-sst-09-013",
+          "marks": 3,
+          "type": "short",
+          "q": "What was the Quit India Movement? Why was it launched in 1942?",
+          "answer": "The Cripps Mission (1942) offered only dominion status after the war with a provincial opt-out, which Indian leaders rejected.\nIn August 1942 Gandhi launched the Quit India Movement with the call 'Do or Die', demanding that the British leave India.\nLeaders were arrested and the movement was met with mass arrests and repression, but it spread across the country with participation of ordinary people.",
+          "sources": [
+            "ncert-8-sst-09"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-sst-09-014",
+          "marks": 3,
+          "type": "short",
+          "q": "How did peasants, workers, tribals and students contribute to the national movement in ways different from political leaders?",
+          "answer": "They took part at the grassroots: peasants in agitations like Bardoli (1928) refusing taxes, workers in strikes and boycotts, tribals in local revolts against colonial control, and students in boycotts of government schools, Swadeshi activities and protests.\nMany went to jail or were punished (thousands in each movement) and made the struggle a mass movement beyond the elite leaders; they offered sacrifices of livelihood, safety and education.",
+          "sources": [
+            "ncert-8-sst-09"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-sst-09-015",
+          "marks": 3,
+          "type": "short",
+          "q": "What values does Tilak's statement, 'Swaraj is my birthright and I shall have it', reflect? Can these values be meaningful for young people today?",
+          "answer": "It reflects the values of freedom, self-rule, dignity, courage and self-respect: self-government is a natural right, not a favour.\nToday it can inspire young people to take responsibility, think independently, stand up for their rights and those of others, and work for a fair and self-reliant society.",
+          "sources": [
+            "ncert-8-sst-09"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-sst-09-016",
+          "marks": 3,
+          "type": "short",
+          "q": "Nehru said on 15 August 1947, 'We made a tryst with destiny... we shall redeem our pledge.' What is meant by 'redeem our pledge'? How would you define the 'soul of a nation'?",
+          "answer": "'Redeem our pledge' means to fulfil the promise made during the struggle to win freedom and to build a free India that works for the welfare of all; Nehru added that it would be fulfilled 'not wholly or in full measure, but very substantially'.\nThe 'soul of a nation' is its collective spirit: its shared values, culture, ideals and aspirations, which had long been suppressed under colonial rule and now find expression.",
+          "sources": [
+            "ncert-8-sst-09"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-sst-09-017",
+          "marks": 5,
+          "type": "long",
+          "q": "Explain the role of the Moderates, Nationalists (Extremists) and revolutionaries in the freedom struggle.",
+          "answer": "Moderates (early Congress, e.g. Dadabhai Naoroji, Surendranath Banerjee) believed in petitions and gradual reform towards self-government within the British Empire.\nNationalists (Lal-Bal-Pal, Aurobindo) demanded Swaraj and used Swadeshi, boycott and mass awakening; they split from the Moderates at the Surat session of 1907.\nRevolutionaries (Chapekar brothers, Khudiram Bose, Ghadar Party, Bagha Jatin, Bhagat Singh, Chandrashekhar Azad) believed that violent acts would unsettle colonial rule.\nAlthough they differed in methods, all shared the goal of freedom; Gandhi later turned the struggle into a mass movement through ahimsa and satyagraha.",
+          "sources": [
+            "ncert-8-sst-09"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-sst-09-018",
+          "marks": 3,
+          "type": "short",
+          "q": "Why was Bengal partitioned in 1905 and what was its effect on the national movement?",
+          "answer": "Viceroy Curzon announced the partition of the Bengal presidency in 1905 despite strong objections.\nIt led to a national awakening: the Swadeshi and Boycott movements, the Congress endorsing Swaraj in 1906, newspapers like Bande Mataram, and national education institutions.\nThe partition was annulled in 1911 and the capital shifted to Delhi.",
+          "sources": [
+            "ncert-8-sst-09"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-sst-09-019",
+          "marks": 5,
+          "type": "long",
+          "q": "How did India become independent and what were the consequences in 1947? Mention the integration of princely states.",
+          "answer": "After World War II, the INA trials, the Royal Indian Navy mutiny and continuing unrest in 1946 weakened British control; Mountbatten came as last Viceroy to arrange the transfer of power.\nIn 1947 the country was partitioned: Cyril Radcliffe was given five weeks to draw borders, splitting Punjab and Bengal, which caused large migrations and violence. India became independent on 15 August 1947.\nPrincely states were given the option of joining India or Pakistan or technically remaining independent; Sardar Vallabhbhai Patel used persuasion and firmness to integrate them into India.",
+          "sources": [
+            "ncert-8-sst-09"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-sst-09-020",
+          "marks": 2,
+          "type": "very-short",
+          "q": "What was the Jallianwala Bagh massacre and when did it happen?",
+          "answer": "On 13 April 1919, in a garden in Amritsar, General Dyer's troops fired on thousands gathered for Baisakhi and to protest the Rowlatt Act. Official counts admitted about 400 dead and 1,200 wounded; Indian estimates put deaths above 1,000.\nTagore protested by writing to the Viceroy.",
+          "sources": [
+            "ncert-8-sst-09"
+          ],
+          "asked": 1
+        }
+      ]
+    },
+    {
+      "no": 10,
+      "title": "A Journey Through Indian Architecture",
+      "questions": []
+    },
+    {
+      "no": 11,
+      "title": "The Role of the Judiciary in Our Society",
+      "questions": []
+    },
+    {
+      "no": 12,
+      "title": "Citizenship: Rights and Duties",
+      "questions": [
+        {
+          "id": "8-sst-12-001",
+          "marks": 3,
+          "type": "short",
+          "q": "Why is it important to respect others' religions?",
+          "answer": "India is a diverse country where people follow many religions, and the Constitution gives every person the right to freedom of religion.\nRespecting other religions keeps all faiths equal in the eyes of the state, prevents discrimination and conflict, and promotes harmony and unity in diversity.\nIt is also a fundamental duty to promote harmony among all people and to value our composite culture.",
+          "sources": [
+            "ncert-8-sst-12"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-sst-12-002",
+          "marks": 2,
+          "type": "very-short",
+          "q": "How would you feel if you were left out of something? What does this tell us about inclusion?",
+          "answer": "Being left out makes one feel sad, lonely and unwelcome, like Kruti who was teased and then included by Sonali and Harshada in their badminton team.\nThis shows why inclusion matters: it ensures no one is left out because of language, religion, culture, ethnicity, caste or gender, and gives everyone a sense of belonging.",
+          "sources": [
+            "ncert-8-sst-12"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-sst-12-003",
+          "marks": 3,
+          "type": "short",
+          "q": "If rights are guaranteed, why do we still see discrimination in society?",
+          "answer": "Guaranteeing rights on paper does not automatically change attitudes; prejudices based on caste, gender, religion and language continue from history.\nThe law is not always known or followed, and people may not be aware of their rights or able to claim them (children, the poor).\nDiscrimination is reduced when citizens speak up, approach courts and authorities, and when society practises inclusion and equity.",
+          "sources": [
+            "ncert-8-sst-12"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-sst-12-004",
+          "marks": 3,
+          "type": "short",
+          "q": "Can there ever be a conflict between rights and duties? Give an example.",
+          "answer": "Yes, sometimes. Rights have reasonable restrictions so that they do not harm others or the nation, and duties may require limiting how we use them.\nExample: the right to freedom of speech may conflict with the duty to respect the dignity of others or maintain harmony, so hate speech is not protected. Likewise, one's right to play loud music conflicts with a neighbour's right to peace.\nThe two are balanced: rights are justified claims, and every right comes with a duty to use it responsibly.",
+          "sources": [
+            "ncert-8-sst-12"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-sst-12-005",
+          "marks": 3,
+          "type": "short",
+          "q": "How does respecting diversity strengthen democracy?",
+          "answer": "Democracy depends on all citizens being treated equally and having a say. Respecting diversity of language, religion, culture and caste ensures everyone feels they belong and can participate.\nIt reduces conflict, builds unity and trust, brings in different ideas for better decisions, and protects minorities.\nThus unity in diversity makes the democracy stronger.",
+          "sources": [
+            "ncert-8-sst-12"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-sst-12-006",
+          "marks": 3,
+          "type": "short",
+          "q": "Do you think technology (social media, online platforms) makes it easier or harder to practise citizenship? Why?",
+          "answer": "Model answer (any reasoned view):\nEasier: citizens can get information, voice opinions, join campaigns, report problems and take part in public discussion quickly.\nHarder: misinformation, hate speech, cyber bullying and loss of privacy can divide people and misuse freedoms.\nSo technology helps citizenship only when used responsibly and with respect for others' rights.",
+          "sources": [
+            "ncert-8-sst-12"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-sst-12-007",
+          "marks": 3,
+          "type": "short",
+          "q": "Imagine everyone in society enjoyed rights but ignored their duties. What would life look like?",
+          "answer": "Society would be chaotic and unfair: people would use their freedoms without caring about others, laws would be broken, taxes unpaid, public property damaged and the environment polluted.\nRights of one person would clash with those of another, and no one would feel safe.\nRights and duties go together; without duties, rights cannot be protected.",
+          "sources": [
+            "ncert-8-sst-12"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-sst-12-008",
+          "marks": 3,
+          "type": "short",
+          "q": "How can students your age practise inclusion in everyday school life?",
+          "answer": "Befriend and invite new or shy students into games and groups.\nStop teasing or bullying and report it to teachers.\nRespect different languages, accents, religions, abilities and backgrounds.\nHelp classmates with disabilities take part in all activities and share resources fairly.",
+          "sources": [
+            "ncert-8-sst-12"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-sst-12-009",
+          "marks": 3,
+          "type": "short",
+          "q": "What can be done in these situations? (a) A school does not allow girls to join a mathematics or science club. (b) A fellow student has dropped out of school because they are forced to work in a welding shop.",
+          "answer": "(a) This is discrimination on the ground of gender and violates the right to equality. Students and parents can complain to the principal or education authorities and ask for equal opportunity; the school must admit all.\n(b) Child labour in a hazardous workplace violates the right against exploitation (children below 14 may not be employed in such places) and the right to education. Report it to Childline 1098, a teacher or the authorities, so the child is rescued and put back in school.",
+          "sources": [
+            "ncert-8-sst-12"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-sst-12-010",
+          "marks": 5,
+          "type": "long",
+          "q": "Make a classroom charter that outlines rights and duties, and ensures inclusion and prevents discrimination.",
+          "answer": "Model charter:\nRights: every student has the right to be heard, to learn, to be safe, to be treated equally, and to practise their own religion and culture.\nDuties: attend regularly, respect teachers and classmates, keep the class clean, take care of property, follow rules, help those in need.\nInclusion: everyone is invited to play and work in groups; we use kind language and respect all languages and abilities.\nNo discrimination: no teasing or exclusion based on gender, caste, religion, language, looks or ability; any problem is reported to a teacher.\nSigned by all students.",
+          "sources": [
+            "ncert-8-sst-12"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-sst-12-011",
+          "marks": 2,
+          "type": "very-short",
+          "q": "Distinguish between a citizen and a resident.",
+          "answer": "A citizen is a person who legally belongs to a country and is a member of its political community, with rights like voting and duties like obeying laws.\nA resident only lives in a place; not every resident is a citizen, and a citizen can reside in another country.",
+          "sources": [
+            "ncert-8-sst-12"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-sst-12-012",
+          "marks": 3,
+          "type": "short",
+          "q": "What are the four concepts (rights, duties, discrimination, inclusion) discussed in the chapter? Explain each briefly.",
+          "answer": "Rights: freedoms like equality, free speech, religion and education that let people live with dignity.\nDuties: responsibilities such as obeying laws, paying taxes, keeping clean and helping others.\nDiscrimination: unfair treatment based on identity; the Constitution prohibits it.\nInclusion: an affirmative way of ensuring that no one is left out because of language, religion, culture, ethnicity, caste or gender.",
+          "sources": [
+            "ncert-8-sst-12"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-sst-12-013",
+          "marks": 5,
+          "type": "long",
+          "q": "Describe the six Fundamental Rights guaranteed by the Constitution of India.",
+          "answer": "The Constitution lists six categories (Articles 14-32) which can be enforced by courts:\n1. Right to equality: equality before law, no discrimination on religion, race, caste, sex or birth place, equal opportunity in public jobs, end of untouchability and titles.\n2. Right to freedom: speech, movement, peaceful assembly, choice of occupation, protection of life and personal liberty and education for ages 6-14, with reasonable restrictions.\n3. Right against exploitation: bans trafficking, forced labour and child labour in hazardous work.\n4. Right to freedom of religion: to profess, practise and propagate religion; state-run schools cannot promote any religion.\n5. Cultural and educational rights: protect language, script and culture; minorities can set up and run their schools.\n6. Right to constitutional remedies: citizens can approach the Supreme Court if rights are violated.",
+          "sources": [
+            "ncert-8-sst-12"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-sst-12-014",
+          "marks": 2,
+          "type": "very-short",
+          "q": "What is the difference between equality and equity? Give an example of an equity initiative.",
+          "answer": "Equality means giving everyone the same thing; equity means giving each person the support they need, since differences (often caused by historical inequality) mean the same help does not give the same benefit.\nExample: the Beti Bachao Beti Padhao campaign, which raises awareness and supports girls' education.",
+          "sources": [
+            "ncert-8-sst-12"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-sst-12-015",
+          "marks": 3,
+          "type": "short",
+          "q": "Why did Dr. B. R. Ambedkar call the right to constitutional remedies 'the very soul of the Constitution'?",
+          "answer": "This right lets citizens approach the Supreme Court (and High Courts) if their fundamental rights are violated.\nWithout it other rights would be only promises on paper; it makes them enforceable.\nHence Ambedkar said that without this article the Constitution would be a nullity.",
+          "sources": [
+            "ncert-8-sst-12"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-sst-12-016",
+          "marks": 3,
+          "type": "short",
+          "q": "What are Fundamental Duties? When were they added and how many are there?",
+          "answer": "Fundamental Duties are responsibilities of citizens listed in Article 51A (Part IV-A), such as respecting the Constitution, National Flag and Anthem, protecting unity and sovereignty, promoting harmony, protecting the environment, developing scientific temper and safeguarding public property.\nThey were absent in 1950 and were added in 1976 by an amendment (10 duties); the 11th, a duty of parents to give education to children aged 6-14, was added in 2002.",
+          "sources": [
+            "ncert-8-sst-12"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-sst-12-017",
+          "marks": 2,
+          "type": "very-short",
+          "q": "What is Childline 1098 and how does it help children?",
+          "answer": "It is a national helpline for children, easy to remember by counting backwards from 10, which began as an action project in the late 1990s.\nA caller can report a child in trouble (e.g. forced work); a team visits, rescues the child, gives medical care and ensures protection, as in the 2015 rescue of 20 children from an embroidery factory.",
+          "sources": [
+            "ncert-8-sst-12"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "8-sst-12-018",
+          "marks": 3,
+          "type": "short",
+          "q": "Why do some people want to give Nature, like rivers and forests, legal rights? Give an example.",
+          "answer": "Giving legal rights means a guardian can go to court to protect the river or forest, so its pollution or destruction can be stopped, and future generations benefit.\nExample: the Whanganui River in New Zealand is treated as a living being; in 2017 Uttarakhand High Court declared Ganga and Yamuna legal entities, but the Supreme Court overturned it as legally unsustainable.",
+          "sources": [
+            "ncert-8-sst-12"
+          ],
+          "asked": 1
+        }
+      ]
+    },
+    {
+      "no": 13,
+      "title": "Dynamics of Population",
+      "questions": []
+    },
+    {
+      "no": 14,
+      "title": "India's Urban Landscape",
+      "questions": []
+    },
+    {
+      "no": 15,
+      "title": "Cultural Currents: 13th to 17th Centuries",
+      "questions": []
+    }
+  ]
+}
