@@ -3,7 +3,7 @@
 // Local changes: a `maxCell` prop so wide cards are filled, "1 activity" instead of "1 activities",
 // and a fix so the hovered cell is the one under the pointer (upstream subtracts the label offsets twice).
 import { useCallback, useMemo, useRef, useState, } from "react";
-// eslint-disable-next-line no-unused-vars
+ 
 import { motion, useReducedMotion } from "framer-motion";
 import { Tooltip, clamp, cx, fullFmt, muted, useDismissOutside, useElementWidth, } from "../../lib/chart-primitives";
 const DAY_MS = 86_400_000;

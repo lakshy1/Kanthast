@@ -1,8 +1,9 @@
 import { PAYMENTS_OPEN } from "../config/launch";
+import useLessonProgress from "../utils/useLessonProgress";
 import useLiveVideos from "../utils/useLiveVideos";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { useQuery } from "@tanstack/react-query";
-// eslint-disable-next-line no-unused-vars -- used as <motion.*> in JSX
+ 
 import { motion, AnimatePresence } from "framer-motion";
 import { FaRegFileAlt, FaPlay, FaChevronRight, FaLock, FaThList, FaTimes, FaChevronDown, FaSearch, FaClock } from "react-icons/fa";
 import { useNavigate, useSearchParams } from "react-router-dom";
@@ -77,6 +78,10 @@ export default function Lists() {
 
   const hasSubscription = useMemo(() => hasPaidForSchoolClass(), [profileData]);
 
+  const synced = useLessonProgress();
+  useEffect(() => {
+    if (synced) setWatched(JSON.parse(localStorage.getItem("kanthastSchoolWatched") || "{}"));
+  }, [synced]);
   useEffect(() => {
     function syncWatched() {
       if (document.visibilityState === "visible") {

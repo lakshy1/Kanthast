@@ -1,7 +1,13 @@
 import { QueryClient } from "@tanstack/react-query";
 import { del, get, set } from "idb-keyval";
 import { getProfile } from "./authApi";
+import { lessonProgressQuery } from "./useLessonProgress";
+import { getActivity, getLeaderboard } from "./performanceApi";
+import { getSelectedSchoolClass } from "./schoolCatalogData";
 import {
+  fetchFlashcardSubjects,
+  fetchSubjects,
+  fetchVivaSubjects,
   getFlashcardHistory,
   getFlashcardStats,
   getMcqHistory,
@@ -84,6 +90,28 @@ export async function fetchPracticeStudioData() {
     vivaHistory: vh?.sessions || [],
     vivaStats: vs && vs.success ? vs : null,
   };
+}
+
+// Call after anything that earns points or changes history, so those screens refetch instead of showing old numbers.
+export function markChanged() {
+  ["practiceStudio", "activity", "leaderboard"].forEach((k) => queryClient.invalidateQueries({ queryKey: [k] }));
+}
+
+// Fills the cache for every signed-in screen at once (call right after login and on app start).
+// Fresh entries restored from the device are skipped; stale ones refetch quietly in the background.
+export function preloadAll() {
+  const token = currentToken();
+  if (!token) return;
+  const opts = (queryKey, queryFn, extra = {}) =>
+    queryClient.prefetchQuery({ queryKey, queryFn, staleTime: 60 * 1000, ...extra });
+  opts(["profile", token], () => getProfile(token));
+  opts(["activity", token], getActivity);
+  queryClient.prefetchQuery(lessonProgressQuery());
+  opts(["practiceStudio", token], fetchPracticeStudioData);
+  const cls = getSelectedSchoolClass();
+  [fetchSubjects, fetchFlashcardSubjects, fetchVivaSubjects].forEach((load) => load(cls).catch(() => {}));
+  // Must match Leaderboard.jsx's key; classmates are never written to the device (meta.persist in the screen).
+  opts(["leaderboard", token, "week"], () => getLeaderboard("week"), { meta: { persist: false } });
 }
 
 export function prefetchRouteData(path) {

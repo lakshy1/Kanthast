@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import { Link } from "react-router-dom";
-// eslint-disable-next-line no-unused-vars
+ 
 import { motion, AnimatePresence } from "framer-motion";
 import { ArrowRight, BookOpenText, CaretDown, DeviceMobile, Pause, PencilSimpleLine, Play, Prohibit, Timer } from "@phosphor-icons/react";
 import Seo from "../components/Seo";
@@ -442,7 +442,7 @@ export default function SchoolHomepage() {
         </Reveal>
         <Reveal className="mt-10" delay={80}>
           <SnapRow label="Benefits">
-            {/* eslint-disable-next-line no-unused-vars */}
+            { }
             {BENEFITS.map(({ icon: Icon, title, body }) => (
               <article key={title} className="sh-card h-full p-6">
                 <span className="grid h-12 w-12 place-items-center rounded-full bg-[var(--school-soft)] text-2xl text-[var(--school-ink)]">
@@ -497,7 +497,7 @@ export default function SchoolHomepage() {
           </Reveal>
           <Reveal className="mt-10" delay={80}>
             <SnapRow label="Guides" columns="md:grid-cols-2">
-              {/* eslint-disable-next-line no-unused-vars */}
+              { }
               {GUIDES.map(({ name, role, Art, tone, body }) => (
                 <article key={name} className="sh-card flex h-full flex-col gap-4 p-6 md:flex-row md:items-center">
                   <Art className="h-40 w-40 shrink-0 self-center" />
@@ -537,7 +537,7 @@ export default function SchoolHomepage() {
           </Reveal>
           <Reveal className="mt-8" delay={80}>
             <FocusCarousel label="What parents get" slideWidth="min(78vw, 380px)">
-              {/* eslint-disable-next-line no-unused-vars */}
+              { }
               {FOR_PARENTS.map(({ icon: Icon, title, body }) => (
                 <article key={title} className="sh-card h-full p-6 md:p-8">
                   <span className="grid h-12 w-12 place-items-center rounded-full bg-[#e3f6ee] dark:bg-emerald-500/15 text-2xl text-[#0b6b4a] dark:text-emerald-300">

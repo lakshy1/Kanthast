@@ -1,5 +1,5 @@
 import { useState } from "react";
-// eslint-disable-next-line no-unused-vars
+ 
 import { motion, AnimatePresence, useReducedMotion } from "framer-motion";
 import { Check, X, Lightbulb, Triangle } from "@phosphor-icons/react";
 import Reveal from "./Reveal";

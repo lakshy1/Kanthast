@@ -43,7 +43,7 @@ function TabBar() {
   const active = TABS.findIndex(([, , , match]) => match.test(pathname));
   return (
     <nav className="kb-tabbar" aria-label="Main" data-liquid="" data-panel="#main-content">
-      {/* eslint-disable-next-line no-unused-vars */}
+      { }
       {TABS.map(([to, label, Icon], i) => (
         <Link
           key={to}
@@ -109,7 +109,7 @@ export default function AppShell({ user, hasSubscription, onLogout }) {
           </button>
         </div>
         <nav data-liquid="" data-panel="#main-content" aria-label="App">
-          {/* eslint-disable-next-line no-unused-vars */}
+          { }
           {ITEMS.map(([to, label, Icon]) => (
             <NavLink
               key={to}

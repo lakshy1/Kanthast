@@ -4,6 +4,7 @@ import UserSession from "../models/UserSession.js";
 import SupportQuery from "../models/SupportQuery.js";
 import PlaybackStream from "../models/PlaybackStream.js";
 import VideoGeneration from "../models/VideoGeneration.js";
+import LessonProgress from "../models/LessonProgress.js";
 import Doubt from "../models/Doubt.js";
 import DoubtReply from "../models/DoubtReply.js";
 
@@ -39,6 +40,7 @@ export async function deleteAccountData(user) {
     PlaybackStream.deleteMany({ user: userId }),
     SupportQuery.deleteMany({ user: userId }),
     VideoGeneration.deleteMany({ user: userId }),
+    LessonProgress.deleteMany({ user: userId }),
   ]);
   await User.findByIdAndDelete(userId); // last, so a failure above can be tried again
 }

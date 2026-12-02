@@ -1,5 +1,10 @@
 // utils/practiceApi.js — API client for Practice Studio (MCQ & Flashcards)
 import { apiFetch } from "./apiBase";
+import { markChanged, queryClient } from "./queryClient";
+
+// Subject and chapter lists change rarely: serve them from the saved cache and refresh after 10 minutes.
+// (queryClient imports this file back; both only use each other inside functions, so the cycle is safe.)
+const cachedList = (key, fn) => queryClient.fetchQuery({ queryKey: ["practiceList", ...key], queryFn: fn, staleTime: 10 * 60 * 1000 });
 
 const getAuthHeaders = () => {
   const token = localStorage.getItem("kanthastSchoolToken");
@@ -7,7 +12,11 @@ const getAuthHeaders = () => {
 };
 
 // ── MCQ API ──────────────────────────────────────────────────────────────────
-export async function fetchSubjects(schoolClass = "10") {
+export function fetchSubjects(schoolClass = "10") {
+  return cachedList(["fetchSubjects", schoolClass], () => load_fetchSubjects(schoolClass));
+}
+
+async function load_fetchSubjects(schoolClass = "10") {
   const r = await apiFetch(`/mcq/subjects?class=${schoolClass}`, {
     headers: getAuthHeaders(),
   });
@@ -15,7 +24,11 @@ export async function fetchSubjects(schoolClass = "10") {
   return r.json();
 }
 
-export async function fetchChapters(subject, schoolClass = "10") {
+export function fetchChapters(subject, schoolClass = "10") {
+  return cachedList(["fetchChapters", subject, schoolClass], () => load_fetchChapters(subject, schoolClass));
+}
+
+async function load_fetchChapters(subject, schoolClass = "10") {
   const r = await apiFetch(
     `/mcq/chapters?class=${schoolClass}&subject=${encodeURIComponent(subject)}`,
     { headers: getAuthHeaders() }
@@ -44,6 +57,7 @@ export async function submitMcqAnswer(sessionId, { questionIndex, shuffleSeed, c
   });
   const data = await r.json();
   if (!r.ok || !data.success) throw new Error(data.message || "Failed to submit answer");
+  markChanged();
   return data;
 }
 
@@ -70,7 +84,11 @@ export async function getMcqStats(schoolClass = "10") {
 }
 
 // ── Flashcards API ────────────────────────────────────────────────────────────
-export async function fetchFlashcardSubjects(schoolClass = "10") {
+export function fetchFlashcardSubjects(schoolClass = "10") {
+  return cachedList(["fetchFlashcardSubjects", schoolClass], () => load_fetchFlashcardSubjects(schoolClass));
+}
+
+async function load_fetchFlashcardSubjects(schoolClass = "10") {
   const r = await apiFetch(`/flashcards/subjects?class=${schoolClass}`, {
     headers: getAuthHeaders(),
   });
@@ -78,7 +96,11 @@ export async function fetchFlashcardSubjects(schoolClass = "10") {
   return r.json();
 }
 
-export async function fetchFlashcardChapters(subject, schoolClass = "10") {
+export function fetchFlashcardChapters(subject, schoolClass = "10") {
+  return cachedList(["fetchFlashcardChapters", subject, schoolClass], () => load_fetchFlashcardChapters(subject, schoolClass));
+}
+
+async function load_fetchFlashcardChapters(subject, schoolClass = "10") {
   const r = await apiFetch(
     `/flashcards/chapters?class=${schoolClass}&subject=${encodeURIComponent(subject)}`,
     { headers: getAuthHeaders() }
@@ -107,6 +129,7 @@ export async function rateFlashcard(sessionId, { cardId, rating, responseMs }) {
   });
   const data = await r.json();
   if (!r.ok || !data.success) throw new Error(data.message || "Failed to rate card");
+  markChanged();
   return data;
 }
 
@@ -131,7 +154,11 @@ export async function getFlashcardStats() {
 }
 
 // ── Viva Coach API ────────────────────────────────────────────────────────────
-export async function fetchVivaSubjects(schoolClass = "10") {
+export function fetchVivaSubjects(schoolClass = "10") {
+  return cachedList(["fetchVivaSubjects", schoolClass], () => load_fetchVivaSubjects(schoolClass));
+}
+
+async function load_fetchVivaSubjects(schoolClass = "10") {
   const r = await apiFetch(`/viva/subjects?class=${schoolClass}`, {
     headers: getAuthHeaders(),
   });
@@ -139,7 +166,11 @@ export async function fetchVivaSubjects(schoolClass = "10") {
   return r.json();
 }
 
-export async function fetchVivaChapters(subject, schoolClass = "10") {
+export function fetchVivaChapters(subject, schoolClass = "10") {
+  return cachedList(["fetchVivaChapters", subject, schoolClass], () => load_fetchVivaChapters(subject, schoolClass));
+}
+
+async function load_fetchVivaChapters(subject, schoolClass = "10") {
   const r = await apiFetch(
     `/viva/chapters?class=${schoolClass}&subject=${encodeURIComponent(subject)}`,
     { headers: getAuthHeaders() }
@@ -169,6 +200,7 @@ export async function submitVivaAnswer(sessionId, { questionIndex, transcript, a
   });
   const data = await r.json().catch(() => ({}));
   if (!r.ok || !data.success) throw Object.assign(new Error(data.message || "That answer did not send. Try again."), { code: data.code });
+  markChanged();
   return data;
 }
 
@@ -193,6 +225,7 @@ export async function completeVivaSession(sessionId, { conversationLog, status =
   });
   const data = await r.json();
   if (!r.ok || !data.success) throw new Error(data.message || "Failed to save viva session");
+  markChanged();
   return data;
 }
 

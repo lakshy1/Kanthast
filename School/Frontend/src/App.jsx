@@ -12,7 +12,7 @@ import { MotionConfig } from "framer-motion";
 import { Helmet } from "react-helmet-async";
 import { PersistQueryClientProvider } from "@tanstack/react-query-persist-client";
 import { SITE_URL } from "./utils/seo";
-import { idbPersister, queryClient } from "./utils/queryClient";
+import { idbPersister, preloadAll, queryClient } from "./utils/queryClient";
 import ErrorBoundary from "./components/ErrorBoundary";
 import BootDone from "./components/BootDone";
 import TopProgress from "./components/TopProgress";
@@ -205,7 +205,7 @@ function App() {
 
   // Wake the backend while the page loads (free-tier hosts sleep when idle).
   useEffect(() => {
-    warmupBackend();
+    warmupBackend().finally(preloadAll);
   }, []);
 
   useLayoutEffect(() => {

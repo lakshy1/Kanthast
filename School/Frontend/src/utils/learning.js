@@ -3,14 +3,15 @@ import { SCRIPT_COUNTS } from "../data/schoolCatalog";
 import { dayKey, readStudyLog } from "./progress";
 import { getSchoolCourseContent } from "./schoolCatalogData";
 
-// A streak only counts if the last watched day is today or yesterday;
-// VideoPage writes the count (in UTC days) but never decays it.
+// India's calendar day, the same one the server counts streaks in (a UTC day would flip at 5:30 am).
+export const istDay = (now = Date.now()) => new Date(now + 5.5 * 3600000).toISOString().slice(0, 10);
+
+// Offline fallback only: the server's streak (all activity) wins whenever it is loaded.
+// A streak only counts if the last day is today or yesterday; VideoPage writes it but never decays it.
 export function getStreak() {
   try {
     const streak = JSON.parse(localStorage.getItem("kanthastSchoolStreak") || "{}");
-    const today = new Date().toISOString().slice(0, 10);
-    const yesterday = new Date(Date.now() - 86400000).toISOString().slice(0, 10);
-    if (streak.lastDate !== today && streak.lastDate !== yesterday) return 0;
+    if (streak.lastDate !== istDay() && streak.lastDate !== istDay(Date.now() - 86400000)) return 0;
     return streak.count || 0;
   } catch {
     return 0;

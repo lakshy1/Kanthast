@@ -103,8 +103,16 @@ export function startLiquid() {
 
     if (!from || from.some((n) => !Number.isFinite(n)) || from.every((n, i) => n === box[i])) return;
     if (matchMedia("(prefers-reduced-motion: reduce)").matches || document.documentElement.dataset.reduceMotion === "true") return;
-    host.getAnimations({ subtree: true }).filter((a) => a.id === "liquid" && a.effect.target === host).forEach((a) => a.cancel());
+    const running = host.getAnimations({ subtree: true }).filter((a) => a.id === "liquid" && a.effect.target === host);
+    running.forEach((a) => a.cancel());
     const distance = Math.hypot(box[0] - from[0], box[1] - from[1]);
+    // Hovering down a list, or changing course mid-flow, must not restart the stretch from a half-stretched pill
+    // (that is the jump): glide from where the pill is now, and take longer for a longer way.
+    if (running.length || host.hasAttribute("data-liquid-quick")) {
+      const edge = (b) => Object.fromEntries(SIDES.map((s, i) => [s, `${b[i]}px`]));
+      host.animate([edge(from), edge(box)], { duration: Math.min(300, 150 + distance * 0.35), easing: "cubic-bezier(.2,.8,.3,1)", pseudoElement: "::before", id: "liquid" });
+      return;
+    }
     host.animate(flowFrames(from, box), { duration: Math.min(560, 380 + distance * 0.3), pseudoElement: "::before", id: "liquid" });
   };
 

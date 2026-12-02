@@ -1,4 +1,5 @@
 import { apiFetch } from "./apiBase";
+import { markChanged } from "./queryClient";
 
 /** An error from the Doubts API. `code` says what kind: "blocked", "not_english", "daily_limit" and so on. */
 export class DoubtsError extends Error {
@@ -44,6 +45,8 @@ export async function apiRequest(path, { method = "GET", body } = {}) {
   return data;
 }
 
+// Doubts, replies and accepted answers all earn points.
+const changed = (data) => (markChanged(), data);
 const request = (path, options) => apiRequest(`/doubts${path}`, options);
 
 const query = (params) => {
@@ -65,12 +68,12 @@ export const getSimilarDoubts = (q) => request(`/similar${query({ q })}`);
 export const getDoubt = (id) => request(`/${id}`);
 /** `chatSessionId` (optional) attaches an Ask conversation; the server then adds the AI's answer as the first reply. */
 export const createDoubt = ({ chatSessionId, ...payload }) =>
-  request("/", { method: "POST", body: chatSessionId ? { ...payload, chatSessionId } : payload });
+  request("/", { method: "POST", body: chatSessionId ? { ...payload, chatSessionId } : payload }).then(changed);
 export const deleteDoubt = (id) => request(`/${id}`, { method: "DELETE" });
-export const createReply = (id, body) => request(`/${id}/replies`, { method: "POST", body: { body } });
+export const createReply = (id, body) => request(`/${id}/replies`, { method: "POST", body: { body } }).then(changed);
 export const toggleDoubtHelpful = (id) => request(`/${id}/helpful`, { method: "POST" });
 export const toggleReplyHelpful = (replyId) => request(`/replies/${replyId}/helpful`, { method: "POST" });
-export const acceptReply = (id, replyId) => request(`/${id}/accept/${replyId}`, { method: "POST" });
+export const acceptReply = (id, replyId) => request(`/${id}/accept/${replyId}`, { method: "POST" }).then(changed);
 export const getAiQuota = () => request("/ai-quota");
 export const draftFromChat = (sessionId) => request("/from-chat", { method: "POST", body: { sessionId } });
 export const requestAiAnswer = (id) => request(`/${id}/ai-answer`, { method: "POST" });

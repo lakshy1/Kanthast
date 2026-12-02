@@ -19,12 +19,14 @@ import { VideoMetaSkeleton, VideoPageSkeleton } from "../components/DataLoaderSk
 import { getPlaybackRate, trackAnalyticsEvent, useAppSettings } from "../utils/settings";
 import { ensureLiveVideos, getSchoolCourseContent, getSchoolLectureDetails, getStoredUser } from "../utils/schoolCatalogData";
 import { API_BASE_URL } from "../utils/apiBase";
+import { istDay } from "../utils/learning";
 import SecurePlayer from "../components/player/SecurePlayer";
 import VideoMcqCheckpoint from "../components/player/VideoMcqCheckpoint";
 import { getCheckpointMcq } from "../data/lectureCheckpointMcq";
 import {
   getResumeSeconds,
   saveProgress,
+  pushWatched,
   shouldPersist,
 } from "../utils/progress";
 
@@ -49,9 +51,10 @@ function markWatched(videoId) {
     if (watched[videoId]) return;
     watched[videoId] = true;
     localStorage.setItem(WATCHED_KEY, JSON.stringify(watched));
+    pushWatched(videoId, true);
 
-    const today = new Date().toISOString().slice(0, 10);
-    const yesterday = new Date(Date.now() - 86400000).toISOString().slice(0, 10);
+    const today = istDay();
+    const yesterday = istDay(Date.now() - 86400000);
     const streak = JSON.parse(localStorage.getItem("kanthastSchoolStreak") || '{"lastDate":"","count":0}');
     if (streak.lastDate !== today) {
       streak.count = streak.lastDate === yesterday ? streak.count + 1 : 1;
@@ -72,6 +75,7 @@ function unmarkWatched(videoId) {
     if (!watched[videoId]) return;
     delete watched[videoId];
     localStorage.setItem(WATCHED_KEY, JSON.stringify(watched));
+    pushWatched(videoId, false);
   } catch {
     return;
   }

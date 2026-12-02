@@ -1,5 +1,5 @@
 import { createElement, useCallback, useEffect, useId, useRef, useState } from "react";
-// eslint-disable-next-line no-unused-vars -- used as <motion.*> in JSX
+ 
 import { AnimatePresence, motion } from "framer-motion";
 import { FiCheck, FiChevronDown } from "react-icons/fi";
 import { haptic } from "../../native";
@@ -115,6 +115,7 @@ export default function Dropdown({ label, value, options, onChange, className = 
               aria-activedescendant={`${id}-${cursor}`}
               onKeyDown={(event) => { event.stopPropagation(); onListKey(event); }}
               data-liquid='[data-liquid-active="true"]'
+              data-liquid-quick=""
             >
               {options.map((option, index) => (
                 <li

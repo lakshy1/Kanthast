@@ -69,7 +69,7 @@ export function Badges({ summary, streak, log }) {
     {
       art: "badge-star", count: streak, earned: streak > 0,
       title: streak ? `${streak} day streak` : "No streak yet",
-      hint: streak ? "Watch a lesson tomorrow to keep it going." : "Watch a lesson today to start one.",
+      hint: streak ? "Study something tomorrow to keep it going." : "Watch a lesson or answer a quiz today to start one.",
     },
     {
       art: "badge-crown", count: summary.done, earned: summary.done > 0,

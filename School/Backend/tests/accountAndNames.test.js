@@ -9,6 +9,7 @@ import SupportQuery from "../models/SupportQuery.js";
 import User from "../models/User.js";
 import UserSession from "../models/UserSession.js";
 import VideoGeneration from "../models/VideoGeneration.js";
+import LessonProgress from "../models/LessonProgress.js";
 import { deleteAccountData } from "../services/accountDeletion.js";
 import { nameAllowed } from "../services/nameCheck.js";
 
@@ -22,7 +23,7 @@ test("deleting an account empties the student's posts, keeps viewing records and
   record(Doubt, "updateOne");
   record(Doubt, "updateMany");
   record(Profile, "findByIdAndDelete");
-  for (const model of [UserSession, PlaybackStream, SupportQuery, VideoGeneration]) record(model, "deleteMany");
+  for (const model of [UserSession, PlaybackStream, SupportQuery, VideoGeneration, LessonProgress]) record(model, "deleteMany");
   record(User, "findByIdAndDelete");
   const logs = record(PlaybackLog, "deleteMany");
 

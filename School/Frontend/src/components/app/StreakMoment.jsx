@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-// eslint-disable-next-line no-unused-vars -- used as <motion.*> in JSX
+ 
 import { motion } from "framer-motion";
 import { FaCheck, FaFire } from "react-icons/fa6";
 import Modal from "../ui/Modal";

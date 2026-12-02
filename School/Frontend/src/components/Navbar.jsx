@@ -308,7 +308,7 @@ const Navbar = () => {
         />
         <div className="nav-dock-bar border-t border-white/40 dark:border-white/10 bg-white/75 dark:bg-slate-900/80 backdrop-blur-xl backdrop-saturate-150">
           <div className="grid h-16 grid-cols-4">
-            {/* eslint-disable-next-line no-unused-vars */}
+            { }
             {(isLoggedIn ? dockHomeItems : dockPublicItems).map(({ to, label, icon: DockIcon, exact }) => {
               const isActive = exact ? location.pathname === to : location.pathname.startsWith(to);
               return (

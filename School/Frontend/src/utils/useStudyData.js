@@ -28,7 +28,8 @@ export default function useStudyData() {
   return {
     activity,
     log,
-    streak: Math.max(getStreak(), activity?.streak?.current || 0),
+    // The server counts every kind of study; the browser copy only covers watching and can be a stale or another account's.
+    streak: activity ? activity.streak?.current || 0 : getStreak(),
     isLoading: query.isLoading,
     error: query.error,
     retry: query.refetch,

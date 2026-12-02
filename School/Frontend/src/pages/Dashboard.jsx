@@ -1,4 +1,4 @@
-import { createElement, useEffect, useMemo, useState } from "react";
+import { createElement, useEffect, useMemo } from "react";
 import { Link } from "react-router-dom";
 import { useQuery } from "@tanstack/react-query";
 import { FaArrowRight, FaChevronRight, FaPlay } from "react-icons/fa6";
@@ -13,6 +13,7 @@ import { useAppSettings } from "../utils/settings";
 import { formatRemaining, getLastWatched } from "../utils/progress";
 import { lookFor } from "../utils/subjectLooks";
 import useStudyData from "../utils/useStudyData";
+import useLessonProgress from "../utils/useLessonProgress";
 import StreakMoment from "../components/app/StreakMoment";
 import { isApp } from "../native";
 import {
@@ -43,8 +44,12 @@ export default function Dashboard() {
   const settings = useAppSettings();
   const classValue = getSelectedSchoolClass();
   const token = localStorage.getItem("kanthastSchoolToken") || "";
-  const [resume] = useState(() => getLastWatched());
-  const watched = useMemo(() => readWatched(), []);
+  // Re-read the saved progress when this account's copy arrives from the server.
+  const synced = useLessonProgress();
+  // eslint-disable-next-line react-hooks/exhaustive-deps
+  const resume = useMemo(() => getLastWatched(), [synced]);
+  // eslint-disable-next-line react-hooks/exhaustive-deps
+  const watched = useMemo(() => readWatched(), [synced]);
 
   const { data: profileData } = useQuery({
     queryKey: ["profile", token],
@@ -75,7 +80,7 @@ export default function Dashboard() {
     [classValue, paid, liveVersion]
   );
   const summary = summarize(subjects, watched);
-  const { streak, log } = useStudyData();
+  const { streak, log, activity } = useStudyData();
   const { attach: subjectsTrack, go: slideSubjects, overflows: subjectsOverflow, atStart: subjectsAtStart, atEnd: subjectsAtEnd } = useSlider();
   const showPercent = settings.showProgressPercent;
 
@@ -89,7 +94,8 @@ export default function Dashboard() {
 
   return (
     <div className="dash">
-      <StreakMoment streak={streak} log={log} />
+      {/* Wait for the server: a placeholder 0 would look like a broken streak and reset the milestones. */}
+      {activity ? <StreakMoment streak={streak} log={log} /> : null}
       <section className="dash-hero" aria-labelledby="dash-title">
         <img className="dash-cap" src={asset("app-art/cap.webp")} alt="" width="261" height="238" />
         <div className="dash-hello">

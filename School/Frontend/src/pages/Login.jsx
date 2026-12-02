@@ -11,6 +11,8 @@ import { updateCurrentSessionLocation } from "../utils/authApi";
 import EdtechLoader from "./EdtechLoader";
 import { setSelectedSchoolClass } from "../utils/schoolCatalogData";
 import { SITE_URL } from "../utils/seo";
+import { preloadAll } from "../utils/queryClient";
+import { claimProgressFor } from "../utils/progress";
 
 const panelVariants = {
   hidden: { opacity: 0, y: 28, scale: 0.98 },
@@ -72,6 +74,8 @@ export default function Login() {
       localStorage.setItem("kanthastSchoolToken", data.token);
       localStorage.setItem("kanthastSchoolUser", JSON.stringify(data.user));
       if (data.user?.schoolClass) setSelectedSchoolClass(data.user.schoolClass);
+      claimProgressFor(data.user?._id);
+      preloadAll();
       trackAnalyticsEvent("login_success", { userId: data.user?._id });
 
       requestBrowserLocation().then((location) => {

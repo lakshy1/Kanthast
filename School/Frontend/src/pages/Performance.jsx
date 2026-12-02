@@ -9,6 +9,7 @@ import { Badges } from "../components/app/Journey";
 import { ActivityHeatmap } from "../components/ui/ActivityHeatmap";
 import useLiveVideos from "../utils/useLiveVideos";
 import useStudyData from "../utils/useStudyData";
+import useLessonProgress from "../utils/useLessonProgress";
 import { useAppSettings } from "../utils/settings";
 import { dayKey } from "../utils/progress";
 import { buildSchoolSubjects, formatStudy, readWatched, studyWeek, summarize } from "../utils/learning";
@@ -31,6 +32,7 @@ export default function Performance() {
     [classValue, paid, liveVersion]
   );
   const study = useStudyData();
+  useLessonProgress(); // re-renders when this account's progress arrives
   const watched = readWatched();
   const summary = summarize(subjects, watched);
 

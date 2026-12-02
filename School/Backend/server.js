@@ -26,6 +26,7 @@ import mcqRoutes from "./routes/Mcq.js";
 import flashcardRoutes from "./routes/Flashcard.js";
 import vivaRoutes from "./routes/Viva.js";
 import performanceRoutes from "./routes/Performance.js";
+import lessonProgressRoutes from "./routes/LessonProgress.js";
 
 dotenv.config();
 
@@ -111,6 +112,7 @@ app.use("/api/v1/mcq", mcqRoutes);
 app.use("/api/v1/flashcards", flashcardRoutes);
 app.use("/api/v1/viva", vivaRoutes);
 app.use("/api/v1/performance", performanceRoutes);
+app.use("/api/v1/progress", lessonProgressRoutes);
 
 // Health check — DB ping included, used by Render and frontend
 app.get(["/health", "/api/v1/health"], async (req, res) => {

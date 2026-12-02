@@ -10,6 +10,10 @@
  * server-side has to change.
  */
 
+import { apiFetch } from "./apiBase";
+
+const WATCHED_KEY = "kanthastSchoolWatched";
+const OWNER_KEY = "kanthastSchoolProgressOwner"; // whose progress this browser holds
 const POSITION_KEY = "kanthastSchoolProgress";
 const LAST_KEY = "kanthastSchoolLastWatched";
 const STUDY_KEY = "kanthastSchoolStudyLog"; // { "YYYY-MM-DD": seconds played }
@@ -90,6 +94,8 @@ export function saveProgress(videoId, seconds, duration, meta = {}) {
   };
   writeJson(POSITION_KEY, map);
 
+  pushProgress([{ videoId, seconds: Math.floor(seconds), duration: Math.floor(duration), watched: Boolean(readJson(WATCHED_KEY, {})[videoId]), updatedAt: Date.now(), meta }]);
+
   // Pointer for the Dashboard's resume card.
   if (seconds / duration < COMPLETE_RATIO) {
     writeJson(LAST_KEY, {
@@ -115,7 +121,7 @@ export function getLastWatched() {
   const last = readJson(LAST_KEY, null);
   if (!last?.videoId) return null;
 
-  const watched = readJson("kanthastSchoolWatched", {});
+  const watched = readJson(WATCHED_KEY, {});
   if (watched[last.videoId]) return null;
 
   const remaining = Math.max(0, (last.duration || 0) - (last.seconds || 0));
@@ -147,4 +153,92 @@ export function formatRemaining(totalSeconds) {
     return `${hours}h ${String(minutes).padStart(2, "0")}m remaining`;
   }
   return `${minutes}:${String(seconds).padStart(2, "0")} remaining`;
+}
+
+// ── Following the account ───────────────────────────────────────────────────
+// The server keeps each student's progress; this browser keeps a copy so screens open instantly and work offline.
+
+const authHeaders = () => ({
+  "Content-Type": "application/json",
+  Authorization: `Bearer ${localStorage.getItem("kanthastSchoolToken") || ""}`,
+});
+
+async function postProgress(items) {
+  const r = await apiFetch("/progress/sync", { method: "POST", headers: authHeaders(), body: JSON.stringify({ items }) });
+  const data = await r.json().catch(() => ({}));
+  if (!r.ok || !data.success) throw new Error(data.message || "Could not sync progress");
+  return data.items;
+}
+
+/** Saves a change to the server. A failure is fine: the next hydrate uploads it again. */
+export function pushProgress(items) {
+  if (!localStorage.getItem("kanthastSchoolToken")) return;
+  postProgress(items).catch(() => {});
+}
+
+/** "Mark as watched" and its undo, stamped now so the newest change wins on every device. */
+export function pushWatched(videoId, watched) {
+  const p = readProgressMap()[videoId];
+  pushProgress([{ videoId, seconds: p?.seconds || 0, duration: p?.duration || 0, watched, updatedAt: Date.now() }]);
+}
+
+/** What this browser has, as sync rows. Rows without a time (older saves) never beat the server's. */
+export function localItems() {
+  const watched = readJson(WATCHED_KEY, {});
+  const map = readProgressMap();
+  const last = readJson(LAST_KEY, null);
+  return [...new Set([...Object.keys(watched), ...Object.keys(map)])].map((videoId) => ({
+    videoId,
+    seconds: map[videoId]?.seconds || 0,
+    duration: map[videoId]?.duration || 0,
+    watched: Boolean(watched[videoId]),
+    updatedAt: map[videoId]?.updatedAt || 0,
+    meta: last?.videoId === videoId ? last : undefined,
+  }));
+}
+
+/** Folds the server's rows into this browser: the newer side wins for each lecture. */
+export function mergeServerItems(items) {
+  const watched = readJson(WATCHED_KEY, {});
+  const map = readProgressMap();
+  let newest = null;
+  for (const s of items) {
+    if (s.updatedAt >= (map[s.videoId]?.updatedAt || 0)) {
+      if (s.duration) map[s.videoId] = { seconds: s.seconds, duration: s.duration, updatedAt: s.updatedAt };
+      if (s.watched) watched[s.videoId] = true;
+      else delete watched[s.videoId];
+    }
+    if (!s.watched && s.meta?.title && s.seconds > 0 && s.updatedAt > (newest?.updatedAt || 0)) newest = s;
+  }
+  writeJson(WATCHED_KEY, watched);
+  writeJson(POSITION_KEY, map);
+  const last = readJson(LAST_KEY, null);
+  if (newest && newest.updatedAt > (last?.updatedAt || 0) && !watched[newest.videoId]) {
+    writeJson(LAST_KEY, { ...newest.meta, videoId: newest.videoId, seconds: newest.seconds, duration: newest.duration, updatedAt: newest.updatedAt });
+  }
+}
+
+/** A different student than last time starts clean: this browser's copy is not theirs. Call at sign-in, before any screen reads it. */
+export function claimProgressFor(userId) {
+  if (!userId) return;
+  const owner = localStorage.getItem(OWNER_KEY);
+  if (owner && owner !== userId) {
+    [WATCHED_KEY, POSITION_KEY, LAST_KEY, STUDY_KEY, "kanthastSchoolStreak", "kanthastSchoolStreakSeen"].forEach((k) => localStorage.removeItem(k));
+  }
+  localStorage.setItem(OWNER_KEY, userId);
+}
+
+/**
+ * Run after sign-in and on app start: uploads what only this browser has, then receives the rest.
+ */
+export async function hydrateProgress() {
+  let userId = "";
+  try {
+    userId = JSON.parse(localStorage.getItem("kanthastSchoolUser") || "{}")?._id || "";
+  } catch { /* signed out */ }
+  if (!userId) return null;
+  claimProgressFor(userId);
+  const items = await postProgress(localItems());
+  mergeServerItems(items);
+  return Date.now();
 }

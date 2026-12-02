@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from "react";
-// eslint-disable-next-line no-unused-vars
+ 
 import { motion, useReducedMotion } from "framer-motion";
 import { CaretLeft, CaretRight, Quotes } from "@phosphor-icons/react";
 import Reveal from "./Reveal";

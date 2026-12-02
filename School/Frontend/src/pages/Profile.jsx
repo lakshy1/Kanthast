@@ -13,6 +13,7 @@ import { Button, Select } from "../components/ui";
 import { getProfile, updateProfile } from "../utils/authApi";
 import { trackAnalyticsEvent, useAppSettings } from "../utils/settings";
 import useStudyData from "../utils/useStudyData";
+import useLessonProgress from "../utils/useLessonProgress";
 import { isApp } from "../native";
 import { buildSchoolSubjects, readWatched, summarize } from "../utils/learning";
 import useLiveVideos from "../utils/useLiveVideos";
@@ -76,6 +77,7 @@ export default function Profile() {
   const user = data?.user || localUser;
   const profile = data?.profile || null;
   const study = useStudyData();
+  useLessonProgress(); // re-renders when this account's progress arrives
   const classValue = getSelectedSchoolClass();
   const liveVersion = useLiveVideos();
   const subjects = useMemo(
