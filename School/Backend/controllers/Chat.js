@@ -6,6 +6,7 @@ import { paymentsOpen } from "../services/lessonAccess.js";
 import { isInterfaceIssueMessage, isLockedVideoQuestion, isSubscriptionQuestion } from "../services/chatIntent.js";
 import { uploadImageToCloudinary } from "../utils/imageUploader.js";
 import { geminiBaseUrl } from "../services/aiJson.js";
+import { isChatModel, looksLikeLeakedReasoning, replyText } from "../services/aiReplyText.js";
 import { chatMode, withTutorInstructions } from "../services/doubtAi.js";
 import { textField } from "../utils/textInput.js";
 
@@ -155,7 +156,7 @@ const listGeminiModels = async ({ apiKey, apiVersion }) => {
   return models
     .filter((model) => model?.supportedGenerationMethods?.includes("generateContent"))
     .map((model) => normalizeModelName(model?.name))
-    .filter(Boolean);
+    .filter(isChatModel);
 };
 
 const getDynamicGeminiCandidates = async (apiKey) => {
@@ -189,11 +190,8 @@ const callGeminiModel = async ({ apiKey, model, prompt, context, apiVersion }) =
     method: "POST",
     headers: { "Content-Type": "application/json" },
     body: JSON.stringify({
+      systemInstruction: { parts: [{ text: supportSystemPrompt() }] },
       contents: [
-        {
-          role: "user",
-          parts: [{ text: `System instructions:\n${supportSystemPrompt()}` }],
-        },
         ...context.map((item) => ({
           role: item.role === "assistant" ? "model" : "user",
           parts: [{ text: item.content }],
@@ -207,10 +205,14 @@ const callGeminiModel = async ({ apiKey, model, prompt, context, apiVersion }) =
       },
     }),
   }, async (response) => ({ response, data: await response.json() }));
-  const text = data?.candidates?.[0]?.content?.parts?.[0]?.text;
+  const text = replyText(data);
 
   if (!response.ok || !text) {
     throw new Error(data?.error?.message || `Gemini request failed for model ${model}`);
+  }
+  // Some models answer with their plan or the instructions instead; never show that.
+  if (looksLikeLeakedReasoning(text)) {
+    throw new Error(`Gemini model ${model} returned its reasoning instead of an answer`);
   }
 
   return stripMarkdownFormatting(text);
@@ -226,7 +228,7 @@ const generateWithGemini = async ({ apiKey, prompt, context }) => {
   const triedCombos = new Set();
 
   const dynamicCandidates = await getDynamicGeminiCandidates(cleanApiKey);
-  const candidates = [...dynamicCandidates, ...getStaticGeminiCandidates()];
+  const candidates = [...getStaticGeminiCandidates(), ...dynamicCandidates];
 
   for (const { model, apiVersion } of candidates) {
     const combo = `${apiVersion}:${model}`;
@@ -280,6 +282,9 @@ const generateWithOpenAI = async ({ apiKey, prompt, context }) => {
   }
   return stripMarkdownFormatting(text);
 };
+
+export const AI_UNAVAILABLE_REPLY =
+  "Sorry, I couldn't answer that just now. Please try again in a minute. This message did not count towards your daily limit. If it keeps happening, ask your class in the Class feed.";
 
 const generateAssistantReply = async ({ prompt, context }) => {
   if ((process.env.GEMINI_API_KEY || "").trim()) {
@@ -573,15 +578,24 @@ export const sendChatMessage = async (req, res) => {
       // original is stored.
       const context = getRecentContext(activeSession.messages, 12);
       const mode = chatMode(textField(req.body?.mode));
-      const modelReply = await generateAssistantReply({
-        prompt: withTutorInstructions({
-          message: cleanMessage,
-          mode,
-          schoolClass: user.schoolClass,
-        }),
-        context,
-      });
-      if (modelReply) {
+      let modelReply = "";
+      try {
+        modelReply = await generateAssistantReply({
+          prompt: withTutorInstructions({
+            message: cleanMessage,
+            mode,
+            schoolClass: user.schoolClass,
+          }),
+          context,
+        });
+      } catch (error) {
+        // Every model failed or gave an unusable answer: tell the student plainly and keep the conversation.
+        logProviderFailure("all-providers", error, { userId: String(user._id) });
+        modelReply = null;
+      }
+      if (modelReply === null) {
+        assistantReply = AI_UNAVAILABLE_REPLY;
+      } else if (modelReply) {
         assistantReply = modelReply;
         source = mode === "hint" ? "ai_hint" : "ai";
       } else {
