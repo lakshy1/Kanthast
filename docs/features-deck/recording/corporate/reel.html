@@ -1,0 +1,123 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Kanthast Corporate sample</title>
+<style>
+  * { box-sizing: border-box; margin: 0; }
+  html, body { width: 1600px; height: 900px; overflow: hidden; font-family: "Avenir Next", -apple-system, "Helvetica Neue", sans-serif; color: #0B1530; }
+  body { background: radial-gradient(1200px 700px at 80% 10%, #FFE3E8 0%, transparent 60%), radial-gradient(900px 600px at 10% 90%, #E5ECFF 0%, transparent 60%), #FBFAFF; }
+  .scene { position: absolute; inset: 0; opacity: 0; transition: opacity .6s ease; }
+  .scene.on { opacity: 1; }
+  .tag { position: absolute; left: 90px; top: 70px; padding: 10px 22px; border-radius: 40px; background: #EF5B6E; color: #fff; font-weight: 700; font-size: 22px; letter-spacing: 2px; text-transform: uppercase; }
+  .h { position: absolute; left: 90px; top: 135px; font-size: 64px; font-weight: 800; letter-spacing: -1px; }
+  .pop { opacity: 0; transform: translateY(24px) scale(.96); transition: all .55s cubic-bezier(.2,.8,.2,1); }
+  .pop.in { opacity: 1; transform: none; }
+  /* people */
+  .person { position: absolute; width: 150px; height: 260px; }
+  .person .head { position: absolute; left: 35px; top: 0; width: 80px; height: 80px; border-radius: 50%; }
+  .person .body { position: absolute; left: 10px; top: 90px; width: 130px; height: 170px; border-radius: 60px 60px 18px 18px; }
+  .desk { position: absolute; height: 22px; border-radius: 11px; background: #C9B8A8; }
+  .bubble { position: absolute; padding: 22px 30px; border-radius: 28px; background: #fff; box-shadow: 0 18px 40px rgba(11,21,48,.12); font-size: 30px; font-weight: 600; }
+  .steps { position: absolute; right: 110px; top: 300px; width: 560px; }
+  .step { display: flex; align-items: center; gap: 22px; padding: 24px 28px; margin-bottom: 18px; border-radius: 22px; background: #fff; box-shadow: 0 10px 30px rgba(11,21,48,.08); font-size: 30px; font-weight: 600; }
+  .dot { width: 46px; height: 46px; border-radius: 50%; background: #FDECEF; color: #EF5B6E; display: grid; place-items: center; font-weight: 800; font-size: 22px; transition: all .4s; }
+  .step.in .dot { background: #EF5B6E; color: #fff; }
+  /* safety */
+  .hazard { position: absolute; left: 230px; top: 330px; width: 380px; height: 340px; }
+  .pulse { animation: pulse 1.2s ease-in-out infinite; transform-origin: 50% 60%; }
+  @keyframes pulse { 50% { transform: scale(1.06); } }
+  .check { display: flex; align-items: center; gap: 22px; padding: 24px 28px; margin-bottom: 18px; border-radius: 22px; background: #fff; box-shadow: 0 10px 30px rgba(11,21,48,.08); font-size: 32px; font-weight: 600; }
+  .tick { width: 46px; height: 46px; border-radius: 12px; border: 3px solid #D4DAE8; display: grid; place-items: center; color: transparent; font-size: 28px; font-weight: 900; transition: all .35s; }
+  .check.in .tick { background: #0E9F76; border-color: #0E9F76; color: #fff; }
+  /* values */
+  .cards { position: absolute; left: 90px; right: 90px; top: 290px; display: flex; gap: 40px; }
+  .card { flex: 1; height: 420px; border-radius: 34px; padding: 44px; color: #fff; perspective: 800px; }
+  .card .ic { width: 96px; height: 96px; border-radius: 28px; background: rgba(255,255,255,.2); display: grid; place-items: center; margin-bottom: 40px; }
+  .card h3 { font-size: 46px; font-weight: 800; margin-bottom: 16px; }
+  .card p { font-size: 26px; line-height: 1.35; opacity: .92; }
+  .card.pop { transform: translateY(60px) rotateX(18deg); }
+  .card.pop.in { transform: none; }
+  /* quiz */
+  .quiz { position: absolute; left: 90px; top: 280px; width: 820px; padding: 44px; border-radius: 34px; background: #fff; box-shadow: 0 18px 50px rgba(11,21,48,.1); }
+  .quiz .q { font-size: 34px; font-weight: 700; margin-bottom: 30px; line-height: 1.3; }
+  .opt { padding: 22px 26px; border-radius: 18px; border: 2px solid #E3E7F2; font-size: 28px; margin-bottom: 14px; transition: all .4s; }
+  .opt.right.in { background: #E4F7EF; border-color: #0E9F76; color: #0B6B50; font-weight: 700; }
+  .cert { position: absolute; right: 110px; top: 250px; width: 520px; height: 520px; border-radius: 40px; background: linear-gradient(135deg, #1D4ED8, #6E56CF); color: #fff; text-align: center; padding-top: 70px; }
+  .medal { width: 170px; height: 170px; margin: 0 auto 30px; border-radius: 50%; background: #FFC94D; display: grid; place-items: center; box-shadow: 0 0 0 14px rgba(255,201,77,.3); }
+  .cert h4 { font-size: 44px; font-weight: 800; }
+  .cert p { font-size: 26px; opacity: .85; margin-top: 10px; }
+  .confetti { position: absolute; width: 14px; height: 14px; border-radius: 3px; opacity: 0; }
+  .confetti.in { animation: fall 1.6s ease-out forwards; }
+  @keyframes fall { 0% { opacity: 1; transform: translate(0,0) rotate(0); } 100% { opacity: 0; transform: translate(var(--x), var(--y)) rotate(320deg); } }
+  .brand { position: absolute; right: 90px; bottom: 90px; font-weight: 800; font-size: 26px; letter-spacing: 3px; color: #0B1530; opacity: .55; }
+  .bar { position: absolute; left: 90px; right: 90px; bottom: 60px; height: 8px; border-radius: 4px; background: #E3E7F2; overflow: hidden; }
+  .bar i { display: block; height: 100%; width: 0; background: linear-gradient(90deg, #EF5B6E, #6E56CF); }
+</style></head>
+<body>
+<!-- 1 POSH -->
+<section class="scene" id="s1">
+  <div class="tag">POSH training</div><div class="h">Respect at work</div>
+  <div class="desk" style="left:140px;top:640px;width:620px"></div>
+  <div class="person" style="left:200px;top:380px"><div class="head" style="background:#8C5A3C"></div><div class="body" style="background:#1D4ED8"></div></div>
+  <div class="person" style="left:520px;top:380px"><div class="head" style="background:#C98B62"></div><div class="body" style="background:#EF5B6E"></div></div>
+  <div class="bubble pop" id="b1" style="left:430px;top:270px">That made me uncomfortable.</div>
+  <div class="steps">
+    <div class="step pop" id="p1"><span class="dot">1</span>Speak up, or tell someone</div>
+    <div class="step pop" id="p2"><span class="dot">2</span>Report to the Internal Committee</div>
+    <div class="step pop" id="p3"><span class="dot">3</span>A fair, private inquiry</div>
+  </div>
+</section>
+<!-- 2 Safety -->
+<section class="scene" id="s2">
+  <div class="tag" style="background:#F2A007">Safety guidelines</div><div class="h">Safety first, every shift</div>
+  <svg class="hazard pulse" viewBox="0 0 380 340"><path d="M190 20 L360 320 H20 Z" fill="#FFC94D" stroke="#0B1530" stroke-width="14" stroke-linejoin="round"/><rect x="176" y="110" width="28" height="120" rx="14" fill="#0B1530"/><circle cx="190" cy="270" r="18" fill="#0B1530"/></svg>
+  <div class="steps" style="top:320px">
+    <div class="check pop" id="c1"><span class="tick">✓</span>Wear your safety gear</div>
+    <div class="check pop" id="c2"><span class="tick">✓</span>Keep fire exits clear</div>
+    <div class="check pop" id="c3"><span class="tick">✓</span>Report hazards at once</div>
+  </div>
+</section>
+<!-- 3 Values -->
+<section class="scene" id="s3">
+  <div class="tag" style="background:#6E56CF">Company values</div><div class="h">What we stand for</div>
+  <div class="cards">
+    <div class="card pop" id="v1" style="background:linear-gradient(160deg,#1D4ED8,#0E2A7A)"><div class="ic"><svg width="54" height="54" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg></div><h3>Integrity</h3><p>Do the right thing, even when no one is watching.</p></div>
+    <div class="card pop" id="v2" style="background:linear-gradient(160deg,#EF5B6E,#9C2340)"><div class="ic"><svg width="54" height="54" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5L18 18M6 18l2.5-2.5M15.5 8.5L18 6"/></svg></div><h3>Authenticity</h3><p>Say what you mean. Be who you are.</p></div>
+    <div class="card pop" id="v3" style="background:linear-gradient(160deg,#0E9F76,#085C45)"><div class="ic"><svg width="54" height="54" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5" fill="#fff"/></svg></div><h3>Accountability</h3><p>Own the outcome, and the fix.</p></div>
+  </div>
+</section>
+<!-- 4 Quiz + certificate -->
+<section class="scene" id="s4">
+  <div class="tag" style="background:#1D4ED8">Check and certify</div><div class="h">Learn it. Prove it.</div>
+  <div class="quiz pop" id="q">
+    <div class="q">A colleague's jokes make you uncomfortable. What should you do first?</div>
+    <div class="opt">Ignore it and hope it stops</div>
+    <div class="opt right" id="qa">Speak up, or report it to the Internal Committee</div>
+    <div class="opt">Post about it online</div>
+  </div>
+  <div class="cert pop" id="ct"><div class="medal"><svg width="90" height="90" viewBox="0 0 24 24" fill="none" stroke="#0B1530" stroke-width="2.4"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div><h4>Certificate earned</h4><p>POSH Awareness · Score 5/5</p></div>
+</section>
+<div class="bar"><i id="bar"></i></div>
+<div class="brand">KANTHAST CORPORATE</div>
+<script>
+  const $ = (id) => document.getElementById(id);
+  const at = (ms, fn) => setTimeout(fn, ms);
+  const on = (id) => $(id).classList.add("in");
+  const scene = (n) => document.querySelectorAll(".scene").forEach((s, i) => s.classList.toggle("on", i === n));
+  const T = 20000;
+  $("bar").animate([{ width: "0%" }, { width: "100%" }], { duration: T, easing: "linear", fill: "forwards" });
+  at(0, () => scene(0)); at(700, () => on("b1")); at(1600, () => on("p1")); at(2300, () => on("p2")); at(3000, () => on("p3"));
+  at(5000, () => scene(1)); at(5900, () => on("c1")); at(6700, () => on("c2")); at(7500, () => on("c3"));
+  at(10000, () => scene(2)); at(10600, () => on("v1")); at(11100, () => on("v2")); at(11600, () => on("v3"));
+  at(15000, () => scene(3)); at(15500, () => on("q")); at(16800, () => on("qa")); at(17500, () => {
+    on("ct");
+    const cert = $("ct").getBoundingClientRect();
+    for (let i = 0; i < 40; i++) {
+      const c = document.createElement("i"); c.className = "confetti";
+      c.style.left = cert.left + cert.width / 2 + "px"; c.style.top = cert.top + 120 + "px";
+      c.style.background = ["#EF5B6E", "#FFC94D", "#1D4ED8", "#0E9F76", "#6E56CF"][i % 5];
+      c.style.setProperty("--x", (Math.cos(i) * (150 + (i * 37) % 200)) + "px");
+      c.style.setProperty("--y", (Math.sin(i * 1.7) * 220 + 120) + "px");
+      document.body.appendChild(c); requestAnimationFrame(() => c.classList.add("in"));
+    }
+  });
+</script>
+</body></html>
