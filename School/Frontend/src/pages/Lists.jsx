@@ -202,7 +202,22 @@ export default function Lists() {
 
     const refs = sectionRefs.current;
     Object.values(refs).forEach((el) => { if (el) obs.observe(el); });
-    return () => obs.disconnect();
+
+    // The last chapter is too short to reach the band above, so mark it active once scrolled to the end.
+    const ownScroll = scrollsItself(container);
+    const scroller = ownScroll ? container : window;
+    const onScroll = () => {
+      const el = ownScroll ? container : document.documentElement;
+      if (el.scrollHeight - el.scrollTop - el.clientHeight > 4) return;
+      const ids = Object.keys(sectionRefs.current).filter((k) => sectionRefs.current[k]);
+      const lastId = activeModule.sections.map((s) => s.id).filter((id) => ids.includes(id)).pop();
+      if (lastId) setActiveSection(lastId);
+    };
+    scroller.addEventListener("scroll", onScroll, { passive: true });
+    return () => {
+      obs.disconnect();
+      scroller.removeEventListener("scroll", onScroll);
+    };
   }, [activeModule, searching]);
 
   // Brings a chapter heading to the top of whatever is scrolling.
