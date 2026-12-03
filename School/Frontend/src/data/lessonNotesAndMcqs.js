@@ -1,5 +1,6 @@
 // Auto-extracted from Course-Content/source animated scripts for all live/manifest lessons.
-import { getCheckpointMcq } from './lectureCheckpointMcq';
+import { getCheckpointMcq, shuffleMcq } from './lectureCheckpointMcq';
+import { LESSON_SECOND_MCQS } from './lessonSecondMcq';
 
 export const LESSON_SCRIPT_NOTES = {
   "c10-english-ch01-t01": {
@@ -140,7 +141,7 @@ export const LESSON_SCRIPT_NOTES = {
     "subject": "Information Technology",
     "classLabel": "Class 10",
     "keyPoints": [
-      "s cycle-cart. Points appear:",
+      "An entrepreneur spots a need and builds a business to meet it",
       "Functions: decide, manage, divide income, take risk, innovate",
       "Career stages: Enter → Survive → Grow"
     ],
@@ -513,7 +514,7 @@ export const LESSON_SCRIPT_NOTES = {
     "subject": "English",
     "classLabel": "Class 9",
     "keyPoints": [
-      "s tidy room. Points appear:",
+      "Command: said → ordered / requested / advised",
       "Command: to + verb; negative: not to + verb",
       "Drop please; change pronouns"
     ],
@@ -537,7 +538,7 @@ export const LESSON_SCRIPT_NOTES = {
     "subject": "English",
     "classLabel": "Class 9",
     "keyPoints": [
-      "s notebook. Points appear:",
+      "Question: said → asked; no question mark",
       "Yes/No: if or whether; Wh-: keep the wh-word",
       "Statement word order: subject before verb"
     ],
@@ -703,52 +704,16 @@ export const LESSON_SCRIPT_NOTES = {
   }
 };
 
-function buildSecondMcq(entry, title, module) {
-  if (entry?.boardTip) {
-    const cleanTip =
-      entry.boardTip.charAt(0).toUpperCase() + entry.boardTip.slice(1);
-    return {
-      stem: `Exam & Board Application (${entry.title}): Which takeaway should you verify first when solving a question on this topic?`,
-      options: [
-        cleanTip,
-        "Skip checking the context or conditions and pick the longest option",
-        "Assume exceptions never apply in board-level problems",
-        "Memorize surface wording without checking the underlying rule",
-      ],
-      correctIndex: 0,
-      explanation: `Board Tip from the lecture: ${cleanTip}`,
-    };
-  }
-
-  const kp = entry?.keyPoints?.[0];
-  if (kp) {
-    return {
-      stem: `Core Concept Check (${entry.title}): Which statement accurately summarizes a key takeaway from this video?`,
-      options: [
-        kp,
-        `This rule applies only outside ${entry.subject || module || "this chapter"}`,
-        "None of the core steps need to be verified in sequence",
-        "Opposite results occur under standard conditions",
-      ],
-      correctIndex: 0,
-      explanation: `Key takeaway from ${entry.title}: ${kp}`,
-    };
-  }
-
-  return null;
-}
-
 export function getLessonNotesAndMcqs({ videoId = "", title = "", section = "", module = "" } = {}) {
   const idKey = String(videoId || "").trim();
   const entry = idKey ? LESSON_SCRIPT_NOTES[idKey] : null;
   const primaryMcq = getCheckpointMcq({ videoId: idKey, title, section, module });
-  const secondMcq = buildSecondMcq(entry, title, module);
+  const secondMcq = LESSON_SECOND_MCQS[idKey] ? shuffleMcq(LESSON_SECOND_MCQS[idKey], `${idKey}:2`) : null;
 
   const keyPoints = entry?.keyPoints?.length
     ? entry.keyPoints
     : [
         `Focus on the core mechanism behind ${title || "this topic"} in ${section || module || "this chapter"}.`,
-        primaryMcq.explanation,
         "Review solved examples step by step before attempting timed practice.",
       ];
 
@@ -759,6 +724,6 @@ export function getLessonNotesAndMcqs({ videoId = "", title = "", section = "", 
     classLabel: entry?.classLabel || "",
     keyPoints,
     boardTip: entry?.boardTip || "",
-    mcqs: secondMcq ? [primaryMcq, secondMcq] : [primaryMcq],
+    mcqs: [primaryMcq, secondMcq].filter(Boolean),
   };
 }

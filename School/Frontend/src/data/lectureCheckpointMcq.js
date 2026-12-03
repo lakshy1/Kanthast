@@ -73,15 +73,15 @@ const REPORTED_QUESTIONS_MCQ = {
 };
 
 const GAP_FILLING_MCQ = {
-  stem: "Before transforming or editing a sentence in a gap-filling exercise, what should you check first?",
+  stem: "Fill in the blank: 'Neither the captain nor the players ___ happy with the result.'",
   options: [
-    "Only the punctuation at the end",
-    "The tense, subject number, and surrounding context clue",
-    "Replace every verb with passive voice",
-    "Only look at the first word of the passage",
+    "were",
+    "was",
+    "is",
+    "has been"
   ],
-  correctIndex: 1,
-  explanation: "Context determines tense consistency, pronoun reference, prepositions, and subject-verb agreement across the whole sentence.",
+  correctIndex: 0,
+  explanation: "With neither…nor, the verb agrees with the nearer subject, 'the players', which is plural. Find the clue before choosing.",
 };
 
 const EXACT_LESSON_MCQS = {
@@ -107,54 +107,59 @@ const EXACT_LESSON_MCQS = {
 
   // Class 10 Information Technology (Employability Skills)
   "c10-information-technology-ch01-t01": {
-    stem: "Which element completes the communication cycle so the sender knows the message was understood accurately?",
-    options: ["Noise", "Encoding", "Feedback", "Channel"],
-    correctIndex: 2,
-    explanation: "Feedback is the receiver's response back to the sender, confirming whether the message was understood as intended.",
+    stem: "Which element completes the communication cycle so the sender knows the message was understood?",
+    options: [
+      "Feedback",
+      "Encoding",
+      "Channel",
+      "Noise"
+    ],
+    correctIndex: 0,
+    explanation: "Feedback is the receiver's response to the sender. It confirms whether the message was understood as intended.",
   },
   "c10-information-technology-ch01-t02": {
-    stem: "In self-management, which approach best describes SMART goal setting?",
+    stem: "In the ABC model of self-management, what does B stand for?",
     options: [
-      "Simple, Minimal, Abstract, Random, Timely",
-      "Specific, Measurable, Achievable, Realistic, Time-bound",
-      "Short, Mechanical, Automatic, Rigid, Technical",
-      "Slow, Manual, Active, Reliable, Tactical",
+      "Beliefs",
+      "Behaviour",
+      "Balance",
+      "Barriers"
     ],
-    correctIndex: 1,
-    explanation: "SMART goals are Specific, Measurable, Achievable, Realistic, and Time-bound so progress can be tracked clearly.",
+    correctIndex: 0,
+    explanation: "ABC is Adversity, Beliefs, Consequences: how we interpret a setback (our beliefs) shapes what happens next.",
   },
   "c10-information-technology-ch01-t03": {
-    stem: "Why should regular backups and strong passwords be maintained as basic ICT hygiene?",
+    stem: "Which of these protects a computer from unauthorised access over a network?",
     options: [
-      "They permanently increase monitor refresh rates",
-      "They protect personal data from accidental loss and unauthorized access",
-      "They turn an offline computer into an internet server",
-      "They disable the operating system firewall",
+      "Firewall",
+      "Disk defragmenter",
+      "Screen saver",
+      "Recycle bin"
     ],
-    correctIndex: 1,
-    explanation: "Strong unique passwords block unauthorized access while backups ensure data recovery after hardware failure or malware.",
+    correctIndex: 0,
+    explanation: "A firewall filters network traffic and blocks unauthorised access. The others are maintenance or display tools.",
   },
   "c10-information-technology-ch01-t04": {
-    stem: "Which quality distinguishes an entrepreneur when identifying a business opportunity?",
+    stem: "Which of these is a function of an entrepreneur?",
     options: [
-      "Avoiding all calculated risks and waiting for instructions",
-      "Spotting an unmet customer need and organizing resources innovatively",
-      "Copying existing prices without checking market demand",
-      "Ignoring customer feedback after launch",
+      "Taking risks and making decisions for the business",
+      "Following fixed instructions from a manager",
+      "Earning a guaranteed monthly salary",
+      "Avoiding new ideas to stay safe"
     ],
-    correctIndex: 1,
-    explanation: "Entrepreneurs identify societal/market problems, innovate solutions, and take calculated risks to create value.",
+    correctIndex: 0,
+    explanation: "Entrepreneurs decide, manage, divide income, take risks and innovate. A guaranteed salary describes an employee.",
   },
   "c10-information-technology-ch01-t05": {
-    stem: "What is the primary focus of 'Green Skills' in sustainable development?",
+    stem: "What does sustainable development mean?",
     options: [
-      "Maximizing single-use plastic production",
-      "Reducing environmental impact through conservation, clean energy, and waste reduction",
-      "Replacing all public transport with private fuel vehicles",
-      "Increasing thermal coal dependency",
+      "Meeting present needs without harming the ability of future generations to meet theirs",
+      "Using all natural resources as fast as possible for growth",
+      "Stopping all industrial development",
+      "Developing only cities and not villages"
     ],
-    correctIndex: 1,
-    explanation: "Green skills equip learners to protect ecosystems, conserve energy/water, and minimize pollution across jobs and daily life.",
+    correctIndex: 0,
+    explanation: "Sustainable development balances today's needs with protecting resources for the future.",
   },
 
   // Class 10 Mathematics (Real Numbers)
@@ -194,15 +199,15 @@ const EXACT_LESSON_MCQS = {
 
   // Class 10 Science (Chemical Reactions and Equations)
   "c10-science-ch01-t01": {
-    stem: "Which observation strongly indicates that a chemical reaction has taken place?",
+    stem: "Lead nitrate solution is mixed with potassium iodide solution. Which observation shows a chemical reaction?",
     options: [
-      "Only cutting a sheet of paper into halves",
-      "Evolution of a gas, precipitate formation, colour change, or temperature change",
-      "Melting an ice cube back into liquid water",
-      "Dissolving table salt gently without heat",
+      "A yellow precipitate of lead iodide forms",
+      "The solutions mix to a larger volume",
+      "The mixture becomes warmer than 100 °C",
+      "The solutions separate into two layers"
     ],
-    correctIndex: 1,
-    explanation: "Chemical changes form new substances, typically accompanied by gas evolution, precipitate formation, or heat/colour change.",
+    correctIndex: 0,
+    explanation: "Pb(NO₃)₂ + 2KI → PbI₂ + 2KNO₃. The yellow precipitate is a new substance, which is the sign of a chemical change.",
   },
   "c10-science-ch01-t02": {
     stem: "Why must every chemical equation be balanced?",
@@ -273,37 +278,37 @@ const EXACT_LESSON_MCQS = {
 
   // Class 8 English (Unit 1: Wit and Wisdom)
   "c8-english-ch01-t01": {
-    stem: "What central theme is highlighted in stories of 'Wit and Wisdom' like 'The Wit that Won Hearts'?",
+    stem: "How does Tenali restore peace between the king and queen?",
     options: [
-      "Physical force always solves conflicts better than thought",
-      "Calm intelligence, empathy, and quick thinking can win over stubborn opposition",
-      "Avoiding communication is the best leadership habit",
-      "Wealth alone decides who is wise",
+      "With a clever, witty remark that makes the king see his mistake",
+      "By ordering the guards to arrest the queen",
+      "By leaving the kingdom in protest",
+      "By giving the king expensive gifts"
     ],
-    correctIndex: 1,
-    explanation: "Wit paired with empathy resolves tension peacefully and wins trust where anger or force fails.",
+    correctIndex: 0,
+    explanation: "The story shows that wit, not anger, mends the quarrel.",
   },
   "c8-english-ch01-t02": {
-    stem: "In Reginald Arkell's poem 'A Concrete Example', what gentle irony does the poem highlight?",
+    stem: "Which poetic device is used in the title 'A Concrete Example'?",
     options: [
-      "A garden flourishes only on solid concrete slabs",
-      "A person can miss genuine natural beauty when overly rigid or literal-minded",
-      "Concrete is softer than soil for planting roses",
-      "Poetry cannot use wordplay",
+      "A pun",
+      "A simile",
+      "Alliteration",
+      "Personification"
     ],
-    correctIndex: 1,
-    explanation: "Arkell uses playful wordplay around 'concrete' vs living gardens to contrast rigid thinking with living nature.",
+    correctIndex: 0,
+    explanation: "'Concrete' means both a real example and the stony material of the rock garden. A word with two meanings at once is a pun.",
   },
   "c8-english-ch01-t03": {
-    stem: "How does 'Wisdom Paves the Way' show problem-solving in action?",
+    stem: "Why does the merchant first accuse the four friends?",
     options: [
-      "By ignoring every obstacle until it disappears",
-      "By observing carefully, thinking ahead, and finding a clever practical solution",
-      "By guessing blindly under pressure",
-      "By refusing advice from experienced elders",
+      "They describe his lost camel so exactly that he thinks they stole it",
+      "They are found riding his camel",
+      "They admit to taking the camel",
+      "The king tells him they are thieves"
     ],
-    correctIndex: 1,
-    explanation: "Careful observation and foresight turn seemingly impossible obstacles into solvable steps.",
+    correctIndex: 0,
+    explanation: "Their accurate description comes from reading clues, but the merchant mistakes it for proof of theft.",
   },
 
   // Class 8 Mathematics (A Square and A Cube)
@@ -387,37 +392,37 @@ const EXACT_LESSON_MCQS = {
 
   // Class 8 Science (Exploring the Investigative World of Science)
   "c8-science-ch01-t01": {
-    stem: "What turns everyday curiosity ('wonder') into a genuine scientific investigation?",
+    stem: "Which question can be answered by a scientific investigation?",
     options: [
-      "Memorizing textbook answers without testing",
-      "Asking testable questions, making careful observations, and checking evidence",
-      "Accepting the first guess without verifying",
-      "Avoiding experiments that might fail",
+      "Does a plant grow taller in sunlight than in shade?",
+      "Which colour is the most beautiful?",
+      "Is cricket better than football?",
+      "Should school start later?"
     ],
-    correctIndex: 1,
-    explanation: "Science progresses by turning curiosity into fair tests, careful measurement, and evidence-based reasoning.",
+    correctIndex: 0,
+    explanation: "A scientific question can be tested by observation and measurement. The others ask for opinions.",
   },
   "c8-science-ch01-t02": {
-    stem: "During a fair scientific experiment, why do we change only one variable at a time?",
+    stem: "In a fair test, why do we change only one variable at a time?",
     options: [
-      "To make the experiment take longer",
-      "So we know which specific factor caused the observed change",
-      "Because equipment can only measure one thing per day",
-      "To avoid recording measurements",
+      "So we know which factor caused the change",
+      "So the experiment finishes faster",
+      "So we need fewer measurements",
+      "So the result always comes out positive"
     ],
-    correctIndex: 1,
-    explanation: "Controlling other variables ensures that any measured effect can be confidently linked to the factor you tested.",
+    correctIndex: 0,
+    explanation: "Keeping everything else fixed means any change in the result can be linked to the one factor we changed.",
   },
   "c8-science-ch01-t03": {
-    stem: "In the 'Puffing Puri' investigation, what physical change causes the flattened dough disc to puff up in hot oil?",
+    stem: "Why does a puri puff up in hot oil?",
     options: [
-      "Dough turns into solid metal",
-      "Trapped moisture flashes into steam and expands rapidly inside the sealed dough layers",
-      "Oil dissolves the flour completely",
-      "Gravity pulls the top layer upward",
+      "Water in the dough turns to steam and pushes the layers apart",
+      "Oil seeps in and inflates the dough",
+      "The flour melts and expands like a balloon",
+      "Air from outside is sucked into the dough"
     ],
-    correctIndex: 1,
-    explanation: "Heat converts water inside the dough into steam, whose rapid expansion pushes the upper and lower layers apart.",
+    correctIndex: 0,
+    explanation: "Heat turns water trapped in the dough into steam. Steam takes up much more space, so the puri swells.",
   },
 
   // Class 9 Mathematics (Number Systems)
@@ -515,28 +520,32 @@ const EXACT_LESSON_MCQS = {
     explanation: "Higher humidity means the air already holds more water vapour, slowing further evaporation.",
   },
   "c9-science-ch01-t07": {
-    stem: "Why do we wear cotton clothes in summer and feel cool when sweat evaporates?",
+    stem: "Why do we feel cool when sweat evaporates from our skin?",
     options: [
-      "Cotton generates cold air chemically",
-      "Evaporating sweat absorbs latent heat from our skin, cooling the body",
-      "Sweat raises body temperature above 45 °C",
-      "Cotton blocks all air circulation",
+      "Evaporating sweat takes heat (latent heat) from our skin",
+      "Sweat is colder than the air around us",
+      "Sweat blocks the sun's heat from reaching the skin",
+      "Sweat reacts with air to produce cold"
     ],
-    correctIndex: 1,
-    explanation: "High-energy liquid particles escape as vapour by absorbing latent heat of vaporisation from your skin, leaving it cooler.",
+    correctIndex: 0,
+    explanation: "Evaporation needs energy. Sweat takes that energy from the skin as latent heat of vaporisation, so the skin cools.",
   },
 };
 
 const TOPIC_MCQS = [
   {
     keywords: ["photosynthesis", "chloroplast", "autotrophic", "nutrition in plants"],
+    subject: "Science",
+    minClass: 7,
     stem: "Which organelle inside plant cells captures sunlight to drive photosynthesis?",
     options: ["Mitochondria", "Chloroplast", "Ribosome", "Golgi apparatus"],
     correctIndex: 1,
     explanation: "Chloroplasts contain chlorophyll, which absorbs light energy to convert CO₂ and water into glucose and oxygen.",
   },
   {
-    keywords: ["chlorophyll", "pigment", "stomata", "guard cell"],
+    keywords: ["chlorophyll", "stomata", "guard cell"],
+    subject: "Science",
+    minClass: 7,
     stem: "Why do leaves primarily appear green in healthy plants?",
     options: [
       "Chlorophyll absorbs green light completely",
@@ -548,7 +557,9 @@ const TOPIC_MCQS = [
     explanation: "Chlorophyll absorbs red and blue wavelengths strongly for photosynthesis and reflects green light to our eyes.",
   },
   {
-    keywords: ["bacteria", "microorganism", "microbe", "pathogen"],
+    keywords: ["bacteria", "microorganism", "microorganisms", "microbe", "microbes", "pathogen"],
+    subject: "Science",
+    minClass: 8,
     stem: "Which structure distinguishes bacterial (prokaryotic) cells from plant and animal (eukaryotic) cells?",
     options: [
       "Presence of a cell membrane",
@@ -560,21 +571,27 @@ const TOPIC_MCQS = [
     explanation: "Bacteria are prokaryotes — their genetic material sits in a nucleoid region without a nuclear membrane.",
   },
   {
-    keywords: ["acid", "base", "ph", "neutralisation", "litmus"],
+    keywords: ["indicators", "ph scale", "litmus"],
+    subject: "Science",
+    minClass: 10,
     stem: "A solution turns red litmus paper blue and has a pH greater than 7. What does this tell you?",
     options: ["It is strongly acidic", "It is basic (alkaline)", "It is pure neutral water", "It contains excess H⁺ ions"],
     correctIndex: 1,
     explanation: "Bases turn red litmus blue and have pH values above 7 (excess OH⁻ ions).",
   },
   {
-    keywords: ["electricity", "ohm", "resistance", "current", "potential difference", "circuit"],
+    keywords: ["ohm", "ohm's law", "resistance", "resistors", "potential difference"],
+    subject: "Science",
+    minClass: 10,
     stem: "At constant temperature, if the potential difference across a metallic resistor doubles, what happens to the current?",
     options: ["It becomes half", "It stays the same", "It doubles", "It becomes four times"],
     correctIndex: 2,
     explanation: "By Ohm's Law (V = IR), current I is directly proportional to voltage V when resistance R is constant.",
   },
   {
-    keywords: ["magnetic", "electromagnet", "fleming", "solenoid", "motor"],
+    keywords: ["solenoid"],
+    subject: "Science",
+    minClass: 10,
     stem: "How do the magnetic field lines inside a current-carrying long straight solenoid behave?",
     options: [
       "They converge to zero at the center",
@@ -586,35 +603,45 @@ const TOPIC_MCQS = [
     explanation: "Inside a solenoid, field lines are parallel and equally spaced, meaning the magnetic field is uniform throughout.",
   },
   {
-    keywords: ["light", "reflection", "refraction", "mirror", "lens", "focal"],
+    keywords: ["refraction of light and its laws", "refractive index"],
+    subject: "Science",
+    minClass: 10,
     stem: "When a light ray travels from air into glass (optically denser medium) obliquely, how does it bend?",
     options: ["Away from the normal", "Towards the normal", "It reflects 180° backwards", "It passes straight without deviation"],
     correctIndex: 1,
     explanation: "Entering a denser medium slows light down, bending the ray towards the normal.",
   },
   {
-    keywords: ["human eye", "myopia", "hypermetropia", "dispersion", "prism"],
+    keywords: ["myopia", "hypermetropia", "defects of vision"],
+    subject: "Science",
+    minClass: 10,
     stem: "Which lens is prescribed to correct myopia (nearsightedness)?",
     options: ["Convex (converging) lens", "Concave (diverging) lens", "Cylindrical lens only", "Plane glass plate"],
     correctIndex: 1,
     explanation: "In myopia, distant objects focus in front of the retina; a concave lens diverges light so it focuses cleanly on the retina.",
   },
   {
-    keywords: ["life process", "respiration", "heart", "nephron", "digestion", "circulation"],
+    keywords: ["heart", "double circulation", "transportation in human beings"],
+    subject: "Science",
+    minClass: 10,
     stem: "Which chambers of the human heart pump blood out into the systemic and pulmonary arteries?",
     options: ["Left and right atria", "Left and right ventricles", "Right atrium and vena cava", "Pulmonary veins only"],
     correctIndex: 1,
     explanation: "Atria receive blood, while thick-walled ventricles pump blood out — right to the lungs, left to the whole body.",
   },
   {
-    keywords: ["heredity", "mendel", "gene", "chromosome", "dna", "evolution"],
+    keywords: ["heredity", "mendel", "inheritance"],
+    subject: "Science",
+    minClass: 10,
     stem: "In Mendel's monohybrid cross between tall (TT) and short (tt) pea plants, what is the F₁ generation phenotype?",
     options: ["All short plants", "Half tall, half short", "All tall plants (Tt)", "Medium-height blended plants"],
     correctIndex: 2,
     explanation: "Because tall (T) is dominant over short (t), all F₁ heterozygous (Tt) offspring express the tall trait.",
   },
   {
-    keywords: ["triangle", "similarity", "congruence", "pythagoras", "bpt", "thales"],
+    keywords: ["similar triangles", "similarity", "basic proportionality", "bpt", "thales"],
+    subject: "Mathematics",
+    minClass: 10,
     stem: "If a line is drawn parallel to one side of a triangle intersecting the other two sides, it divides them:",
     options: [
       "Into unequal random segments",
@@ -626,21 +653,27 @@ const TOPIC_MCQS = [
     explanation: "Thales' / Basic Proportionality Theorem states that a line parallel to one side divides the other two sides in equal ratio.",
   },
   {
-    keywords: ["trigonometry", "sin", "cos", "tan", "angle", "elevation"],
+    keywords: ["trigonometric identities"],
+    subject: "Mathematics",
+    minClass: 10,
     stem: "For any acute angle θ, what does sin²θ + cos²θ always equal?",
     options: ["0", "1", "tan θ", "2"],
     correctIndex: 1,
     explanation: "sin²θ + cos²θ = 1 is the fundamental Pythagorean trigonometric identity.",
   },
   {
-    keywords: ["quadratic", "polynomial", "discriminant", "roots", "zeroes"],
+    keywords: ["discriminant", "nature of roots"],
+    subject: "Mathematics",
+    minClass: 10,
     stem: "When the discriminant (b² − 4ac) of a quadratic equation is zero, what is true about its roots?",
     options: ["Two distinct real roots", "Two equal real roots", "No real roots", "One root is always zero"],
     correctIndex: 1,
     explanation: "When b² − 4ac = 0, the quadratic formula collapses to −b / (2a), giving two equal real roots.",
   },
   {
-    keywords: ["nationalism", "gandhi", "federalism", "democracy", "constitution", "french revolution"],
+    keywords: ["federalism", "federal"],
+    subject: "Social Science",
+    minClass: 10,
     stem: "What is the core principle of federalism in governance?",
     options: [
       "All power sits exclusively with one central authority",
@@ -652,21 +685,27 @@ const TOPIC_MCQS = [
     explanation: "Federalism divides legislative and administrative powers between national and regional/state governments.",
   },
   {
-    keywords: ["force", "pressure", "friction", "motion", "inertia", "newton", "gravitation"],
+    keywords: ["inertia", "first law of motion"],
+    subject: "Science",
+    minClass: 9,
     stem: "According to Newton's First Law, an object resists any change in its state of rest or uniform motion because of:",
     options: ["Friction", "Inertia", "Gravity", "Momentum loss"],
     correctIndex: 1,
     explanation: "Inertia is the natural tendency of an object to keep doing what it is already doing unless acted upon by a net external force.",
   },
   {
-    keywords: ["sound", "wave", "frequency", "decibel", "echo"],
+    keywords: ["pitch", "frequency"],
+    subject: "Science",
+    minClass: 8,
     stem: "Which property of a sound wave determines how high or low its pitch sounds to the human ear?",
     options: ["Amplitude", "Frequency", "Speed in air", "Wavelength color"],
     correctIndex: 1,
     explanation: "Higher frequency means more vibrations per second, producing a higher-pitched sound; amplitude determines loudness.",
   },
   {
-    keywords: ["atom", "molecule", "mole", "atomic", "electron", "proton"],
+    keywords: ["charged particles", "subatomic"],
+    subject: "Science",
+    minClass: 9,
     stem: "Which subatomic particle carries a negative charge and orbits outside the atomic nucleus?",
     options: ["Proton", "Neutron", "Electron", "Positron"],
     correctIndex: 2,
@@ -674,38 +713,39 @@ const TOPIC_MCQS = [
   },
 ];
 
+// Class number from ids like "c9-science-…" or "school-7-…".
+const classOf = (videoId) => Number((/^(?:c|school-)(\d+)/.exec(videoId) || [])[1]) || 0;
+const hasWord = (text, word) =>
+  new RegExp(`(^|[^a-z0-9])${word.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}([^a-z0-9]|$)`).test(text);
+
+// Stable per-lesson shuffle so the answer is not always in the same slot.
+export function shuffleMcq(mcq, seedText) {
+  let seed = 0;
+  for (const ch of seedText) seed = (seed * 31 + ch.charCodeAt(0)) >>> 0;
+  const rand = () => ((seed = (seed * 1664525 + 1013904223) >>> 0) / 2 ** 32);
+  const order = mcq.options.map((_, i) => i);
+  for (let i = order.length - 1; i > 0; i -= 1) {
+    const j = Math.floor(rand() * (i + 1));
+    [order[i], order[j]] = [order[j], order[i]];
+  }
+  return { ...mcq, options: order.map((i) => mcq.options[i]), correctIndex: order.indexOf(mcq.correctIndex) };
+}
+
+// Returns null when no question genuinely fits the lesson: better none than a wrong one.
   export function getCheckpointMcq({ videoId = "", title = "", section = "", module = "" } = {}) {
     const idKey = String(videoId || "").trim();
     if (idKey && EXACT_LESSON_MCQS[idKey]) {
-      return {
-        ...EXACT_LESSON_MCQS[idKey],
-        topicLabel: title || section || module || "Concept Check",
-      };
+      return shuffleMcq(
+        { ...EXACT_LESSON_MCQS[idKey], topicLabel: title || section || module || "Concept Check" },
+        `${idKey}:1`
+      );
     }
 
-    const haystack = `${title} ${section} ${module}`.toLowerCase();
-    for (const item of TOPIC_MCQS) {
-      if (item.keywords.some((kw) => haystack.includes(kw.toLowerCase()))) {
-        return {
-          ...item,
-          topicLabel: title || section || module || "Concept Check",
-        };
-      }
-    }
-
-    const cleanTopic = (title || section || module || "this concept").trim();
-    const cleanSubject = (module || section || "this chapter").trim();
-
-    return {
-      topicLabel: cleanTopic,
-      stem: `Which approach best demonstrates mastery of "${cleanTopic}" from ${cleanSubject}?`,
-      options: [
-        `Memorizing isolated definitions without linking them to ${cleanSubject} principles`,
-        `Connecting the core mechanism of ${cleanTopic} to why each step works in practice`,
-        "Skipping foundational examples and jumping straight to unrelated formulas",
-        "Assuming exceptions never depend on underlying conditions",
-      ],
-      correctIndex: 1,
-      explanation: `True mastery of ${cleanTopic} comes from understanding the core principle and how it applies step-by-step in ${cleanSubject}.`,
-    };
+    const haystack = String(title).toLowerCase(); // title only: the chapter name would match every lesson in it
+    const cls = classOf(idKey);
+    const subject = String(module || "").trim();
+    const item = TOPIC_MCQS.find(
+      (t) => t.subject === subject && cls >= t.minClass && t.keywords.some((kw) => hasWord(haystack, kw))
+    );
+    return item ? shuffleMcq({ ...item, topicLabel: title || section || module || "Concept Check" }, `${idKey}:1`) : null;
   }

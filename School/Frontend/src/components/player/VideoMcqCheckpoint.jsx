@@ -268,7 +268,7 @@ export default function VideoMcqCheckpoint({ open, mcq, onClose, onRewatch }) {
   if (!mcq) return null;
   return (
     <AnimatePresence>
-      {open ? (
+      {open && mcq ? (
         <VideoMcqCard
           key={mcq.stem}
           mcq={mcq}

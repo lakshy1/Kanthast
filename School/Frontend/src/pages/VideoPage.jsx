@@ -824,15 +824,17 @@ function LecturePage() {
     module: subjectName,
   });
 
+  const hasCheckpointMcq = Boolean(checkpointMcq);
+
   const maybeTriggerMcq = useCallback((el) => {
-    if (!el || !el.duration || mcqTriggeredRef.current) return;
+    if (!hasCheckpointMcq || !el || !el.duration || mcqTriggeredRef.current) return;
     const remaining = el.duration - el.currentTime;
     if (el.duration > 12 && remaining <= 10 && remaining > 0) {
       mcqTriggeredRef.current = true;
       el.pause?.();
       setMcqOpenVideoId(data.videoId || "__active__");
     }
-  }, [data.videoId]);
+  }, [hasCheckpointMcq, data.videoId]);
 
   const handleCloseMcq = useCallback(() => {
     setMcqOpenVideoId(null);

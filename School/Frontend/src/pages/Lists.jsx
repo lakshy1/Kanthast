@@ -24,6 +24,7 @@ import { slidePanel } from "../utils/slideTabs";
 import Dropdown from "../components/app/Dropdown";
 import { lookFor } from "../utils/subjectLooks";
 import LessonNotesModal from "../components/ui/LessonNotesModal";
+import { getLessonNotesAndMcqs } from "../data/lessonNotesAndMcqs";
 import { chapterNoFor, hasBoardQuestions } from "../utils/boardQuestions";
 
 // Auto-generated school lecture titles all end in "... {chapter name}" (see
@@ -343,6 +344,7 @@ export default function Lists() {
             </div>
           </div>
           <div className="relative z-10 flex items-center gap-1.5 md:gap-2 shrink-0">
+            {getLessonNotesAndMcqs({ videoId: lecture.videoId, title: lecture.title, section: sec.title, module: moduleName }).mcqs.length > 0 && (
             <ActionButton
               label="MCQ"
               ariaLabel={withState("Practice MCQs for", access.notesLocked)}
@@ -359,6 +361,7 @@ export default function Lists() {
               }
               onLockedClick={() => navigate(access.lockedTarget)}
             />
+            )}
             <ActionButton
               label="Notes"
               ariaLabel={withState("Notes for", access.notesLocked)}
