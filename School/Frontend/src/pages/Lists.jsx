@@ -220,6 +220,18 @@ export default function Lists() {
     };
   }, [activeModule, searching]);
 
+  // Keeps the highlighted chapter in view in the left index, scrolling only that list.
+  const indexRef = useRef(null);
+  useEffect(() => {
+    const list = indexRef.current;
+    const btn = list?.querySelector('[aria-current="true"]');
+    if (!btn || list.scrollHeight <= list.clientHeight) return;
+    const top = btn.getBoundingClientRect().top - list.getBoundingClientRect().top + list.scrollTop;
+    if (top < list.scrollTop || top + btn.offsetHeight > list.scrollTop + list.clientHeight) {
+      list.scrollTo({ top: top - (list.clientHeight - btn.offsetHeight) / 2, behavior: "smooth" });
+    }
+  }, [activeSection]);
+
   // Brings a chapter heading to the top of whatever is scrolling.
   const jumpTo = (sectionId) => {
     const target = sectionRefs.current[sectionId];
@@ -490,7 +502,7 @@ export default function Lists() {
         <div className="lib-panes">
           <nav aria-label="Chapters" className="kb-card lib-index">
             <p>Chapters</p>
-            <ol data-liquid="">
+            <ol ref={indexRef} data-liquid="">
               {activeModule.sections.map((sec, index) => (
                 <li key={`jump-${sec.id}`}>
                   <button type="button" onClick={() => jumpTo(sec.id)} aria-current={activeSection === sec.id ? "true" : undefined}>
