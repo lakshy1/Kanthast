@@ -5,7 +5,7 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import { useQuery } from "@tanstack/react-query";
  
 import { motion, AnimatePresence } from "framer-motion";
-import { FaRegFileAlt, FaPlay, FaChevronRight, FaLock, FaThList, FaTimes, FaChevronDown, FaSearch, FaClock } from "react-icons/fa";
+import { FaRegFileAlt, FaQuestionCircle, FaPlay, FaChevronRight, FaLock, FaThList, FaTimes, FaChevronDown, FaSearch, FaClock } from "react-icons/fa";
 import { Link, useNavigate, useSearchParams } from "react-router-dom";
 import { getProfile } from "../utils/authApi";
 import { useAppSettings } from "../utils/settings";
@@ -344,6 +344,22 @@ export default function Lists() {
           </div>
           <div className="relative z-10 flex items-center gap-1.5 md:gap-2 shrink-0">
             <ActionButton
+              label="MCQ"
+              ariaLabel={withState("Practice MCQs for", access.notesLocked)}
+              icon={<FaQuestionCircle />}
+              locked={access.notesLocked}
+              lockedMessage={access.lockedMessage}
+              onClick={() =>
+                setActiveNotesContext({
+                  lecture,
+                  moduleName,
+                  sectionName: sec.title,
+                  tab: "mcq",
+                })
+              }
+              onLockedClick={() => navigate(access.lockedTarget)}
+            />
+            <ActionButton
               label="Notes"
               ariaLabel={withState("Notes for", access.notesLocked)}
               icon={<FaRegFileAlt />}
@@ -599,6 +615,7 @@ export default function Lists() {
         lecture={activeNotesContext?.lecture}
         moduleName={activeNotesContext?.moduleName}
         sectionName={activeNotesContext?.sectionName}
+        initialTab={activeNotesContext?.tab}
         onWatchVideo={() => {
           if (!activeNotesContext) return;
           const { moduleName, sectionName, lecture } = activeNotesContext;

@@ -15,7 +15,7 @@ import { getLessonNotesAndMcqs } from "../../data/lessonNotesAndMcqs";
 
 const LETTERS = ["A", "B", "C", "D"];
 
-function NotesContent({ lecture, moduleName, sectionName, onWatchVideo, onClose }) {
+function NotesContent({ lecture, moduleName, sectionName, initialTab, onWatchVideo, onClose }) {
   const reduce = useReducedMotion();
   const data = getLessonNotesAndMcqs({
     videoId: lecture.videoId,
@@ -24,7 +24,7 @@ function NotesContent({ lecture, moduleName, sectionName, onWatchVideo, onClose 
     module: moduleName,
   });
 
-  const [tab, setTab] = useState("notes"); // "notes" | "mcq"
+  const tab = initialTab; // "notes" | "mcq", chosen by the row icon
   const [copied, setCopied] = useState(false);
   const [checkedPoints, setCheckedPoints] = useState(() => {
     try {
@@ -148,39 +148,6 @@ function NotesContent({ lecture, moduleName, sectionName, onWatchVideo, onClose 
           </button>
         </div>
 
-        {/* Tab Bar */}
-        <div data-liquid="" data-panel=".notes-body" role="group" aria-label="Notes views" className="lq-brand flex items-center gap-2 border-b border-line bg-surface-sunken/60 px-5 py-2.5 sm:px-6 [--lq-radius:10px]">
-          <button
-            type="button"
-            onClick={() => setTab("notes")}
-            aria-pressed={tab === "notes"}
-            className={`min-h-touch rounded-control px-4 text-xs sm:text-sm font-bold transition-all ${
-              tab === "notes"
-                ? "bg-brand text-brand-fg shadow-e1"
-                : "text-ink-muted hover:bg-surface hover:text-ink"
-            }`}
-          >
-            Key Points ({data.keyPoints.length})
-          </button>
-          <button
-            type="button"
-            onClick={() => setTab("mcq")}
-            aria-pressed={tab === "mcq"}
-            className={`min-h-touch inline-flex items-center gap-2 rounded-control px-4 text-xs sm:text-sm font-bold transition-all ${
-              tab === "mcq"
-                ? "bg-brand text-brand-fg shadow-e1"
-                : "text-ink-muted hover:bg-surface hover:text-ink"
-            }`}
-          >
-            <span>Practice MCQ ({data.mcqs.length})</span>
-            {answeredCount > 0 && (
-              <span className="rounded-full bg-white/20 px-2 py-0.5 text-[11px] tabular-nums">
-                {correctCount}/{data.mcqs.length}
-              </span>
-            )}
-          </button>
-        </div>
-
         {/* Scrollable Body */}
         <div className="notes-body flex-1 overflow-y-auto overscroll-contain px-5 py-5 sm:px-6">
           {tab === "notes" ? (
@@ -257,6 +224,7 @@ function NotesContent({ lecture, moduleName, sectionName, onWatchVideo, onClose 
                   </div>
                 </div>
               )}
+
             </div>
           ) : (
             <div className="space-y-6">
@@ -390,25 +358,7 @@ function NotesContent({ lecture, moduleName, sectionName, onWatchVideo, onClose 
         </div>
 
         {/* Footer Actions */}
-        <div className="flex flex-wrap items-center justify-between gap-3 border-t border-line bg-surface-sunken/70 px-5 py-3.5 sm:px-6 pb-[max(0.875rem,env(safe-area-inset-bottom))]">
-          {tab === "notes" ? (
-            <button
-              type="button"
-              onClick={() => setTab("mcq")}
-              className="btn-secondary min-h-touch px-4 text-xs font-bold"
-            >
-              Practice MCQs →
-            </button>
-          ) : (
-            <button
-              type="button"
-              onClick={() => setTab("notes")}
-              className="btn-secondary min-h-touch px-4 text-xs font-bold"
-            >
-              ← Back to Key Points
-            </button>
-          )}
-
+        <div className="flex flex-wrap items-center justify-end gap-3 border-t border-line bg-surface-sunken/70 px-5 py-3.5 sm:px-6 pb-[max(0.875rem,env(safe-area-inset-bottom))]">
           {onWatchVideo && (
             <button
               type="button"
@@ -430,6 +380,7 @@ export default function LessonNotesModal({
   lecture,
   moduleName,
   sectionName,
+  initialTab = "notes",
   onWatchVideo,
   onClose,
 }) {
@@ -446,10 +397,11 @@ export default function LessonNotesModal({
     <AnimatePresence>
       {open && lecture ? (
         <NotesContent
-          key={lecture.videoId || lecture.title}
+          key={`${lecture.videoId || lecture.title}:${initialTab}`}
           lecture={lecture}
           moduleName={moduleName}
           sectionName={sectionName}
+          initialTab={initialTab}
           onWatchVideo={onWatchVideo}
           onClose={onClose}
         />
