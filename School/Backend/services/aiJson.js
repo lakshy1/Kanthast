@@ -67,42 +67,62 @@ async function callModel({ apiKey, model, system, prompt, maxOutputTokens, tempe
 
 // Tries the configured model, the last one that worked and a few known ones, then asks
 // Gemini which models exist. Everything shares one deadline.
-async function generate({ system, prompt, maxOutputTokens, temperature, timeoutMs, json, models = [], media, quick, attemptMs }) {
+async function generate({ system, prompt, maxOutputTokens, temperature, timeoutMs, json, models = [], media, quick, attemptMs, hedgeMs }) {
   const apiKey = (process.env.GEMINI_API_KEY || "").trim();
   if (!apiKey) throw new Error("GEMINI_API_KEY is missing");
 
   const controller = new AbortController();
+  const started = Date.now();
   const timer = setTimeout(() => controller.abort(), timeoutMs);
   try {
     const tried = new Set();
     let lastError = null;
-    const attempt = async (model) => {
+    const attempt = async (model, limit = attemptMs) => {
       const name = clean(model);
       if (!name || tried.has(name)) return undefined;
       tried.add(name);
-      try {
-        const result = await callModel({
-          apiKey,
-          model: name,
-          system,
-          prompt,
-          maxOutputTokens,
-          temperature,
-          json,
-          // a model that hangs or is busy must not use up the time the next one needs
-          signal: attemptMs ? AbortSignal.any([controller.signal, AbortSignal.timeout(attemptMs)]) : controller.signal,
-          media,
-          quick,
-        });
-        if (!json && !result) throw new Error(`Gemini returned no text for ${name}`);
-        return result;
-      } catch (error) {
-        lastError = error;
-        return undefined;
+      // a model that hangs or is busy must not use up the time the next one needs
+      const signal = limit ? AbortSignal.any([controller.signal, AbortSignal.timeout(limit)]) : controller.signal;
+      for (let ask = 1; ; ask += 1) {
+        try {
+          const result = await callModel({ apiKey, model: name, system, prompt, maxOutputTokens, temperature, json, signal, media, quick });
+          if (!json && !result) throw new Error(`Gemini returned no text for ${name}`);
+          return result;
+        } catch (error) {
+          // "high demand" (503) refusals are brief: asked again a moment later, in the same time, the model usually answers
+          if (error.status === 503 && ask === 1 && !signal.aborted) {
+            await new Promise((done) => setTimeout(done, 500));
+            continue;
+          }
+          lastError = error;
+          // which model failed and how is the only clue to a slow or failed reply
+          if (!controller.signal.aborted) console.warn(`Gemini ${name} failed after ${Date.now() - started} ms: ${error.status || error.name} ${String(error.message).slice(0, 120)}`);
+          return undefined;
+        }
       }
     };
 
-    for (const model of [...models, process.env.GEMINI_MODEL, discoveredModel, ...FALLBACK_MODELS]) {
+    const order = [...models, process.env.GEMINI_MODEL, discoveredModel, ...FALLBACK_MODELS];
+    // A hedged request: when the first model is slow to answer (it sometimes stalls for many seconds), the next
+    // one is asked as well and the first answer wins. Both may run to the shared deadline (cut at attemptMs, a slow
+    // but working backup was given no time), and a backup that fails, say busy, makes way for the next model.
+    if (hedgeMs) {
+      const first = attempt(order[0], 0);
+      const answer = await Promise.race([first, new Promise((done) => setTimeout(done, hedgeMs, LATE).unref())]);
+      if (answer !== LATE && answer !== undefined) return answer;
+      if (answer === LATE) {
+        const backups = async () => {
+          for (const model of order.slice(1)) {
+            const result = await attempt(model, 0);
+            if (result !== undefined || controller.signal.aborted) return result;
+          }
+          return undefined;
+        };
+        const result = await firstAnswer([first, backups()]);
+        if (result !== undefined) return result;
+      }
+    }
+    for (const model of order) {
       const result = await attempt(model);
       if (result !== undefined) return result;
       if (controller.signal.aborted) break;
@@ -115,12 +135,20 @@ async function generate({ system, prompt, maxOutputTokens, temperature, timeoutM
     throw lastError || new Error("Gemini request failed");
   } finally {
     clearTimeout(timer);
+    controller.abort(); // a hedged request that lost is not left running
   }
 }
 
+const LATE = Symbol("late");
+// The first of several attempts to answer (an attempt gives undefined when it fails), or undefined if none does.
+const firstAnswer = (attempts) => new Promise((done) => {
+  let left = attempts.length;
+  for (const a of attempts) a.then((result) => (result !== undefined ? done(result) : --left || done(undefined)));
+});
+
 /** Ask Gemini for a JSON object. Throws when no model answers in time. `media` are extra parts, such as audio. */
-export const geminiJson = ({ system, prompt, maxOutputTokens = 600, timeoutMs = 6000, models, media, quick, attemptMs }) =>
-  generate({ system, prompt, maxOutputTokens, temperature: 0, timeoutMs, json: true, models, media, quick, attemptMs });
+export const geminiJson = ({ system, prompt, maxOutputTokens = 600, timeoutMs = 6000, models, media, quick, attemptMs, hedgeMs }) =>
+  generate({ system, prompt, maxOutputTokens, temperature: 0, timeoutMs, json: true, models, media, quick, attemptMs, hedgeMs });
 
 /** Ask Gemini for plain text. Throws when no model answers in time. */
 export const geminiText = ({ system, prompt, maxOutputTokens = 700, timeoutMs = 15000, temperature = 0.3 }) =>

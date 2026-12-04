@@ -19,6 +19,8 @@ const explainSessionSchema = new mongoose.Schema(
     turns: [turnSchema],
     // the latest whiteboard; each new one replaces the old
     board: { title: String, lines: [String] },
+    // set when Elena, about to finish, was made to ask one check question first
+    checkAsked: { type: Boolean, default: false },
     endedAt: Date,
   },
   { timestamps: true }

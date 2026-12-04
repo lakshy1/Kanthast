@@ -62,7 +62,8 @@ export default function useViva({ studentName, onFinished, run: runFlow = runViv
     };
     // The server voice is used only if the server says it is set up.
     // in the order they are needed: the lines of the first exchange, then the rest of the questions
-    if (script.ai) session.speaker.prepare([script.greeting, ...(script.opening || []), ...(script.questions?.[0] || []), ...script.fillers, script.nudge, script.missed, ...(script.questions || []).slice(1).flat()].filter(Boolean));
+    // One voice for the whole session: Elena's own if the server can voice her now, else the device's throughout.
+    if (script.ai && script.natural !== false) session.speaker.prepare([script.greeting, ...(script.opening || []), ...(script.questions?.[0] || []), ...script.fillers, ...(script.quick || []), script.nudge, script.missed, script.busy, ...(script.questions || []).slice(1).flat()].filter(Boolean));
     else session.speaker.useDevice();
     let heardText = "";
     let quietTimer = null;

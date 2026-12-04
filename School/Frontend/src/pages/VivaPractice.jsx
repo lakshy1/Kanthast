@@ -409,7 +409,7 @@ export default function VivaPractice() {
         subject: selectedSubject,
         chapterNo: selectedChapterNo || undefined,
         mode,
-        count: questionCount,
+        count: sessionCount,
       });
       if (!res.questions?.length || !res.voice) throw new Error(res.message || "No questions for this selection.");
       setSessionId(res.sessionId);
@@ -453,7 +453,16 @@ export default function VivaPractice() {
 
   const currentQuestion = questions[viva.index];
   const subjectInfo = subjects.find((s) => s.subject === selectedSubject);
-  const chapterTitle = chapters.find((c) => String(c.chapterNo) === String(selectedChapterNo))?.chapterTitle;
+  const selectedChapter = chapters.find((c) => String(c.chapterNo) === String(selectedChapterNo));
+  const chapterTitle = selectedChapter?.chapterTitle;
+  const countOf = (x) => x?.questionCount ?? x?.promptCount ?? x?.count ?? 0;
+  const prompts = (n) => `${n} ${n === 1 ? "prompt" : "prompts"}`;
+  const questionsLabel = (n) => `${n} ${n === 1 ? "question" : "questions"}`;
+  const available = selectedChapterNo ? countOf(selectedChapter) : countOf(subjectInfo);
+  const lengthOptions = available > 0
+    ? [3, 5, 8].filter((n) => n <= available).concat(available < 8 && ![3, 5].includes(available) ? [available] : [])
+    : [3, 5, 8];
+  const sessionCount = lengthOptions.includes(questionCount) ? questionCount : lengthOptions.includes(5) ? 5 : lengthOptions[lengthOptions.length - 1];
 
   const openResults = (tab) => {
     setModalItems(resultsData.items || []);
@@ -478,15 +487,15 @@ export default function VivaPractice() {
           title="Speak with"
           accent="Elena."
           subtitle="Answer board-style questions out loud, or type. Elena checks each one and keeps the transcript."
-          subjects={subjects.map((s) => ({ name: s.subject, hint: `${s.questionCount ?? s.promptCount ?? s.count ?? 0} prompts` }))}
+          subjects={subjects.map((s) => ({ name: s.subject, hint: prompts(countOf(s)) }))}
           subject={selectedSubject}
           onSubject={setSelectedSubject}
           loadingSubjects={loading && !subjects.length}
-          chapters={chapters.map((c) => ({ ...c, hint: `${c.questionCount ?? c.promptCount ?? c.count ?? 0} prompts` }))}
+          chapters={chapters.map((c) => ({ ...c, hint: prompts(countOf(c)) }))}
           chapter={selectedChapterNo}
           onChapter={setSelectedChapterNo}
-          allHint={`${subjectInfo?.questionCount ?? subjectInfo?.promptCount ?? subjectInfo?.count ?? 0} prompts`}
-          summary={`${chapterTitle || "All chapters"} · ${mode === "strict" ? "Strict board" : "Supportive coach"} · ${questionCount} questions`}
+          allHint={prompts(countOf(subjectInfo))}
+          summary={`${chapterTitle || "All chapters"} · ${mode === "strict" ? "Strict board" : "Supportive coach"} · ${questionsLabel(sessionCount)}`}
           startLabel="Start talking"
           startIcon={FiMic}
           onStart={handleStartSession}
@@ -515,7 +524,7 @@ export default function VivaPractice() {
               { value: "strict", label: "Strict board", hint: "Examiner-level phrasing", icon: FiShield },
             ]}
           />
-          <Choice label="Session length" value={questionCount} onChange={setQuestionCount} options={[[3, "~2 min"], [5, "~4 min"], [8, "~6 min"]].map(([n, hint]) => ({ value: n, label: `${n} questions`, hint }))} />
+          <Choice label="Session length" value={sessionCount} onChange={setQuestionCount} options={lengthOptions.map((n) => ({ value: n, label: questionsLabel(n), hint: { 3: "~2 min", 5: "~4 min", 8: "~6 min" }[n] ?? `~${Math.max(1, Math.round(n * 0.75))} min` }))} />
         </PracticeSetup>
       )}
 
@@ -552,7 +561,7 @@ export default function VivaPractice() {
           stats={[
             { label: "Strong answers", value: resultsData.session.strongCount ?? 0, tone: "good", onClick: () => openResults("strong") },
             { label: "Needs polish", value: resultsData.session.needsWorkCount ?? 0, tone: "low", onClick: () => openResults("needs_polish") },
-            { label: "Transcript", value: resultsData.conversationLog?.length || resultsData.session.totalQuestions, onClick: () => openResults("transcript") },
+            { label: "Questions", value: resultsData.session.totalQuestions, onClick: () => openResults("all") },
           ]}
           actions={(
             <>

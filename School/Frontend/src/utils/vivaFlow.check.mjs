@@ -36,7 +36,9 @@ assert.deepEqual(run.log.filter((x) => x.startsWith("say")), ["say:Hi.", "say:Fi
 
 // Asking to hear it again repeats the question and does not move on; the button does the same without the server.
 run = await play([{ command: "repeat" }, { text: "again please" }, { text: "a" }, { text: "b" }], [{ intent: "repeat", say: [l("Sure.")] }, marked(70), marked(70)]);
-assert.equal(run.log.filter((x) => x === "say:First question. Q1?").length, 3);
+// asked again, it comes without "First question."
+assert.equal(run.log.filter((x) => x === "say:First question. Q1?").length, 1);
+assert.equal(run.log.filter((x) => x === "say:Q1?").length, 2);
 assert.deepEqual(run.sent.map((s) => s[0]), [0, 0, 1]);
 
 // Silence: one nudge, then wait for the student rather than nagging.

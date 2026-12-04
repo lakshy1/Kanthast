@@ -512,11 +512,6 @@ export const CLASS_10_VIVA_QUESTIONS = [
         keywords: ["equal", "same length", "congruent"],
         weight: 1.5,
       },
-      {
-        point: "A tangent is always perpendicular to the radius at the point of contact",
-        keywords: ["perpendicular", "90", "radius", "contact"],
-        weight: 1,
-      },
     ],
     modelAnswer:
       "From any point lying outside a circle, exactly two tangents can be drawn to the circle, and the lengths of these two tangent segments are always equal. Also, each tangent is perpendicular to the radius at the point of contact.",

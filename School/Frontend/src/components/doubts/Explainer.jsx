@@ -91,7 +91,7 @@ export default function Explainer({ shell }) {
       viva.begin({
         sessionId: res.sessionId,
         count: res.maxTurns,
-        script: { ai: true, opening: res.opening.say, board: res.opening.board, chips: res.opening.chips, fillers: res.fillers, nudge: res.nudge, missed: res.missed },
+        script: { ai: true, natural: res.natural, opening: res.opening.say, board: res.opening.board, chips: res.opening.chips, fillers: res.fillers, nudge: res.nudge, missed: res.missed, busy: res.busy },
       });
     } catch (err) {
       viva.stop();

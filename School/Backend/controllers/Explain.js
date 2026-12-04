@@ -2,14 +2,16 @@
 import mongoose from "mongoose";
 import { aiConfigured } from "../services/aiJson.js";
 import { getExplainQuota, isPaid, releaseExplainer, reserveExplainer } from "../services/doubtQuota.js";
-import { tutorTurn } from "../services/explainAi.js";
+import { repeatsEarlier, steadyBoard, tutorTurn } from "../services/explainAi.js";
+import { groqConfigured, groqHear } from "../services/groqVoice.js";
 import { warmSpeech } from "../services/speechStore.js";
-import { MAX_AUDIO_CHARS, line, lines } from "../services/vivaAi.js";
+import { MAX_AUDIO_CHARS, line, lines, speechReady } from "../services/vivaAi.js";
 import ExplainSession from "../models/ExplainSession.js";
 
 const MAX_TURNS = 20; // student turns in one session
 const ENDED = "This explainer has ended.";
 const MISSED = "Sorry, I didn't catch that. Could you say it again?";
+const BUSY = "Sorry, I lost my train of thought there. Could you say that again?";
 
 const fail = (res, status, message, extra = {}) =>
   res.status(status).json({ success: false, message, ...extra });
@@ -73,10 +75,13 @@ export const startSession = async (req, res) => {
       sessionId: session._id,
       topic,
       maxTurns: MAX_TURNS,
+      // Elena's own voice for the whole talk, or the device's for the whole talk: never a switch half way
+      natural: speechReady(),
       opening: { say, board: opening.board, chips: opening.chips },
-      fillers: ["Hmm, let me think.", "Okay.", "Right, one moment."].map((t) => line(userId, t, true)),
+      fillers: ["Okay.", "Right.", "I see."].map((t) => line(userId, t, true)),
       nudge: line(userId, "Take your time. Say whatever you're thinking, or ask me anything.", true),
       missed: line(userId, MISSED, true),
+      busy: line(userId, BUSY, true),
       left,
     });
   } catch (error) {
@@ -103,23 +108,53 @@ export const takeTurn = async (req, res) => {
     const spoken = studentTurns(session);
     if (spoken >= MAX_TURNS) return fail(res, 409, ENDED);
 
-    let result;
-    try {
-      result = await tutorTurn({
-        topic: session.topic, history: session.turns, studentName: firstNameOf(req.user), schoolClass: session.schoolClass,
-        audio: sound, text: typed, turn: spoken + 1, maxTurns: MAX_TURNS,
-      });
-    } catch (error) {
-      console.error("Explainer turn failed:", error.message);
-      return sound
-        ? fail(res, 502, "Elena could not hear that clearly. Please say it again, or type it.", { code: "voice_unclear" })
-        : fail(res, 502, "Elena could not answer just now. Please try again.", { code: "explain_busy" });
+    // What the student said: Whisper's words for a recording, else what they typed. Whisper hears only this
+    // message, so the tutor can never mistake an earlier line of the talk for the new one.
+    let words = typed;
+    let heardByWhisper = false;
+    if (sound && groqConfigured()) {
+      try {
+        words = await groqHear(sound, `${session.topic}. ${session.turns.at(-1)?.text || ""}`.slice(0, 500));
+        heardByWhisper = true;
+      } catch (error) {
+        console.error("Explainer transcription failed:", error.message);
+      }
+    }
+    if (heardByWhisper && !words) {
+      return res.json({ success: true, intent: "unclear", transcript: "", say: [line(userId, MISSED, true)], board: null, chips: [], done: false });
     }
 
-    const { intent, transcript, reply, board, chips } = result;
+    const ask = (again = false, notYet = false, timeoutMs) => tutorTurn({
+      topic: session.topic, history: session.turns, studentName: firstNameOf(req.user), schoolClass: session.schoolClass,
+      audio: heardByWhisper ? undefined : sound, text: words, turn: spoken + 1, maxTurns: MAX_TURNS, again, notYet, timeoutMs,
+    });
+    // A second try only improves a reply that is already good enough, so it gets a short budget and, if it fails,
+    // the first reply stands: the student must never lose a good answer to a retry.
+    const better = (again, notYet) => ask(again, notYet, 6_000).catch((error) => { console.warn("Explainer retry failed:", error.message); return null; });
+    let result;
+    try {
+      result = await ask();
+      // the same reply twice sounds broken; ask once more for fresh words
+      if (repeatsEarlier(result.reply, session.turns)) result = (await better(true, false)) || result;
+      // "I get it" is not proof: the first time Elena would finish, she asks one check question instead (the model
+      // judges the answer next turn), unless the student asked to stop or time is nearly up
+      if (result.done && result.intent === "talk" && !session.checkAsked && spoken + 1 < MAX_TURNS - 2) {
+        const check = await better(false, true);
+        if (check) { result = check; session.checkAsked = true; }
+      }
+    } catch (error) {
+      console.error("Explainer turn failed:", error.message);
+      // with the words known, the hearing was fine: Elena says she lost her thread instead of blaming the microphone
+      return sound && !heardByWhisper
+        ? fail(res, 502, "Elena could not hear that clearly. Please say it again, or type it.", { code: "voice_unclear" })
+        : fail(res, 502, "Elena lost her train of thought. Please say that again.", { code: "explain_busy" });
+    }
+
+    const { intent, transcript, reply, chips } = result;
+    const board = steadyBoard(result.board, session.board);
     // a turn Elena could not make out is not part of the lesson
     if (intent === "unclear") {
-      return res.json({ success: true, intent, transcript, say: lines(userId, reply || MISSED), board: null, chips: [], done: false });
+      return res.json({ success: true, intent, transcript, say: lines(userId, reply || MISSED, !reply), board: null, chips: [], done: false });
     }
 
     session.turns.push({ role: "student", text: transcript }, { role: "tutor", text: reply || "Okay." });
@@ -130,7 +165,7 @@ export const takeTurn = async (req, res) => {
 
     const say = lines(userId, reply || "Okay.");
     warmSpeech(req.user, say);
-    res.json({ success: true, intent, transcript, say, board, chips, done });
+    res.json({ success: true, intent, transcript, say, board, chips: done ? [] : chips, done });
   } catch (error) {
     console.error("Explainer turn error:", error.message);
     fail(res, 500, "Could not continue the explainer");

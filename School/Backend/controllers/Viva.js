@@ -2,7 +2,8 @@
 import { refundFailedAi, reserveAi } from "../services/doubtQuota.js";
 import { awaitDoubtIndexes } from "../services/doubtIndexes.js";
 import { aiConfigured } from "../services/aiJson.js";
-import { MAX_AUDIO_CHARS, hearAnswer, isOurLine, line, lines } from "../services/vivaAi.js";
+import { groqConfigured, groqHear } from "../services/groqVoice.js";
+import { MAX_AUDIO_CHARS, hearAnswer, hintFor, isOurLine, line, lines, oneQuestion, quickIntent, speechReady, teachFrom, withoutQuestions } from "../services/vivaAi.js";
 import { voiceFor, warmSpeech } from "../services/speechStore.js";
 import VivaQuestion from "../models/VivaQuestion.js";
 import VivaSession from "../models/VivaSession.js";
@@ -19,9 +20,13 @@ function computeRating(score) {
   return { rating: 1, ratingLabel: "Needs Practice" };
 }
 
-// Auto-seed Class X Viva Questions safely with concurrency lock & duplicate cleanup
+// Auto-seed Class X Viva Questions safely with concurrency lock & duplicate cleanup. Rows already in the database
+// take the seed's marking too (checkpoints, model answer, tips), so a fix to a question reaches students; once per
+// server copy is enough.
 let seedPromise = null;
+let seeded = false;
 export async function ensureSeedVivaQuestions() {
+  if (seeded) return;
   if (seedPromise) return seedPromise;
 
   seedPromise = (async () => {
@@ -42,14 +47,16 @@ export async function ensureSeedVivaQuestions() {
         await VivaQuestion.deleteMany({ _id: { $in: dupIds } });
       }
 
-      // Insert any seed questions not yet in DB
-      const missing = (CLASS_10_VIVA_QUESTIONS || []).filter(
-        (q) => !seen.has(String(q.question || "").trim().toLowerCase())
-      );
-      if (missing.length > 0) {
-        await VivaQuestion.insertMany(missing);
-        console.log(`Seeded ${missing.length} Class X Viva Questions`);
+      // Insert seed questions not yet in the database, and bring existing ones up to date
+      const seed = CLASS_10_VIVA_QUESTIONS || [];
+      if (seed.length > 0) {
+        const result = await VivaQuestion.bulkWrite(
+          seed.map((q) => ({ updateOne: { filter: { schoolClass: q.schoolClass || "10", question: q.question }, update: { $set: q }, upsert: true } })),
+          { ordered: false }
+        );
+        if (result.upsertedCount) console.log(`Seeded ${result.upsertedCount} Class X Viva Questions`);
       }
+      seeded = true;
     } catch (err) {
       console.error("Auto-seed error in Viva controller:", err);
     } finally {
@@ -103,33 +110,16 @@ function evaluateRubric(transcript, questionOrPoints = [], mode = "standard") {
   const score = Math.min(100, Math.max(0, rawScore));
   const verdict = score >= 80 ? "excellent" : score >= 60 ? "good" : "needs_polish";
 
-  // Build crisp, spoken-friendly deterministic feedback naming what was hit, what was missed, and what to say
-  const lowerFirst = (s) => (s ? s.charAt(0).toLowerCase() + s.slice(1).replace(/\.$/, "") : "");
-  const firstMatched = lowerFirst(matchedPoints[0]);
-  const missedSummary = missedPoints.slice(0, 2).map(lowerFirst).join(" and ");
-  const modelSentences = modelAnswer
-    .split(/(?<=[.!?])\s+/)
-    .map((s) => s.trim())
-    .filter(Boolean);
-  const suggestedLine = modelSentences[0] || examinerTip;
-
-  let feedback = "";
-  if (score >= 80 && missedPoints.length === 0) {
-    feedback = examinerTip
-      ? `Excellent explanation! You covered all ${rubricPoints.length} key checkpoints cleanly. Pro tip: ${examinerTip}`
-      : `Excellent explanation! You covered all ${rubricPoints.length} key checkpoints cleanly.`;
-  } else if (score >= 60) {
-    feedback = missedSummary
-      ? `Good start — you explained ${firstMatched || "the core idea"} well, but you missed mentioning ${missedSummary}. You should also say: "${suggestedLine}"`
-      : `Good conceptual grasp covering ${matchedPoints.length} of ${rubricPoints.length} checkpoints.`;
-  } else if (matchedPoints.length > 0) {
-    feedback = missedSummary
-      ? `You're on the right track with ${firstMatched}, but you missed ${missedSummary}. Next time, make sure you say: "${suggestedLine}"`
-      : `You touched on ${matchedPoints.length} ${matchedPoints.length === 1 ? "point" : "points"}, but missed ${missedPoints.length} core ${missedPoints.length === 1 ? "detail" : "details"}.`;
+  // Elena reads this aloud when the AI could not mark, so it quotes the model answer (written to be spoken) rather
+  // than stitching rubric points together.
+  const modelLine = modelAnswer.split(/(?<=[.!?])\s+/).map((s) => s.trim()).find(Boolean) || examinerTip;
+  let feedback;
+  if (rubricPoints.length && !missedPoints.length) {
+    feedback = `Excellent, you covered every key point.${examinerTip ? ` One tip: ${examinerTip}` : ""}`;
+  } else if (matchedPoints.length) {
+    feedback = `Good, you have part of it.${modelLine ? ` A complete answer says: ${modelLine}` : ""}`;
   } else {
-    feedback = missedSummary
-      ? `You missed the core NCERT points — specifically ${missedSummary}. A crisp way to answer this in your viva is: "${suggestedLine}"`
-      : `That didn't hit the core NCERT keywords yet. A strong way to answer this is: "${suggestedLine}"`;
+    feedback = `Not quite yet.${modelLine ? ` A strong answer says: ${modelLine}` : ""}`;
   }
 
   return { score, verdict, matchedPoints, missedPoints, feedback };
@@ -188,6 +178,9 @@ Do NOT use markdown, bullet points, or asterisks, and do NOT tell them to "revie
 }
 
 const CONNECTORS = ["Next question.", "Here is another one.", "Okay, next."];
+const MISSED = "Sorry, I did not catch that. Could you say it again?";
+const STOP = "Okay, we will stop here. Well done for practising.";
+const wordCount = (text) => String(text || "").trim().split(/\s+/).filter(Boolean).length;
 const connector = (index, total) => (index === 0 ? "First question." : index === total - 1 ? "Last one." : CONNECTORS[(index - 1) % CONNECTORS.length]);
 const firstNameOf = (user) => String(user?.firstName || "").trim().split(/\s+/)[0] || "there";
 
@@ -200,11 +193,16 @@ function script(user, subject, questions) {
   const say = (text) => line(user._id, text, true);
   return {
     ai: aiConfigured(),
-    greeting: line(user._id, `Hi ${firstNameOf(user)}, let's start your ${subject} practice.`),
+    // Elena's own voice for the whole session, or the device's for the whole session: never a switch half way
+    natural: speechReady(),
+    greeting: say(`Hi ${firstNameOf(user)}, let's start your ${subject} practice.`),
     questions: questions.map((q, i) => [say(connector(i, questions.length)), ...lines(user._id, q.question, true)]),
-    fillers: ["Okay, let me think.", "Got it.", "Alright, one moment."].map(say),
+    // short acknowledgements: one plays while the answer is marked, and the reply cannot start until it ends
+    fillers: ["Okay.", "Got it.", "Alright."].map(say),
+    // fixed replies to "say that again" and "I don't know", fetched ahead so they play at once
+    quick: ["Sure.", "That's okay."].map(say),
     nudge: say("Take your time. Answer when you are ready, or ask me to repeat."),
-    missed: say("Sorry, I did not catch that. Could you say it again?"),
+    missed: say(MISSED),
   };
 }
 
@@ -391,14 +389,39 @@ export const submitAnswer = async (req, res) => {
     const question = await VivaQuestion.findById(qId).lean();
     if (!question) return fail(res, 404, "Viva question not found");
 
-    // Elena hears the audio itself. That uses one of today's AI messages.
+    // What the student said: Whisper's words for a recording, else what they typed (or the device's captions).
+    // Whisper hears only this answer, so the marking model never has to guess the words from audio.
+    let words = typed;
+    let heardByWhisper = false;
+    if (sound && groqConfigured()) {
+      try {
+        words = await groqHear(sound, hintFor(question));
+        heardByWhisper = true;
+      } catch (error) {
+        console.error("Viva transcription failed:", error.message);
+      }
+    }
+    const askAgain = (transcript) => {
+      const say = [line(userId, MISSED, true)];
+      warmSpeech(req.user, say);
+      return res.json({ success: true, intent: "unclear", transcript, reply: MISSED, say });
+    };
+    // nothing intelligible in the recording: ask again, without using an AI message
+    if (heardByWhisper && !words) return askAgain("");
+
     let heard = null;
     let outOfAi = false;
-    // "I don't know" (the button, or typed) needs no examiner: Elena teaches the answer without using an AI message
-    if (!sound && /^i\s+don['’]?t\s+know[.!]?$/i.test(typed)) {
+    // "I don't know", "say that again" and "stop" need no examiner, and use no AI message
+    const quick = heardByWhisper || !sound ? quickIntent(words) : null;
+    if (quick === "dont_know") {
       const points = question.rubricPoints || [];
-      const teach = (String(question.modelAnswer || "").match(/[^.!?]+[.!?]+/g) || []).slice(0, 2).join(" ").trim();
-      heard = { intent: "dont_know", transcript: typed, score: 0, matchedPoints: [], missedPoints: points.map((p) => p.point), reply: teach ? `That's okay. ${teach}` : "That's okay. Let's look at it in the review." };
+      const teach = teachFrom(question);
+      // the same for every student, so its voice is stored once and shared
+      heard = { intent: "dont_know", shared: true, transcript: words, score: 0, matchedPoints: [], missedPoints: points.map((p) => p.point), reply: teach ? `That's okay. ${teach}` : "That's okay. Let's look at it in the review." };
+    } else if (quick === "repeat") {
+      heard = { intent: "repeat", transcript: words, reply: "Sure." };
+    } else if (quick === "stop") {
+      heard = { intent: "stop", transcript: words, reply: STOP };
     } else if (aiConfigured()) {
       await awaitDoubtIndexes();
       const ai = await reserveAi(req.user);
@@ -408,7 +431,8 @@ export const submitAnswer = async (req, res) => {
         const refund = () => { if (!refunded) { refunded = true; return refundFailedAi(req.user, ai.day).catch(() => {}); } return null; };
         res.on("close", () => { if (!res.writableFinished) refund(); });
         try {
-          heard = await hearAnswer({ question, mode: session.mode, audio: sound, text: typed, studentName: firstNameOf(req.user), askedBefore: Math.max(0, Number(attempt) || 0) });
+          // the model reads Whisper's words; it hears the recording itself only when Whisper could not
+          heard = await hearAnswer({ question, mode: session.mode, audio: heardByWhisper ? undefined : sound, text: words, studentName: firstNameOf(req.user), askedBefore: Math.max(0, Number(attempt) || 0), lastReply: session.evaluations.at(-1)?.feedback });
         } catch (error) {
           console.error("Viva listening failed:", error.message);
           await refund();
@@ -416,33 +440,41 @@ export const submitAnswer = async (req, res) => {
       } else outOfAi = true;
     }
 
-    // Without it, the words the browser heard (or the student typed) are marked against the checklist.
+    // Without it, the words heard (or typed) are marked against the checklist.
     if (!heard) {
-      if (!typed) {
+      if (!words) {
         return outOfAi
           ? fail(res, 429, "You have used today's AI messages. Voice answers are marked from your device's captions or typing until midnight.", { code: "ai_daily_limit" })
           : fail(res, 502, "Elena could not hear that clearly. Please say it again, or type it.", { code: "voice_unclear" });
       }
-      const rubricResult = evaluateRubric(typed, question, session.mode);
+      const rubricResult = evaluateRubric(words, question, session.mode);
       let reply = rubricResult.feedback;
       if (!aiConfigured() && process.env.OPENAI_API_KEY) {
         await awaitDoubtIndexes();
         const ai = await reserveAi(req.user);
         if (ai.ok) {
-          reply = await maybeEnhanceFeedbackWithAI(question, typed, rubricResult);
+          reply = await maybeEnhanceFeedbackWithAI(question, words, rubricResult);
           if (reply === rubricResult.feedback) await refundFailedAi(req.user, ai.day);
         }
       }
-      heard = { ...rubricResult, intent: "answer", transcript: typed, reply };
+      heard = { ...rubricResult, intent: "answer", transcript: words, reply };
+    }
+
+    // A word or two that meets no checkpoint, on the first try, is more likely a misheard fragment than an answer:
+    // asked again once, it is marked the second time.
+    if (heard.intent === "answer" && sound && !(Number(attempt) > 0) && wordCount(heard.transcript) <= 2 && !heard.matchedPoints?.length) {
+      return askAgain(heard.transcript);
     }
 
     // "Say that again", a hint, silence or "stop" are part of the conversation, not an answer to mark.
     if (heard.intent !== "answer" && heard.intent !== "dont_know") {
-      const reply = heard.reply || (heard.intent === "unclear" ? "Sorry, I did not catch that. Could you say it again?" : "Sure.");
-      const say = lines(userId, reply);
+      const reply = oneQuestion(heard.reply) || (heard.intent === "unclear" ? MISSED : "Sure.");
+      const say = lines(userId, reply, [MISSED, STOP, "Sure."].includes(reply));
       warmSpeech(req.user, say);
       return res.json({ success: true, intent: heard.intent, transcript: heard.transcript, reply, say });
     }
+    // after an answer the next question follows at once, so Elena's reply must not ask anything
+    heard.reply = withoutQuestions(heard.reply);
     const verdict = heard.score >= 80 ? "excellent" : heard.score >= 60 ? "good" : "needs_polish";
     const feedback = heard.reply || evaluateRubric(heard.transcript, question, session.mode).feedback;
 
@@ -487,7 +519,7 @@ export const submitAnswer = async (req, res) => {
     await session.save();
 
     const done = session.status === "completed";
-    const say = lines(userId, feedback);
+    const say = lines(userId, feedback, heard.shared === true);
     warmSpeech(req.user, say); // Elena's reply starts being voiced before the browser asks for it
     return res.json({
       success: true,
@@ -516,7 +548,7 @@ export const speech = async (req, res) => {
   if (typeof text !== "string" || !text.trim() || text.length > 700 || !isOurLine(req.user._id, text, key, keep === true)) {
     return fail(res, 403, "Only Elena's own lines can be voiced");
   }
-  if (!aiConfigured()) return fail(res, 503, "Natural voice is not set up", { code: "no_voice" });
+  if (!groqConfigured() && !aiConfigured()) return fail(res, 503, "Natural voice is not set up", { code: "no_voice" });
   try {
     return res.json({ success: true, mimeType: "audio/wav", audio: await voiceFor(req.user, text, keep === true) });
   } catch (error) {

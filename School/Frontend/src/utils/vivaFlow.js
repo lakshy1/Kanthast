@@ -22,7 +22,7 @@ async function reply({ marking, say, prepare, alive, filler, fillerLine }) {
   return result;
 }
 
-export async function runViva({ script, count, say, listen, submit, prepare, ui, alive, filler = 650 }) {
+export async function runViva({ script, count, say, listen, submit, prepare, ui, alive, filler = 300 }) {
   const text = (lines) => lines.map((l) => l.text).join(" ");
   const speak = async (lines, kind = "system", score = null) => {
     ui.elena(text(lines), kind, score);
@@ -34,6 +34,8 @@ export async function runViva({ script, count, say, listen, submit, prepare, ui,
   await speak([script.greeting], "greeting");
   for (let index = 0; index < count && alive(); index += 1) {
     const ask = script.questions[index];
+    // asked again, the question comes without its "First question." or "Next question."
+    const again = ask.length > 1 ? ask.slice(1) : ask;
     ui.question(index);
     await speak(ask, "question");
     let silences = 0;
@@ -42,7 +44,7 @@ export async function runViva({ script, count, say, listen, submit, prepare, ui,
       ui.phase("listening_answer");
       let heard = await listen();
       if (!alive() || !heard) return "stopped";
-      if (heard.command === "repeat") { ui.phase("elena_speaking"); await say(ask); continue; }
+      if (heard.command === "repeat") { ui.phase("elena_speaking"); await say(again); continue; }
       if (heard.command === "skip") heard = { text: "I don't know", mode: "text" };
       if (heard.silent) {
         silences += 1;
@@ -66,7 +68,7 @@ export async function runViva({ script, count, say, listen, submit, prepare, ui,
       ui.student(result.transcript || result.evaluation?.transcript || heard.text);
 
       if (result.intent === "stop") { await speak(result.say, "system"); return "stopped"; }
-      if (result.intent === "repeat") { await speak(result.say); ui.phase("elena_speaking"); await say(ask); continue; }
+      if (result.intent === "repeat") { await speak(result.say); ui.phase("elena_speaking"); await say(again); continue; }
       if (!result.evaluation) {
         // a hint, or not heard: stay on this question
         retries += 1;
@@ -93,7 +95,7 @@ export async function runViva({ script, count, say, listen, submit, prepare, ui,
  * talk until she has checked they understand (or 20 turns). Same contract as runViva; `ui.show` gets each reply's
  * board and suggestions. "Skip" asks her to explain another way.
  */
-export async function runExplain({ script, say, listen, submit, prepare, ui, alive, filler = 650 }) {
+export async function runExplain({ script, say, listen, submit, prepare, ui, alive, filler = 300 }) {
   const text = (lines) => lines.map((l) => l.text).join(" ");
   const speak = async (lines, kind = "feedback") => {
     ui.elena(text(lines), kind);
@@ -127,7 +129,9 @@ export async function runExplain({ script, say, listen, submit, prepare, ui, ali
     } catch (error) {
       if (!alive()) return "stopped";
       retries += 1;
+      // not heard, or Elena lost her thread: she says so and listens again, rather than pausing the talk
       if (error.code === "voice_unclear" && retries < 3) await speak([script.missed], "system");
+      else if (error.code === "explain_busy" && retries < 3) await speak([script.busy || script.missed], "system");
       else await ui.hold(error.message || "That did not send.");
       continue;
     }

@@ -40,3 +40,22 @@ test("the explainer talks until Elena is done; a mumble is asked again, not coun
   assert.equal(outcome, "done");
   assert.deepEqual(events, ["show:-:Tell me more", "say:Hi Asha, straws look bent.", "say:Say again?", "student:It bends", "show:Refraction:Why?", "say:Yes, it bends.", "student:Got it", "show:Refraction:", "say:Great recap."]);
 });
+
+test("the explainer: when Elena loses her thread she says so and listens again, instead of pausing the talk", async () => {
+  const { runExplain } = await import("./vivaFlow.js");
+  const events = [];
+  const replies = [
+    Object.assign(new Error("Elena lost her train of thought."), { code: "explain_busy" }),
+    { intent: "talk", transcript: "Okay", say: [line("Here is a recap.")], board: null, chips: [], done: true },
+  ];
+  const outcome = await runExplain({
+    script: { opening: [line("Hi.")], board: null, chips: [], fillers: [line("Hmm.")], nudge: line("Take your time."), missed: line("Sorry?"), busy: line("I lost my thread.") },
+    say: async (lines) => events.push(`say:${lines.map((l) => l.text).join(" ")}`),
+    listen: async () => ({ text: "answer", mode: "text" }),
+    submit: async () => { const next = replies.shift(); if (next instanceof Error) throw next; return next; },
+    alive: () => true,
+    ui: { elena: () => {}, student: () => {}, phase: () => {}, show: () => {}, hold: async () => events.push("hold") },
+  });
+  assert.equal(outcome, "done");
+  assert.deepEqual(events, ["say:Hi.", "say:I lost my thread.", "say:Here is a recap."]);
+});
