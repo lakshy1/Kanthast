@@ -22,6 +22,7 @@ import { API_BASE_URL } from "../utils/apiBase";
 import { istDay } from "../utils/learning";
 import SecurePlayer from "../components/player/SecurePlayer";
 import VideoMcqCheckpoint from "../components/player/VideoMcqCheckpoint";
+import { PAYMENTS_OPEN } from "../config/launch";
 import { getCheckpointMcq } from "../data/lectureCheckpointMcq";
 import {
   getResumeSeconds,
@@ -645,7 +646,7 @@ function ChapterRail({
           const isCurrent = index === currentIndex;
           const isWatched = Boolean(watchedMap[video._id]);
           // Without a subscription only the first two lectures of a chapter open.
-          const isLocked = !hasSubscription && index >= 2 && !isCurrent;
+          const isLocked = PAYMENTS_OPEN && !hasSubscription && index >= 2 && !isCurrent;
           const playable = hasPlayableLink(video);
           const lecture = {
             module: subject.name || "Module",
@@ -1381,17 +1382,13 @@ function LecturePage() {
         <motion.button
           type="button"
           onClick={openLectureCreator}
-          whileHover={{ y: -3, scale: 1.02 }}
-          whileTap={{ scale: 0.98 }}
-          className="fixed bottom-6 right-4 z-40 flex items-center gap-3 rounded-full border border-line bg-surface-raised px-4 py-3 text-ink shadow-e4 md:bottom-8 md:right-8"
+          aria-label="Ask for a video on any topic"
+          title="Ask for a video on any topic"
+          whileHover={{ y: -2 }}
+          whileTap={{ scale: 0.96 }}
+          className="fixed bottom-6 right-4 z-40 flex h-touch w-touch items-center justify-center rounded-full bg-brand text-brand-fg shadow-e4 md:bottom-8 md:right-8"
         >
-          <span className="flex h-10 w-10 items-center justify-center rounded-full bg-brand text-brand-fg">
-            <FaRobot />
-          </span>
-          <span className="text-left">
-            <span className="block text-micro font-semibold text-brand">AI Video Creator</span>
-            <span className="block text-sm font-semibold">{studentName ? `Hey ${studentName}` : "Create a lecture"}</span>
-          </span>
+          <FaRobot aria-hidden="true" />
         </motion.button>
 
       <div className="page-frame">

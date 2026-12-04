@@ -4,8 +4,7 @@ import { useQuery } from "@tanstack/react-query";
 import { FaArrowRight, FaChevronRight, FaPlay } from "react-icons/fa6";
 import SlideArrow from "../components/app/SlideArrow";
 import useSlider from "../utils/useSlider";
-import { Badges, JourneyCard } from "../components/app/Journey";
-import DailyQuote from "../components/app/DailyQuote";
+import { JourneyCard } from "../components/app/Journey";
 import { PAYMENTS_OPEN } from "../config/launch";
 import useLiveVideos from "../utils/useLiveVideos";
 import { getProfile } from "../utils/authApi";
@@ -86,6 +85,7 @@ export default function Dashboard() {
 
   const nextVideo = summary.videos.find((l) => !watched[l.videoId]);
   const pick = resume || nextVideo || null;
+  const hasActivity = summary.done > 0;
   const pickHref = !paid ? "/subscription" : resume ? resumeHref(resume) : nextVideo ? lessonHref(nextVideo) : "/library";
   const pickPercent = resume?.percent || 0;
   const pickDuration = resume ? resume.durationLabel : nextVideo?.duration;
@@ -96,24 +96,20 @@ export default function Dashboard() {
     <div className="dash">
       {/* Wait for the server: a placeholder 0 would look like a broken streak and reset the milestones. */}
       {activity ? <StreakMoment streak={streak} log={log} /> : null}
-      <section className="dash-hero" aria-labelledby="dash-title">
-        <img className="dash-cap" src={asset("app-art/cap.webp")} alt="" width="261" height="238" />
+      {/* Greeting first, then the lesson to resume. The week's numbers appear only once there is something to count. */}
+      <section className={`dash-hero${hasActivity ? "" : " is-plain"}`} aria-labelledby="dash-title">
         <div className="dash-hello">
-          <div className="dash-greet">
-            <h1 id="dash-title">
-              {greeting()}, <em>{firstName || "student"}.</em>
-            </h1>
-            <Badges summary={summary} streak={streak} log={log} />
-          </div>
-          <p>{summary.done ? "Keep going! You’re making great progress." : "Watch your first lesson to get going."} <span aria-hidden="true">🚀</span></p>
-          <div className="dash-actions">
-            <Link to={pickHref} className="kb-btn is-primary">
-              <FaPlay aria-hidden="true" /> {summary.done || resume ? "Continue Learning" : "Start Learning"}
-            </Link>
-            {isApp ? null : <Link to="/subscription" className="kb-btn">View Plan <FaArrowRight aria-hidden="true" /></Link>}
-          </div>
+          <h1 id="dash-title">
+            {greeting()}, <em>{firstName || "student"}.</em>
+          </h1>
+          <p>{summary.done ? `${summary.done} of ${summary.videos.length} ${summary.videos.length === 1 ? "lesson" : "lessons"} watched. Keep going.` : "Watch your first lesson to get going."}</p>
+          {PAYMENTS_OPEN && !isApp ? (
+            <div className="dash-actions">
+              <Link to="/subscription" className="kb-btn">View Plan <FaArrowRight aria-hidden="true" /></Link>
+            </div>
+          ) : null}
         </div>
-        <JourneyCard summary={summary} streak={streak} log={log} showPercent={showPercent} />
+        {hasActivity ? <JourneyCard summary={summary} streak={streak} log={log} showPercent={showPercent} /> : null}
       </section>
 
       {paid && pick ? (
@@ -173,9 +169,8 @@ export default function Dashboard() {
         )}
       </section>
 
-      <div className="dash-bottom">
+      <div className="dash-bottom is-solo">
         <Recommended lessons={recommend(subjects, watched)} />
-        <DailyQuote />
       </div>
     </div>
   );
@@ -185,22 +180,19 @@ function SubjectCard({ subject, watched, showPercent }) {
   const ready = subject.videos.length;
   const done = subject.videos.filter((l) => watched[l.videoId]).length;
   const percent = ready ? Math.round((done / ready) * 100) : 0;
-  const [, tone, icon, art] = lookFor(subject.name);
+  const [, tone, icon] = lookFor(subject.name);
 
   return (
     <Link to={`/library?subject=${encodeURIComponent(subject.name)}`} className={`dash-subject is-${tone}`}>
       <span className="dash-subject-icon" aria-hidden="true">{createElement(icon)}</span>
       <span className="dash-subject-tag">{ready ? `${ready} ready` : "Scripted"}</span>
-      {art
-        ? <img className={`dash-subject-art is-${art}`} src={asset(`app-art/${art}.webp`)} alt="" />
-        : <span className="dash-subject-art is-icon" aria-hidden="true">{createElement(icon)}</span>}
       <strong>{subject.name}</strong>
       <span>{subject.chapterCount} chapters • {subject.lessonCount} lessons</span>
       <span className="dash-subject-status">
-        {ready ? `${done} of ${ready} watched` : "Browse chapters"}
-        {ready && showPercent ? <b>{percent}%</b> : null}
+        {!ready ? "Browse chapters" : done ? `${done} of ${ready} watched` : "Not started"}
+        {done && showPercent ? <b>{percent}%</b> : null}
       </span>
-      <progress max="100" value={percent} aria-label={`${subject.name} progress`} />
+      {done ? <progress max="100" value={percent} aria-label={`${subject.name} progress`} /> : null}
       <span className="kb-round" aria-hidden="true"><FaChevronRight /></span>
     </Link>
   );
@@ -212,7 +204,7 @@ function Recommended({ lessons }) {
   return (
     <section className="kb-card kb-panel dash-reco" aria-labelledby="dash-reco">
       <header>
-        <h2 id="dash-reco"><span className="dash-spark" aria-hidden="true">✦</span> Recommended for You</h2>
+        <h2 id="dash-reco">Recommended for You</h2>
         <Link to="/library" className="kb-btn is-small">Explore More <FaArrowRight aria-hidden="true" /></Link>
       </header>
       {lessons.length ? (

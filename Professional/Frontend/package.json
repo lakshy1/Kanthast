@@ -13,6 +13,7 @@
     "open:android": "npx cap open android",
     "open:ios": "npx cap open ios",
     "sync": "npx cap sync android",
+    "build:app": "CAPACITOR=true vite build && cap sync",
     "cap:copy": "npx cap copy android",
     "icons": "npx --yes @capacitor/assets@3.0.5 generate"
   },

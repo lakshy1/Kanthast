@@ -6,7 +6,7 @@ import { FaChartLine, FaCrown, FaDownload, FaEdit, FaEnvelopeOpenText, FaFlag, F
 import { FiSidebar } from "react-icons/fi";
 import { useNavigate } from "react-router-dom";
 import { toast } from "react-toastify";
-import { deleteAdminUser, getAdminUsers, updateAdminUser } from "../utils/authApi";
+import { deleteAdminUser, getAdminAudit, getAdminUsers, logout as logoutApi, updateAdminUser } from "../utils/authApi";
 import { Button, EmptyState, Field, LiveRegion, Modal, Select, Toggle } from "../components/ui";
 import DoubtsModeration from "../components/admin/DoubtsModeration";
 import VideosPanel from "../components/admin/VideosPanel";
@@ -22,15 +22,6 @@ const tabs = [
   { id: "waitlist", label: "Waitlist", icon: <FaEnvelopeOpenText /> },
   { id: "audit", label: "Audit Log", icon: <FaHistory /> },
 ];
-
-const AUDIT_KEY = "kanthastSchoolAdminAudit_v1";
-function readAuditLog() {
-  try {
-    return JSON.parse(localStorage.getItem(AUDIT_KEY) || "[]");
-  } catch {
-    return [];
-  }
-}
 
 export default function AdminPanel() {
   const navigate = useNavigate();
@@ -60,24 +51,15 @@ export default function AdminPanel() {
   const [cmdQuery, setCmdQuery] = useState("");
   const [selectedIds, setSelectedIds] = useState([]);
   const [bulkBusy, setBulkBusy] = useState(false);
-  const [auditLogs, setAuditLogs] = useState(readAuditLog);
+  const [auditLogs, setAuditLogs] = useState([]);
+  const [auditError, setAuditError] = useState("");
   const [doubtsOpenOverride, setDoubtsOpenOverride] = useState(null);
 
-  const recordAudit = useCallback((action, target, details = "") => {
-    const entry = {
-      id: `${Date.now()}-${Math.random().toString(36).slice(2, 7)}`,
-      at: new Date().toISOString(),
-      actor: adminUser?.email || adminUser?.firstName || "Admin",
-      action,
-      target,
-      details,
-    };
-    setAuditLogs((prev) => {
-      const next = [entry, ...prev].slice(0, 100);
-      try { localStorage.setItem(AUDIT_KEY, JSON.stringify(next)); } catch { /* ignore */ }
-      return next;
-    });
-  }, [adminUser]);
+  // The audit log lives on the server: it is written when a change is made, so it cannot be skipped or cleared here.
+  useEffect(() => {
+    if (activeTab !== "audit" || !token) return;
+    getAdminAudit(token).then((logs) => { setAuditLogs(logs); setAuditError(""); }).catch((e) => setAuditError(e.message));
+  }, [activeTab, token]);
 
   useEffect(() => {
     const onKeyDown = (e) => {
@@ -178,6 +160,18 @@ export default function AdminPanel() {
     setSelectedIds((prev) => (prev.includes(id) ? prev.filter((x) => x !== id) : [...prev, id]));
   };
 
+  const confirmBulkSubscription = (purchased) => {
+    if (!token || selectedIds.length === 0) return;
+    const count = selectedIds.length;
+    setPendingAction({
+      title: purchased ? `Activate a subscription for ${count} user${count === 1 ? "" : "s"}?` : `Set ${count} user${count === 1 ? "" : "s"} to Free?`,
+      description: purchased ? "They get paid access straight away." : "They lose paid access straight away.",
+      body: `${count} account${count === 1 ? "" : "s"} will change.`,
+      confirmLabel: purchased ? "Activate" : "Set to Free",
+      run: () => runBulkSubscription(purchased),
+    });
+  };
+
   const runBulkSubscription = async (purchased) => {
     if (!token || selectedIds.length === 0) return;
     setBulkBusy(true);
@@ -199,7 +193,6 @@ export default function AdminPanel() {
       setUsers((prev) =>
         prev.map((u) => (selectedIds.includes(u._id) ? { ...u, subscriptionPurchased: purchased } : u))
       );
-      recordAudit("user.bulk_plan_updated", `${selectedIds.length} users`, purchased ? "Activated subscription" : "Set to Free");
       toast.success(`Updated ${selectedIds.length} users`);
       setSelectedIds([]);
     } catch (error) {
@@ -223,7 +216,6 @@ export default function AdminPanel() {
         try {
           await Promise.all(selectedIds.map((id) => deleteAdminUser(token, id)));
           setUsers((prev) => prev.filter((u) => !selectedIds.includes(u._id)));
-          recordAudit("user.bulk_deleted", `${count} users`);
           toast.success(`Deleted ${count} users`);
           setSelectedIds([]);
         } catch (error) {
@@ -282,7 +274,22 @@ export default function AdminPanel() {
     return "";
   };
 
-  const onSave = async (userId) => {
+  const onSave = (userId) => {
+    const current = users.find((u) => u._id === userId);
+    if (editForm.accountType === "Admin" && current?.accountType !== "Admin") {
+      setPendingAction({
+        title: `Make ${current?.email || "this user"} an admin?`,
+        description: "Admins can see and change every account.",
+        body: "This gives full access to the admin panel.",
+        confirmLabel: "Make admin",
+        run: () => saveUser(userId),
+      });
+      return;
+    }
+    return saveUser(userId);
+  };
+
+  const saveUser = async (userId) => {
     if (!token) return;
     const nextErrors = {
       firstName: validateEditField("firstName", editForm.firstName),
@@ -297,7 +304,6 @@ export default function AdminPanel() {
       const data = await updateAdminUser(token, userId, editForm);
       setUsers((prev) => prev.map((u) => (u._id === userId ? { ...u, ...(data.user || {}) } : u)));
       setEditUserId("");
-      recordAudit("user.updated", editForm.email || userId, `Role: ${editForm.accountType}, Plan: ${editForm.subscriptionPurchased ? "Pro" : "Free"}`);
       setStatusMessage("User updated");
       toast.success("User updated");
     } catch (error) {
@@ -315,7 +321,6 @@ export default function AdminPanel() {
       await deleteAdminUser(token, userId);
       setUsers((prev) => prev.filter((u) => u._id !== userId));
       setSelectedIds((prev) => prev.filter((id) => id !== userId));
-      recordAudit("user.deleted", userId);
       setStatusMessage("User deleted");
       toast.success("User deleted");
     } catch (error) {
@@ -338,6 +343,7 @@ export default function AdminPanel() {
   };
 
   const onLogout = () => {
+    if (token) logoutApi(token).catch(() => {});
     localStorage.removeItem("kanthastSchoolAdminToken");
     localStorage.removeItem("kanthastSchoolAdminUser");
     toast.info("Logged out");
@@ -767,23 +773,12 @@ export default function AdminPanel() {
                     <div className="flex items-center justify-between gap-3">
                       <div>
                         <h2 className="text-xl font-black text-ink">Admin Audit Log</h2>
-                        <p className="text-xs text-ink-muted">Recent administrative actions recorded in this browser.</p>
+                        <p className="text-xs text-ink-muted">Recent administrative actions, recorded on the server.</p>
                       </div>
-                      {auditLogs.length > 0 && (
-                        <Button
-                          type="button"
-                          variant="secondary"
-                          className="text-xs"
-                          onClick={() => {
-                            setAuditLogs([]);
-                            try { localStorage.removeItem(AUDIT_KEY); } catch { /* ignore */ }
-                          }}
-                        >
-                          Clear log
-                        </Button>
-                      )}
                     </div>
-                    {auditLogs.length === 0 ? (
+                    {auditError ? (
+                      <EmptyState variant="error" icon={FaHistory} title="Could not load the audit log" description={auditError} />
+                    ) : auditLogs.length === 0 ? (
                       <EmptyState icon={FaHistory} title="No audit events yet" description="User edits, deletions, and bulk actions will appear here." />
                     ) : (
                       <div className="card overflow-hidden">
@@ -800,7 +795,7 @@ export default function AdminPanel() {
                             </thead>
                             <tbody className="divide-y divide-line">
                               {auditLogs.map((log) => (
-                                <tr key={log.id} className="hover:bg-surface-sunken/35 text-xs">
+                                <tr key={log._id} className="hover:bg-surface-sunken/35 text-xs">
                                   <td className="px-4 py-2.5 text-ink-subtle tabular-nums whitespace-nowrap">
                                     {new Date(log.at).toLocaleString("en-IN")}
                                   </td>
@@ -870,10 +865,10 @@ export default function AdminPanel() {
         <div className="fixed bottom-4 left-1/2 z-30 flex -translate-x-1/2 flex-wrap items-center gap-3 rounded-2xl border border-line bg-surface px-4 py-2.5 shadow-e4">
           <span className="text-xs font-bold text-ink tabular-nums">{selectedIds.length} selected</span>
           <div className="flex items-center gap-1.5">
-            <Button type="button" className="px-3 py-1 text-xs" onClick={() => runBulkSubscription(true)} loading={bulkBusy}>
+            <Button type="button" className="px-3 py-1 text-xs" onClick={() => confirmBulkSubscription(true)} loading={bulkBusy}>
               Activate Plan
             </Button>
-            <Button type="button" variant="secondary" className="px-3 py-1 text-xs" onClick={() => runBulkSubscription(false)} disabled={bulkBusy}>
+            <Button type="button" variant="secondary" className="px-3 py-1 text-xs" onClick={() => confirmBulkSubscription(false)} disabled={bulkBusy}>
               Set Free
             </Button>
             <Button type="button" variant="danger" className="px-3 py-1 text-xs" onClick={confirmBulkDelete} disabled={bulkBusy}>

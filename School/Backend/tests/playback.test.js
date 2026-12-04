@@ -5,10 +5,12 @@ import { parseLessonId, playbackDecision as decide } from "../services/lessonAcc
 // Most rules below are about the paid launch, so they run with payments open.
 const playbackDecision = (...args) => {
   process.env.PAYMENTS_OPEN = "true";
+  process.env.REFUND_POLICY_PUBLISHED = "true";
   try {
     return decide(...args);
   } finally {
     delete process.env.PAYMENTS_OPEN;
+    delete process.env.REFUND_POLICY_PUBLISHED;
   }
 };
 import { rewriteMediaPlaylist } from "../services/playlist.js";
@@ -68,6 +70,7 @@ test("keys are stable per lesson, differ between lessons and secrets, and are 16
 
 test("until payments open, every signed in student can watch every lesson, and signed out visitors still cannot", () => {
   delete process.env.PAYMENTS_OPEN;
+  delete process.env.REFUND_POLICY_PUBLISHED;
   const lesson = parseLessonId("c10-science-ch05-t07");
   assert.deepEqual(decide({ subscriptionPurchased: false, schoolClass: "8" }, lesson), { allowed: true, reason: "free-until-payments-open" });
   assert.equal(decide(null, lesson).allowed, false);

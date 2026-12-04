@@ -457,6 +457,10 @@ html:not(.dark) .kb-app .kb-sky-bg::before {
 .lib-row:hover .lib-thumb i, .lib-thumb.is-soon i { opacity: 1; }
 .lib-thumb.is-soon { background: linear-gradient(135deg, var(--kb-track), color-mix(in srgb, var(--kb-blue) 28%, var(--kb-track))); }
 @media (min-width: 640px) { .lib-thumb { display: block; } }
+.lib-view { display: inline-flex; padding: 3px; border: 1px solid var(--kb-line); border-radius: 999px; background: var(--kb-chip); }
+.lib-view button { min-height: 34px; padding: 0 14px; border-radius: 999px; font-size: 13.5px; font-weight: 600; color: var(--kb-muted); }
+.lib-view button[aria-pressed="true"] { background: var(--kb-card, #fff); color: var(--kb-ink); box-shadow: 0 1px 2px rgb(0 0 0 / 0.1); }
+.lib-row.is-soon { opacity: 0.62; }
 .lib-title { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; border-radius: 8px; text-align: left; font-size: max(14px, calc(var(--s) * 15)); font-weight: 600; line-height: 1.35; color: var(--kb-ink); }
 
 @media (min-width: 1024px) {
@@ -620,3 +624,14 @@ html:not(.dark) .kb-app .kb-sky-bg::before {
 }
 .lib-chapter h2 .lib-qna { margin-left: auto; padding: 3px 10px; border-radius: 999px; background: color-mix(in srgb, var(--kb-blue) 10%, transparent); font-size: 12px; font-weight: 700; color: var(--kb-blue); white-space: nowrap; }
 .lib-chapter h2 .lib-qna:hover { background: color-mix(in srgb, var(--kb-blue) 18%, transparent); }
+
+/* Dashboard without the cap art, badges or quote card. */
+.dash-hero.is-plain { grid-template-columns: minmax(0, 1fr); min-height: 0; }
+.dash-hero:not(.is-plain) { grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 1024px) { .dash-hero:not(.is-plain) { grid-template-columns: minmax(0, 1fr) max(calc(var(--s) * 530), 430px); gap: calc(var(--s) * 20); } }
+.dash-bottom.is-solo { grid-template-columns: minmax(0, 1fr); }
+
+/* Unread count on the bell */
+.kb-side-bell, .kb-topbar > a { position: relative; }
+.kb-bell-count { position: absolute; top: 4px; left: 22px; min-width: 16px; height: 16px; padding: 0 4px; border-radius: 999px; background: #e5484d; color: #fff; font-size: 10px; font-weight: 700; line-height: 16px; text-align: center; }
+.kb-topbar > a .kb-bell-count { top: 2px; left: auto; right: 2px; }

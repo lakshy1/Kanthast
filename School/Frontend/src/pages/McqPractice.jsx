@@ -16,6 +16,7 @@ import {
   getMcqResult,
   getMcqHistory
 } from "../utils/practiceApi";
+import { getSelectedSchoolClass } from "../utils/schoolCatalogData";
 import "../styles/practice-studio.css";
 import { Choice, PracticeSetup, Results, SessionBar } from "../components/practice/PracticeKit";
 
@@ -388,7 +389,7 @@ function ResultsScreen({ result, onRestart, subject }) {
 
 // ── Session Picker with History ───────────────────────────────────────────────
 function SessionPicker({ onStart, loading: starting }) {
-  const selectedClass = "10"; // the only class with questions so far
+  const selectedClass = getSelectedSchoolClass();
   const [subjects, setSubjects] = useState([]);
   const [chapters, setChapters] = useState([]);
   const [loadingSubjects, setLoadingSubjects] = useState(true);
@@ -567,7 +568,7 @@ function QuestionScreen({
         chosenShuffledIndex: selected,
         responseMs: Date.now() - startTimeRef.current,
       });
-      onAnswerRecord({ index: questionIndex, chosenIndex: selected, feedback: result.feedback, isCorrect: result.feedback.isCorrect, nextQuestion: result.nextQuestion });
+      onAnswerRecord({ index: questionIndex, chosenIndex: selected, feedback: result.feedback, isCorrect: result.feedback?.isCorrect, nextQuestion: result.nextQuestion });
       if (mode !== "practice") {
         if (result.isLast || isLast) onComplete();
         else onAdvance();
@@ -712,7 +713,7 @@ export default function McqPractice() {
   const handleStart = async (config) => {
     setStarting(true);
     try {
-      const data = await startMcqSession({ schoolClass: config.class || "10", ...config });
+      const data = await startMcqSession({ schoolClass: config.class || getSelectedSchoolClass(), ...config });
       setSessionId(data.sessionId);
       setQuestions([data.question]);
       setAnswers([]);

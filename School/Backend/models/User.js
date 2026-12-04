@@ -243,6 +243,8 @@ const userSchema = new mongoose.Schema({
         type: Date,
         default: null,
     },
+    // When the student last opened "My doubts"; replies and removals after this are unread.
+    doubtsSeenAt: { type: Date, default: null },
     schoolClass: {
         type: String,
         enum: ["", "1", "2", "3", "4", "5", "6", "7", "8", "9", "10"],

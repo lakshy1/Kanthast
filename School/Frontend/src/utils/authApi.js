@@ -576,3 +576,14 @@ export async function deleteAdminUser(token, userId) {
   }
   return data;
 }
+
+export async function getAdminAudit(token) {
+  const response = await apiFetch("/auth/admin/audit", { headers: { ...getAuthHeaders(token) }, credentials: "include" });
+  if (response.status === 401) {
+    handleUnauthorized("/auth/admin");
+    throw new Error("Admin session expired. Please log in again.");
+  }
+  const data = await response.json().catch(() => ({}));
+  if (!response.ok || !data.success) throw new Error(data.message || "Failed to load the audit log");
+  return data.logs || [];
+}

@@ -5,8 +5,14 @@ import FlashcardProgress from "../models/FlashcardProgress.js";
 import { CLASS_10_FLASHCARDS } from "../data/class10FlashcardSeed.js";
 
 // Helper: standard error response
-const fail = (res, status, message, extra = {}) =>
-  res.status(status).json({ success: false, message, ...extra });
+// A 500 never carries the raw error text (database and library messages are for the log, not the student).
+const fail = (res, status, message, extra = {}) => {
+  if (status === 500) {
+    console.error("[practice]", message);
+    message = "Something went wrong. Please try again.";
+  }
+  return res.status(status).json({ success: false, message, ...extra });
+};
 
 // Ensure seed cards are synced safely without duplicates
 let flashcardSeedPromise = null;
@@ -39,9 +45,7 @@ export const getSubjects = async (req, res) => {
   let { class: schoolClass = "10" } = req.query;
   await ensureSeedFlashcards();
 
-  if (schoolClass !== "10") {
-    schoolClass = "10";
-  }
+  schoolClass = ["8", "9", "10"].includes(String(schoolClass)) ? String(schoolClass) : "10";
 
   try {
     const subjects = await Flashcard.distinct("subject", {
@@ -77,9 +81,7 @@ export const getChapters = async (req, res) => {
   if (!subject) return fail(res, 400, "subject is required");
   await ensureSeedFlashcards();
 
-  if (schoolClass !== "10") {
-    schoolClass = "10";
-  }
+  schoolClass = ["8", "9", "10"].includes(String(schoolClass)) ? String(schoolClass) : "10";
 
   try {
     const rows = await Flashcard.aggregate([
@@ -119,9 +121,7 @@ export const startSession = async (req, res) => {
 
   if (!subject) return fail(res, 400, "subject is required");
 
-  if (schoolClass !== "10") {
-    schoolClass = "10";
-  }
+  schoolClass = ["8", "9", "10"].includes(String(schoolClass)) ? String(schoolClass) : "10";
 
   await ensureSeedFlashcards();
 
@@ -135,39 +135,44 @@ export const startSession = async (req, res) => {
       filter.chapterNo = Number(chapterNo);
     }
 
+    const size = Math.min(Math.max(Number(limit) || 15, 1), 50);
+    const shuffle = (list) => list.map((c) => [Math.random(), c]).sort((a, b) => a[0] - b[0]).map(([, c]) => c);
+
     let cards = [];
 
     if (mode === "spaced_review") {
-      // Find cards due today or earlier for this user
-      const dueProgress = await FlashcardProgress.find({
-        user: userId,
-        subject,
-        nextReviewAt: { $lte: new Date() },
-      })
-        .select("card")
-        .limit(Number(limit) || 20);
-
-      const dueCardIds = dueProgress.map((p) => p.card);
-
-      if (dueCardIds.length > 0) {
-        cards = await Flashcard.find({
-          _id: { $in: dueCardIds },
-          isPublished: true,
-        });
+      // Cards that are due (oldest first), then cards this student has never seen, within the chosen class,
+      // subject and chapter. Nothing due and nothing new means there is nothing to review today.
+      const pool = await Flashcard.find(filter).select("_id").lean();
+      const poolIds = pool.map((c) => c._id);
+      const progress = await FlashcardProgress.find({ user: userId, card: { $in: poolIds } })
+        .select("card nextReviewAt")
+        .lean();
+      const seen = new Set(progress.map((p) => String(p.card)));
+      const dueIds = progress
+        .filter((p) => p.nextReviewAt && p.nextReviewAt <= new Date())
+        .sort((a, b) => a.nextReviewAt - b.nextReviewAt)
+        .slice(0, size)
+        .map((p) => p.card);
+      const freshIds = shuffle(poolIds.filter((id) => !seen.has(String(id)))).slice(0, size - dueIds.length);
+      const wanted = [...dueIds, ...freshIds];
+      if (wanted.length === 0) {
+        return fail(res, 404, "Nothing is due for review in this selection. Come back tomorrow, or switch to Standard.");
       }
-    }
-
-    // If practice mode or not enough due cards, fetch standard deck
-    if (cards.length === 0) {
-      cards = await Flashcard.find(filter).limit(Number(limit) || 20);
+      const found = await Flashcard.find({ _id: { $in: wanted }, isPublished: true });
+      const byId = new Map(found.map((c) => [String(c._id), c]));
+      cards = wanted.map((id) => byId.get(String(id))).filter(Boolean);
+    } else {
+      // Standard: a fresh random draw every time, not the same first cards of the chapter.
+      cards = await Flashcard.aggregate([{ $match: filter }, { $sample: { size } }]);
     }
 
     if (cards.length === 0) {
       return fail(res, 404, "No flashcards found for selected criteria.");
     }
 
-    // Shuffle deck for fresh retrieval
-    const shuffledCards = [...cards].sort(() => Math.random() - 0.5);
+    // Due cards keep their order (most overdue first); a standard draw is already random.
+    const shuffledCards = cards;
 
     // Create session in database
     const session = await FlashcardSession.create({
@@ -303,9 +308,11 @@ export const rateCard = async (req, res) => {
     else if (numRating === 3) session.goodCount += 1;
     else if (numRating === 4) session.easyCount += 1;
 
-    const totalReviewed = session.cardsReviewed.length;
+    // A card sent round again still counts once, so the session is complete when every card has been seen.
+    const totalReviewed = new Set(session.cardsReviewed.map((r) => String(r.card))).size;
     const masteredCount = session.goodCount + session.easyCount;
-    session.masteryScore = totalReviewed > 0 ? Math.round((masteredCount / totalReviewed) * 100) : 0;
+    const ratings = session.cardsReviewed.length;
+    session.masteryScore = ratings > 0 ? Math.round((masteredCount / ratings) * 100) : 0;
 
     if (totalReviewed >= session.cardsTotal) {
       session.status = "completed";

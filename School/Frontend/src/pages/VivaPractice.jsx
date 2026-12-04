@@ -18,6 +18,7 @@ import {
   getVivaResult,
   getVivaHistory,
 } from "../utils/practiceApi";
+import { getSchoolClassLabel, getSelectedSchoolClass } from "../utils/schoolCatalogData";
 import "../styles/practice-studio.css";
 import { Choice, PracticeSetup, Results, SessionBar } from "../components/practice/PracticeKit";
 import useViva from "../utils/useViva";
@@ -286,9 +287,9 @@ export default function VivaPractice() {
   const [screen, setScreen] = useState("picker");
 
   // Setup config
-  const selectedClass = "10"; // the only class with questions so far
+  const selectedClass = getSelectedSchoolClass();
   const [subjects, setSubjects] = useState([]);
-  const [selectedSubject, setSelectedSubject] = useState("Science");
+  const [selectedSubject, setSelectedSubject] = useState("");
   const [chapters, setChapters] = useState([]);
   const [selectedChapterNo, setSelectedChapterNo] = useState("");
   const [mode, setMode] = useState("standard");
@@ -496,6 +497,7 @@ export default function VivaPractice() {
           onChapter={setSelectedChapterNo}
           allHint={prompts(countOf(subjectInfo))}
           summary={`${chapterTitle || "All chapters"} · ${mode === "strict" ? "Strict board" : "Supportive coach"} · ${questionsLabel(sessionCount)}`}
+          noContentText={`Voice questions for ${getSchoolClassLabel(selectedClass)} are being added. MCQ practice and board questions are ready for this class.`}
           startLabel="Start talking"
           startIcon={FiMic}
           onStart={handleStartSession}

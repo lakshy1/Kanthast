@@ -147,6 +147,7 @@
         html.dark #boot-loader .bl-disc { background: #121c3c; box-shadow: 0 24px 60px -24px rgb(0 0 0 / 0.8); }
         html.dark #boot-loader .bl-word { color: #eef2ff; }
         html.dark #boot-loader .bl-tag { color: #92a0ca; }
+        #boot-loader.is-quick { transition: opacity 0.2s ease, visibility 0.2s ease; }
         #boot-loader.is-quick * { animation-delay: 0s !important; animation-duration: 0.35s !important; }
         #boot-loader.is-quick .bl-ring { animation: bl-fade 0.3s ease forwards, bl-spin 2.6s linear infinite !important; }
         @media (prefers-reduced-motion: reduce) {
@@ -155,7 +156,7 @@
           #boot-loader.is-done .bl-card { transform: none; }
         }
       </style>
-      <script>try { if (sessionStorage.getItem("kanthastIntroSeen")) document.getElementById("boot-loader").classList.add("is-quick"); } catch (e) {}</script>
+      <script>try { if (localStorage.getItem("kanthastIntroSeen")) document.getElementById("boot-loader").classList.add("is-quick"); } catch (e) {}</script>
       <div class="bl-card">
         <div class="bl-disc" aria-hidden="true">
           <span class="bl-ring"></span>

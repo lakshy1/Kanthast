@@ -306,8 +306,8 @@ const generateAssistantReply = async ({ prompt, context }) => {
   return null; // no provider: the caller answers with PROVIDER_MISSING_REPLY
 };
 
-const PROVIDER_MISSING_REPLY =
-  "AI provider key missing. Add GEMINI_API_KEY or OPENAI_API_KEY in backend .env to enable live assistant responses.";
+// With no provider configured the student sees the same plain apology as any other outage, never a setup note.
+const PROVIDER_MISSING_REPLY = AI_UNAVAILABLE_REPLY;
 
 const buildSessionTitle = (text = "") => {
   const clean = text.trim().replace(/\s+/g, " ");

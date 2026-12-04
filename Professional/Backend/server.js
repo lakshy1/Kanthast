@@ -30,6 +30,7 @@ const PORT = process.env.PORT || 4010;
 
 // Database connection: start early, and make every request wait for it.
 connectDB().catch(() => {});
+app.disable("x-powered-by");
 
 // Middlewares
 app.use(
@@ -43,6 +44,12 @@ app.use(
 );
 app.use(express.urlencoded({ extended: true, limit: "15mb" }));
 app.use(cookieParser());
+// Express 5 leaves req.body undefined when no body is sent; controllers destructure it.
+app.use((req, _res, next) => {
+  req.body ??= {};
+  next();
+});
+
 
 const allowedOrigins = [
   process.env.CLIENT_URL,
@@ -52,6 +59,9 @@ const allowedOrigins = [
     : []),
   "http://localhost:5170",
   "http://localhost:5173",
+  // The Android and iOS apps. Sign-in is a token sent in a header, never a cookie.
+  "https://localhost",
+  "capacitor://localhost",
 ].filter(Boolean);
 
 app.use(
@@ -60,7 +70,7 @@ app.use(
       if (!origin || allowedOrigins.includes(origin)) {
         return callback(null, true);
       }
-      return callback(new Error("Not allowed by CORS"));
+      return callback(null, false);
     },
     credentials: true,
     methods: ["GET", "POST", "PUT", "PATCH", "DELETE", "OPTIONS"],
@@ -71,6 +81,8 @@ app.use(
   fileUpload({
     useTempFiles: true,
     tempFileDir: "/tmp/",
+    limits: { fileSize: 10 * 1024 * 1024 },
+    abortOnLimit: true,
   })
 );
 
@@ -114,6 +126,21 @@ app.get(["/health", "/api/v1/health"], async (req, res) => {
 // Default route
 app.get("/", (req, res) => {
   res.send("🚀 Server is running successfully!");
+});
+
+// Unknown API paths and any error that escapes a route answer in JSON, never an HTML page with a stack.
+app.use((req, res) => {
+  res.status(404).json({ success: false, message: "Not found" });
+});
+app.use((err, req, res, _next) => {
+  const status = err.status || err.statusCode || 500;
+  if (status >= 500) console.error(`${req.method} ${req.originalUrl}`, err);
+  const message =
+    err.type === "entity.parse.failed" ? "The request body is not valid JSON."
+    : err.type === "entity.too.large" ? "The request is too large."
+    : status < 500 && err.expose ? err.message
+    : "Something went wrong. Please try again.";
+  res.status(status).json({ success: false, message });
 });
 
 // Start server. On Vercel the platform runs the exported app instead.

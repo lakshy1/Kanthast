@@ -6,8 +6,8 @@
 //   - the app stylesheet (non-blocking in production), so the page is never
 //     shown unstyled.
 // Then it lifts away over 0.7s and removes itself.
-const INTRO_MS = 2200;
-const QUICK_MS = 700;
+const INTRO_MS = 1700;
+const QUICK_MS = 0;
 
 const cssReady = () =>
   getComputedStyle(document.documentElement).getPropertyValue("--kb-edge").trim() !== "";
@@ -25,12 +25,12 @@ export function hideBootLoader() {
       return;
     }
     try {
-      sessionStorage.setItem("kanthastIntroSeen", "1");
+      localStorage.setItem("kanthastIntroSeen", "1");
     } catch {
       /* private mode: the intro just plays again next time */
     }
     el.classList.add("is-done");
-    window.setTimeout(() => el.remove(), 750);
+    window.setTimeout(() => el.remove(), el.classList.contains("is-quick") ? 250 : 750);
   };
   finish();
 }

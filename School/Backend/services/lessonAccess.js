@@ -8,7 +8,10 @@ export const FREE_TOPICS_PER_CHAPTER = 2;
 
 // Until payments open, every lesson that has a video is free for any signed in student. Flip this on
 // the server (PAYMENTS_OPEN=true) together with PAYMENTS_OPEN in Frontend/src/config/launch.js.
-export const paymentsOpen = () => String(process.env.PAYMENTS_OPEN || "").trim().toLowerCase() === "true";
+const flag = (name) => String(process.env[name] || "").trim().toLowerCase() === "true";
+// Money is taken (and paywalls appear) only when payments are switched on AND the refund policy has been
+// approved and published. REFUND_POLICY_PUBLISHED=true is set by the owner after reading the refund page.
+export const paymentsOpen = () => flag("PAYMENTS_OPEN") && flag("REFUND_POLICY_PUBLISHED");
 
 export function parseLessonId(id) {
   const m = LESSON_ID.exec(String(id || ""));

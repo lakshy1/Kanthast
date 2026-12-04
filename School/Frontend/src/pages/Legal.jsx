@@ -1,6 +1,7 @@
 import React from "react";
 import { Helmet } from "react-helmet-async";
 import { Link } from "react-router-dom";
+import { PAYMENTS_OPEN } from "../config/launch";
 import { SITE_URL } from "../utils/seo";
 import { Eyebrow, Accent } from "../components/ui/Brandmarks";
 
@@ -109,22 +110,45 @@ const DOCS = {
   },
   refunds: {
     title: "Refund Policy",
-    intro: "How payments and refunds work on Kanthast today.",
-    sections: [
-      {
-        heading: "Payments today",
-        body: [
-          "Payments are not open yet, so nothing can be charged.",
+    intro: PAYMENTS_OPEN
+      ? "How payments and refunds work on Kanthast."
+      : "How payments and refunds work on Kanthast today.",
+    // DRAFT TERMS: the owner must read and approve these before REFUND_POLICY_PUBLISHED=true is set on the server.
+    sections: PAYMENTS_OPEN
+      ? [
+          {
+            heading: "What you buy",
+            body: [
+              "A paid plan is a one-time payment for access for the period shown at checkout. Nothing renews automatically, and we never charge you again unless you buy again.",
+              "Card, UPI and bank details are handled by Razorpay. We never see them.",
+            ],
+          },
+          {
+            heading: "Refunds",
+            body: [
+              "Ask within 7 days of paying and we refund the full amount, whatever the reason. Send the request from the Contact page with the email you signed up with.",
+              "After 7 days we refund only a payment that was charged twice or that was taken without the plan being activated.",
+              "Refunds go back to the original payment method. Banks usually take 5 to 7 working days to show them.",
+            ],
+          },
+          {
+            heading: "Problems with a payment",
+            body: ["If you were charged and the plan did not start, write to us from the Contact page with the payment ID. We will fix it or refund you."],
+          },
+        ]
+      : [
+          {
+            heading: "Payments today",
+            body: ["Payments are not open yet, so nothing can be charged."],
+          },
+          {
+            heading: "Before paid plans start charging",
+            body: [
+              "The refund policy will be published on this page before any real payment is taken.",
+              "Questions in the meantime can be sent through the Contact page.",
+            ],
+          },
         ],
-      },
-      {
-        heading: "Before paid plans start charging",
-        body: [
-          "A full refund policy will be published on this page before any real payment is taken.",
-          "Questions in the meantime can be sent through the Contact page.",
-        ],
-      },
-    ],
   },
 };
 

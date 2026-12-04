@@ -6,11 +6,13 @@ const future = new Date(Date.now() + 86_400_000).toISOString();
 const past = new Date(Date.now() - 86_400_000).toISOString();
 const withPayments = (fn) => {
   process.env.PAYMENTS_OPEN = "true";
+  process.env.REFUND_POLICY_PUBLISHED = "true";
   process.env.LECTURES_LIVE = "true";
   try {
     return fn();
   } finally {
     delete process.env.PAYMENTS_OPEN;
+    delete process.env.REFUND_POLICY_PUBLISHED;
     delete process.env.LECTURES_LIVE;
   }
 };
@@ -30,6 +32,7 @@ test("signed out visitors are always turned away", () => {
 
 test("until payments open, any signed in student can open any lecture", () => {
   delete process.env.PAYMENTS_OPEN;
+  delete process.env.REFUND_POLICY_PUBLISHED;
   assert.deepEqual(whenLive(() => lectureDecision({ subscriptionPurchased: false }, 9)), { allowed: true, reason: "free-until-payments-open" });
 });
 

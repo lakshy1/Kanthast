@@ -22,6 +22,7 @@ const PAID = { status: "captured", order_id: "order_1", amount: 1000000, currenc
 
 test("no order is created while payments are closed", async () => {
   delete process.env.PAYMENTS_OPEN;
+  delete process.env.REFUND_POLICY_PUBLISHED;
   process.env.LECTURES_LIVE = "true";
   const created = mock.method(instance.orders, "create", async () => ({ id: "order_x" }));
   const res = await call(createOrder, { user: { _id: "u1", schoolClass: "9" }, body: { planId: PLANS[0].id } });
@@ -32,6 +33,7 @@ test("no order is created while payments are closed", async () => {
 
 test("the server sets the price, whatever the browser sends", async () => {
   process.env.PAYMENTS_OPEN = "true";
+  process.env.REFUND_POLICY_PUBLISHED = "true";
   process.env.LECTURES_LIVE = "true";
   const created = mock.method(instance.orders, "create", async () => ({ id: "order_1" }));
   const saved = mock.method(PaymentOrder, "create", async () => ({}));
@@ -41,6 +43,7 @@ test("the server sets the price, whatever the browser sends", async () => {
   assert.equal(saved.mock.calls[0].arguments[0].currency, "INR");
   assert.equal((await call(createOrder, { user: { _id: "u1" }, body: { planId: "free" } })).code, 400);
   delete process.env.PAYMENTS_OPEN;
+  delete process.env.REFUND_POLICY_PUBLISHED;
   mock.restoreAll();
 });
 

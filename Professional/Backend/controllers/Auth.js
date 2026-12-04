@@ -3,8 +3,10 @@ import bcrypt from "bcrypt";
 import jwt from "jsonwebtoken";
 import { JWT_OPTIONS } from "../config/app.js";
 import OTP from "../models/OTP.js";
+import { checkOtp, newOtpCode } from "../utils/otp.js";
 import Profile from "../models/Profile.js";
 import User from "../models/User.js";
+import AdminAudit from "../models/AdminAudit.js";
 import { planEnd } from "../services/plans.js";
 import { hasActivePlan } from "../services/lectureAccess.js";
 import { deleteAccountData } from "../services/accountDeletion.js";
@@ -48,9 +50,10 @@ const defaultSettings = {
   showProgressPercent: true,
 };
 
+// A Mongoose subdocument spreads its parent too (the whole user, password hash included), so copy plain values.
 const normalizeSettings = (settings = {}) => ({
   ...defaultSettings,
-  ...(settings || {}),
+  ...(settings?.toObject ? settings.toObject() : settings || {}),
 });
 
 export const sendOTP = async (req, res) => {
@@ -70,7 +73,7 @@ export const sendOTP = async (req, res) => {
     // Keep only the newest OTP relevant for verification.
     await OTP.deleteMany({ email: normalizedEmail });
 
-    const otp = Math.floor(100000 + Math.random() * 900000).toString();
+    const otp = newOtpCode();
     await OTP.create({ email: normalizedEmail, otp });
 
     return res.status(200).json({ success: true, message: "OTP sent successfully" });
@@ -107,8 +110,7 @@ export const signUp = async (req, res) => {
       return res.status(409).json({ success: false, message: "User already registered" });
     }
 
-    const recentOTP = await OTP.findOne({ email: normalizedEmail }).sort({ createdAt: -1 });
-    if (!recentOTP || recentOTP.otp !== normalizedOtp) {
+    if (!(await checkOtp(normalizedEmail, normalizedOtp))) {
       return res.status(400).json({ success: false, message: "Invalid or expired OTP" });
     }
 
@@ -367,10 +369,13 @@ export const adminLogin = async (req, res) => {
     }
 
     const adminUser = await ensureAdminUser();
+    // A session row with the token's id, so an admin token can be revoked (logout, or when the row is removed).
+    const sessionId = newSessionId();
+    await createSession({ userId: adminUser._id, tokenId: sessionId, request: req, session: { deviceName: "Admin panel" } });
     const token = jwt.sign(
       { id: adminUser._id, accountType: "Admin" },
       process.env.JWT_SECRET,
-      { ...JWT_OPTIONS, expiresIn: "1d" }
+      { ...JWT_OPTIONS, expiresIn: "1d", jwtid: sessionId }
     );
 
     return res.status(200).json({
@@ -380,6 +385,19 @@ export const adminLogin = async (req, res) => {
     });
   } catch (error) {
     return res.status(500).json({ success: false, message: error.message });
+  }
+};
+
+// Best effort: a failed log write never blocks the change that was made.
+const audit = (req, action, target, details = "") =>
+  AdminAudit.create({ actor: req.user?.email || "admin", action, target, details, ip: req.ip || "" }).catch(() => {});
+
+export const getAdminAudit = async (_req, res) => {
+  try {
+    const logs = await AdminAudit.find({}).sort({ at: -1 }).limit(200).lean();
+    return res.status(200).json({ success: true, logs });
+  } catch {
+    return res.status(500).json({ success: false, message: "Could not load the audit log" });
   }
 };
 
@@ -432,6 +450,7 @@ export const updateUserByAdmin = async (req, res) => {
       });
     }
 
+    const before = { accountType: user.accountType, subscriptionPurchased: Boolean(user.subscriptionPurchased) };
     const nextEmail = email?.trim().toLowerCase();
     if (nextEmail && nextEmail !== user.email) {
       const existing = await User.findOne({ email: nextEmail, _id: { $ne: user._id } });
@@ -475,7 +494,17 @@ export const updateUserByAdmin = async (req, res) => {
     if (subscriptionCurrency !== undefined) user.subscriptionCurrency = subscriptionCurrency || "";
     if (subscriptionPaymentId !== undefined) user.subscriptionPaymentId = subscriptionPaymentId || "";
 
+    const roleChanged = before.accountType !== user.accountType;
+    const planChanged = before.subscriptionPurchased !== Boolean(user.subscriptionPurchased);
     await user.save();
+    await audit(
+      req,
+      roleChanged ? "user.role_changed" : "user.updated",
+      user.email,
+      [roleChanged ? `Role ${before.accountType} to ${user.accountType}` : "", planChanged ? (user.subscriptionPurchased ? "Plan activated" : "Plan set to Free") : ""]
+        .filter(Boolean)
+        .join(", ")
+    );
 
     return res.status(200).json({
       success: true,
@@ -506,7 +535,9 @@ export const deleteUserByAdmin = async (req, res) => {
       return res.status(404).json({ success: false, message: "User not found" });
     }
 
+    const deletedEmail = user.email;
     await deleteAccountData(user);
+    await audit(req, "user.deleted", deletedEmail);
 
     return res.status(200).json({
       success: true,

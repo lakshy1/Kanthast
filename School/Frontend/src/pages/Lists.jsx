@@ -48,6 +48,7 @@ export default function Lists() {
   const [selectedSchoolClass, setSelectedSchoolClassState] = useState(() => getSelectedSchoolClass());
   const [activeTab, setActiveTab] = useState("Science");
   const [query, setQuery] = useState("");
+  const [showAll, setShowAll] = useState(false);
   const [activeSection, setActiveSection] = useState(null);
   const [isSectionsOpen, setIsSectionsOpen] = useState(false);
   const [activeNotesContext, setActiveNotesContext] = useState(null);
@@ -105,6 +106,32 @@ export default function Lists() {
     [selectedSchoolClass, liveVersion]
   );
 
+  // Most of the catalogue is still being recorded. By default show only lessons that can be watched;
+  // "All lessons" shows the planned ones too. A class with nothing live yet shows everything.
+  const liveCount = useMemo(
+    () => Object.values(dbModules).reduce((n, m) => n + m.sections.reduce((k, sec) => k + sec.lectures.filter((l) => l.videoLink).length, 0), 0),
+    [dbModules]
+  );
+  const readyOnly = !showAll && liveCount > 0;
+  const viewModules = useMemo(
+    () =>
+      Object.fromEntries(
+        Object.entries(dbModules).map(([name, module]) => {
+          // `order` is the lesson's place in its chapter, which the free-lesson rule counts from.
+          const sections = module.sections
+            .map((sec) => {
+              const lectures = sec.lectures.map((lecture, order) => ({ ...lecture, order })).filter((lecture) => !readyOnly || lecture.videoLink);
+              const ready = lectures.filter((l) => l.videoLink).length;
+              return { ...sec, lectures, total: readyOnly ? `${ready} ${ready === 1 ? "lesson" : "lessons"} ready` : sec.total };
+            })
+            .filter((sec) => sec.lectures.length > 0);
+          const ready = sections.reduce((n, sec) => n + sec.lectures.filter((l) => l.videoLink).length, 0);
+          return [name, { ...module, sections, readyCount: ready }];
+        })
+      ),
+    [dbModules, readyOnly]
+  );
+
   const trimmedQuery = query.trim();
   const searching = trimmedQuery.length > 0;
 
@@ -114,17 +141,17 @@ export default function Lists() {
     if (!searching) return [];
     const needle = trimmedQuery.toLowerCase();
     const groups = [];
-    for (const [moduleName, module] of Object.entries(dbModules)) {
+    for (const [moduleName, module] of Object.entries(viewModules)) {
       for (const sec of module.sections || []) {
         const matches = [];
-        sec.lectures.forEach((lecture, lectureIndex) => {
-          if (lecture.title.toLowerCase().includes(needle)) matches.push({ lecture, lectureIndex });
+        sec.lectures.forEach((lecture) => {
+          if (lecture.title.toLowerCase().includes(needle)) matches.push({ lecture, lectureIndex: lecture.order });
         });
         if (matches.length) groups.push({ moduleName, sec, matches });
       }
     }
     return groups;
-  }, [dbModules, searching, trimmedQuery]);
+  }, [viewModules, searching, trimmedQuery]);
 
   const searchMatchCount = useMemo(
     () => searchResults.reduce((sum, group) => sum + group.matches.length, 0),
@@ -135,12 +162,12 @@ export default function Lists() {
     setSelectedSchoolClassState(getSelectedSchoolClass());
   }, [profileData]);
 
-  const tabs = useMemo(() => Object.keys(dbModules), [dbModules]);
+  const tabs = useMemo(() => Object.keys(viewModules), [viewModules]);
   // the app's own chapter list for this subject, to find a library chapter's number for its board questions
   const curriculumChapters = (getSchoolSubjectsForClass(selectedSchoolClass).find((sub) => sub.name === activeTab)?.chapters || []).map((title, i) => ({ no: i + 1, title }));
   const activeModule = useMemo(
-    () => dbModules[activeTab] || dbModules[tabs[0]] || { totalDuration: "--:--", sections: [] },
-    [activeTab, dbModules, tabs]
+    () => viewModules[activeTab] || viewModules[tabs[0]] || { totalDuration: "--:--", sections: [] },
+    [activeTab, viewModules, tabs]
   );
 
   const activeSectionTitle = useMemo(() => {
@@ -321,11 +348,13 @@ export default function Lists() {
     };
     const openVideo = () =>
       access.videoLocked ? navigate(access.lockedTarget) : openLectureResource("video", moduleName, sec.title, lecture);
+    // A lesson that is not recorded yet has nothing to open: no title link, no MCQ, notes or play buttons.
+    const hasMcqs = !comingSoon && getLessonNotesAndMcqs({ videoId: lecture.videoId, title: lecture.title, section: sec.title, module: moduleName }).mcqs.length > 0;
 
     return (
       <div
         key={`${moduleName}-${sec.id}-${lecture.title}-${lectureIndex}`}
-        className="lib-row"
+        className={`lib-row${comingSoon ? " is-soon" : ""}`}
       >
         <div className="flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between sm:gap-3">
           <div className="flex min-w-0 items-center gap-3 pr-2">
@@ -345,14 +374,18 @@ export default function Lists() {
               <i>{comingSoon ? <FaClock /> : <FaPlay />}</i>
             </span>
             <div className="min-w-0">
-            <button
-              type="button"
-              onClick={openVideo}
-              aria-describedby={metaId}
-              className="lib-title after:absolute after:inset-0 after:rounded-card"
-            >
-              {title}
-            </button>
+            {comingSoon ? (
+              <p className="lib-title text-ink-muted" aria-describedby={metaId}>{title}</p>
+            ) : (
+              <button
+                type="button"
+                onClick={openVideo}
+                aria-describedby={metaId}
+                className="lib-title after:absolute after:inset-0 after:rounded-card"
+              >
+                {title}
+              </button>
+            )}
             <p id={metaId} className="mt-1 flex flex-wrap items-center gap-x-2 gap-y-1 text-sm text-ink-subtle tabular-nums">
               <span>{lecture.duration}</span>
               {comingSoon && (
@@ -361,7 +394,7 @@ export default function Lists() {
                   <span>Coming soon</span>
                 </>
               )}
-              {access.videoLocked && (
+              {access.videoLocked && !comingSoon && (
                 <span className="inline-flex items-center gap-1 rounded-full bg-caution-soft px-2 py-0.5 text-mini font-semibold text-caution">
                   <FaLock aria-hidden="true" className="text-micro" />
                   {access.lockBadge}
@@ -370,8 +403,9 @@ export default function Lists() {
             </p>
             </div>
           </div>
+          {!comingSoon && (
           <div className="relative z-10 flex items-center gap-1.5 md:gap-2 shrink-0">
-            {getLessonNotesAndMcqs({ videoId: lecture.videoId, title: lecture.title, section: sec.title, module: moduleName }).mcqs.length > 0 && (
+            {hasMcqs && (
             <ActionButton
               label="MCQ"
               ariaLabel={withState("Practice MCQs for", access.notesLocked)}
@@ -405,8 +439,8 @@ export default function Lists() {
               onLockedClick={() => navigate(access.lockedTarget)}
             />
             <ActionButton
-              label={comingSoon ? "Video coming soon" : "Video"}
-              ariaLabel={withState(comingSoon ? "Open" : "Play", access.videoLocked, comingSoon ? "video coming soon" : "")}
+              label="Video"
+              ariaLabel={withState("Play", access.videoLocked)}
               icon={<FaPlay />}
               locked={access.videoLocked}
               lockedMessage={access.lockedMessage}
@@ -415,6 +449,7 @@ export default function Lists() {
               onLockedClick={() => navigate(access.lockedTarget)}
             />
           </div>
+          )}
         </div>
       </div>
     );
@@ -435,7 +470,7 @@ export default function Lists() {
 
   return (
     <div className={`dash lib${compact ? " is-compact" : ""}`}>
-      <PageHeader title="Your" accent="Library." subtitle="Every chapter, with video and notes for each lesson.">
+      <PageHeader title="Your" accent="Library." subtitle={readyOnly ? `${liveCount} ${liveCount === 1 ? "lesson is" : "lessons are"} ready to watch. More are recorded every week.` : "Every planned lesson. Only the ones marked with a video can be opened yet."}>
         {tabs.length > 0 && (
           <div className="pg-search">
             <FaSearch aria-hidden="true" />
@@ -456,6 +491,12 @@ export default function Lists() {
             )}
           </div>
         )}
+        {liveCount > 0 && (
+          <div role="group" aria-label="Which lessons to show" className="lib-view">
+            <button type="button" aria-pressed={!showAll} onClick={() => setShowAll(false)}>Ready to watch</button>
+            <button type="button" aria-pressed={showAll} onClick={() => setShowAll(true)}>All lessons</button>
+          </div>
+        )}
         <Dropdown
           label="Class"
           value={selectedSchoolClass}
@@ -468,7 +509,7 @@ export default function Lists() {
             value={tabs.includes(activeTab) ? activeTab : tabs[0]}
             options={tabs.map((tab) => {
               const [, tone, icon] = lookFor(tab);
-              return { value: tab, label: tab, hint: dbModules[tab].totalDuration, tone, icon };
+              return { value: tab, label: tab, hint: readyOnly ? `${viewModules[tab].readyCount} ready` : dbModules[tab].totalDuration, tone, icon };
             })}
             onChange={(next) => slideLessons(tabs.map((value) => ({ value })), activeTab, next, () => { setActiveTab(next); setQuery(""); })}
           />
@@ -478,6 +519,11 @@ export default function Lists() {
       {!tabs.length ? (
         <div className="kb-card kb-panel">
           <p>No lessons available for this class yet.</p>
+        </div>
+      ) : !searching && activeModule.sections.length === 0 ? (
+        <div className="kb-card kb-panel">
+          <p>No {activeTab} lessons are ready to watch yet.</p>
+          <button type="button" className="kb-btn" onClick={() => setShowAll(true)}>See all lessons</button>
         </div>
       ) : searching ? (
         <div className="lib-results">

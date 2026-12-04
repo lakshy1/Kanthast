@@ -839,6 +839,9 @@ export default function Chatbot() {
               )}
             </div>
           )}
+          <p className="mt-2 text-center text-micro text-ink-subtle">
+            For study only, not medical advice. Check doses and guidelines in your prescribed textbook.
+          </p>
         </div>
       </div>
 

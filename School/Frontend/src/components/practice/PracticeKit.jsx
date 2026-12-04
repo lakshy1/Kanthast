@@ -1,4 +1,5 @@
 // The one layout all three practice modes share: set up, practise, see how it went.
+import { getSchoolClassLabel, getSelectedSchoolClass } from "../../utils/schoolCatalogData";
 import { createElement, useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import { motion as Motion } from "framer-motion";
@@ -38,13 +39,13 @@ export function Choice({ label, options, value, onChange }) {
   );
 }
 
-function SubjectPicker({ subjects, value, onChange, loading, onReload }) {
+function SubjectPicker({ subjects, value, onChange, loading, onReload, emptyText }) {
   if (loading) return <div className="kp-subjects" aria-busy="true">{[0, 1, 2, 3, 4, 5].map((n) => <span key={n} className="kp-ghost" />)}</div>;
   if (!subjects.length) {
     return (
       <div className="kp-empty">
-        <p>No subjects loaded yet.</p>
-        {onReload && <button type="button" className="kb-btn is-small" onClick={onReload}>Reload</button>}
+        <p>{emptyText || "No subjects loaded yet."}</p>
+        {!emptyText && onReload && <button type="button" className="kb-btn is-small" onClick={onReload}>Reload</button>}
       </div>
     );
   }
@@ -106,12 +107,12 @@ function History({ title, items, onOpen, openingId, loading, empty }) {
 
 export function PracticeSetup({
   title, accent, subtitle, subjects, subject, onSubject, loadingSubjects, onReload,
-  chapters, chapter, onChapter, allHint, children, summary, startLabel, startIcon, onStart, starting, error, banner, history,
+  chapters, chapter, onChapter, allHint, children, summary, startLabel, startIcon, onStart, starting, error, banner, history, noContentText,
 }) {
   return (
     <div className="dash kp">
       <PageHeader title={title} accent={accent} subtitle={subtitle}>
-        <span className="kp-class">Class X</span>
+        <span className="kp-class">{getSchoolClassLabel(getSelectedSchoolClass()) || "Class"}</span>
         <Link to="/practice" className="kb-btn is-small"><FiArrowLeft aria-hidden="true" /> Practice Studio</Link>
       </PageHeader>
       {banner}
@@ -120,7 +121,7 @@ export function PracticeSetup({
           <div className="kp-scroll">
             <div className="kp-field">
               <p>Subject</p>
-              <SubjectPicker subjects={subjects} value={subject} onChange={onSubject} loading={loadingSubjects} onReload={onReload} />
+              <SubjectPicker subjects={subjects} value={subject} onChange={onSubject} loading={loadingSubjects} onReload={onReload} emptyText={error ? "" : noContentText} />
             </div>
             {chapters.length > 0 && (
               <div className="kp-field kp-chapter">

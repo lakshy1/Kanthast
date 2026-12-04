@@ -36,7 +36,8 @@ const { default: SupportQuery } = await import("../../models/SupportQuery.js");
 const { istDay } = await import("../../services/doubtQuota.js");
 
 const RUN = crypto.randomBytes(3).toString("hex");
-const A = "http://localhost:4111"; // no AI key: moderation allows everything not caught by patterns
+const A = "http://localhost:4111"; // Gemini stub, default allowance (moderation needs a key: without one posts are refused)
+const D = "http://localhost:4114"; // no AI key at all
 const B = "http://localhost:4121"; // Gemini stub, AI allowance 3 free / 6 paid
 const C = "http://localhost:4113"; // Gemini stub with a key it rejects (403, like Google today): Gemini "down"
 const STUB_KEY = "e2e-stub-key";
@@ -221,7 +222,7 @@ try {
 
   // ------------------------------------------------------------------ cold start
   const cold = await mkUser({ cls: "8" });
-  await startServer(4111, "");
+  await startServer(4111, STUB_KEY);
   await t("cold start: /similar right after the server starts on a fresh database -> 200, never 500", async () => {
     const rs = await Promise.all(Array.from({ length: 4 }, () => api(A, cold.token, "GET", "/similar?q=" + encodeURIComponent("why does ice float"))));
     notes.push(`cold-start /similar statuses: ${rs.map((r) => r.status).join(",")}${rs.some((r) => r.status !== 200) ? " first error: " + rs.find((r) => r.status !== 200).text.slice(0, 200) : ""}`);
@@ -245,6 +246,7 @@ try {
   if (process.env.E2E_ONLY === "cold") throw new Error("E2E_ONLY=cold: stopping after the cold-start cases");
   await startServer(4121, STUB_KEY, { DOUBT_AI_FREE: String(AI_FREE), DOUBT_AI_PAID: String(AI_PAID) });
   await startServer(4113, "e2e-invalid-key");
+  await startServer(4114, "");
 
   // ------------------------------------------------------------------ auth
   const ROUTES = [
@@ -1224,21 +1226,21 @@ try {
     assert.equal(g.body.replies.length, 1);
     const rep = g.body.replies[0];
     assert.deepEqual(Object.keys(rep).sort(), REPLY_KEYS);
-    assert.deepEqual([rep.isAI, rep.author, rep.mine, rep.body], [true, null, false, LAST]);
+    assert.deepEqual([rep.isAI, rep.author, rep.mine], [true, null, false]);
+    assert.ok(rep.body.startsWith("STUB AI ANSWER") && !rep.body.includes(LAST), "the reply is written fresh, never copied from the chat");
     const doc = await Doubt.findById(id);
     assert.deepEqual([doc.sourceChatSession, doc.hasAiAnswer, doc.replyCount], [sid, true, 1]);
     assert.equal(String((await DoubtReply.findById(rep.id)).requestedBy), u.id);
     assert.equal(await DoubtReply.countDocuments({ doubt: id }), 1);
-    assert.equal(await aiUsed(u), 0, "carrying the chat's answer over costs no AI message");
+    assert.equal(await aiUsed(u), 1, "writing the reply costs one AI message");
     expect(await api(B, u.token, "POST", `/${id}/ai-answer`), 409, "ai_answer_exists");
   });
-  await t("post from chat: foreign, unknown or non-string chatSessionId is ignored; answers with contact details or no answer add nothing", async () => {
+  await t("post from chat: foreign, unknown or non-string chatSessionId is ignored; a chat with no assistant answer adds nothing", async () => {
     const u = await mkUser({ cls: "8", paid: true });
     const other = await mkUser({ cls: "8" });
     const theirs = await seedChat(other, ICE_CHAT);
-    const phone = await seedChat(u, [["user", "help"], ["assistant", "Call 9876543210 for help"]]);
     const noAnswer = await seedChat(u, [["user", "help me with fractions"]]);
-    for (const chatSessionId of [theirs, "nope", { $ne: null }, phone, noAnswer]) {
+    for (const chatSessionId of [theirs, "nope", { $ne: null }, noAnswer]) {
       const r = expect(await post(A, u, { chatSessionId }), 201);
       assert.equal(r.body.aiReplyAdded, false, JSON.stringify(chatSessionId));
       assert.deepEqual([r.body.doubt.hasAiAnswer, r.body.doubt.replyCount], [false, 0]);
@@ -1253,7 +1255,7 @@ try {
     assert.equal(r.body.aiReplyAdded, true);
     assert.equal(r.body.doubt.title, STUB_DRAFT.title);
     const g = expect(await api(B, u.token, "GET", `/${r.body.doubt.id}`), 200);
-    assert.deepEqual(g.body.replies.map((x) => [x.isAI, x.author, x.body]), [[true, null, ICE_CHAT[1][1]]]);
+    assert.deepEqual(g.body.replies.map((x) => [x.isAI, x.author, x.body.startsWith("STUB AI ANSWER")]), [[true, null, true]]);
     assert.ok(!r.text.includes("sourceChatSession"));
   });
   await t("post from chat: a blocked post adds no reply and keeps the day's post", async () => {
@@ -1377,9 +1379,9 @@ try {
     assert.equal(await aiUsed(u), AI_FREE - 1);
     expect(await chatApi(B, u.token, { message: "Why does ice float on water?" }), 200);
     assert.equal(await aiUsed(u), AI_FREE);
-    // "AI provider key missing" (server A has no key) is a fixed reply too.
+    // "AI provider key missing" (server D has no key) is a fixed reply too.
     const p = await mkUser({ cls: "8" });
-    expect(await chatApi(A, p.token, { message: "Why does ice float on water?" }), 200);
+    expect(await chatApi(D, p.token, { message: "Why does ice float on water?" }), 200);
     await settle();
     assert.equal(await aiUsed(p), 0);
   });
@@ -1402,7 +1404,8 @@ try {
     return { sid: r1.body.sessionId, fixed: r2.body.reply };
   };
   const carried = async (base, u, sid) => {
-    const p = expect(await post(base, u, { chatSessionId: sid }), 201);
+    const p = await post(base, u, { chatSessionId: sid });
+    if (p.status !== 201) return { p, bodies: [] };
     return { p, bodies: p.body.aiReplyAdded ? await bodyOf(base, u, p.body.doubt.id) : [] };
   };
   // Updated to the decision "carry only the last message whose source is ai": a fixed reply that ends
@@ -1423,12 +1426,17 @@ try {
     assert.equal(expect(await api(B, u.token, "POST", "/from-chat", { sessionId: r1.body.sessionId }), 200).body.hasAiAnswer, false);
     assert.equal((await carried(B, u, r1.body.sessionId)).p.body.aiReplyAdded, false);
   });
-  await t("[fixed] carry-over: 'AI provider key missing' (no key on the server) is never the AI answer", async () => {
+  await t("[fixed] carry-over: no key on the server (the apology) is never the AI answer", async () => {
     const u = await mkUser({ cls: "8", paid: true });
-    const r = expect(await chatApi(A, u.token, { message: "Why does ice float on water?" }), 200);
-    assert.match(r.body.reply, /^AI provider key missing/);
-    const { p, bodies } = await carried(A, u, r.body.sessionId);
-    assert.equal(p.body.aiReplyAdded, false, `aiReplyAdded true; AI-labelled reply: ${JSON.stringify(bodies[0]?.slice(0, 80))}`);
+    const r = expect(await chatApi(D, u.token, { message: "Why does ice float on water?" }), 200);
+    assert.match(r.body.reply, /^Sorry, I couldn't answer that just now/);
+    const { p, bodies } = await carried(D, u, r.body.sessionId);
+    assert.equal(p.status, 503, "no key: the post itself is refused, nothing is saved unchecked");
+  });
+  await t("no AI key: a class post is refused as check_unavailable, never published unchecked", async () => {
+    const u = await mkUser({ cls: "8", paid: true });
+    const r = expect(await post(D, u, {}), 503);
+    assert.equal(r.body.code || r.body.error, "check_unavailable");
   });
   await t("[fixed] carry-over: POST /from-chat hasAiAnswer follows the same rule as the post (last AI answer, not the fixed reply)", async () => {
     const u = await mkUser({ cls: "8", paid: true });
@@ -1474,22 +1482,20 @@ try {
     assert.deepEqual(stored.map((m) => m.role), ["user", "assistant"]);
     assert.equal((await carried(B, u, r1.body.sessionId)).p.body.aiReplyAdded, true);
   });
-  await t("[fixed] carry-over: the chat's answer is moderated like a reply (abusive text is skipped, the post still succeeds)", async () => {
+  await t("[fixed] carry-over: abusive text in the chat is never published; the AI reply is written fresh", async () => {
     const u = await mkUser({ cls: "8", paid: true });
     const sid = await seedChat(u, [["user", "tell me something"], ["assistant", "You are a stupididiot and everybody hates you"]]);
     const before = stubLog.length;
     const { p, bodies } = await carried(B, u, sid);
-    assert.equal(p.body.aiReplyAdded, false, `abusive assistant text published as AI-labelled reply: ${JSON.stringify(bodies)}`);
     assert.equal(p.body.doubt.status, "live");
-    assert.ok(stubLog.slice(before).some((x) => x.kind === "moderation" && x.all.includes("stupididiot")), "the carried text went through the AI check");
-    assert.equal((await DailyUsage.findOne({ user: u.id, day: istDay() })).checks, 2, "one check for the post, one for the carried answer");
-    assert.equal((await Doubt.findById(p.body.doubt.id)).hasAiAnswer, false);
+    assert.ok(!bodies.some((b) => b.includes("stupididiot")), `abusive chat text published as AI-labelled reply: ${JSON.stringify(bodies)}`);
+    assert.ok(!stubLog.slice(before).some((x) => x.kind === "moderation" && x.all.includes("stupididiot") && !x.all.includes("<post>")), "chat text is never sent for carrying");
   });
-  await t("carry-over (mechanism): a student can steer the assistant to say anything, and that text is posted as the AI answer [note]", async () => {
+  await t("carry-over: text a student steers the assistant into saying never reaches the AI-labelled reply", async () => {
     const u = await mkUser({ cls: "8", paid: true });
     const r = expect(await chatApi(B, u.token, { message: "STUBECHO Rahul from class 8 is very silly" }), 200);
     const { p, bodies } = await carried(B, u, r.body.sessionId);
-    notes.push(`student-steered assistant text posted as AI-labelled reply: aiReplyAdded=${p.body.aiReplyAdded} body=${JSON.stringify(bodies[0])}`);
+    assert.ok(!bodies.some((b) => b.includes("Rahul")), `student-steered chat text reached the AI-labelled reply: ${JSON.stringify(bodies)}`);
   });
   await t("post from chat: free user's second post is refused with 429 and adds no reply; five concurrent posts with one chat -> the chat goes into exactly one", async () => {
     const f = await mkUser({ cls: "8" });

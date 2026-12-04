@@ -21,6 +21,7 @@ import {
   getFlashcardHistory,
   getFlashcardStats
 } from "../utils/practiceApi";
+import { getSchoolClassLabel, getSelectedSchoolClass } from "../utils/schoolCatalogData";
 import "../styles/practice-studio.css";
 import { Choice, PracticeSetup, Results, SessionBar } from "../components/practice/PracticeKit";
 
@@ -326,7 +327,7 @@ export default function FlashcardPractice() {
   const [chapters, setChapters] = useState([]);
   const [selectedSubject, setSelectedSubject] = useState("");
   const [selectedChapterNo, setSelectedChapterNo] = useState("");
-  const selectedClass = "10"; // the only class with cards so far
+  const selectedClass = getSelectedSchoolClass();
   const [mode, setMode] = useState("practice"); // "practice" | "spaced_review"
   const [cardLimit, setCardLimit] = useState(15);
 
@@ -339,8 +340,8 @@ export default function FlashcardPractice() {
   const [isSubmitting, setIsSubmitting] = useState(false);
   const cardStartTimeRef = useRef(Date.now());
   const [ratings, setRatings] = useState([]);
-  // Going over hard cards again reuses the finished session, so only the last card ends it.
-  const [retrying, setRetrying] = useState(false);
+  // A card rated "Again" goes to the back of the deck, at most twice, so it really does come back today.
+  const requeuesRef = useRef({});
   const [openingId, setOpeningId] = useState(null);
 
   // Results & History
@@ -427,7 +428,7 @@ export default function FlashcardPractice() {
         subject: selectedSubject,
         chapterNo: selectedChapterNo !== "" ? selectedChapterNo : null,
         mode: reviewMode,
-        limit: cardLimit,
+        limit: effectiveLimit,
       });
 
       if (!res.cards || res.cards.length === 0) {
@@ -440,7 +441,7 @@ export default function FlashcardPractice() {
       setIsFlipped(false);
       setDirection(1);
       setRatings([]);
-      setRetrying(false);
+      requeuesRef.current = {};
       cardStartTimeRef.current = Date.now();
       setScreen("active");
     } catch (err) {
@@ -492,16 +493,22 @@ export default function FlashcardPractice() {
 
       try {
         setIsSubmitting(true);
-        const res = await rateFlashcard(sessionId, {
+        await rateFlashcard(sessionId, {
           cardId: currentCard.id,
           rating,
           responseMs,
         });
 
         setRatings((prev) => { const copy = [...prev]; copy[currentIndex] = rating; return copy; });
-        const isLastCard = currentIndex >= deck.length - 1;
+        let deckLength = deck.length;
+        if (rating === 1 && (requeuesRef.current[currentCard.id] || 0) < 2) {
+          requeuesRef.current[currentCard.id] = (requeuesRef.current[currentCard.id] || 0) + 1;
+          setDeck((prev) => [...prev, currentCard]);
+          deckLength += 1;
+        }
+        const isLastCard = currentIndex >= deckLength - 1;
 
-        if (isLastCard || (res.session?.isCompleted && !retrying)) {
+        if (isLastCard) {
           // Complete session and fetch final result
           const finalResult = await getFlashcardResult(sessionId);
           setResultsData(finalResult.session);
@@ -523,7 +530,7 @@ export default function FlashcardPractice() {
         setIsSubmitting(false);
       }
     },
-    [deck, currentIndex, isSubmitting, sessionId, retrying]
+    [deck, currentIndex, isSubmitting, sessionId]
   );
 
   // ── Keyboard Shortcuts (Space, 1-4, Arrows) ─────────────────────────────────
@@ -560,6 +567,10 @@ export default function FlashcardPractice() {
 
   const subjectInfo = subjects.find((s) => s.subject === selectedSubject);
   const chapterTitle = chapters.find((c) => String(c.chapterNo) === String(selectedChapterNo))?.chapterTitle;
+  // Only offer deck sizes the chosen subject or chapter can fill; a small pool is offered whole.
+  const pool = selectedChapterNo !== "" ? chapters.find((c) => String(c.chapterNo) === String(selectedChapterNo))?.cardCount : subjectInfo?.cardCount;
+  const limitOptions = pool ? [...[10, 15, 20].filter((n) => n < pool), ...(pool <= 20 ? [pool] : [])] : [10, 15, 20];
+  const effectiveLimit = pool ? Math.min(cardLimit, pool) : cardLimit;
   const hard = (resultsData?.againCount || 0) + (resultsData?.hardCount || 0);
   const openReview = (tab) => { setModalInitialTab(tab); setIsModalOpen(true); };
 
@@ -570,7 +581,7 @@ export default function FlashcardPractice() {
     if (!unique.length) return;
     setDeck(unique);
     setRatings([]);
-    setRetrying(true);
+    requeuesRef.current = {};
     setCurrentIndex(0);
     setIsFlipped(false);
     setScreen("active");
@@ -583,7 +594,7 @@ export default function FlashcardPractice() {
         <title>Flashcards Studio | Kanthast School</title>
         <meta
           name="description"
-          content="Master Class X CBSE NCERT concepts, formulas and definitions with 3D tactile flashcards and SM-2 spaced repetition."
+          content="Master CBSE NCERT concepts, formulas and definitions with 3D tactile flashcards and SM-2 spaced repetition."
         />
       </Helmet>
 
@@ -607,7 +618,8 @@ export default function FlashcardPractice() {
           chapter={selectedChapterNo}
           onChapter={setSelectedChapterNo}
           allHint={`${subjectInfo?.cardCount ?? 0} cards`}
-          summary={`${chapterTitle || "All chapters"} · ${mode === "practice" ? "Standard" : "Spaced review"} · up to ${cardLimit} cards`}
+          summary={`${chapterTitle || "All chapters"} · ${mode === "practice" ? "Standard" : "Spaced review"} · up to ${effectiveLimit} cards`}
+          noContentText={`Flashcards for ${getSchoolClassLabel(selectedClass)} are being added. MCQ practice and board questions are ready for this class.`}
           startLabel="Start deck"
           startIcon={FiLayers}
           onStart={() => handleStartSession()}
@@ -648,7 +660,7 @@ export default function FlashcardPractice() {
                 { value: "spaced_review", label: "Spaced", hint: "Due cards first", icon: FiRefreshCw },
               ]}
             />
-            <Choice label="Deck size" value={cardLimit} onChange={setCardLimit} options={[10, 15, 20].map((n) => ({ value: n, label: `${n}`, hint: "cards" }))} />
+            <Choice label="Deck size" value={effectiveLimit} onChange={setCardLimit} options={limitOptions.map((n) => ({ value: n, label: `${n}`, hint: "cards" }))} />
           </div>
         </PracticeSetup>
       )}
@@ -657,7 +669,7 @@ export default function FlashcardPractice() {
         <div className="kp-session">
           <SessionBar
             subject={currentCard.subject}
-            detail={retrying ? "Hard cards, once more" : currentCard.chapterTitle}
+            detail={currentCard.chapterTitle}
             index={currentIndex}
             total={deck.length}
             marks={deck.map((_, n) => (!ratings[n] ? "" : ratings[n] >= 3 ? "right" : "wrong"))}

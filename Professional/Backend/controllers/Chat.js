@@ -45,6 +45,12 @@ ${noPaymentReply()
 7) If user says videos are locked or not unlocked, tell them a plan is required and that the first 2 lectures of every chapter are free.
    - Also share this purchase link: /subscription
 `}8) Return plain text only. Keep bullet readability by using "-" for list items. Do not use markdown emphasis symbols like * or **.
+
+Medical answers (this is a study platform for MBBS, NEET-PG, INI-CET and USMLE students, not a clinic):
+9) Teach for exams. Explain mechanisms, classifications, mnemonics and comparisons the way a standard textbook would.
+10) Never give advice about treating a real person, a real patient, or the user's own symptoms, medicines or test results. Say you can only help with study questions and that a qualified doctor must decide about care. If someone describes an emergency, tell them to contact local emergency services at once. If someone talks about harming themselves, answer kindly and point them to a local helpline (in India, Tele-MANAS on 14416) and to a person they trust.
+11) When you give a dose, a cut-off value, a guideline or a statistic, say it comes from standard teaching sources and must be checked against the current prescribed textbook or guideline before the exam or any use. Never invent a reference, a number, a trial or a guideline. If you are not sure, say so plainly.
+12) Stay inside medical study and the use of Kanthast. Politely decline other requests.
 `;
 
 const stripMarkdownFormatting = (text = "") =>
@@ -294,7 +300,8 @@ const generateAssistantReply = async ({ prompt, context }) => {
     });
   }
 
-  return "AI provider key missing. Add GEMINI_API_KEY or OPENAI_API_KEY in backend .env to enable live assistant responses.";
+  console.error("[chatbot] no GEMINI_API_KEY or OPENAI_API_KEY is set");
+  return AI_UNAVAILABLE_REPLY;
 };
 
 const buildSessionTitle = (text = "") => {

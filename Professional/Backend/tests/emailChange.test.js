@@ -14,7 +14,8 @@ const call = async (body) => {
 test("changing the email needs the password and the code sent to the new address", async () => {
   const account = { email: "old@example.com", password: await bcrypt.hash("right-password", 4) };
   mock.method(User, "findById", () => ({ populate: async () => account }));
-  mock.method(OTP, "findOne", () => ({ sort: async () => ({ otp: "123456" }) }));
+  mock.method(OTP, "findOne", () => ({ sort: async () => ({ _id: "o1", otp: "123456" }) }));
+  mock.method(OTP, "updateOne", async () => ({ modifiedCount: 1 }));
   const email = "new@example.com";
   for (const body of [
     { email },

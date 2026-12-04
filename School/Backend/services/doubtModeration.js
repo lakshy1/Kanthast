@@ -106,8 +106,9 @@ export async function reviewText(text) {
   const guess = guessLanguage(text);
   const notEnglish = (englishVersion = "") => ({ verdict: "not_english", message: NOT_ENGLISH, englishVersion });
 
+  // No key means no abuse, self-harm or disguised-contact screening: never let a post through unchecked.
   if (!aiConfigured()) {
-    return guess === "other" ? notEnglish() : { verdict: "allow" };
+    return guess === "other" ? notEnglish() : { verdict: "unavailable" };
   }
 
   let ai;

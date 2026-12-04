@@ -79,6 +79,39 @@
         ],
         "createdAt": "2026-12-01T13:29:23.686Z",
         "reason": "agent: generated, git-ignored copy of the web build made by cap sync; the face is the intentional school homepage font committed 2026-11-25 (e4f052c)"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "plus jakarta sans",
+        "createdAt": "2026-12-04T19:56:51.123Z",
+        "reason": "assistant: documented as the app heading face in the DESIGN.md drift section, pre-existing in index.html"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "instrument serif",
+        "createdAt": "2026-12-04T19:56:51.140Z",
+        "reason": "assistant: documented as the single School-home accent face in DESIGN.md, pre-existing in index.html"
+      },
+      {
+        "rule": "border-accent-on-rounded",
+        "value": "*",
+        "files": [
+          "src/pages/VideoPage.jsx"
+        ],
+        "createdAt": "2026-12-04T20:00:58.905Z",
+        "reason": "assistant: L361 is the mouth of a drawn robot face (border-b on rounded-b-full), not a card accent; pre-existing"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "baloo 2",
+        "createdAt": "2026-12-04T20:00:58.921Z",
+        "reason": "assistant: documented in DESIGN.md as School-home heading face, pre-existing"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "hind",
+        "createdAt": "2026-12-04T20:00:58.936Z",
+        "reason": "assistant: documented in DESIGN.md as School-home body face, pre-existing"
       }
     ]
   }

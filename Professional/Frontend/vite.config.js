@@ -33,7 +33,10 @@ const nonBlockingCss = {
   },
 };
 
+// The Android and iOS apps (npm run build:app): served from the root of the app (base '/', so the router has no
+// prefix), talking to the live server unless VITE_API_BASE_URL says otherwise.
 const isCapacitor = process.env.CAPACITOR === 'true';
+if (isCapacitor) process.env.VITE_API_BASE_URL ||= 'https://kanthast.in/professional/api/v1';
 
 export default defineConfig({
   plugins: [
@@ -41,7 +44,7 @@ export default defineConfig({
     nonBlockingCss,
     redirectToBase,
   ],
-  base: isCapacitor ? './' : '/professional/',
+  base: isCapacitor ? '/' : '/professional/',
   // Dev: this app runs on :5173 under /professional/. Its API calls go to
   // /professional/api/... (same paths as production) and are forwarded to the local
   // Professional backend on :4010 with the /professional prefix removed.
@@ -57,7 +60,7 @@ export default defineConfig({
     },
   },
   build: {
-    outDir: isCapacitor ? 'dist' : 'dist/professional',
+    outDir: isCapacitor ? 'dist/app' : 'dist/professional',
     // The browsers supported before Vite 8, which would otherwise drop older phones.
     target: ['es2020', 'edge88', 'firefox78', 'chrome87', 'safari14'],
     rolldownOptions: {

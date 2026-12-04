@@ -14,6 +14,8 @@ import {
   getDoubt,
   getFeed,
   getMine,
+  getUnread,
+  markSeen,
   getQuota,
   getSimilar,
   reportItem,
@@ -39,6 +41,8 @@ router.post("/consent/withdraw", withdrawConsent);
 // AI help that needs only a login (the assistant chat is not part of the class feed).
 router.get("/ai-quota", getAiAllowance);
 router.post("/from-chat", chatRateLimit, draftFromChatSession);
+router.get("/unread", getUnread);
+router.post("/seen", markSeen);
 
 // The class feed: needs a student account with a class and an approved parent.
 const feed = [notAdmin, requireClass, requireConsent];

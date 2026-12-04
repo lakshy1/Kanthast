@@ -9,7 +9,10 @@ export const FREE_LECTURES_PER_CHAPTER = 2;
 // first medical videos are ready.
 export const lecturesLive = () => String(process.env.LECTURES_LIVE || "").trim().toLowerCase() === "true";
 
-export const paymentsOpen = () => String(process.env.PAYMENTS_OPEN || "").trim().toLowerCase() === "true";
+const flag = (name) => String(process.env[name] || "").trim().toLowerCase() === "true";
+// Money is taken (and paywalls appear) only when payments are switched on AND the refund policy has been
+// approved and published. REFUND_POLICY_PUBLISHED=true is set by the owner after reading the refund page.
+export const paymentsOpen = () => flag("PAYMENTS_OPEN") && flag("REFUND_POLICY_PUBLISHED");
 
 export const hasActivePlan = (user, now = Date.now()) => {
   if (!user?.subscriptionPurchased) return false;

@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import MathText from "./MathText";
 import { Link, useNavigate } from "react-router-dom";
 import {
   FaArrowLeft, FaCheckCircle, FaFlag, FaRegThumbsUp, FaRobot, FaThumbsUp,
@@ -317,7 +318,7 @@ export default function DoubtThread({ id, back: backTo = { to: "/doubts/class", 
 
             {doubt.body && (
               <p className="mt-3 whitespace-pre-wrap text-[0.9375rem] leading-relaxed text-ink-muted">
-                {doubt.body}
+                <MathText>{doubt.body}</MathText>
               </p>
             )}
 
@@ -434,7 +435,7 @@ export default function DoubtThread({ id, back: backTo = { to: "/doubts/class", 
                       </div>
 
                       <p className="mt-3 whitespace-pre-wrap text-[0.9375rem] leading-relaxed text-ink">
-                        {reply.body}
+                        <MathText>{reply.body}</MathText>
                       </p>
 
                       {reply.status === "live" && (

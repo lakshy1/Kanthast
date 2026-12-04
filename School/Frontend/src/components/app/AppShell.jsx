@@ -11,6 +11,31 @@ import { buildSchoolSubjects, lessonHref } from "../../utils/learning";
 import { getSelectedSchoolClass, hasPaidForSchoolClass } from "../../utils/schoolCatalogData";
 import { PAYMENTS_OPEN } from "../../config/launch";
 import { prefetchRouteData } from "../../utils/queryClient";
+import { getUnreadCount } from "../../utils/doubtsApi";
+
+// Replies to my doubts that I have not opened yet. Checked on arrival, on every page change and when the tab is shown again.
+function useUnreadDoubts() {
+  const [count, setCount] = useState(0);
+  const { pathname } = useLocation();
+  useEffect(() => {
+    let live = true;
+    const check = () => getUnreadCount().then((n) => live && setCount(n)).catch(() => {});
+    check();
+    const onShow = () => document.visibilityState === "visible" && check();
+    const clear = () => setCount(0);
+    document.addEventListener("visibilitychange", onShow);
+    window.addEventListener("kanthast:doubts-seen", clear);
+    return () => {
+      live = false;
+      document.removeEventListener("visibilitychange", onShow);
+      window.removeEventListener("kanthast:doubts-seen", clear);
+    };
+  }, [pathname]);
+  return count;
+}
+
+const bellLabel = (n) => (n ? `Replies to my doubts, ${n} new` : "Replies to my doubts");
+const Dot = ({ n }) => (n ? <b className="kb-bell-count" aria-hidden="true">{n > 9 ? "9+" : n}</b> : null);
 
 const ITEMS = [
   ["/dashboard", "Dashboard", FiHome],
@@ -71,6 +96,7 @@ function TabBar() {
 /** Navigation for signed-in pages: a top bar and tabs on phones, a sidebar or icon rail from 700px. */
 export default function AppShell({ user, hasSubscription, onLogout }) {
   const [searching, setSearching] = useState(false);
+  const unread = useUnreadDoubts();
 
   const rail = useSidebar();
   const openSearch = () => {
@@ -125,8 +151,8 @@ export default function AppShell({ user, hasSubscription, onLogout }) {
             </NavLink>
           ))}
         </nav>
-        <Link to="/doubts/mine" className="kb-side-link kb-side-bell" aria-label="Replies to my doubts" title={hint("Replies to my doubts")} onClick={rail.auto ? rail.close : undefined}>
-          <FiBell aria-hidden="true" />
+        <Link to="/doubts/mine" className="kb-side-link kb-side-bell" aria-label={bellLabel(unread)} title={hint(bellLabel(unread))} onClick={rail.auto ? rail.close : undefined}>
+          <FiBell aria-hidden="true" /><Dot n={unread} />
           <span className="kb-side-label">Notifications</span>
         </Link>
         <div className="kb-side-account">
@@ -164,8 +190,8 @@ export default function AppShell({ user, hasSubscription, onLogout }) {
         <button type="button" onClick={openSearch} aria-label="Search lessons" aria-haspopup="dialog">
           <FiSearch aria-hidden="true" />
         </button>
-        <Link to="/doubts/mine" aria-label="Replies to my doubts">
-          <FiBell aria-hidden="true" />
+        <Link to="/doubts/mine" aria-label={bellLabel(unread)}>
+          <FiBell aria-hidden="true" /><Dot n={unread} />
         </Link>
         <AccountMenu user={user} hasSubscription={hasSubscription} onLogout={onLogout} wide={false} />
       </header>

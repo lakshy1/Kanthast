@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
+import MathText from "../components/doubts/MathText";
 import { Link, useLocation, useNavigate, useParams } from "react-router-dom";
 import { AnimatePresence, motion as Motion } from "framer-motion";
 import { FaCheck, FaHeart, FaPlus, FaRegCommentDots, FaRegHeart, FaRobot, FaSlidersH, FaTimes } from "react-icons/fa";
@@ -19,6 +20,7 @@ import {
   getConsent,
   getFeed,
   getMyDoubts,
+  markDoubtsSeen,
   getQuota,
   getSimilarDoubts,
   muteLabel,
@@ -540,7 +542,7 @@ function DoubtRow({ doubt, from }) {
 
             {doubt.body && (
               <p className="line-clamp-2 text-[0.8125rem] leading-relaxed text-ink-muted">
-                {doubt.body}
+                <MathText>{doubt.body}</MathText>
               </p>
             )}
           </div>
@@ -846,6 +848,7 @@ function DoubtList({ tab, reloadKey, classLabel, onAsk, askDisabled, countText, 
       setDoubts(list);
       setNextBefore(cursor);
       setFeedCache(tab, subjParam, { doubts: list, nextBefore: cursor });
+      if (tab === "mine") markDoubtsSeen();
       if (tab === "mine" || !subjParam) {
         const counts = computeSubjectCounts(list);
         setSubjectCounts(counts);

@@ -178,6 +178,17 @@ components:
 
 # Design System: Kanthast
 
+## Where the shipped School app differs from this document (2026-12-05)
+
+This file describes the original navy-stage system. The signed-in School app has since grown its own look, and the two have drifted. Until they are brought back together, this is what is true of the code:
+
+- **Type.** The app uses Inter (UI) and Plus Jakarta Sans (headings and brand), both from `@fontsource-variable`. Bricolage Grotesque is not installed. The public School home page (`school-home.css`) adds Baloo 2 and Hind for Devanagari and Instrument Serif for one accent word. That is the intended limit: no new families.
+- **Colour.** The app shell (`app-shell.css`) runs on its own `--kb-*` custom properties, with hex values in many components. New work should use the tokens above or `--kb-*`, not new hex values.
+- **Controls.** `Button` in `components/ui` is the control to use. Many older screens still use raw `<button>` with `kb-btn` classes; move them over as each screen is touched.
+- **Imagery.** The dashboard no longer carries 3D clay art, a stock quote card or emoji. Keep it that way: product screens and real lesson frames are the imagery.
+- **Progress.** Show a zero once, not four times. Streaks, rings and weekly bars appear only after a lesson has been watched.
+
+
 ## Overview
 
 **Creative North Star: "The Lit Study Desk"**

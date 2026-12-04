@@ -32,6 +32,8 @@ const OTPSchema = new mongoose.Schema(
       type: String,
       required: true,
     },
+    // Wrong guesses so far; checkOtp (utils/otp.js) stops accepting this code after 5.
+    attempts: { type: Number, default: 0 },
     createdAt: {
       type: Date,
       default: Date.now,

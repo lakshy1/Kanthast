@@ -72,11 +72,12 @@ test("language guess", () => {
   assert.equal(guessLanguage("What is the ratio of a to b?"), "english");
 });
 
-test("without an AI key the review falls back to the language guess", async () => {
+test("without an AI key the review refuses to pass a post unchecked", async () => {
   const saved = process.env.GEMINI_API_KEY;
   delete process.env.GEMINI_API_KEY;
   try {
-    assert.equal((await reviewText("Why does ice float on water?")).verdict, "allow");
+    assert.equal((await reviewText("Why does ice float on water?")).verdict, "unavailable");
+    assert.equal((await reviewText("Rohan from 10B is a stupid idiot, kill yourself")).verdict, "unavailable");
     assert.equal((await reviewText("ye sawal kaise solve kare")).verdict, "not_english");
   } finally {
     if (saved !== undefined) process.env.GEMINI_API_KEY = saved;

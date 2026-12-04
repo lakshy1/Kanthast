@@ -217,6 +217,33 @@ export const getMine = async (req, res) => {
   }
 };
 
+// How many replies to my doubts, and moderator removals of them, I have not opened yet (the bell's badge).
+export const getUnread = async (req, res) => {
+  try {
+    const since = req.user.doubtsSeenAt || req.user.createdAt || new Date(0);
+    const mineIds = await Doubt.find({ author: req.user._id }).select("_id").lean();
+    const ids = mineIds.map((d) => d._id);
+    const [replies, removed] = await Promise.all([
+      ids.length
+        ? DoubtReply.countDocuments({ doubt: { $in: ids }, author: { $ne: req.user._id }, status: "live", createdAt: { $gt: since } })
+        : 0,
+      Doubt.countDocuments({ author: req.user._id, holdReason: "removed_by_moderator", updatedAt: { $gt: since } }),
+    ]);
+    return res.status(200).json({ success: true, count: replies + removed });
+  } catch (error) {
+    return serverError(res, error);
+  }
+};
+
+export const markSeen = async (req, res) => {
+  try {
+    await User.updateOne({ _id: req.user._id }, { $set: { doubtsSeenAt: new Date() } });
+    return res.status(200).json({ success: true });
+  } catch (error) {
+    return serverError(res, error);
+  }
+};
+
 // A doubt the viewer may open: live in their class, or their own while it is held.
 async function findVisibleDoubt(req) {
   if (!isId(req.params.id)) return null;
@@ -343,17 +370,28 @@ const chatAlreadyPosted = (user, sessionId) =>
   Doubt.exists({ author: user._id, sourceChatSession: sessionId, status: { $ne: "removed" } });
 
 /**
- * After a post from an assistant chat is saved, the chat's last AI answer becomes its first reply,
- * labelled as AI. The text is read from the student's stored chat, never taken from the request,
- * and passes the same checks as a student's reply. A chat is carried into one doubt only.
- * A missing or foreign session, no AI answer, or an answer that fails a check adds nothing.
+ * After a post from an assistant chat is saved, it gets a first reply labelled as AI. The reply is
+ * written fresh for the posted doubt by the class tutor prompt, never copied from the chat: a student
+ * can steer their private chat into saying anything, and that must not appear under the AI label.
+ * It passes the same checks as a student's reply. A chat is carried into one doubt only.
+ * A missing or foreign session, a chat with no AI answer, or an answer that fails a check adds nothing.
  */
 async function addReplyFromChat(doubt, user, sessionId) {
   const session = ownChatSession(user, sessionId);
-  const body = lastAiAnswer(session?.messages).trim().slice(0, 4000);
-  if (!body || precheckText(body).verdict !== "allow") return false;
+  if (!lastAiAnswer(session?.messages).trim()) return false;
   if (await chatAlreadyPosted(user, session.sessionId)) return false;
   if (!(await reserveCheck(user)).ok) return false;
+  // Writing the reply is a model call, so it spends one of the student's AI messages (given back if it fails).
+  const spent = await reserveAi(user);
+  if (!spent.ok) return false;
+  let body;
+  try {
+    body = String((await generateAiAnswer(doubt, user.schoolClass)) || "").trim().slice(0, 4000);
+  } catch (error) {
+    await releaseAi(user._id, spent.day).catch(() => {});
+    throw error;
+  }
+  if (!body || precheckText(body).verdict !== "allow") return false;
   if ((await reviewText(body)).verdict !== "allow") return false;
 
   // One chat, one doubt: the chat is marked in one database step, so two posts sent at once

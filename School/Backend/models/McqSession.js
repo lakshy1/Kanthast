@@ -34,6 +34,9 @@ const mcqSessionSchema = new mongoose.Schema(
     questionIds: [{ type: mongoose.Schema.Types.ObjectId, ref: "McqQuestion" }],
 
     // Filled in as the student progresses
+    // The option order shown for each question (by question index). Kept here so a score never depends
+    // on an order the browser claims it was shown.
+    shuffleSeeds: { type: [[Number]], default: [] },
     answers: [answerSchema],
 
     // Summary (computed when session ends)

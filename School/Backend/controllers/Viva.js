@@ -9,8 +9,14 @@ import VivaQuestion from "../models/VivaQuestion.js";
 import VivaSession from "../models/VivaSession.js";
 import { CLASS_10_VIVA_QUESTIONS } from "../data/class10VivaSeed.js";
 
-const fail = (res, status, message, extra = {}) =>
-  res.status(status).json({ success: false, message, ...extra });
+// A 500 never carries the raw error text (database and library messages are for the log, not the student).
+const fail = (res, status, message, extra = {}) => {
+  if (status === 500) {
+    console.error("[practice]", message);
+    message = "Something went wrong. Please try again.";
+  }
+  return res.status(status).json({ success: false, message, ...extra });
+};
 
 function computeRating(score) {
   if (score >= 90) return { rating: 5, ratingLabel: "Outstanding" };
@@ -210,7 +216,7 @@ function script(user, subject, questions) {
 export const getSubjects = async (req, res) => {
   let { class: schoolClass = "10" } = req.query;
   await ensureSeedVivaQuestions();
-  if (schoolClass !== "10") schoolClass = "10";
+  schoolClass = ["8", "9", "10"].includes(String(schoolClass)) ? String(schoolClass) : "10";
 
   try {
     const subjects = await VivaQuestion.distinct("subject", {
@@ -245,7 +251,7 @@ export const getChapters = async (req, res) => {
   let { class: schoolClass = "10", subject } = req.query;
   if (!subject) return fail(res, 400, "subject is required");
   await ensureSeedVivaQuestions();
-  if (schoolClass !== "10") schoolClass = "10";
+  schoolClass = ["8", "9", "10"].includes(String(schoolClass)) ? String(schoolClass) : "10";
 
   try {
     const rows = await VivaQuestion.aggregate([
@@ -284,7 +290,7 @@ export const startSession = async (req, res) => {
   } = req.body;
 
   if (!subject) return fail(res, 400, "subject is required");
-  if (schoolClass !== "10") schoolClass = "10";
+  schoolClass = ["8", "9", "10"].includes(String(schoolClass)) ? String(schoolClass) : "10";
 
   await ensureSeedVivaQuestions();
 

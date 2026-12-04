@@ -1,13 +1,14 @@
 // The boot loader lives in index.html (pure HTML/CSS) so it shows before any
 // JavaScript or stylesheet loads. hideBootLoader() is called once the first page
 // has rendered. It waits for:
-//   - the intro to finish (about 2.2s on the first load in a visit; 0.7s after
-//     that, when the loader runs in its quick mode), so it always appears fully;
+//   - the intro to finish (about 1.7s, only the first time this device ever opens the
+//     app; after that the loader is "quick" and covers real loading time only), so the
+//     intro always appears fully;
 //   - the app stylesheet (non-blocking in production), so the page is never
 //     shown unstyled.
-// Then it lifts away over 0.7s and removes itself.
-const INTRO_MS = 2200;
-const QUICK_MS = 700;
+// Then it lifts away and removes itself.
+const INTRO_MS = 1700;
+const QUICK_MS = 0;
 
 const cssReady = () =>
   getComputedStyle(document.documentElement).getPropertyValue("--kb-edge").trim() !== "";
@@ -25,12 +26,12 @@ export function hideBootLoader() {
       return;
     }
     try {
-      sessionStorage.setItem("kanthastIntroSeen", "1");
+      localStorage.setItem("kanthastIntroSeen", "1");
     } catch {
       /* private mode: the intro just plays again next time */
     }
     el.classList.add("is-done");
-    window.setTimeout(() => el.remove(), 750);
+    window.setTimeout(() => el.remove(), el.classList.contains("is-quick") ? 250 : 750);
   };
   finish();
 }

@@ -64,6 +64,12 @@ export const withdrawConsent = () => request("/consent/withdraw", { method: "POS
 export const getQuota = () => request("/quota");
 export const getFeed = ({ subject, before } = {}) => request(`/feed${query({ subject, before })}`);
 export const getMyDoubts = () => request("/mine");
+export const getUnreadCount = () => request("/unread").then((data) => data.count || 0);
+/** Opening "My doubts" clears the bell's badge, here and on the server. */
+export const markDoubtsSeen = () => {
+  window.dispatchEvent(new Event("kanthast:doubts-seen"));
+  return request("/seen", { method: "POST" }).catch(() => {});
+};
 export const getSimilarDoubts = (q) => request(`/similar${query({ q })}`);
 export const getDoubt = (id) => request(`/${id}`);
 /** `chatSessionId` (optional) attaches an Ask conversation; the server then adds the AI's answer as the first reply. */

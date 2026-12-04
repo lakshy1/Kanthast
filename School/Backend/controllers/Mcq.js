@@ -1,5 +1,6 @@
 // Mcq.js — controller for Practice Studio MCQ module
 // Routes: /api/v1/mcq/*
+import mongoose from "mongoose";
 import McqQuestion from "../models/McqQuestion.js";
 import McqSession from "../models/McqSession.js";
 import McqProgress from "../models/McqProgress.js";
@@ -54,8 +55,14 @@ const classOf = (value) => (CLASSES.includes(String(value)) ? String(value) : "1
 
 // ── helpers ──────────────────────────────────────────────────────────────────
 
-const fail = (res, status, message, extra = {}) =>
-  res.status(status).json({ success: false, message, ...extra });
+// A 500 never carries the raw error text (database and library messages are for the log, not the student).
+const fail = (res, status, message, extra = {}) => {
+  if (status === 500) {
+    console.error("[practice]", message);
+    message = "Something went wrong. Please try again.";
+  }
+  return res.status(status).json({ success: false, message, ...extra });
+};
 
 // Strip the correct answer index + distractor notes before sending to client.
 // The client shuffles the options array by itself — we return a shuffleSeed so
@@ -80,9 +87,13 @@ function safeQuestion(q, shuffleSeed) {
   };
 }
 
-// Fisher-Yates shuffle for option indices [0,1,2,3]
-function shuffleIndices() {
+// "Both a and b", "All of the above" and the like only make sense in their written order.
+const POSITIONAL = /^\s*(?:(?:both|neither)\s+\(?[a-d]\)?\s*(?:and|nor|&)\s*\(?[a-d]\)?|\(?[a-d]\)?\s*(?:and|&)\s*\(?[a-d]\)?|(?:all|none) of (?:the|these)(?: above| options| statements)?)\s*\.?\s*$/i;
+
+// Fisher-Yates shuffle for option indices [0,1,2,3]; questions with positional options keep their order.
+function shuffleIndices(q) {
   const a = [0, 1, 2, 3];
+  if (q?.options?.some((o) => POSITIONAL.test(String(o?.text || "")))) return a;
   for (let i = 3; i > 0; i--) {
     const j = Math.floor(Math.random() * (i + 1));
     [a[i], a[j]] = [a[j], a[i]];
@@ -166,8 +177,10 @@ export const startSession = async (req, res) => {
     difficulty = "mixed",
     count = 10,
   } = req.body;
+  count = Math.min(Math.max(Math.trunc(Number(count)) || 10, 1), 40);
 
-  if (!subject) return fail(res, 400, "subject is required");
+  if (typeof subject !== "string" || !subject) return fail(res, 400, "subject is required");
+  if (mode !== "test") mode = "practice";
 
   await ensureSeedQuestions();
 
@@ -197,12 +210,16 @@ export const startSession = async (req, res) => {
     // Sort: due questions first, then random
     const due = allQs.filter((q) => dueSet.has(String(q._id)));
     const fresh = allQs.filter((q) => !dueSet.has(String(q._id))).sort(() => Math.random() - 0.5);
-    const pool = [...due, ...fresh].slice(0, Math.min(count, 40));
+    const pool = [...due, ...fresh].slice(0, count);
 
     const questionIds = pool.map((q) => q._id);
 
+    const firstQ = await McqQuestion.findById(questionIds[0]).lean();
+    const seed = shuffleIndices(firstQ);
+
     const session = await McqSession.create({
       user: userId,
+      shuffleSeeds: [seed],
       schoolClass,
       subject,
       chapterNo: chapterNo ? Number(chapterNo) : null,
@@ -212,10 +229,7 @@ export const startSession = async (req, res) => {
       totalQuestions: questionIds.length,
     });
 
-    // Fetch and return first question (safe)
-    const firstQ = await McqQuestion.findById(questionIds[0]).lean();
-    const seed = shuffleIndices();
-
+    // Return the first question (safe)
     return res.status(201).json({
       success: true,
       sessionId: session._id,
@@ -229,12 +243,16 @@ export const startSession = async (req, res) => {
 };
 
 // ── POST /api/v1/mcq/session/:sessionId/answer ───────────────────────────────
-// Body: { questionIndex, shuffleSeed, chosenShuffledIndex, responseMs }
-// Returns: verdict + explanation + (if not last) next question.
+// Body: { questionIndex, chosenShuffledIndex, responseMs }  (a shuffleSeed in the body is ignored: the
+// server remembers the order it showed). Questions are answered once each, in order.
+// Returns: verdict + explanation + (if not last) next question. In an exam (mode "test") the verdict
+// and explanation are withheld until the session is finished and read from /result.
 export const submitAnswer = async (req, res) => {
   const userId = req.user._id;
   const { sessionId } = req.params;
-  const { questionIndex, shuffleSeed, chosenShuffledIndex, responseMs } = req.body;
+  if (!mongoose.isValidObjectId(sessionId)) return fail(res, 404, "Session not found.");
+  const { questionIndex, chosenShuffledIndex } = req.body;
+  const responseMs = Number.isFinite(Number(req.body.responseMs)) ? Math.min(Math.max(Number(req.body.responseMs), 0), 3_600_000) : null;
 
   try {
     const session = await McqSession.findOne({ _id: sessionId, user: userId }).lean();
@@ -242,26 +260,29 @@ export const submitAnswer = async (req, res) => {
     if (session.status !== "active") return fail(res, 400, "Session is already complete.");
 
     const qIndex = Number(questionIndex);
-    if (qIndex < 0 || qIndex >= session.questionIds.length)
+    if (!Number.isInteger(qIndex) || qIndex < 0 || qIndex >= session.questionIds.length)
       return fail(res, 400, "Invalid question index.");
+    if (qIndex < session.answers.length) return fail(res, 409, "That question was already answered.");
+    if (qIndex > session.answers.length) return fail(res, 409, "Answer the questions in order.");
+    const chosen = chosenShuffledIndex == null ? null : Number(chosenShuffledIndex);
+    if (chosen !== null && !(Number.isInteger(chosen) && chosen >= 0 && chosen < 4))
+      return fail(res, 400, "Invalid option.");
 
     const questionId = session.questionIds[qIndex];
     const q = await McqQuestion.findById(questionId).lean();
     if (!q) return fail(res, 500, "Question not found.");
 
-    // Reverse the shuffle to get the original option index the student picked
-    const originalIndex =
-      chosenShuffledIndex != null && shuffleSeed?.length === 4
-        ? shuffleSeed[chosenShuffledIndex]
-        : chosenShuffledIndex;
+    // Reverse the shuffle the server itself showed to get the original option index the student picked.
+    const seed = session.shuffleSeeds?.[qIndex] || [0, 1, 2, 3];
+    const originalIndex = chosen === null ? null : seed[chosen];
 
     const isCorrect = originalIndex === q.correctIndex;
     const chosenOption = q.options[originalIndex];
     const correctOption = q.options[q.correctIndex];
 
-    // Update session answers array
-    await McqSession.updateOne(
-      { _id: sessionId },
+    // Record the answer once: the filter refuses a second answer to the same question, even a parallel one.
+    const recorded = await McqSession.updateOne(
+      { _id: sessionId, status: "active", "answers.questionId": { $ne: questionId } },
       {
         $push: {
           answers: {
@@ -274,6 +295,7 @@ export const submitAnswer = async (req, res) => {
         },
       }
     );
+    if (!recorded.modifiedCount) return fail(res, 409, "That question was already answered.");
 
     // Update spaced-repetition progress
     let grade;
@@ -314,6 +336,9 @@ export const submitAnswer = async (req, res) => {
       distractorNote,
     };
 
+    // Exams keep the verdict back; the student gets it with the results.
+    const shown = session.mode === "test" ? undefined : feedback;
+
     // Check if more questions remain
     const nextIndex = qIndex + 1;
     const isLast = nextIndex >= session.questionIds.length;
@@ -339,19 +364,23 @@ export const submitAnswer = async (req, res) => {
           },
         }
       );
-      return res.json({ success: true, feedback, isLast: true, nextIndex: null });
+      return res.json({ success: true, feedback: shown, isLast: true, nextIndex: null });
     }
 
     // Fetch next question
     const nextQ = await McqQuestion.findById(session.questionIds[nextIndex]).lean();
-    const seed = shuffleIndices();
+    const nextSeed = shuffleIndices(nextQ);
+    await McqSession.updateOne(
+      { _id: sessionId, $expr: { $eq: [{ $size: "$shuffleSeeds" }, nextIndex] } },
+      { $push: { shuffleSeeds: nextSeed } }
+    );
 
     return res.json({
       success: true,
-      feedback,
+      feedback: shown,
       isLast: false,
       nextIndex,
-      nextQuestion: safeQuestion(nextQ, seed),
+      nextQuestion: safeQuestion(nextQ, nextSeed),
     });
   } catch (err) {
     return fail(res, 500, err.message);
@@ -362,15 +391,18 @@ export const submitAnswer = async (req, res) => {
 export const getResult = async (req, res) => {
   const userId = req.user._id;
   const { sessionId } = req.params;
+  if (!mongoose.isValidObjectId(sessionId)) return fail(res, 404, "Session not found.");
   try {
     const session = await McqSession.findOne({ _id: sessionId, user: userId })
       .populate("questionIds", "stem subject chapterTitle difficulty options correctIndex explanation keyConcept")
       .lean();
     if (!session) return fail(res, 404, "Session not found.");
+    if (session.mode === "test" && session.status === "active")
+      return fail(res, 403, "Finish the exam to see the answers.");
 
     // Build a rich question review
     const review = session.answers.map((a, i) => {
-      const q = session.questionIds[i];
+      const q = session.questionIds.find((x) => String(x?._id) === String(a.questionId));
       const chosenText = (a.chosenIndex !== null && q?.options?.[a.chosenIndex])
         ? q.options[a.chosenIndex].text
         : "Skipped / Unanswered";

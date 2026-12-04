@@ -2,6 +2,7 @@ import Profile from "../models/Profile.js";
 import { isPaid } from "../services/doubtQuota.js";
 import bcrypt from "bcrypt";
 import OTP from "../models/OTP.js";
+import { checkOtp } from "../utils/otp.js";
 import { deleteAccountData } from "../services/accountDeletion.js";
 import { isValidName, NAME_MESSAGE, NAME_REFUSED_MESSAGE } from "../services/doubtModeration.js";
 import { nameAllowed } from "../services/nameCheck.js";
@@ -109,8 +110,7 @@ export const updateProfile = async (req, res) => {
       if (typeof currentPassword !== "string" || !(await bcrypt.compare(currentPassword, userDetails.password))) {
         return res.status(400).json({ success: false, message: "Enter your current password to change your email." });
       }
-      const sent = await OTP.findOne({ email: nextEmail }).sort({ createdAt: -1 });
-      if (!sent || sent.otp !== textField(otp)) {
+      if (!(await checkOtp(nextEmail, textField(otp)))) {
         return res.status(400).json({ success: false, message: "Enter the code we sent to your new email." });
       }
       const existingUser = await User.findOne({ email: nextEmail, _id: { $ne: userId } });
